@@ -1,5 +1,72 @@
 # Peru English edition
 
+## English precheck — 29 November 2026
+
+**Status.** Stage 2 reviewed all 18 English drafts. Four budget statements still lack a date-matched, purchasable total. The booking questions below and Claude’s independent acceptance remain open. Peru is hidden and all 18 registry and article records are drafted.
+
+**Revision.** Existing draft [PR #2](https://github.com/YukiIkemori/latamvela/pull/2), `codex/peru-english` → `main`. The clean checkout matched the [writer’s head](https://github.com/YukiIkemori/latamvela/commit/0e98cb28f9300ff5e78164e20aaf8c94708798da). The tested articles, photos and final ledger are at [954088e](https://github.com/YukiIkemori/latamvela/commit/954088e464c59ef8e5ad928c7210d7accdf9c0da). The next commit adds this report only.
+
+### Sentence decisions
+
+The 415 original entries were accounted for. After edits, the extractor produced 402 distinct current claims. The 293 source-backed entries have 82 distinct lead URLs. Additional sources and calculations are identified in the notes where a sentence uses more than one. The longest evidence fragment across current and archived entries is 67 characters. The 192 archived entries include two intermediate sentences corrected after sampling. “Fixed” includes clarified conditions. “Removed” includes merged or superseded wording.
+
+| Guide | Active | Confirmed | Editorial | Unverifiable | Fixed | Softened | Removed |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| arequipa | 15 | 13 | 2 | 0 | 3 | 0 | 3 |
+| best-time-peru | 28 | 22 | 6 | 0 | 6 | 0 | 1 |
+| cusco | 23 | 18 | 5 | 0 | 5 | 0 | 1 |
+| entry-peru | 22 | 18 | 4 | 0 | 12 | 0 | 5 |
+| festivals-and-events-peru | 16 | 15 | 1 | 0 | 6 | 0 | 14 |
+| first-trip-peru | 17 | 12 | 5 | 0 | 5 | 0 | 0 |
+| food-peru | 11 | 9 | 2 | 0 | 4 | 0 | 1 |
+| health-and-safety-peru | 17 | 14 | 3 | 0 | 6 | 0 | 1 |
+| lima | 23 | 17 | 6 | 0 | 5 | 0 | 4 |
+| machu-picchu | 32 | 26 | 6 | 0 | 5 | 0 | 10 |
+| money-peru | 19 | 13 | 6 | 0 | 4 | 0 | 2 |
+| peru-10-days | 50 | 22 | 28 | 0 | 11 | 0 | 1 |
+| peru-trip-cost | 38 | 27 | 7 | 4 | 26 | 1 | 4 |
+| puno-and-lake-titicaca | 17 | 15 | 2 | 0 | 5 | 1 | 3 |
+| sacred-valley | 20 | 13 | 7 | 0 | 4 | 0 | 3 |
+| solo-female-travel-peru | 10 | 4 | 6 | 0 | 3 | 0 | 6 |
+| transport-peru | 24 | 23 | 1 | 0 | 12 | 2 | 4 |
+| where-to-stay-lima | 20 | 12 | 8 | 0 | 3 | 0 | 0 |
+| **Total** | **402** | **293** | **105** | **4** | **125** | **4** | **63** |
+
+The four unverifiable rows are the opening per-person estimate, the tier summary, the component table and the sterling illustration. Their arithmetic was independently reproduced from the itemised assumptions. The open question in each case is what two people would actually pay on the same travel dates. Seven guides triggered the ledger’s advisory threshold for editorial rows. Those rows include questions, recommended nights, itinerary day numbers and explicit budget assumptions. The [claims ledger](../precheck/peru/english-claims.json) preserves the sentence, verdict, source, excerpt and rationale.
+
+### Independent samples
+
+Each draw used the official sampler on the then-current source-backed population. A reviewer outside the article verification team opened the primary material and judged the complete sentences, including qualifiers and multi-source statements.
+
+| Random seed | Original human result | Finding and follow-up |
+|---|---|---|
+| `845148404` | 39 agreed, 1 classification miss, 0 blocked. 31 distinct source pages. | `best-time-peru:2d7f00d65700` treated a preference for February as a sourced fact. Replaced it with Lima’s mean daily high of 26.5°C in February and reopened the WMO station record. The automated evidence search found 33/40. The reviewer read the PDF tables and text for the other seven. |
+| `1638312239` | 39 agreed, 1 factual miss, 0 blocked. 33 distinct source pages. | `first-trip-peru:ffad67d46baf` confused the notice date with the closure month. SERNANP issued its notice on 26 January 2026 for five trail routes closed throughout February. After correction and re-extraction, this seed returned the same other 39 IDs. The reviewer reopened SERNANP for replacement #11, `first-trip-peru:e730dcef822f`, and confirmed the sentence and both articles’ source descriptions. The final automated evidence search found 36/40. The other four are PDFs independently checked against the originals. |
+
+### Booking and reader decisions
+
+- **Entry and advisories.** The comparison covers 25 ordinary tourist passports. Peru’s table and footnotes, the UK’s usual 90-in-180 guidance and discretionary ceiling, and Canada’s strictly-under-90-in-365 advice are identified separately. A British traveller planning 100 days still needs an individual decision. Check the actual grant through Migraciones. For US$30,000 exactly the declaration is required. A higher amount cannot be brought in. The safety guide distinguishes the four governments’ VRAEM, Upper Huallaga and border warnings, including named Cusco districts, Abancay, the Putumayo and the UK and Canadian exceptions. It separates yellow-fever entry requirements from the CDC’s route-specific recommendation.
+- **Machu Picchu and Cusco.** The 2027 capacity order and its annex distinguish the six regular-season routes and four additional high-season routes. Site entry, mountain checkpoints, ID, the recommended guide, rail, final bus and the Cusco sightseeing pass are separate booking decisions. The full-rate foreign adult’s 2027 SERNANP share is S/11 for one day on the town approach. The combined Culture Ministry and SERNANP price for a specific 2027 route and its live inventory remain open. PeruRail’s published CONSETTUR reference is US$12 one way or US$24 return per foreign adult. A travel-date operator quote remains open. The February 2026 Inca Trail closure is specific to its year and listed routes. [Culture Ministry’s route annex](https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2026/10/resoluciones-ministeriales/rm-408-2026-mc-anexo.pdf) · [SERNANP trail notice](https://www.gob.pe/institucion/sernanp/noticias/1340984-comunicado-red-de-caminos-inka-suspension-temporal-por-conservacion-y-mantenimiento-anual)
+- **Ten days for two.** Three Lima nights, four Arequipa nights, one overnight coach and one last Lima night agree across the itinerary, accommodation buttons and route map. The revised transport allowance includes four Lima taxi rides. Ground totals with the 10% buffer round to PEN 4,500 / 5,500 / 7,940 for two. Transfer benchmarks belong to the quoted properties. Two Lima stay-guide tariffs are posted and four other named properties need comparable two-person quotes. None of the advertised room prices establishes availability for the whole route. Iberia’s £699 example covers 13 January–7 February 2027. A ten-day international return with matching dates, baggage and available seats is still open. The fare pages for Air France and KLM returned 403.
+- **Other booking conditions.** Cruz del Sur’s return-route narrative and FAQ give a minimum of 16 h 35 min, while its summary card gives 16 h 50 min. Use the purchased departure. Pachacamac’s two official pages give different sales cutoffs. Both affected guides use the earlier cutoff for each day. Puno’s boat timing, hotel pickup supplements, optional reed-boat charge and currencies are distinguished. Private-tour live inventory, party minima and the exact product inclusions still require an offer-by-offer date check. Annual festival anchors have separate programme and seating advice. The four WMO stations support all 48 monthly rainfall figures and leave their averaging period blank.
+- **Wording and consistency.** Split the passport-table footnote from the stay actually granted, the site entry from mountain check-in, and the room-night count from the coach night. The transport and Machu Picchu articles use the same per-person bus benchmark. Site names on a ticket are paired with the spelling readers see elsewhere. The Lima food guide describes the operator’s private-car tour across several districts. The Lima destination box now draws from two kitchens.
+
+### Photos and reader rendering
+
+Opened all 72 Commons file pages and all seven applicable Creative Commons deeds. Checked the locations, credits, commercial use, adaptation and ShareAlike conditions as applicable, and the captions against the 800-pixel images. All 144 WebP derivatives opened. Each source SHA-1 matched the Commons record and each larger WebP matched its recorded SHA-256. Each image is used once across the edition. The smallest perceptual-hash distance was 16, above the project’s rejection threshold. Seven Diego Delso credits now include the requested domain, one Puno creator credit was corrected, and eleven author links now use the original file credit. Corrected two visual descriptions and moved the brighter market image to the money guide’s lead position. [Photo manifest](../../content/peru/photos.json)
+
+### Mechanical checks
+
+| Check | Result on the content revision |
+|---|---|
+| Standard generation and validation, origin `https://latamvela.com` | Passed. 91 generated pages, 0 indexable, 0 published articles. All 92 HTML files including the separate 404 carry noindex. Peru article paths and the sitemap are absent from the normal build. The hosting configuration still has the site-wide noindex header. |
+| Per-article release check | All 18 returned exit 1 solely for the pending `review.factCheckedOn`. This is the final reviewer’s field. No other article error was reported. |
+| Edition lint with URLs | 18 guides, 0 errors, 0 warnings, 0 informational items. The URL sweep reported 406 for Hotel Panamericano and San Isidro Inn, and 503 for the El Peruano tariff summary. The independent source reads returned the hotel tariffs and the gazette’s dated rate table. Live reservation totals remain open. |
+| Claims and unit tests | `claims.py check peru` exited 0 with 0 problems. Unit suite ran 343 tests, including one skip. |
+| Reader path | Rendered each draft with the production article renderer, with draft articles supplied in memory. At both 390 px and 1280 px the 18 titles and hero images loaded, all source and photo-credit disclosures opened, and no page overflowed horizontally. Checked noindex, related targets, all 72 photo credits, on-page anchors, the Lima hotel comparison and the eight hotel nights on the itinerary map. |
+
+## Original writing handover
+
 **Stage** — English drafted on 29 November 2026 on `codex/peru-english`, based on main at `881e9586d45cf9f634a24c6d6fba4691a3ba6d44`. The draft PR head identifies the handover revision. Peru is hidden, and all 18 English registry rows are drafted. Independent editorial and factual acceptance are pending.
 
 | Coverage | Guides |
