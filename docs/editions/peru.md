@@ -1,17 +1,17 @@
-# Peru edition log
+# Peru English edition
 
-## Stage
+**Stage** — English drafted on 29 November 2026 on `codex/peru-english`, based on main at `881e9586d45cf9f634a24c6d6fba4691a3ba6d44`. The draft PR head identifies the handover revision. Peru is hidden, and all 18 English registry rows are drafted. Independent editorial and factual acceptance are pending.
 
-English: assigned to Codex (Yuki, 2026-11-29). Nothing written yet.
+| Coverage | Guides |
+|---|---|
+| Planning (11) | First trip, entry, transport, best time, where to stay in Lima, festivals and events, food, money, health and safety, solo female travel, ten-day trip cost |
+| Destinations (6) | Lima, Cusco, Sacred Valley, Machu Picchu, Arequipa, Puno and Lake Titicaca |
+| Itinerary (1) | Ten days through Lima and Arequipa, with an overnight coach and a final Lima night. Route map included. |
 
-## Start here
+The 72 distinct pictures have source and credit records in `content/peru/photos.json` and two WebP sizes each. The writers reopened sources on 29 November 2026. Each article carries the associated source descriptions and dates. The original ten research files in `YukiIkemori/others/research/south-america/peru/` were leads.
 
-- Skill: `.claude/skills/latamvela-write-english/SKILL.md`; rules: `docs/english-edition-rules.md`.
-- Research (checked 2026-11-29): `YukiIkemori/others`, `research/south-america/peru/` (ten files, `sources.md`
-  holds the source register and open questions; the region README has the editorial order and coverage table).
-  Re-open each official page before using a fact.
-- Branch from the latest `main`; open a draft PR; update this log at handover.
+The first independent read scored the 18 drafts between 6 and 8 out of 10. Authors revised the drafts. An independent 40-claim sample returned 37 passes, two failures and one unverifiable claim before corrections. The full claims ledger still requires adjudication, and the 8.5 editorial target awaits an independent rescore. The reader preview rendered all 18 articles. Edition lint reported zero errors and two brand-name warnings. The unit suite ran 343 tests, with one skip.
 
-## Open items
+Current gaps include the UK stay-duration discrepancy, 2027 Machu Picchu pricing and seasonal route availability, four date-specific Lima hotel quotes, dated international airfare and live tour availability. The route omits the VRAEM. The northern border warnings have country-specific boundaries and exceptions.
 
-- See the "Open questions" sections in the research files.
+[Verification, warnings and outstanding items](../runbooks/peru-english-handoff.md) · [Edition plan](../peru-plan.md) · [Writing brief](../peru-writing-brief.md) · [Claims ledger](../precheck/peru/english-claims.json)
