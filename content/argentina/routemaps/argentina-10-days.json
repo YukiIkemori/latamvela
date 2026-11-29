@@ -1,0 +1,49 @@
+{
+  "stops": [
+    {
+      "id": "buenos-aires",
+      "at": [
+        -58.3887904,
+        -34.6095579
+      ],
+      "name": "Buenos Aires",
+      "guide": "buenos-aires",
+      "nights": 5,
+      "label": "e"
+    },
+    {
+      "id": "mendoza",
+      "at": [
+        -68.8446177,
+        -32.8894155
+      ],
+      "name": "Mendoza",
+      "guide": "mendoza",
+      "nights": 4,
+      "label": "w"
+    }
+  ],
+  "legs": [
+    {
+      "mode": "flight",
+      "path": [
+        "buenos-aires",
+        "mendoza"
+      ]
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "mendoza",
+        "buenos-aires"
+      ]
+    }
+  ],
+  "bbox": [
+    -71.1,
+    -36.4,
+    -56.7,
+    -30.8
+  ],
+  "legend": "nw"
+}

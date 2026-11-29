@@ -1,17 +1,18 @@
 # Argentina edition log
 
-## Stage
+## English draft
 
-English: assigned to Codex (Yuki, 2026-11-29). Nothing written yet.
+29 November 2026 · `english-drafted` · branch `codex/argentina-english` · base `881e9586`.
 
-## Start here
+The edition has eleven practical guides, eight destination guides and two mapped itineraries. The website remains hidden and noindex. The 84 distinct licensed photographs each have full and responsive WebP versions. Five optional Viator placements use four distinct public product listings. Their terms and current sale status need an acceptance check.
 
-- Skill: `.claude/skills/latamvela-write-english/SKILL.md`; rules: `docs/english-edition-rules.md`.
-- Research (checked 2026-11-29): `YukiIkemori/others`, `research/south-america/argentina/` (ten files, `sources.md`
-  holds the source register and open questions; the region README has the editorial order and coverage table).
-  Re-open each official page before using a fact.
-- Branch from the latest `main`; open a draft PR; update this log at handover.
+## Read first
 
-## Open items
+- [Article selection and regions](../argentina-plan.md)
+- [Writing brief and source scope](../argentina-writing-brief.md)
+- [Writer’s checks, initial scores, revisions and open items](../runbooks/argentina-handoff-english.md)
+- [English claims ledger](../precheck/argentina/english-claims.json)
 
-- See the "Open questions" sections in the research files.
+## Items to confirm at acceptance
+
+Reopen the passport chart, medical cover and declaration guidance, park tariffs and Argentine card rules. Confirm the nine-night itinerary’s international and domestic booking totals, Mendoza airport transfers and the hostel’s private-room rates and age range. The mid-range subtotal is about ARS 1,430,000 per person sharing before listed extras. Confirm the organisers’ 2027 performance programmes. Automated URL checks could not read selected JetSMART, Huentala, Nominatim and city prosecutor pages. The blind scores precede the revision and acceptance remains pending.
