@@ -1,0 +1,40 @@
+# Brazil English writer handoff
+
+Checked 29 November 2026. There are 22 English drafts, 88 individually attributed original-image selections (1200 px WebP plus 800 px derivatives) and two itinerary route maps. Six named properties compare Botafogo and Paraíso. Country policy is hidden. Registry and article status remain drafted. Independent acceptance and publishing dates are unset.
+
+The local generator and validator passed for the production origin, with 91 pages, zero indexable and zero published articles. A separate scratch reader render passed for all 22 articles using their normal template: a heading, a source section, at least four photographs and noindex on each. Both itineraries rendered an SVG, their correct night split and links to both cities and the alternative itinerary. Both maps and all 88 converted images were visually inspected. The published-only routes graph is deferred. The unit suite ran 343 tests with one skip and no failures.
+
+The first blind editorial reading scored nine guides 8, nine guides 7 and four guides 6. None met 8.5 on that pass. The table records writer changes and open items. No new independent score was awarded after these edits.
+
+| Guide | First score | Change after reading | Still open |
+| --- | ---: | --- | --- |
+| best-time-brazil | 8 | Added Atins’s June–September window, the national park’s May–September wildlife window and the four Rio 2027 dates. | Historical station normals do not predict the next flood. |
+| brazil-10-days | 8 | Corrected Tuesday MASP admission to free with a reservation; paid alternative and Corcovado ticket are explicit. | Exact domestic and long-haul ticket conditions depend on dates. |
+| brazil-7-days | 8 | Aligned Sunday alternatives with the preceding day and added the dated R$132 Corcovado van basis. | Compare the actual arrival/departure airports and actual bag charge. |
+| brazil-trip-cost | 7 | Rounded the answer amounts, retained a reproducible category table and identified which comfort upgrades are actually priced. | No bookable premium Rio room, exact open-jaw international fare/connection or local baggage quote. The London–São Paulo return example is separate. |
+| entry-brazil | 7 | Named the VFS channel, added Canadian documentary guidance and the official consulate check. | No verified current fee breakdown or full list of EU exceptions. Check the individual passport and e-visa payment screen. |
+| festivals-and-events-brazil | 7 | Separated confirmed Rio nights, Caruaru and Campina Grande June events and Salvador’s street traditions. | Olinda and Salvador city programmes and 2027 Parintins dates remain open. |
+| first-trip-brazil | 8 | Added mountain operator, city van price and the four airport distances. | Price the open-jaw ticket for the actual dates. |
+| florianopolis | 7 | Retained separate Joaquina, central market and Azorean village decisions. Verified geographically distinct island images. | No confirmed end-to-end city transfer range or priced market dish. |
+| food-brazil | 7 | Added a named Rio Vermelho acarajé stand with street address, ingredients and dried-shrimp caution. | Portions and fillings depend on the kitchen. |
+| foz-do-iguacu | 6 | Removed the city-centre hotel recommendation and tour booking box given the Paraguay border warning. Confirmed the separate Argentine-side tariff source. | Geographic exclusion and insurance need a traveller-specific route. The article checker expects a hotel base. Do not reinstate one without that assessment. |
+| health-and-safety-brazil | 8 | Made the two avoid-all-travel Rio favela complexes explicit alongside UK, Canadian, German and French geographic wording. | The France page’s indexed full text supplied its border language; the lightweight direct reader displayed a heading only. Reopen all live advisory maps. |
+| lencois-maranhenses | 7 | Added the Atins lagoon window and precise distinction between year-round access and actual water. | Accreditation, available lagoons and current circuit need checking with the local guide. |
+| manaus | 7 | Added the state’s visitor tariff, street address, opening window and the distinction from performance tickets. | No boat or lodge operator may be assumed to avoid the named UK-advised-against waterways. |
+| money-brazil | 8 | Added a 400 g lunch example, payment comparison and card-acceptance source. | Card and ATM charges remain issuer- and transaction-specific. |
+| pantanal | 6 | Added both park-specific river approaches, kilometres, permits, seasonal road limits and overnight gateways. | No date-specific private lodge package or transfer quote. The national park and wider wetland have different terms. |
+| paraty | 6 | Added ICMBio’s two road distances and named coach operators. | Exact coach timings and fares still depend on date. |
+| rio-de-janeiro | 7 | Added two Corcovado operator choices, departure points, the city van tariff and access-works notice. | A fixed Sugarloaf tariff was not verified. Refresh the affected steps and attraction prices. |
+| salvador | 7 | Added Acarajé da Dinha and the Barra lighthouse stand with the ingredient distinction. | No dated city Carnival performance route. |
+| sao-paulo | 8 | Added free/paid museum booking details and location-specific Canadian advice. | The visitor page mixes physical ticket-desk and online booking instructions; use its express mandatory reservation instruction. |
+| solo-female-travel-brazil | 8 | Added free national Ligue 180 support and reporting, distinct from emergency police 190, with car pickup checks. | Confirm live check-in and room category. Heritage returned 406 in the automated URL pass after its original page was read. |
+| transport-brazil | 6 | Added GRU railway and terminal routing, Rio BRT–metro change, distinct airport distances and Paraty coach operators. | No supported end-to-end time range for a specific flight’s transfer. |
+| where-to-stay-brazil | 8 | Framed the two districts as complementary. Six properties have their own pages and addresses. | The four properties with live-only rates need dated direct quotes. HMG returned 406 at automated recheck. |
+
+## Claims, sources and release gates
+
+The final ledger contains 383 extracted claims. Writer verdicts are 209 supported and 174 general (largely headings, proposed itinerary days, questions and booking recommendations), with zero unfilled verdicts. The checker warns about the high proportion of general entries in some guides. Independent review should sample these as well as the supported claims. The 40-claim evidence re-open used seed 20261129. The automated verifier found 35 of 40 quotations. Its HTML parser missed four Museu do Amanhã entries and its PDF parser missed the Teatro Amazonas address. The original museum-language page and the state culture PDF supplied those five facts; repeat the check independently. Price models include transparent arithmetic and distinguish each source component.
+
+Edition lint finished with zero errors, eleven warnings and two informational notices. Institution names, the terms “ATM notes” and “the actual,” and attribution phrasing account for the style notices. The URL pass received 403 for the two Nominatim lookup URLs and 406 for HMG and Hotel Heritage after those records were read. No access control was bypassed. The single-article checker requested an acceptance-only fact-check date on all 22 drafts and a hotel base for the Foz guide. The latter was deliberately removed after the border review.
+
+France formally advises against the Venezuela frontier; Germany advises against its immediate border zone. Canada advises against nonessential travel within 50 km of Venezuela and 20 km of seven other named borders, with a specific exception for Pantanal National Park at the Bolivian border. Canada advises against all travel to the Complexo da Maré and Complexo da Penha neighbourhood complexes. The UK advises against all but essential travel on named Amazonas river sections and tributaries. Preserve the endpoints as written in the safety guide.
