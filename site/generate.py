@@ -366,7 +366,8 @@ def image_object(country, p):
         out['caption'] = p.get('caption') or p['alt']
     if p.get('author'):
         out['creator'] = {'@type': 'Person', 'name': p['author'], **({'url': p['authorUrl']} if p.get('authorUrl') else {})}
-        out['creditText'] = f"{p['author']} / {p['license']}" if p.get('license') else p['author']
+        credit_name = p.get('creditName') or p['author']
+        out['creditText'] = f"{credit_name} / {p['license']}" if p.get('license') else credit_name
         out['copyrightNotice'] = p['author']
     if p.get('licenseUrl'):
         out['license'] = p['licenseUrl']
@@ -405,7 +406,7 @@ def card_credits(lang, body):
     for name, p, country in CARD_CREDITS:
         src = p['file'] if 'file' in p else photo_src(country, p['id'], 800)
         if (src.rsplit('.', 1)[0].split('/')[-1] in body) and src not in seen:
-            seen[src] = (f'{e(name)}{colon(lang)} <a href="{e(p.get("authorUrl") or p["source"])}" rel="license">{e(p["author"])}</a> · '
+            seen[src] = (f'{e(name)}{colon(lang)} <a href="{e(p.get("authorUrl") or p["source"])}" rel="license">{e(p.get("creditName") or p["author"])}</a> · '
                          f'<a href="{e(p.get("licenseUrl") or p.get("license_url"))}" rel="license">{e(p["license"])}</a>')
     CARD_CREDITS.clear()
     return f'<p class="credits card-credits">{e(UI[lang]["credits"])}{colon(lang)} ' + ' / '.join(seen.values()) + f'. {e(RESIZED[lang])}</p>' if seen else ''
@@ -1181,7 +1182,7 @@ def figure(country, p, priority=False, cls='article-photo', lang='en'):
     # The hero sits in the 720 px lead column (726 px measured on desktop), not full width (2026-11-12 SEO audit P-4).
     sizes = '(max-width: 760px) 100vw, 730px' if priority else '(max-width: 760px) 100vw, 720px'
     # Every photo carries its author and licence under it; the full credit (source, changes) is in #photo-credits.
-    credit = f'<span class="photo-credit"><a href="#credit-{e(p["id"])}">{e(UI[lang]["photo"])}{colon(lang)} {e(p["author"])} · {e(p["license"])}</a></span>'
+    credit = f'<span class="photo-credit"><a href="#credit-{e(p["id"])}">{e(UI[lang]["photo"])}{colon(lang)} {e(p.get("creditName") or p["author"])} · {e(p["license"])}</a></span>'
     cap = f'<figcaption>{e(p["caption"]) + " " if p.get("caption") else ""}{credit}</figcaption>'
     return (f'<figure class="{cls}"><img src="{photo_src(country, p["id"])}" srcset="{photo_srcset(country, p)}" '
             f'sizes="{sizes}" width="{p["width"]}" height="{p["height"]}" alt="{e(p["alt"])}" {loading}>{cap}</figure>')
@@ -1930,8 +1931,8 @@ def article_page(lang, data, a):
     toc += [('questions', u['questions']), ('sources', u['sourcesTitle'])]
     # No closing Viator box: it repeated the first experience of the Viator box above (2026-10-29 review). 'cta' is kept in the data.
     credits = ''.join(
-        f'<li id="credit-{e(p["id"])}"><p>{e(p.get("caption") or p["alt"])}</p><p>{e(u["photo"])}{colon(lang)} {ext(p.get("authorUrl") or p["source"], e(p["author"]), lang=lang)} · {ext(p["licenseUrl"], e(p["license"]), lang=lang)}</p>'
-        f'<p>{e(u["changes"])}{colon(lang)} {e(photo_changes(p["changes"], lang))} · {ext(p["source"], e(u["originalPhoto"]) + " ↗", lang=lang)}</p></li>' for p in photos)
+        f'<li id="credit-{e(p["id"])}"><p>{e(p.get("caption") or p["alt"])}</p><p>{e(u["photo"])}{colon(lang)} {ext(p.get("authorUrl") or p["source"], e(p.get("creditName") or p["author"]), lang=lang)} · {ext(p["licenseUrl"], e(p["license"]), lang=lang)}</p>'
+        f'<p>{e(u["changes"])}{colon(lang)} {e(photo_changes(p["changes"], lang))} · {ext(p["source"], e(p.get("creditTitle") or u["originalPhoto"]) + " ↗", lang=lang)}</p></li>' for p in photos)
     if a.get('experience', {}).get('photo'):
         credits += f'<li><p>{e(a["experience"]["alt"])}</p><p>{e(note_photo_credit(a["experience"], lang))}</p></li>'
     for ph in a.get('pick', {}).get('photos', []):
