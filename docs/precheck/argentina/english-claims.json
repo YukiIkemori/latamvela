@@ -1465,94 +1465,6 @@
    "note": "Personal transfer planning advice."
   },
   {
-   "id": "food-argentina:96da216eba2c",
-   "slug": "food-argentina",
-   "path": "answer",
-   "sentence": "A Buenos Aires restaurant bill can include a per-person table charge as well as drinks and food.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.bodegonsantelmo.com.ar/men%C3%BA",
-   "evidence": "Servicio de mesa por persona 3800",
-   "note": "Bodegón SanTelmo menu, above food and drink prices. Argentine pesos; charge is per diner."
-  },
-  {
-   "id": "food-argentina:381b3720522e",
-   "slug": "food-argentina",
-   "path": "season",
-   "sentence": "Plan the winery visit around its opening hours.",
-   "kind": "time",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Editorial recommendation; operating hours are stated and sourced separately."
-  },
-  {
-   "id": "food-argentina:948c525a1ef7",
-   "slug": "food-argentina",
-   "path": "sections[1].paragraphs[1]",
-   "sentence": "In Maipú, Trapiche turned a grape-train carriage into Estación 83.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://trapiche.com.ar/comin/estacion83/",
-   "evidence": "llevaba y traía las uvas",
-   "note": "Estación 83, opening description: former grape carriage converted to a wine bar at the Maipú winery."
-  },
-  {
-   "id": "food-argentina:42f9d4a513c7",
-   "slug": "food-argentina",
-   "path": "sections[1].paragraphs[1]",
-   "sentence": "The wine bar opens on Thursday from 12:30 to 16:00 and on Friday and Saturday from 12:30 to 19:00.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://trapiche.com.ar/comin/estacion83/",
-   "evidence": "Viernes y Sábados: 12:30 a 19 hs.",
-   "note": "Horario immediately above also lists Thursday 12.30–16.00."
-  },
-  {
-   "id": "food-argentina:3b08dd8be59b",
-   "slug": "food-argentina",
-   "path": "sections[1].paragraphs[1]",
-   "sentence": "Trapiche recommends reserving ahead.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://trapiche.com.ar/comin/estacion83/",
-   "evidence": "Se sugiere hacer reserva previa.",
-   "note": "The winery recommends advance reservations."
-  },
-  {
-   "id": "food-argentina:d1be92d0fad6",
-   "slug": "food-argentina",
-   "path": "faqs[0].q",
-   "sentence": "What is the table charge on this Buenos Aires menu?",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Reader question; the adjacent answer gives the verified amount."
-  },
-  {
-   "id": "food-argentina:614ea7d49d9a",
-   "slug": "food-argentina",
-   "path": "faqs[0].a",
-   "sentence": "Bodegón SanTelmo lists ARS 3,800 per person.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.bodegonsantelmo.com.ar/men%C3%BA",
-   "evidence": "Servicio de mesa por persona 3800",
-   "note": "Bodegón SanTelmo menu, above food and drink prices. Argentine pesos; charge is per diner."
-  },
-  {
-   "id": "food-argentina:fa5e83e763b6",
-   "slug": "food-argentina",
-   "path": "airport.onward",
-   "sentence": "Arrange onward travel to Buenos Aires using the arrival airport on your ticket.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Personal transfer planning advice."
-  },
-  {
    "id": "health-and-safety-argentina:ff26b7ec40f5",
    "slug": "health-and-safety-argentina",
    "path": "answer",
@@ -3905,6 +3817,83 @@
    "source": "",
    "evidence": "",
    "note": "Suggested trip design or booking decision."
+  },
+  {
+   "id": "food-argentina:381b3720522e",
+   "slug": "food-argentina",
+   "path": "season",
+   "sentence": "Plan the winery visit around its opening hours.",
+   "kind": "time",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Editorial recommendation; operating hours are stated and sourced separately."
+  },
+  {
+   "id": "food-argentina:67d4460cb3de",
+   "slug": "food-argentina",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "El Federal stands at Carlos Calvo 599, on the corner of Perú.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.argentina.travel/en/news/cafes-notaveis-de-buenos-aires-onde-o-sabor-encontra-a-historia",
+   "evidence": "Address: Carlos Calvo 599.",
+   "note": "National tourism, El Federal address and next line identifies corner of Perú."
+  },
+  {
+   "id": "food-argentina:7e4b8f111838",
+   "slug": "food-argentina",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "At La Brigada, Estados Unidos 465, start with provoleta, a slice of grilled provolone.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://labrigada.com.ar/carta/nuestros-platos/",
+   "evidence": "Grilled provolone cheese slice",
+   "note": "Restaurant address header and Provoleta menu entry."
+  },
+  {
+   "id": "food-argentina:948c525a1ef7",
+   "slug": "food-argentina",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "In Maipú, Trapiche turned a grape-train carriage into Estación 83.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://trapiche.com.ar/comin/estacion83/",
+   "evidence": "llevaba y traía las uvas",
+   "note": "Estación 83, opening description: former grape carriage converted to a wine bar at the Maipú winery."
+  },
+  {
+   "id": "food-argentina:42f9d4a513c7",
+   "slug": "food-argentina",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "The wine bar opens on Thursday from 12:30 to 16:00 and on Friday and Saturday from 12:30 to 19:00.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://trapiche.com.ar/comin/estacion83/",
+   "evidence": "Viernes y Sábados: 12:30 a 19 hs.",
+   "note": "Horario immediately above also lists Thursday 12.30–16.00."
+  },
+  {
+   "id": "food-argentina:3b08dd8be59b",
+   "slug": "food-argentina",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Trapiche recommends reserving ahead.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://trapiche.com.ar/comin/estacion83/",
+   "evidence": "Se sugiere hacer reserva previa.",
+   "note": "The winery recommends advance reservations."
+  },
+  {
+   "id": "food-argentina:fa5e83e763b6",
+   "slug": "food-argentina",
+   "path": "airport.onward",
+   "sentence": "Arrange onward travel to Buenos Aires using the arrival airport on your ticket.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Personal transfer planning advice."
   }
  ],
  "resolved": [
@@ -4754,6 +4743,39 @@
    "source": "https://barilocheturismo.gob.ar/en/home",
    "evidence": "25 km from the center of the city",
    "note": "The quoted distance is to Puerto Pañuelo by the Llao Llao Hotel."
+  },
+  {
+   "id": "food-argentina:96da216eba2c",
+   "slug": "food-argentina",
+   "path": "answer",
+   "sentence": "A Buenos Aires restaurant bill can include a per-person table charge as well as drinks and food.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.bodegonsantelmo.com.ar/ubicaci%C3%B3n-contacto",
+   "evidence": "Plaza 9 de Julio (Junín)",
+   "note": "The quoted menu belongs to Junín. The Buenos Aires guide now identifies establishments in San Telmo, Buenos Aires city; the Junín tariff is withdrawn."
+  },
+  {
+   "id": "food-argentina:d1be92d0fad6",
+   "slug": "food-argentina",
+   "path": "faqs[0].q",
+   "sentence": "What is the table charge on this Buenos Aires menu?",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.bodegonsantelmo.com.ar/ubicaci%C3%B3n-contacto",
+   "evidence": "Plaza 9 de Julio (Junín)",
+   "note": "The quoted menu belongs to Junín. The Buenos Aires guide now identifies establishments in San Telmo, Buenos Aires city; the Junín tariff is withdrawn."
+  },
+  {
+   "id": "food-argentina:614ea7d49d9a",
+   "slug": "food-argentina",
+   "path": "faqs[0].a",
+   "sentence": "Bodegón SanTelmo lists ARS 3,800 per person.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://www.bodegonsantelmo.com.ar/ubicaci%C3%B3n-contacto",
+   "evidence": "Plaza 9 de Julio (Junín)",
+   "note": "The quoted menu belongs to Junín. The Buenos Aires guide now identifies establishments in San Telmo, Buenos Aires city; the Junín tariff is withdrawn."
   }
  ],
  "updated": "2026-11-29"
