@@ -266,17 +266,6 @@
    "note": "Reader question, heading or advice. No external tariff, schedule or eligibility assertion."
   },
   {
-   "id": "argentina-7-days:77dafe51343d",
-   "slug": "argentina-7-days",
-   "path": "intro",
-   "sentence": "With one long travel day built into the middle, the old market and painted streets can have their own hours before Mendoza’s vineyards take over.",
-   "kind": "time",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Editorial itinerary, scope or calculation convention; nights, sequence and proposed bookings checked against the guide."
-  },
-  {
    "id": "argentina-7-days:adb2800cb869",
    "slug": "argentina-7-days",
    "path": "answer",
@@ -579,21 +568,21 @@
    "path": "answer",
    "sentence": "The priced items for ten days come to about ARS 1,247,000, 1,544,000 or 2,185,000 per person sharing, including a 10% buffer.",
    "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.aerolineas.com.ar/flights-offers?adt=2&inf=0&chd=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=AEP-MDZ-20270130&leg=MDZ-AEP-20270203",
-   "evidence": "Tasas e Impuestos",
-   "note": "Editorial calculation, not an airline quote for the complete trip. Calculated from individual price rows in argentina-trip-cost, with whole-peso rounding. Subtotals 2,266,447 / 2,808,155 / 3,972,864. Add rounded 10% buffers, then halve and round. Include two domestic seats, exclude international flights, four Mendoza room nights and accommodation VAT."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "Editorial calculation, independently recomputed in the 29 Nov 2026 precheck. The ledger has no verdict for verified arithmetic across sources. No single provider quotes this model. See same-guide table 8fb532ee3f77 for each named supplier and input. Column sums before buffer: 2,266,447 / 2,808,155 / 3,972,864. Add 226,645 / 280,816 / 397,286 (10% rounded) and divide by two: 1,246,546 / 1,544,486 / 2,185,075 per person after rounding. Answer rounds each result to the nearest 1,000."
   },
   {
-   "id": "argentina-trip-cost:844bb10ea8e3",
+   "id": "argentina-trip-cost:1496c22075cf",
    "slug": "argentina-trip-cost",
    "path": "answer",
-   "sentence": "The mid-range subtotal for two is ARS 3,088,971.",
+   "sentence": "At mid-range, the priced items total ARS 2,808,155 for two before the buffer, or ARS 3,088,971 with it.",
    "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.aerolineas.com.ar/flights-offers?adt=2&inf=0&chd=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=AEP-MDZ-20270130&leg=MDZ-AEP-20270203",
-   "evidence": "Tasas e Impuestos",
-   "note": "Editorial calculation, not an airline quote for the complete trip. Calculated from individual price rows in argentina-trip-cost, with whole-peso rounding. Subtotals 2,266,447 / 2,808,155 / 3,972,864. Add rounded 10% buffers, then halve and round. Include two domestic seats, exclude international flights, four Mendoza room nights and accommodation VAT."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "Editorial calculation, independently recomputed in the 29 Nov 2026 precheck. The ledger has no verdict for verified arithmetic across sources. No single provider quotes this model. Table 8fb532ee3f77 documents each source and input. Middle column 2,808,155 + round(280,815.50) = 3,088,971. First independent 40-sentence sample, item 22: old answer labelled this buffered figure a subtotal and cited only the airline."
   },
   {
    "id": "argentina-trip-cost:cfb3e53da2f3",
@@ -618,15 +607,15 @@
    "note": "Editorial booking advice or illustration. Checked the proposed calendar: 26 January–4 February, Mendoza 30 January–3 February, Monday 1 February."
   },
   {
-   "id": "argentina-trip-cost:7badf880fe63",
+   "id": "argentina-trip-cost:8fb532ee3f77",
    "slug": "argentina-trip-cost",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "| Priced costs for two, ARS | Lighter spending | Mid-range | Comfort |\n|---|---:|---:|---:|\n| Five Buenos Aires room nights, before any VAT | 316,000 | 316,000 | 316,000 |\n| Five Buenos Aires breakfasts each | 65,000 | 65,000 | 65,000 |\n| Lunch, dinner and drinks | 1,035,600 | 1,539,600 | 2,651,600 |\n| Buenos Aires rides and Maipú wine bus | 243,417 | 255,125 | 297,834 |\n| Mendoza airport car, two directions | 69,800 | 69,800 | 69,800 |\n| Domestic return for two with taxes and charges | 396,630 | 396,630 | 396,630 |\n| Visits and tasting | 132,000 | 158,000 | 168,000 |\n| Mobile top-ups | 8,000 | 8,000 | 8,000 |\n| Subtotal | 2,266,447 | 2,808,155 | 3,972,864 |\n| 10% buffer | 226,645 | 280,816 | 397,286 |\n| Priced costs for two | 2,493,092 | 3,088,971 | 4,370,150 |\n| Per person sharing | 1,246,546 | 1,544,486 | 2,185,075 |",
+   "sentence": "| Priced costs for two, ARS | Lighter spending | Mid-range | Comfort |\n|---|---:|---:|---:|\n| Five Buenos Aires room nights, before any VAT | 316,000 | 316,000 | 316,000 |\n| Five Buenos Aires breakfasts each | 65,000 | 65,000 | 65,000 |\n| Lunch, dinner and drinks | 1,035,600 | 1,539,600 | 2,651,600 |\n| Buenos Aires rides and Maipú wine bus | 243,417 | 255,125 | 297,834 |\n| Mendoza airport car, two directions | 69,800 | 69,800 | 69,800 |\n| Domestic return for two with taxes and charges | 396,630 | 396,630 | 396,630 |\n| Visits and tasting | 132,000 | 158,000 | 168,000 |\n| Mobile top-ups | 8,000 | 8,000 | 8,000 |\n| Priced subtotal before buffer | 2,266,447 | 2,808,155 | 3,972,864 |\n| 10% buffer | 226,645 | 280,816 | 397,286 |\n| Priced total for two including buffer | 2,493,092 | 3,088,971 | 4,370,150 |\n| Per person sharing | 1,246,546 | 1,544,486 | 2,185,075 |",
    "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.aerolineas.com.ar/flights-offers?adt=2&inf=0&chd=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=AEP-MDZ-20270130&leg=MDZ-AEP-20270203",
-   "evidence": "Tasas e Impuestos",
-   "note": "Editorial calculation, not an airline quote for the complete trip. Calculated from individual price rows in argentina-trip-cost, with whole-peso rounding. Subtotals 2,266,447 / 2,808,155 / 3,972,864. Add rounded 10% buffers, then halve and round. Include two domestic seats, exclude international flights, four Mendoza room nights and accommodation VAT."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "Editorial calculation, independently recomputed in the 29 Nov 2026 precheck. The ledger has no verdict for verified arithmetic across sources. No single provider quotes this model. Two adults, 26 Jan–4 Feb 2027. Named sources in this guide: Circus four-night / final-night cards 4×65,175 + 55,300 = 316,000 before VAT. El Federal PDF p.2: 10×6,500 = 65,000. Two people × (6 days × Felisa November baskets 47,100 / 81,100 / 158,100 + 4 days × Montecatini baskets 58,800 / 70,800 / 94,300). Tienda León EZE and AEP list cards + Argentina city SUBE 0–3 km unregistered + Bus Vitivinícola January–June transport: 2×(2×20,000 + 2×9,000 + [8/12/16]×1,463.56 + [52,000/52,000/67,500]). Wolcen private car: 2×34,900. Aerolíneas 30 Jan / 3 Feb, 2 adults with taxes and charges: 396,630. Visits: 2×(Teatro Colón general 37,000 + Santa Julia November standalone tasting 29,000 + [0/13,000/18,000] at Colón Fábrica). Personal: 2×4,000. Round each row to whole pesos, then add each column. Column sums before buffer: 2,266,447 / 2,808,155 / 3,972,864. Add 226,645 / 280,816 / 397,286 (10% rounded) and divide by two: 1,246,546 / 1,544,486 / 2,185,075 per person after rounding."
   },
   {
    "id": "argentina-trip-cost:4c27b2d4413b",
@@ -695,81 +684,114 @@
    "note": "Public reader view for two guests, four nights, both private options unavailable. Does not imply all hotels were sold out."
   },
   {
-   "id": "argentina-trip-cost:ae1e05cb3951",
+   "id": "argentina-trip-cost:009df1a97af9",
    "slug": "argentina-trip-cost",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "An empanada duo, a smoked leek tart, two waters and two covers total ARS 47,100 per person across two meals.",
+   "sentence": "Its two-empanada plate is ARS 11,500 and its smoked leek tart ARS 20,000.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://felisaparrilla.com.ar/en/",
-   "evidence": "Smoked leek tart, gribiche sauce",
-   "note": "19 November menu: empanada duo 11,500 + tart 20,000 + waters 2 × 4,000 + covers 2 × 3,800 = 47,100."
+   "evidence": "Empanada duo: hand-cut beef, and chicken$11,500",
+   "note": "19 November 2026 menu. Small plates: empanada duo 11,500; Medium plates: smoked leek tart 20,000."
   },
   {
-   "id": "argentina-trip-cost:158d730b703e",
+   "id": "argentina-trip-cost:46136ae42860",
    "slug": "argentina-trip-cost",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The mid-range pair of meals totals ARS 81,100 with the tart, grilled chicken, water, a soft drink and two covers.",
+   "sentence": "The lighter basket pairs those dishes with two waters at ARS 4,000 each.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://felisaparrilla.com.ar/en/",
-   "evidence": "Parri pollo al verdeo",
-   "note": "Tart 20,000 + grilled chicken 45,000 + water 4,000 + soft drink 4,500 + two covers 7,600 = 81,100."
+   "evidence": "Still or sparkling water$4,000",
+   "note": "19 November 2026 menu. Drinks: a water costs 4,000; the model includes one at each meal."
   },
   {
-   "id": "argentina-trip-cost:e9c5c5e7c203",
+   "id": "argentina-trip-cost:3b6dc5dfb438",
    "slug": "argentina-trip-cost",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Chicken milanesa, steak frites, flan, water, a glass of Benmarco Chardonnay and two covers come to ARS 158,100.",
+   "sentence": "For mid-range, pair the tart with grilled chicken at ARS 45,000, a water and a soft drink at ARS 4,500.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://felisaparrilla.com.ar/en/",
-   "evidence": "Egg-yolk flan with whipped cream",
-   "note": "38,500 + 85,000 + 13,500 + 4,000 + 9,500 + 7,600 = 158,100."
+   "evidence": "Coca-Cola range, 375 ml glass bottle$4,500",
+   "note": "19 November 2026 menu. Grill: Parri pollo al verdeo 45,000. Drinks: water 4,000, soft drink 4,500."
   },
   {
-   "id": "argentina-trip-cost:1ba32023663f",
+   "id": "argentina-trip-cost:753e582ace8e",
    "slug": "argentina-trip-cost",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Use the figures for similar meals elsewhere on days the grill is closed.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Advice on using the menu as a benchmark; Felisa’s opening hours vary by weekday."
+   "sentence": "For comfort, the chicken milanesa is ARS 38,500 and the steak frites ARS 85,000.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://felisaparrilla.com.ar/en/",
+   "evidence": "with ranch sauce$38,500",
+   "note": "19 November 2026 menu. Hot: whole boned chicken milanesa 38,500. The grill: steak frites 85,000."
   },
   {
-   "id": "argentina-trip-cost:d274d5af3e74",
+   "id": "argentina-trip-cost:6fda2645e58d",
+   "slug": "argentina-trip-cost",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Add flan at ARS 13,500, a water and a glass of Benmarco Chardonnay at ARS 9,500.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://felisaparrilla.com.ar/en/",
+   "evidence": "Egg-yolk flan with whipped cream$13,500",
+   "note": "19 November 2026 menu. Desserts and Wines by the glass: flan 13,500, Benmarco Chardonnay 9,500; Drinks: water 4,000."
+  },
+  {
+   "id": "argentina-trip-cost:f8bdaf79d5e7",
+   "slug": "argentina-trip-cost",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "All three baskets allow the ARS 3,800 cover charge for each of two meals.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://felisaparrilla.com.ar/en/",
+   "evidence": "Cover charge $3,800 per person",
+   "note": "19 November 2026 menu. One cover per person per visit; the model assumes two meals."
+  },
+  {
+   "id": "argentina-trip-cost:40977b780e2e",
    "slug": "argentina-trip-cost",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "At Montecatini on General Paz in Mendoza, allow ARS 58,800 per budget day for a roast squash salad, hake and two waters.",
+   "sentence": "For Mendoza, Montecatini on General Paz lists warm roast squash salad at ARS 21,500 and hake at ARS 27,500.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://montecatiniristo.com.ar/restaurante",
-   "evidence": "Agua Mineral\n$4.900",
-   "note": "Montecatini Centro menu: 21,500 + 27,500 + 2 × 4,900 = 58,800 per person."
+   "evidence": "Ensalada tibia de calabaza",
+   "note": "Menu read 29 November 2026. Entrada: warm roast squash 21,500. Nuestra Cocina: Merluza al roquefort 27,500. Montecatini Centro, General Paz 370."
   },
   {
-   "id": "argentina-trip-cost:30b0fa72a7d1",
+   "id": "argentina-trip-cost:1819eebe6350",
    "slug": "argentina-trip-cost",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "Mid-range is ARS 70,800 for gnocchi, a beef milanesa with chips and two non-alcoholic drinks.",
+   "sentence": "The mid-range choices are gnocchi at ARS 29,000 and beef milanesa with chips at ARS 32,000.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://montecatiniristo.com.ar/restaurante",
    "evidence": "Milanesa a la napolitana",
-   "note": "Gnocchi 29,000 + beef milanesa 32,000 + 2 × 4,900 = 70,800."
+   "note": "Menu read 29 November 2026. Nuestras Pastas: Ñoquis Caseros 29,000. Nuestra Cocina: the beef milanesa with fries is 32,000."
   },
   {
-   "id": "argentina-trip-cost:91db8a85ef7b",
+   "id": "argentina-trip-cost:ac68ec6927fa",
    "slug": "argentina-trip-cost",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "Comfort costs ARS 94,300 for ham-and-cheese sorrentinos, pepper steak with gnocchi, flan and two drinks.",
+   "sentence": "For comfort, ham-and-cheese sorrentinos cost ARS 31,500, pepper steak with gnocchi ARS 42,000 and flan ARS 11,000.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://montecatiniristo.com.ar/restaurante",
    "evidence": "Lomo a la Pimienta",
-   "note": "Sorrentinos 31,500 + steak 42,000 + flan 11,000 + 2 × 4,900 = 94,300."
+   "note": "Menu read 29 November 2026. Nuestras Pastas: ham and cheese sorrentinos 31,500; Nuestra Cocina: pepper steak and gnocchi 42,000; Postres: flan 11,000."
+  },
+  {
+   "id": "argentina-trip-cost:00d6d047256c",
+   "slug": "argentina-trip-cost",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "Add two drinks per person to each basket: still water and soft drinks are ARS 4,900 each.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://montecatiniristo.com.ar/restaurante",
+   "evidence": "Agua Mineral\n$4.900",
+   "note": "Menu read 29 November 2026. Bebidas: mineral water and Gaseosa are each 4,900. The model allows two per person."
   },
   {
    "id": "argentina-trip-cost:b65c7a03bcd5",
@@ -893,15 +915,15 @@
    "note": "Iberia return from GBP 865 on a different date pair."
   },
   {
-   "id": "argentina-trip-cost:779775a379a5",
+   "id": "argentina-trip-cost:3058b330f3a9",
    "slug": "argentina-trip-cost",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "Add the price of your London flights, insurance, visa fees if applicable, any new SIM or payment card and the missing accommodation costs to the peso subtotal.",
+   "sentence": "Add the price of your London flights, insurance, visa fees if applicable, any new SIM or payment card and the missing accommodation costs to the priced total.",
    "kind": "price",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Editorial booking advice or illustration. Checked the proposed calendar: 26 January–4 February, Mendoza 30 January–3 February, Monday 1 February."
+   "note": "Advice about which unpriced items to add; totals exclude them."
   },
   {
    "id": "argentina-trip-cost:2001a3440519",
@@ -1839,15 +1861,15 @@
    "note": "Outdoor activities section also says rescue capabilities are limited particularly in high-altitude and remote areas."
   },
   {
-   "id": "el-chalten:3d605b667a35",
+   "id": "el-chalten:93cfc653ddd5",
    "slug": "el-chalten",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "For a second visit within 72 hours of first entry, National Parks offers half price on your visitor category.",
+   "sentence": "For a second visit to the same national park within 72 hours of first entry, the day ticket for your visitor category is half price.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://www.argentina.gob.ar/node/131189",
-   "evidence": "72 horas desde el primer ingreso",
-   "note": "Descuento segundo día de visita; 50% of category tariff."
+   "source": "https://www.argentina.gob.ar/normativa/nacional/norma-426277/texto",
+   "evidence": "en el mismo Parque Nacional",
+   "note": "Annex I, Derechos de Acceso, general conditions point 2. The discount is half the category rate, within 72 hours from first entry, at the same park."
   },
   {
    "id": "el-chalten:e0add7734023",
@@ -1914,17 +1936,6 @@
    "source": "https://esuec.cancilleria.gob.ar/userfiles/v7/Visa%20requirements%20for%20regular%20passports_0.pdf",
    "evidence": "to enter Argentina as tourists:",
    "note": "Page 1, tourist list between the second and third headings. Checked each listed country including Brazil, Norway and Switzerland."
-  },
-  {
-   "id": "entry-argentina:7cffca97a2a6",
-   "slug": "entry-argentina",
-   "path": "sections[0].paragraphs[1]",
-   "sentence": "If your passport is outside this list, use the current Migraciones electronic travel authorisation (AVE) page before paying for a consular visa.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Directs the reader to the current DNM eligibility page before paying a fee; the following sentence refers to its Importante notice and Resolutions 316 and 353/2025."
   },
   {
    "id": "entry-argentina:f073b4d4db45",
@@ -2180,17 +2191,6 @@
    "note": "Annex II, rule 35. Worldwide official preliminary rounds end on that date."
   },
   {
-   "id": "festivals-and-events-argentina:e8ad3cc62ab0",
-   "slug": "festivals-and-events-argentina",
-   "path": "sections[3].title",
-   "sentence": "Other long weekends",
-   "kind": "date",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Section heading."
-  },
-  {
    "id": "festivals-and-events-argentina:ec206f698aee",
    "slug": "festivals-and-events-argentina",
    "path": "sections[3].paragraphs[0]",
@@ -2328,10 +2328,10 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "For the nine-night route, the trip budget puts the mid-range priced items at about ARS 1,544,000 per person sharing.",
    "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.aerolineas.com.ar/flights-offers?adt=2&inf=0&chd=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=AEP-MDZ-20270130&leg=MDZ-AEP-20270203",
-   "evidence": "Tasas e Impuestos",
-   "note": "Editorial calculation, not an airline quote for the complete trip. Calculated from individual price rows in argentina-trip-cost, with whole-peso rounding. Subtotals 2,266,447 / 2,808,155 / 3,972,864. Add rounded 10% buffers, then halve and round. Include two domestic seats, exclude international flights, four Mendoza room nights and accommodation VAT."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "Editorial calculation, independently recomputed in the 29 Nov 2026 precheck. The ledger has no verdict for verified arithmetic across sources. No single provider quotes this model. See argentina-trip-cost:8fb532ee3f77 for the component prices and source locators. Mid-range total 3,088,971 ÷ 2 = 1,544,485.50, approximately 1,544,000 per person to the nearest 1,000. Mendoza rooms and international flights are excluded."
   },
   {
    "id": "first-trip-argentina:233b57496a0a",
@@ -3093,17 +3093,6 @@
    "note": ""
   },
   {
-   "id": "puerto-iguazu:f8520794da85",
-   "slug": "puerto-iguazu",
-   "path": "sections[3].paragraphs[0]",
-   "sentence": "For only one full day, keep the Argentine circuits together and avoid an afternoon border deadline.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Suggested trip design or booking decision."
-  },
-  {
    "id": "puerto-iguazu:5c47b71df5e9",
    "slug": "puerto-iguazu",
    "path": "faqs[0].a",
@@ -3198,9 +3187,9 @@
    "sentence": "Salta’s provincial road map lists 246 km from the capital to Tilcara along RN9.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://turismosalta.gov.ar/images/uploads/mapapuna-andino.pdf",
+   "source": "https://visitsalta.ar/wp-content/uploads/2026/06/mapapuna-andino.pdf",
    "evidence": "Tilcara - Jujuy | RN 9 | 246",
-   "note": "Opened the official PDF, distances table, Nacionales row. Current direct URL also redirects to the tourism landing page."
+   "note": "Provincial map, bottom-centre distances table, NACIONALES, Tilcara row. Original PDF now hosted at the updated Visit Salta URL."
   },
   {
    "id": "salta-and-jujuy:8e38a4e666fd",
@@ -3209,9 +3198,9 @@
    "sentence": "The map estimates 3 hours 15 minutes by road before stops.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://turismosalta.gov.ar/images/uploads/mapapuna-andino.pdf",
+   "source": "https://visitsalta.ar/wp-content/uploads/2026/06/mapapuna-andino.pdf",
    "evidence": "Tilcara - Jujuy | RN 9 | 246",
-   "note": "Same PDF Nacionales row, final journey-time column 3 h 15′. A road estimate, not a coach timetable."
+   "note": "Provincial map, bottom-centre distances table, NACIONALES, Tilcara row. Original PDF now hosted at the updated Visit Salta URL."
   },
   {
    "id": "salta-and-jujuy:26c432425fa6",
@@ -3302,17 +3291,6 @@
    "note": "Home page: Buenos Aires at Chacabuco 1020 and facilities list."
   },
   {
-   "id": "solo-female-travel-argentina:31cb94386bdc",
-   "slug": "solo-female-travel-argentina",
-   "path": "sections[0].paragraphs[0]",
-   "sentence": "If booking a hostel, select the room itself: a private bathroom in a dorm is still shared with the other people assigned to it.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Room-choice advice about the distinction between a private bathroom for the room and for the guest."
-  },
-  {
    "id": "solo-female-travel-argentina:732323ac7fa6",
    "slug": "solo-female-travel-argentina",
    "path": "sections[1].paragraphs[0]",
@@ -3379,17 +3357,6 @@
    "note": "Personal transfer planning advice."
   },
   {
-   "id": "transport-argentina:b13323219873",
-   "slug": "transport-argentina",
-   "path": "description",
-   "sentence": "Compare the two Buenos Aires airports, the Buenos Aires–Mendoza coach, Patagonian rail and the border crossing into Chile before joining tickets.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Editorial itinerary, scope or calculation convention; nights, sequence and proposed bookings checked against the guide."
-  },
-  {
    "id": "transport-argentina:f07879eb471b",
    "slug": "transport-argentina",
    "path": "intro",
@@ -3423,15 +3390,15 @@
    "note": "Airport store, service duration Ezeiza to Aeroparque. Estimate covers road time only."
   },
   {
-   "id": "transport-argentina:4ff53780cad1",
+   "id": "transport-argentina:92044f95b9c4",
    "slug": "transport-argentina",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "Tienda León asks inter-airport passengers to present themselves 15 minutes before the selected departure.",
+   "sentence": "Passengers must report 15 minutes before their selected Tienda León inter-airport bus departs.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://tienda.aeropuertosargentina.com/producto/010326.html?lang=es_AR",
-   "evidence": "15 minutos antes de la salida",
-   "note": "Tienda León product description on airport store."
+   "evidence": "deberán presentarse 15 minutos antes",
+   "note": "Operator conditions, clause 4: required reporting time for the selected bus."
   },
   {
    "id": "transport-argentina:2351bcee8b4b",
@@ -5304,6 +5271,204 @@
    "source": "",
    "evidence": "",
    "note": "Replaced generic or repetitive booking guidance with route-specific advice."
+  },
+  {
+   "id": "argentina-7-days:77dafe51343d",
+   "slug": "argentina-7-days",
+   "path": "intro",
+   "sentence": "With one long travel day built into the middle, the old market and painted streets can have their own hours before Mendoza’s vineyards take over.",
+   "kind": "time",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Named the stops in place of generic descriptions."
+  },
+  {
+   "id": "el-chalten:3d605b667a35",
+   "slug": "el-chalten",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "For a second visit within 72 hours of first entry, National Parks offers half price on your visitor category.",
+   "kind": "time",
+   "verdict": "fixed",
+   "source": "https://www.argentina.gob.ar/normativa/nacional/norma-426277/texto",
+   "evidence": "en el mismo Parque Nacional",
+   "note": "Added the same-park condition from the access resolution."
+  },
+  {
+   "id": "entry-argentina:7cffca97a2a6",
+   "slug": "entry-argentina",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "If your passport is outside this list, use the current Migraciones electronic travel authorisation (AVE) page before paying for a consular visa.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Distinguished an incomplete set of examples from the full waiver list."
+  },
+  {
+   "id": "festivals-and-events-argentina:e8ad3cc62ab0",
+   "slug": "festivals-and-events-argentina",
+   "path": "sections[3].title",
+   "sentence": "Other long weekends",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "A public holiday can fall midweek."
+  },
+  {
+   "id": "puerto-iguazu:f8520794da85",
+   "slug": "puerto-iguazu",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "For only one full day, keep the Argentine circuits together and avoid an afternoon border deadline.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Removed the implication of an afternoon immigration deadline."
+  },
+  {
+   "id": "solo-female-travel-argentina:31cb94386bdc",
+   "slug": "solo-female-travel-argentina",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "If booking a hostel, select the room itself: a private bathroom in a dorm is still shared with the other people assigned to it.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Replaced a generalisation about dormitories with a room-selection recommendation."
+  },
+  {
+   "id": "transport-argentina:b13323219873",
+   "slug": "transport-argentina",
+   "path": "description",
+   "sentence": "Compare the two Buenos Aires airports, the Buenos Aires–Mendoza coach, Patagonian rail and the border crossing into Chile before joining tickets.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Name the airports covered by the guide."
+  },
+  {
+   "id": "transport-argentina:4ff53780cad1",
+   "slug": "transport-argentina",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Tienda León asks inter-airport passengers to present themselves 15 minutes before the selected departure.",
+   "kind": "time",
+   "verdict": "fixed",
+   "source": "https://tienda.aeropuertosargentina.com/producto/010326.html?lang=es_AR",
+   "evidence": "deberán presentarse 15 minutos antes",
+   "note": "Operator conditions, clause 4: required reporting time for the selected bus."
+  },
+  {
+   "id": "argentina-trip-cost:844bb10ea8e3",
+   "slug": "argentina-trip-cost",
+   "path": "answer",
+   "sentence": "The mid-range subtotal for two is ARS 3,088,971.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Audit follow-up: corrected subtotal vs total terminology or replaced an editorial basket sum with component prices from the named Felisa or Montecatini menu. Row formulas and sources are recorded under 8fb532ee3f77."
+  },
+  {
+   "id": "argentina-trip-cost:7badf880fe63",
+   "slug": "argentina-trip-cost",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "| Priced costs for two, ARS | Lighter spending | Mid-range | Comfort |\n|---|---:|---:|---:|\n| Five Buenos Aires room nights, before any VAT | 316,000 | 316,000 | 316,000 |\n| Five Buenos Aires breakfasts each | 65,000 | 65,000 | 65,000 |\n| Lunch, dinner and drinks | 1,035,600 | 1,539,600 | 2,651,600 |\n| Buenos Aires rides and Maipú wine bus | 243,417 | 255,125 | 297,834 |\n| Mendoza airport car, two directions | 69,800 | 69,800 | 69,800 |\n| Domestic return for two with taxes and charges | 396,630 | 396,630 | 396,630 |\n| Visits and tasting | 132,000 | 158,000 | 168,000 |\n| Mobile top-ups | 8,000 | 8,000 | 8,000 |\n| Subtotal | 2,266,447 | 2,808,155 | 3,972,864 |\n| 10% buffer | 226,645 | 280,816 | 397,286 |\n| Priced costs for two | 2,493,092 | 3,088,971 | 4,370,150 |\n| Per person sharing | 1,246,546 | 1,544,486 | 2,185,075 |",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Audit follow-up: corrected subtotal vs total terminology or replaced an editorial basket sum with component prices from the named Felisa or Montecatini menu. Row formulas and sources are recorded under 8fb532ee3f77."
+  },
+  {
+   "id": "argentina-trip-cost:ae1e05cb3951",
+   "slug": "argentina-trip-cost",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "An empanada duo, a smoked leek tart, two waters and two covers total ARS 47,100 per person across two meals.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Audit follow-up: corrected subtotal vs total terminology or replaced an editorial basket sum with component prices from the named Felisa or Montecatini menu. Row formulas and sources are recorded under 8fb532ee3f77."
+  },
+  {
+   "id": "argentina-trip-cost:158d730b703e",
+   "slug": "argentina-trip-cost",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "The mid-range pair of meals totals ARS 81,100 with the tart, grilled chicken, water, a soft drink and two covers.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Audit follow-up: corrected subtotal vs total terminology or replaced an editorial basket sum with component prices from the named Felisa or Montecatini menu. Row formulas and sources are recorded under 8fb532ee3f77."
+  },
+  {
+   "id": "argentina-trip-cost:e9c5c5e7c203",
+   "slug": "argentina-trip-cost",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Chicken milanesa, steak frites, flan, water, a glass of Benmarco Chardonnay and two covers come to ARS 158,100.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Audit follow-up: corrected subtotal vs total terminology or replaced an editorial basket sum with component prices from the named Felisa or Montecatini menu. Row formulas and sources are recorded under 8fb532ee3f77."
+  },
+  {
+   "id": "argentina-trip-cost:1ba32023663f",
+   "slug": "argentina-trip-cost",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Use the figures for similar meals elsewhere on days the grill is closed.",
+   "kind": "rule",
+   "verdict": "removed",
+   "source": "",
+   "evidence": "",
+   "note": "Removed the unneeded reference to Felisa being closed; the paragraph already establishes how to use the menu."
+  },
+  {
+   "id": "argentina-trip-cost:d274d5af3e74",
+   "slug": "argentina-trip-cost",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "At Montecatini on General Paz in Mendoza, allow ARS 58,800 per budget day for a roast squash salad, hake and two waters.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Audit follow-up: corrected subtotal vs total terminology or replaced an editorial basket sum with component prices from the named Felisa or Montecatini menu. Row formulas and sources are recorded under 8fb532ee3f77."
+  },
+  {
+   "id": "argentina-trip-cost:30b0fa72a7d1",
+   "slug": "argentina-trip-cost",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "Mid-range is ARS 70,800 for gnocchi, a beef milanesa with chips and two non-alcoholic drinks.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Audit follow-up: corrected subtotal vs total terminology or replaced an editorial basket sum with component prices from the named Felisa or Montecatini menu. Row formulas and sources are recorded under 8fb532ee3f77."
+  },
+  {
+   "id": "argentina-trip-cost:91db8a85ef7b",
+   "slug": "argentina-trip-cost",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "Comfort costs ARS 94,300 for ham-and-cheese sorrentinos, pepper steak with gnocchi, flan and two drinks.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Audit follow-up: corrected subtotal vs total terminology or replaced an editorial basket sum with component prices from the named Felisa or Montecatini menu. Row formulas and sources are recorded under 8fb532ee3f77."
+  },
+  {
+   "id": "argentina-trip-cost:779775a379a5",
+   "slug": "argentina-trip-cost",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Add the price of your London flights, insurance, visa fees if applicable, any new SIM or payment card and the missing accommodation costs to the peso subtotal.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Audit follow-up: corrected subtotal vs total terminology or replaced an editorial basket sum with component prices from the named Felisa or Montecatini menu. Row formulas and sources are recorded under 8fb532ee3f77."
   }
  ],
  "updated": "2026-11-29"
