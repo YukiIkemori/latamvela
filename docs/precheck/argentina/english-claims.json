@@ -987,9 +987,9 @@
    "sentence": "Puerto Pañuelo, near the Llao Llao Hotel, is about 25 km from the city centre.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://barilocheturismo.gob.ar/en/home",
-   "evidence": "25 km from the center of the city",
-   "note": "Municipal home, Puerto Pañuelo card directly above the Llao-Llao Hotel reference."
+   "source": "https://nahuelhuapi.gov.ar/paseos-lacustres/",
+   "evidence": "a 25 km del centro",
+   "note": "Park lake excursions, Isla Victoria / Bosque de Arrayanes. The municipal port page identifies the hotel opposite the pier: https://www.barilocheturismo.gob.ar/es/puerto-panuelo"
   },
   {
    "id": "bariloche:38c133fe38c0",
@@ -1130,9 +1130,9 @@
    "sentence": "Puerto Pañuelo is about 25 km from the city centre.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://barilocheturismo.gob.ar/en/home",
-   "evidence": "25 km from the center of the city",
-   "note": "Puerto Pañuelo card."
+   "source": "https://nahuelhuapi.gov.ar/paseos-lacustres/",
+   "evidence": "a 25 km del centro",
+   "note": "Park lake excursions, Isla Victoria / Bosque de Arrayanes. The municipal port page identifies the hotel opposite the pier: https://www.barilocheturismo.gob.ar/es/puerto-panuelo"
   },
   {
    "id": "bariloche:1bfbc9a47ef9",
@@ -3852,15 +3852,15 @@
    "note": "Booking Conditions, rates."
   },
   {
-   "id": "where-to-stay-argentina:a2cfd76188c2",
+   "id": "where-to-stay-argentina:56978021307f",
    "slug": "where-to-stay-argentina",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "Bariloche tourism places Puerto Pañuelo, near the Llao Llao Hotel, 25 km from the city centre.",
+   "sentence": "Puerto Pañuelo, opposite the Llao Llao Hotel, is about 25 km from central Bariloche.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://barilocheturismo.gob.ar/en/home",
-   "evidence": "25 km from the center of the city",
-   "note": "Puerto Pañuelo card, near the chapel and Llao-Llao Hotel."
+   "source": "https://nahuelhuapi.gov.ar/paseos-lacustres/",
+   "evidence": "a 25 km del centro",
+   "note": "Park lake excursions, Isla Victoria / Bosque de Arrayanes. The municipal port page identifies the hotel opposite the pier: https://www.barilocheturismo.gob.ar/es/puerto-panuelo"
   },
   {
    "id": "where-to-stay-argentina:c954cb1d1d74",
@@ -5469,6 +5469,17 @@
    "source": "",
    "evidence": "",
    "note": "Audit follow-up: corrected subtotal vs total terminology or replaced an editorial basket sum with component prices from the named Felisa or Montecatini menu. Row formulas and sources are recorded under 8fb532ee3f77."
+  },
+  {
+   "id": "where-to-stay-argentina:a2cfd76188c2",
+   "slug": "where-to-stay-argentina",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Bariloche tourism places Puerto Pañuelo, near the Llao Llao Hotel, 25 km from the city centre.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://nahuelhuapi.gov.ar/paseos-lacustres/",
+   "evidence": "a 25 km del centro",
+   "note": "Park lake excursions, Isla Victoria / Bosque de Arrayanes. The municipal port page identifies the hotel opposite the pier: https://www.barilocheturismo.gob.ar/es/puerto-panuelo"
   }
  ],
  "updated": "2026-11-29"
