@@ -7,20 +7,20 @@
   "description": "Compare a Buenos Aires city stay, Mendoza winery departures and Bariloche lake days. Match the hotel address to your evening return and first outing.",
   "intro": "A bed in a vineyard, one near a Mendoza restaurant and one a short ride from a Buenos Aires theatre solve different problems. Start with the first morning. If you have a driver meeting you for tastings, a city hotel with a clear pickup address is a better fit than a distant estate chosen for its view.",
   "answer": "San Telmo works for a Buenos Aires stay centred on the market and older streets. Central Mendoza suits travellers combining town and winery days. In Bariloche, decide between restaurants in town and a lake outing before selecting a hotel; a room described as being in Bariloche can leave you well away from the next excursion.",
-  "duration": "Before booking and during your Argentine trip",
-  "base": "Buenos Aires",
-  "season": "Year-round planning; use the current operating calendar for your dates.",
+  "duration": "Choose a base before fixing your arrival transfer",
+  "base": "San Telmo, Mendoza and Bariloche",
+  "season": "Compare rooms for the same travel dates",
   "searchIntent": "Where to stay in Argentina travel guide",
   "keywords": [
     "Where to stay in Argentina",
     "Argentina travel"
   ],
-  "province": "Buenos Aires",
+  "province": "Buenos Aires, Mendoza and Río Negro",
   "sections": [
     {
       "title": "Sleeping near Mercado San Telmo",
       "paragraphs": [
-        "Circus Hostel & Hotel has rooms at Chacabuco 1020 with private bathrooms. Athos, at Avenida San Juan 1171, lists a staffed reception around the clock. Ask for the room category you want and plan the return car. France warns of pickpockets in San Telmo and strongly advises against the vicinity of Constitución and Retiro stations at night."
+        "Circus Hostel & Hotel has rooms at Chacabuco 1020 with private bathrooms. Athos, at Avenida San Juan 1171, lists a staffed reception around the clock. Choose the room category before arranging a late arrival. France warns of pickpockets in San Telmo and strongly advises against the vicinity of Constitución and Retiro stations at night."
       ],
       "asOf": "2026-11-29"
     },
@@ -35,14 +35,14 @@
       "title": "Mendoza for a winery day",
       "paragraphs": [
         "Casa Reconquista, at Reconquista 31, is a ten-room property in Mendoza city with a pool. Alamo Hostel & Suites, Necochea 740, lists rooms with en-suite facilities as well as private rooms with an external bathroom. A tasting in the Uco Valley needs its own outbound and return transport, regardless of the hotel.",
-        "For a price reference in central Mendoza, Hostel Plaza advertised separate private ensuite rooms for two at ARS 30,000 with bunks or ARS 35,000 with a double bed. Breakfast is included. The property’s standard adult check-in policy is ages 18–45."
+        "Hostel Plaza offers private ensuite rooms for two with bunks or a double bed. Breakfast is included. The standard adult check-in age is 18–45. Under-18s can stay in a private room with a parent or legal guardian. The hostel adds 10% for card payments."
       ],
       "asOf": "2026-11-29"
     },
     {
       "title": "Bariloche and the lake road",
       "paragraphs": [
-        "Hotel Tierra Gaucha and Hostería Suiza are town candidates for travellers who want a private room. Hostería Suiza describes its twin layout, useful for friends travelling together. Bariloche tourism places the lakeside Llao Llao area about 25 km from the city centre. Before buying a lake cruise, compare a room’s location with its departure point."
+        "Hotel Tierra Gaucha and Hostería Suiza are town candidates for travellers who want a private room. Hostería Suiza describes its twin layout, useful for friends travelling together. Bariloche tourism places Puerto Pañuelo, near the Llao Llao Hotel, 25 km from the city centre. Before buying a lake cruise, compare a room’s location with its departure point."
       ],
       "asOf": "2026-11-29"
     }
@@ -167,12 +167,6 @@
       "checkedOn": "2026-11-29"
     },
     {
-      "label": "Huentala Hotel — rooms and address",
-      "url": "https://huentala.com/contacto/",
-      "supports": "Classic and suite categories and the property address.",
-      "checkedOn": "2026-11-29"
-    },
-    {
       "label": "Hilton — Hampton Bariloche hotel information",
       "url": "https://www.hilton.com/en/hotels/brchxhx-hampton-bariloche/hotel-info/",
       "supports": "Address, hot breakfast and the on-site restaurant.",
@@ -181,7 +175,7 @@
     {
       "label": "Hostel Plaza Mendoza — room types and tariffs",
       "url": "https://hostelplaza.com.ar/rooms",
-      "supports": "Private room for two with a bunk bed or double bed, private bathrooms and property rates; passport qualification for foreign guests.",
+      "supports": "Private room types for two, including a bunk room and a double room with their own bathrooms.",
       "checkedOn": "2026-11-29"
     },
     {
@@ -189,13 +183,31 @@
       "url": "https://www.hostelplaza.com.ar/faq",
       "supports": "Breakfast for all guests and the age restrictions for check-in.",
       "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Hostel Plaza — booking conditions",
+      "supports": "Public room search, payment conditions and dated availability.",
+      "url": "https://hostelplaza.com.ar/book",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Asociación de Hoteles de Turismo — Huentala member listing",
+      "supports": "Central Mendoza address and proximity to Avenida San Martín.",
+      "url": "https://www.ahtra.com.ar/hoteles_hotel.php?fil=21&id=371",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Circus — direct booking, 30 January–3 February 2027",
+      "supports": "Room-only private double displayed in ARS for the four-night stay. The booking page lists VAT separately.",
+      "url": "https://wubook.net/wbkd/wbk/?lcode=1726599458&dfrom=30/01/2027&nights=4&lang=en",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
     "status": "drafted",
     "notes": [
-      "Three dated comparable properties in each district are outstanding. Only own-site room details are included.",
-      "The Huentala address and room categories opened in public search. A later URL probe returned 406."
+      "The Huentala address and room categories opened in public search. A later URL probe returned 406.",
+      "Independent precheck, 2026-11-29: 15 current ledger claims (14 supported, 1 editorial, 0 unverifiable). Rewritten prior claims: 2 fixed, 0 softened, 2 removed. Comparable double-room rates for all nine properties remain incomplete. Circus returned a dated rate; Athos shows an undated tariff and Alamo’s chart has expired. Hostel Plaza returned zero rooms for two on 30 January–3 February 2027. Both Hilton checkout pages returned 403; Tierra Gaucha and Hostel Inn booking engines returned a CAPTCHA. Huentala’s address was checked on its hotel association listing."
     ]
   },
   "hotelBases": [
@@ -209,14 +221,14 @@
           "address": "Chacabuco 1020, Buenos Aires, Argentina",
           "band": "budget",
           "note": "Private bathroom options.",
-          "rate": "Ask for the price of the private room on your dates."
+          "rate": "ARS 62,410 per night for a private double, room only, 30 January–3 February 2027. The quoted rate excludes 21% VAT."
         },
         {
           "name": "Athos Hotel",
           "address": "Avenida San Juan 1171, Buenos Aires, Argentina",
           "band": "mid",
           "note": "Staffed reception around the clock.",
-          "rate": "Request the double-room rate for your dates."
+          "rate": "Athos lists ARS 85,000 per night for a double with breakfast and tax. The tariff gives no travel dates."
         },
         {
           "name": "Anselmo Buenos Aires, Curio Collection by Hilton",
@@ -237,13 +249,13 @@
           "address": "Necochea 740, Mendoza, Argentina",
           "band": "budget",
           "note": "Private rooms available.",
-          "rate": "Rates depend on the room and bathroom type."
+          "rate": "The displayed room tariffs expired in October 2026."
         },
         {
           "name": "Huentala Hotel",
           "address": "Primitivo de la Reta 1007, Mendoza, Argentina",
           "band": "mid",
-          "note": "Compare a Classic room with a suite before adding extras.",
+          "note": "In the city centre, near Avenida San Martín.",
           "rate": "Ask for the double-room rate for your dates."
         },
         {
@@ -262,14 +274,14 @@
       "hotels": [
         {
           "name": "Hostel Inn Bariloche",
-          "address": "Calle Salta, San Carlos de Bariloche, Argentina",
+          "address": "Salta 308, San Carlos de Bariloche, Argentina",
           "band": "budget",
-          "note": "Dorm beds, a shared kitchen and staffed reception on Calle Salta.",
+          "note": "For guests over 18. Double rooms have a private bathroom, while the twin bunk room shares one.",
           "rate": "Ask for the double-room rate for your dates."
         },
         {
           "name": "Hotel Tierra Gaucha",
-          "address": "Hotel Tierra Gaucha, San Carlos de Bariloche, Argentina",
+          "address": "Villegas 148, San Carlos de Bariloche, Argentina",
           "band": "mid",
           "note": "Private doubles near the lake, plus luggage storage.",
           "rate": "Ask for the double-room rate for your dates."
