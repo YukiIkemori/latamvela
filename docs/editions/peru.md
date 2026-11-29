@@ -10,7 +10,7 @@
 
 The 72 distinct pictures have source and credit records in `content/peru/photos.json` and two WebP sizes each. The writers reopened sources on 29 November 2026. Each article carries the associated source descriptions and dates. The original ten research files in `YukiIkemori/others/research/south-america/peru/` were leads.
 
-The first independent read scored the 18 drafts between 6 and 8 out of 10. Authors revised the drafts. An independent 40-claim sample returned 37 passes, two failures and one unverifiable claim before corrections. The full claims ledger still requires adjudication, and the 8.5 editorial target awaits an independent rescore. The reader preview rendered all 18 articles. Edition lint reported zero errors and two brand-name warnings. The unit suite ran 343 tests, with one skip.
+The first independent read scored the 18 drafts between 6 and 8 out of 10. Authors revised the drafts. An independent 40-claim sample returned 37 passes, two failures and one unverifiable claim before corrections. The follow-up checklist found 33 of 54 items fixed, 18 partly fixed and three open. The claims ledger contains 28 verified claims, six editorial recommendations and 381 claims awaiting a verdict. The reader preview rendered all 18 articles. Edition lint reported zero errors and two brand-name warnings. The unit suite ran 343 tests, with one skip.
 
 Current gaps include the UK stay-duration discrepancy, 2027 Machu Picchu pricing and seasonal route availability, four date-specific Lima hotel quotes, dated international airfare and live tour availability. The route omits the VRAEM. The northern border warnings have country-specific boundaries and exceptions.
 
