@@ -1,0 +1,64 @@
+{
+  "countries": {
+    "peru": "hidden",
+    "chile": "hidden",
+    "argentina": "hidden",
+    "brazil": "hidden",
+    "colombia": "hidden"
+  },
+  "countriesNote": "hidden until an edition is reviewed and published (skill latamvela-publish). Order and slugs follow SLUGS in generate.py; slugs never change after launch.",
+  "homeHero": "peru",
+  "homeHeroCardGuide": null,
+  "homeRegionsNote": "Display order and region headings for the home page country cards, the header and footer country lists and the 404 page. SLUGS order in generate.py stays the creation order: card colours depend on it.",
+  "homeRegions": [
+    {
+      "id": "south-america",
+      "countries": [
+        "peru",
+        "chile",
+        "argentina",
+        "brazil",
+        "colombia"
+      ],
+      "name": {
+        "en": "South America",
+        "de": "Südamerika",
+        "fr": "Amérique du Sud",
+        "it": "Sud America",
+        "es": "Sudamérica",
+        "sv": "Sydamerika",
+        "nl": "Zuid-Amerika",
+        "da": "Sydamerika",
+        "no": "Sør-Amerika",
+        "fi": "Etelä-Amerikka",
+        "pl": "Ameryka Południowa",
+        "pt": "América do Sul",
+        "cs": "Jižní Amerika",
+        "hu": "Dél-Amerika",
+        "ro": "America de Sud"
+      }
+    }
+  ],
+  "regionPagesNote": "Region-wide guides (content/south-america/, served at /<lang>/south-america/<slug>/ with a hub at /<lang>/south-america/); AsiaVela's content/asia/. Not a country: no card, no count. name is the breadcrumb label; monthPrefix + month slug is the monthly where-to-go guide.",
+  "regionPages": {
+    "slug": "south-america",
+    "monthPrefix": "where-to-go-in-south-america-",
+    "name": {
+      "en": "South America",
+      "de": "Südamerika",
+      "fr": "Amérique du Sud",
+      "it": "Sud America",
+      "es": "Sudamérica",
+      "sv": "Sydamerika",
+      "nl": "Zuid-Amerika",
+      "da": "Sydamerika",
+      "no": "Sør-Amerika",
+      "fi": "Etelä-Amerikka",
+      "pl": "Ameryka Południowa",
+      "pt": "América do Sul",
+      "cs": "Jižní Amerika",
+      "hu": "Dél-Amerika",
+      "ro": "America de Sud"
+    }
+  }
+}
