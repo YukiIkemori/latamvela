@@ -1,0 +1,14 @@
+{
+  "_note": "Every account ID in one place (read by site/generate.py, tools/validate.py and the tests). The affiliate IDs for Stay22, Viator, GetYourGuide and 12Go are AsiaVela's own, reused as on MenaVela (same operator, same partner accounts); sales are told apart by the campaign each link carries (language, country, article). Klook, GA4 and Clarity are per site: empty until LatamVela's own are issued (dots). Empty means not set yet: never invent a placeholder. validate.py fails a public build with an empty ID (Clarity excepted). Empty GA or Clarity IDs leave that tag out entirely.",
+  "stay22Aid": "mononippon",
+  "viator": {
+    "pid": "P00322438",
+    "mcid": "42383",
+    "medium": "link"
+  },
+  "getYourGuidePartnerId": "KQFKPP4",
+  "klookAid": "",
+  "twelveGoId": "17390758",
+  "ga4MeasurementId": "",
+  "clarityProject": ""
+}

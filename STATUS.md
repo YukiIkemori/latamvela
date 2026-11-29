@@ -1,0 +1,56 @@
+# LatamVela status
+
+Updated 2026-11-29. Steps follow MenaVela's build guide ("menavela 構築説明書（AsiaVela方式）" and
+`docs/handoff-to-asiavela.md` in `YukiIkemori/menavela`). [Yuki] / [dots] marks work that needs an account;
+dots receives requests through the relay.
+
+## Decided
+
+- Countries (Yuki, 2026-11-29): Peru, Chile, Argentina, Brazil, Colombia, all `hidden` until published.
+- Languages: the same 15 as AsiaVela and MenaVela (en de fr it es sv nl da no fi pl pt cs hu ro).
+- Domain: latamvela.com (registered by Yuki, 2026-11-29). Repository: YukiIkemori/latamvela.
+- Region pages: `/<lang>/south-america/`. Brand: LatamVela.
+- English editions of all five countries: Codex (Yuki, 2026-11-29), from the research in
+  `YukiIkemori/others` `research/south-america/`. Editorial order there: Peru, Chile, Argentina, Brazil, Colombia.
+
+## A. Preparation
+
+- [x] Copy the generator, tools, skills, rules, runbooks and workflows from MenaVela; rename to LatamVela
+      (2026-11-29). MenaVela's articles, photos, OG images, city maps, plans, research and edition logs were not copied.
+- [x] Countries, ISO codes, map bounds (`tools/validate.py` GEO), route-map land (`site/geo/land.json`, Natural
+      Earth 1:10m, mainland South America; Rapa Nui is outside the box) and currencies (PEN, CLP, ARS, BRL, COP).
+- [x] Data files emptied (calendar rows, entry table rows, Americas cells, official sources, ministry pages,
+      Stay22/Klook/12Go items, 12Go places, event markup, alerts, image licences, photo captions).
+- [x] Front page copy (`site/content.json`: headline, title, intro, country names and card lines) rewritten for
+      South America in 15 languages. Written by the same agent in every language: needs an independent language check.
+- [x] Site-wide `X-Robots-Tag: noindex` back in `site/firebase.json` until launch.
+- [ ] Region copy still MenaVela's in 15 languages: the theme hubs (`site/themes.json`, paths already
+      `south-america-*`), the festival calendar and entry table page copy (`site/calendar.json`,
+      `site/entry-table.json`), and any Ramadan/Eid wording in them. Rewrite before the first country goes public.
+- [ ] Logo mark and icons are still MenaVela's (M): make an L mark.
+- [ ] Sister-site footer line names AsiaVela only (`ui.json` `sisterSite`): decide whether to add MenaVela.
+- [ ] [Yuki] Ruleset on `main`: PR required, 0 approvals, required check `check`, no force push or deletion.
+
+## B. Accounts and hosting (all to do, through dots)
+
+- [ ] [dots] Firebase project and Hosting site on Blaze; site ID into `site/firebase.json` `hosting.site`.
+- [ ] [dots] Workload Identity for the two deploy workflows on `main` and the repository variables
+      `FIREBASE_PROJECT_ID`, `FIREBASE_SITE_ID`, `GCP_WIF_PROVIDER`, `GCP_SERVICE_ACCOUNT`.
+- [ ] [dots/Yuki] Connect latamvela.com and www (www → bare domain).
+- [ ] [dots] GA4 property and measurement ID, Clarity project, Klook site AID for latamvela.com; declare
+      latamvela.com in Stay22 (with www). Put the IDs in `site/partners.json`.
+- [ ] Terms, privacy, contact and editorial policy: copied from MenaVela (same operator); confirm before launch.
+- [ ] Search Console (domain + 15 language prefixes), Bing, IndexNow at launch.
+
+## C. Country editions
+
+| Country | Stage | Log |
+|---|---|---|
+| Peru | English: assigned to Codex | `docs/editions/peru.md` |
+| Chile | English: assigned to Codex | `docs/editions/chile.md` |
+| Argentina | English: assigned to Codex | `docs/editions/argentina.md` |
+| Brazil | English: assigned to Codex | `docs/editions/brazil.md` |
+| Colombia | English: assigned to Codex | `docs/editions/colombia.md` |
+
+Per country, besides the guides: `country.json`, `registry.json`, official-sources and entry-table rows,
+ministry pages in `site/readers.json`, country photo and licence, `make_og.py`, calendar rows, 12Go places.
