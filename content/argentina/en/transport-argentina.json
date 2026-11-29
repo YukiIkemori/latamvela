@@ -7,9 +7,9 @@
   "description": "Compare the two Buenos Aires airports, the Buenos Aires–Mendoza coach, Patagonian rail and the border crossing into Chile before joining tickets.",
   "intro": "A city name on a ticket is not always a meeting place. Buenos Aires has an inter-airport transfer, Mendoza coaches come in different seat classes and a cross-Andes trip depends on the pass. Start by matching arrival and departure points, then compare prices.",
   "answer": "Use separate travel days on the Buenos Aires–Mendoza coach in a short itinerary. The operator estimates about 14 hours on the outward leg. At Buenos Aires, Tienda León’s Ezeiza–Aeroparque road transfer alone is estimated at 1 hour 20 minutes.",
-  "duration": "Before booking and during your Argentine trip",
-  "base": "Buenos Aires",
-  "season": "Year-round planning; use the current operating calendar for your dates.",
+  "duration": "Allow a travel day for the coach from Buenos Aires to Mendoza",
+  "base": "Buenos Aires, Mendoza and northern Patagonia",
+  "season": "Check the Cristo Redentor pass before a journey from Mendoza to Chile.",
   "searchIntent": "Transport in Argentina travel guide",
   "keywords": [
     "Transport in Argentina",
@@ -21,7 +21,7 @@
       "title": "Ezeiza or Aeroparque?",
       "paragraphs": [
         "If the next airport code changes from EZE to AEP, bags and passengers need to change airports too. Tienda León asks inter-airport passengers to present themselves 15 minutes before the selected departure. Canada advises using official taxi stands in the arrivals area at Ezeiza. Book the transfer for the direction actually on your itinerary.",
-        "For a city stay, Tienda León lists Ezeiza–Terminal Pellegrini at one hour and ARS 20,000 per person each way before web promotions. Aeroparque–Terminal Pellegrini is listed at 30 minutes and ARS 9,000 each way. Allow for traffic and the final leg to your hotel."
+        "For a city stay, Tienda León lists Ezeiza–Terminal Pellegrini at one hour and ARS 20,000 per person each way before web promotions. Aeroparque–Terminal Pellegrini is listed at 30 minutes and ARS 9,000 each way. Allow for traffic and the final leg to your hotel. The operator also advertises web promotions of ARS 16,500 and ARS 7,500 respectively."
       ],
       "asOf": "2026-11-29"
     },
@@ -36,7 +36,7 @@
       "title": "Across the plains to Mendoza",
       "paragraphs": [
         "On Andesmar’s Buenos Aires–Mendoza sales page the seat options include Semi Cama, Salón Cama and Premium 180°, depending on which company runs the departure. Look at the actual service before counting on a reclining bed. A daytime journey avoids treating an uncertain arrival as a hotel night.",
-        "JetSMART lists Mendoza flights from both Aeroparque and Ezeiza on selected dates. It also shows Mendoza links with Salta and Bariloche. A displayed fare excludes taxes and fees and can disappear before checkout. Compare the final price with the bus ticket, luggage and both airport transfers."
+        "In the Aerolíneas Argentinas Economy Base example in the [trip budget](argentina/argentina-trip-cost), the January flight from Aeroparque to Mendoza took two hours and the February return took one hour and forty minutes on the schedule. The price included taxes and airline charges. A cabin suitcase and checked baggage each cost extra. Wolcen Viajes lists a private car between Mendoza airport and a central hotel from ARS 34,900 each way for up to three people."
       ],
       "asOf": "2026-11-29"
     },
@@ -143,22 +143,22 @@
       "checkedOn": "2026-11-29"
     },
     {
-      "label": "JetSMART — flights to Mendoza",
-      "url": "https://jetsmart.com/ofertas/es-ar/vuelos-a-mendoza",
-      "supports": "Illustrative one-way Buenos Aires airport and Mendoza fares, dates, exclusion of taxes and charges, and other cities served.",
+      "label": "Wolcen Viajes — Mendoza airport to city hotels",
+      "supports": "Direct private airport–central hotel transfer, starting rate per car and passenger capacity.",
+      "url": "https://wolcenviajes.com/en/traslados/transfer-aeropuerto",
       "checkedOn": "2026-11-29"
     },
     {
-      "label": "JetSMART — flights from Mendoza",
-      "url": "https://jetsmart.com/ofertas/es-ar/vuelos-desde-mendoza",
-      "supports": "Buenos Aires and Bariloche examples, illustrative dated one-way base fares with taxes and fees excluded.",
+      "label": "Aerolíneas Argentinas — Aeroparque–Mendoza return for two",
+      "url": "https://www.aerolineas.com.ar/flights-offers?adt=2&inf=0&chd=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=AEP-MDZ-20270130&leg=MDZ-AEP-20270203",
+      "supports": "Economy Base flights for two adults on 30 January and 3 February 2027, including the pre-purchase price breakdown and baggage conditions.",
       "checkedOn": "2026-11-29"
     }
   ],
   "review": {
     "status": "drafted",
     "notes": [
-      "JetSMART fare cards opened in public search. Later automated URL probes returned 403. Reprice the actual dates, taxes and bags."
+      "Stage 2 independent precheck, 29 November 2026: 21 current ledger claims (15 source-backed, 6 editorial, 0 unverifiable); 1 old sentences fixed, 2 removed, 0 softened. Reader and booking wording revised. Open: fares, weather-dependent pass access and inventory can change."
     ]
   }
 }
