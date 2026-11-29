@@ -1,5 +1,17 @@
 # Peru English edition
 
+## English acceptance — 29 November 2026 (stage `english-reviewed`)
+
+**Status: all 18 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `f06f0662`. Translation starts from the merged commit of this PR.
+
+**Measured first** ([audit](../precheck/peru/audit.md)): verify 60 quotes (seed 7713) all found, 40-claim recheck (seed 20261129) 40/40.
+
+**Full-text fact check of all 18 guides**, booking-critical guides (entry, health and safety, transport, first trip, Machu Picchu, Cusco, cost, 10 days) a second time at depth. About 95 strings fixed: US advisory added (health, festivals; the guide no longer recommends staying in Ayacucho); night-bus advice wherever the overnight coach appears; overstay fines, missing entry stamp, animal products and export bans in entry; Machu Picchu mountain-route closure to 29 Dec 2026, SERNANP S/11 from 2027, payment and refund rules, Cusco ticket offices; concession and child rates in five guides; Lima taxi and night-walking advice; cash limits apply on leaving too; Candelaria programme dates from MINCETUR; regional states of emergency; dated fare sentences softened. Arithmetic of the cost table (PEN 4,500 / 5,500 / 7,940) and the 9-night route recomputed: correct. The 42 changed sentences have ledger verdicts: 423 claims, 305 ok, 107 general, 11 unverifiable, 0 problems.
+
+**Photos and offers.** Photos rely on the precheck's opening of all 72 Commons pages and licences. Viator offers checked by product URL and title only (viator.com blocks scripts); live inventory and minimum party sizes not checked.
+
+**Open items (check before booking stays in the text):** US advisory wording read through the state.gov mirror only (travel.state.gov returns 403 to scripts) — reread in a browser before launch; combined 2027 Machu Picchu price per route (Culture Ministry share not yet published); Cruz del Sur 16 h 35 vs 16 h 50; Lima hotel and international airfare totals for real dates; LATAM fare page renders by script.
+
 ## English precheck — 29 November 2026
 
 **Status.** Stage 2 reviewed all 18 English drafts. Four budget statements still lack a date-matched, purchasable total. The booking questions below and Claude’s independent acceptance remain open. Peru is hidden and all 18 registry and article records are drafted.

@@ -134,15 +134,15 @@
    "note": "Precios de ingreso: foreign adult. Half-day allocation where present is editorial."
   },
   {
-   "id": "arequipa:bf8d03cc2fa0",
+   "id": "arequipa:7eaa2969eea4",
    "slug": "arequipa",
    "path": "faqs[0].a",
-   "sentence": "Foreign visitors aged 7 to 18 pay S/30 with proof of age.",
-   "kind": "number",
+   "sentence": "Foreign visitors aged 7 to 18 pay S/30 with proof of age, and children under 7 enter free with an adult.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://santacatalina.org.pe/horarios-y-precios/",
-   "evidence": "Extranjero de 7 a 18 años",
-   "note": "Precios de ingreso: S/30; the line beneath requires identification proving age."
+   "evidence": "Extranjero de 7 a 18 años / Identificación que acredite la edad / S/ 30.00 ... Niños menores de 7 años / Ingreso libre acompañado de un adulto / GRATIS",
+   "note": ""
   },
   {
    "id": "arequipa:adcf40614264",
@@ -585,15 +585,15 @@
    "note": "Ministry’s TuBoleto booking steps specify the circuit, route, date and time."
   },
   {
-   "id": "cusco:0f4d83283738",
+   "id": "cusco:12c730a57b1c",
    "slug": "cusco",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "Buy the named pass in person at the COSITUC counter, Avenida El Sol 103 in the Galerías Turísticas, and carry the identity document that matches it.",
-   "kind": "number",
+   "sentence": "Buy the named pass in person at the COSITUC counter, Avenida El Sol 103 in the Galerías Turísticas, or at most of the sites it covers, and carry the identity document that matches it.",
+   "kind": "rule",
    "verdict": "ok",
    "source": "https://cosituc.gob.pe/preguntas-frecuentes/",
-   "evidence": "Av. El Sol 103 Galerías Turísticas",
-   "note": "FAQ, where to buy and whether another person’s pass is usable: buy in person; show matching ID."
+   "evidence": "¿Dónde se puede comprar el Boleto Turístico? Counter Central (Av. El Sol 103 Galerías Turísticas) Lunes a Domingo 07:30 - 18:00 Hrs. En todos los lugares incluidos en el Boleto Turístico (a excepción del Museo Histórico Regional o Casa de Garcilaso, Centro Qosqo de Arte Nativo, Museo de Arte Popular y Museo de Arte Contemporáneo).",
+   "note": "Matching identity document: same FAQ, students 10-17 \"solamente con la presentación del documento de identidad\"."
   },
   {
    "id": "cusco:9448359395ba",
@@ -605,6 +605,17 @@
    "source": "https://repositorio.promperu.gob.pe/server/api/core/bitstreams/2058d963-db24-466d-b756-3e863fe9476b/content",
    "evidence": "2 km al noreste de la ciudad de Cusco",
    "note": "Cusco practical guide, Complejo arqueológico de Saqsaywaman: neighbouring description specifies zigzagging megalithic walls."
+  },
+  {
+   "id": "cusco:6a5d31d13585",
+   "slug": "cusco",
+   "path": "sections[2].paragraphs[3]",
+   "sentence": "Children up to 9 enter free.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://cosituc.gob.pe/preguntas-frecuentes/",
+   "evidence": "Los niños no pagan hasta los 9 años de edad, desde los 10 hasta los 17 años tienen derecho a adquirir el boleto de estudiante",
+   "note": ""
   },
   {
    "id": "cusco:0208506f295c",
@@ -726,6 +737,17 @@
    "source": "",
    "evidence": "",
    "note": "Reader question; its accompanying answer is checked against the relevant source."
+  },
+  {
+   "id": "cusco:6d8a43b5cff4",
+   "slug": "cusco",
+   "path": "faqs[3].a",
+   "sentence": "Inca Rail’s Cusco bus boards on Avenida El Sol; for PeruRail, follow the departure station on your ticket.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://incarail.com/es/rutas/puntos-embarque-tren-machu-picchu",
+   "evidence": "Ciudad del Cusco Av. El Sol 843 Oficina de boletos + punto de embarque bimodal Punto de salida en bus hacia Ollantaytambo",
+   "note": "PeruRail half is advice; its bimodal bus leaves Wanchaq station (perurail.com/bimodal-service)."
   },
   {
    "id": "entry-peru:da021543d0eb",
@@ -882,6 +904,17 @@
    "note": "Arriving by land: the adjacent bullets require passport details and evidence of entry, with a ticket in the traveller’s name as an example."
   },
   {
+   "id": "entry-peru:09f77ba265d7",
+   "slug": "entry-peru",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Without them, the UK says you must apply in person in Lima for an exit or expulsion order, which may stop you re-entering Peru for years.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/peru/entry-requirements",
+   "evidence": "you must apply for an exit order or expulsion order to leave Peru in person at the Immigration Office in Lima . These orders may stop you from re-entering Peru for a number of years.",
+   "note": ""
+  },
+  {
    "id": "entry-peru:9401aa6a5a69",
    "slug": "entry-peru",
    "path": "sections[3].paragraphs[0]",
@@ -924,6 +957,17 @@
    "source": "https://www.gob.pe/institucion/senasa/campa%C3%B1as/6969-amigo-viajero",
    "evidence": "ingreso de suelo o tierra",
    "note": "SENASA plant-products section prohibits bringing in soil."
+  },
+  {
+   "id": "entry-peru:4773c6d7f42d",
+   "slug": "entry-peru",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "When you leave Peru, you may be prosecuted for carrying crafts made from wild animal parts, such as condor feathers, or archaeological artefacts without authorisation.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/peru/entry-requirements",
+   "evidence": "When you leave Peru, you may be stopped and prosecuted if you are carrying: ... crafts and jewellery made with condor or other wild bird feathers ... It is illegal to remove any archaeological artefacts from Peru without authorisation.",
+   "note": ""
   },
   {
    "id": "entry-peru:a576a48f1f52",
@@ -1003,15 +1047,26 @@
    "note": "District festivities directory, Puno province/district row, date and duration columns. The 15-day listing is a directory entry, not an edition-specific running order."
   },
   {
-   "id": "festivals-and-events-peru:8905250e7215",
+   "id": "festivals-and-events-peru:e2cd189fcea6",
+   "slug": "festivals-and-events-peru",
+   "path": "answer",
+   "sentence": "Ayacucho is known for its Holy Week processions, but the US government advises against all travel to Ayacucho city; read our health and safety guide first.",
+   "kind": "rule",
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "travel.state.gov 403 to scripts; wording read via state.gov mirror by the reviewer (Level 4 Do Not Travel for the cities of Abancay, Ayacucho, Huancavelica and Huancayo; VRAEM incl. Vilcabamba; Colombia-Peru border area in Loreto, staff cannot travel on the Putumayo). No other official page states the US advice. Holy Week part: the Huamanga page announces Holy Week (reviewer)."
+  },
+  {
+   "id": "festivals-and-events-peru:54e513728e96",
    "slug": "festivals-and-events-peru",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "| Event | Place | When to plan | What to book |\n|---|---|---|---|\n| Inti Raymi | Cusco | 24 June each year | A bed the night before the opening |\n| Candelaria | Puno | Feast day on 2 February | Rooms for the particular dance or procession |\n| Holy Week | Ayacucho | The days leading up to Easter | A bed near the procession you want to see |\n| Fiestas Patrias | Nationwide | Public holidays on 28 and 29 July | Museum visits around local holiday hours |",
+   "sentence": "| Event | Place | When to plan | What to book |\n|---|---|---|---|\n| Inti Raymi | Cusco | 24 June each year | A bed the night before the opening |\n| Candelaria | Puno | Feast day on 2 February | Rooms for the particular dance or procession |\n| Holy Week | Ayacucho | The days leading up to Easter | Travel advice first: the US advises against all travel to Ayacucho city |\n| Fiestas Patrias | Nationwide | Public holidays on 28 and 29 July | Museum visits around local holiday hours |",
    "kind": "time",
-   "verdict": "ok",
-   "source": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
-   "evidence": "Fiestas Patrias (28 y 29 de julio)",
-   "note": "Each calendar row was independently read. Inti Raymi: EMUFEC, Nuestro evento https://www.emufec.gob.pe/inti-raymi ; Candelaria: Puno row https://cdn.www.gob.pe/uploads/document/file/4199991/Directorio%20Nacional%20de%20Festividades%20a%20Nivel%20Distrital.pdf?v=1677599103 ; Holy Week from Palm Sunday through Easter in Ayacucho: https://www.gob.pe/institucion/cultura/noticias/663446-ministerio-de-cultura-declara-patrimonio-cultural-de-la-nacion-a-la-semana-santa-de-ayacucho . The last column is planning advice."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "travel.state.gov 403 to scripts; wording read via state.gov mirror by the reviewer (Level 4 Do Not Travel for the cities of Abancay, Ayacucho, Huancavelica and Huancayo; VRAEM incl. Vilcabamba; Colombia-Peru border area in Loreto, staff cannot travel on the Putumayo). No other official page states the US advice. Other rows checked: emufec.gob.pe/inti-raymi \"Inti Raymi ( 24 de junio)\"; INEI directory \"02 FEB 15 PUNO PUNO PUNO VIRGEN DE LA CANDELARIA\"; 28-29 July Fiestas Patrias not re-opened."
   },
   {
    "id": "festivals-and-events-peru:1ba5217e1ef0",
@@ -1036,15 +1091,26 @@
    "note": "Booking advice for the named future edition; no fare, availability or seat sale asserted."
   },
   {
-   "id": "festivals-and-events-peru:2120cc47bfa3",
+   "id": "festivals-and-events-peru:4c5912acb27c",
    "slug": "festivals-and-events-peru",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "The national festivities directory gives 2 February for the Virgin of Candelaria in Puno district and lists a 15-day celebration.",
+   "sentence": "The national festivities directory gives 2 February for the Virgin of Candelaria in Puno district.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://cdn.www.gob.pe/uploads/document/file/4199991/Directorio%20Nacional%20de%20Festividades%20a%20Nivel%20Distrital.pdf?v=1677599103",
-   "evidence": "02 FEB 15 PUNO PUNO PUNO VIRGEN DE LA CANDELARIA",
-   "note": "District festivities directory, Puno province/district row, date and duration columns. The 15-day listing is a directory entry, not an edition-specific running order."
+   "evidence": "02 FEB       15   PUNO          PUNO                    PUNO                      VIRGEN DE LA CANDELARIA",
+   "note": "Table row: date, duration (days), region, province, district, festivity."
+  },
+  {
+   "id": "festivals-and-events-peru:b0a818f9f78b",
+   "slug": "festivals-and-events-peru",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "MINCETUR’s tourism inventory describes a programme in Puno city that runs from late January to mid-February.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2196",
+   "evidence": "La Fiesta de la Virgen de la Candelaria, conocida como \"La Mamacha Candelaria\", se celebra en la ciudad de Puno entre el 21 de enero y el 17 de febrero",
+   "note": ""
   },
   {
    "id": "festivals-and-events-peru:4dbfbe04e956",
@@ -1056,6 +1122,17 @@
    "source": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
    "evidence": "Fiestas Patrias (28 y 29 de julio)",
    "note": "Art. 1, amending Art. 6 of Decreto Legislativo 713; nationwide holidays."
+  },
+  {
+   "id": "festivals-and-events-peru:cf5401bc4f93",
+   "slug": "festivals-and-events-peru",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "The US government advises against all travel to Ayacucho city.",
+   "kind": "rule",
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "travel.state.gov 403 to scripts; wording read via state.gov mirror by the reviewer (Level 4 Do Not Travel for the cities of Abancay, Ayacucho, Huancavelica and Huancayo; VRAEM incl. Vilcabamba; Colombia-Peru border area in Loreto, staff cannot travel on the Putumayo). No other official page states the US advice."
   },
   {
    "id": "festivals-and-events-peru:7a6433ea978d",
@@ -1223,6 +1300,17 @@
    "note": "Arequipa to Lima direction, publisher’s 20 November 2026 timetable. Connection margin is editorial."
   },
   {
+   "id": "first-trip-peru:f0b09019ed52",
+   "slug": "first-trip-peru",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Canada advises avoiding buses and coaches at night, and UK guidance says to avoid overnight travel where possible; if you follow that advice, fly back to Lima and keep the extra night in Arequipa.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/peru/safety-and-security",
+   "evidence": "Bus crashes are common, especially at night. Only use reputable transport companies, and where possible, avoid overnight travel, especially in mountainous and remote regions.",
+   "note": "Canada (travel.gc.ca/destinations/peru): \"Avoid taking buses and coaches at night\"; \"Armed gangs have been known to stop buses to rob travellers, especially at night.\" Fly-back step is the guide's advice."
+  },
+  {
    "id": "first-trip-peru:38d15c5391dc",
    "slug": "first-trip-peru",
    "path": "sections[3].title",
@@ -1289,15 +1377,15 @@
    "note": "Museo Larco, general row, online (third column) S/45. Santa Catalina, Adulto extranjero, S/50: https://santacatalina.org.pe/horarios-y-precios/ . S/45 + S/50 = S/95 per person at both standard rates."
   },
   {
-   "id": "first-trip-peru:7adeeba33826",
+   "id": "first-trip-peru:ca9cb918458b",
    "slug": "first-trip-peru",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "For the Andes, PeruRail lists a full-rate foreign adult at PEN 152 on regular Machu Picchu routes for 14 November–31 December 2026.",
+   "sentence": "For the Andes, PeruRail lists a full-rate foreign adult at PEN 152 on regular Machu Picchu routes for 14 November–31 December 2026, while SERNANP waives its PEN 11 share; from 1 January 2027 that share is charged again.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.perurail.com/es/entradas-a-machu-picchu/",
-   "evidence": "S/ 11 → S/ 0 S/ 152",
-   "note": "PeruRail’s two dated tables, Turistas extranjeros / Adultos de 18+: read S/152 in the regular table and S/200 in the mountain/Gran Caverna table, 14 November to 31 December 2026. This verifies the railway’s published example; it is not a Ministry quotation for 2027."
+   "evidence": "Precio de pasaje: Adultos de 18+ S/ 163 | S/ 11 → S/ 0 | S/ 152 (Turistas extranjeros). \"Del 14 de noviembre al 31 de diciembre de 2026 es S/ 0. Sin embargo, desde el 1 de enero de 2027, el derecho vuelve a cobrarse con los montos de la columna “Derecho Sernanp”.\"",
+   "note": ""
   },
   {
    "id": "first-trip-peru:10aba3e7180c",
@@ -1465,6 +1553,17 @@
    "note": "Regional risks, VRAEM, under Avoid all travel; Apurímac list."
   },
   {
+   "id": "health-and-safety-peru:2c3a1222ac39",
+   "slug": "health-and-safety-peru",
+   "path": "answer",
+   "sentence": "The US advises against all travel to the cities of Abancay, Ayacucho, Huancavelica and Huancayo.",
+   "kind": "rule",
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "travel.state.gov 403 to scripts; wording read via state.gov mirror by the reviewer (Level 4 Do Not Travel for the cities of Abancay, Ayacucho, Huancavelica and Huancayo; VRAEM incl. Vilcabamba; Colombia-Peru border area in Loreto, staff cannot travel on the Putumayo). No other official page states the US advice."
+  },
+  {
    "id": "health-and-safety-peru:03f98bb2047a",
    "slug": "health-and-safety-peru",
    "path": "sections[0].paragraphs[0]",
@@ -1509,6 +1608,17 @@
    "note": "Orange zone heading above the Abancay city and Cordillère Azul entries."
   },
   {
+   "id": "health-and-safety-peru:400161a9a700",
+   "slug": "health-and-safety-peru",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "The US advises against all travel to the VRAEM, including Vilcabamba, and to the cities of Abancay, Ayacucho, Huancavelica and Huancayo.",
+   "kind": "rule",
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "travel.state.gov 403 to scripts; wording read via state.gov mirror by the reviewer (Level 4 Do Not Travel for the cities of Abancay, Ayacucho, Huancavelica and Huancayo; VRAEM incl. Vilcabamba; Colombia-Peru border area in Loreto, staff cannot travel on the Putumayo). No other official page states the US advice."
+  },
+  {
    "id": "health-and-safety-peru:4cac7f87f611",
    "slug": "health-and-safety-peru",
    "path": "sections[0].paragraphs[2]",
@@ -1551,6 +1661,17 @@
    "source": "https://travel.gc.ca/destinations/peru",
    "evidence": "within 20 km of the border with Colombia",
    "note": "Regional risks: Canada advises against non-essential travel in this strip."
+  },
+  {
+   "id": "health-and-safety-peru:c97dae9fcaf8",
+   "slug": "health-and-safety-peru",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The US advises against all travel to the Colombia–Peru border area in Loreto, and its own staff may not travel on the Putumayo.",
+   "kind": "date",
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "travel.state.gov 403 to scripts; wording read via state.gov mirror by the reviewer (Level 4 Do Not Travel for the cities of Abancay, Ayacucho, Huancavelica and Huancayo; VRAEM incl. Vilcabamba; Colombia-Peru border area in Loreto, staff cannot travel on the Putumayo). No other official page states the US advice."
   },
   {
    "id": "health-and-safety-peru:7c360508ff0f",
@@ -1685,15 +1806,15 @@
    "note": "Suggested stay and district; editorial itinerary length."
   },
   {
-   "id": "lima:ec36846ef5d7",
+   "id": "lima:ee597db81a76",
    "slug": "lima",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "For the ride back from the old centre, ask your hotel to book the taxi.",
+   "sentence": "For the ride back from the old centre, ask your hotel to book the taxi, and agree on a pickup point before you set off on foot.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/peru/safety-and-security",
-   "evidence": "ask your hotel to book taxis for you",
-   "note": "Road travel and taxis; the choice of meeting place is itinerary advice."
+   "evidence": "do not hail taxis on the street / ask your hotel to book taxis for you",
+   "note": "Pickup point is the guide's advice."
   },
   {
    "id": "lima:1cf58ccf5c91",
@@ -1718,48 +1839,37 @@
    "note": "Depósitos visitables: walkthrough collection."
   },
   {
-   "id": "lima:de19973a8a1a",
+   "id": "lima:9376754b19b3",
    "slug": "lima",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Buy general admission online for S/45 or pay S/50 in person.",
+   "sentence": "Buy general admission online for S/45 or pay S/50 in person; over-60s, students and visitors aged 9 to 17 pay less.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.museolarco.org/planea-tu-visita/",
-   "evidence": "Entrada general S/ 50.00 S/ 45.00",
-   "note": "Tarifas y horarios: the columns read Presencial, Online in that order."
+   "evidence": "Tipo de entrada Presencial Online Entrada general S/ 50.00 S/ 45.00 Adulto mayor (mayores de 60 años)* S/ 35.00 S/ 30.00 Estudiantes* S/ 25.00 S/ 20.00 Menores de edad (9 a 17 años)* S/ 25.00 S/ 20.00",
+   "note": ""
   },
   {
-   "id": "lima:1e81c33268eb",
+   "id": "lima:4cb2df213111",
    "slug": "lima",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Ordinary visiting hours are 9 a.m. to 7 p.m. daily.",
+   "sentence": "Ordinary visiting hours are 9 a.m. to 7 p.m. daily, public holidays included.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.museolarco.org/planea-tu-visita/",
-   "evidence": "de 9:00 a.m. a 7:00 p.m.",
-   "note": "Tarifas y horarios gives Monday to Sunday including holidays, subject to the exceptions immediately below; Cómo llegar gives Pueblo Libre."
+   "evidence": "Lunes a domingo, incluido feriados, de 9:00 a.m. a 7:00 p.m.",
+   "note": ""
   },
   {
-   "id": "lima:f88389875205",
+   "id": "lima:55b24f22d039",
    "slug": "lima",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "On 1 and 2 December 2026 the museum closes at 5 p.m.",
-   "kind": "date",
+   "sentence": "Hours are shorter on some dates, including 24, 25 and 31 December and 1 January (until 6 p.m.); check the museum’s calendar before an afternoon visit.",
+   "kind": "time",
    "verdict": "ok",
    "source": "https://www.museolarco.org/planea-tu-visita/",
-   "evidence": "1 y 2 de diciembre de 2026",
-   "note": "Horarios especiales: those two dates close at 17:00."
-  },
-  {
-   "id": "lima:ceddc057980b",
-   "slug": "lima",
-   "path": "sections[1].paragraphs[1]",
-   "sentence": "It closes at 6 p.m. on 24, 25 and 31 December and 1 January.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.museolarco.org/planea-tu-visita/",
-   "evidence": "24, 25 y 31 de diciembre y 1 de enero",
-   "note": "Horarios especiales: the four dates close at 18:00."
+   "evidence": "Horarios especiales: Los días 1 y 2 de diciembre de 2026 atenderemos de 9:00 a.m. a 5:00 p.m. Los días 24, 25 y 31 de diciembre y 1 de enero, de 9:00 a.m. a 6:00 p.m.",
+   "note": ""
   },
   {
    "id": "lima:dd5a093e1561",
@@ -1784,15 +1894,15 @@
    "note": "Cómo llegar, transporte público: the paragraph immediately above identifies the museum-door stop."
   },
   {
-   "id": "lima:6743c9c16432",
+   "id": "lima:31664f0ac186",
    "slug": "lima",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "The culture ministry lists S/15 adult entry and Tuesday–Sunday visits.",
+   "sentence": "The culture ministry lists S/15 adult entry, lower rates for students and children, and Tuesday–Sunday visits.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://enlinea.cultura.pe/node/314",
-   "evidence": "S/15.00 Adulto General",
-   "note": "Horarios y Tarifas: general adult price applies to visitors of either nationality; visits Tuesday to Sunday. Separate resident concessions apply."
+   "evidence": "Martes, miércoles, jueves, viernes y sábados de 9:00 am a 4:00 pm ... Domingos de 9:00 am a 3:00 pm ... S/15.00 Adulto General S/5.00 Estudiante Superior (acreditado) S/1.00 Niños y/o Escolar (3 a 17 años cumplidos)",
+   "note": "Museo Pachacamac."
   },
   {
    "id": "lima:a2c168737863",
@@ -1905,15 +2015,26 @@
    "note": "Booking advice or section heading; no externally imposed booking order."
   },
   {
-   "id": "machu-picchu:8b7a91d3637d",
+   "id": "machu-picchu:2400a8039a99",
    "slug": "machu-picchu",
    "path": "answer",
-   "sentence": "For 14 November–31 December 2026, PeruRail lists **S/152** for a full-rate foreign adult on regular routes or **S/200** on Machupicchu Mountain, Waynapicchu and Gran Caverna.",
+   "sentence": "Until 31 December 2026, PeruRail lists **S/152** for a full-rate foreign adult on regular routes while SERNANP waives its share; the mountain routes are closed from 16 October to 29 December 2026.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.perurail.com/es/entradas-a-machu-picchu/",
-   "evidence": "S/ 11 → S/ 0 S/ 152",
-   "note": "PeruRail’s two dated tables, Turistas extranjeros / Adultos de 18+: read S/152 in the regular table and S/200 in the mountain/Gran Caverna table, 14 November to 31 December 2026. This verifies the railway’s published example; it is not a Ministry quotation for 2027."
+   "evidence": "Precio de pasaje: Adultos de 18+ S/ 163 | S/ 11 → S/ 0 | S/ 152 (Turistas extranjeros). \"Del 14 de noviembre al 31 de diciembre de 2026 es S/ 0. Sin embargo, desde el 1 de enero de 2027, el derecho vuelve a cobrarse con los montos de la columna “Derecho Sernanp”.\" Mountain circuits: \"Importante: el circuito permanece cerrado del 16 de octubre al 29 de diciembre de 2026.\"",
+   "note": "S/163 column is \"Boleto a la Maravilla del Mundo\" (regular routes)."
+  },
+  {
+   "id": "machu-picchu:d208966324f6",
+   "slug": "machu-picchu",
+   "path": "answer",
+   "sentence": "From 1 January 2027, SERNANP charges that category **S/11** again.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.perurail.com/es/entradas-a-machu-picchu/",
+   "evidence": "Precio de pasaje: Adultos de 18+ S/ 163 | S/ 11 → S/ 0 | S/ 152 (Turistas extranjeros). \"Del 14 de noviembre al 31 de diciembre de 2026 es S/ 0. Sin embargo, desde el 1 de enero de 2027, el derecho vuelve a cobrarse con los montos de la columna “Derecho Sernanp”.\"",
+   "note": ""
   },
   {
    "id": "machu-picchu:242a7073c7d3",
@@ -2037,15 +2158,15 @@
    "note": "Annex 2, high-season timetable: the 07:00 row allocates 40 Intipunku places; the 08:00, 09:00 and 10:00 rows allocate 30 each. All other Intipunku cells are blank. Table row read with pdftotext -raw and checked against the positioned columns."
   },
   {
-   "id": "machu-picchu:7f83b04adb77",
+   "id": "machu-picchu:356e84d16091",
    "slug": "machu-picchu",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "On the 2027 Machupicchu Mountain and Waynapicchu routes, the 06:00 and 08:00 site entries lead to separate mountain checkpoints.",
+   "sentence": "On the 2027 Machupicchu Mountain and Waynapicchu routes, and on Gran Caverna in high season, the 06:00 and 08:00 site entries lead to separate mountain checkpoints.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2026/10/resoluciones-ministeriales/rm-407-2026-mc.pdf",
-   "evidence": "a las 6:00 y 8:00 horas",
-   "note": "RM 407-2026-MC refers to the two Llaqta entry times; compare the two mountain columns and notes in https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2026/10/resoluciones-ministeriales/rm-408-2026-mc-anexo.pdf"
+   "source": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2026/10/resoluciones-ministeriales/rm-408-2026-mc-anexo.pdf",
+   "evidence": "(1) Registro control montaña Machupicchu: primer turno de 7:00 a 8.00 a.m. / segundo turno 9:00 a 10:00 a.m (2) Registro control montaña Waynapicchu: ... (3) Registro control montaña Gran Caverna: primer turno de 7:00 a 8.00 a.m. / segundo turno 9:00 a 10:00 a.m.",
+   "note": "Mountain routes have 06:00 and 08:00 rows only; Gran Caverna (3) appears only in the \"temporada alta para el año 2027\" table."
   },
   {
    "id": "machu-picchu:1ba72e58008e",
@@ -2068,6 +2189,17 @@
    "source": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2026/10/resoluciones-ministeriales/rm-407-2026-mc.pdf",
    "evidence": "registrarse al ingreso y salida",
    "note": "Articles 12.2.1 and 12.2.4: register both ways and depart the relevant summit by noon; article 2 sets the effective date at 1 January 2027."
+  },
+  {
+   "id": "machu-picchu:59ad68e64109",
+   "slug": "machu-picchu",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "On Machupicchu Mountain, the latest return to the checkpoint is 14:00.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2026/10/resoluciones-ministeriales/rm-407-2026-mc.pdf",
+   "evidence": "El retorno máximo de la Montaña Machupicchu para los visitantes es a las 14:00 horas.",
+   "note": ""
   },
   {
    "id": "machu-picchu:76bdf56a4396",
@@ -2101,6 +2233,28 @@
    "source": "https://www.elperuano.pe/noticia/309486-revise-las-principales-normas-legales-publicadas-del-15-al-21-de-noviembre-de-2026-null",
    "evidence": "S/ 0 S/ 11.00 1 día",
    "note": "El Peruano’s published resolution table, non-preferential foreign adult row, 14 November to 31 December 2026 column, versus January–December 2027; opened on 29 November."
+  },
+  {
+   "id": "machu-picchu:919bc9df24f1",
+   "slug": "machu-picchu",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "PeruRail reports that sales for 2027 dates have not opened yet.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.perurail.com/es/entradas-a-machu-picchu/",
+   "evidence": "Compra tus entradas a Machu Picchu solo en tuboleto.cultura.pe ... La venta para 2027 aún no está habilitada.",
+   "note": ""
+  },
+  {
+   "id": "machu-picchu:8a8e96ffd636",
+   "slug": "machu-picchu",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "The Ministry also sells in person at its authorised Cusco offices, including a limited number of tickets at the Machu Picchu Cultural Centre in town; these cannot be used on the day you arrive.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.peru.travel/es/noticias/como-comprar-boletos-para-visitar-el-santuario-historico-de-machupicchu",
+   "evidence": "no es posible adquirir un boleto y visitar Machupicchu el mismo día del arribo a Machupicchu pueblo ... podrás verificar la disponibilidad de los boletos en el Centro Cultural Machupicchu.",
+   "note": "rm-408-2026-mc.pdf art. 3: \"de manera presencial en las oficinas autorizadas de la Dirección Desconcentrada de Cultura de Cusco\"; anexo gives small Presencial quotas."
   },
   {
    "id": "machu-picchu:2618cf13d4a1",
@@ -2169,15 +2323,15 @@
    "note": "FAQ, Buses and Arrival: Expedition and Vistadome exclude admission and both directions on the bus."
   },
   {
-   "id": "machu-picchu:19d75fbcf9b9",
+   "id": "machu-picchu:5f8ea9e371d1",
    "slug": "machu-picchu",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "Between January and April PeruRail applies its bimodal service to its frequencies to and from Cusco.",
+   "sentence": "Between January and April PeruRail applies its bimodal service to all its frequencies to and from Cusco.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.perurail.com/bimodal-service/",
-   "evidence": "months of January to April",
-   "note": "PeruRail’s bimodal service note applies to all Cusco frequencies then. Some services use bus and train year-round."
+   "evidence": "during the months of January to April it applies to all frequencies that depart from and to the city of Cusco.",
+   "note": ""
   },
   {
    "id": "machu-picchu:340280813dde",
@@ -2235,6 +2389,17 @@
    "note": "Article 15.4 makes admission personal and restricts changes of name or date."
   },
   {
+   "id": "machu-picchu:fa8a4ef93d1c",
+   "slug": "machu-picchu",
+   "path": "faqs[2].a",
+   "sentence": "An unused ticket is neither refunded nor rescheduled, except for documented force majeure that prevents access.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2026/09/resoluciones-ministeriales/rm-334-2026-mc.pdf",
+   "evidence": "15.5 El boleto no utilizado en la fecha y hora consignadas pierde validez de forma definitiva, sin derecho a reprogramación ni reembolso. La DDC Cusco no otorga reembolsos ni devoluciones de dinero, salvo situaciones de caso fortuito o fuerza mayor debidamente acreditados que impidan el acceso físico",
+   "note": ""
+  },
+  {
    "id": "machu-picchu:a26bf4715a30",
    "slug": "machu-picchu",
    "path": "faqs[3].q",
@@ -2290,26 +2455,26 @@
    "note": "FCDO, ATM use in banks, supermarkets or large commercial buildings."
   },
   {
-   "id": "money-peru:ff9e4b9a9e95",
+   "id": "money-peru:2fbf017eca94",
    "slug": "money-peru",
    "path": "answer",
-   "sentence": "On arrival, declare cash and negotiable instruments totalling more than US$10,000 equivalent.",
+   "sentence": "When entering or leaving Peru, declare cash and negotiable instruments totalling more than US$10,000 equivalent.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.sunat.gob.pe/orientacionaduanera/viajeros/equipaje_reglas.html",
-   "evidence": "superior a US$ 10,000",
-   "note": "SUNAT, cash and negotiable instruments: strict lower trigger, upper limit inclusive, equivalent amount across currencies."
+   "evidence": "Dinero en efectivo y/o instrumentos financieros negociables Deberá presentar su declaración si porta un monto superior a US$ 10,000. ... se deberá considerar su equivalente en moneda nacional o extranjera.",
+   "note": "Leaving too: travel.gc.ca \"You must declare upon arrival and departure if you carry more than US$10,000 or equivalent in other currencies.\""
   },
   {
-   "id": "money-peru:4cc5917c66f7",
+   "id": "money-peru:a92fd8b924b9",
    "slug": "money-peru",
    "path": "answer",
-   "sentence": "You cannot bring in more than US$30,000 equivalent.",
+   "sentence": "You cannot carry more than US$30,000 equivalent in or out; larger sums must go through a bank or other financial company.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.sunat.gob.pe/orientacionaduanera/viajeros/equipaje_reglas.html",
-   "evidence": "superiores a US$ 30,000",
-   "note": "SUNAT prohibits entry above the equivalent limit."
+   "evidence": "No está permitido el ingreso de montos superiores a US$ 30,000 ... Si requieres ingresar o sacar del país montos superiores a los permitidos, deberás hacerlo a través de empresas pertenecientes al sistema financiero.",
+   "note": ""
   },
   {
    "id": "money-peru:e66efac0072e",
@@ -2323,37 +2488,37 @@
    "note": "Comparison, heading or personal budgeting advice. No fixed retail transaction rate is claimed."
   },
   {
-   "id": "money-peru:ee9d3bc246c2",
+   "id": "money-peru:45fdac64688e",
    "slug": "money-peru",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "LATAM advertises Lima–Arequipa from US$69.24.",
+   "sentence": "LATAM quotes Lima–Arequipa fares in US dollars; check the fare for your dates.",
    "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.latamairlines.com/pe/es/destinos/vuelos-desde-lima-a-arequipa",
-   "evidence": "LIM a AQP desde USD 69.24",
-   "note": "Route-page title: advertised starting fare only."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "latamairlines.com/pe/es/destinos/vuelos-desde-lima-a-arequipa: readpage returned no text and curl an HTTP/2 stream error to scripts; not worked around. No other official page states LATAM's fare currency."
   },
   {
-   "id": "money-peru:da5871555dfe",
+   "id": "money-peru:02b282ef3660",
    "slug": "money-peru",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Peru’s central bank put the interbank selling rate at about PEN 3.48 per US dollar on 26 November 2026.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04638PD/json/2026-11-23/2026-11-27",
-   "evidence": "3.47757142857143",
-   "note": "PD04638PD, selling, 26.Nov.26. Applied to https://www.latamairlines.com/pe/es/destinos/vuelos-desde-lima-a-arequipa at USD 69.24 gives PEN 240.787, rounded to 241."
-  },
-  {
-   "id": "money-peru:5637d242e215",
-   "slug": "money-peru",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "That makes the starting seat price roughly PEN 241, before baggage or retail conversion charges.",
+   "sentence": "To compare it with a coach fare in soles, convert it at Peru’s central-bank interbank selling rate, which was about PEN 3.48 per US dollar on 26 November 2026.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04638PD/json/2026-11-23/2026-11-27",
-   "evidence": "3.47757142857143",
-   "note": "PD04638PD, selling, 26.Nov.26. Applied to https://www.latamairlines.com/pe/es/destinos/vuelos-desde-lima-a-arequipa at USD 69.24 gives PEN 240.787, rounded to 241."
+   "evidence": "\"name\":\"Tipo de cambio - TC Interbancario (S/ por US$) - Venta\" ... \"name\":\"26.Nov.26\", \"values\":[\"3.47757142857143\"]",
+   "note": "3.4776 rounds to about 3.48."
+  },
+  {
+   "id": "money-peru:76df565af429",
+   "slug": "money-peru",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Baggage and your card’s or exchange’s own conversion charges come on top.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Guide advice on extra charges; nothing checkable."
   },
   {
    "id": "money-peru:7504c410b9f1",
@@ -2730,6 +2895,17 @@
    "note": "Precios de ingreso, foreign adult row: passport or ID, S/50."
   },
   {
+   "id": "peru-10-days:51d5a1fe90af",
+   "slug": "peru-10-days",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "It opens daily 09:00–17:00, with last entry at 17:00.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://santacatalina.org.pe/horarios-y-precios/",
+   "evidence": "Horario de atención Lunes a domingo 9:00 AM — 5:00 PM Último ingreso: 5:00 PM",
+   "note": "Tue/Wed extension and closures follow in the same paragraph."
+  },
+  {
    "id": "peru-10-days:ad61611eaf9f",
    "slug": "peru-10-days",
    "path": "sections[2].paragraphs[1]",
@@ -2816,6 +2992,17 @@
    "source": "",
    "evidence": "",
    "note": "Proposed day, hotel night, transfer, heading or question for the reader. The selected route allocates three Lima nights, four Arequipa nights, a coach night and a final Lima night."
+  },
+  {
+   "id": "peru-10-days:4c6f17bf99ac",
+   "slug": "peru-10-days",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "UK guidance says to avoid overnight travel where possible, and other governments warn about night buses (see our Peru transport guide); if you follow that advice, fly back and keep night 8 in Arequipa.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/peru/safety-and-security",
+   "evidence": "Bus crashes are common, especially at night. Only use reputable transport companies, and where possible, avoid overnight travel, especially in mountainous and remote regions.",
+   "note": "Canada (travel.gc.ca/destinations/peru): \"Avoid taking buses and coaches at night\"; \"Armed gangs have been known to stop buses to rob travellers, especially at night.\" Night-8 step is the guide's plan."
   },
   {
    "id": "peru-10-days:e1e21474101f",
@@ -3126,15 +3313,15 @@
    "note": "Americano 27 + quinoa soup 24 + sandwich 33 + water 2×4 = 92 per person."
   },
   {
-   "id": "peru-trip-cost:f2e0ad1fe3a7",
+   "id": "peru-trip-cost:19b7af3c6d27",
    "slug": "peru-trip-cost",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "For a less expensive Lima lunch, D’Casa Food advertised its 30 November 2026 menú del día at PEN 14 with a starter, main course and drink.",
+   "sentence": "For a less expensive Lima lunch, D’Casa Food advertises a menú del día from PEN 14, Monday to Saturday, with a starter, main course and drink.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://dcasafood.com/carta",
-   "evidence": "Menú del Día S/ 14.00",
-   "note": "30 November 2026 menu, daily set meal: starter, main and drink; delivery separately."
+   "evidence": "Lunes a sábado · 7:30 a. m. – 3:00 p. m. ... menú del día desde S/14 ... Menú del Día S/ 14.00 Incluye Plato de fondo 3 opciones a tu eleccion Entrada del dia a elegir entre 4 opciones Refresco natural",
+   "note": ""
   },
   {
    "id": "peru-trip-cost:73ce37581e80",
@@ -3223,6 +3410,17 @@
    "source": "https://santamartahotelarequipa.com/",
    "evidence": "Precios desde: S/ 280.00",
    "note": "Suite Matrimonial."
+  },
+  {
+   "id": "peru-trip-cost:4a9306a2e8ea",
+   "slug": "peru-trip-cost",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "This plan prices breakfast separately in both cities, at the budget plan’s PEN 18 and PEN 27.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Cross-reference to the budget plan in the same guide (sections[2].paragraphs[0]: PEN 18 Lima, PEN 27 Arequipa)."
   },
   {
    "id": "peru-trip-cost:354e723cb735",
@@ -3731,6 +3929,17 @@
    "note": "Full-rate nonresident adult: BTCPI S/70 + BTCPIII S/70 minus BTCI S/130 = S/10, provided both visits fit its ten days."
   },
   {
+   "id": "sacred-valley:f98485e006dc",
+   "slug": "sacred-valley",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Children up to 9 enter free, and eligible foreign students pay S/70 for the integral ticket: ages 10–17 with an identity document, ages 18–25 with a current student card or ISIC.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://cosituc.gob.pe/tarifario-2/",
+   "evidence": "TURISTA EXTRANJERO ... BOLETO DE ESTUDIANTE “BEE” S/70.00 (10 DIAS DE VIGENCIA) (El boleto de Estudiante corresponde a las personas que tengan de 10 a 17 años. Solamente con la presentación del documento de identidad: mientras que desde los 18 a 25 años, es previa prestación del carnet de estudiante vigente o tarjeta ISIC ).",
+   "note": "Children free to 9: cosituc.gob.pe/preguntas-frecuentes \"Los niños no pagan hasta los 9 años de edad\"."
+  },
+  {
    "id": "sacred-valley:0f5074fa42e8",
    "slug": "sacred-valley",
    "path": "sections[3].paragraphs[0]",
@@ -3874,6 +4083,17 @@
    "note": "French advice explicitly scopes this to women travelling alone."
   },
   {
+   "id": "solo-female-travel-peru:d547fb4b0469",
+   "slug": "solo-female-travel-peru",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The UK advises avoiding overnight bus travel where possible, especially in mountain areas, and Canada advises against buses at night: choose a daytime departure with a reputable company.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/peru/safety-and-security",
+   "evidence": "Bus crashes are common, especially at night. Only use reputable transport companies, and where possible, avoid overnight travel, especially in mountainous and remote regions.",
+   "note": "Canada (travel.gc.ca/destinations/peru): \"Avoid taking buses and coaches at night\"; \"Armed gangs have been known to stop buses to rob travellers, especially at night.\""
+  },
+  {
    "id": "solo-female-travel-peru:8d0e3ff06dea",
    "slug": "solo-female-travel-peru",
    "path": "sections[2].paragraphs[0]",
@@ -4006,15 +4226,15 @@
    "note": "Property’s location/transfer panel, Avenida Jorge Chávez in Miraflores."
   },
   {
-   "id": "transport-peru:087d035187ea",
+   "id": "transport-peru:890ecc7e29c1",
    "slug": "transport-peru",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "The coach fares and journey times are Cruz del Sur’s figures for 20 November 2026.",
+   "sentence": "Cruz del Sur’s route pages give these fares and journey times; the final fare depends on the date and availability.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.cruzdelsur.com.pe/pasajes/lima-a-arequipa/",
-   "evidence": "20 de noviembre de 2026",
-   "note": "Pricing note immediately after the route introduction, repeated on the return page https://www.cruzdelsur.com.pe/pasajes/arequipa-a-lima/"
+   "evidence": "Viajar de Lima a Arequipa en bus con Cruz del Sur cuesta desde S/ 142 y demora entre 17 horas y 15 minutos y 20 horas. ... La tarifa final depende de la fecha y la disponibilidad al momento de comprar.",
+   "note": ""
   },
   {
    "id": "transport-peru:e1b3bd8cbc35",
@@ -4092,6 +4312,17 @@
    "source": "https://www.latamairlines.com/pe/es/destinos/vuelos-desde-lima-a-arequipa",
    "evidence": "LIM a AQP desde USD 69.24",
    "note": "Airline’s route-page title gives the advertised starting amount."
+  },
+  {
+   "id": "transport-peru:98f3ea083e1d",
+   "slug": "transport-peru",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Canada advises avoiding buses and coaches at night, UK guidance says to avoid overnight travel where possible, and Germany reports occasional night-time robberies of intercity buses around Ica and Arequipa.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/peru-node/perusicherheit-211938",
+   "evidence": "Besonders in den Regionen um Ica, Arequipa, Puno sowie zwischen Puerto Maldonado und Cusco gibt es vereinzelte nächtliche Überfälle auf Überlandbusse",
+   "note": "UK: \"Bus crashes are common, especially at night. Only use reputable transport companies, and where possible, avoid overnight travel, especially in mountainous and remote regions.\" Canada (travel.gc.ca/destinations/peru): \"Avoid taking buses and coaches at night\"; \"Armed gangs have been known to stop buses to rob travellers, especially at night.\""
   },
   {
    "id": "transport-peru:91dd9314eb5c",

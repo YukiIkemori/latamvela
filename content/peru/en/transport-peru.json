@@ -30,8 +30,8 @@
       "title": "Choose a direction for the southern coach",
       "asOf": "2026-11-29",
       "paragraphs": [
-        "The coach fares and journey times are Cruz del Sur’s figures for 20 November 2026. Cruz del Sur’s Lima–Arequipa coach makes three intermediate stops and starts at PEN 142. The return makes two stops and starts at PEN 132. Both directions offer Evolution and Suite seats. In Lima, use Terminal Javier Prado at Avenida Javier Prado Este 1109, La Victoria. In Arequipa, use the Terrapuerto on Avenida Arturo Ibáñez, pavilion B, units 23–27. Online sales close one hour before departure. Arrive at the terminal 30 minutes before departure.",
-        "LATAM advertises Lima–Arequipa from US$69.24. Add baggage and transport at both ends before comparing it with the coach. Flying out keeps the first day for Arequipa, while a coach back replaces one hotel night."
+        "Cruz del Sur’s route pages give these fares and journey times; the final fare depends on the date and availability. Cruz del Sur’s Lima–Arequipa coach makes three intermediate stops and starts at PEN 142. The return makes two stops and starts at PEN 132. Both directions offer Evolution and Suite seats. In Lima, use Terminal Javier Prado at Avenida Javier Prado Este 1109, La Victoria. In Arequipa, use the Terrapuerto on Avenida Arturo Ibáñez, pavilion B, units 23–27. Online sales close one hour before departure. Arrive at the terminal 30 minutes before departure.",
+        "LATAM advertises Lima–Arequipa from US$69.24. Add baggage and transport at both ends before comparing it with the coach. Flying out keeps the first day for Arequipa, while a coach back replaces one hotel night. Every departure on this route runs through the night. Canada advises avoiding buses and coaches at night, UK guidance says to avoid overnight travel where possible, and Germany reports occasional night-time robberies of intercity buses around Ica and Arequipa. If you follow that advice, fly."
       ]
     },
     {
@@ -137,7 +137,7 @@
     {
       "label": "UK FCDO · safety and security",
       "url": "https://www.gov.uk/foreign-travel-advice/peru/safety-and-security",
-      "supports": "Street theft, counterfeit banknotes, taxi and ATM risks, sexual assault and disruptions.",
+      "supports": "Street theft, counterfeit banknotes, taxi and ATM risks, sexual assault and disruptions; advice to avoid overnight bus travel where possible.",
       "checkedOn": "2026-11-29"
     },
     {
@@ -169,14 +169,30 @@
       "label": "PROMPERÚ — approaching the Machu Picchu entrance",
       "supports": "Names of the two bus companies and recommended lead times for the bus or walk.",
       "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "Government of Canada · Peru transport advice",
+      "url": "https://travel.gc.ca/destinations/peru",
+      "supports": "Advice to avoid buses and coaches at night and the risk of armed robbery on intercity buses.",
+      "checkedOn": "2026-11-29"
+    },
+    {
+      "label": "German Federal Foreign Office · Peru",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/peru-node/perusicherheit-211938",
+      "supports": "Occasional night-time robberies of intercity buses, especially around Ica, Arequipa and Puno.",
+      "checkedOn": "2026-11-29"
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "The Ombudsman’s airport-bus PDF returned HTTP 503 on this pass; its earlier fares are omitted.",
       "Stage 2, 29 November 2026. The Cruz del Sur return FAQ gives 16 h 35 min as the lower end while the summary card gives 16 h 50 min. Use the selected departure for connections. The CONSETTUR fare is PeruRail’s published benchmark. The bus operator checkout returned HTTP 403, and Torontoy’s site did not yield a readable fare. Neither a travel-date bus price nor inventory was confirmed.",
-      "Prechecked by Codex on 29 November 2026: 24 active claims (23 ok, 1 general, 0 unverifiable); 12 fixed, 2 softened and 4 removed during fact and voice editing. Open issues are recorded above."
-    ]
+      "Prechecked by Codex on 29 November 2026: 24 active claims (23 ok, 1 general, 0 unverifiable); 12 fixed, 2 softened and 4 removed during fact and voice editing. Open issues are recorded above.",
+      "Final English acceptance (Claude, 2026-11-29): 40-claim recheck and 60-quote verify with new seeds, full-text fact check of every guide (booking-critical guides a second time, deeper), advisory wording checked against UK/Canada/Germany (travel.state.gov blocks scripts, read via state.gov mirror), changed sentences given ledger verdicts. Photos rely on the precheck's opening of every Commons page and licence. Viator offers checked by product URL and title only (viator.com blocks scripts); live inventory and minima not checked."
+    ],
+    "factCheckedOn": "2026-11-29",
+    "photosApprovedOn": "2026-11-29",
+    "offersCheckedOn": "2026-11-29"
   }
 }
