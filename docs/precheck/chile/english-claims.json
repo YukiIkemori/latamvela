@@ -79,26 +79,26 @@
    "note": "Reader’s choice, question or suggested itinerary allocation."
   },
   {
-   "id": "best-time-chile:aee6357eab65",
+   "id": "best-time-chile:22e8a1bc4afc",
    "slug": "best-time-chile",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "CONAF brought forward the start of winter measures to 27 April in 2026 because of conditions.",
+   "sentence": "CONAF’s winter season in Torres del Paine officially starts on 1 May each year; in 2026 it was brought forward to 27 April because of conditions.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.conaf.cl/el-1-de-mayo-entra-en-vigencia-nuevo-sistema-tarifario-para-el-parque-nacional-torres-del-paine/",
-   "evidence": "lunes 27 de abril",
-   "note": "April 2026 winter-regulation subsection gives the earlier start because of weather."
+   "evidence": "Si bien, la fecha oficial de inicio ha sido el 1° de mayo de cada año, CONAF decidió adelantar desde este lunes 27 de abril la temporada invernal debido a las condiciones climáticas imperantes en la zona.",
+   "note": ""
   },
   {
-   "id": "best-time-chile:492cb0847e62",
+   "id": "best-time-chile:85d248977b00",
    "slug": "best-time-chile",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "Winter rules require an authorised guide on high-difficulty routes or in winter conditions.",
+   "sentence": "Under the winter rules, anyone on a high-difficulty route or in winter conditions must hire a guide authorised by CONAF or the competent authority.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.conaf.cl/el-1-de-mayo-entra-en-vigencia-nuevo-sistema-tarifario-para-el-parque-nacional-torres-del-paine/",
-   "evidence": "guía habilitado por CONAF",
-   "note": "Winter activities on high-difficulty routes or in winter conditions; CONAF or the competent authority authorises the guide."
+   "evidence": "toda persona que realice actividades turísticas invernales en rutas de alta dificultad o en condiciones invernales deberá contratar los servicios de un guía habilitado por CONAF o por la autoridad competente.",
+   "note": ""
   },
   {
    "id": "best-time-chile:7a7fc3e624b9",
@@ -695,15 +695,15 @@
    "note": "Heading, trip length, or time allocation chosen for this guide."
   },
   {
-   "id": "chile-7-days:59e51371f393",
+   "id": "chile-7-days:11e62c4fbe8a",
    "slug": "chile-7-days",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "If day two falls on a Monday, visit the museum on day three instead.",
+   "sentence": "If day two falls on a Monday or a mandatory public holiday, visit the museum on day three instead.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://museo.precolombino.cl/planifica-tu-visita-2/horario/",
-   "evidence": "17:15 horas. Lunes: Cerrado.",
-   "note": "The planned visit can be moved to the following day because the museum closes Mondays."
+   "source": "https://museo.precolombino.cl/planifica-tu-visita-2/venta-de-entradas/",
+   "evidence": "No aplica para el día lunes o feriados irrenunciables, ya que el museo se encuentra cerrado",
+   "note": ""
   },
   {
    "id": "chile-7-days:b6cd565d03b3",
@@ -1586,6 +1586,17 @@
    "note": ""
   },
   {
+   "id": "chilean-wine-valleys:ede7aaa9edd5",
+   "slug": "chilean-wine-valleys",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Tours run daily at 10:30, 12:15, 15:00 and 16:30, in English or Spanish, and the estate closes on 1 January, Good Friday, 8 December and 25 December.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://casasdelbosque.cl/es/tour/213-aromas-tour-wine-tasting.html",
+   "evidence": "Schedule: Lunes a Domingo / 10:30 / 12:15 / 15:00 / 16:30 Idiomas: Inglés - Español. ... Excepto: 1 de enero, Viernes Santo, 8 diciembre y 25 de diciembre.",
+   "note": ""
+  },
+  {
    "id": "chilean-wine-valleys:7def058fc0ab",
    "slug": "chilean-wine-valleys",
    "path": "sections[1].paragraphs[1]",
@@ -1707,15 +1718,26 @@
    "note": "Tarifas 2026, IVA incluido; vehicle charge. No explicit one-way or per-person unit."
   },
   {
-   "id": "chiloe:f2392cb19fa0",
+   "id": "chiloe:d4a73f842c7a",
    "slug": "chiloe",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "For a daytime example, the 2026 timetable lists 09:00 from Pargua and 17:15 from Chacao.",
+   "sentence": "The company runs 24 hours a day, every day, with departures every 10–20 minutes, and other ferry companies work the same crossing.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.navieracruzdelsur.cl/es/",
-   "evidence": "\"08:50\", \"09:00\", \"09:35\"",
-   "note": "Actual directional schedules in the public expanded 2026 timetable: departuresParguaToChacao 09:00; departuresChacaoToPargua 17:15. Sample schedule, not a booking confirmation."
+   "evidence": "Servicio 24 hrs. ... 10–20 min* ... Tienes el derecho a elegir la nave y empresa en la cual deseas embarcar.",
+   "note": "first departure 00:00, last 23:50 on the same page"
+  },
+  {
+   "id": "chiloe:1f78c74d0903",
+   "slug": "chiloe",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Season, tides, weather and queues can change the wait, so arrive early in high season.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.navieracruzdelsur.cl/es/",
+   "evidence": "*La frecuencia varía según temporada, marea, clima y disponibilidad de rampa. ... Llega con anticipación en temporada alta.",
+   "note": ""
   },
   {
    "id": "chiloe:3db131cd2b88",
@@ -1795,15 +1817,15 @@
    "note": "SERMIG, prior visa FAQ; consular lookup records the nationality."
   },
   {
-   "id": "entry-chile:98050d8f1b5e",
+   "id": "entry-chile:262ba593a62f",
    "slug": "entry-chile",
    "path": "answer",
-   "sentence": "Chile’s consular table allows visa-free tourist visits of up to 90 days for ordinary Japanese, US, British and Canadian passports.",
+   "sentence": "Chile’s consular table allows visa-free tourist visits of up to 90 days for Japanese, US, British and Canadian passport holders.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.consulado.gob.cl/consulados/site/docs/20190220/20190220161313/cuadro_de_visas_corregido060326.pdf",
-   "evidence": "JAPÓN NO 0 90 0 90",
-   "note": "PDF rows 36, 61, 98 and 154 verified individually; nationality rows also checked in the live consular lookup."
+   "evidence": "36 CANADÁ NO 0 90 0 90 / 61 ESTADOS UNIDOS DE AMÉRICA NO 0 90 0 90 / 98 JAPÓN NO 0 90 0 90 / 154 REINO UNIDO NO 0 90 0 90",
+   "note": "table rows: visa required NO, maximum stay 90 days"
   },
   {
    "id": "entry-chile:6879396917c0",
@@ -1883,15 +1905,26 @@
    "note": "Extension fee and following FAQ on exemption for children and adolescents."
   },
   {
-   "id": "entry-chile:c269f735942a",
+   "id": "entry-chile:b82d464e430e",
+   "slug": "entry-chile",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Chilean authorities can revoke a tourist card for starting a fire illegally, for example in a national park, and may order you to leave the country within 72 hours.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/chile",
+   "evidence": "Local authorities may revoke your tourist card if you’re caught starting a fire illegally. They may ask you to depart Chile within 72 hours",
+   "note": ""
+  },
+  {
+   "id": "entry-chile:5b6574fe4d1e",
    "slug": "entry-chile",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Have proof of at least USD 46 per day available, such as a bank statement.",
+   "sentence": "If proof of funds is requested, show at least USD 46 per day of your stay, for example with a bank statement.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://chile.travel/datos-utiles/requisitos-de-ingreso-y-visa/",
-   "evidence": "al menos, USD $46 por cada día",
-   "note": "National entry checklist, Solvencia Económica: bank account copy or equivalent evidence."
+   "evidence": "Si requieres acreditación de solvencia económica, puedes mostrarla a través de copia de la cuenta bancaria u otro medio que certifique la posesión de, al menos, USD $46 por cada día de estadía en Chile.",
+   "note": ""
   },
   {
    "id": "entry-chile:18d73aa8ac7d",
@@ -1903,6 +1936,28 @@
    "source": "https://www.uaf.cl/es-cl/sujetos-obligados/sector-publico/declaracion-de-porte-y-transporte-de-efectivo-dpte",
    "evidence": "por un monto que exceda los USD 10.000",
    "note": "Law 19.913 art. 4 explanation. Both directions, equivalents in other currencies and bearer instruments are in this paragraph."
+  },
+  {
+   "id": "entry-chile:a164e8812d1b",
+   "slug": "entry-chile",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "A child under 18 travelling with only one parent, with a guardian or alone needs a notarised authorisation from the non-travelling parent or parents and the child's long-form birth certificate.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/chile",
+   "evidence": "Children travelling with only one parent, with a guardian or alone, are required to carry: a notarized, apostilled and translated letter of authorization from the other parent or a court / the child’s apostilled long-form birth certificate",
+   "note": "UK page (entry-requirements) also: 'a written notarised authorisation from the non-travelling parent(s)'"
+  },
+  {
+   "id": "entry-chile:2d1bc4efe524",
+   "slug": "entry-chile",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Canada advises having both apostilled and the letter translated; check with the Chilean consulate before booking.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/chile",
+   "evidence": "a notarized, apostilled and translated letter of authorization from the other parent or a court / the child’s apostilled long-form birth certificate",
+   "note": "consulate check is the guide's advice"
   },
   {
    "id": "entry-chile:649ba96365dd",
@@ -2125,6 +2180,28 @@
    "note": "Festival window; weekdays follow the 2027 calendar."
   },
   {
+   "id": "festivals-and-events-chile:ec2e35016bd1",
+   "slug": "festivals-and-events-chile",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "To enter Rapa Nui you complete an entry form and show a reservation registered with SERNATUR or an invitation letter.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/chile/entry-requirements",
+   "evidence": "To enter Rapa Nui (Easter Island) you must: complete a Rapa Nui entry form / show a reservation registered with SERNATUR, the national tourism service ... or an invitation letter from the provincial delegation",
+   "note": ""
+  },
+  {
+   "id": "festivals-and-events-chile:ac828b45473d",
+   "slug": "festivals-and-events-chile",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Rapa Nui National Park tickets are valid for 10 days from your arrival on the island, and park sites are visited with a guide.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.rapanuinationalpark.com/terminos",
+   "evidence": "Estos tickets son válidos por 10 días desde la llegada del usuario a Rapa Nui ... Los usuarios deberán presentar sus tickets en cada control de acceso a los sitios del Parque Nacional Rapa Nui ... además, deberán acompañarse de un guía",
+   "note": ""
+  },
+  {
    "id": "festivals-and-events-chile:f2b6f6a6d7ec",
    "slug": "festivals-and-events-chile",
    "path": "sections[1].title",
@@ -2136,15 +2213,15 @@
    "note": ""
   },
   {
-   "id": "festivals-and-events-chile:8b7e1eebc332",
+   "id": "festivals-and-events-chile:1d1ced3a10f3",
    "slug": "festivals-and-events-chile",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Fiestas Patrias falls on 18 and 19 September.",
+   "sentence": "Fiestas Patrias falls on 18 and 19 September; in 2027 these are a Saturday and a Sunday.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://chile.travel/en/blog/discover-the-typical-celebrations-of-chile/",
-   "evidence": "September 18 and 19",
-   "note": ""
+   "evidence": "Date: September 18 and 19 (extending throughout the week depending on the calendar).",
+   "note": "weekdays by calendar: 18 Sep 2027 Saturday, 19 Sep 2027 Sunday"
   },
   {
    "id": "festivals-and-events-chile:6ba87313b7c1",
@@ -2587,6 +2664,28 @@
    "note": "Airport taxi guidance: official booths before public arrivals; book and pay inside."
   },
   {
+   "id": "health-and-safety-chile:860356293207",
+   "slug": "health-and-safety-chile",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Canada reports armed robberies of tourists, even in daytime, and advises avoiding walking after dark on Valparaíso’s hills, including Cerro Alegre, in Cerro San Cristóbal park and Santiago’s parks, in Bellavista and Lastarria, at Cerro Santa Lucía and around Plaza de Armas and Mercado Central.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/chile",
+   "evidence": "Armed assaults and robberies have increased in recent years. Tourists have been attacked, even during the daytime. Be particularly careful and avoid walking after dark in the following areas: around Cerro Alegre and other cerros (hills) in Valparaíso / in Cerro San Cristóbal park, north of Santiago / in Santiago: in parks / in the Bellavista and Barrio Lastarria neighbourhoods / at Cerro Santa Lucia / in common tourist areas, such as Plaza de Armas and Mercado Central",
+   "note": ""
+  },
+  {
+   "id": "health-and-safety-chile:d81d1de45e99",
+   "slug": "health-and-safety-chile",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Book taxis in advance rather than hailing one in the street.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/chile",
+   "evidence": "book a taxi in advance rather than hailing one on the street, especially late in the evening",
+   "note": ""
+  },
+  {
    "id": "health-and-safety-chile:9789f2b7bfcb",
    "slug": "health-and-safety-chile",
    "path": "sections[3].paragraphs[0]",
@@ -2595,6 +2694,17 @@
    "verdict": "ok",
    "source": "https://chile.travel/en/attractions/tatio-geysers/",
    "evidence": "more than 4,300 meters",
+   "note": ""
+  },
+  {
+   "id": "health-and-safety-chile:49da0ab0fae6",
+   "slug": "health-and-safety-chile",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Rapa Nui has one hospital with limited facilities, and serious cases are flown to the mainland by air ambulance; make sure your insurance covers this.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/chile/health",
+   "evidence": "There is only one hospital on Rapa Nui (Easter Island) and its facilities are limited. People suffering from serious illnesses or injuries are taken by air ambulance to mainland Chile for treatment. Make sure your travel insurance covers this.",
    "note": ""
   },
   {
@@ -2651,6 +2761,17 @@
    "source": "https://www.centropuerto.cl/guias/bus-aeropuerto-santiago-horarios-y-precios",
    "evidence": "Solo ida $2.500 CLP, ida y vuelta $4.300 CLP.",
    "note": "Same operator page states ticket valid 90 days and CLP 700 saving. 2 × 2,500 − 4,300 = 700."
+  },
+  {
+   "id": "money-chile:5d6fc2bdee90",
+   "slug": "money-chile",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Ask the property before booking whether it applies this and which entry document it needs.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "advice to ask the property; the SII rule itself is in the preceding sentence"
   },
   {
    "id": "money-chile:bd1b2dd83562",
@@ -2939,15 +3060,15 @@
    "note": "Effective May 1, replacing duration bands; one-day category separate."
   },
   {
-   "id": "puerto-natales-and-torres-del-paine:e3e4f7916e26",
+   "id": "puerto-natales-and-torres-del-paine:a8cb97f87362",
    "slug": "puerto-natales-and-torres-del-paine",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "For an overnight W or O trek, reserve each mountain night with the concessionaire.",
+   "sentence": "For an overnight W or O trek, reserve each mountain night with the concessionaires, Las Torres or Vértice Patagonia; CONAF's own Torres, Italiano and Paso campsites are closed.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://parquetorresdelpaine.cl/wp-content/uploads/2026/11/boletin-pntp-2026-2027-3-reduced.pdf",
-   "evidence": "reservas de alojamiento de manera obligatoria",
-   "note": "2026–27 mountain-circuit bulletin instructs W/O visitors to reserve refuges or camps."
+   "evidence": "Sin estas reservas, no podrá ingresar al área de montaña. Las Torres: https://lastorres.com/ Vértice Travel: https://www.vertice.travel/es/ Campamentos de CONAF: Torres, Italiano, Paso: Cerrados.",
+   "note": "munitorresdelpaine.cl also: 'Sistema integrado de reservas para Parque Nacional Torres del Paine (Reserva Las Torres y Vértice Patagonia)'"
   },
   {
    "id": "puerto-natales-and-torres-del-paine:287574e9327a",
@@ -2970,6 +3091,17 @@
    "source": "https://www.pasesparques.cl/es/torres-del-paine-300/parque-nacional-torres-del-paine-3412",
    "evidence": "tendrá asegurada la disponibilidad de entradas",
    "note": "Concessionaires take room reservations. Entry availability guaranteed; entrance ticket is a separate purchase."
+  },
+  {
+   "id": "puerto-natales-and-torres-del-paine:749aa13b28ee",
+   "slug": "puerto-natales-and-torres-del-paine",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Park tickets bought there cannot be cancelled or refunded.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.pasesparques.cl/es/torres-del-paine-300/parque-nacional-torres-del-paine-3412",
+   "evidence": "Política de cancelación Esta actividad no admite cancelaciones ni reembolsos.",
+   "note": ""
   },
   {
    "id": "puerto-natales-and-torres-del-paine:24454e017654",
@@ -3302,6 +3434,17 @@
    "note": "FAQ 2 counts ten days from first park entry. Sales terms differ."
   },
   {
+   "id": "rapa-nui:bdfb2d62dc0c",
+   "slug": "rapa-nui",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Tickets are not refundable; the sales terms allow a change of date, within a year, or of the ticket holder's name.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.rapanuinationalpark.com/terminos",
+   "evidence": "no se realizarán reembolsos ni devoluciones por la sola voluntad del comprador ... siendo su única facultad, solicitar el cambio de fecha, de hasta un año, o del nombre del titular, para utilizar el ticket adquirido.",
+   "note": ""
+  },
+  {
    "id": "rapa-nui:364e6c2bbd46",
    "slug": "rapa-nui",
    "path": "sections[2].paragraphs[1]",
@@ -3423,15 +3566,15 @@
    "note": "Reader’s choice, question or suggested itinerary allocation."
   },
   {
-   "id": "san-pedro-de-atacama:c64e322413b6",
+   "id": "san-pedro-de-atacama:e06a64630114",
    "slug": "san-pedro-de-atacama",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "Transfer Pampa charges CLP 17,900 per person one way or CLP 34,000 return for its shared transfer between Calama airport and San Pedro.",
+   "sentence": "Transfer Pampa charges CLP 17,900 per person one way or CLP 34,000 return for its regular transfer between Calama airport and San Pedro.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://transferpampa.cl/",
-   "evidence": "$34.000 p/p Solo ida $17.900 p/p",
-   "note": "Tarifas actuales. Solo vuelta has the same single fare. Service is priced per passenger."
+   "evidence": "$17.900 por pasajero · Aeropuerto El Loa - San Pedro ... Ida y vuelta $34.000 p/p Solo ida $17.900 p/p ... Transfer regular incluye un artículo de mano y un equipaje extra por pasajero.",
+   "note": ""
   },
   {
    "id": "san-pedro-de-atacama:4266a1c24ff5",
@@ -3465,6 +3608,17 @@
    "source": "https://www.conaf.cl/parque_nacionales/reserva-nacional-los-flamencos/",
    "evidence": "al menos un día de anticipación",
    "note": "Valle de la Luna section directs advance purchase through valledelaluna.com."
+  },
+  {
+   "id": "san-pedro-de-atacama:827c2bb7770b",
+   "slug": "san-pedro-de-atacama",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "General admission to Valle de la Luna costs CLP 10,800; seniors and students pay the reduced CLP 5,400.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.conaf.cl/parque_nacionales/reserva-nacional-los-flamencos/",
+   "evidence": "Valores: $10.800, general y $5.400 rebajadas para tercera edad y estudiantes.",
+   "note": ""
   },
   {
    "id": "san-pedro-de-atacama:ff71b2fa90f7",
@@ -3665,14 +3819,14 @@
    "note": "See “Cómo tomar el Funicular” for the lower station and summit."
   },
   {
-   "id": "santiago:949f28d9c9c6",
+   "id": "santiago:57f889f448a8",
    "slug": "santiago",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "It closes for maintenance on the first Monday of each month.",
+   "sentence": "On Mondays it opens only in the afternoon, and it closes for maintenance on the first Monday of each month.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://funicularsantiago.cl/",
-   "evidence": "Primer lunes del mes cerrado",
+   "evidence": "Los lunes abre de 13:00 a 19:45, por excepción del primer lunes de cada mes, que se encuentra cerrado por mantención.",
    "note": ""
   },
   {
@@ -3687,15 +3841,26 @@
    "note": "Ticket selector starts with the product, then nationality and date/time."
   },
   {
-   "id": "santiago:76ce97583de2",
+   "id": "santiago:ee0537133d5e",
    "slug": "santiago",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "Reserve an established taxi after a late meal.",
+   "sentence": "Canada reports armed robberies of tourists, even in daytime, and advises avoiding walking after dark at Cerro Santa Lucía and Cerro San Cristóbal, in Bellavista and Lastarria and around Plaza de Armas and Mercado Central.",
    "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "A choice the reader can make. No mandatory condition, fare or operator promise is asserted."
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/chile",
+   "evidence": "Armed assaults and robberies have increased in recent years. Tourists have been attacked, even during the daytime. Be particularly careful and avoid walking after dark in the following areas: around Cerro Alegre and other cerros (hills) in Valparaíso / in Cerro San Cristóbal park, north of Santiago / in Santiago: in parks / in the Bellavista and Barrio Lastarria neighbourhoods / at Cerro Santa Lucia / in common tourist areas, such as Plaza de Armas and Mercado Central",
+   "note": ""
+  },
+  {
+   "id": "santiago:fb0e31d3aa4a",
+   "slug": "santiago",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "After a late meal, book a taxi rather than hailing one, and keep away from demonstrations, which are frequent at Plaza Italia (Plaza Baquedano).",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/chile",
+   "evidence": "book a taxi in advance rather than hailing one on the street, especially late in the evening ... Demonstrations and strikes occur frequently in Santiago, including at Plaza Italia, also known as Plaza Baquedano, as well as in Valparaíso and Concepción.",
+   "note": ""
   },
   {
    "id": "santiago:65500b3d63bd",
@@ -3731,15 +3896,15 @@
    "note": ""
   },
   {
-   "id": "santiago:490c8223ba18",
+   "id": "santiago:abe071c8d118",
    "slug": "santiago",
    "path": "faqs[2].a",
-   "sentence": "Foreign university students pay CLP 5,000, and children under ten enter free.",
+   "sentence": "Foreign tourist students pay CLP 5,000, and children under ten enter free.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://museo.precolombino.cl/planifica-tu-visita-2/venta-de-entradas/",
-   "evidence": "Estudiantes turistas extranjeros: $5.000",
-   "note": "See free entry for under-tens immediately below. The university student categories distinguish foreign visitors."
+   "evidence": "Turistas extranjeros: $12.000 ... Estudiantes turistas extranjeros: $5.000 Gratuidad Niños menores de 10 años.",
+   "note": ""
   },
   {
    "id": "solo-female-travel-chile:4fb5d4b1111a",
@@ -3805,6 +3970,28 @@
    "verdict": "ok",
    "source": "https://www.casaalgarrobo.cl/hotel?lang=en",
    "evidence": "800 meters from the main square",
+   "note": ""
+  },
+  {
+   "id": "solo-female-travel-chile:c8f0ac9fc6ae",
+   "slug": "solo-female-travel-chile",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Keep your drink in sight and book a taxi home rather than hailing one.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/chile/safety-and-security",
+   "evidence": "Keep your drinks in sight and be wary of people offering to buy drinks for you.",
+   "note": "taxi part: travel.gc.ca 'book a taxi in advance rather than hailing one on the street, especially late in the evening'"
+  },
+  {
+   "id": "solo-female-travel-chile:0737f3d28e47",
+   "slug": "solo-female-travel-chile",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Canada reports armed robberies of tourists, even in daytime, and advises avoiding walking after dark in Bellavista, Lastarria and Santiago’s parks and hills.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/chile",
+   "evidence": "Armed assaults and robberies have increased in recent years. Tourists have been attacked, even during the daytime. Be particularly careful and avoid walking after dark in the following areas: around Cerro Alegre and other cerros (hills) in Valparaíso / in Cerro San Cristóbal park, north of Santiago / in Santiago: in parks / in the Bellavista and Barrio Lastarria neighbourhoods / at Cerro Santa Lucia / in common tourist areas, such as Plaza de Armas and Mercado Central",
    "note": ""
   },
   {
@@ -4072,15 +4259,15 @@
    "note": ""
   },
   {
-   "id": "transport-chile:5a0d0d7cee1a",
+   "id": "transport-chile:353d8069e9ff",
    "slug": "transport-chile",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "Runway works restrict Puerto Natales flights from 1 January to 31 March 2027.",
+   "sentence": "Conservation and improvement works restrict Puerto Natales flights from 1 January to 31 March 2027.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://chile.travel/en/blog/natales-airfield-to-have-partial-closures-between-january-and-march-2027/",
-   "evidence": "January 1 and March 31, 2027",
-   "note": "Intro and first-quarter operating calendar refer to partial operations, not a three-month closure."
+   "evidence": "will have partial operations between January 1 and March 31, 2027 . This measure is due to conservation and infrastructure improvement work at the terminal, as reported by the Directorate General of Civil Aviation (DGAC).",
+   "note": ""
   },
   {
    "id": "transport-chile:840b445bc3ef",
@@ -4116,15 +4303,15 @@
    "note": "Reader’s choice, question or suggested itinerary allocation."
   },
   {
-   "id": "transport-chile:74f510899a82",
+   "id": "transport-chile:d444cd4d3494",
    "slug": "transport-chile",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "LATAM advertised seats for 29 and 30 March despite the closure.",
+   "sentence": "An airline booking page may still show flights on a closed date, so match any Natales flight to the published opening days.",
    "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.latamairlines.com/cl/es/destinos/vuelos-desde-santiago-a-puerto-natales",
-   "evidence": "Solo ida 29-03-27",
-   "note": "LATAM direct one-way cards dated 29 and 30 March 2027, read on the official rendered page 29 Nov 2026. Chile Travel lists both dates closed: https://chile.travel/en/blog/natales-airfield-to-have-partial-closures-between-january-and-march-2027/. Local excerpt .work/precheck/chile/pages/latam-scl-pnt-stage2.txt."
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "advice; the opening days are verified on the chile.travel page cited for the preceding sentences"
   },
   {
    "id": "transport-chile:73d2ee4daccd",
@@ -4237,6 +4424,17 @@
    "note": ""
   },
   {
+   "id": "valparaiso:ba2edb53c0cb",
+   "slug": "valparaiso",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "A reduced CLP 4,500 rate applies, with ID, to students under 17, students accredited in Chile and residents of Chile over 60.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://fundacionneruda.org/informaciones/",
+   "evidence": "Entrada rebajada: $4.500.- CLP (Estudiantes menores de 17 años, estudiantes acreditados en Chile y adultos mayores de 60 años residentes en Chile. Deberán exhibir cédula de identidad)",
+   "note": "Tarifas 2026; the page also lists a one-off CLP 4,500 general rate for Tuesdays in July 2026 (past)"
+  },
+  {
    "id": "valparaiso:6c630c2ef93d",
    "slug": "valparaiso",
    "path": "sections[2].paragraphs[1]",
@@ -4246,6 +4444,28 @@
    "source": "https://fundacionneruda.org/informaciones/",
    "evidence": "enero y febrero de 10:00 y 19:00 hrs",
    "note": "See Horario de ingreso de público for both seasonal windows and the opening-hours section for Tuesday–Sunday and last admission."
+  },
+  {
+   "id": "valparaiso:271ebdd6a813",
+   "slug": "valparaiso",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Canada reports armed robberies of tourists, even in daytime, and advises avoiding walking after dark around Cerro Alegre and Valparaíso’s other hills; demonstrations also occur frequently in the city.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/chile",
+   "evidence": "Tourists have been attacked, even during the daytime. Be particularly careful and avoid walking after dark in the following areas: around Cerro Alegre and other cerros (hills) in Valparaíso ... Demonstrations and strikes occur frequently in Santiago, including at Plaza Italia, also known as Plaza Baquedano, as well as in Valparaíso and Concepción.",
+   "note": ""
+  },
+  {
+   "id": "valparaiso:4298b593dff8",
+   "slug": "valparaiso",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "After a late dinner, book a taxi back rather than walking the stairways.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/chile",
+   "evidence": "avoid walking after dark in the following areas: around Cerro Alegre and other cerros (hills) in Valparaíso ... book a taxi in advance rather than hailing one on the street, especially late in the evening",
+   "note": ""
   },
   {
    "id": "valparaiso:17a17f58106c",
@@ -4377,6 +4597,17 @@
    "verdict": "ok",
    "source": "https://www.hoteltremobellasartes.com/EN/home.html",
    "evidence": "24 hours reception",
+   "note": ""
+  },
+  {
+   "id": "where-to-stay-chile:78039243b69e",
+   "slug": "where-to-stay-chile",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Canada reports armed robberies of tourists, even in daytime, and advises avoiding walking after dark in Bellavista, Lastarria and at Cerro Santa Lucía, so book a taxi to your street address in the evening.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/chile",
+   "evidence": "Tourists have been attacked, even during the daytime. Be particularly careful and avoid walking after dark in the following areas: ... in the Bellavista and Barrio Lastarria neighbourhoods / at Cerro Santa Lucia ... book a taxi in advance rather than hailing one on the street, especially late in the evening",
    "note": ""
   },
   {

@@ -3,7 +3,7 @@
   "name": "Chiloé",
   "kind": "destination",
   "region": "south",
-  "title": "Chiloé in three days: Castro’s palafitos and the wooden churches",
+  "title": "Chiloé in four days: Castro’s palafitos and the wooden churches",
   "description": "Plan a Castro base, a daylight ferry crossing and a selective church route on Chiloé, with curanto and an alternative for a wet afternoon.",
   "intro": "Stilt houses are part of a working shoreline. The timber churches tell another island story, one that can take you far beyond Castro. Choose a few sites and leave time for the water crossings between them.",
   "answer": "Stay three nights in Castro for the palafitos, a church excursion and one flexible day. Road arrivals from the mainland use the Pargua crossing of the Chacao Channel. An island flight can change the first day substantially.",
@@ -28,7 +28,7 @@
       "title": "Approach by channel or air",
       "paragraphs": [
         "Via Puerto Montt, the mainland route heads to Pargua and crosses the Chacao Channel by ferry. Allow for the crossing on both the outward and return journeys. Flying into Mocopulli is an alternative if an island flight fits your dates. Avoid connecting a mainland flight tightly to a bus and ferry combination.",
-        "Naviera Cruz del Sur gives roughly 25 minutes on the water from Pargua to Chacao. Its 2026 list prices a car, SUV or station wagon at CLP 16,000 including VAT. A through-bus passenger pays the bus operator. For a daytime example, the 2026 timetable lists 09:00 from Pargua and 17:15 from Chacao. Wind, tides and queues can change the crossing."
+        "Naviera Cruz del Sur gives roughly 25 minutes on the water from Pargua to Chacao. Its 2026 list prices a car, SUV or station wagon at CLP 16,000 including VAT. Through buses to Castro include the crossing. The company runs 24 hours a day, every day, with departures every 10–20 minutes, and other ferry companies work the same crossing. Season, tides, weather and queues can change the wait, so arrive early in high season."
       ],
       "asOf": "2026-11-29"
     },
@@ -123,18 +123,6 @@
       "checkedOn": "2026-11-29"
     },
     {
-      "label": "WMO Puerto Montt · Monthly temperature and rainfall normals for Puerto Montt",
-      "url": "https://worldweather.wmo.int/en/json/104_en.json",
-      "supports": "Monthly temperature and rainfall normals for Puerto Montt.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "German Federal Foreign Office · Card and ATM security",
-      "url": "https://www.auswaertiges-amt.de/de/service/laender/chile-node/chilesicherheit-201230",
-      "supports": "Card and ATM security, crime and marked mine hazards.",
-      "checkedOn": "2026-11-29"
-    },
-    {
       "label": "OpenStreetMap · Castro",
       "url": "https://nominatim.openstreetmap.org/search?q=Castro%2C+Chile&format=jsonv2&limit=1&countrycodes=cl",
       "supports": "Representative map point of the overnight town.",
@@ -143,7 +131,7 @@
     {
       "label": "Naviera Cruz del Sur · Pargua–Chacao crossing",
       "url": "https://www.navieracruzdelsur.cl/es/",
-      "supports": "Pargua–Chacao crossing, duration and vehicle-category tariffs.",
+      "supports": "Pargua–Chacao crossing, duration, 24-hour operation and departure frequency, and vehicle-category tariffs.",
       "checkedOn": "2026-11-29"
     },
     {
@@ -156,12 +144,6 @@
       "label": "Transportes Puelche · Dalcahue Channel",
       "url": "https://transportespuelche.cl/canal-dalcahue/",
       "supports": "El Pasaje–Coyumbé service, duration, conditions, and 2026 passenger and vehicle tariffs.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "Transport Ministry · Los Lagos maritime services",
-      "url": "https://www.camara.cl/verDoc.aspx?prmID=19944&prmTipo=DOCUMENTORESPUESTAOFICIOCOMISION",
-      "supports": "Subsidised route CRM0003, daytime operation and different overnight frequency.",
       "checkedOn": "2026-11-29"
     },
     {
@@ -178,13 +160,17 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Viator product identified in public indexed search. Confirm current group terms, inventory and inclusions on arrival at the product page.",
       "OpenStreetMap returned the coordinates on a dated identification-bearing GET. The subsequent automated URL check received HTTP 403; no retry around the restriction.",
       "29 November 2026: The mainland operator lists car/SUV/station CLP 16,000 incl. VAT without an explicit per-crossing unit. For El Pasaje–Coyumbé the operator’s general timetable conflicts with the ministry’s hourly overnight service. Daytime only is recommended here. Sample times are published 2026 schedules, not assurances of a particular sailing.",
-      "Stage 2, 29 November 2026: 10 current extracted claims (6 verified, 4 editorial, 0 unverifiable). Historical revisions: 0 fixed or rewritten, 0 softened, 2 removed or consolidated. Reader copy revised. Open: mainland vehicle tariff unit and date-specific departures."
-    ]
+      "Stage 2, 29 November 2026: 10 current extracted claims (6 verified, 4 editorial, 0 unverifiable). Historical revisions: 0 fixed or rewritten, 0 softened, 2 removed or consolidated. Reader copy revised. Open: mainland vehicle tariff unit and date-specific departures.",
+      "Final English acceptance (Claude, 2026-11-29): 40-claim recheck and 60-quote verify with new seeds, full-text fact check of every guide (booking-critical guides a second time, deeper), advisory wording checked against UK/Canada/Germany (travel.state.gov blocks scripts, read via state.gov mirror), changed sentences given ledger verdicts. Photos rely on the precheck's opening of every Commons page and licence. Viator offers checked by product URL and title only (viator.com blocks scripts); live inventory and minima not checked."
+    ],
+    "factCheckedOn": "2026-11-29",
+    "photosApprovedOn": "2026-11-29",
+    "offersCheckedOn": "2026-11-29"
   },
   "hotelBases": [
     {

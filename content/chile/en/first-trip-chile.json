@@ -169,9 +169,13 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
-      "Stage 2 source check by Codex on 2026-11-29: 16 distinct claims (10 supported, 6 editorial, 0 unverifiable); 5 rewritten, 1 removed; voice checked. Open: Full-year flight availability and exact-date rooms require a live booking; the linked budget holds the only northern model total."
-    ]
+      "Stage 2 source check by Codex on 2026-11-29: 16 distinct claims (10 supported, 6 editorial, 0 unverifiable); 5 rewritten, 1 removed; voice checked. Open: Full-year flight availability and exact-date rooms require a live booking; the linked budget holds the only northern model total.",
+      "Final English acceptance (Claude, 2026-11-29): 40-claim recheck and 60-quote verify with new seeds, full-text fact check of every guide (booking-critical guides a second time, deeper), advisory wording checked against UK/Canada/Germany (travel.state.gov blocks scripts, read via state.gov mirror), changed sentences given ledger verdicts. Photos rely on the precheck's opening of every Commons page and licence. Viator offers checked by product URL and title only (viator.com blocks scripts); live inventory and minima not checked."
+    ],
+    "factCheckedOn": "2026-11-29",
+    "photosApprovedOn": "2026-11-29",
+    "offersCheckedOn": "2026-11-29"
   }
 }

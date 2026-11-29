@@ -263,12 +263,16 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "OpenStreetMap returned the coordinates on a dated identification-bearing GET. The subsequent automated URL check received HTTP 403; no retry around the restriction.",
       "Property pages were read in full with HTTP 200 on 29 November. An automated URL check subsequently received HTTP 406 for Hostal Forestal or Terrantai, as applicable.",
-      "Stage 2, 29 November 2026: 34 active claims (ok 18, general 15, unverifiable 1). Open: dated airfare and room combination, bag fees and the operator’s entry inclusion. The one ledger gap is the sourced, independently reproduced composite trip total."
-    ]
+      "Stage 2, 29 November 2026: 34 active claims (ok 18, general 15, unverifiable 1). Open: dated airfare and room combination, bag fees and the operator’s entry inclusion. The one ledger gap is the sourced, independently reproduced composite trip total.",
+      "Final English acceptance (Claude, 2026-11-29): 40-claim recheck and 60-quote verify with new seeds, full-text fact check of every guide (booking-critical guides a second time, deeper), advisory wording checked against UK/Canada/Germany (travel.state.gov blocks scripts, read via state.gov mirror), changed sentences given ledger verdicts. Photos rely on the precheck's opening of every Commons page and licence. Viator offers checked by product URL and title only (viator.com blocks scripts); live inventory and minima not checked."
+    ],
+    "factCheckedOn": "2026-11-29",
+    "photosApprovedOn": "2026-11-29",
+    "offersCheckedOn": "2026-11-29"
   },
   "hotelBases": [
     {

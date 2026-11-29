@@ -18,6 +18,18 @@ Confirm the 2027 Torres del Paine tariff, the Rapa Nui foreign-adult fee and any
 Independent source sample: 39 of 40 booking-sensitive claims confirmed against the original wording. The ferry fare-unit qualifier was removed after the fortieth check.
 
 
+## English acceptance — 29 November 2026 (stage `english-reviewed`)
+
+**Status: all 21 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `db437e2a`. Translation starts from the merged commit of this PR.
+
+**Measured first** ([audit](../precheck/chile/audit.md)): verify 60 quotes (seed 9191), 40-claim recheck (seed 4242) 38/40, both misses fixed.
+
+**Full-text fact check of all 21 guides**, booking-critical guides (entry, transport, health and safety, money, first trip, Torres del Paine, Rapa Nui, San Pedro, cost, 7 and 10 days) a second time at depth. About 60 strings fixed: safety advice aligned with the strictest advisory (Canada) in eight guides; minors' documents, SAG penalties, fire-related tourist-card revocation and conditional proof of funds in entry; Las Torres / Vértice booking, closed CONAF campsites and no-refund rules for Torres del Paine; Rapa Nui ticket refund and date-change terms; Valle de la Luna and La Sebastiana concessions; Precolombino holiday closures; Santiago funicular Monday hours; Chiloé ferry runs 24 h; CONAF winter season normally from 1 May; lodging VAT exemption in money; two "N days" titles matched to their durations; 4 unused sources removed. Arithmetic of all three cost models and the 7/10-day night counts recomputed: correct. The 35 changed sentences have ledger verdicts (33 ok, 2 general): 435 claims, 299 ok, 117 general, 19 unverifiable, 0 problems.
+
+**Photos and offers.** Photos rely on the precheck's opening of all 84 Commons pages and licences (3 replaced there). Viator offers checked by product URL and title only (viator.com blocks scripts); live inventory and minimum party sizes not checked.
+
+**Open items (check before booking stays in the text):** 2027 Torres del Paine tariff (Pases Parques says December 2026); Rapa Nui foreign-adult fee page renders by script; Ckary lookout closure rests on the precheck read (valledelaluna.com blocks scripts); US advisory not readable by script (403) — Canada used as the strictest; Australian stays of exactly 90 days; the 19 budget rows need a date-matched purchasable basket; bus contactless payment in Santiago may have changed since March 2026.
+
 ## English precheck — stage 2
 
 **Status: drafted, open booking questions.** The second independent sample met the numerical threshold. The edition still has unresolved booking conditions and live prices. Final acceptance remains pending.
