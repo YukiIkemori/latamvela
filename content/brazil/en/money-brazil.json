@@ -4,7 +4,7 @@
   "region": "",
   "kind": "planning",
   "title": "Money in Brazil: reais, card terminals and safe cash withdrawals",
-  "description": "Read prices in reais, check card terminals before paying, compare a bank’s quote with the PTAX benchmark, and know when cash must be declared on arrival.",
+  "description": "Read prices in reais, check card terminals before paying, compare a bank’s quote with the PTAX benchmark, and know when cash must be declared on arrival or departure.",
   "intro": "Two numbers matter at a beach kiosk: the price you agreed and the amount on the card terminal. Look at both before you tap. An exchange-rate calculation at home will not help if the merchant enters an extra zero.",
   "answer": "Plan regular spending in reais, carry a backup payment method separately and keep the card in sight. Use a staffed bank location in daytime for cash. For a room or tour, compare the final amount payable in reais with the receipt instead of treating the central bank’s dollar benchmark as a guaranteed conversion.",
   "duration": "Before booking and again before departure",
@@ -43,7 +43,7 @@
     {
       "title": "Cash across the border",
       "paragraphs": [
-        "When your banknotes total more than the equivalent of US$10,000, complete Brazil’s electronic traveller declaration (e-DBV) and present it to customs on arrival. Count domestic and foreign banknotes together. Cheques, travellers’ cheques and credit instruments are excluded."
+        "When your banknotes total more than the equivalent of US$10,000, complete Brazil’s electronic traveller declaration (e-DBV) and present it to customs on arrival. Count domestic and foreign banknotes together. Cheques, travellers’ cheques and credit instruments are excluded. The same threshold applies when you leave Brazil: declare on the e-DBV and carry the arrival declaration, a receipt from an authorised exchange or bank, or proof of an international card withdrawal or payment order."
       ],
       "asOf": "2026-11-29"
     }
@@ -63,7 +63,7 @@
     },
     {
       "q": "Do I combine currencies for the cash declaration?",
-      "a": "Yes. Brazil applies the equivalent threshold to the banknotes carried by each arriving traveller."
+      "a": "Yes. Brazil applies the equivalent threshold to the banknotes carried by each traveller, on arrival and on departure."
     }
   ],
   "sources": [
@@ -96,6 +96,12 @@
       "label": "Global Affairs Canada",
       "supports": "Card acceptance in cities, restaurants and shops compared with rural and informal markets.",
       "checkedOn": "2026-11-30"
+    },
+    {
+      "label": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/viagens-internacionais/guia-do-viajante/saida-do-brasil/dinheiro-em-especie-na-saida-do-brasil",
+      "supports": "Customs declaration for banknotes above USD 10,000 equivalent on departure, and the supporting documents.",
+      "checkedOn": "2026-11-30"
     }
   ],
   "airport": {
@@ -118,12 +124,16 @@
     "money-brazil-4"
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Card and ATM charges remain issuer- and transaction-specific.",
       "30 November: the US travel advisory returned HTTP 403. Canada’s Money section was opened and supports the revised card-acceptance sentence.",
-      "Stage 2 reviewed by Codex on 30 November 2026. 9 active claims (4 supported, 5 editorial, 0 unverifiable). Earlier extractions include 3 fixed, 0 softened and 1 removed. Reader copy checked. Final acceptance pending."
-    ]
+      "Stage 2 reviewed by Codex on 30 November 2026. 9 active claims (4 supported, 5 editorial, 0 unverifiable). Earlier extractions include 3 fixed, 0 softened and 1 removed. Reader copy checked. Final acceptance pending.",
+      "Final English acceptance (Claude, 2026-11-30): 40-claim recheck and 60-quote verify with new seeds, full-text fact check of every guide (booking-critical guides a second time, deeper), advisory wording checked against UK/Canada/Germany (travel.state.gov blocks scripts, read via state.gov mirror), changed sentences given ledger verdicts. Photos rely on the precheck's opening of every Commons page and licence. Viator offers checked by product URL and title only (viator.com blocks scripts); live inventory and minima not checked."
+    ],
+    "factCheckedOn": "2026-11-30",
+    "photosApprovedOn": "2026-11-30",
+    "offersCheckedOn": "2026-11-30"
   },
   "offers": []
 }

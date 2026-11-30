@@ -1,5 +1,19 @@
 # Brazil edition log
 
+## English acceptance — 30 November 2026 (stage `english-reviewed`)
+
+**Status: 21 of 22 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. **`foz-do-iguacu` stays `drafted`** (see below). Acceptor: Claude, from the precheck head `6d51468`. Translation starts from the merged commit of this PR.
+
+**Measured first** ([audit](../precheck/brazil/audit.md)): verify 60 quotes (seed 29996), 40-claim recheck (seed 17225) 34 agree, 1 ledger-only miss, 5 blocked.
+
+**Full-text fact check of all 22 guides**, booking-critical guides (entry, health and safety, transport, first trip, money, Rio, Foz, cost, 7 and 10 days, Pantanal, Lençóis, Manaus) a second time at depth. About 75 fixes: safety advice aligned with the UK and Canada in the national, city, stay and solo guides; cash limits on departure and minors' documents in entry and money; concession and child rates; MASP holiday closures; Corcovado works and Paineiras refund terms; Lençóis boat crossing charge; yellow-fever entry vs recommendation in Pantanal and Manaus; Florianópolis cash at terminals "during 2026"; dated fare and sold-out sentences softened. Cost arithmetic and the 7/10-day night counts recomputed: correct. The changed sentences have ledger verdicts: 442 claims, 276 ok, 161 general, 5 unverifiable, 0 problems.
+
+**Foz do Iguaçu held as drafted.** Canada advises against non-essential travel within 20 km of the Paraguay border; IGU airport and the Brazilian park visitor centre are inside that band. The precheck removed the stay and flight fields, so the guide fails the release check (no hotel bases, no airport), and it would send readers into an advisory area. Decision for Yuki: keep it as a warning-only page without booking boxes (needs a generator exception), point readers to the Argentine side, or drop it.
+
+**Photos and offers.** Photos rely on the precheck's opening of all 88 Commons pages and licences (9 replaced there). Viator offers checked by product URL and title only (viator.com blocks scripts).
+
+**Open items (check before booking stays in the text):** visitbrasil.com, Museu do Amanhã and VFS e-visa pages blocked by Cloudflare (Museu do Amanhã price and Wednesday closure rest on the precheck read); LATAM and Iberia fares; whether visitors can use Pix (no official page); US advisory not readable by script (403); 2027 same-date purchasable totals; China ordinary-passport visa waiver extension.
+
 ## Independent English precheck • 29–30 November 2026
 
 **Stage 2 has open items.** All 22 English articles remain drafted. Brazil is hidden. Final acceptance belongs to Claude. [Draft PR #4](https://github.com/YukiIkemori/latamvela/pull/4)
