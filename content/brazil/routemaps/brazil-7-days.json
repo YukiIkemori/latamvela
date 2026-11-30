@@ -1,0 +1,47 @@
+{
+  "stops": [
+    {
+      "id": "rio",
+      "guide": "rio-de-janeiro",
+      "name": "Rio de Janeiro",
+      "at": [
+        -43.463841,
+        -22.938154
+      ],
+      "label": "ne",
+      "nights": [
+        3
+      ]
+    },
+    {
+      "id": "sp",
+      "guide": "sao-paulo",
+      "name": "São Paulo",
+      "at": [
+        -46.633382,
+        -23.550651
+      ],
+      "label": "sw",
+      "nights": [
+        3
+      ]
+    }
+  ],
+  "via": [],
+  "legs": [
+    {
+      "mode": "flight",
+      "path": [
+        "rio",
+        "sp"
+      ]
+    }
+  ],
+  "bbox": [
+    -48,
+    -24.7,
+    -42.2,
+    -21.8
+  ],
+  "legend": "nw"
+}
