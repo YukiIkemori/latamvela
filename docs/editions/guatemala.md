@@ -135,3 +135,36 @@ Codex ran out of quota with 33 overlays missing, so Claude finished the translat
   a morning road transfer" (direction added), "after the transfer" (made a return), "at or near the park
   entrance the afternoon before", "Canada … with avoid-non-essential-travel advice, airport pickups, night
   boating…" (the list after "advice" pulled under "avoid"), "For a hotel pickup".
+
+## 2026-11-30 Translation review (stage `translation-reviewed`)
+
+**Status: 13 languages `reviewed`** (19 guide overlays each; `reviewedAt` 2026-11-30); **Finnish stays `translated`** (see below). `liveLanguages` stays `["en"]`, so the translated pages are built noindex until Yuki adds a language. Reviewer: a separate Claude thread that neither translated nor fixed any of these overlays before.
+
+**Exception to "the reviewer is not the translator" (Yuki, 2026-11-30):** Codex ran out of quota, so another Claude session translated 33 overlays (sv, da, no: 10-days, 7-days, trip-cost, where-to-stay; fi, ro: volcano-hikes, where-to-stay; pl: those five; cs, hu: those six plus antigua-guatemala; stamp `translator: "Claude"`). Yuki asked for a separate, fresh Claude session to review them in place of a different agent. To compensate, those 33 overlays were read word by word in every full pass and reported separately, and the residual samples covered every long string (120+ characters) of them, not a random subset; Hungarian got split workers in every round.
+
+**Method:** mechanical checks (`translation_check.py` 0 errors in every language; `translation_qa.py` register candidates read inside the full passes) -> full fidelity review of every string, one fresh worker per language (cs and hu split into Codex and Claude files), with the misreading lists from Peru, Brazil and Colombia -> a second full review by new workers with every misreading found in round 1 (Colombia showed one pass is never enough) -> one fresh sampler per language: 150 long strings (seed `2611`, strict counting: every meaning edit counts), all long strings of the Claude overlays (seed `2612`, same rule, acceptance 3% and at most 1 booking-critical), and a sweep of all 362 short fields (titles, descriptions, searchIntent, answers, FAQ questions, keywords, section titles, country.json). Czech, Norwegian and Finnish failed seed 2611 narrowly (6/150, no booking errors) and got a third full review by new workers and a new sample (seed `3733`; no Claude rows seed `3734`). Czech and Norwegian passed; Finnish failed again (6/150, 0 booking-critical: "disrupted" made "blocked", "lake rooms" made lakefront, "Price" made "Compare", a second name for the Godínez bypass, "For lunch" and "best reason" dropped; all fixed). By the skill a language that fails after its full review is reported, not resampled again, so Finnish is left at `translated` for Yuki's decision.
+
+| Lang | Round 1 fixes (booking) | Round 2 fixes (booking) | Sample 2611 | Claude rows (sample) | Short fields | Round 3 / resample | Result |
+| --- | ---: | ---: | --- | --- | ---: | --- | --- |
+| de | 52 (10) | 73 (27) | 3 (0) | – | 2 | – | pass |
+| fr | 32 (5) | 113 (10)¹ | 2 (0) | – | 7 | – | pass |
+| it | 60 (9) | 44 (9) | 5 (0) | – | 2 | – | pass (at limit) |
+| es | 23 (5) | 65 (13) | 4 (0) | – | 2 | – | pass |
+| sv | 34 (11) | 38 (6) | 1 (0) | 0/109 | 2 | – | pass |
+| nl | 46 (17) | 22 (6) | 1 (0) | – | 2 | – | pass |
+| da | 30 (3) | 58 (12) | 2 (0) | 1/109 | 0 | – | pass |
+| no | 30 (14) | 30 (2) | 6 (0) fail | 5/109 fail² | 2 | 8 (0); 3733: 1 (0), Claude 0/109 | pass |
+| fi | 61 (12) | 25 (3) | 6 (0) fail³ | 1/38 | 5 | 22 (2); 3733: 6 (0) fail | **not accepted** |
+| pl | 12 (2) | 57 (7) | 3 (0) | 1/126 | 1 | – | pass |
+| pt | 36 (14) | 31 (5) | 1 (0) | – | 1 | – | pass |
+| cs | 32 (6) | 24 (7) | 6 (0) fail⁴ | 1/139 | 2 | 10 (0) Codex files; 3733: 1 (0) | pass |
+| hu | 55 (6) | 63 (3) | 4 (0) | 3/139 | 9 | – | pass |
+| ro | 30 (9) | 34 (2) | 0 (0) | 0/38 | 4 | – | pass |
+
+¹ 54 meaning/grammar fixes plus 59 strings where the city was a bare "Guatemala" (readable as the country), now "Guatemala Ciudad". ² Four of the five were one term ("oppsøke", seek out, for "approach"), fixed everywhere. ³ 4 counted plus "lake boats" shortened to "boats" in the trip-cost description and searchIntent, counted under the strict rule. ⁴ The health description and searchIntent are one text, counted twice.
+
+**Claude-translated overlays:** fixes in them were 67 in round 1, 109 in round 2 (hu 35, pl 23, da 19, sv 13, no 10, cs 5, fi 3, ro 1) and 2 in round 3; after that every long string of them was re-read in the samples (hu 3/139, cs 1/139, pl 1/126, da 1/109, sv 0/109, no 0/109 after round 3, fi 1/38, ro 0/38; no booking-critical error) and 1 short-field error (hu). Hungarian was the weakest language, as the translator's own read predicted.
+
+**Recurring misreadings (check these in the next country):** "before drinks / payment charges / park admission / an airport night / international airfare / delays / taxes" = excluding, rendered as a time (most languages); "airport night", "Guatemala City airport 1 night", "Guatemala City works as an airport stop" rendered as a night inside the airport or as an added overnight; "Give the hotel the check-in deadline" read as the hotel check-in (it is the flight's); "book accommodation at or near the park entrance the afternoon before" with the time put on the booking; directions added to "For a hotel pickup", "For La Aurora, book … airport pickup", "shared airport shuttles", "The lake is a separate road journey from GUA"; "Depart on day ten", "a daylight return", "the return pickup", "The return to Antigua costs USD 40" (a round trip ending in Antigua) read as going home or the return leg only; "drop-off" as a departure or goods delivery; obligations softened or hardened ("Germany says to declare from USD 10,000", "France says to climb only with an official guide", "France calls for life jackets / vigilance", CDC "lists … as required"); "advises against" as "opposes" (hu "ellenzi", 17 times); CDC "reports no transmission" as "does not mention"; "The Antigua menu … serves two" as two pieces; "six waters at GTQ 15" without "each"; the Canada source list with airport pickups and night boating pulled under "avoid"; "The printed tentative date can change" made something the reader does; "Separate the park ticket, supplement and guide" as "book separately"; "Guatemala's travel advisories" as advisories issued by Guatemala; one name per thing (Godínez bypass, garden room, Mundo Maya airport, ministry names); compressed descriptions dropping "Guatemala", "best", "real", "lake", "airport", "park", "Holy Week", "farmer-led", "Match the date", "compare". Country.json descriptions over 170 characters in eight languages (the checker does not test them): all now 170 or less.
+
+Cross-language checks by the reviewer: "Will the mirador definitely be open" (sv, da had "always"), "Germany reports an increase in robberies" (where-to-stay, all 14 now say increase), Portuguese tu-forms (none: Guatemala pt uses você forms throughout). The English was not changed. Open for the English owner (from the translation log): "The Antigua menu at Restaurante del Arco serves two" is ambiguous; it is translated as a portion for two people in every language.
