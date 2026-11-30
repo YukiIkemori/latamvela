@@ -1,0 +1,73 @@
+# Costa Rica edition log
+
+## English acceptance — 30 November 2026 (stage `english-reviewed`)
+
+**Status: all 20 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `7a90767`. Merged in PR #27 (merge sha recorded in the next PR); translation starts from it.
+
+**Measurement** ([audit](../precheck/costa-rica/audit.md)): recheck sample 37/40 agree, 1 minor miss fixed, 2 blocked (travel.state.gov). Every sentence was then checked in four packets and a cross-guide sweep: 97 string fixes. Ledger 710 claims, 0 problems.
+
+**Fixes:** San José risk areas (Canada, France, Germany), CDC malaria for Alajuela and Limón, bus terminal and on-board thefts, small-boat safety and life jackets, rip currents and few lifeguards, accredited-guide advice for self-guided walks, Manuel Antonio/Quepos and Puerto Viejo warnings, Manuel Antonio hours, sale rates labelled, US-only claims re-sourced, Zapote fair unconfirmed, Corcovado floods and Puerto Jiménez access, Route 142 directions.
+
+**Open items:** travel.state.gov, sjoairport.com (orange-taxi line rests on Canada and the UK) and the ARESEP route-fare pages (script-rendered) could not be read; SANSA's Tortuguero flight time; Bajo del Tigre 2027 rates; exact Sierpe boarding point; how the 125009P1 canoe is powered (resellers disagree); the Gold Museum's further maintenance days in Nov–Dec 2026.
+
+## English writing · 30 November 2026
+
+Stage `english-drafted` on `codex/costa-rica-english`. The tested content commit is `16ba14ff2ed11fd953b421d59dcc0fe24316f0b6`. The following handoff commit updates this log. The checkout started from `034a717bf46c9013d905e81113e5d1f22441a5ce`. After the setup checkpoint, normal merge `8f7b8ce4cebb03906e7a0ff542e6412811256737` brought in main at `ac1bb50f453271e82948bf0cbf3bc3a05a42ad21` (PR #17). No regional monthly links occur in this edition.
+
+All 20 planned slugs are drafted, with 11 planning guides, 7 destinations and 2 itineraries. The country is hidden. The five national advisories were readable and the plan required no replacement. The seven- and ten-day itineraries have six and nine nights respectively. The separate ten-night cost guide uses five nights in La Fortuna and five in Santa Elena. [Writing brief and primary sources](../costa-rica-writing-brief.md) · [Country plan](../costa-rica-plan.md)
+
+### Writing-stage checks
+
+- The production-origin generate and validate commands passed with 284 pages, zero indexable pages, 103 previously published articles elsewhere, and zero translations. The English country placeholder carries `noindex,follow`; the normal build emits zero Costa Rica article paths.
+- Unit discovery ran 343 tests (342 passed, one skipped).
+- All 20 individual `article_check` invocations returned exit 1 solely for missing `review.factCheckedOn`. The independent reviewer owns this field. File, link-target, photo, schema and other article checks reported no additional errors.
+- `edition_lint costa-rica --urls` reported 20 articles: 0 errors, 0 warnings, 1 info. The advisory attribution in the Cahuita guide identifies which authority gives the disputed entrance information. The URL probe reported 7 non-2xx results, listed below. Source-specific notes identify the writing-time reads.
+- In a local Chromium preview the ordinary country-hub link opened each draft through the site's English article renderer at 390 and 1280 px. The noindex tag, answer, working hero, four credits, source URLs, table rendering and page width were checked for every guide. Both maps were also drawn with the existing English, Polish and German map keys and inspected at both widths. This used in-memory draft records and created no language overlays.
+- The photo ledger has 80 distinct originals (four per guide) checked against the source credit, location, commercial licence and the existing 412-photo collection. All 160 output WebPs decoded at their specified widths.
+- 277 dated source cards refer to 164 distinct URLs. Full independent factual precheck and acceptance are pending.
+
+### Editorial first read and changes
+
+One editor read all 20 guides and checked the revisions against the initial findings. The scores below are from the first read. No new score was assigned after repairs.
+
+| Guide | First score / 10 | Change checked or limitation |
+|---|---:|---|
+| [first-trip-costa-rica](../../content/costa-rica/en/first-trip-costa-rica.json) | 8 | Added the four-hour return from Monteverde and the early-flight change of base. |
+| [entry-costa-rica](../../content/costa-rica/en/entry-costa-rica.json) | 8.5 | Distinguished the stay granted from the passport rules, the onward ticket, the funds test and US$29 air departure tax. |
+| [transport-costa-rica](../../content/costa-rica/en/transport-costa-rica.json) | 8 | Added the bus connection to La Pavona and separated the regulated boat fare from the example sold by Smith. |
+| [best-time-costa-rica](../../content/costa-rica/en/best-time-costa-rica.json) | 8.5 | Added the first turtle booking and kept station periods and species-specific seasons visible. |
+| [where-to-stay-costa-rica](../../content/costa-rica/en/where-to-stay-costa-rica.json) | 7.5 | Six bases and 18 named properties. 9 hotel entries include a numeric room rate; every base has an example. |
+| [festivals-and-events-costa-rica](../../content/costa-rica/en/festivals-and-events-costa-rica.json) | 8.5 | Separated the Palmares horse-rider reporting time, public programme and spectator tickets. |
+| [food-costa-rica](../../content/costa-rica/en/food-costa-rica.json) | 8.5 | Named a patí maker in Playa Negra and kept restaurant extras distinct from menu subtotals. |
+| [money-costa-rica](../../content/costa-rica/en/money-costa-rica.json) | 8 | Added an actual park card payment and distinguished fees from currency conversion. |
+| [health-and-safety-costa-rica](../../content/costa-rica/en/health-and-safety-costa-rica.json) | 8 | Moved the coastal advice to the booking it affects and added the clinic and medication decisions. |
+| [solo-female-travel-costa-rica](../../content/costa-rica/en/solo-female-travel-costa-rica.json) | 8 | Matched a group night walk with its minimum party size and a daytime alternative. |
+| [costa-rica-trip-cost](../../content/costa-rica/en/costa-rica-trip-cost.json) | 8 | Three rounded ten-night budgets, a worked day for two and an unmatched spring airfare kept separate. |
+| [san-jose](../../content/costa-rica/en/san-jose.json) | 8.5 | Separated museum price channels, added the airport distance and qualified the Monday theatre visit. |
+| [la-fortuna-and-arenal](../../content/costa-rica/en/la-fortuna-and-arenal.json) | 8 | Qualified and calculated park VAT. Separated public trails, private bridges and hot springs. |
+| [monteverde](../../content/costa-rica/en/monteverde.json) | 8.5 | Added the live daytime booking route and the time-limited walk tariff and minimum group. |
+| [manuel-antonio](../../content/costa-rica/en/manuel-antonio.json) | 8 | Gave the Tuesday closure, regulated local bus fare and the final walk to the entrance. |
+| [corcovado-and-drake-bay](../../content/costa-rica/en/corcovado-and-drake-bay.json) | 7.5 | Added the Sirena day-trip starting price and inclusions. Selected the brighter station photograph. |
+| [tortuguero](../../content/costa-rica/en/tortuguero.json) | 8 | Aligned turtle months with the park brochure; distinguished access fares, canals and nesting walks. |
+| [puerto-viejo-and-cahuita](../../content/costa-rica/en/puerto-viejo-and-cahuita.json) | 8.5 | Specified both coach fares, the different park entrances and the geographical scope of the advice. |
+| [costa-rica-7-days](../../content/costa-rica/en/costa-rica-7-days.json) | 8 | Six nights and SJO on day seven. The documented portion for two comes to US$381.90. |
+| [costa-rica-10-days](../../content/costa-rica/en/costa-rica-10-days.json) | 8 | Nine nights and SJO on day ten. The US$977.98 subtotal for two includes three coastal nights. |
+
+### Items for independent review
+
+- Booking dates matter for the direct flight fare, rooms, transfers and live park inventory. The ten-night ground budget uses locally sourced rates and menus. Its December air fare for two remains unquoted. The £657 London comparison is for a separate 23-night spring trip. Of the 18 hotels in the stay guide, 9 still require a date-specific room quote; named rate floors and seasonal tariffs are not held inventory.
+- Confirm individual passport or residence-document exceptions, the exact stay granted and yellow-fever evidence for the traveller’s route. Check new government travel advice before fixing a remote arrival or water activity.
+- Verify Cahuita hours and the final Puerto Vargas charge at the applicable gate. The ICT guide gives US$5 plus VAT for a foreign nonresident; the Playa Blanca contribution is voluntary. The main SINAC information pages for several parks returned 503 or timed out. The readable sales site, conservation offices, government regulations and official tourism material support the narrower details used.
+- Recheck 2027 Santa Elena and Bajo del Tigre rates, the Monteverde daytime date-specific ticket and the Sierpe meeting point/boat terms for the booked provider. Tour product identifiers do not establish availability or a checkout price.
+- The Zapote and Limón programmes for 2027, Palmares spectator tickets, exact theatre Monday access and the relationship between the Gold Museum's visitor-page and checkout figures remain open. Hotel and flight prices quoted for other seasons do not fill these gaps.
+- The two itinerary route maps are included. The shared area-map validator requires a published guide for planning-page regional maps. Revisit these maps with the publisher when guide status permits them.
+
+### Source-link probe
+
+- HTTP 406 · <https://acmcr.org/en/rates-and-reservations/>
+- HTTP 406 · <https://fincaparaisocr.com/costa-rican-cheese/>
+- HTTP 406 · <https://mepe.co.cr/>
+- HTTP 406 · <https://mepe.co.cr/HorarioS_C.html>
+- HTTP 406 · <https://mepe.co.cr/HorarioS_P.html>
+- HTTP 406 · <https://mepe.co.cr/TerminalSJ.html>
+- HTTP 406 · <https://presidencia.gobiernocarlosalvarado.cr/comunicados/2022/02/presidente-alvarado-anuncia-eliminacion-de-la-restriccion-sanitaria-vehicular-a-partir-del-7-de-marzo/>
