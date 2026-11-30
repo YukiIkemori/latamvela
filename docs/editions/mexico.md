@@ -1,5 +1,34 @@
 # Mexico edition log
 
+## Translation draft · 30 November 2026
+
+Branch `codex/mexico-translation`. Source English commit `1574c009ddc253a16e8b6fd50ebd6ddf18f4e98f`. Compared all 23 English articles with main at `dd507ca6f0fbed973b6fcee9f702cf3e5c00f1f0`. Each language contains 23 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
+
+The cross-language checks cover MXN and foreign-currency comparisons, the nationality of the passport holder, departure country, destination, regional advisory scope, and per-person and shared prices.
+
+The two itinerary models use six nights in the highlands and nine nights from Mexico City to the Caribbean. The optional tenth night is priced separately. Search terms were supplied from the translated copy for the trip-cost and accommodation guides, which lacked English keyword lists. The English customs source note in the money guide repeats the declaration requirement. The underlying threshold remains a combined sum, and the direction of travel matters.
+
+The normal build and validator passed (420 pages, 244 indexable). All 23 English guide URLs were present. The 322 translated articles were absent from the normal output and sitemaps. All 336 translated article and hub previews rendered. The unit suite ran 345 tests with one skip and no failures. The final edits restored Cozumel in a Danish title and clarified the ferry day and mainland night before the return flight in Spanish, Italian and Norwegian itinerary summaries.
+
+The structural checker and number-format patch check ran separately for every language. Structural warnings include lexical negation or number-expression candidates. Register and language detections are reported as candidates. Independent review and publication decisions remain pending.
+
+| Language | Guides | Errors | Structural warnings | Number patches | Short | Register candidates | Other-language candidates |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 23 | 0 | 11 | 0 | 0 | 0 | 0 |
+| fr | 23 | 0 | 18 | 0 | 0 | 0 | 1 |
+| it | 23 | 0 | 24 | 0 | 0 | 0 | 0 |
+| es | 23 | 0 | 31 | 0 | 0 | 26 | 0 |
+| sv | 23 | 0 | 19 | 0 | 0 | 0 | 0 |
+| nl | 23 | 0 | 8 | 0 | 0 | 0 | 7 |
+| da | 23 | 0 | 14 | 0 | 0 | 41 | 0 |
+| no | 23 | 0 | 13 | 0 | 0 | 0 | 0 |
+| fi | 23 | 0 | 33 | 0 | 0 | 0 | 0 |
+| pl | 23 | 0 | 17 | 0 | 0 | 0 | 0 |
+| pt | 23 | 0 | 12 | 0 | 0 | 0 | 0 |
+| cs | 23 | 0 | 33 | 0 | 0 | 0 | 0 |
+| hu | 23 | 0 | 8 | 0 | 0 | 92 | 0 |
+| ro | 23 | 0 | 13 | 0 | 0 | 0 | 1 |
+
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
 **Status: all 23 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `84bb800`. Merged in [PR #30](https://github.com/YukiIkemori/latamvela/pull/30) as `405ee98`; translation starts from it.
