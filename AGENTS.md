@@ -13,7 +13,8 @@ files through `CLAUDE.md` and `.claude/skills/`.
 3. The skill for your task (below). Open its `SKILL.md` and follow it step by step; files in its
    `briefs/` folder are ready-made instructions for parallel workers.
 
-Countries (Yuki, 2026-11-29): `peru`, `chile`, `argentina`, `brazil`, `colombia` (editorial order).
+Countries (Yuki, 2026-11-29): `peru`, `chile`, `argentina`, `brazil`, `colombia` (editorial order); added 2026-11-30:
+`mexico`, `costa-rica`, `ecuador`, `bolivia`, `guatemala`, `panama` (priority order; brief `docs/batch-2026-11-30-english-brief.md`).
 Research for each country (entry, seasons, transport, budget, safety, solo female travel, 2027 festivals,
 where to stay, affiliate fit, sources, open questions; checked 2026-11-29) is in `YukiIkemori/others`,
 `research/south-america/<country>/`. It is a starting point, not a source: re-open every official page it

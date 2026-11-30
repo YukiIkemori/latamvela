@@ -39,11 +39,14 @@ RETIRED_ARCHIVE = ROOT / POLICY.get('retiredArchive', '')
 FRONT_IMAGES = json.loads((ROOT / 'site' / 'image-licenses.json').read_text())
 GEO = {'peru': ('Peru', (-81.4, -68.6, -18.4, 0.1)), 'chile': ('Chile', (-109.5, -66.4, -56.0, -17.4)),
        'argentina': ('Argentina', (-73.6, -53.6, -55.1, -21.7)), 'brazil': ('Brazil', (-74.0, -28.8, -33.8, 5.3)),
-       'colombia': ('Colombia', (-81.8, -66.8, -4.3, 13.4))}
+       'colombia': ('Colombia', (-81.8, -66.8, -4.3, 13.4)), 'mexico': ('Mexico', (-118.5, -86.5, 14.4, 32.8)),
+       'costa-rica': ('Costa Rica', (-87.2, -82.5, 5.4, 11.3)), 'ecuador': ('Ecuador', (-92.1, -75.1, -5.1, 1.7)),
+       'bolivia': ('Bolivia', (-69.7, -57.4, -23.0, -9.6)), 'guatemala': ('Guatemala', (-92.3, -88.2, 13.7, 17.9)),
+       'panama': ('Panama', (-83.1, -77.1, 7.0, 9.7))}
 # content/<region>/ (region-wide guides at /<lang>/<region>/<slug>/, hub /<lang>/<region>/) is checked like a public country,
 # with a bounding box over the whole region; it is not in the country policy.
 ASIA = POLICY.get('regionPages', {}).get('slug', 'south-america')   # region-wide guides (AsiaVela's content/asia/)
-SECTION_GEO = {ASIA: ('', (-18.0, 63.0, 12.0, 43.0))}
+SECTION_GEO = {ASIA: ('', (-118.5, -34.0, -56.5, 33.0))}
 if set(COUNTRY_STATES) != set(GEO):
     raise ValueError(f'Country policy must list every country exactly once: {sorted(COUNTRY_STATES)}')
 if set(COUNTRY_STATES.values()).difference({'public', 'hidden', 'retired'}):

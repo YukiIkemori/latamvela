@@ -1,5 +1,5 @@
 {
- "note": "Explicit codes come from the English monetary text and costSummary currencies. Aliases reflect notation used in those guides; a bare dollar sign remains ambiguous. Symbols are matched longest first so HK$ and NT$ are never counted as a second dollar sign. No ISO-code inference from arbitrary capitals. LatamVela added AED, OMR, JOD, EGP, MAD and TRY (with QAR, BHD, ILS for cross-border mentions) on 2026-11-28; aliases are those common in English travel writing and must be checked against the first guides. LatamVela added PEN (S/), CLP, ARS, BRL (R$) and COP, with BOB, UYU and PYG for cross-border mentions, on 2026-11-29; CLP, ARS and COP have no alias because a bare $ stays ambiguous.",
+ "note": "Explicit codes come from the English monetary text and costSummary currencies. Aliases reflect notation used in those guides; a bare dollar sign remains ambiguous. Symbols are matched longest first so HK$ and NT$ are never counted as a second dollar sign. No ISO-code inference from arbitrary capitals. LatamVela added AED, OMR, JOD, EGP, MAD and TRY (with QAR, BHD, ILS for cross-border mentions) on 2026-11-28; aliases are those common in English travel writing and must be checked against the first guides. LatamVela added PEN (S/), CLP, ARS, BRL (R$) and COP, with BOB, UYU and PYG for cross-border mentions, on 2026-11-29; CLP, ARS and COP have no alias because a bare $ stays ambiguous. MXN, CRC (₡), GTQ and PAB (B/.) were added on 2026-11-30 for Mexico, Costa Rica, Guatemala and Panama (Ecuador and Panama price in USD; Bolivia uses BOB); MXN and GTQ have no alias because $ and Q are ambiguous.",
  "currencies": {
   "$": [],
   "AED": [
@@ -31,6 +31,9 @@
    "RMB"
   ],
   "COP": [],
+  "CRC": [
+   "₡"
+  ],
   "DKK": [],
   "EGP": [
    "LE"
@@ -41,6 +44,7 @@
   "GBP": [
    "£"
   ],
+  "GTQ": [],
   "HKD": [
    "HKD$",
    "HK$"
@@ -75,12 +79,16 @@
    "MOP$"
   ],
   "MVR": [],
+  "MXN": [],
   "MYR": [
    "RM"
   ],
   "NOK": [],
   "NPR": [],
   "OMR": [],
+  "PAB": [
+   "B/."
+  ],
   "PEN": [
    "S/",
    "S/."

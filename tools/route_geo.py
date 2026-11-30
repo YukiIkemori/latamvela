@@ -10,7 +10,7 @@ only the clipped, rounded output is. Re-run only to widen the area or add lakes.
 import json, sys
 from pathlib import Path
 
-BOX = (-82.5, -56.5, -34.0, 13.5)   # lon/lat window covering every LatamVela country and its neighbours (mainland South America, Panama and the Caribbean coast; Rapa Nui is outside)
+BOX = (-118.5, -56.5, -34.0, 33.0)   # lon/lat window covering every LatamVela country and its neighbours (Mexico and Central America to Cape Horn, the Galápagos and the Caribbean coast; Rapa Nui is outside). Widened 2026-11-30 for Mexico, Costa Rica, Guatemala and Panama.
 OUT = Path(__file__).resolve().parent.parent / 'site' / 'geo' / 'land.json'
 
 

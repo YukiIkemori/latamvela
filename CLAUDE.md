@@ -19,13 +19,16 @@ them as models once they exist.
 
 ## Countries and paths
 
-- Countries (Yuki, 2026-11-29): `peru`, `chile`, `argentina`, `brazil`, `colombia`. Their order is
+- Countries (Yuki, 2026-11-29): `peru`, `chile`, `argentina`, `brazil`, `colombia`; added 2026-11-30 (Yuki):
+  `mexico`, `costa-rica`, `ecuador`, `bolivia`, `guatemala`, `panama` (that priority order). Their order is
   `SLUGS` in `site/generate.py` (card colours follow it); their state (`hidden` / `public`) is
   `site/country-policy.json`. Slugs never change after a country is public.
 - Region-wide guides (AsiaVela's `/asia/`): `content/south-america/`, served at `/<lang>/south-america/<slug>/`
   with a hub at `/<lang>/south-america/`; month guides are `where-to-go-in-south-america-<month>`
   (`country-policy.json` `regionPages`).
 - English editions of all five countries are assigned to Codex (Yuki, 2026-11-29), Peru first in the editorial order.
+  The six added countries are also Codex's (2026-11-30); their lineups are `docs/<country>-plan.md` and the shared
+  brief is `docs/batch-2026-11-30-english-brief.md`. Home page groups: South America, and Mexico and Central America.
 
 ## Skills and handover (shared with Codex through `AGENTS.md`)
 
