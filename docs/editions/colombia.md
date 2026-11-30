@@ -1,5 +1,34 @@
 # Colombia edition log
 
+## Translation draft · 30 November 2026
+
+Branch `codex/colombia-translation`. Source English commit `1a2a01172c3e3a968160a2178101e9a532ea037c`. Compared all 21 English articles with main at `1574c009ddc253a16e8b6fd50ebd6ddf18f4e98f`. Each language contains 21 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
+
+The cross-language checks cover COP and foreign-currency comparisons, the nationality of the passport holder, departure country, destination, regional advisory scope, and per-person and shared prices.
+
+All 294 guide previews and 14 country hubs rendered with the production templates. Normal generate/validate passed (420 pages, 244 indexable). The 21 English article URLs were present and all 294 translated article URLs were absent from the normal build and sitemaps. The source tree for all 21 English articles remained identical to the checked main.
+
+The number formatter proposed punctuation changes to a literal Colombian menu price ($38.600) and numbered legal provisions (including 2.12). These retain the source notation. Language detection flagged Dutch prose naming Colombian food and Romanian prose with Spanish place names. Register and negation candidates are recorded below for independent review. The accepted trip-cost guide has a Bogotá-only search keyword despite pricing a three-city route. The English source remains unchanged.
+
+The structural checker and number-format patch check ran separately for every language. Structural warnings include lexical negation or number-expression candidates. Register and language detections are reported as candidates. Independent review and publication decisions remain pending.
+
+| Language | Guides | Errors | Structural warnings | Number suggestions retained | Short | Register candidates | Other-language candidates |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 21 | 0 | 8 | 5 | 0 | 0 | 0 |
+| fr | 21 | 0 | 3 | 5 | 0 | 0 | 0 |
+| it | 21 | 0 | 41 | 5 | 0 | 0 | 0 |
+| es | 21 | 0 | 16 | 5 | 0 | 13 | 0 |
+| sv | 21 | 0 | 9 | 5 | 0 | 0 | 0 |
+| nl | 21 | 0 | 0 | 3 | 0 | 0 | 1 |
+| da | 21 | 0 | 5 | 5 | 0 | 26 | 0 |
+| no | 21 | 0 | 0 | 5 | 0 | 0 | 0 |
+| fi | 21 | 0 | 9 | 5 | 0 | 0 | 0 |
+| pl | 21 | 0 | 6 | 5 | 0 | 0 | 0 |
+| pt | 21 | 0 | 6 | 5 | 0 | 0 | 0 |
+| cs | 21 | 0 | 18 | 5 | 0 | 0 | 0 |
+| hu | 21 | 0 | 13 | 5 | 0 | 65 | 0 |
+| ro | 21 | 0 | 3 | 5 | 0 | 0 | 2 |
+
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
 **Status: all 21 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `1faf845`. Merged in [PR #12](https://github.com/YukiIkemori/latamvela/pull/12) as `b7eb406` (b7eb4061d902e0611425ee952f6160ff445db29f); translation starts from it.
@@ -151,3 +180,30 @@ An independent reader scored all 21 original drafts. The author completed one re
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
+
+## 2026-11-30 Translation precheck and review (Claude)
+
+**Status: all 14 languages `reviewed`** (21 guide overlays each; `reviewedAt` 2026-11-30). `liveLanguages` stays `["en"]`, so the translated pages are built noindex until Yuki adds a language. Translator: ChatGPT (Codex), draft PR #39. Reviewer: Claude (main account), same method as Brazil with the strict counting rule from the start.
+
+Method: mechanical checks (translation_check 0 errors in every language; translation_numbers again proposed only the literal menu price "$38.600" and the numbered legal provisions "2.3" / "2.12", rejected as before) -> one full-fidelity reviewer per language over all 21 guides and country.json, using the Brazil misreading list -> one fresh reviewer per language: 150-row residual sample (seed `6631`, drawn after the fidelity fixes; acceptance at most 5 real errors, at most 1 booking-critical; every meaning change counted) plus a sweep of every short field and of the hard sentences found in any language. All 14 failed that sample, so every language got a second full review by a new worker and a new sample (seed `7742`). Swedish and Dutch failed 7742 on the booking-critical limit only and passed a third sample (seed `9133`). A last cross-language check of seven recurring strings fixed 12 more strings (da, no, de, cs).
+
+| Language | Fidelity fixes (booking) | Sample 6631 | 2nd full review (booking) | Sample 7742 | Result |
+| --- | ---: | --- | ---: | --- | --- |
+| de | 77 (20) | 12 (3) fail | 30 (6) | 2 (0) | pass |
+| fr | 41 (19) | 12 (1) fail | 40 (5) | 3 (1) | pass |
+| it | 58 (17) | 8 (1) fail | 54 (14) | 3 (0) | pass |
+| es | 55 (28) | 10 (2) fail | 70 (3) | 2 (0) | pass |
+| sv | 46 (10) | 10 (2) fail | 47 (12) | 2 (2) fail; 9133: 0 (0) | pass |
+| nl | 47 (7) | 8 (2) fail | 59 (6) | 5 (4) fail; 9133: 1 (0) | pass |
+| da | 40 (11) | 19 (3) fail | 101 (22) | 2 (1) | pass |
+| no | 44 (9) | 9 (4) fail | 70 (19) | 2 (0) | pass |
+| fi | 53 (13) | 12 (3) fail | 45 (5) | 0 (0) | pass |
+| pl | 61 (14) | 9 (0) fail | 45 (13) | 1 (0) | pass |
+| pt | 67 (15) | 8 (2) fail | 42 (9) | 5 (1) | pass (at limit) |
+| cs | 60 (7) | 20 (10) fail | 53 (8) | 1 (1) | pass |
+| hu | 58 (18) | 10 (1) fail | 72 (10) | 4 (1) | pass |
+| ro | 57 (40) | 11 (2) fail | 61 (16) | 1 (1) | pass |
+
+Recurring misreadings (check these in the next country): "before taxes / VAT / loading fares / the international flight" rendered as a time instead of "excluding"; "closes on Mondays, including holiday Mondays" widened to every public holiday; "closes on Mondays and on Tuesdays after a public holiday" rendered so both days depend on the holiday; "starting fare" calqued as a flag-fall or initial price; the metro "COP 4,400 for the bearer/occasional profile" read as the card price instead of the fare per ride; Canada "says to / directs ... by air" softened to "recommends"; directions added to neutral items (COMBUSES "San Diego airport service", "Rionegro transfer", "private airport transfer", "Book airport and evening rides"); "shared room" / "for two sharing" / "two-bed room" read as a dorm, a bed type or a price per bed; "the outbound car ... confirm the return fare" read as the ride back; "ride home / journey home" (to the hotel) read as the trip home from Colombia; "in either direction" / "on either system" read as a total for both; "match driver and vehicle to the booking" weakened to "compare"; "stay outside the stadium area" read as lodging outside it; "a restaurant stop around the gate" read as gate hours; Villa Alta's second floor moved onto the entrance; "Ask your carrier how to collect the card before boarding" with "before boarding" on "ask"; "Feria" as a trade fair; "commercial centre" as a shopping mall; "Bocagrande towers" as fortress towers; "exposed fortification" (no shade) as unprotected; "crab rice, made with coconut rice" as two rices; "Christmas services" as church services; "after dark" as dusk; "London return" as the flight back to London; short fields dropping "compare", "right", "dates", "main", "Colombia's", "verifiable entrance", "emergency", "staffed", "safer", "passport eligibility", "entry fees" and "plan an island stay".
+
+English edits made during the review (meaning unchanged): `best-time-colombia` faqs[3].a and sources[5].supports and `colombia-7-days` sections[2].paragraphs[0] and sources[21].supports now say "including holiday Mondays" instead of the ambiguous "including public holidays" (the museums close every Monday, also when it is a holiday), as the Gold Museum lines already did. `cartagena` sections[2].paragraphs[0] "Villa Alta’s Centro entrance is on the second floor" now reads "Villa Alta in Centro is on the second floor", matching where-to-stay (the property occupies the second floor). Open: "second floor" is translated literally; if the property means the Colombian "segundo piso" (one floor above the ground floor), European readers may count one floor too many. Recheck against the property page before publication.
