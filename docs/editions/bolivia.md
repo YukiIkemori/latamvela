@@ -116,3 +116,30 @@ is still to come.
   coming back to a room you chose yourself".
 - de, fr, it, es, sv, nl, da, no, fi and pt were prechecked by Codex before it stopped (commits "Add
   checked … Bolivia translation drafts"); they were not re-read here.
+
+## 2026-11-30 Translation review (Claude)
+
+**Status: all 14 languages `reviewed`** (17 guide overlays each; `reviewedAt` 2026-11-30). `liveLanguages` stays `["en"]`, so the translated pages are built noindex until Yuki adds a language. Translator: Codex (draft PR #50); pl/cs/hu/ro precheck finished by Claude in another thread. Reviewer: Claude, a separate thread, none of the workers being the translator or the prechecker.
+
+Method: mechanical checks (translation_check 0 errors in every language; translation_numbers again proposed only the climate-table identifiers "4.3–4.7", not applied; 0 short strings; register candidates read as false positives) -> full fidelity review of the ten languages the precheck had not read (two fresh readers per language) -> one fresh reader per language: strict 150-row residual sample (seed `3301`; acceptance at most 5 real errors and at most 1 booking-critical, every meaning change counted) plus every title, description, searchIntent, answer and FAQ question -> the five languages that failed got a second full review by new readers and a new sample (seed `4402`); French failed again (6 rows), got a third full review and passed seed `5503` -> three cross-language sweeps of every translation of the English sentences misread in any language (about 60 sentences, all 14 languages).
+
+| Language | 1st full review (booking) | Sample 3301 | 2nd full review (booking) | Resample | Cross-language fixes | Result |
+| --- | ---: | --- | ---: | --- | ---: | --- |
+| de | 26 (4) | 5 (1) | – | – | 27 | pass (at limit) |
+| fr | 14 (2) | 6 (2) fail | 20 (3); 3rd: 38 (11) | 4402: 6 (1) fail; 5503: 1 (0) | 0 | pass |
+| it | 27 (1) | 6 (1) fail | 31 (9) | 4402: 5 (0) | 28 | pass (at limit) |
+| es | 29 (1) | 2 (0) | – | – | 34 | pass |
+| sv | 33 (2) | 3 (2) fail | 12 (2) | 4402: 1 (0) | 10 | pass |
+| nl | 26 (2) | 4 (1) | – | – | 27 | pass |
+| da | 34 (1) | 3 (1) | – | – | 18 | pass |
+| no | 23 (8) | 3 (2) fail | 23 (6) | 4402: 1 (0) | 18 | pass |
+| fi | 26 (4) | 4 (1) | – | – | 12 | pass |
+| pl | precheck 30 (3) | 2 (2) fail | 24 (4) | 4402: 3 (1) | 29 | pass |
+| pt | 31 (3) | 3 (0) | – | – | 33 | pass |
+| cs | precheck 25 (0) | 4 (1) | – | – | 29 | pass |
+| hu | precheck 33 (1) | 5 (1) | – | – | 19 | pass (at limit) |
+| ro | precheck 19 (0) | 1 (0) | – | – | 36 | pass |
+
+Recurring misreadings (check these in the next country): "starting fare / tariff / prices" calqued as an initial, departure or flag-fall price (should be the lowest "from" price); "nightly / per night" tariffs as night-time rates; "dated" rate or ticket as "outdated"; "before entry fees" as a time instead of "excluding"; "either filling at BOB 12" as both together; "The lake operator" as an operator based at the lake; "fake taxi drivers and fake police" losing the second "fake"; "Salar de Uyuni and Potosí mine tours" losing "tours" (37 strings in six languages) and "well-established" losing "well"; "highways through it" (Chapare) narrowed to main roads; "full British citizen passports" as ordinary/regular passports; "especially if the flight is your connection home" and "a tight airport connection" as a change of planes; "Leave that road route out of a Santa Cruz connection" as a flight layover; "Give up a sightseeing day before risking a blocked road" as a time order instead of "rather than"; "Canada / the UK says to" softened to "recommends"; "while road access is disrupted" hardened to closed; "If the driver appears impaired" as merely unfit; "after dark" as dusk or sunset; "regular, sometimes fatal, accidents" as scheduled; "especially on overnight services" as "at night"; "rainy season" as "while it rains"; "For a visit later in the fair" as a second visit; "Keep any 2027 hold refundable" as an order to book; "ride the Red Line for BOB 3 on the first line" as "Line 1 costs 3"; "A weekend morning works better than an afternoon arrival" narrowed to weekend times; "The reserve appears on the three-day product" as the fee being included; "Copacabana room extra" as a separate room; "the mint" as "the coin" (da); "twin" and "Twin/double" collapsed into one room type; "The biggest upgrade" as the biggest extra cost; "This is a room subtotal" with an added "only"; the UK Foreign, Commonwealth & Development Office losing "Development".
+
+No English edits were made. Checked and left: the where-to-stay answer's "at the lake, a hotel double with breakfast is listed at BOB 470" is right (Hotel Gloria Copacabana lists BOB 470, as Hotel Gloria La Paz does).

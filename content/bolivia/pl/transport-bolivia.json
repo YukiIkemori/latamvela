@@ -5,8 +5,8 @@
  "name": "Podróżowanie po Boliwii",
  "province": "Boliwia",
  "title": "Transport w Boliwii: loty, autokary i kolejki linowe w La Paz",
- "description": "Porównaj lot i nocny autokar do Uyuni, przeprawę przez jezioro, taryfy kolejek linowych w La Paz oraz dojazd na lotnisko w Sucre.",
- "searchIntent": "Porównaj lot i nocny autokar do Uyuni, przeprawę przez jezioro, taryfy kolejek linowych w La Paz oraz dojazd na lotnisko w Sucre.",
+ "description": "Porównaj lot lub nocny autokar do Uyuni, przeprawę przez jezioro, taryfy kolejek linowych w La Paz oraz dojazd na lotnisko w Sucre.",
+ "searchIntent": "Porównaj lot lub nocny autokar do Uyuni, przeprawę przez jezioro, taryfy kolejek linowych w La Paz oraz dojazd na lotnisko w Sucre.",
  "intro": "Na trasie z La Paz do Sucre trudnym punktem jest zdążenie na początek wycieczki z Uyuni. Opóźniony autokar lub odwołany lot może kosztować cię miejsce w pojeździe. Jeśli przyjeżdżasz dla wycieczki na solnisko, spędź noc w mieście przed wyjazdem.",
  "answer": "Leć z El Alto do Uyuni, jeśli na twój termin są miejsca. Opublikowana taryfa BoA zaczyna się od 825 BOB od osoby, a maksymalna referencyjna cena biletu według regulatora wynosi 1 445 BOB z opłatą lotniskową. Nocny autokar to odrębna opcja drogowa. W La Paz standardowe opublikowane ceny kolejki linowej to 3 BOB za pierwszą linię i 2 BOB za przesiadkę.",
  "duration": "Wybierz według dnia podróży i dalszego połączenia",
@@ -82,7 +82,7 @@
   },
   {
    "label": "Boliviana de Aviación – komunikat o krajowych taryfach lotniczych",
-   "supports": "Opublikowana cena początkowa i maksymalna referencyjna na La Paz–Uyuni, bez informacji o dostępności miejsc na konkretny dzień."
+   "supports": "Opublikowana najniższa cena („od”) i maksymalna referencyjna na La Paz–Uyuni, bez informacji o dostępności miejsc na konkretny dzień."
   },
   {
    "label": "Todo Turismo – pytania pasażerów",
@@ -155,8 +155,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-12-01",
-  "translator": "ChatGPT (Codex)"
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-11-30"
  }
 }
