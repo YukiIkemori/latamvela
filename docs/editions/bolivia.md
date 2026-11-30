@@ -1,0 +1,59 @@
+# Bolivia English edition
+
+## Writing handoff · 30 November 2026
+
+Stage `english-drafted`, branch `codex/bolivia-english`. The writing checkout started from `034a717bf46c9013d905e81113e5d1f22441a5ce`, the merge of PR #16. After saving the draft, the branch merged `origin/main` at `ac1bb50f453271e82948bf0cbf3bc3a05a42ad21` (PR #17). Its regional hub is `/latin-america/` and its month prefix is `where-to-go-in-latin-america-`. No Bolivia article needed a regional URL migration. The only shared content change is the Bolivia advisory-directory entry.
+
+The [lineup](../bolivia-plan.md) and [country writing brief](../bolivia-writing-brief.md) cover eleven planning guides, five destination guides and one itinerary. See [the registry](../../content/bolivia/registry.json) for all 17 slugs. The regular production build keeps the drafts off their article URLs. The author left the independent precheck and acceptance fields for subsequent reviewers.
+
+### Decisions that affect a booking
+
+- **Passports and health documents.** The visa guide pairs the embassy's country groups with Decree 5497, which moved eight nationalities, including the United States, to Group I. It keeps Group II applications distinct from Group III advance authorisation. Stay and extension instructions are attributed to the passport addressed by the issuing authority. The lodging registration and customs declaration have separate purposes. The UK, Canada and the US CDC give different descriptions of yellow-fever border documentation. Bolivia's health ministry also has requirements for travel to designated risk areas. A traveller's origin, transit and lowland itinerary all belong in the consular enquiry. [Decree 5497](https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992) · [Entry guide sources](../../content/bolivia/en/entry-bolivia.json)
+- **The route.** All five destination guides were retained. Leave the Chapare and the Brazilian frontier out of the overland plan. La Paz's three nights are split around a night in Copacabana so that the evening lake-bus return and flight to Uyuni are on separate days. The remaining nights are two in Uyuni town, one in Potosí and two in Sucre. The one-day salt excursion fits the two town nights. The separate ten-night budget adds a three-day salar circuit with two lodge nights and omits the lake. For Potosí, the suggested visit is the mint and city centre. A working mine is optional and its hazards are explained. [Itinerary](../../content/bolivia/en/bolivia-10-days.json) · [Budget](../../content/bolivia/en/bolivia-trip-cost.json)
+- **The fare offered and the bill at the gate.** Bolivia Hop's overnight lake product excludes the room, meals and the Yumani community charge. Posada Rossy distinguishes the BOB 350 day without Incahuasi from the BOB 400 day including its entry. The three-day Spanish-driver package starts at BOB 2,000 per person, with entrances extra. Keep those separate from the price and inclusions of a different company's Chile transfer. BoA publishes a La Paz–Uyuni starting fare and a reference maximum. The booking page showed a bot challenge, so a dated seat, departure time and bags for this trip remain open. [Bolivia Hop](https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/) · [Posada Rossy](https://www.rossyuyuni.com/tours/) · [BoA tariff](https://www.boa.gob.bo/wp-content/uploads/2026/01/COMUNICADO-BOA-TARIFAS.pdf)
+- **Money, fuel and blockades.** BCB table 224-26 gives 11.90 bolivianos per US dollar for 30 November 2026. Use a bank or card quote for the actual amount paid. On 17 June 2026 YPFB reported that blockades delayed fuel tankers serving La Paz and El Alto. No past report establishes the availability of fuel, an open road or a crossable border on the travel date. UK, Canadian, German, French and US advisories were read. [BCB](https://www.bcb.gob.bo/librerias/indicadores/otras/otras_imprimir2.php?qaa=2026&qdd=28&qmm=11) · [YPFB](https://www.ypfb.gob.bo/index.php/node/585) · [Health and safety sources](../../content/bolivia/en/health-and-safety-bolivia.json)
+- **Hotels, food and events.** The stay guide identifies three properties in each of five areas. Published hotel tariffs apply to the room type and occupancy cited. Same-date availability, taxes and cancellation terms across all 15 require separate quotes. Several hotel sites supply a room description without a public amount. Festival traditions and annual observances are distinguished from a ticketed 2027 programme. Future admission times, access to the Potosí mint during roof work, access down to the Cal Orck’o tracks and sailings to community land are separate decisions. See each guide's review notes.
+
+### Photos and offers
+
+All 68 Bolivia photographs have a checked Commons source page, named subject, credit and commercial-use licence or CC0 dedication. Each has a 1200 px and an 800 px WebP rendition. The photo editor opened the 68 smaller renditions, checked their credits and compared hashes with existing editions. No source file is reused and no difference-hash pair was within eight bits. The [photo ledger](../../content/bolivia/photos.json) records the individual licences and conversions. The drafts have no photo-approval date. Product listings are optional booking links. Live availability, operator credentials on the travel date and dated checkout prices remain for independent review.
+
+### Reproducing the two budgets
+
+The budget guide compares the same ten nights for two people, 15–25 January 2027. Its price table includes eight separately paid room nights and two lodge nights in the three-day circuit. Recalculating from the quoted rooms, meals, transfers, tickets and tour prices gives the following amounts in BOB. The international flight, unquoted local rides, drinks and applicable fees are additional. The Parador weekend offer includes the Sucre airport transfer.
+
+| For two sharing | Saver | Mid-range | Private tour |
+| --- | ---: | ---: | ---: |
+| Eight room nights | 1,450 | 2,450 | 5,861 |
+| Meals and drinks outside the tour | 2,214 | 2,574 | 2,824 |
+| Domestic transport and priced transfers | 4,624 | 4,674 | 4,594 |
+| Circuit, museum visits, route entries and data | 4,760 | 5,560 | 14,260 |
+| Priced subtotal | 13,048 | 15,258 | 27,539 |
+| With 10% for incidentals, rounded | 14,353 | 16,784 | 30,293 |
+| Per person sharing, rounded | 7,177 | 8,392 | 15,147 |
+
+In the nine-night itinerary, the illustrated rooms alone total BOB 1,920 for two. Changing the lake stay, the salar excursion or the number of nights changes the comparison. For both examples the January rooms and flights still need a same-date quote.
+
+### Maps and draft rendering
+
+The nine-night [route map](../../content/bolivia/routemaps/bolivia-10-days.json) is in the itinerary's normal location. The three additional department maps are prepared for the first-trip, season and accommodation guides. The production validator requires a published article for each file in the runtime area-map directory, so their checked files and exact destination paths are [staged with the map research](../research/area-maps/bolivia-drafts/README.md). A mobile reader test rendered the staged maps through the guide template. The production country stays hidden.
+
+The festival guide has no dated 2027 ticket or event hotel searches. The calendar has no Bolivia event rows, and a first-nights box in the shared booking configuration requires a published gateway hotel base. Add those rows only when the relevant organiser dates and release requirements are met.
+
+### Validation and remaining checks
+
+The article and map revision is `6970e991dae6e4d35b0302d12a31ce8dff30ac94` on `codex/bolivia-english`. The edition log is the final documentation commit on [draft PR #21](https://github.com/YukiIkemori/latamvela/pull/21). The original 17 slugs and their booking decisions are all present.
+
+| Writer-stage check | Result |
+| --- | --- |
+| Generate and validate with origin `https://latamvela.com` | 284 pages, 0 indexable. No production Bolivia article URL or sitemap. |
+| Standard unit suite | 343 tests run, 1 skipped, 0 failures. |
+| Edition lint, including URL mode | 17 articles, 0 errors, 0 warnings, 0 info. The URL sweep separately reported 13 non-2xx responses. |
+| Per-article release check | All 17 returned only the missing `review.factCheckedOn` release error. The independent reviewer owns that date. |
+| Reader preview | Opened 17 of 17 guides from the country hub through the regular English templates in Chromium at 390 px. Verified headings, page width, photos, source links and rendered credits. Opened the itinerary map and the three staged department maps in the draft preview. |
+| Prices and lodging | Recomputed the three budget columns and both night counts. The stay guide has public room amounts for 9 of 15 properties. Six require a direct quote. |
+| Source dates | 215 source entries across 17 guides, 127 distinct source URLs. All have `checkedOn`, and all guide sections have `asOf`. |
+
+The final URL sweep returned HTTP 403 for Universidad para el Desarrollo y la Innovación and YPFB, 406 for the London embassy visa-group table, 500 for the consular portal, 502 for two Hotel Gloria sites, and 522 for the Banco Central cultural foundation. Six HTTP 503 responses covered two La Paz municipal pages, the BoA tariff, the official gazette and two UNESCO documents. The affected articles identify the specific links. Two earlier 404s were removed and the relevant claims narrowed or sourced elsewhere. Viator product matches are based on the listing title and URL; the URL checker skips that domain.
+
+**For the independent reader.** Check same-date fares, bags, room taxes and January inventory before using either price example as a quote. Oruro Carnival and Gran Poder still need the organisers' 2027 procession dates and seat tariffs. The annual 24 January start of Alasita does not establish the 2027 closing date or hours. Check the intended travel history with a consulate for yellow-fever documents; check ABC, the operator and local communities for same-day roads, island access and salar conditions. Review the Potosí mint's opening during works and access to the Cal Orck’o tracks before promising either visit. The five named destinations are retained. No destination replacement was required.
