@@ -1,5 +1,65 @@
 # Mexico edition log
 
+## 2026-11-30 Translation precheck and review (Claude)
+
+**Status: all 14 languages `reviewed`** (23 guide overlays each and the country hub; `reviewedAt` 2026-11-30). `liveLanguages` stays `["en"]`, so the translated pages are built noindex until Yuki adds a language. Translator: ChatGPT (Codex), draft PR #48 from English `1574c00` (Mexico English unchanged since). Reviewer: Claude (main account), the Colombia method with the strict counting rule, planning two full reviews from the start.
+
+Method: mechanical checks (0 errors; the es/da/hu register candidates were all false positives) -> one full-fidelity reviewer per language over all 23 guides and country.json, with the misreading list from Chile, Brazil and Colombia -> a second full review per language by a new worker that first checked every misread English sentence found in round 1 in its own language -> one fresh reviewer per language: 150-row residual sample (seed `4417`; at most 5 real errors and at most 1 booking-critical, every meaning change counted) plus a sweep of every title, description and searchIntent and of the round-2 misreadings. German, Czech and Danish failed that sample and got a third full review and a new sample (seeds `5525`, `5524`, `5523`). Two cross-language checks then took every booking-critical sentence found by any sample or third review into all other languages.
+
+| Language | Review 1 (booking) | Review 2 (booking) | Sample 4417 | Review 3 (booking) | Resample | Result |
+| --- | ---: | ---: | --- | ---: | --- | --- |
+| de | 41 (15) | 42 (17) | 6 (1) fail | 6 (3) | 5525: 5 (0) | pass (at limit) |
+| fr | 38 (12) | 23 (7) | 2 (1) | | | pass |
+| it | 31 (14) | 37 (16) | 2 (1) | | | pass |
+| es | 20 (3) | 34 (21) | 2 (1) | | | pass |
+| sv | 47 (23) | 24 (11) | 2 (0) | | | pass |
+| nl | 11 (9) | 31 (23) | 2 (0) | | | pass |
+| da | 42 (13) | 63 (40) | 3 (2) fail | 16 (5) | 5523: 0 (0) | pass |
+| no | 30 (5) | 45 (19) | 0 (0) | | | pass |
+| fi | 25 (13) | 16 (3) | 3 (1) | | | pass |
+| pl | 37 (20) | 30 (17) | 1 (1) | | | pass |
+| pt | 20 (6) | 37 (27) | 5 (0) | | | pass (at limit) |
+| cs | 25 (6) | 32 (13) | 5 (3) fail | 35 (9) | 5524: 1 (0) | pass |
+| hu | 25 (8) | 17 (7) | 3 (1) | | | pass |
+| ro | 29 (14) | 30 (19) | 1 (0) | | | pass |
+
+Sweeps and cross-language checks after the samples fixed about 220 more strings (2-17 per language in the sweeps; 0-8 per language in each cross-language check).
+
+Recurring misreadings (check these in the next country): "MXN 530 before transport, guiding or food" and every other "before X" in a price total rendered as a time instead of "excluding"; "return transport / a return transfer / a Mexico City return / ordinary adult visitor return / Reserve a return from Valladolid" (round trip) read as the way back, and "arrange the return / ride back" (to the hotel) read as the trip home; directions added to neutral items ("Cancún airport coach", "Its airport services connect with", "airport pickup", "Which airport should my transfer use?", "a Mexico City ticket", "the Chetumal transfer", "Oaxaca airport transfers", "Can I use the Playa coach to reach a Cancún flight?"); "Felipe Ángeles (NLU) needs its own pickup" read as a ride to NLU; "Canada says to carry the record", "The UK says to be very cautious after dark", "Germany says to avoid second- and third-class buses", "France asks visitors to keep close to the Zócalo" softened to "recommends"; "for two sharing a room / six shared hotel nights" read as a dorm; "The nine-night mid-range total of MXN 20,830 each" read as a nightly rate; "Its web package ... includes American breakfast at MXN 1,000" (the price belongs to the package); "Choosing MXN alone does not settle either fee" (settle = remove); "An early reserved return transfer" read as booked early; "Playa is one hour ahead of Valladolid" read as distance; "outward trip" read as leaving the country; "interterminal hours"; "the Moon Pyramid closed until further notice" put in the past; "Before buying a long return ticket" (= for a long stay); "Plan the southern arrival" read as arriving from the south; "Book a daylight ADO coach" read as booking in daylight; "exposed" paths (no shade) read as unprotected; "Keep this route on the west side of Oaxaca" read as a fact about Highway 190; "service" (charge) read as serving; "ride-hailing apps" shortened to "apps"; short fields dropping "festivals", "right", "named", "Peninsula", "real", "Great", "medical", "entry", "tourist" and "season".
+
+Open (English, meaning unchanged, not edited): `solo-female-travel-mexico` sources[5].supports "ADO city transport" is ambiguous (it means ADO coaches into the city, as sections[0].paragraphs[1] says); the Finnish and Hungarian misreading came from it. Portuguese uses você forms throughout (checked for tu forms as on Costa Rica; Bolivia pt on main also clean).
+
+Checker note: the currency check reads "MXN 950 per adult in 2026 and MXN 1,050 in 2027" (bacalar) as three MXN amounts; Hungarian passes only with "MXN 950, 2026-ban; 2027-ben MXN 1050".
+
+## Translation draft · 30 November 2026
+
+Branch `codex/mexico-translation`. Source English commit `1574c009ddc253a16e8b6fd50ebd6ddf18f4e98f`. Compared all 23 English articles with main at `dd507ca6f0fbed973b6fcee9f702cf3e5c00f1f0`. Each language contains 23 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
+
+The cross-language checks cover MXN and foreign-currency comparisons, the nationality of the passport holder, departure country, destination, regional advisory scope, and per-person and shared prices.
+
+The two itinerary models use six nights in the highlands and nine nights from Mexico City to the Caribbean. The optional tenth night is priced separately. Search terms were supplied from the translated copy for the trip-cost and accommodation guides, which lacked English keyword lists. The English customs source note in the money guide repeats the declaration requirement. The underlying threshold remains a combined sum, and the direction of travel matters.
+
+The normal build and validator passed (420 pages, 244 indexable). All 23 English guide URLs were present. The 322 translated articles were absent from the normal output and sitemaps. All 336 translated article and hub previews rendered. The unit suite ran 345 tests with one skip and no failures. The final edits restored Cozumel in a Danish title and clarified the ferry day and mainland night before the return flight in Spanish, Italian and Norwegian itinerary summaries.
+
+The structural checker and number-format patch check ran separately for every language. Structural warnings include lexical negation or number-expression candidates. Register and language detections are reported as candidates. Independent review and publication decisions remain pending.
+
+| Language | Guides | Errors | Structural warnings | Number patches | Short | Register candidates | Other-language candidates |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 23 | 0 | 11 | 0 | 0 | 0 | 0 |
+| fr | 23 | 0 | 18 | 0 | 0 | 0 | 1 |
+| it | 23 | 0 | 24 | 0 | 0 | 0 | 0 |
+| es | 23 | 0 | 31 | 0 | 0 | 26 | 0 |
+| sv | 23 | 0 | 19 | 0 | 0 | 0 | 0 |
+| nl | 23 | 0 | 8 | 0 | 0 | 0 | 7 |
+| da | 23 | 0 | 14 | 0 | 0 | 41 | 0 |
+| no | 23 | 0 | 13 | 0 | 0 | 0 | 0 |
+| fi | 23 | 0 | 33 | 0 | 0 | 0 | 0 |
+| pl | 23 | 0 | 17 | 0 | 0 | 0 | 0 |
+| pt | 23 | 0 | 12 | 0 | 0 | 0 | 0 |
+| cs | 23 | 0 | 33 | 0 | 0 | 0 | 0 |
+| hu | 23 | 0 | 8 | 0 | 0 | 92 | 0 |
+| ro | 23 | 0 | 13 | 0 | 0 | 0 | 1 |
+
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
 **Status: all 23 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `84bb800`. Merged in [PR #30](https://github.com/YukiIkemori/latamvela/pull/30) as `405ee98`; translation starts from it.
