@@ -2,7 +2,7 @@
 
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
-**Status: all 19 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `835cee2`. Merge commit: see PR "LatamVela Ecuador: review the English edition"; translation starts from it.
+**Status: all 19 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `835cee2`. Merged in [PR #24](https://github.com/YukiIkemori/latamvela/pull/24) as `2eae327` (2eae32722b0c9f89e5eb373f2e77b522247d6b52); translation starts from it.
 
 **Measured first** ([audit](../precheck/ecuador/audit.md)): verify 60 quotes (seed 3011), 40-claim recheck (seed 41107) 33 agree, 4 miss (attribution; fixed), 3 blocked.
 
