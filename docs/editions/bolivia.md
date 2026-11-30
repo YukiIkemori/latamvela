@@ -79,3 +79,40 @@ The translation branch is `codex/bolivia-translation` ([draft PR #50](https://gi
 At translation content commit `f548b72dd6a055bdae07f6b83b2757068e9d82fb`, all 14 country hubs were present. Article counts out of 17 were de 17, fr 17, it 17, es 17, sv 17, nl 17, da 17, no 17, fi 17, pl 15, pt 17, cs 16, hu 11, ro 11. Article overlays carry the translator’s `translated` stamp. Full-edition precheck is in progress.
 
 Cross-language checks restored the Bolivia tourist visa group and yellow-fever wording in entry metadata, and removed a direction added to the final airport transfer in the safety guide. The budget accounts for eight separately costed room nights across the towns and two lodge nights included in the Uyuni circuit. The local number checker proposed changing table identifiers 4.3–4.7 in the climate source to decimal commas. The identifiers retain the original dots.
+
+## 2026-11-30 Translation precheck finished (Claude)
+
+Codex ran out of quota while prechecking pl, cs, hu and ro, so Claude finished the precheck on the same
+branch (`codex/bolivia-translation`, draft PR #50). Statuses stay `translated`; the independent review
+is still to come.
+
+- **Mechanical checks, all 14 languages:** `translation_check.py` 0 errors in every language (17 overlays
+  each). `translation_numbers.py` proposed 14 changes, all to the climate table identifiers "4.3–4.7" in
+  `best-time-bolivia` `sources[0].supports`; they are table numbers, so they were not applied.
+  `translation_qa.py`: 0 short strings in every language. Register candidates (es 35, da 40, hu 52, others
+  ≤5) were read: all false positives (es "cruce" = crossing and subjunctives, da "i" = in, hu verb endings
+  such as "majd", "halad"). The "other language" hits are tables and quoted Spanish.
+- **Independent full fidelity review of pl, cs, hu, ro** (every string of the 17 guides and country.json,
+  two groups per language, one fresh reader per group, none of them the translator):
+
+| Lang | Strings read | Real errors fixed | Booking-critical |
+| --- | ---: | ---: | ---: |
+| pl | 1,465 | 30 | 3 |
+| cs | 1,407 | 25 | 0 |
+| hu | ~1,636 | 33 | 1 |
+| ro | ~2,750 | 19 | 0 |
+
+  Booking-critical examples: pl "a mainland base for Isla del Sol" read as a base on the island; pl "ask
+  at the departure point about the return" read as the route back; hu "The foreign reserve fee alone is
+  BOB 150" read as "only 150".
+- **Name consistency:** hu "Tiquinai-szoros" and "Német Szövetségi Külügyi Hivatal" in every guide; ro
+  taxi sign "pe acoperișul mașinii" (was "plafon", a ceiling); cs "průliv Tiquina".
+- **English sentences that were misread and are worth checking in the other ten languages:** "advises
+  against all but essential travel" (read as recommending essential travel), "passport groups" (as visa
+  groups), "fake taxi drivers and fake police" (second "fake" dropped), "no night travel in Sud Lípez
+  without an authorised agency" (advice turned into a legal ban), "especially if the flight is your
+  connection home" (an extra change of planes added), "Which ticket should I price before the hotel in
+  Uyuni?", "keep the lake and fly home from La Paz", "the one-day salt-flat outing gives you the option of
+  coming back to a room you chose yourself".
+- de, fr, it, es, sv, nl, da, no, fi and pt were prechecked by Codex before it stopped (commits "Add
+  checked … Bolivia translation drafts"); they were not re-read here.
