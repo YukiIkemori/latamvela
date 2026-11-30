@@ -42,8 +42,8 @@ country is published. Requested from dots on 2026-11-30 (relay event 045df4ec).
 - [x] (dots, 2026-11-30) Workload Identity for the two deploy workflows on `main` and the repository variables
       `FIREBASE_PROJECT_ID`, `FIREBASE_SITE_ID`, `GCP_WIF_PROVIDER`, `GCP_SERVICE_ACCOUNT`.
 - [ ] [dots/Yuki] Connect latamvela.com and www (www → bare domain).
-- [ ] [dots] GA4 property and measurement ID, Clarity project, Klook site AID for latamvela.com; declare
-      latamvela.com in Stay22 (with www). Put the IDs in `site/partners.json`.
+- [x] GA4 G-5EGSG5Q66D, Clarity zlizaoji39, Klook site AID 145705 in `site/partners.json`; latamvela.com and www
+      added in Stay22 (dots, 2026-11-30).
 - [ ] Terms, privacy, contact and editorial policy: copied from MenaVela (same operator); confirm before launch.
 - [ ] Search Console (domain + 15 language prefixes), Bing, IndexNow at launch.
 
