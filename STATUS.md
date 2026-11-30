@@ -13,7 +13,8 @@ dots receives requests through the relay.
   15 languages (needs the same independent language check as the first five).
 - Languages: the same 15 as AsiaVela and MenaVela (en de fr it es sv nl da no fi pl pt cs hu ro).
 - Domain: latamvela.com (registered by Yuki, 2026-11-29). Repository: YukiIkemori/latamvela.
-- Region pages: `/<lang>/south-america/`. Brand: LatamVela.
+- Region pages: `/<lang>/latin-america/` (renamed from `/south-america/` by Yuki's choice, 2026-11-30, before
+  anything was public; no redirects needed). Brand: LatamVela.
 - English editions of all five countries: Codex (Yuki, 2026-11-29), from the research in
   `YukiIkemori/others` `research/south-america/`. Editorial order there: Peru, Chile, Argentina, Brazil, Colombia.
 
@@ -29,7 +30,7 @@ dots receives requests through the relay.
       South America in 15 languages. Written by the same agent in every language: needs an independent language check.
 - [x] Site-wide `X-Robots-Tag: noindex` back in `site/firebase.json` until launch.
 - [ ] Region copy still MenaVela's in 15 languages: the theme hubs (`site/themes.json`, paths already
-      `south-america-*`), the festival calendar and entry table page copy (`site/calendar.json`,
+      `latin-america-*`), the festival calendar and entry table page copy (`site/calendar.json`,
       `site/entry-table.json`), and any Ramadan/Eid wording in them. Rewrite before the first country goes public.
 - [x] Logo mark and icons: L mark (header, favicon, touch icon, 512 logo), 2026-11-30.
 - [ ] Sister-site footer line names AsiaVela only (`ui.json` `sisterSite`): decide whether to add MenaVela.
