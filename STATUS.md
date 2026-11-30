@@ -1,5 +1,11 @@
 # LatamVela status
 
+**2026-11-30: live in English** (Yuki: English first). All eleven countries `public`, `liveLanguages: ["en"]`,
+site-wide noindex removed. Front photos, share images and thumbnails made; budget data (`costSummary`) for every
+trip-cost guide; theme hub copy rewritten in English (the other 14 languages still carry MenaVela's theme copy: rewrite
+with the translations). Not built yet: the festival calendar and the entry-requirements table (no rows; the pages
+and their links appear once rows exist). Peru translation sent to Codex on 2026-11-30 (relay 92062db8).
+
 Updated 2026-11-29. Steps follow MenaVela's build guide ("menavela 構築説明書（AsiaVela方式）" and
 `docs/handoff-to-asiavela.md` in `YukiIkemori/menavela`). [Yuki] / [dots] marks work that needs an account;
 dots receives requests through the relay.

@@ -92,6 +92,9 @@ if set(COUNTRY_STATES) != set(SLUGS):
 if set(COUNTRY_STATES.values()).difference({'public', 'hidden', 'retired'}):
     raise ValueError(f'Unknown country states: {sorted(set(COUNTRY_STATES.values()))}')
 PUBLIC_SLUGS = [slug for slug in SLUGS if COUNTRY_STATES[slug] == 'public']
+# Languages whose pages may be indexed (LatamVela launched English-first on 2026-11-30, Yuki). Pages in the other
+# languages are still built, but stay noindex and out of hreflang and the sitemaps until the language is added here.
+LIVE_LANGS = POLICY.get('liveLanguages') or list(LANGS)
 HIDDEN_SLUGS = [slug for slug in SLUGS if COUNTRY_STATES[slug] == 'hidden']
 RETIRED_SLUGS = [slug for slug in SLUGS if COUNTRY_STATES[slug] == 'retired']
 PAGE_SLUGS = [slug for slug in SLUGS if COUNTRY_STATES[slug] != 'retired']
@@ -753,6 +756,8 @@ def short_desc(desc, limit=160, over=200):
 def shell(lang, path, title, desc, body, country=None, indexable=False, lastmod=None, og_type='website', og_image=None, jsonld=(), footer_credits='', extra_meta='', alternates=None, viator=False):
     """alternates: languages in which this page (same path after /<lang>/) is complete."""
     d = LANGS[lang]
+    indexable = indexable and lang in LIVE_LANGS
+    alternates = [l for l in (alternates or ()) if l in LIVE_LANGS]
     canonical = ORIGIN + path
     desc = short_desc(desc)
     head = ['<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
@@ -915,7 +920,7 @@ def cards(lang, skip=None, home=False):
 
 def landing(lang, root, indexable):
     global ROOT_INTRO
-    ROOT_INTRO = f'Source-checked travel guides to {n_countries(len(PUBLIC_SLUGS))} in Latin America in {len(LANGS)} languages. Choose your language to start.'
+    ROOT_INTRO = f'Source-checked travel guides to {n_countries(len(PUBLIC_SLUGS))} in Latin America' + (f' in {len(LIVE_LANGS)} languages' if len(LIVE_LANGS) > 1 else '') + '. Choose your language to start.'
     d = LANGS[lang]
     gate = ''
     if root:
@@ -2137,6 +2142,8 @@ def cal_langs():
 
 
 def _cal_langs():
+    if not CAL['rows']:   # no festival rows yet (LatamVela's English-first launch, 2026-11-30): no calendar page or links
+        return []
     return [l for l in UI_LANGS if l in CAL['langs'] and all(
         l in r['name'] and cal_sources(r) and all(
             isinstance(x, dict) and isinstance(x.get('label'), dict) and x['label'].get(l)
@@ -2548,6 +2555,8 @@ def entry_langs():
 
 
 def _entry_langs():
+    if not ENTRY['rows']:   # no entry rows yet: no table page or links
+        return []
     return [l for l in UI_LANGS if l in ENTRY['langs'] and all(l in r[k] for r in ENTRY['rows'] for k in ('visa', 'before', 'passport') if r[k])]
 
 

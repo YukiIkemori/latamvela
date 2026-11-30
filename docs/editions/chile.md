@@ -96,3 +96,7 @@ Generation and validation used origin `https://latamvela.com`. The ordinary buil
 All 343 unit tests ran, with one skipped. Edition lint, including its link pass, returned zero errors and zero warnings in the article content. The individual release checker returned exit 1 on every draft solely because independent `factCheckedOn` was empty. That gate remains with the acceptor.
 
 The final link pass reported 12 HTTP 403 responses (nine Nominatim lookups, the ChileAtiende PDF, SAG’s form and SKY), 4 HTTP 406 responses (Fundación Pablo Neruda, Terrantai and two Forestal pages), and one HTTP 503 response (SernamEG). These link-check results are separate from the direct source reads. Source records and guide notes distinguish confirmed contents, access limits and facts that still require a booking. The claims validator reported zero problems.
+
+## 2026-11-30 English live
+
+Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.

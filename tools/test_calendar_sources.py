@@ -19,6 +19,10 @@ generate = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(generate)
 import validate
 
+# These tests describe the rules once every language is live; LatamVela's own policy may list only some
+# (English-first launch, 2026-11-30), so pin the full set here.
+validate.LIVE_LANGS = validate.LANGS
+
 
 def source(url='https://events.example.gov/holidays?year=2027&lang=en', title='Official holidays', checked='2026-10-21'):
     return {'url': url, 'label': {lang: f'{lang}: {title}' for lang in generate.LANGS}, 'checkedOn': checked}
@@ -270,3 +274,21 @@ class TwelveGoPlaces(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class EnglishFirstLaunch(unittest.TestCase):
+    def test_empty_entry_table_builds_no_page_and_passes(self):
+        table = dict(validate.ENTRY, rows=[])
+        with patch.object(validate, 'ENTRY', table), patch.object(validate, 'PUBLIC_COUNTRIES', frozenset({'peru'})), \
+             patch.object(validate, 'errors', []):
+            self.assertEqual(validate.check_entry({}), [])
+            self.assertEqual(validate.errors, [])
+
+    def test_missing_translation_is_not_an_error_in_a_language_that_is_not_live(self):
+        cal = calendar()
+        del cal['rows'][1]['name']['de']
+        with patch.object(validate, 'CAL', cal), patch.object(validate, 'PUBLIC_COUNTRIES', frozenset({'japan'})), \
+             patch.object(validate, 'LIVE_LANGS', ('en',)), patch.object(validate, 'errors', []), \
+             patch.object(validate, 'check_entry', return_value=[]):
+            validate.check_calendar({'japan/festivals-and-events-japan': {}})
+            self.assertFalse([x for x in validate.errors if 'calendar de' in x])

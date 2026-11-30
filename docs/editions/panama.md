@@ -43,3 +43,7 @@ The separate 30 March–9 April 2027 cost example buys ten nights and one domest
 | Reader rendering | The private preview used the production country and article renderers with draft data supplied in memory. Chromium followed each of 18 links from the country hub at 390 and 1280 pixels. The noindex directive, photo decode, credits, source sections, budget table, two itinerary SVGs and horizontal extent passed. Both itinerary maps were visually inspected. |
 
 The three supplementary regional overview maps were built from five OpenStreetMap features and Natural Earth administrative regions. Their English and German previews passed at desktop and mobile widths. The canonical validator rejects active area-map files for unpublished guides. The [Panama map specification](../research/area-maps/regions-panama.json) retains the inputs; the comparison articles and both itinerary maps can be read at the writing stage. Once the three guides qualify, run `python3 tools/area_map_build.py docs/research/area-maps/regions-panama.json` with Shapely 2, then `python3 tools/area_map_labels.py panama SLUG` for `first-trip-panama`, `best-time-panama` and `where-to-stay-panama`. No publication flag or validator was changed to enable a map.
+
+## 2026-11-30 English live
+
+Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
