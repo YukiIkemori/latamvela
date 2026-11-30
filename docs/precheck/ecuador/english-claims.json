@@ -200,15 +200,15 @@
    "note": "Annex 1 also prints TUNGURAHUA BAÑOS BAÑOS PICHINCHA QUITO QUITO INTERPROVINCIAL $ 6,11 $3,05. Direct PDF from official tariff index read using pdftotext."
   },
   {
-   "id": "banos:87f51479947e",
+   "id": "banos:a88e67bb7c03",
    "slug": "banos",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "France advises against intercity public transport; book a daylight transfer if following that advice.",
+   "sentence": "France advises against intercity public transport, so book a daylight private transfer.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/equateur/conseils-aux-voyageurs-securite",
-   "evidence": "Le transport en commun interurbain n’est pas toujours fiable et est déconseillé : les chauffeurs de bus conduisent souvent de manière dangereuse, occasionnant de nombreux accidents de la route. Les passagers peuvent être volés,",
-   "note": "The French Ministry establishes the advisory. Daylight private transfer is the author's recommendation."
+   "source": "https://www.diplomatie.gouv.fr/.../conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/.../conseils-aux-voyageurs-securite : 'Le transport en commun interurbain ... est déconseillé'; Canada travel.gc.ca: 'Avoid using local or intercity public buses' (wording was conditional, looser than both)",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "banos:ee3c566ef242",
@@ -486,15 +486,15 @@
    "note": ""
   },
   {
-   "id": "best-time-ecuador:399800c259c5",
+   "id": "best-time-ecuador:6631c20d6e5b",
    "slug": "best-time-ecuador",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "Following flooding on Santa Cruz and the emergency declaration on 31 October 2026, UK advice reported disruption on the road to Baltra airport.",
+   "sentence": "Following flooding on Santa Cruz and the emergency declaration on 31 October 2026, UK advice reported road closures and disruption to travel to Baltra airport.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance",
-   "evidence": "Heavy rains have caused flooding on Santa Cruz Island, prompting Gobierno Galapagos to declare an emergency on 31 October. Road closures, power outages, and disruptions to travel to Baltra Airport have been reported.",
-   "note": ""
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance:",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance: 'Road closures, power outages, and disruptions to travel to Baltra Airport have been reported.' It does not name a specific road.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "best-time-ecuador:5fb149c5c15c",
@@ -717,6 +717,17 @@
    "note": ""
   },
   {
+   "id": "cotopaxi-and-quilotoa:32ce8f20f7b8",
+   "slug": "cotopaxi-and-quilotoa",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "The UK advises hiring an accredited guide or tour operator for hiking in Ecuador; Llullu Llama’s walking guide describes local and certified guides for the loop.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/safety-and-security",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/ecuador/safety-and-security : 'If you’re hiking or mountaineering in Ecuador ... Hire an accredited guide or tour operator'; Llullu Llama PDF offers guides/horses via lodges",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "cotopaxi-and-quilotoa:f4590fdbc52b",
    "slug": "cotopaxi-and-quilotoa",
    "path": "sections[3].paragraphs[0]",
@@ -761,17 +772,6 @@
    "note": "The tour’s same page says every Monday, and lists Quito pickup points and return."
   },
   {
-   "id": "cotopaxi-and-quilotoa:37340d5ef57a",
-   "slug": "cotopaxi-and-quilotoa",
-   "path": "faqs[0].a",
-   "sentence": "A lodge night requires its own transport arrangements.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://daytoursecuador.com/1-day-cotopaxi-quilotoa/",
-   "evidence": "We can drop you off at a public transport point or arrange a private transfer.",
-   "note": "In context of the standard day tour returning to Quito: alternate transportation must be arranged with the provider. The article does not claim separate payment."
-  },
-  {
    "id": "cotopaxi-and-quilotoa:1a8cd60d3a45",
    "slug": "cotopaxi-and-quilotoa",
    "path": "faqs[1].q",
@@ -794,15 +794,15 @@
    "note": "Question only. The answer is assessed separately. "
   },
   {
-   "id": "cuenca:50c6949e7b36",
+   "id": "cuenca:fbd461f0c6a6",
    "slug": "cuenca",
    "path": "answer",
-   "sentence": "For Cajas, there is no day-entry fee and the park manager lists USD 1.50 for the bus from Cuenca to Toreadora.",
+   "sentence": "For Cajas, there is no day-entry fee and the park manager lists USD 1.50 for the bus from Cuenca to Toreadora, but Canada advises avoiding intercity public buses, so a booked daylight driver is the simpler choice.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.etapa.net.ec/gestion-ambiental/parque-nacional-cajas/visitar-el-pnc/accesos/",
-   "evidence": "$ 1,50 hasta el refugio de la Toreadora.",
-   "note": "The same manager's fee table separately states “Ingreso de Visitantes al Parque Exonerado”: https://www.etapa.net.ec/gestion-ambiental/parque-nacional-cajas/visitar-el-pnc/tasas-y-valores/"
+   "source": "https://travel.gc.ca/destinations/ecuador",
+   "evidence": "https://travel.gc.ca/destinations/ecuador says \"Avoid using local or intercity public buses.\"",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "cuenca:067e7879b22d",
@@ -904,15 +904,15 @@
    "note": ""
   },
   {
-   "id": "cuenca:97568713dbaf",
+   "id": "cuenca:e4a1ff411301",
    "slug": "cuenca",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "France advises against intercity public transport.",
+   "sentence": "France advises against intercity public transport, and Canada advises avoiding intercity public buses.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/equateur/conseils-aux-voyageurs-securite",
-   "evidence": "Le transport en commun interurbain n’est pas toujours fiable et est déconseillé",
-   "note": ""
+   "source": "https://travel.gc.ca/destinations/ecuador",
+   "evidence": "https://travel.gc.ca/destinations/ecuador says \"Avoid using local or intercity public buses.\"",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "cuenca:3108bcf7ffb3",
@@ -1223,15 +1223,15 @@
    "note": "Council provides a downloadable QR and airport validation; https://galapagos.gob.ec/informacion-de-interes-para-la-llegada-a-las-islas/ separately instructs visitors to keep the TCT until departure."
   },
   {
-   "id": "ecuador-10-days:9bf90e51c615",
+   "id": "ecuador-10-days:ff686dd618ff",
    "slug": "ecuador-10-days",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "You can file the separate ABG goods declaration online up to 72 hours before the flight.",
+   "sentence": "Each traveller over 18 must also file the separate ABG goods declaration online; the form opens 72 hours before the flight.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://abgalapagos.gob.ec/galapagos-retira-el-formulario-fisico-de-declaracion-juramentada-de-mercancias/",
-   "evidence": "se lo puede realizar con 72 horas antes del viaje.",
-   "note": "A filing window, not a 72-hour deadline."
+   "evidence": "https://abgalapagos.gob.ec/galapagos-retira-el-formulario-fisico-de-declaracion-juramentada-de-mercancias/ : the digital DJM replaces the paper form for 'todos los pasajeros mayores de 18 años' from 31 Jan 2026; 'se lo puede realizar con 72 horas antes del viaje'; QR or registration number shown to inspectors at Baltra or San Cristóbal.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "ecuador-10-days:77229c96dca0",
@@ -1322,15 +1322,15 @@
    "note": "Airport taxi USD 25. National park quotes bus 5 and taxi 30 on the opposite shore on https://galapagos.gob.ec/informacion-de-interes-para-la-llegada-a-las-islas/. These are two agencies’ estimates, not a quote."
   },
   {
-   "id": "ecuador-10-days:a6820512c6b2",
+   "id": "ecuador-10-days:589c0124f9c1",
    "slug": "ecuador-10-days",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "An October flood disrupted the Baltra road, and more flooding affected Puerto Ayora in November 2026.",
+   "sentence": "After the 31 October 2026 flood emergency, the UK reported road closures and disruption to travel to Baltra Airport; further flooding on 21 November affected Puerto Ayora and a stretch of the Baltra road.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/11/SITREP-Nro.-2-Lluvias_Santa-Cruz_21.11.2026-al-25.11.2026-1.pdf",
-   "evidence": "Por lluvias suscitadas en la tarde del 24/11/2026, se reportó una inundación",
-   "note": "SITREP names Puerto Ayora and records November events. https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance dates the separate emergency to 31 October and reports road and airport disruption."
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance:",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance: \"Road closures, power outages, and disruptions to travel to Baltra Airport have been reported\" after the 31 October emergency; SITREP No. 2 (gestionderiesgos.gob.ec) records overflow on \"vía a Baltra 4 ½\" on 21 November, Puerto Ayora most affected parish.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "ecuador-10-days:13c7163d3e50",
@@ -1837,6 +1837,17 @@
    "source": "https://ecuador.travel/en/what-to-eat/",
    "evidence": "Otavalo's 24 de Mayo Market invites you to savor the local identity through iconic dishes.",
    "note": "Peguche is listed separately under Paradas habituales on https://dacartours.com/rutas/quito-otavalo/. Combining stops is an editorial option."
+  },
+  {
+   "id": "ecuador-7-days:526658c6db25",
+   "slug": "ecuador-7-days",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "For independent bus travel the transport guide covers the northern Carcelén terminal, but Canada advises avoiding intercity public buses, so the tour’s own transport or a booked daylight driver is the simpler choice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/ecuador",
+   "evidence": "https://travel.gc.ca/destinations/ecuador says \"Avoid using local or intercity public buses.\"",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "ecuador-7-days:13fab905725f",
@@ -2785,15 +2796,15 @@
    "note": "Editorial instruction or topic heading."
   },
   {
-   "id": "entry-ecuador:6573dc4664fa",
+   "id": "entry-ecuador:313940bcf240",
    "slug": "entry-ecuador",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "Brazilian tourists have different stay rules: Ecuador’s immigration service lists up to 180 days for South American nationals admitted in the tourist category.",
-   "kind": "number",
+   "sentence": "Brazilian tourists have different stay rules: Article 56 of the Organic Law on Human Mobility, as reformed in 2025, allows South American tourists up to 180 days in the year counted from their first entry.",
+   "kind": "date",
    "verdict": "ok",
    "source": "https://www.asambleanacional.gob.ec/es/system/files/ro_ley_ref_a_la_ley_de_movilidad.pdf",
-   "evidence": "Para los turistas suramericanos el plazo de permanencia será de hasta ciento ochenta días",
-   "note": "Art. 56. The annual period starts at first entry. This includes Brazil; bilateral terms apply where specific."
+   "evidence": "Registro Oficial 151, reformed Art. 56, p.16: turistas sudamericanos \"hasta ciento ochenta días\"",
+   "note": "Acceptance sample miss fixed (attribution to the law); page 16 read by the acceptance worker."
   },
   {
    "id": "entry-ecuador:cd1feb8607f8",
@@ -2862,15 +2873,15 @@
    "note": "USD 482 / 3 = 160.666…, rounded to USD 160.67. The 2026 wage is also reported by the Presidency: https://www.comunicacion.gob.ec/el-gobierno-de-daniel-noboa-acoge-el-pedido-de-los-trabajadores-el-salario-basico-subira-a-usd-500/"
   },
   {
-   "id": "entry-ecuador:4a0db9aa27b5",
+   "id": "entry-ecuador:2674b2939196",
    "slug": "entry-ecuador",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "Decree 538 sets out a USD 500 wage from 1 January 2027.",
+   "sentence": "Decree 538 directs the labour ministry to set a USD 500 wage from 1 January 2027.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.trabajo.gob.ec/wp-content/uploads/2026/11/Decreto_Ejecutivo_No._538_20261023221211.pdf",
-   "evidence": "a partir del 1 de enero de 2027",
-   "note": "Article 1 directs the ministry to set the wage at USD 500 from this date."
+   "evidence": "https://www.trabajo.gob.ec/wp-content/uploads/2026/11/Decreto_Ejecutivo_No._538_20261023221211.pdf (Art. 1: directs the Labour Minister to put the USD 500 wage from 1 Jan 2027 to the National Labour and Wages Council and issue the ministerial agreement)",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "entry-ecuador:7f13c1d717b1",
@@ -2972,6 +2983,17 @@
    "note": "The same article lists TCT, round trip and invitation from a temporary or permanent resident, and the council's FAQ specifies repeat visits: https://www.gobiernogalapagos.gob.ec/preguntas-y-respuestas-frecuentes-control-migratorio-tct/"
   },
   {
+   "id": "entry-ecuador:278e556e620e",
+   "slug": "entry-ecuador",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Each traveller over 18 must also complete the Galápagos Biosecurity Agency’s goods declaration online; the form opens 72 hours before travel.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://abgalapagos.gob.ec/galapagos-retira-el-formulario-fisico-de-declaracion-juramentada-de-mercancias/:",
+   "evidence": "https://abgalapagos.gob.ec/galapagos-retira-el-formulario-fisico-de-declaracion-juramentada-de-mercancias/: declaration for \"todos los pasajeros mayores de 18 años\", now digital only, can be filled \"con 72 horas antes del viaje\".",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "entry-ecuador:892fae62d9f2",
    "slug": "entry-ecuador",
    "path": "sections[4].paragraphs[1]",
@@ -3038,15 +3060,15 @@
    "note": "Inclusive threshold in SENAE's air-passenger guidance. Row 33 is the FAQ question checked against the answer."
   },
   {
-   "id": "entry-ecuador:bd9ed58c1f72",
+   "id": "entry-ecuador:c00262f5f497",
    "slug": "entry-ecuador",
    "path": "faqs[3].a",
-   "sentence": "Keep the transit card, return booking, lodging proof or invitation, and insurance details with you.",
+   "sentence": "Keep the transit card, the biosecurity declaration code, return booking, lodging proof or invitation, and insurance details with you.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
-   "evidence": "travel health insurance, which is mandatory for foreign tourists",
-   "note": "Galapagos Islands subsection also lists hotel booking or host invitation, return flight and a copy of the TCT."
+   "source": "https://abgalapagos.gob.ec/galapagos-retira-el-formulario-fisico-de-declaracion-juramentada-de-mercancias/:",
+   "evidence": "https://abgalapagos.gob.ec/galapagos-retira-el-formulario-fisico-de-declaracion-juramentada-de-mercancias/: declaration for \"todos los pasajeros mayores de 18 años\", now digital only, can be filled \"con 72 horas antes del viaje\".",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "festivals-and-events-ecuador:90ac7b2c0d60",
@@ -3445,15 +3467,15 @@
    "note": "All prices are per vehicle, and are the same whether you're arriving in Baños or heading out."
   },
   {
-   "id": "first-trip-ecuador:0ea73876216f",
+   "id": "first-trip-ecuador:eaa58dd335c3",
    "slug": "first-trip-ecuador",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "The 31 October 2026 flood emergency on Santa Cruz disrupted access to Baltra airport.",
+   "sentence": "After the 31 October 2026 flood emergency on Santa Cruz, the UK reported road closures and disruption to travel to Baltra airport.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance",
-   "evidence": "Heavy rains have caused flooding on Santa Cruz Island, prompting Gobierno Galapagos to declare an emergency on 31 October. Road closures, power outages, and disruptions to travel to Baltra Airport have been reported.",
-   "note": ""
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance:",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance: \"Road closures, power outages, and disruptions to travel to Baltra Airport have been reported\" after the 31 October emergency; SITREP No. 2 (gestionderiesgos.gob.ec) records overflow on \"vía a Baltra 4 ½\" on 21 November, Puerto Ayora most affected parish.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "first-trip-ecuador:b84cd5ba6305",
@@ -3830,15 +3852,15 @@
    "note": "The same fee table gives USD 20 for national and foreign visitors."
   },
   {
-   "id": "galapagos:d5e24646c5ca",
+   "id": "galapagos:4e9020e19a42",
    "slug": "galapagos",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "Travellers over 18 can complete the separate ABG goods declaration online from 72 hours before travel.",
+   "sentence": "Every traveller over 18 must also complete the separate ABG goods declaration online; the form opens 72 hours before travel.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://abgalapagos.gob.ec/galapagos-retira-el-formulario-fisico-de-declaracion-juramentada-de-mercancias/",
-   "evidence": "se lo puede realizar con 72 horas antes del viaje",
-   "note": "ABG names all incoming passengers over 18 and digital-only registration from 31 January 2026."
+   "evidence": "https://abgalapagos.gob.ec/galapagos-retira-el-formulario-fisico-de-declaracion-juramentada-de-mercancias/ : the digital DJM replaces the paper form for 'todos los pasajeros mayores de 18 años' from 31 Jan 2026; 'se lo puede realizar con 72 horas antes del viaje'; QR or registration number shown to inspectors at Baltra or San Cristóbal.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "galapagos:341882981565",
@@ -3940,15 +3962,26 @@
    "note": "Park gives USD 5 for bus and USD 30 for the whole taxi. Airport gives 2.50 and 25 respectively: https://ecogal.aero/en/transportation/"
   },
   {
-   "id": "galapagos:859266044761",
+   "id": "galapagos:eaa58dd335c3",
    "slug": "galapagos",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The October flood emergency disrupted the road to Baltra; further flooding affected Puerto Ayora in November 2026.",
+   "sentence": "After the 31 October 2026 flood emergency on Santa Cruz, the UK reported road closures and disruption to travel to Baltra Airport.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/11/SITREP-Nro.-1-Lluvias_Santa-Cruz_21.11.2026-al-23.11.2026.pdf",
-   "evidence": "Puerto Ayora /La Cascada, Arrayanes, La Unión.",
-   "note": "National risk agency report dated 23 November gives the 21 November flood here. UK travel advice separately reports October declaration and Baltra access disruption: https://www.gov.uk/foreign-travel-advice/ecuador"
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance:",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance: \"Road closures, power outages, and disruptions to travel to Baltra Airport have been reported\" after the 31 October emergency; SITREP No. 2 (gestionderiesgos.gob.ec) records overflow on \"vía a Baltra 4 ½\" on 21 November, Puerto Ayora most affected parish.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "galapagos:5dd7d8a60af7",
+   "slug": "galapagos",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Further flooding on 21 November affected Puerto Ayora and a stretch of the Baltra road.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance:",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance: \"Road closures, power outages, and disruptions to travel to Baltra Airport have been reported\" after the 31 October emergency; SITREP No. 2 (gestionderiesgos.gob.ec) records overflow on \"vía a Baltra 4 ½\" on 21 November, Puerto Ayora most affected parish.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "galapagos:1585c4471309",
@@ -4248,15 +4281,15 @@
    "note": ""
   },
   {
-   "id": "health-and-safety-ecuador:2cad11f3b8be",
+   "id": "health-and-safety-ecuador:1d285487c8dc",
    "slug": "health-and-safety-ecuador",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "The November renewal covered none of those cantons.",
+   "sentence": "The November renewal decree names only the eight provinces, although UK and Canadian advice still list those three cantons.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNzI2NzIwYWYtNjUxNS00MmZkLWJmMDYtNjMwZjkzZjlmZDZmLnBkZiJ9",
-   "evidence": "Declarar la inconstitucionalidad de la inclusión de los cantones Camilo Ponce Enríquez, provincia del Azuay; Las Naves, provincia de Bolívar; y La Maná, provincia de Cotopaxi, en el ámbito territorial de la declaratoria.",
-   "note": "Supporting source https://www.registroficial.gob.ec/quinto-suplemento-no-408/ — “532 Se renova por treinta (30) días adicionales la declaratoria del estado de excepción por grave conmoción interna en las provincias de El Oro, Esmeraldas, Guayas, Los Ríos, Manabí, Pichincha, Santa Elena y Santo Domingo de los Tsáchilas,”."
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/ecuador (updated 20 Nov 2026: 'The state of emergency includes the following cantons: La Maná (Cotopaxi province), Las Naves (Bolívar), Camilo Ponce Enriquez (Azuay)'); https://travel.gc.ca/destinations/ecuador (state of exception list includes 'Cotopaxi, in La Maná canton only'); Registro Oficial 5th Suppl. 408 title of Decree 532 names only the eight provinces",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "health-and-safety-ecuador:5e4f7cc294eb",
@@ -4501,15 +4534,15 @@
    "note": "FAQ question; its answer is checked separately."
   },
   {
-   "id": "health-and-safety-ecuador:80bca666259a",
+   "id": "health-and-safety-ecuador:1a15ab6f4386",
    "slug": "health-and-safety-ecuador",
    "path": "faqs[1].a",
-   "sentence": "The November renewal did not include Cotopaxi province.",
+   "sentence": "The November renewal decree names Pichincha but not Cotopaxi province, although UK and Canadian advice still list La Maná canton in western Cotopaxi.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.registroficial.gob.ec/quinto-suplemento-no-408/",
-   "evidence": "532 Se renova por treinta (30) días adicionales la declaratoria del estado de excepción por grave conmoción interna en las provincias de El Oro, Esmeraldas, Guayas, Los Ríos, Manabí, Pichincha, Santa Elena y Santo Domingo de los Tsáchilas,",
-   "note": "Exhaustive geographical scope of the operative decree; Cotopaxi province is absent."
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/ecuador (updated 20 Nov 2026: 'The state of emergency includes the following cantons: La Maná (Cotopaxi province), Las Naves (Bolívar), Camilo Ponce Enriquez (Azuay)'); https://travel.gc.ca/destinations/ecuador (state of exception list includes 'Cotopaxi, in La Maná canton only'); Registro Oficial 5th Suppl. 408 title of Decree 532 names only the eight provinces",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "health-and-safety-ecuador:949035d9abd5",
@@ -4886,15 +4919,15 @@
    "note": "Reverse table row: PICHINCHA QUITO QUITO IMBABURA OTAVALO OTAVALO INTERPROVINCIAL $ 3,59 $1,80. Government-linked ANT annex, both directions."
   },
   {
-   "id": "otavalo:43474fbeaa33",
+   "id": "otavalo:8f6f4a6c7033",
    "slug": "otavalo",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "France advises against intercity public transport for security reasons; a prearranged daylight pickup can take you and your purchases directly to your Quito hotel.",
+   "sentence": "France advises against intercity public transport for security reasons, and Canada advises avoiding intercity public buses.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/equateur/conseils-aux-voyageurs-securite",
-   "evidence": "Le transport en commun interurbain n’est pas toujours fiable et est déconseillé : les chauffeurs de bus conduisent souvent de manière dangereuse, occasionnant de nombreux accidents de la route. Les passagers peuvent être volés,",
-   "note": "France discourages intercity public transport. Direct pickup is an editorial option; the operator sells a private transfer: https://dacartours.com/rutas/quito-otavalo/."
+   "source": "https://travel.gc.ca/destinations/ecuador",
+   "evidence": "https://travel.gc.ca/destinations/ecuador says \"Avoid using local or intercity public buses.\"",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "otavalo:2cd3b63269fe",
@@ -5038,6 +5071,17 @@
    "source": "https://teleferico.com.ec/preguntas-frecuentes/",
    "evidence": "al subir estarás a 4.050 metros sobre el nivel del mar",
    "note": ""
+  },
+  {
+   "id": "quito:2e44c41c2e1c",
+   "slug": "quito",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The onward hike towards Rucu Pichincha takes the operator’s estimate of about three and a half hours and needs suitable weather; go with an experienced guide who knows the route, and turn back from the station if you feel unwell.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://teleferico.com.ec/preguntas-frecuentes/",
+   "evidence": "https://teleferico.com.ec/preguntas-frecuentes/ : Rucu Pichincha walk ~3.5 h, 'si no conoces bien el camino, acompáñate de ... un guía experimentado'; UK FCDO safety page: accidents and hypothermia deaths, 'go with an accredited specialised guide who knows the route'; Germany: Bergtouren nur mit ortskundigen Führern",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "quito:f3afe89794f3",
@@ -5425,6 +5469,17 @@
    "note": ""
   },
   {
+   "id": "transport-ecuador:6237d349da37",
+   "slug": "transport-ecuador",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Canada advises avoiding local public buses, so a booked car is the simpler choice.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/ecuador",
+   "evidence": "https://travel.gc.ca/destinations/ecuador (Transportation > Buses: 'Avoid using local or intercity public buses.')",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "transport-ecuador:a79468732424",
    "slug": "transport-ecuador",
    "path": "sections[0].paragraphs[1]",
@@ -5436,15 +5491,15 @@
    "note": "Same city page identifies “San Francisco: Centro Histórico”."
   },
   {
-   "id": "transport-ecuador:f5c65622796d",
+   "id": "transport-ecuador:0a6031e1a1ce",
    "slug": "transport-ecuador",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "France’s foreign ministry advises against intercity public transport because of road accidents and theft.",
+   "sentence": "France’s foreign ministry advises against intercity public transport because of road accidents and theft, and Canada advises avoiding local and intercity public buses.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/equateur/conseils-aux-voyageurs-securite",
-   "evidence": "Le transport en commun interurbain n’est pas toujours fiable et est déconseillé",
-   "note": "Same paragraph cites bus-driver accidents and theft from passengers."
+   "source": "https://travel.gc.ca/destinations/ecuador",
+   "evidence": "https://travel.gc.ca/destinations/ecuador (Transportation > Buses: 'Avoid using local or intercity public buses.')",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "transport-ecuador:c6f471162b4d",
@@ -5755,6 +5810,17 @@
    "note": "The tariff page's address line specifies Puerto Ayora, Isla Santa Cruz."
   },
   {
+   "id": "where-to-stay-ecuador:7b0b84390aee",
+   "slug": "where-to-stay-ecuador",
+   "path": "answer",
+   "sentence": "Flooding on Santa Cruz has closed roads and disrupted travel to Baltra Airport.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance",
+   "evidence": "UK FCDO: flooding on Santa Cruz island has led to road closures and disruptions to travel to Baltra Airport",
+   "note": "Acceptance fix (Claude, 2026-11-30)."
+  },
+  {
    "id": "where-to-stay-ecuador:330d488d81ba",
    "slug": "where-to-stay-ecuador",
    "path": "answer",
@@ -5819,6 +5885,28 @@
    "source": "https://otavalohotel.com/services-prices/",
    "evidence": "$ 72,90 – Double room",
    "note": "Same operator says “All rooms are situated around the inner courtyard” and “Prices include taxes and breakfast of your choice.”"
+  },
+  {
+   "id": "where-to-stay-ecuador:40f459d3a9a8",
+   "slug": "where-to-stay-ecuador",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Joining a day tour or booking a daylight driver for the return removes the cost and effort of moving luggage for a single night.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/ecuador",
+   "evidence": "https://travel.gc.ca/destinations/ecuador says \"Avoid using local or intercity public buses.\"",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "where-to-stay-ecuador:4fa7d826be3c",
+   "slug": "where-to-stay-ecuador",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Canada advises avoiding intercity public buses, so skip the coach.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/ecuador",
+   "evidence": "https://travel.gc.ca/destinations/ecuador says \"Avoid using local or intercity public buses.\"",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "where-to-stay-ecuador:08eba2236a75",

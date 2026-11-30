@@ -1,5 +1,17 @@
 # Ecuador English edition
 
+## English acceptance — 30 November 2026 (stage `english-reviewed`)
+
+**Status: all 19 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `835cee2`. Merge commit: see PR "LatamVela Ecuador: review the English edition"; translation starts from it.
+
+**Measured first** ([audit](../precheck/ecuador/audit.md)): verify 60 quotes (seed 3011), 40-claim recheck (seed 41107) 33 agree, 4 miss (attribution; fixed), 3 blocked.
+
+**Full-text fact check of all 19 guides** in four packets, booking-critical guides (entry, safety, transport, first trip, Galápagos, cost, money, both itineraries) at the deepest effort, then a cross-guide pattern sweep. About 42 string fixes: Canada's intercity-bus advice wherever a coach is suggested, the Galápagos biosecurity declaration as a requirement, Santa Cruz flooding wording, Decree 532 versus UK/Canadian canton lists, accredited guides for Rucu Pichincha and the Quilotoa loop, South American identity cards, Decree 538 wording, sources repointed to the pages that state the address, two Viator URLs normalised. Ledger after acceptance: 547 claims, 404 ok, 134 general, 9 unverifiable (advice sentences, kept), 0 problems.
+
+**Photos and offers.** Photos rely on the precheck's check of all 76 Commons pages and licences. Viator offers checked by product code in search results only (viator.com blocks scripts): 146543P2, 329441P1, 62552P3 found; 114084P8, 403394P3, 419687P1, 100978P15 and 389221P4 not found in search and need a manual check before launch.
+
+**Open items:** travel.state.gov and aeropuertoquito.aero block scripts (US advisory lines and the airport taxi organisations rest on the writer's reading); Galápagos park fee at exactly age 12; actual 2027 extension charge; Decree 539 text; LATAM and Iberia fares; travel-date operations on Santa Cruz.
+
 ## Independent English precheck · 30 November 2026
 
 Stage: `english-prechecked`. Claude’s full-text acceptance is pending. The independent review started at draft PR #18, branch `codex/ecuador-english`, head `8aeda33bd0ff1f9dc2412e73ab9a9f7ff19e75f6` against base `ac1bb50f453271e82948bf0cbf3bc3a05a42ad21`. The 19 planned slugs, kinds and booking topics are present: 11 planning guides, six destinations and two itineraries. The English articles and registry rows are drafted. Ecuador is hidden.
