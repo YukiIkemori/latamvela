@@ -541,6 +541,17 @@
    "note": ""
   },
   {
+   "id": "corcovado-and-drake-bay:588e5b9727c2",
+   "slug": "corcovado-and-drake-bay",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "In the May–November rainy season Germany warns of sudden flash floods at rivers and waterfalls.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816 : rainy season May–November, sudden flash floods and landslides at waterfalls and rivers",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "corcovado-and-drake-bay:53034d15db21",
    "slug": "corcovado-and-drake-bay",
    "path": "sections[0].paragraphs[1]",
@@ -693,6 +704,39 @@
    "source": "",
    "evidence": "",
    "note": "Editorial route planning or suggested booking action."
+  },
+  {
+   "id": "corcovado-and-drake-bay:3b5180103569",
+   "slug": "corcovado-and-drake-bay",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "SANSA flies between San José and Puerto Jiménez in about 50 minutes.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.flysansa.com/es/destinos/puerto-jimenez",
+   "evidence": "https://www.flysansa.com/es/destinos/puerto-jimenez : direct SJO–Puerto Jiménez flights ~50 min; https://www.visitcostarica.com/where-to-go/protected-areas/corcovado-national-park : Blanco Lobo bus ~9 h, collective truck to Carate 6 a.m. and 1:30 p.m., ~2 h; Canada: avoid travel at night",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "corcovado-and-drake-bay:b4ce044d9998",
+   "slug": "corcovado-and-drake-bay",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "By road, the tourism board lists a direct Transportes Blanco Lobo bus from San José (about 9 hours; choose a daytime departure) and collective trucks from Puerto Jiménez to Carate at 6 a.m. and 1:30 p.m.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.flysansa.com/es/destinos/puerto-jimenez",
+   "evidence": "https://www.flysansa.com/es/destinos/puerto-jimenez : direct SJO–Puerto Jiménez flights ~50 min; https://www.visitcostarica.com/where-to-go/protected-areas/corcovado-national-park : Blanco Lobo bus ~9 h, collective truck to Carate 6 a.m. and 1:30 p.m., ~2 h; Canada: avoid travel at night",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "corcovado-and-drake-bay:7c199d538b89",
+   "slug": "corcovado-and-drake-bay",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "(about 2 hours).",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.flysansa.com/es/destinos/puerto-jimenez",
+   "evidence": "https://www.flysansa.com/es/destinos/puerto-jimenez : direct SJO–Puerto Jiménez flights ~50 min; https://www.visitcostarica.com/where-to-go/protected-areas/corcovado-national-park : Blanco Lobo bus ~9 h, collective truck to Carate 6 a.m. and 1:30 p.m., ~2 h; Canada: avoid travel at night",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "corcovado-and-drake-bay:8488b62c31fd",
@@ -882,15 +926,26 @@
    "note": ""
   },
   {
-   "id": "costa-rica-10-days:9a0bbc372e83",
+   "id": "costa-rica-10-days:266f5270542a",
+   "slug": "costa-rica-10-days",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Germany advises avoiding central San José after dark, so spend the evening at the hotel or use a pre-booked official taxi, and have the luggage ready before breakfast.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816 : 'Meiden Sie das Zentrum von San José bei Dunkelheit'; https://travel.gc.ca/destinations/costa-rica : use official taxis booked ahead",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "costa-rica-10-days:646af5f287b0",
    "slug": "costa-rica-10-days",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "Four intercity transfers start at US$434 together (2 × US$44, US$45, US$69 and US$59).",
+   "sentence": "Four intercity transfers start at US$434 together (two seats each at US$44, US$45, US$69 and US$59).",
    "kind": "price",
-   "verdict": "ok",
-   "source": "https://volcanotravelcostarica.com/shuttle-from-san-jose-airport-to-la-fortuna-shared/",
-   "evidence": "From: $44 Adult / $22 Child",
-   "note": "Recomputed for the two adults: 2 × ($44 Volcano + $45 Green Road + $69 Easy Ride to coast + $59 Easy Ride to SJO) = $434. Advertised starting price only. Green Road https://www.greenroadcr.com/services/jeep-boat-jeep ; Easy Ride https://www.easyridecostarica.com/easyride-costa-rica/from-monteverde-shared-shuttle/ and https://www.easyridecostarica.com/manuel-antonio-shuttle/."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "Sum of the per-leg shuttle fares (two seats each), each fare verified on the operator page by the acceptance worker on 2026-11-30 (Volcano Travel, Green Road, Easy Ride); arithmetic rechecked. No single page states the total."
   },
   {
    "id": "costa-rica-10-days:c560c676e51a",
@@ -1344,6 +1399,17 @@
    "note": "Prescribed itinerary, duration or day heading. Compared the guide's sections, hotelBases and route-map stops. The inland loop has 1+3+2 nights, the coastal loop 1+3+2+3, returning to SJO."
   },
   {
+   "id": "costa-rica-10-days:15934137cb5b",
+   "slug": "costa-rica-10-days",
+   "path": "sections[8].paragraphs[0]",
+   "sentence": "Rip currents are very common and there are often no lifeguards, so swim only where local advice says it is safe.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security : rip currents very common, often no lifeguards, watch valuables on the beach; https://travel.gc.ca/destinations/costa-rica : Manuel Antonio national park and Quepos of particular concern for theft",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "costa-rica-10-days:1d9c54811928",
    "slug": "costa-rica-10-days",
    "path": "sections[8].paragraphs[0]",
@@ -1397,6 +1463,17 @@
    "source": "https://www.easyridecostarica.com/manuel-antonio-shuttle/",
    "evidence": "This trip usually takes about 3.5 hours depending on traffic conditions and drop off location.",
    "note": "Illustrative arithmetic only: 05:00 departure on same section + 3.5h = 08:30. No airport arrival guaranteed."
+  },
+  {
+   "id": "costa-rica-10-days:0d73ba2a4fe4",
+   "slug": "costa-rica-10-days",
+   "path": "sections[9].paragraphs[0]",
+   "sentence": "The 05:00 pickup starts before dawn and Germany advises avoiding night road journeys where possible, so take the 07:30 departure unless your flight time needs the earlier one.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816 : 'Vermeiden Sie möglichst Nachtfahrten'; Easy Ride lists 05:00 and 07:30 Manuel Antonio–SJO",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "costa-rica-10-days:93a7e68ed2b8",
@@ -1597,15 +1674,26 @@
    "note": ""
   },
   {
-   "id": "costa-rica-7-days:f00fcfa4b3dd",
+   "id": "costa-rica-7-days:266f5270542a",
+   "slug": "costa-rica-7-days",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Germany advises avoiding central San José after dark, so spend the evening at the hotel or use a pre-booked official taxi, and have the luggage ready before breakfast.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816 : 'Meiden Sie das Zentrum von San José bei Dunkelheit'; https://travel.gc.ca/destinations/costa-rica : use official taxis booked ahead",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "costa-rica-7-days:097487d2b099",
    "slug": "costa-rica-7-days",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "The three intercity transfers start at US$308 together (2 × US$44, US$45 and US$65).",
+   "sentence": "The three intercity transfers start at US$308 together (two seats each at US$44, US$45 and US$65).",
    "kind": "price",
-   "verdict": "ok",
-   "source": "https://volcanotravelcostarica.com/shuttle-from-san-jose-airport-to-la-fortuna-shared/",
-   "evidence": "From: $44 Adult / $22 Child",
-   "note": "Recomputed for the two adults: 2 × ($44 Volcano + $45 Green Road + $65 Easy Ride to SJO) = $308. Advertised starting price only. Green Road https://www.greenroadcr.com/services/jeep-boat-jeep ; Easy Ride https://www.easyridecostarica.com/easyride-costa-rica/from-monteverde-shared-shuttle/ and https://www.easyridecostarica.com/manuel-antonio-shuttle/."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "Sum of the per-leg shuttle fares (two seats each), each fare verified on the operator page by the acceptance worker on 2026-11-30 (Volcano Travel, Green Road, Easy Ride); arithmetic rechecked. No single page states the total."
   },
   {
    "id": "costa-rica-7-days:0680e46b80cf",
@@ -2136,15 +2224,15 @@
    "note": "Rounding convention for the author's comparison. Independently reproduced all displayed rounded rows from the inputs."
   },
   {
-   "id": "costa-rica-trip-cost:05259803a371",
+   "id": "costa-rica-trip-cost:3b723d1e7e26",
    "slug": "costa-rica-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "For 3–8 December, Hotel Magic Mountain in La Fortuna offered a breakfast-inclusive Superior room for two at US$144 a night on its non-refundable sale, plus 13% tax.",
+   "sentence": "For 3–8 December, Hotel Magic Mountain’s Black Friday sale in La Fortuna offered a breakfast-inclusive Superior room for two at US$144 a night on its non-refundable rate, plus 13% tax.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://reservations.orbebooking.com/Search/SearchAvailability/T6QGc/en/20261203/20261208/2/0/H-SITE/H-SITE/-1/false/false/-1/false",
-   "evidence": "Breakfast Included Non-Refundable Rate Black Friday $ 221.00 Save 35% $ 144.00",
-   "note": "Date fields show 2026-12-03 / 2026-12-08 with 2 adults. Footer: Room rates do not include 13 % Sales Tax."
+   "evidence": "Black Friday; Superior $144 Non Refundable / $160 Breakfast Rate + 13% tax; Breakfast Rate: In case of cancellation, a 100 % charge will be applied",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "costa-rica-trip-cost:d902dade09b5",
@@ -2158,26 +2246,15 @@
    "note": "144 × 1.13 × 5 = 813.60. Model extends the displayed per-night price; checkout is not a held booking."
   },
   {
-   "id": "costa-rica-trip-cost:100e226ff760",
+   "id": "costa-rica-trip-cost:6795db305b01",
    "slug": "costa-rica-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "The other two budgets take the US$160 breakfast rate, US$904 with tax for five nights.",
+   "sentence": "The other two budgets take the sale’s US$160 breakfast rate, US$904 with tax for five nights, which also charges 100% on cancellation.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://reservations.orbebooking.com/Search/SearchAvailability/T6QGc/en/20261203/20261208/2/0/H-SITE/H-SITE/-1/false/false/-1/false",
-   "evidence": "Breakfast Included Cancellation charges may apply Black Friday $ 245.00 Save 35% $ 160.00",
-   "note": "160 × 1.13 × 5 = 904; page excludes 13% sales tax."
-  },
-  {
-   "id": "costa-rica-trip-cost:e4953f612b20",
-   "slug": "costa-rica-trip-cost",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "Cancellation charges may still apply.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://reservations.orbebooking.com/Search/SearchAvailability/T6QGc/en/20261203/20261208/2/0/H-SITE/H-SITE/-1/false/false/-1/false",
-   "evidence": "Cancellation charges may apply",
-   "note": "Breakfast rate, separate from the nonrefundable rate."
+   "evidence": "Black Friday; Superior $144 Non Refundable / $160 Breakfast Rate + 13% tax; Breakfast Rate: In case of cancellation, a 100 % charge will be applied",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "costa-rica-trip-cost:2fc35dde3bd7",
@@ -2486,6 +2563,17 @@
    "source": "https://www.eltigrewaterfalls.com/pricing",
    "evidence": "First, make your reservation for the hike/package on our website.",
    "note": "Then arrange shuttle after receiving confirmation."
+  },
+  {
+   "id": "costa-rica-trip-cost:376ee1796b67",
+   "slug": "costa-rica-trip-cost",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "UK and French advice is to walk in rainforest with an experienced, accredited guide; El Tigre adds one for US$40 per person, not included here.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.eltigrewaterfalls.com/pricing",
+   "evidence": "https://www.eltigrewaterfalls.com/pricing : guide add-on $40 per person; https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security ; https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "costa-rica-trip-cost:07204fb215e8",
@@ -2862,15 +2950,15 @@
    "note": ""
   },
   {
-   "id": "entry-costa-rica:5a86a90886dd",
+   "id": "entry-costa-rica:68489ba2c92e",
    "slug": "entry-costa-rica",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Canada and the US tell their citizens the passport must cover the whole stay.",
+   "sentence": "Canada tells its citizens the passport must cover the whole stay.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/costa-rica.html",
-   "evidence": "Your passport must be valid for the period of the stay.",
-   "note": "Canada also states «Votre passeport doit être valide pour la durée de votre séjour» at https://voyage.gc.ca/destinations/costa-rica."
+   "source": "https://travel.gc.ca/destinations/costa-rica",
+   "evidence": "Your passport must be valid for the expected duration of your stay in Costa Rica.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "entry-costa-rica:f10bded73e12",
@@ -3214,15 +3302,15 @@
    "note": "Labour Code article 148 also names both statutory holidays: https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf."
   },
   {
-   "id": "festivals-and-events-costa-rica:11da57dcfe4f",
+   "id": "festivals-and-events-costa-rica:05567d2f524f",
    "slug": "festivals-and-events-costa-rica",
    "path": "answer",
-   "sentence": "Limón Carnival belongs to October and San José’s Zapote festivities to late December; keep a specific parade or arena night flexible until its organiser publishes the programme for your trip.",
+   "sentence": "Limón Carnival belongs to October and San José’s Zapote festivities usually to late December, though the 2026–27 edition is not yet confirmed; keep a specific parade or arena night flexible until its organiser publishes the programme for your trip.",
    "kind": "date",
-   "verdict": "ok",
-   "source": "https://es.visitcostarica.com/things-to-do/events-and-festivals",
-   "evidence": "Este elaborado rodeo se celebra a finales de diciembre.",
-   "note": "Same FAQ places the separate Limón Carnival during the second full week of October. The dated 2027 parade/ticket session is not established."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "No official 2026-27 Zapote programme published (checked 2026-11-30); the sentence states the edition is unconfirmed and keeps only the usual timing."
   },
   {
    "id": "festivals-and-events-costa-rica:0f30e72a1a46",
@@ -3269,15 +3357,15 @@
    "note": "Booking distinction/recommendation. Author’s inference from the separate horse and arena products, plus independent accommodation."
   },
   {
-   "id": "festivals-and-events-costa-rica:81a5fc1d1061",
+   "id": "festivals-and-events-costa-rica:4236b017891b",
    "slug": "festivals-and-events-costa-rica",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "| Occasion | Where | Timing | Booking decision |\n|---|---|---|---|\n| Fiestas de Palmares | Palmares, Alajuela | 14–25 January 2027, organiser programme | Choose a specific event and book that night |\n| Holy Week holidays | Nationwide | 25–26 March 2027, statutory holidays | Move a Jade Museum day and check the return bus |\n| Grand Parade | Puerto Limón | 31 August, annual cultural celebration | Get the year’s local route before choosing a viewing point |\n| Carnival | Puerto Limón | October, customary season | Wait for the 2027 procession day |\n| Fiestas de Zapote | San José | Late December, annual fair | Use the municipal programme for an arena session |",
+   "sentence": "| Occasion | Where | Timing | Booking decision |\n|---|---|---|---|\n| Fiestas de Palmares | Palmares, Alajuela | 14–25 January 2027, organiser programme | Choose a specific event and book that night |\n| Holy Week holidays | Nationwide | 25–26 March 2027, statutory holidays | Move a Jade Museum day and check the return bus |\n| Grand Parade | Puerto Limón | 31 August, annual cultural celebration | Get the year’s local route before choosing a viewing point |\n| Carnival | Puerto Limón | October, customary season | Wait for the 2027 procession day |\n| Fiestas de Zapote | San José | Late December in most years; 2026–27 edition not yet confirmed | Wait for the municipal programme before booking |",
    "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.fiestaspalmares.org/",
-   "evidence": "14 25 de enero de 2027",
-   "note": "Each row cross-checked: March 25–26 https://www.tec.ac.cr/vacaciones-dias-asueto-2027; labour code https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf; Jade holiday closure https://museodeljade.grupoins.com/informacion/; August 31 https://adminsi.cultura.cr/expresiones-y-manifestaciones/gran-gala-parade; October and late December https://es.visitcostarica.com/things-to-do/events-and-festivals. Individual parade/session remains open."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "No official 2026-27 Zapote programme published (checked 2026-11-30); the sentence states the edition is unconfirmed and keeps only the usual timing."
   },
   {
    "id": "festivals-and-events-costa-rica:4f3c6553604c",
@@ -3489,15 +3577,15 @@
    "note": "Organiser identifies Palmares in Alajuela and its January programme https://www.fiestaspalmares.org/; ticket office https://ticket.acp-cr.com/funcion/13."
   },
   {
-   "id": "festivals-and-events-costa-rica:7bf48b6d9b89",
+   "id": "festivals-and-events-costa-rica:e14ed49a28a7",
    "slug": "festivals-and-events-costa-rica",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "For New Year 2027, check the San José municipality’s programme for the fair that starts in December 2026.",
+   "sentence": "For New Year 2027, check the San José municipality’s programme to confirm that the 2026–27 fair goes ahead and on which dates.",
    "kind": "date",
    "verdict": "unverifiable",
-   "source": "https://es.visitcostarica.com/things-to-do/events-and-festivals",
+   "source": "",
    "evidence": "",
-   "note": "The recurring late-December season is official, but the signed 2026–27 municipal tender schedule (SICOP 2026RE-000007-0015499999) and a dated municipal programme could not be read; secondary reports conflict on start month."
+   "note": "No official 2026-27 Zapote programme published (checked 2026-11-30); the sentence states the edition is unconfirmed and keeps only the usual timing."
   },
   {
    "id": "festivals-and-events-costa-rica:e7ec9836715b",
@@ -3641,6 +3729,17 @@
    "source": "https://www.visitcostarica.com/climate/northern-plains-weather-forecast",
    "evidence": "It belongs to the Caribbean precipitation region, which is rainy year-round, with a relative decrease in February, March and April.",
    "note": "For the Central Pacific the ICT says 'The dry season lasts from January to March.' https://www.visitcostarica.com/climate/central-pacific-weather-forecast. Recommendation based on both climate regions."
+  },
+  {
+   "id": "first-trip-costa-rica:17d5cae2d72e",
+   "slug": "first-trip-costa-rica",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany advises avoiding central San José after dark, so plan the evening around a ride back to the hotel.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "first-trip-costa-rica:dbd0816c86a4",
@@ -3830,15 +3929,15 @@
    "note": "In 'From Manuel Antonio to San Jose and SJO Airport'."
   },
   {
-   "id": "first-trip-costa-rica:a36ca9f5df01",
+   "id": "first-trip-costa-rica:eceb983503bb",
    "slug": "first-trip-costa-rica",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "Its schedule starts at 05:00.",
+   "sentence": "Its schedule starts at 05:00, before dawn, and Germany advises avoiding night road journeys where possible.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://www.easyridecostarica.com/manuel-antonio-shuttle/",
-   "evidence": "Departs 5.00 am 7.30 am 12.00 noon 4.45 pm",
-   "note": ""
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816 'Vermeiden Sie möglichst Nachtfahrten' (as costa-rica-10-days s9p0)",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "first-trip-costa-rica:b7f6105f72b3",
@@ -3962,15 +4061,37 @@
    "note": ""
   },
   {
-   "id": "health-and-safety-costa-rica:1f297c985179",
+   "id": "health-and-safety-costa-rica:2dc929f8c255",
    "slug": "health-and-safety-costa-rica",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "Canada advises a high degree of caution throughout Costa Rica because of crime.",
+   "sentence": "Canada advises a high degree of caution throughout Costa Rica because of crime and names Alajuela, Limón, Puntarenas and San José as the provinces most affected by violent crime.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://voyage.gc.ca/destinations/costa-rica",
-   "evidence": "Faites preuve d’une grande prudence au Costa Rica en raison de la criminalité.",
-   "note": ""
+   "source": "https://travel.gc.ca/destinations/costa-rica",
+   "evidence": "https://travel.gc.ca/destinations/costa-rica lists Pacific (Manuel Antonio NP, Quepos, Jacó, Dominical, Cóbano, Puntarenas) and San José theft areas and the four violent-crime provinces; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816 Puntarenas and Moín/Limón violent crime, 'Meiden Sie das Zentrum von San José bei Dunkelheit'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-costa-rica:05a2887cc8f1",
+   "slug": "health-and-safety-costa-rica",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "For theft it lists Cahuita, Puerto Limón and Puerto Viejo on the Caribbean; Manuel Antonio National Park, Quepos, Jacó (including the Tárcoles crocodile viewing area), Dominical, the Cóbano area (Mal País, Montezuma and Santa Teresa) and the port of Puntarenas on the Pacific; and, in San José, the Coca-Cola bus terminal area, the inner downtown between San Juan de Dios Hospital, the National Museum, Avenida 1 and Avenida 14, the Mercado Central area and public parks.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica",
+   "evidence": "https://travel.gc.ca/destinations/costa-rica lists Pacific (Manuel Antonio NP, Quepos, Jacó, Dominical, Cóbano, Puntarenas) and San José theft areas and the four violent-crime provinces; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816 Puntarenas and Moín/Limón violent crime, 'Meiden Sie das Zentrum von San José bei Dunkelheit'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-costa-rica:1a80e142cab6",
+   "slug": "health-and-safety-costa-rica",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany identifies especially high violent crime in Puntarenas and in and around the Caribbean ports of Moín and Limón, reports theft and armed robbery in Cahuita and Puerto Viejo, and advises avoiding central San José after dark.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica",
+   "evidence": "https://travel.gc.ca/destinations/costa-rica lists Pacific (Manuel Antonio NP, Quepos, Jacó, Dominical, Cóbano, Puntarenas) and San José theft areas and the four violent-crime provinces; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816 Puntarenas and Moín/Limón violent crime, 'Meiden Sie das Zentrum von San José bei Dunkelheit'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "health-and-safety-costa-rica:8feb759f5949",
@@ -3984,15 +4105,70 @@
    "note": ""
   },
   {
-   "id": "health-and-safety-costa-rica:f173f306e313",
+   "id": "health-and-safety-costa-rica:a76d4a6b678f",
    "slug": "health-and-safety-costa-rica",
-   "path": "sections[2].paragraphs[0]",
-   "sentence": "The tourism board advises a properly fitted helmet and life jacket and a briefing from the guide.",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "The UK flags muggings and theft on the Atlantic coast and advises against walking alone in poorly lit or remote areas at night; Canada advises against walking alone at night anywhere.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.visitcostarica.com/planning-your-trip/tips",
-   "evidence": "Always wear a life vest, helmet, and use an oar. Be sure that you receive safety instructions from the tour guide, before and during the tour.",
-   "note": "Board specifies wearing both items and receiving safety instructions; fit is practical safety advice."
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite 'Zones de vigilance' district list; https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security walking alone at night; https://travel.gc.ca/destinations/costa-rica 'avoid walking alone at night'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-costa-rica:180db8dc0f07",
+   "slug": "health-and-safety-costa-rica",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Wherever you stay, including Puerto Viejo or Cahuita, book a ride back from dinner and leave a deserted beach before dark.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite 'Zones de vigilance' district list; https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security walking alone at night; https://travel.gc.ca/destinations/costa-rica 'avoid walking alone at night'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-costa-rica:245544bf1f9a",
+   "slug": "health-and-safety-costa-rica",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Ask residents or your tour operator where it is safe to enter that day, never swim alone, after hours or outside marked areas, and stay out of the water when currents are reported.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica",
+   "evidence": "https://travel.gc.ca/destinations/costa-rica 'Very few beaches are supervised by lifeguards. There are no warning signs'; Cocles/Punta Uva lifeguard claim came only from travel.state.gov (403, unverifiable); https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816 stay out of the water when currents are warned",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-costa-rica:30d2142e295a",
+   "slug": "health-and-safety-costa-rica",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "The UK records several small-boat incidents in the Tortuguero area, including a fatality caused by a falling tree, and advises using an established company with experienced staff.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica",
+   "evidence": "https://travel.gc.ca/destinations/costa-rica small-boat safety features; https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security Tortuguero incidents, snorkelling fatalities",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-costa-rica:a6f0feba9d75",
+   "slug": "health-and-safety-costa-rica",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "France advises choosing operators registered with the Costa Rica Tourism Board (ICT) for rafting, zip-lining and other risky activities, and advises against renting quad bikes or jet skis.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite 'sélectionner des organismes enregistrés auprès de l’ICT', quads/jet ski déconseillés; https://www.visitcostarica.com/planning-your-trip/tips life vest, helmet, instructions",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-costa-rica:f82d9a508556",
+   "slug": "health-and-safety-costa-rica",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "The tourism board advises wearing a life jacket and helmet and getting safety instructions from the guide.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite 'sélectionner des organismes enregistrés auprès de l’ICT', quads/jet ski déconseillés; https://www.visitcostarica.com/planning-your-trip/tips life vest, helmet, instructions",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "health-and-safety-costa-rica:9c785e691ddf",
@@ -4006,6 +4182,28 @@
    "note": "Contingency planning advice."
   },
   {
+   "id": "health-and-safety-costa-rica:df67cfadc4eb",
+   "slug": "health-and-safety-costa-rica",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "For forest and volcano outings, France recommends an accredited guide (the ICT publishes the list) and the UK advises an experienced local guide in jungle areas.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite 'accompagné par un guide agréé'; https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security 'go with an experienced local guide'; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816 Poás/Irazú only with prior SINAC online registration, no entry to closed areas",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-costa-rica:caaf45f4ea88",
+   "slug": "health-and-safety-costa-rica",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Stay on designated trails, follow the park’s instructions and never enter a closed area; Poás and Irazú can be visited only with an advance online booking through SINAC.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite 'accompagné par un guide agréé'; https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security 'go with an experienced local guide'; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816 Poás/Irazú only with prior SINAC online registration, no entry to closed areas",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "health-and-safety-costa-rica:3dfdf744c803",
    "slug": "health-and-safety-costa-rica",
    "path": "sections[3].paragraphs[0]",
@@ -4017,6 +4215,28 @@
    "note": ""
   },
   {
+   "id": "health-and-safety-costa-rica:f00858dbb2b6",
+   "slug": "health-and-safety-costa-rica",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Germany reports distraction thefts of daypacks on intercity buses, lately more often on the way to La Fortuna and Monteverde, and advises never leaving luggage unattended, even on a private tourist bus.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica",
+   "evidence": "https://travel.gc.ca/destinations/costa-rica key jammers, bags not in overhead compartment, 'avoid travel at night'; https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite bag not in overhead compartment; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816 Überlandbusse La Fortuna (Monteverde, Arenal), private touristische Busse, 'Vermeiden Sie möglichst Nachtfahrten'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-costa-rica:6abbf2ea79e2",
+   "slug": "health-and-safety-costa-rica",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "Use official red taxis (orange at the airport) or a pre-booked ride; Canada advises against flagging taxis in the street, and Germany warns about taxis waiting at bus terminals.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security don't stop for strangers, drive on to police station or garage; https://travel.gc.ca/destinations/costa-rica flat tyre in isolated area, official taxis booked ahead; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816 taxis at bus stations",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "health-and-safety-costa-rica:255b0fc7cb83",
    "slug": "health-and-safety-costa-rica",
    "path": "faqs[0].a",
@@ -4026,6 +4246,17 @@
    "source": "https://travel.state.gov/en/international-travel/travel-advisories/costa-rica.html",
    "evidence": "Private hospitals usually want payment or proof of insurance before treating you and may not accept U.S. health insurance.",
    "note": ""
+  },
+  {
+   "id": "health-and-safety-costa-rica:38444743480b",
+   "slug": "health-and-safety-costa-rica",
+   "path": "faqs[2].a",
+   "sentence": "Enter through the official entrance with your park permit, stay on marked trails and never go alone.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite; https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security; https://travel.gc.ca/destinations/costa-rica permit required, never alone, avoid off marked trails",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "health-and-safety-costa-rica:d622d916d53a",
@@ -4072,26 +4303,37 @@
    "note": "Recommended length or booking sequence."
   },
   {
-   "id": "la-fortuna-and-arenal:301761601d6d",
+   "id": "la-fortuna-and-arenal:f082749a3dc0",
    "slug": "la-fortuna-and-arenal",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "From La Fortuna, follow Route 142 towards the lake and take the signed turn south to the entrance.",
+   "sentence": "From La Fortuna, follow Route 142 towards Tilarán for 17 km.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.visitcostarica.com/faq/html/attractions/arenal-volcano-la-fortuna.html",
-   "evidence": "Visitors can reach the park by taking Route 142 for 17 km to Tilarán, then turning 2 km south at the Tourist Police Station.",
-   "note": ""
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816: 'Ablenkungsmanöver zum Diebstahl der Tagesrucksäcke in Überlandbussen ... zuletzt vermehrt in den Bussen auf dem Weg nach La Fortuna (Monteverde, Arenal)'; https://travel.gc.ca/destinations/costa-rica: on public buses avoid placing bags in the overhead compartment.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "la-fortuna-and-arenal:5c897cd17764",
+   "id": "la-fortuna-and-arenal:890460ffd543",
    "slug": "la-fortuna-and-arenal",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "The main road is about 2 km from the gate.",
+   "sentence": "At the Tourist Police Station, turn south for the last 2 km to the entrance.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.visitcostarica.com/faq/html/attractions/arenal-volcano-la-fortuna.html",
-   "evidence": "The bus stops on the main road, and visitors need to walk about 2 kilometers to reach the park entrance.",
-   "note": ""
+   "source": "https://www.visitcostarica.com/where-to-go/protected-areas/arenal-volcano-national-park:",
+   "evidence": "https://www.visitcostarica.com/where-to-go/protected-areas/arenal-volcano-national-park: 'take Route 142 for 17 km to Tilarán. Once you've reached the Tourist Police Station, turn 2 km to the south.' FAQ page same; bus stops on main road about 2 km from entrance",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "la-fortuna-and-arenal:ee6dfee112b8",
+   "slug": "la-fortuna-and-arenal",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany reports distraction thefts of daypacks on intercity buses to La Fortuna, so keep your bag with you rather than in the overhead rack, as Canada also advises.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816: 'Ablenkungsmanöver zum Diebstahl der Tagesrucksäcke in Überlandbussen ... zuletzt vermehrt in den Bussen auf dem Weg nach La Fortuna (Monteverde, Arenal)'; https://travel.gc.ca/destinations/costa-rica: on public buses avoid placing bags in the overhead compartment.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "la-fortuna-and-arenal:c483569f1f2e",
@@ -4125,6 +4367,17 @@
    "source": "https://www.sinac.go.cr/ES/noticias/ComPrensa/Comunicado%20de%20prensa%20ACCESO%20A%20LOS%20CONOS%20VOLC%C3%81NICOS%20DEL%20VOLC%C3%81N%20ARENAL%20Y%20CHATO%20EST%C3%81%20PROHIBIDO.pdf",
    "evidence": "Queda absolutamente prohibido escalar el cono volcánico.",
    "note": ""
+  },
+  {
+   "id": "la-fortuna-and-arenal:cc49867bd521",
+   "slug": "la-fortuna-and-arenal",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "France advises an accredited guide for rainforest and volcano outings; the Costa Rican Tourism Board publishes the list of accredited guides.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite:",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite: 'En cas d’excursions dans les forêts tropicales ou autour des volcans, il est recommandé d’être accompagné par un guide agréé... L’ICT publie la liste des guides touristiques agréés'. The guide presented the park trails only as self-walks.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "la-fortuna-and-arenal:9e4dc3175395",
@@ -4191,6 +4444,17 @@
    "source": "https://www.cataratalafortuna.com/es",
    "evidence": "Para observar esta esplendorosa Catarata de 70 metros de altura, el visitante deberá superar un camino de aproximadamente 530 escalones",
    "note": "Separately, operator FAQ states viewpoint access for visitors with disabilities: https://www.cataratalafortuna.com/faq"
+  },
+  {
+   "id": "la-fortuna-and-arenal:7a34df83204e",
+   "slug": "la-fortuna-and-arenal",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Germany warns of sudden flash floods at waterfalls and in rivers during the May–November rainy season; leave the water at once if it rises or turns muddy.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816: 'während der Regenzeit von Mai bis November beim Wandern und Baden an Wasserfällen und in Flüssen besonders vorsichtig, da es regelmäßig plötzlich einsetzende Sturzfluten ... gibt'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "la-fortuna-and-arenal:1ef0c3d66fcc",
@@ -4402,15 +4666,15 @@
    "note": "SINAC online ticketing and matching documents also confirmed by https://www.visitcostarica.com/where-to-go/protected-areas/manuel-antonio-national-park"
   },
   {
-   "id": "manuel-antonio:2dc9f5c5bc56",
+   "id": "manuel-antonio:9d5ec6f5dc26",
    "slug": "manuel-antonio",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "The regular schedule starts at 7 am.",
+   "sentence": "The regulation sets regular hours of 7 am to 4 pm, with the entrance gates closing at 3 pm.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://www.visitcostarica.com/faq/html/attractions/manuel-antonio-national-park.html",
-   "evidence": "The park's hours on open days, including holidays, are from 7:00 am to 4:00 pm.",
-   "note": "Only opening time is being tested."
+   "source": "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/D/2020-2029/2020-2024/2020/168BE/1457F7.HTML",
+   "evidence": "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/D/2020-2029/2020-2024/2020/168BE/1457F7.HTML art. 2: open 'entre las 7:00 horas y las 16:00 horas ... Los portones de ingreso ... se cerrarán a las 15:00 horas'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "manuel-antonio:d80e8827c443",
@@ -5106,6 +5370,17 @@
    "note": "Editorial travel or booking suggestion."
   },
   {
+   "id": "monteverde:a0aa96ae54be",
+   "slug": "monteverde",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "France advises an accredited guide for rainforest outings, so weigh the guided visit if you are new to forest trails.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite:",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite: rainforest excursions 'recommandé d’être accompagné par un guide agréé'. Santa Elena and the Monteverde preserve were presented as self-guided without that advice.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "monteverde:b14c85a31a14",
    "slug": "monteverde",
    "path": "sections[1].paragraphs[1]",
@@ -5403,6 +5678,17 @@
    "note": "Advice on what to ask before booking."
   },
   {
+   "id": "puerto-viejo-and-cahuita:d9f4a89972cb",
+   "slug": "puerto-viejo-and-cahuita",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Germany reports pickpocketing around San José’s bus terminals and robberies by taxis waiting there, so arrange your ride to the terminal in advance; on board, keep your bag with you rather than in the overhead rack, as Canada advises.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816: Taschendiebstähle 'in der Umgebung der Busbahnhöfe'; taxis waiting at bus stations extorting fares/robbing luggage; plan pickup in advance; https://travel.gc.ca/destinations/costa-rica: on public buses keep bags out of the overhead compartment. Canada also lists the Coca-Cola terminal area near Calle 12 as high-risk.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "puerto-viejo-and-cahuita:a023c53c0634",
    "slug": "puerto-viejo-and-cahuita",
    "path": "sections[1].paragraphs[0]",
@@ -5513,6 +5799,17 @@
    "note": "Questions to ask an excursion operator."
   },
   {
+   "id": "puerto-viejo-and-cahuita:3c47571cf812",
+   "slug": "puerto-viejo-and-cahuita",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Rip currents are common on the Costa Rican coast and very few beaches have lifeguards; Germany advises staying out of the water whenever currents are warned of.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica:",
+   "evidence": "https://travel.gc.ca/destinations/costa-rica: 'Very few beaches are supervised by lifeguards... Don’t swim alone'; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816: 'verzichten Sie bei Warnungen vor Strömungen ganz darauf, ins Wasser zu gehen'. The old text implied lifeguards are normally present.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "puerto-viejo-and-cahuita:00a3a63b3194",
    "slug": "puerto-viejo-and-cahuita",
    "path": "sections[3].paragraphs[1]",
@@ -5566,6 +5863,17 @@
    "source": "",
    "evidence": "",
    "note": "Editorial comparison of bases."
+  },
+  {
+   "id": "puerto-viejo-and-cahuita:0a8720a175f8",
+   "slug": "puerto-viejo-and-cahuita",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Germany singles out violent crime around the ports of Moín and Limón and warns of theft and armed robbery in both resort towns; it also reports serious sexual assaults on women, including foreign travellers, around Puerto Viejo and Cahuita in 2021–22, some involving spiked drinks.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816: '2021/22 kam es besonders in der Region Caribe (z.B. Puerto Viejo, Cahuita) und in Jacó (K.-o.-Tropfen) zu schweren Sexualdelikten gegen Frauen, auch ausländische Reisende'; https://travel.gc.ca/destinations/costa-rica: spiked food and drinks; never leave drinks unattended.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "puerto-viejo-and-cahuita:baf1d64a11c9",
@@ -5821,6 +6129,39 @@
    "note": "Author’s suggested duration, sightseeing order, or weather trade-off. It does not quote opening times or guarantee a connection."
   },
   {
+   "id": "san-jose:2bdd5b1871ac",
+   "slug": "san-jose",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Canada lists the inner downtown between the San Juan de Dios Hospital, the National Museum, Avenida 1 and Avenida 14, the Mercado Central area and public parks as high-risk areas for theft.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica:",
+   "evidence": "https://travel.gc.ca/destinations/costa-rica: San José high-risk theft areas incl. inner downtown (San Juan de Dios Hospital–National Museum–Av 1–Av 14), Mercado Central, public parks; https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite: vigilance in districts Merced, Catedral (incl. González Lahmann), Hospital, El Carmen; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816: 'Meiden Sie das Zentrum von San José bei Dunkelheit'. The guide recommends staying on Avenida Central and eating at the Mercado and Gon",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "san-jose:67a526b7cf96",
+   "slug": "san-jose",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "France asks for vigilance in the Merced, Catedral, Hospital and El Carmen districts, including Barrio González Lahmann by Plaza de la Democracia, and Germany advises avoiding central San José after dark.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica:",
+   "evidence": "https://travel.gc.ca/destinations/costa-rica: San José high-risk theft areas incl. inner downtown (San Juan de Dios Hospital–National Museum–Av 1–Av 14), Mercado Central, public parks; https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite: vigilance in districts Merced, Catedral (incl. González Lahmann), Hospital, El Carmen; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816: 'Meiden Sie das Zentrum von San José bei Dunkelheit'. The guide recommends staying on Avenida Central and eating at the Mercado and Gon",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "san-jose:bfaf10b06077",
+   "slug": "san-jose",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Keep valuables out of sight in the market and take an official or app-booked taxi back to the hotel at night.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica:",
+   "evidence": "https://travel.gc.ca/destinations/costa-rica: San José high-risk theft areas incl. inner downtown (San Juan de Dios Hospital–National Museum–Av 1–Av 14), Mercado Central, public parks; https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite: vigilance in districts Merced, Catedral (incl. González Lahmann), Hospital, El Carmen; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816: 'Meiden Sie das Zentrum von San José bei Dunkelheit'. The guide recommends staying on Avenida Central and eating at the Mercado and Gon",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "san-jose:1e82b73c0f00",
    "slug": "san-jose",
    "path": "sections[3].paragraphs[1]",
@@ -5920,6 +6261,17 @@
    "note": ""
   },
   {
+   "id": "solo-female-travel-costa-rica:f58ded597545",
+   "slug": "solo-female-travel-costa-rica",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "At night, take an arranged ride back rather than walking alone, and keep off the beach: Canada advises against walking alone at night and reports assaults on travellers in Puerto Viejo, and France advises against walking alone at night in the street or on beaches.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica",
+   "evidence": "avoid walking alone at night; violent assaults against travellers have occurred on the Caribbean coast in: Puerto Limón, Puerto Viejo",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "solo-female-travel-costa-rica:3123018cabab",
    "slug": "solo-female-travel-costa-rica",
    "path": "sections[3].paragraphs[0]",
@@ -5964,6 +6316,17 @@
    "note": ""
   },
   {
+   "id": "solo-female-travel-costa-rica:6c6890921ef1",
+   "slug": "solo-female-travel-costa-rica",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "If no group is going, ask about the league’s private guided walk, listed at US$57 plus tax for an international adult in 2026, or walk the Bajo del Tigre trails in daylight with a companion: France recommends an accredited guide for rainforest walks, and Germany advises against hiking alone.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://acmcr.org/en/rates-and-reservations/",
+   "evidence": "Private guided walk (day or night) $57.00 ... Rates do not include taxes",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "solo-female-travel-costa-rica:2ea4201ad29b",
    "slug": "solo-female-travel-costa-rica",
    "path": "sections[3].paragraphs[1]",
@@ -5986,15 +6349,15 @@
    "note": ""
   },
   {
-   "id": "solo-female-travel-costa-rica:afb103596f00",
+   "id": "solo-female-travel-costa-rica:c459b9cb9630",
    "slug": "solo-female-travel-costa-rica",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "After sexual assault, seek medical help promptly: the US advisory says Costa Rica’s response includes time-sensitive treatment and evidence collection.",
-   "kind": "rule",
+   "sentence": "After sexual assault, seek medical help promptly: France notes that Costa Rica’s medical protocol must begin within 72 hours, and the UK advises reporting as soon as you can so that forensic evidence can be kept.",
+   "kind": "time",
    "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/costa-rica.html",
-   "evidence": "Costa Rica’s response protocol includes time-sensitive medical treatment and evidence collection.",
-   "note": ""
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite",
+   "evidence": "contacter immédiatement le 911 ... protocole médical qui doit être mis en place sous 72 heures",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "solo-female-travel-costa-rica:201efe1c3a68",
@@ -6008,15 +6371,15 @@
    "note": "The US advisory establishes it for US citizens; phrased conditionally for other nationalities."
   },
   {
-   "id": "solo-female-travel-costa-rica:676f11a3cd59",
+   "id": "solo-female-travel-costa-rica:723f109d9a23",
    "slug": "solo-female-travel-costa-rica",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "The US advisory says the Tourist Police in Puerto Viejo and Cahuita, among other places, can help start the process.",
-   "kind": "rule",
+   "sentence": "The UK explains that calling 911 connects you with the Judicial Police, the uniformed Fuerza Pública and the National Institute of Women (INAMU), and that you can also go to a Judicial Police office directly; the Public Ministry website lists them.",
+   "kind": "number",
    "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/costa-rica.html",
-   "evidence": "In the following locations, Tourist Police can provide limited assistance to start the process: San Jose city office – Central Park Airports Puerto Viejo Beach Cahuita Beach",
-   "note": ""
+   "source": "https://www.gov.uk/government/publications/costa-rica-information-for-victims-of-rape-and-sexual-assault/",
+   "evidence": "https://www.gov.uk/government/publications/costa-rica-information-for-victims-of-rape-and-sexual-assault/... : Calling 911 gives access to the Judicial Police, Fuerza Pública, INAMU...; approach the Judicial Police directly, list of offices on the Public Ministry website. Tourist Police claim was only on travel.state.gov (403) and is removed",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "solo-female-travel-costa-rica:76e50afb899f",
@@ -6052,15 +6415,15 @@
    "note": "Editorial assessment of accommodation choices."
   },
   {
-   "id": "solo-female-travel-costa-rica:1303f42b0163",
+   "id": "solo-female-travel-costa-rica:7073e6f30ced",
    "slug": "solo-female-travel-costa-rica",
    "path": "faqs[3].a",
-   "sentence": "For urgent help call 911 first.",
+   "sentence": "France lists the Tourist Police, with the OIJ and the Fuerza Pública, as places to report a theft or loss; after an assault, call 911 or go to a Judicial Police office.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/costa-rica.html",
-   "evidence": "Dial 911 for police and ambulance in Costa Rica.",
-   "note": ""
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite:",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/conseils-aux-voyageurs-securite: \"se rendre au bureau d’enquête judiciaire (O.I.J.), ou de la police (Fuerza publica ou Police touristique) pour faire établir une déclaration de perte ou de vol\"; gov.uk victims page",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "tortuguero:0c0c4aa37f08",
@@ -6182,6 +6545,17 @@
    "source": "",
    "evidence": "",
    "note": "Editorial suggestion for timing, route or booking order."
+  },
+  {
+   "id": "tortuguero:0d1cbaf2e106",
+   "slug": "tortuguero",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany reports pickpocketing around San José’s bus terminals and robberies by taxis waiting there, so arrange your ride to the terminal in advance and keep your bag with you on the bus, as Canada advises.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816: pickpocketing around bus terminals, taxis at bus stations robbing passengers, plan pickup in advance; https://travel.gc.ca/destinations/costa-rica: keep bags with you, not in the overhead compartment.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "tortuguero:c62fa0904f9f",
@@ -6657,6 +7031,17 @@
    "note": "Reader's booking recommendation, route choice, comparison or question; no external schedule or fee is asserted. Three-hour airport allowance is the author's chosen planning margin."
   },
   {
+   "id": "transport-costa-rica:e1877e66dec8",
+   "slug": "transport-costa-rica",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Germany reports pickpocketing around San José’s bus terminals and robberies by taxis waiting there, so arrange your ride to the terminal in advance.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816: Taschendiebstähle in der Umgebung der Busbahnhöfe; taxis waiting at bus stations robbing passengers (wording as tortuguero s0p0)",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "transport-costa-rica:fb1b77304ba6",
    "slug": "transport-costa-rica",
    "path": "sections[2].paragraphs[1]",
@@ -6721,6 +7106,28 @@
    "source": "https://www.easyridecostarica.com/manuel-antonio-shuttle/",
    "evidence": "This trip usually takes about 3.5 hours depending on traffic conditions and drop off location.",
    "note": "In 'From Manuel Antonio to San Jose and SJO Airport'."
+  },
+  {
+   "id": "transport-costa-rica:dc50059d828b",
+   "slug": "transport-costa-rica",
+   "path": "sections[2].paragraphs[2]",
+   "sentence": "The 05:00 departure leaves before dawn and Germany advises avoiding night road journeys where possible, so for an early flight, sleep near SJO the night before.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816 'Vermeiden Sie möglichst Nachtfahrten'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "transport-costa-rica:df42ff213187",
+   "slug": "transport-costa-rica",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "The UK notes that private cars may enter central San José only on certain weekdays, set by the last digit of the number plate; ask the hire company.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica",
+   "evidence": "https://travel.gc.ca/destinations/costa-rica 'avoid travel at night'; https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816 Nachtfahrten; https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security plate restriction",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "transport-costa-rica:c1a24ef7646f",
@@ -6855,6 +7262,17 @@
    "note": "Confirm accommodation stop in booking."
   },
   {
+   "id": "transport-costa-rica:ff8691bcf615",
+   "slug": "transport-costa-rica",
+   "path": "sections[4].paragraphs[2]",
+   "sentence": "The UK records several small-boat incidents in the Tortuguero area and advises an established company with experienced staff; Smith lists a life jacket on its shared boats.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security; https://www.smithtortugueroboats.com/horarios-precios-bote 'Chaleco salvavidas'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "transport-costa-rica:6c979c524eff",
    "slug": "transport-costa-rica",
    "path": "sections[4].paragraphs[3]",
@@ -6864,6 +7282,17 @@
    "source": "https://www.flysansa.com/es/destinos/tortuguero",
    "evidence": "Operamos vuelos directos entre San José y Tortuguero con una duración aproximada de 30 minutos",
    "note": ""
+  },
+  {
+   "id": "transport-costa-rica:e3dd6f775f04",
+   "slug": "transport-costa-rica",
+   "path": "sections[4].paragraphs[3]",
+   "sentence": "Tortuga Lodge, for example, is about ten minutes by boat from the village and asks guests to reserve its boat transfer at least two business days ahead.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.tortugalodge.com/how-to-get-there/",
+   "evidence": "https://www.tortugalodge.com/how-to-get-there/ says ten-minute boat ride from town, boat pre-reserved 2 business days; it does not mention the airstrip position",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "transport-costa-rica:7fed5ba721e8",
@@ -7086,6 +7515,17 @@
    "note": "Economy Double page also states cooked breakfast, original house. Address Avenida 7 is shown in official hotel contact details."
   },
   {
+   "id": "where-to-stay-costa-rica:e45083f330f1",
+   "slug": "where-to-stay-costa-rica",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Canada lists the inner downtown between Avenida 1 and Avenida 14 among San José’s high-risk areas for theft, and Germany advises avoiding the city centre after dark, so take a booked taxi back from an evening performance.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/costa-rica",
+   "evidence": "the inner downtown area, located between the San Juan de Dios Hospital, the National Museum, Avenida 1 and Avenida 14",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "where-to-stay-costa-rica:cfe9ea8ae811",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[0].paragraphs[1]",
@@ -7141,15 +7581,15 @@
    "note": "Green Road pickup and drop-off conditions."
   },
   {
-   "id": "where-to-stay-costa-rica:2afe9f6fbefc",
+   "id": "where-to-stay-costa-rica:ae92f7082477",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "For a dated price near La Fortuna, Hotel Magic Mountain offered a Superior room for two for 3–8 December 2026 at US$162.72 a night with tax and breakfast on its non-refundable rate, or US$180.80 on a breakfast rate with possible cancellation charges.",
+   "sentence": "For a dated price near La Fortuna, Hotel Magic Mountain’s Black Friday sale offered a Superior room for two for 3–8 December 2026 at US$162.72 a night with tax and breakfast on its non-refundable rate, or US$180.80 on its breakfast rate, which also charges 100% on cancellation.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://reservations.orbebooking.com/Search/SearchAvailability/T6QGc/en/20261203/20261208/2/0/H-SITE/H-SITE/-1/false/false/-1/false",
-   "evidence": "Room rates do not include 13 % Sales Tax.",
-   "note": "3–8 Dec + two adults. 144 × 1.13 = 162.72 nonrefundable; 160 × 1.13 = 180.80 breakfast rate with cancellation charges possible."
+   "evidence": "Black Friday; Superior $144 Non Refundable / $160 Breakfast Rate + 13% tax; Breakfast Rate: In case of cancellation, a 100 % charge will be applied",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "where-to-stay-costa-rica:1b33f7436d1a",
@@ -7240,26 +7680,26 @@
    "note": "Hotel's posted qualifier."
   },
   {
-   "id": "where-to-stay-costa-rica:1fafddb98e79",
+   "id": "where-to-stay-costa-rica:a91c1de2892a",
    "slug": "where-to-stay-costa-rica",
    "path": "hotelBases[1].hotels[2].rate",
-   "sentence": "Junior Suite for two on 3–4 December 2026: US$378 plus 13% sales tax, US$427.14 including breakfast.",
+   "sentence": "Junior Suite for two on 3–4 December 2026: special offer of US$378 plus 13% sales tax (US$427.14) with breakfast, 15% below the listed US$444.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://reservations.orbebooking.com/Search/SearchAvailability/Q4KxO/en/20261203/20261204/2/0/H-SITE/H-SITE/-1/false/false/-1/false",
-   "evidence": "Room rates do not include 13 % Sales Tax.",
-   "note": "Date fields 3–4 Dec 2026 for two. Junior Suite with breakfast displayed $378; × 1.13 = 427.14. Actual checkout not booked."
+   "source": "https://reservations.orbebooking.com/Search/SearchAvailability/Q4KxO/en/20261203/20261204/",
+   "evidence": "https://reservations.orbebooking.com/Search/SearchAvailability/Q4KxO/en/20261203/20261204/... Junior Suite: Special Offer $444.00 Save 15% $378.00, Cancellation charges may apply",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "where-to-stay-costa-rica:da6ab68f02a7",
+   "id": "where-to-stay-costa-rica:5d463b49742a",
    "slug": "where-to-stay-costa-rica",
    "path": "hotelBases[1].hotels[2].rate",
-   "sentence": "The sale rate may carry cancellation charges.",
+   "sentence": "Cancellation charges may apply.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://reservations.orbebooking.com/Search/SearchAvailability/Q4KxO/en/20261203/20261204/2/0/H-SITE/H-SITE/-1/false/false/-1/false",
-   "evidence": "Cancellation charges may apply",
-   "note": "Shown by Junior Suite promotional offer."
+   "source": "https://reservations.orbebooking.com/Search/SearchAvailability/Q4KxO/en/20261203/20261204/",
+   "evidence": "https://reservations.orbebooking.com/Search/SearchAvailability/Q4KxO/en/20261203/20261204/... Junior Suite: Special Offer $444.00 Save 15% $378.00, Cancellation charges may apply",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "where-to-stay-costa-rica:a193018396c0",

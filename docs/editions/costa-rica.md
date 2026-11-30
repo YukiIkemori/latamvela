@@ -1,5 +1,15 @@
 # Costa Rica edition log
 
+## English acceptance — 30 November 2026 (stage `english-reviewed`)
+
+**Status: all 20 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `7a90767`. Merged in PR #27 (merge sha recorded in the next PR); translation starts from it.
+
+**Measurement** ([audit](../precheck/costa-rica/audit.md)): recheck sample 37/40 agree, 1 minor miss fixed, 2 blocked (travel.state.gov). Every sentence was then checked in four packets and a cross-guide sweep: 97 string fixes. Ledger 710 claims, 0 problems.
+
+**Fixes:** San José risk areas (Canada, France, Germany), CDC malaria for Alajuela and Limón, bus terminal and on-board thefts, small-boat safety and life jackets, rip currents and few lifeguards, accredited-guide advice for self-guided walks, Manuel Antonio/Quepos and Puerto Viejo warnings, Manuel Antonio hours, sale rates labelled, US-only claims re-sourced, Zapote fair unconfirmed, Corcovado floods and Puerto Jiménez access, Route 142 directions.
+
+**Open items:** travel.state.gov, sjoairport.com (orange-taxi line rests on Canada and the UK) and the ARESEP route-fare pages (script-rendered) could not be read; SANSA's Tortuguero flight time; Bajo del Tigre 2027 rates; exact Sierpe boarding point; how the 125009P1 canoe is powered (resellers disagree); the Gold Museum's further maintenance days in Nov–Dec 2026.
+
 ## English writing · 30 November 2026
 
 Stage `english-drafted` on `codex/costa-rica-english`. The tested content commit is `16ba14ff2ed11fd953b421d59dcc0fe24316f0b6`. The following handoff commit updates this log. The checkout started from `034a717bf46c9013d905e81113e5d1f22441a5ce`. After the setup checkpoint, normal merge `8f7b8ce4cebb03906e7a0ff542e6412811256737` brought in main at `ac1bb50f453271e82948bf0cbf3bc3a05a42ad21` (PR #17). No regional monthly links occur in this edition.
