@@ -1,5 +1,34 @@
 # Costa Rica edition log
 
+## Translation draft · 30 November 2026
+
+Branch `codex/costa-rica-translation`. Source English commit `1574c009ddc253a16e8b6fd50ebd6ddf18f4e98f`. Compared all 20 English articles with main at `dd507ca6f0fbed973b6fcee9f702cf3e5c00f1f0`. Each language contains 20 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
+
+The cross-language checks cover CRC and foreign-currency comparisons, the nationality of the passport holder, departure country, destination, regional advisory scope, and per-person and shared prices.
+
+The seven- and ten-day itineraries have six and nine nights respectively. The ten-night cost example prices two consecutive stays for a couple. In the first-trip guide, ‘both coasts’ occurs in a comparison between Tortuguero and the southern Caribbean around Puerto Viejo/Cahuita. Read it as the two Caribbean coastal areas discussed there. The quoted malaria advice is geographic. The English original was left for the independent reviewer. Four guides without source keywords received search terms based on the localised text.
+
+The normal build and validator passed (420 pages; 244 indexable). All 20 English guide URLs were present, and the 280 translated guides were absent from the normal build and sitemaps. All 294 translated guide and hub previews rendered. Final corrections restored the full scope of crime advice in French and German, and clarified in Danish, Norwegian and Romanian that the booked visit must fall on a park opening day.
+
+The structural checker and number-format patch check ran separately for every language. Structural warnings include lexical negation or number-expression candidates. Register and language detections are reported as candidates. Independent review and publication decisions remain pending.
+
+| Language | Guides | Errors | Structural warnings | Number patches | Short | Register candidates | Other-language candidates |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 20 | 0 | 7 | 0 | 0 | 0 | 0 |
+| fr | 20 | 0 | 11 | 0 | 0 | 0 | 0 |
+| it | 20 | 0 | 36 | 0 | 0 | 0 | 0 |
+| es | 20 | 0 | 37 | 0 | 0 | 22 | 0 |
+| sv | 20 | 0 | 28 | 0 | 0 | 0 | 0 |
+| nl | 20 | 0 | 22 | 0 | 0 | 0 | 2 |
+| da | 20 | 0 | 13 | 0 | 0 | 39 | 0 |
+| no | 20 | 0 | 30 | 0 | 0 | 0 | 0 |
+| fi | 20 | 0 | 33 | 0 | 0 | 0 | 0 |
+| pl | 20 | 0 | 24 | 0 | 0 | 1 | 0 |
+| pt | 20 | 0 | 34 | 0 | 0 | 0 | 0 |
+| cs | 20 | 0 | 37 | 0 | 0 | 0 | 0 |
+| hu | 20 | 0 | 12 | 0 | 0 | 136 | 0 |
+| ro | 20 | 0 | 18 | 0 | 0 | 0 | 1 |
+
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
 **Status: all 20 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `7a90767`. Merged in [PR #27](https://github.com/YukiIkemori/latamvela/pull/27) as `9d45a45` (9d45a45ab39769d0cec5c3e40f8dc7afc7059e5e); translation starts from it.
