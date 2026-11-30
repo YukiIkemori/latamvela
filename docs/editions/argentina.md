@@ -1,5 +1,32 @@
 # Argentina edition log
 
+## Translation draft · 30 November 2026
+
+Branch `codex/argentina-translation`. Source English commit `558569a588224a3f97e31439f3b52da8f8e6b636`. Compared all 21 English articles with main at `0ffee3b68a000feaa6ae2c7c52dff9f5ad489498`. Each language contains 21 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
+
+The cross-language checks cover ARS and foreign-currency comparisons, the nationality of the passport holder, departure country, destination, regional advisory scope, and per-person and shared prices.
+
+All 294 article overlays and 14 country hubs rendered. Normal generate/validate passed with 420 pages, 244 indexable. Hungarian has three structural errors from two English clauses. The validator parses the child age range 4–11 as April dates and a 50-minute tour as a second ARS amount. The Hungarian states ages 4–11, a tariff ending 30 April 2027, ARS 37,000 and a 50-minute visit. These findings remain for independent review.
+
+The structural checker and number-format patch check ran separately for every language. Structural warnings include lexical negation or number-expression candidates. Register and language detections are reported as candidates. Independent review and publication decisions remain pending.
+
+| Language | Guides | Errors | Structural warnings | Number patches | Short | Register candidates | Other-language candidates |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 21 | 0 | 6 | 0 | 0 | 0 | 0 |
+| fr | 21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| it | 21 | 0 | 19 | 0 | 0 | 0 | 0 |
+| es | 21 | 0 | 9 | 0 | 0 | 13 | 0 |
+| sv | 21 | 0 | 3 | 0 | 0 | 0 | 0 |
+| nl | 21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| da | 21 | 0 | 3 | 0 | 0 | 42 | 0 |
+| no | 21 | 0 | 6 | 0 | 0 | 0 | 0 |
+| fi | 21 | 0 | 9 | 0 | 0 | 0 | 0 |
+| pl | 21 | 0 | 4 | 0 | 0 | 0 | 0 |
+| pt | 21 | 0 | 9 | 0 | 0 | 0 | 0 |
+| cs | 21 | 0 | 15 | 0 | 0 | 0 | 0 |
+| hu | 21 | 3 | 6 | 0 | 0 | 42 | 0 |
+| ro | 21 | 0 | 0 | 0 | 0 | 0 | 0 |
+
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
 **Status: all 21 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `cc53dbd`. Merged in [PR #10](https://github.com/YukiIkemori/latamvela/pull/10) as `c1661ec` (c1661ec54d5153da38b228f437057ee151f750c3); translation starts from it.
@@ -231,3 +258,30 @@ The audited content ends at `cd7d91eefb080552267ad0af6da8838a9804b678`. This log
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
+
+## 2026-11-30 Translation precheck and review (Claude)
+
+**Status: all 14 languages `reviewed`** (21 guide overlays each; `reviewedAt` 2026-11-30). `liveLanguages` stays `["en"]`, so the translated pages are built noindex until Yuki adds a language. Translator: ChatGPT (Codex), draft PR #35. Reviewer: Claude (main account), lean method as for Peru.
+
+Method: mechanical checks (translation_check 0 errors in every language, translation_numbers 0 proposals, build + validate + unit tests green) -> one full-fidelity reviewer per language over all 21 guides and country.json -> one fresh reviewer per language: 150-row residual sample (seed `6121`, drawn after the fidelity fixes; acceptance at most 5 real errors, at most 1 booking-critical), plus a sweep of every short field (title, description, searchIntent, answer, FAQ questions, section and offer titles) and of the hard sentences misread in any language.
+
+| Language | Fidelity fixes (booking) | Sample 6121 errors (booking) | Sweep fixes short + hard | Result |
+| --- | ---: | ---: | ---: | --- |
+| de | 23 (2) | 1 (0) | 5 + 0 | pass |
+| fr | 48 (5) | 5 (1) | 4 + 2 | pass (at limit) |
+| it | 32 (3) | 2 (1) | 2 + 5 | pass |
+| es | 16 (1) | 3 (1) | 5 + 4 | pass |
+| sv | 31 (5) | 2 (0) | 1 + 2 | pass |
+| nl | 20 (1) | 2 (0) | 4 + 3 | pass |
+| da | 19 (1) | 2 (1) | 4 + 3 | pass |
+| no | 50 (6) | 1 (1) | 8 + 3 | pass |
+| fi | 47 (4) | 4 (1) | 4 + 3 | pass |
+| pl | 22 (4) | 5 (1) | 4 + 9 | pass (at limit) |
+| pt | 27 (1) | 2 (1) | 6 + 3 | pass |
+| cs | 30 (2) | 5 (1) | 3 + 2 | pass (at limit) |
+| hu | 37 (2) | 4 (1) | 6 + 7 | pass |
+| ro | 24 (5) | 1 (0) | 8 + 6 | pass |
+
+Recurring misreadings (check these in Brazil and Colombia): a direction added to neutral transfers ("return airport transfer", "hotel transfers", "El Calafate airport transfers", "between Aeroparque and Pellegrini", "airport–central hotel transfer"); short fields dropping qualifiers and names ("Iguazú", "Lake", "glacier", "national", "timed", "one-way", "round trip", "return night", "alone", "city base", "evening return", "hotel address", "tradition"); "before collection of bags / before stops" meaning excluding; "The adult tariff is ARS 22,000" (the transfer's price) read as the boat fare; "national, provincial resident" park rates read as citizens' rates; "one-night visits" read as day visits; "the parade" read as Friday's Vía Blanca; "Its two heightened regional advisories" losing that they are Canada's; "the night-time park warning" made plural; "ride home" read as the journey home from the country; several country.json descriptions over 170 characters.
+
+English edits made during the review (meaning unchanged, all 14 languages updated): first-trip `sources[4].supports` reworded ("ARS 37,000, 50-minute" was parsed by the checker as two ARS amounts and forced garbled translations); el-calafate `sections[2].paragraphs[1]` now states that the 30 April 2027 date covers both the adult and the child price (the date checker read "aged 4–11 through 30 April" as 4 and 11 April); festivals `sections[1].paragraphs[0]` names the Carrusel instead of "the parade".

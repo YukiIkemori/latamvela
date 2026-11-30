@@ -1,5 +1,30 @@
 # Peru English edition
 
+## Translation draft · 30 November 2026
+
+Branch `codex/peru-translation`. Source English commit `e1e280c76ca859bdd6021f732f59c7290f5537ad`. Compared all 18 English articles with main at `1a2a01172c3e3a968160a2178101e9a532ea037c`. Each language contains 18 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
+
+The merged English travel budget gives 10 days (9 nights), including eight hotel nights and one overnight coach. Each language keeps the distinction between a per-person price when two share and the total for two.
+
+The structural checker and number-format patch check ran separately for every language. Structural warnings include lexical negation or number-expression candidates. Register and language detections are reported as candidates. Independent review and publication decisions remain pending.
+
+| Language | Guides | Errors | Structural warnings | Number patches | Short | Register candidates | Other-language candidates |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 18 | 0 | 25 | 0 | 0 | 0 | 0 |
+| fr | 18 | 0 | 14 | 0 | 0 | 0 | 0 |
+| it | 18 | 0 | 13 | 0 | 0 | 2 | 0 |
+| es | 18 | 0 | 2 | 0 | 0 | 7 | 0 |
+| sv | 18 | 0 | 10 | 0 | 0 | 0 | 0 |
+| nl | 18 | 0 | 12 | 0 | 0 | 0 | 2 |
+| da | 18 | 0 | 12 | 0 | 0 | 42 | 0 |
+| no | 18 | 0 | 12 | 0 | 0 | 0 | 0 |
+| fi | 18 | 0 | 23 | 0 | 0 | 0 | 0 |
+| pl | 18 | 0 | 14 | 0 | 0 | 0 | 0 |
+| pt | 18 | 0 | 5 | 0 | 0 | 0 | 0 |
+| cs | 18 | 0 | 25 | 0 | 0 | 0 | 0 |
+| hu | 18 | 0 | 16 | 0 | 0 | 62 | 0 |
+| ro | 18 | 0 | 8 | 0 | 0 | 0 | 1 |
+
 ## English acceptance — 29 November 2026 (stage `english-reviewed`)
 
 **Status: all 18 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `f06f0662`. Merged in [PR #7](https://github.com/YukiIkemori/latamvela/pull/7) as `3c4fd5b` (3c4fd5b5587e37e8aae5282df06b054f102ee96c); translation starts from it.
@@ -98,3 +123,44 @@ Current gaps include the UK stay-duration discrepancy, 2027 Machu Picchu pricing
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
+
+## 2026-11-30 Translation precheck and review (Claude)
+
+Stage: **translation-reviewed**. The 14 languages (de fr it es sv nl da no fi pl pt cs hu ro, 18 guides each plus `country.json`), translated by Codex in PR #32, were checked by Claude, which did not translate them. All overlays are now `reviewed` (not `published`). `liveLanguages` stays `["en"]`, so these pages remain noindex until the language is live for all public countries.
+
+Method (lighter than Chile because of usage limits; each step by fresh workers that had not touched that language):
+1. Mechanical: `translation_check` 0 errors in all 14; `translation_qa short/lang/dup` no real issues (the flagged rows are names and addresses); `translation_numbers` 0 proposals.
+2. Full fidelity review of every string, one worker per language, with the Chile error patterns as a checklist.
+3. Residual sample, 150 long strings per language, seed **4417** (used as both the precheck and the review sample). French failed (8/150, 0 booking-critical: qualifiers and names dropped in the paired `description`/`searchIntent` strings); after a sweep of those fields French was resampled with seed **5518**: 0/150.
+4. Cross-language: ten sentences misread in several languages were checked in all 14 (list below), and the short fields (title, description, searchIntent, answer, duration, base, season) were swept in every language, because the dropped-qualifier pattern appeared in several.
+
+| Lang | Full review: fixed (booking) | Sample 4417 (booking) | Hard paths fixed | Short-field sweep fixed (booking) |
+|---|---|---|---|---|
+| de | 7 (1) | 2 (0) PASS | 2 | 16 (5) |
+| fr | 8 (2) | 8 (0) FAIL; 5518: 0 (0) PASS | 4 | 11 (2) |
+| it | 16 (3) | 3 (0) PASS | 0 | 12 (4) |
+| es | 17 (5) | 1 (0) PASS | 2 | 5 (0) |
+| sv | 19 (5) | 1 (1) PASS | 2 | 8 (2) |
+| nl | 19 (6) | 2 (1) PASS | 4 | 11 (2) |
+| da | 5 (2) | 1 (1) PASS | 4 | 7 (1) |
+| no | 13 (2) | 2 (1) PASS | see sample | 3 (1) |
+| fi | 10 (1) | 2 (0) PASS | see sample | 8 (2) |
+| pl | 7 (2) | 1 (1) PASS | see sample | 7 (2) |
+| pt | 8 (2) | 1 (0) PASS | see sample | 6 (2) |
+| cs | 9 (2) | 1 (0) PASS | see sample | 4 (0) |
+| hu | 8 (2) | 1 (0) PASS | see sample | 12 (4) |
+| ro | 4 (1) | 3 (1) PASS | see sample | 13 (2) |
+
+Sentences misread in several languages (check them first in future languages and when the English changes):
+- machu-picchu#offers[0].fit "excludes admission" (not included, not "forbidden")
+- entry-peru#sections[2].paragraphs[0] "If you leave without a stamp" (the checkpoint, not the country)
+- health-and-safety-peru#faqs[1].a "Other governments draw different boundaries" (advisory areas, not national borders)
+- cusco#sections[2].paragraphs[2] "A return vehicle" (there and back)
+- machu-picchu#answer, transport-peru#faqs[1].a "final bus" (the last leg, not the last departure)
+- transport-peru#answer, first-trip-peru#sections[1].paragraphs[0] coach durations read as clock times
+- where-to-stay-lima#sections[2].paragraphs[0] "a basic twin" (not a single room)
+- first-trip-peru#sections[4].paragraphs[0] "regular Machu Picchu routes" (train routes, not site circuits)
+- money-peru description "when cash and negotiable instruments must be declared" (a condition, not always)
+- descriptions: "timed" entry, "and back", "a full night", "extended" opening, city names
+
+Open: it where-to-stay-lima#hotelBases[1].hotels[2].note keeps "anni 1920" (the patch tool refuses to drop the number). No English errors were found.
