@@ -1,5 +1,17 @@
 # Argentina edition log
 
+## English acceptance — 30 November 2026 (stage `english-reviewed`)
+
+**Status: all 21 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `cc53dbd`. Translation starts from the merged commit of this PR.
+
+**Measured first** ([audit](../precheck/argentina/audit.md)): verify 60 quotes (seed 20197), 40-claim recheck (seed 27177) 39/40 with 1 blocked.
+
+**Full-text fact check of all 21 guides**, booking-critical guides (entry, health and safety, transport, first trip, money, Puerto Iguazú, cost, 7 and 10 days, Patagonia parks) a second time at depth. About 65 fixes: safety advice aligned with Canada and the UK in the national, city, stay and solo guides; cash limits on departure, minors' documents and conditional funds proof in entry and money; Iguazú foreign-visitor rate, early opening, slot and refund rules; Los Glaciares and Tierra del Fuego child rates, online-only and no-refund terms; Teatro Colón and ESMA concessions, closed days and hours; boat and train schedules written as their real frequency; two "N days" titles matched to their durations; Salta–Tilcara 176 km. Cost arithmetic of all three plans and the 7/10-day night counts recomputed: correct. 22 unused sources removed. The changed sentences have ledger verdicts: 392 claims, 274 ok, 112 general, 6 unverifiable, 0 problems.
+
+**Photos and offers.** Photos rely on the precheck's opening of every Commons page and licence; the open question on artworks shown in photos stays with Yuki. Viator offers checked by product URL and title only (viator.com blocks scripts).
+
+**Open items (check before booking stays in the text):** Aerolíneas fares and times and Circus/WuBook rates render by script; Hielo & Aventura boat rates; US advisory not readable by script (403); brazil-side visa rules for passports other than Canadian in the Iguazú guide.
+
 ## Stage 2 follow-up · 30 November 2026
 
 **The seven outstanding items in seed 317355079 have primary-source support.** The original draw recorded 33 supported and seven pending. After the follow-up, all 40 have support and there are zero factual misses in that draw. The subsequent draw and release checks still have open items.

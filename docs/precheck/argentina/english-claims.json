@@ -24,15 +24,15 @@
    "note": "Editorial itinerary, scope or calculation convention; nights, sequence and proposed bookings checked against the guide."
   },
   {
-   "id": "argentina-10-days:96e9446bfcd0",
+   "id": "argentina-10-days:ec043c43e5e2",
    "slug": "argentina-10-days",
    "path": "answer",
-   "sentence": "The general Teatro Colón tour costs ARS 37,000.",
-   "kind": "number",
+   "sentence": "The general Teatro Colón tour costs ARS 37,000; Argentine residents with a DNI pay ARS 18,000 and children under 7 go free.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://teatrocolon.org.ar/visitas-guiadas/",
-   "evidence": "General: $37.000",
-   "note": "The general guided-visit tariff."
+   "evidence": "General: $37.000 Residentes argentinos (con DNI): $18.000 ... Menores de 7 años (2): Sin cargo",
+   "note": ""
   },
   {
    "id": "argentina-10-days:fc5b3f08da64",
@@ -134,15 +134,15 @@
    "note": "The same Estación 83 page names a restored grape railway wagon, wine by the glass and plates to share."
   },
   {
-   "id": "argentina-10-days:b87eb78958e8",
+   "id": "argentina-10-days:ad20c28442f4",
    "slug": "argentina-10-days",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "It lists Thursday to Saturday hours, so move the winery day within the stay if needed.",
-   "kind": "time",
+   "sentence": "It opens only Thursday to Saturday, so it suits a Mendoza stay that includes one of those days; on the budget dates, Sunday to Tuesday in Mendoza, use the Monday wine bus below instead.",
+   "kind": "date",
    "verdict": "ok",
    "source": "https://trapiche.com.ar/comin/estacion83/",
-   "evidence": "Jueves: 12.30 a 16.00 hs",
-   "note": "Following line gives Friday–Saturday hours."
+   "evidence": "Jueves: 12.30 a 16.00 hs Viernes y Sábados: 12:30 a 19 hs.",
+   "note": "Monday wine bus: busvitivinicola.com/tarifas-en-bodegas 'Día de visita con Bus Vitivinícola Lunes'; Sun-Tue dates are the itinerary's own."
   },
   {
    "id": "argentina-10-days:3fda93260048",
@@ -530,6 +530,17 @@
    "note": "General admission, not Argentine resident concession."
   },
   {
+   "id": "argentina-7-days:fe89bc9518c3",
+   "slug": "argentina-7-days",
+   "path": "faqs[0].a",
+   "sentence": "Argentine residents with a DNI pay ARS 18,000 and children under 7 go free.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://teatrocolon.org.ar/visitas-guiadas/",
+   "evidence": "Residentes argentinos (con DNI): $18.000 ... Menores de 7 años (2): Sin cargo",
+   "note": ""
+  },
+  {
    "id": "argentina-7-days:83284482fdcd",
    "slug": "argentina-7-days",
    "path": "faqs[2].q",
@@ -794,26 +805,26 @@
    "note": "Menu read 29 November 2026. Bebidas: mineral water and Gaseosa are each 4,900. The model allows two per person."
   },
   {
-   "id": "argentina-trip-cost:34c0e32feafd",
+   "id": "argentina-trip-cost:5be70ecec3dc",
    "slug": "argentina-trip-cost",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "On 29 November 2026, Aerolíneas Argentinas showed ARS 396,630 for two adults flying Economy Base from Aeroparque to Mendoza on 30 January 2027 and back to Aeroparque on 3 February.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.aerolineas.com.ar/flights-offers?adt=2&inf=0&chd=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=AEP-MDZ-20270130&leg=MDZ-AEP-20270203",
-   "evidence": "Total ARS 396630.00",
-   "note": "Observed 29 November 2026. Reproduced through the normal airline search form for two adults, Economy Base, 30 Jan/3 Feb. Fare 233,590 + taxes 91,242.40 + charges 71,797.60 = ARS 396,630."
+   "sentence": "For two adults flying Economy Base from Aeroparque to Mendoza on 30 January 2027 and back to Aeroparque on 3 February, Aerolíneas Argentinas priced the return at ARS 396,630: ARS 233,590 in fare, ARS 91,242.40 in taxes and ARS 71,797.60 in charges.",
+   "kind": "price",
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "aerolineas.com.ar flight search blocks/script-renders for scripts; no other official page gives this dated fare. Not got around; figures rest on the writer's 29 Nov check (source checkedOn)."
   },
   {
-   "id": "argentina-trip-cost:4cbaab06e046",
+   "id": "argentina-trip-cost:872f8cca6d58",
    "slug": "argentina-trip-cost",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "The airline’s total comprised ARS 233,590 in fare, ARS 91,242.40 in taxes and ARS 71,797.60 in charges.",
+   "sentence": "Fares change with demand, so reprice your own dates before booking.",
    "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.aerolineas.com.ar/flights-offers?adt=2&inf=0&chd=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=AEP-MDZ-20270130&leg=MDZ-AEP-20270203",
-   "evidence": "Total ARS 396630.00",
-   "note": "Rendered Economy Base offer summary, two adults, 30 Jan / 3 Feb 2027. ARS 233,590 + taxes 91,242.40 + charge 71,797.60 = 396,630. Dynamic page: select both evening Base fares to reproduce."
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Booking advice, nothing checkable."
   },
   {
    "id": "argentina-trip-cost:a501a2abedc1",
@@ -827,15 +838,15 @@
    "note": "Both directions, Pellegrini–Aeroparque $9,000; Pellegrini–Ezeiza $20,000."
   },
   {
-   "id": "argentina-trip-cost:0a1a951f69e1",
+   "id": "argentina-trip-cost:42e0170d0e0c",
    "slug": "argentina-trip-cost",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "Its online offers were ARS 16,500 and ARS 7,500 respectively.",
-   "kind": "number",
+   "sentence": "Its web fares are ARS 16,500 and ARS 7,500 respectively; the table uses the list fares.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://tiendaleon.com/",
-   "evidence": "Precio de lista $20000\n$16500 /Persona",
-   "note": "Both directions, online promotion Ezeiza $16,500 and Aeroparque $7,500."
+   "evidence": "Aeropuerto Ezeiza » Terminal Pellegrini Precio de lista $20000 $16500 /Persona ... Terminal Pellegrini » Aeroparque Precio de lista $9000 $7500 /Persona",
+   "note": ""
   },
   {
    "id": "argentina-trip-cost:b33e985c4d07",
@@ -902,17 +913,6 @@
    "source": "https://teatrocolon.org.ar/teatro-colon-fabrica/",
    "evidence": "Entrada con Visita Guiada",
    "note": "Colón Fábrica: 13,000 self-guided / 18,000 guided, general rates. Separate theatre tariff: https://teatrocolon.org.ar/visitas-guiadas/ lists 37,000."
-  },
-  {
-   "id": "argentina-trip-cost:16136c460996",
-   "slug": "argentina-trip-cost",
-   "path": "sections[3].paragraphs[0]",
-   "sentence": "Iberia’s separate 4–11 May 2027 London–Buenos Aires return example started at GBP 865 per person.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.iberia.com/gb/cheap-flights/London-Buenos-Aires/",
-   "evidence": "2027-05-04 - 2027-05-11",
-   "note": "Iberia return from GBP 865 on a different date pair."
   },
   {
    "id": "argentina-trip-cost:3058b330f3a9",
@@ -1025,15 +1025,26 @@
    "note": "Reader’s choice of route, timing or booking sequence."
   },
   {
-   "id": "bariloche:776fe804e082",
+   "id": "bariloche:7a137bd25307",
    "slug": "bariloche",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Turisur lists the 14:00–18:30 excursion at ARS 140,000 per person aged 13 and over through December 2026, then ARS 164,000 from January through June 2027.",
+   "sentence": "Turisur lists the daily 14:00–18:30 excursion at ARS 140,000 per person aged 13 and over through December 2026, then ARS 164,000 from January through June 2027.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.turisur.com.ar/?c=inicio&lang=es&v=tarifas",
-   "evidence": "Vigencia desde 01/01/2027 hasta 30/06/2027",
-   "note": "Lacustres 2026/2027, Isla Victoria y Bosque de Arrayanes rows. Daily 14:00–18:30. Ages 13+ ARS 140000 and 164000 respectively, per person."
+   "evidence": "Vigencia desde 1/7/2026 hasta 31/12/2026 ... Isla Victoria y Bosque de Arrayanes Adulto 13 años en adelante ARS $140000 ... Diariamente de 14:00 a 18:30; Vigencia desde 01/01/2027 hasta 30/06/2027 ... ARS $164000",
+   "note": ""
+  },
+  {
+   "id": "bariloche:95ea9e694bf9",
+   "slug": "bariloche",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Children aged 5–12 pay ARS 70,000, then ARS 82,000.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.turisur.com.ar/?c=inicio&lang=es&v=tarifas",
+   "evidence": "Menor 5 a 12 años ARS $70000 (2026); Lacustres 2027 Vigencia desde 01/01/2027 hasta 30/06/2027 ... Menor 5 a 12 años ARS $82000",
+   "note": ""
   },
   {
    "id": "bariloche:ce3b9d2930c8",
@@ -1100,6 +1111,17 @@
    "source": "https://www.turisur.com.ar/?c=inicio&lang=es&v=tarifas",
    "evidence": "no se suspende por mal tiempo",
    "note": "Turisur’s condiciones also exclude changes/cancellations on the basis of poor weather."
+  },
+  {
+   "id": "bariloche:1616c1117f76",
+   "slug": "bariloche",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Tren Patagónico lists Viedma–Bariloche, with one departure a week each way: Fridays at 17:00 from Viedma and Sundays at 17:00 from Bariloche.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://trenpatagonicosa.com.ar/",
+   "evidence": "Viedma - S.C Bariloche | Viernes 17 hs ... S.C Bariloche - Viedma | Domingo 17 hs",
+   "note": ""
   },
   {
    "id": "bariloche:2635eb82c427",
@@ -1465,14 +1487,25 @@
    "note": "Guided visits have their own public ticket and describe the auditorium tour."
   },
   {
-   "id": "buenos-aires:9ad15c39ed61",
+   "id": "buenos-aires:0a0fa711a591",
    "slug": "buenos-aires",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The theatre lists English tours at 11:00, 12:00, 13:00 and 15:00.",
+   "sentence": "The theatre lists English tours at 11:00, 12:00, 13:00 and 15:00, every day except 1 May, 24, 25 and 31 December and 1 January.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://teatrocolon.org.ar/visitas-guiadas/",
-   "evidence": "Inglés (11:00, 12.00, 13.00 y 15.00hs)",
+   "evidence": "Inglés (11:00, 12.00, 13.00 y 15.00hs) ... Visitas guiadas todos los días* ... *Excepto el 1o de mayo, 24, 25 y 31 de diciembre y 1o de enero",
+   "note": ""
+  },
+  {
+   "id": "buenos-aires:4dfaa59718fc",
+   "slug": "buenos-aires",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Children under 7 go free; the reduced ARS 8,000 rate is for resident retirees and university students only.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://teatrocolon.org.ar/visitas-guiadas/",
+   "evidence": "Jubilados residentes y universitarios residentes (1): $8.000 Menores de 7 años (2): Sin cargo",
    "note": ""
   },
   {
@@ -1496,6 +1529,17 @@
    "source": "https://www.argentina.gob.ar/node/41499",
    "evidence": "Entrada gratuita:",
    "note": "Museum's Cómo hago section, distinct from its free guided tour."
+  },
+  {
+   "id": "buenos-aires:2aff7226a617",
+   "slug": "buenos-aires",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "The museum opens Tuesday to Sunday from 10:00 to 17:00, with last entry at 16:00.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/node/41499",
+   "evidence": "El cronograma disponible de visitas es el siguiente: martes a domingo de 10 a 17 h (último ingreso 16 h)",
+   "note": ""
   },
   {
    "id": "buenos-aires:39992e4e92b8",
@@ -1597,15 +1641,15 @@
    "note": "Safari Náutico. Gate admission is separately sold by APN; see its daily Los Glaciares tariff and the operator product in Sources. El Chaltén as a second base is trip design."
   },
   {
-   "id": "el-calafate:34877b58dc90",
+   "id": "el-calafate:11da60f60776",
    "slug": "el-calafate",
    "path": "answer",
-   "sentence": "The general Los Glaciares day ticket is ARS 50,000.",
-   "kind": "rule",
+   "sentence": "The general Los Glaciares day ticket is ARS 50,000; children aged 6 and under enter free.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://www.argentina.gob.ar/node/131189",
-   "evidence": "Los Glaciares\n$ 50.000",
-   "note": "Pase diario, General column."
+   "evidence": "Los Glaciares $ 50.000 (General) ... Exentos de pago ... Niños de 0 a 6 años inclusive",
+   "note": ""
   },
   {
    "id": "el-calafate:9a95d1a5b72a",
@@ -1718,15 +1762,15 @@
    "note": "Reader’s choice of route, timing or booking sequence."
   },
   {
-   "id": "el-calafate:e378e6e81e31",
+   "id": "el-calafate:7f366970eab3",
    "slug": "el-calafate",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "For the walkways, Turismo Calafate lists its shared guided return trip from town at ARS 85,000 per adult aged 12 or over through 30 April 2027.",
-   "kind": "date",
+   "sentence": "For the walkways, Turismo Calafate lists its shared guided return trip from town at ARS 85,000 per adult aged 12 or over and ARS 72,000 for children aged 4–11 through 30 April 2027; under-4s travel free.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://turismocalafate.com/excursiones/glaciar-moreno-con-guia/",
-   "evidence": "Adulto AR$ 85.000",
-   "note": "Tariff box through 30 April 2027; people selector defines adult as 12 and over. Shared hotel pickup and return to El Calafate are in the itinerary. Admission, lunch and navigation are excluded."
+   "evidence": "Adultos: Desde 12 años ... Vigente del 01/10 al 30/04/2027 Adulto AR $ 85.000 Menores 4-11 años AR $ 72.000 Menores de 0 a 3 años Sin cargo",
+   "note": ""
   },
   {
    "id": "el-calafate:f3caae98f580",
@@ -1738,6 +1782,17 @@
    "source": "https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0",
    "evidence": "hay 220 km, todos asfaltados",
    "note": "Between the two named towns."
+  },
+  {
+   "id": "el-calafate:172fd2d728d9",
+   "slug": "el-calafate",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Online park tickets carry the visitor’s name and cannot be changed or refunded, even if access is suspended, so carry the passport you booked with.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/parquesnacionales/terminos-y-condiciones-terms-and-conditions",
+   "evidence": "no changes, refunds or returns of tickets purchased by this means are allowed ... Tickets are nominal and non-transferable ... No money will be reimbursed when access to the Protected Area is cancelled or suspended",
+   "note": ""
   },
   {
    "id": "el-calafate:e90bed4c0069",
@@ -1883,6 +1938,28 @@
    "note": "Flexipass tables, General column: 3 days ARS 100000; 7 days ARS 175500."
   },
   {
+   "id": "el-chalten:68cdb0f8b631",
+   "slug": "el-chalten",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "The Flexipass is sold online only and can be used at different gates in the same park within six months of purchase.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/normativa/nacional/norma-426277/texto",
+   "evidence": "Este pase debe ser utilizado dentro de un mismo Parque Nacional dentro de los 6 meses de su adquisición ... 1.1 Flexipass venta web : ... habilita el ingreso a un mismo Parque Nacional independientemente de la Portada de Acceso.",
+   "note": "Res. 157/2026 removes point 1.2 (in-person Flexipass sale) as an error."
+  },
+  {
+   "id": "el-chalten:f7b9bf434e06",
+   "slug": "el-chalten",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Online park tickets carry the visitor’s name and cannot be changed or refunded, even if access is suspended.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/parquesnacionales/terminos-y-condiciones-terms-and-conditions",
+   "evidence": "Tickets are nominal and non-transferable ... no changes, refunds or returns of tickets purchased by this means are allowed ... No money will be reimbursed when access to the Protected Area is cancelled or suspended",
+   "note": ""
+  },
+  {
    "id": "el-chalten:0b2cd4336838",
    "slug": "el-chalten",
    "path": "faqs[0].q",
@@ -1949,6 +2026,17 @@
    "note": "Passport validity, full British citizen passport."
   },
   {
+   "id": "entry-argentina:7c20a2594910",
+   "slug": "entry-argentina",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Canada notes that officials may ask to see a return or onward ticket and proof of enough funds for the stay, so keep both to hand.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/argentina",
+   "evidence": "Customs officials may ask you to show them a return or onward ticket and proof of sufficient funds to cover your stay.",
+   "note": ""
+  },
+  {
    "id": "entry-argentina:d29f1af16b7e",
    "slug": "entry-argentina",
    "path": "sections[1].paragraphs[0]",
@@ -1991,6 +2079,17 @@
    "source": "https://esuec.cancilleria.gob.ar/en/requirements-entry-and-stay-argentina",
    "evidence": "their purpose of travel",
    "note": "What changes?, first paragraph. Also Immigration Law 25,871 arts 34 and 123 bis."
+  },
+  {
+   "id": "entry-argentina:8cc0baec15a0",
+   "slug": "entry-argentina",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "If you travel with a child under 18, Germany advises carrying the child’s original birth certificate and written consent from any parent who is not travelling.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/argentinien-node/argentiniensicherheit-201326",
+   "evidence": "Die Mitnahme einer Original-Geburtsurkunde zur Dokumentierung der Elternschaft ist hierfür erforderlich. Wird das minderjährige Kind von nur einem Sorgeberechtigten begleitet, so ist die schriftliche Reisegenehmigung (Venia de Viaje) des anderen Sorgeberechtigten notwendig.",
+   "note": ""
   },
   {
    "id": "entry-argentina:07eab3970723",
@@ -2046,6 +2145,39 @@
    "source": "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-5659-2025-410456/texto",
    "evidence": "CINCUENTA POR CIENTO",
    "note": "Article 5: non-emancipated under-16s, half of the article 1 threshold."
+  },
+  {
+   "id": "entry-argentina:467c9a989ce4",
+   "slug": "entry-argentina",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "On departure, foreign cash, foreign-currency bearer instruments and precious-metal coins carried by each person must total less than USD 10,000 (USD 5,000 for that child under 16).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-5659-2025-410456/texto",
+   "evidence": "sólo podrán egresar del territorio argentino ... dinero en efectivo en moneda extranjera, instrumentos negociables al portador en moneda extranjera y/o metales preciosos amonedados, cuando su valor en total sea inferior a DÓLARES ESTADOUNIDENSES DIEZ MIL (U$S 10.000.-)",
+   "note": "Art. 5: under-16 non-emancipated = 50%."
+  },
+  {
+   "id": "entry-argentina:c575f05c9523",
+   "slug": "entry-argentina",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Larger foreign sums can leave only through an authorised financial institution, and pesos at or above that value are declared on form OM 2250-B.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-5659-2025-410456/texto",
+   "evidence": "sólo podrán realizar el egreso de moneda extranjera ... a través de entidades autorizadas por la Superintendencia de Entidades Financieras y Cambiarias. ARTÍCULO 4o ... egreso de moneda nacional ... mediante el formulario OM 2250-B.",
+   "note": ""
+  },
+  {
+   "id": "entry-argentina:62f845d80b20",
+   "slug": "entry-argentina",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Travellers in transit who declared on arrival are exempt from these exit limits.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-5659-2025-410456/texto",
+   "evidence": "Los límites establecidos en los artículos 2°, 3° y 4° de esta resolución general no serán de aplicación a los viajeros ... que se encontraren en tránsito, siempre que hubieran efectuado la declaración a través del formulario OM 2249-A al momento de su ingreso",
+   "note": ""
   },
   {
    "id": "entry-argentina:211a3a4ea772",
@@ -2378,6 +2510,17 @@
    "note": "Airport store, service duration Ezeiza to Aeroparque. Estimate covers road time only."
   },
   {
+   "id": "first-trip-argentina:c77a9a6cb97e",
+   "slug": "first-trip-argentina",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Canada calls for heightened caution in Greater Metropolitan Buenos Aires and Rosario, and advises crossing the Iguazú tri-border area before nightfall.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/argentina",
+   "evidence": "Exercise a high degree of caution in the Greater Metropolitan Area of Buenos Aires ... Exercise a high degree of caution in Rosario ... Plan sufficient time to cross borders and ensure you cross before nightfall.",
+   "note": ""
+  },
+  {
    "id": "first-trip-argentina:e846cff0739d",
    "slug": "first-trip-argentina",
    "path": "faqs[1].q",
@@ -2510,6 +2653,17 @@
    "note": "Editorial advice to consult the applicable advisory."
   },
   {
+   "id": "health-and-safety-argentina:539ea1e59845",
+   "slug": "health-and-safety-argentina",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "In La Boca, France strongly discourages straying from Caminito, particularly on football match days, and Canada advises avoiding the area after dark.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/argentine/conseils-aux-voyageurs-securite",
+   "evidence": "notamment La Boca, où il est très vivement déconseillé de s’éloigner du Caminito, notamment les jours de match de football",
+   "note": "Canada: 'In La Boca, always remain on Caminito Street. ... Avoid the area after dark.'"
+  },
+  {
    "id": "health-and-safety-argentina:15e7de252e7e",
    "slug": "health-and-safety-argentina",
    "path": "sections[0].paragraphs[0]",
@@ -2519,6 +2673,50 @@
    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/argentine/conseils-aux-voyageurs-securite",
    "evidence": "La nuit, la proximité des gares de Constitucion",
    "note": "Sécurité, Buenos Aires paragraph, same sentence also names Retiro and strongly discourages both areas at night."
+  },
+  {
+   "id": "health-and-safety-argentina:bc3aa2ef1d24",
+   "slug": "health-and-safety-argentina",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Canada reports regular pickpocketing and phone and bag snatching, sometimes by thieves on motorcycles, and advises against walking alone after dark, especially downtown and in parks.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/argentina",
+   "evidence": "Petty crime, such as pickpocketing and purse and cell phone snatching, occurs regularly. ... thieves on motorcycles ... Avoid walking alone after dark, especially in the downtown areas of major cities and parks.",
+   "note": ""
+  },
+  {
+   "id": "health-and-safety-argentina:f74d42e5ea32",
+   "slug": "health-and-safety-argentina",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Book taxis in advance where you can; if you hail one in the street, the UK advises using only a radio taxi with its logo on the doors.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/argentina/safety-and-security",
+   "evidence": "Book taxis in advance if possible. If you hail a taxi in the street, only use a ‘radio taxi’. These have a clearly visible logo on the car doors.",
+   "note": ""
+  },
+  {
+   "id": "health-and-safety-argentina:18dcc52a6e6c",
+   "slug": "health-and-safety-argentina",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany advises ordering taxis by phone or app after dark.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/argentinien-node/argentiniensicherheit-201326",
+   "evidence": "Bestellen Sie nach Einbruch der Dunkelheit Taxis/Fahrdienstleister etc. telefonisch oder per App",
+   "note": ""
+  },
+  {
+   "id": "health-and-safety-argentina:36fd89d6a939",
+   "slug": "health-and-safety-argentina",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "At Ezeiza, Canada advises using only officially marked taxis from the official stand in arrivals.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/argentina",
+   "evidence": "Only use officially marked taxis for travel to and from Buenos Aires’ Ministro Pistarini International Airport. At the airport, go to an official taxi stand in the arrivals area",
+   "note": ""
   },
   {
    "id": "health-and-safety-argentina:4241cf49d08b",
@@ -2541,6 +2739,17 @@
    "source": "https://travel.gc.ca/destinations/argentina",
    "evidence": "ensure you cross before nightfall",
    "note": "Tri-border area section explicitly names Argentina, Brazil and Paraguay, Iguazú Falls and daylight crossing."
+  },
+  {
+   "id": "health-and-safety-argentina:c3fb71a39130",
+   "slug": "health-and-safety-argentina",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "France strongly advises independent travellers not to cross into Brazil or Paraguay at night by local taxi or remís.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/argentine/conseils-aux-voyageurs-securite",
+   "evidence": "Il est fortement recommandé aux touristes circulant par leurs propres moyens de ne pas passer la frontière de nuit en direction du Brésil ou du Paraguay avec des taxis ou des \"remises\" locales.",
+   "note": ""
   },
   {
    "id": "health-and-safety-argentina:743ce7ad6c74",
@@ -2574,6 +2783,17 @@
    "source": "https://www.auswaertiges-amt.de/de/service/laender/argentinien-node/argentiniensicherheit-201326",
    "evidence": "Mai bis September wegen starker Schneefälle häufig gesperrt",
    "note": "Infrastruktur/Verkehr. The sentence names Cristo Redentor on the direct route between Mendoza and Santiago."
+  },
+  {
+   "id": "health-and-safety-argentina:e6fc508c188f",
+   "slug": "health-and-safety-argentina",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "On long-distance and overnight coaches, Canada advises keeping bags with valuables out of the overhead racks.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/argentina",
+   "evidence": "don’t leave purses or backpacks containing valuables in overhead compartments of long‐distance buses",
+   "note": ""
   },
   {
    "id": "health-and-safety-argentina:1cfcf3de1f8b",
@@ -2708,15 +2928,15 @@
    "note": "Precios de Ticket Traslado, Full day and HALF DAY: read the matching period under both Maipú headings."
   },
   {
-   "id": "mendoza:7139cab85b0a",
+   "id": "mendoza:a2571db2e237",
    "slug": "mendoza",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "The wine bus listed the November 2026 Santa Julia visit and tasting at ARS 29,000 per person.",
+   "sentence": "The wine bus’s winery tariffs valid for November 2026 put the Santa Julia visit and tasting at ARS 29,000 per person; check the current tariff for later months.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://busvitivinicola.com/tarifas-en-bodegas/",
-   "evidence": "Precio por persona AR$ 29.000",
-   "note": "Santa Julia production tour and tasting, VIGENCIA TARIFAS NOVIEMBRE 2026. Casa del Visitante lunch includes this tasting."
+   "evidence": "VIGENCIA TARIFAS NOVIEMBRE 2026 ... degustación de vinos Santa Julia. ... Precio por persona AR$ 29.000",
+   "note": ""
   },
   {
    "id": "mendoza:2c913ac141cc",
@@ -2840,6 +3060,17 @@
    "note": "Worked illustration in Visa Argentina FAQ."
   },
   {
+   "id": "money-argentina:886308afbaff",
+   "slug": "money-argentina",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Cash limits apply in both directions: each traveller declares USD 10,000 or more on arrival, and foreign cash leaving with you must total less than USD 10,000 per person, or USD 5,000 for a child under 16 who is not emancipated.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-5659-2025-410456/texto",
+   "evidence": "cuando el total de ellos tenga un valor igual o superior al equivalente a DÓLARES ESTADOUNIDENSES DIEZ MIL (U$S 10.000.-), deberán declararlo ... Cuando se trate de menores de DIECISÉIS (16) años de edad no emancipados, los citados montos serán iguales al CINCUENTA POR CIENTO (50%)",
+   "note": "Art. 2: exit only when total 'inferior a ... U$S 10.000'."
+  },
+  {
    "id": "money-argentina:1305715c2ff6",
    "slug": "money-argentina",
    "path": "sections[2].paragraphs[0]",
@@ -2882,6 +3113,17 @@
    "source": "https://travel.gc.ca/destinations/argentina",
    "evidence": "bring your card to the machine",
    "note": "Safety and security, petty crime section, restaurant/bar advice. Money section separately says to keep the card in view."
+  },
+  {
+   "id": "money-argentina:6e7962a9dcdd",
+   "slug": "money-argentina",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Canada advises using official exchange bureaus and indoor ATMs, for example in hotels or supermarkets, and avoiding ATMs at night, because criminals sometimes wait outside or follow people who have just withdrawn or exchanged money.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/argentina",
+   "evidence": "Criminals will sometimes wait outside ATMs or currency exchange bureaus ( casa de cambio ) or follow a victim ... Avoid using ATMs at night Use official exchange bureaus Use ATMs located indoors in locations such as hotels or supermarkets",
+   "note": ""
   },
   {
    "id": "money-argentina:c7f9c4add50a",
@@ -2928,26 +3170,26 @@
    "note": "Suggested trip design or booking decision."
   },
   {
-   "id": "puerto-iguazu:a2b0ebb339e4",
+   "id": "puerto-iguazu:2127a7713d10",
    "slug": "puerto-iguazu",
    "path": "answer",
-   "sentence": "The general day tariff is ARS 60,000.",
-   "kind": "number",
+   "sentence": "The general day tariff for visitors from abroad is ARS 60,000; Argentine nationals and Misiones residents pay less, and children under 6 enter free.",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/tarifas",
-   "evidence": "Tarifa general\n$ 60.000",
-   "note": "Valores vigentes a partir del 1º de junio de 2026."
+   "source": "https://www.argentina.gob.ar/node/131189",
+   "evidence": "General Nacional Residentes Provinciales Estudiantes Iguazú $ 60.000 $ 25.000 $ 8.000",
+   "note": "Under-6 free: iguazuargentina.com FAQ 'Menores de 6 años' exentos."
   },
   {
-   "id": "puerto-iguazu:24fb8950df1b",
+   "id": "puerto-iguazu:d108b4b37938",
    "slug": "puerto-iguazu",
    "path": "answer",
-   "sentence": "Standard park hours are 08:00–18:00, with last admission at 16:00.",
+   "sentence": "Standard park hours are 08:00–18:00, with last admission at 16:00; in high season and on some long national holiday weekends the park opens at 07:00.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/horarios-como-llegar",
-   "evidence": "todos los días de 8 a 18 hs",
-   "note": "Horarios, admission cutoff on the following line. Special extended opening hours can be announced."
+   "source": "https://iguazuargentina.com/planifica-tu-visita/faqs/",
+   "evidence": "El horario general del Área Cataratas es de 8:00 a 18:00 h (último ingreso 16:00 h). En épocas de temporada alta y algunos feriados nacionales largos, opera con horario extendido, de 7:00 a 18:00 h.",
+   "note": ""
   },
   {
    "id": "puerto-iguazu:42a14d33949e",
@@ -3016,6 +3258,28 @@
    "note": ""
   },
   {
+   "id": "puerto-iguazu:243cc2c712b0",
+   "slug": "puerto-iguazu",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "A general ticket is valid only for the date and time you choose, and the national parks sales system allows no changes after purchase; if force majeure stops you, it stays valid for entry up to 72 hours from that slot.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://iguazuargentina.com/planifica-tu-visita/faqs/",
+   "evidence": "el ticket es válido únicamente para el día y horario seleccionados y que el sistema de venta de Parques Nacionales no permite modificaciones una vez realizada la compra. En caso de no poder hacer uso de tus entradas por motivos de fuerza mayor, los tickets conservan su validez para ingresar al Parque hasta 72 h",
+   "note": ""
+  },
+  {
+   "id": "puerto-iguazu:bcd7f7661f54",
+   "slug": "puerto-iguazu",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Show your first-day ticket at the ticket office for 50% off a second day.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://iguazuargentina.com/planifica-tu-visita/faqs/",
+   "evidence": "Presentando tu entrada del primer día en la boletería, el segundo día tiene 50% de descuento.",
+   "note": ""
+  },
+  {
    "id": "puerto-iguazu:5c7ce49b94af",
    "slug": "puerto-iguazu",
    "path": "sections[1].paragraphs[0]",
@@ -3027,15 +3291,15 @@
    "note": ""
   },
   {
-   "id": "puerto-iguazu:629c27ed1973",
+   "id": "puerto-iguazu:ed9875b789a1",
    "slug": "puerto-iguazu",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "After high river levels, the park removed the Argentine Devil’s Throat walkways in August 2026.",
+   "sentence": "As a preventive measure, the park removed the Argentine Devil’s Throat walkways in August 2026.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.argentina.gob.ar/noticias/parque-nacional-iguazu-abierto-todo-el-ano",
-   "evidence": "se retiraron las pasarelas del Circuito Garganta del Diablo",
-   "note": "APN notice dated 17 September 2026 says in August, preventively. A reopening is unconfirmed."
+   "evidence": "se retiraron las pasarelas del Circuito Garganta del Diablo ya en el mes de agosto, como medida preventiva",
+   "note": "News dated 17 de septiembre de 2026, so August = August 2026."
   },
   {
    "id": "puerto-iguazu:8e8820ea617b",
@@ -3090,6 +3354,28 @@
    "verdict": "ok",
    "source": "https://iguazuargentina.com/planifica-tu-visita/faqs/",
    "evidence": "El Sendero Macuco cierra a las 15:00 h.",
+   "note": ""
+  },
+  {
+   "id": "puerto-iguazu:2026066aae55",
+   "slug": "puerto-iguazu",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Canada advises caution around the tri-border area and crossing before nightfall.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/argentina",
+   "evidence": "exercise caution when crossing the tri-border area between Argentina, Brazil and Paraguay ... ensure you cross before nightfall.",
+   "note": ""
+  },
+  {
+   "id": "puerto-iguazu:0c95103211e6",
+   "slug": "puerto-iguazu",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "France strongly advises independent travellers not to cross into Brazil at night by local taxi or remís.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/argentine/conseils-aux-voyageurs-securite",
+   "evidence": "Il est fortement recommandé aux touristes circulant par leurs propres moyens de ne pas passer la frontière de nuit en direction du Brésil ou du Paraguay avec des taxis ou des \"remises\" locales.",
    "note": ""
   },
   {
@@ -3181,15 +3467,15 @@
    "note": "Salta climateMonth rows 1 and 6, 192.6 mm versus 1.5 mm."
   },
   {
-   "id": "salta-and-jujuy:533b2a36e713",
+   "id": "salta-and-jujuy:347b07bd773e",
    "slug": "salta-and-jujuy",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Salta’s provincial road map lists 246 km from the capital to Tilcara along RN9.",
+   "sentence": "Salta’s provincial road map lists 176 km from the capital to Tilcara along RN9.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://visitsalta.ar/wp-content/uploads/2026/06/mapapuna-andino.pdf",
-   "evidence": "Tilcara - Jujuy | RN 9 | 246",
-   "note": "Provincial map, bottom-centre distances table, NACIONALES, Tilcara row. Original PDF now hosted at the updated Visit Salta URL."
+   "evidence": "Tilcara - Jujuy | RN 9 | 176 | 2461 | 3 h 15´",
+   "note": "Image-only PDF; table row transcribed from the embedded table image (no text layer)."
   },
   {
    "id": "salta-and-jujuy:8e38a4e666fd",
@@ -3223,6 +3509,17 @@
    "source": "https://worldweather.wmo.int/en/json/2207_en.json",
    "evidence": "\"month\":6,\"maxTemp\":\"19.6\",\"minTemp\":\"4.1\"",
    "note": "Mean daily minimum in °C, Salta climate normals."
+  },
+  {
+   "id": "salta-and-jujuy:82edd72e2117",
+   "slug": "salta-and-jujuy",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "The provincial road map puts Tilcara at 2,461 m and Salinas Grandes at 3,600 m above sea level.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://visitsalta.ar/wp-content/uploads/2026/06/mapapuna-andino.pdf",
+   "evidence": "Tilcara - Jujuy | RN 9 | 176 | 2461 ; Salinas Grandes por Jujuy | RN 9/ 52 | 222 | 3600",
+   "note": "Image-only PDF; table row transcribed from the embedded table image (no text layer). Column headers: Km | m.s.n.m./m.a.s.l."
   },
   {
    "id": "salta-and-jujuy:5cdb68319370",
@@ -3302,6 +3599,17 @@
    "note": "Safety and security, Taxis."
   },
   {
+   "id": "solo-female-travel-argentina:aae0cb530ac1",
+   "slug": "solo-female-travel-argentina",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "In the city, the UK advises booking taxis in advance or hailing only a marked radio taxi.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/argentina/safety-and-security",
+   "evidence": "Book taxis in advance if possible. If you hail a taxi in the street, only use a ‘radio taxi’. These have a clearly visible logo on the car doors.",
+   "note": ""
+  },
+  {
    "id": "solo-female-travel-argentina:1a1c2a329ce2",
    "slug": "solo-female-travel-argentina",
    "path": "sections[1].paragraphs[0]",
@@ -3311,6 +3619,17 @@
    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/argentine/conseils-aux-voyageurs-securite",
    "evidence": "La nuit, la proximité des gares de Constitucion",
    "note": "Sécurité, Buenos Aires paragraph, same sentence also names Retiro and strongly discourages both areas at night."
+  },
+  {
+   "id": "solo-female-travel-argentina:6e9375445797",
+   "slug": "solo-female-travel-argentina",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Canada advises against walking alone after dark, especially downtown and in parks, so choose your ride back before dinner.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/argentina",
+   "evidence": "Avoid walking alone after dark, especially in the downtown areas of major cities and parks.",
+   "note": ""
   },
   {
    "id": "solo-female-travel-argentina:35f5389c1a35",
@@ -3401,15 +3720,26 @@
    "note": "Operator conditions, clause 4: required reporting time for the selected bus."
   },
   {
-   "id": "transport-argentina:2351bcee8b4b",
+   "id": "transport-argentina:42b95a327028",
    "slug": "transport-argentina",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "Canada advises using official taxi stands in the arrivals area at Ezeiza.",
+   "sentence": "Canada advises using only officially marked taxis from the official stand in the arrivals area at Ezeiza.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/argentina",
-   "evidence": "official taxi stand in the arrivals area",
-   "note": "Canadian advice covers Ezeiza transfers."
+   "evidence": "Only use officially marked taxis for travel to and from Buenos Aires’ Ministro Pistarini International Airport. At the airport, go to an official taxi stand in the arrivals area",
+   "note": ""
+  },
+  {
+   "id": "transport-argentina:37ca6f2d095d",
+   "slug": "transport-argentina",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "In the city, the UK advises booking taxis in advance where possible and, if you hail one, using only a radio taxi with its logo on the doors.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/argentina/safety-and-security",
+   "evidence": "Book taxis in advance if possible. If you hail a taxi in the street, only use a ‘radio taxi’. These have a clearly visible logo on the car doors.",
+   "note": ""
   },
   {
    "id": "transport-argentina:1119847a2b15",
@@ -3498,6 +3828,17 @@
    "source": "https://shop.andesmar.com/en/bus/buenos-aires/mendoza",
    "evidence": "Semi Cama, Premium 180°, Salón Cama",
    "note": "Availability depends on the operator of the departure."
+  },
+  {
+   "id": "transport-argentina:10b6034246e9",
+   "slug": "transport-argentina",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "On an overnight coach, keep valuables with you: Canada advises against leaving bags containing them in the overhead compartments.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/argentina",
+   "evidence": "don’t leave purses or backpacks containing valuables in overhead compartments of long‐distance buses",
+   "note": ""
   },
   {
    "id": "transport-argentina:abae855ef8a4",
@@ -3709,6 +4050,28 @@
    "note": "Reader’s choice of route, timing or booking sequence."
   },
   {
+   "id": "ushuaia:03033ec0ec79",
+   "slug": "ushuaia",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Children aged 0–3 travel free and those aged 4–11 pay half.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.canoerocatamaranes.com.ar/tarifas/",
+   "evidence": "Menores de 0 a 3 años no pagan. De 4 a 11 años pagan el 50% de la tarifa.",
+   "note": ""
+  },
+  {
+   "id": "ushuaia:75b620bf3c2f",
+   "slug": "ushuaia",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "If you cancel or miss the sailing you lose the fare, and if weather or a mechanical problem cuts the trip short, there is no refund once 70% of the route or time is completed.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.canoerocatamaranes.com.ar/preguntas-frecuentes/",
+   "evidence": "El recorrido podrá ser alterado parcial o totalmente debido a problemas mecánicos y/o meteorológicos. En caso de cumplirse el 70% del tiempo de duracion y/o recorrido programado no se efectuaran reembolsos parciales o totales. ... El pasajero que decida cancelar la excursión o no se presentare ... perderá el importe del mismo",
+   "note": ""
+  },
+  {
    "id": "ushuaia:51227dac1479",
    "slug": "ushuaia",
    "path": "sections[1].paragraphs[1]",
@@ -3751,6 +4114,28 @@
    "source": "",
    "evidence": "",
    "note": "Reader question; the answer is assessed separately."
+  },
+  {
+   "id": "ushuaia:52bf0d72a3ba",
+   "slug": "ushuaia",
+   "path": "faqs[0].a",
+   "sentence": "Use the general tariff unless you qualify for a different official category; children aged 6 and under enter free.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/node/131189",
+   "evidence": "Exentos de pago ... Niños de 0 a 6 años inclusive",
+   "note": ""
+  },
+  {
+   "id": "ushuaia:3094d080ad40",
+   "slug": "ushuaia",
+   "path": "faqs[0].a",
+   "sentence": "In Tierra del Fuego the half-price second day applies only to tickets bought online, and online tickets cannot be changed or refunded.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/node/131189",
+   "evidence": "En el caso del Parque Nacional Tierra del Fuego el descuento aplica únicamente para los tickets adquiridos a través de la venta web.",
+   "note": "Online tickets: argentina.gob.ar T&C 'no changes, refunds or returns of tickets purchased by this means are allowed'."
   },
   {
    "id": "ushuaia:c275c1ff0868",
@@ -3863,26 +4248,26 @@
    "note": "Park lake excursions, Isla Victoria / Bosque de Arrayanes. The municipal port page identifies the hotel opposite the pier: https://www.barilocheturismo.gob.ar/es/puerto-panuelo"
   },
   {
-   "id": "where-to-stay-argentina:6d1d1567d528",
+   "id": "where-to-stay-argentina:cc42a554dfa9",
    "slug": "where-to-stay-argentina",
-   "path": "hotelBases[0].hotels[0].rate",
-   "sentence": "On 29 November 2026, Circus quoted ARS 62,410 per night for a private double, room only, for 30 January–3 February 2027.",
-   "kind": "date",
+   "path": "faqs[0].a",
+   "sentence": "Canada advises against walking alone after dark, especially downtown and in parks.",
+   "kind": "rule",
    "verdict": "ok",
-   "source": "https://wubook.net/wbkd/wbk/?lcode=1726599458&dfrom=30/01/2027&nights=4&lang=en",
-   "evidence": "Room only\n62.410 AR$",
-   "note": "Circus direct booking, 30 Jan–3 Feb 2027, double room. Select ARS from the currency menu. Dynamic observation saved to .work/precheck/argentina/north/ars-circus.txt. Historical quotation only. Follow-up draw did not independently confirm a current price."
+   "source": "https://travel.gc.ca/destinations/argentina",
+   "evidence": "Avoid walking alone after dark, especially in the downtown areas of major cities and parks.",
+   "note": ""
   },
   {
-   "id": "where-to-stay-argentina:c45bbc176bd6",
+   "id": "where-to-stay-argentina:70058af33b7a",
    "slug": "where-to-stay-argentina",
    "path": "hotelBases[0].hotels[0].rate",
-   "sentence": "The quoted rate excludes 21% VAT.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://wubook.net/wbkd/wbk/?lcode=1726599458&dfrom=30/01/2027&nights=4&lang=en",
-   "evidence": "NOT INCLUDED: 21% VAT",
-   "note": "Circus direct booking notice for the four-night stay."
+   "sentence": "For 30 January–3 February 2027, Circus’s booking page quoted ARS 62,410 per night for a private double, room only, excluding 21% VAT.",
+   "kind": "date",
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "WuBook booking engine (Circus) script-renders/blocks scripts; hostelcircus.com shows no rate. Not got around; rests on the dated 29 Nov quote (source checkedOn)."
   },
   {
    "id": "where-to-stay-argentina:fd6e616ffdb3",
@@ -5513,6 +5898,39 @@
    "source": "https://wubook.net/wbkd/wbk/?lcode=1726599458&dfrom=30/01/2027&nights=4&lang=en",
    "evidence": "Room only\n62.410 AR$",
    "note": "Qualified as a historical observation. A fresh independent price confirmation was unavailable during the follow-up draw."
+  },
+  {
+   "id": "health-and-safety-argentina:0c52de49dcc3",
+   "slug": "health-and-safety-argentina",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "France strongly advises travellers on their own not to cross into Brazil or Paraguay at night by local taxi or remís.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/argentine/conseils-aux-voyageurs-securite",
+   "evidence": "Il est fortement recommandé aux touristes circulant par leurs propres moyens de ne pas passer la frontière de nuit en direction du Brésil ou du Paraguay avec des taxis ou des \"remises\" locales.",
+   "note": "'travellers on their own' (reads as solo) -> 'independent travellers' (touristes circulant par leurs propres moyens)."
+  },
+  {
+   "id": "puerto-iguazu:c0c20beec359",
+   "slug": "puerto-iguazu",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "France strongly advises travellers on their own not to cross into Brazil at night by local taxi or remís.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/argentine/conseils-aux-voyageurs-securite",
+   "evidence": "Il est fortement recommandé aux touristes circulant par leurs propres moyens de ne pas passer la frontière de nuit en direction du Brésil ou du Paraguay avec des taxis ou des \"remises\" locales.",
+   "note": "'travellers on their own' (reads as solo) -> 'independent travellers' (touristes circulant par leurs propres moyens)."
+  },
+  {
+   "id": "ushuaia:686e3cbb2ba1",
+   "slug": "ushuaia",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "If you cancel or miss the sailing you lose the fare, and there is no refund once 70% of the route or time is completed.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.canoerocatamaranes.com.ar/preguntas-frecuentes/",
+   "evidence": "El recorrido podrá ser alterado parcial o totalmente debido a problemas mecánicos y/o meteorológicos. En caso de cumplirse el 70% del tiempo de duracion y/o recorrido programado no se efectuaran reembolsos parciales o totales.",
+   "note": "Added the condition: the 70% no-refund rule applies when weather or a mechanical problem cuts the trip short."
   }
  ],
  "updated": "2026-11-30"
