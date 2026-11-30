@@ -1,7 +1,7 @@
 # LatamVela — working rules
 
 LatamVela (planned https://latamvela.com, domain registered by Yuki 2026-11-29) is a static travel site for
-South America in 15 languages, monetised through affiliate links (Stay22, Viator, GetYourGuide, Klook, 12Go).
+Latin America (South America, Mexico and Central America) in 15 languages, monetised through affiliate links (Stay22, Viator, GetYourGuide, Klook, 12Go).
 It is built the same way as its sister sites AsiaVela (asiavela.com, in `YukiIkemori/mononippon` under
 `asiavela/`) and MenaVela (menavela.com, `YukiIkemori/menavela`): the generator, tools, skills and rules were
 copied from MenaVela on 2026-11-29.
@@ -23,8 +23,8 @@ them as models once they exist.
   `mexico`, `costa-rica`, `ecuador`, `bolivia`, `guatemala`, `panama` (that priority order). Their order is
   `SLUGS` in `site/generate.py` (card colours follow it); their state (`hidden` / `public`) is
   `site/country-policy.json`. Slugs never change after a country is public.
-- Region-wide guides (AsiaVela's `/asia/`): `content/south-america/`, served at `/<lang>/south-america/<slug>/`
-  with a hub at `/<lang>/south-america/`; month guides are `where-to-go-in-south-america-<month>`
+- Region-wide guides (AsiaVela's `/asia/`): `content/latin-america/`, served at `/<lang>/latin-america/<slug>/`
+  with a hub at `/<lang>/latin-america/`; month guides are `where-to-go-in-latin-america-<month>`
   (`country-policy.json` `regionPages`).
 - English editions of all five countries are assigned to Codex (Yuki, 2026-11-29), Peru first in the editorial order.
   The six added countries are also Codex's (2026-11-30); their lineups are `docs/<country>-plan.md` and the shared
@@ -49,7 +49,7 @@ The basic English workflow (one writes, the other accepts, fixes and merges) is 
   `site/entry-table.json`, `site/terms.json`, `site/privacy.json`, `site/contact.json` — 15-language copy.
 - `site/firebase.json` — headers and redirects. It carries a site-wide `X-Robots-Tag: noindex` until launch;
   the hosting workflow refuses to deploy a public country while it is there (switch to per-path at launch).
-- `site/geo/land.json` — route-map land outlines for mainland South America, built by `tools/route_geo.py` from
+- `site/geo/land.json` — route-map land outlines from Mexico to Cape Horn (with the Galápagos), built by `tools/route_geo.py` from
   Natural Earth 1:10m (public domain).
 - `content/<country>/` — `country.json`, `registry.json`, `en/<slug>.json` (English mother drafts),
   `<lang>/<slug>.json` (translation overlays), `photos.json`, `routemaps/`, `areamaps/`.
