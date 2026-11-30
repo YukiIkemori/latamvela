@@ -1,0 +1,23 @@
+{
+  "scale": "country",
+  "country": "panama",
+  "cc": "pa",
+  "bbox": [-83.18, 7.86, -78.33, 9.88],
+  "pad": 0.015,
+  "simplify": 0.008,
+  "minPart": 0.00015,
+  "areas": [
+    {"id": "capital", "name": "City and canal", "color": "a", "labelAt": [-79.72, 9.38], "fixed": true, "provinces": ["PA-8", "PA-3"], "clip": {"PA-8": [-80.05, 7.2, -79.18, 10.0], "PA-3": [-80.05, 7.2, -79.18, 10.0]}},
+    {"id": "guna", "name": "Western Guna Yala", "color": "b", "labelAt": [-78.95, 9.7], "fixed": true, "provinces": ["PA-KY"], "clip": {"PA-KY": [-80.0, 8.0, -78.68, 10.0]}},
+    {"id": "highlands", "name": "Chiriquí", "color": "c", "labelAt": [-82.38, 8.20], "fixed": true, "provinces": ["PA-4"]},
+    {"id": "islands", "name": "Bocas del Toro", "color": "d", "provinces": ["PA-1"]}
+  ],
+  "points": [
+    {"id":"capital", "name":"Panama City", "kind":"gateway", "osm":"node/1242998122", "at":[-79.53418,8.97145]},
+    {"id":"carti", "name":"Cartí", "kind":"city", "label":"s", "fixed":true, "osm":"node/4712977343", "at":[-78.97764,9.45449]},
+    {"id":"david", "name":"David", "kind":"gateway", "osm":"relation/8406747", "at":[-82.42863,8.43715]},
+    {"id":"boquete", "name":"Boquete", "kind":"city", "osm":"relation/9065620", "at":[-82.43482,8.77637]},
+    {"id":"bocas", "name":"Bocas Town", "kind":"gateway", "osm":"node/203998280", "at":[-82.24182,9.34030]}
+  ],
+  "pages": {"first-trip-panama": 0, "best-time-panama": 0, "where-to-stay-panama": 0}
+}
