@@ -10,6 +10,8 @@
 
 **Photos and offers.** Photos rely on the precheck's check of all 76 Commons pages and licences. Viator offers checked by product code in search results only (viator.com blocks scripts): 146543P2, 329441P1, 62552P3 found; 114084P8, 403394P3, 419687P1, 100978P15 and 389221P4 not found in search and need a manual check before launch.
 
+**Follow-up (30 November, after the merge):** Guayaquil airport's operator (TAGSA FAQ) says an international arrival connecting to a domestic flight, including Baltra and San Cristóbal, collects checked bags, clears customs and checks in again upstairs. That is outside the UK's airside-only exception, so transport, Galápagos and first-trip now tell readers to fly to the islands from Quito (pointed out by Codex through dots). Translation starts from this follow-up's merge commit.
+
 **Open items:** travel.state.gov and aeropuertoquito.aero block scripts (US advisory lines and the airport taxi organisations rest on the writer's reading); Galápagos park fee at exactly age 12; actual 2027 extension charge; Decree 539 text; LATAM and Iberia fares; travel-date operations on Santa Cruz.
 
 ## Independent English precheck · 30 November 2026

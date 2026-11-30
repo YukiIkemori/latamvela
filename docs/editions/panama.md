@@ -2,7 +2,7 @@
 
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
-**Status: all 18 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `d0fa82f`. Merged in the PR "LatamVela Panama: review the English edition"; translation starts from its merge commit.
+**Status: all 18 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `d0fa82f`. Merged in [PR #25](https://github.com/YukiIkemori/latamvela/pull/25) as `fd69b1b` (fd69b1b23f46fb3ab15e7d30ee5e3663290fd775); translation starts from it.
 
 **No ledger to measure** ([audit](../precheck/panama/audit.md)): the precheck left no claims ledger, so the acceptance checked every concrete sentence of all 18 guides against official pages instead of sampling.
 
