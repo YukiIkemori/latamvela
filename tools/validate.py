@@ -28,6 +28,8 @@ CONTRIBUTORS = {p['id'] for p in json.loads((ROOT / 'site' / 'contributors.json'
 COUNTRY_STATES = POLICY.get('countries', {})
 PARTNERS = json.loads((ROOT / 'site' / 'partners.json').read_text())
 PUBLIC_COUNTRIES = frozenset(country for country, state in COUNTRY_STATES.items() if state == 'public')
+# Indexed languages (English-first launch, Yuki 2026-11-30); the others are built noindex. See generate.py LIVE_LANGS.
+LIVE_LANGS = tuple(POLICY.get('liveLanguages') or LANGS)
 HIDDEN_COUNTRIES = frozenset(country for country, state in COUNTRY_STATES.items() if state == 'hidden')
 RETIRED_COUNTRIES = frozenset(country for country, state in COUNTRY_STATES.items() if state == 'retired')
 PAGE_COUNTRIES = PUBLIC_COUNTRIES | HIDDEN_COUNTRIES
@@ -550,7 +552,7 @@ def check_calendar(published):
     prelaunch = not PUBLIC_COUNTRIES
     for r in CAL['rows']:
         where = f'calendar {r["id"]}'
-        for problem in calendar_source_errors(r, ('en',) if prelaunch else LANGS):
+        for problem in calendar_source_errors(r, ('en',) if prelaunch else LIVE_LANGS):
             err(f'{where}: {problem}')
         if r['country'] not in PAGE_COUNTRIES: err(f'{where}: country {r["country"]} is not public or hidden')
         if f'{r["country"]}/festivals-and-events-{r["country"]}' not in published: err(f'{where}: no published country calendar')
@@ -570,17 +572,21 @@ def check_calendar(published):
                 if ts > te or te.year >= CAL['year']: err(f'{where}: thisYear must be a date range before {CAL["year"]}')
             except (KeyError, TypeError, ValueError): err(f'{where}: bad thisYear')
     entry_complete = check_entry(published)
+    if not CAL['rows']:   # no festival rows yet: generate.py builds no calendar page
+        return [], entry_complete
     en = CAL['langs']['en']
     complete = []
     for lang, copy in CAL['langs'].items():
         missing = [k for k in en if not copy.get(k)] + [r['id'] for r in CAL['rows'] if not r['name'].get(lang)]
         if not missing: complete.append(lang)
-        elif lang == 'en' or len(missing) < len(CAL['rows']): err(f'calendar {lang}: incomplete ({missing[:5]})')
+        elif lang in LIVE_LANGS and (lang == 'en' or len(missing) < len(CAL['rows'])): err(f'calendar {lang}: incomplete ({missing[:5]})')
     return complete, entry_complete
 
 
 def check_entry(published):
     """site/entry-table.json: one row per public country, pointing at its published entry guide; returns complete languages."""
+    if not ENTRY['rows']:   # no entry rows yet (English-first launch, 2026-11-30): generate.py builds no table page
+        return []
     countries = [r['country'] for r in ENTRY['rows']]
     if len(countries) != len(set(countries)) or not set(PUBLIC_COUNTRIES) <= set(countries) <= set(PAGE_COUNTRIES):
         err('entry table: rows must cover every public country once (rows of hidden countries may be prepared)')
@@ -593,7 +599,7 @@ def check_entry(published):
         missing = [k for k in en if not copy.get(k)] + [f'{r["country"]}.{k}' for r in ENTRY['rows'] for k in ('visa', 'before', 'passport') if r[k] and not r[k].get(lang)]
         cells = sum(1 for r in ENTRY['rows'] for k in ('visa', 'before', 'passport') if r[k])
         if not missing: complete.append(lang)
-        elif PUBLIC_COUNTRIES or lang == 'en' or len(missing) < cells: err(f'entry table {lang}: incomplete ({missing[:5]})')
+        elif lang in LIVE_LANGS and (PUBLIC_COUNTRIES or lang == 'en' or len(missing) < cells): err(f'entry table {lang}: incomplete ({missing[:5]})')
     return complete
 
 
@@ -829,7 +835,9 @@ def check_dist(origin, published, live, retired_urls, cal_langs=(), entry_langs=
     for country in PUBLIC_COUNTRIES:
         for lang in LANGS:
             url = f'{origin}/{lang}/{country}/'
-            if url not in indexable: err(f'{lang}/{country}: visible country page not indexable')
+            if lang not in LIVE_LANGS:
+                if url in indexable: err(f'{lang}/{country}: country page indexable in a language not yet live')
+            elif url not in indexable: err(f'{lang}/{country}: visible country page not indexable')
     for path in retired_urls:
         target = DIST / path.strip('/')
         if target.is_file() or (target / 'index.html').exists(): err(f'{path}: retired URL still generated')

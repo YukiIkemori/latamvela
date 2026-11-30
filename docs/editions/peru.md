@@ -94,3 +94,7 @@ The first independent read scored the 18 drafts between 6 and 8 out of 10. Autho
 Current gaps include the UK stay-duration discrepancy, 2027 Machu Picchu pricing and seasonal route availability, four date-specific Lima hotel quotes, dated international airfare and live tour availability. The route omits the VRAEM. The northern border warnings have country-specific boundaries and exceptions.
 
 [Verification, warnings and outstanding items](../runbooks/peru-english-handoff.md) · [Edition plan](../peru-plan.md) · [Writing brief](../peru-writing-brief.md) · [Claims ledger](../precheck/peru/english-claims.json)
+
+## 2026-11-30 English live
+
+Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.

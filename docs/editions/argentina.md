@@ -227,3 +227,7 @@ The literal-quote script found 0/40 for each seed during the local upstream outa
 </details>
 
 The audited content ends at `cd7d91eefb080552267ad0af6da8838a9804b678`. This log is the following documentation commit. One normal push from the dedicated checkout succeeded, advancing `58bb262` to `03668e17ebc002af2e887b429ed66ca9b1259bb0`. Subsequent Git requests from the same checkout returned HTTP 503 before receiving repository headers. The GitHub PR metadata still reported that earlier head, open and draft. The task reply records the final push outcome and the local delivery commit.
+
+## 2026-11-30 English live
+
+Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.

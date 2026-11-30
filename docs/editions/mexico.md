@@ -30,3 +30,7 @@ All five foreign ministries were consulted for regional safety. Recheck geograph
 The current Chichén visitor profile and an older official page disagree on closing time. Plan around 15:00 last entry and 16:00 closing. Reconfirm partial Moon Pyramid access, Bacalar operator-specific Wednesdays and lagoon conditions, dynamic hotel prices, domestic flight and baggage charges and 2027 event schedules. Product offers were identified through public search. Seat inventory, private-party terms and departure-day availability remain booking checks.
 
 The site build omits articles with drafted status. A writer-side preview exercised all 23 through the production renderer without changing that status. Independent claim sampling, the article-level reviewer stamp and publication decisions belong to subsequent stages.
+
+## 2026-11-30 English live
+
+Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.

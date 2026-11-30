@@ -71,3 +71,7 @@ One editor read all 20 guides and checked the revisions against the initial find
 - HTTP 406 · <https://mepe.co.cr/HorarioS_P.html>
 - HTTP 406 · <https://mepe.co.cr/TerminalSJ.html>
 - HTTP 406 · <https://presidencia.gobiernocarlosalvarado.cr/comunicados/2022/02/presidente-alvarado-anuncia-eliminacion-de-la-restriccion-sanitaria-vehicular-a-partir-del-7-de-marzo/>
+
+## 2026-11-30 English live
+
+Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.

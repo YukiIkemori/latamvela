@@ -67,3 +67,7 @@ The article and map revision is `6970e991dae6e4d35b0302d12a31ce8dff30ac94` on `c
 The final URL sweep returned HTTP 403 for Universidad para el Desarrollo y la Innovación and YPFB, 406 for the London embassy visa-group table, 500 for the consular portal, 502 for two Hotel Gloria sites, and 522 for the Banco Central cultural foundation. Six HTTP 503 responses covered two La Paz municipal pages, the BoA tariff, the official gazette and two UNESCO documents. The affected articles identify the specific links. Two earlier 404s were removed and the relevant claims narrowed or sourced elsewhere. Viator product matches are based on the listing title and URL; the URL checker skips that domain.
 
 **For the independent reader.** Check same-date fares, bags, room taxes and January inventory before using either price example as a quote. Oruro Carnival and Gran Poder still need the organisers' 2027 procession dates and seat tariffs. The annual 24 January start of Alasita does not establish the 2027 closing date or hours. Check the intended travel history with a consulate for yellow-fever documents; check ABC, the operator and local communities for same-day roads, island access and salar conditions. Review the Potosí mint's opening during works and access to the Cal Orck’o tracks before promising either visit. The five named destinations are retained. No destination replacement was required.
+
+## 2026-11-30 English live
+
+Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.

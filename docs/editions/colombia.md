@@ -147,3 +147,7 @@ An independent reader scored all 21 original drafts. The author completed one re
 - Reprice exact rooms, domestic fare inventories, baggage, the Cartagena outbound car, any taxes and the reader’s own international itinerary. Iberia’s advertised London fare has different dates. Its published example does not show a cabin class.
 - Re-open the departmental San Andrés visitor-card amount, exact 2027 parade programmes, independent transfer fares and affiliate party-size selectors before publication. Some properties require dates to produce a room quote.
 - The per-article release check expects the reviewer-owned fact-check date. The writing stage has left this unset. The [source and writing brief](../colombia-writing-brief.md) and [21-guide plan](../colombia-plan.md) identify the inputs for acceptance.
+
+## 2026-11-30 English live
+
+Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.

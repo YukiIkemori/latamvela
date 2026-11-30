@@ -91,3 +91,7 @@ The first four columns describe the current extraction. The last three count sup
 ### Writer handoff
 
 The writer delivered 22 drafts on 29 November 2026. The independent findings above supersede the draft figures. [Writer handoff and original scores](../runbooks/brazil-handoff-english.md) · [Country plan](../brazil-plan.md) · [Writing brief](../brazil-writing-brief.md) · [Current ledger](../precheck/brazil/english-claims.json)
+
+## 2026-11-30 English live
+
+Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.

@@ -67,6 +67,10 @@ The basic English workflow (one writes, the other accepts, fixes and merges) is 
 - Publishing pace (Yuki, 2026-11-29): publish every reviewed edition at once, in all 15 languages, as AsiaVela
   did. This replaces the earlier 30-50 URLs a week rule. Each page still goes live only when its own reviews
   are done.
+- English first (Yuki, 2026-11-30): all eleven English editions went live on 2026-11-30 before any translation.
+  `site/country-policy.json` `liveLanguages` lists the indexed languages (now `["en"]`); pages in the other
+  languages are built noindex and stay out of hreflang and the sitemaps. Add a language there once its
+  translations of the public countries are reviewed and published. Codex translates country by country.
 - Merge only through pull requests; never push to `main`. Yuki does not need to approve merges: merge when
   CI is green and publish. Ask only when something is unclear.
 - Show a proposal before changing settings (environments, permissions, external services). Account work

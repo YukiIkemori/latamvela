@@ -1,18 +1,22 @@
 {
   "countries": {
-    "peru": "hidden",
-    "chile": "hidden",
-    "argentina": "hidden",
-    "brazil": "hidden",
-    "colombia": "hidden",
-    "mexico": "hidden",
-    "costa-rica": "hidden",
-    "ecuador": "hidden",
-    "bolivia": "hidden",
-    "guatemala": "hidden",
-    "panama": "hidden"
+    "peru": "public",
+    "chile": "public",
+    "argentina": "public",
+    "brazil": "public",
+    "colombia": "public",
+    "mexico": "public",
+    "costa-rica": "public",
+    "ecuador": "public",
+    "bolivia": "public",
+    "guatemala": "public",
+    "panama": "public"
   },
   "countriesNote": "hidden until an edition is reviewed and published (skill latamvela-publish). Order and slugs follow SLUGS in generate.py; slugs never change after launch.",
+  "liveLanguages": [
+    "en"
+  ],
+  "liveLanguagesNote": "Languages whose pages are indexed. Yuki 2026-11-30: English first; add a language when its translations of the public countries are reviewed and published. Pages in other languages are built but stay noindex, out of hreflang and the sitemaps.",
   "homeHero": "peru",
   "homeHeroCardGuide": null,
   "homeRegionsNote": "Display order and region headings for the home page country cards, the header and footer country lists and the 404 page. SLUGS order in generate.py stays the creation order: card colours depend on it.",
