@@ -1,5 +1,46 @@
 # Panama edition log
 
+## Translation review — 30 November 2026 (stage `translation-reviewed`)
+
+**Status: all 14 languages reviewed** (de fr it es sv nl da no fi pl pt cs hu ro), 18 overlays each, every overlay `review.status: reviewed` (252). `liveLanguages` stays `["en"]`: translated pages are built noindex until Yuki adds the languages. Branch `claude/project-thread-h3c7h5` (the #57 translation commits plus the review fixes).
+
+**Exception approved by Yuki (2026-11-30):** the translation was made by Claude and the review was also done by Claude, in a separate, fresh session that never translated these strings (the agent that checks a stage never produced it).
+
+**Method (strict, as asked).** (1) Two full fidelity reviews of every string from the start, each by a fresh worker per language and half (groups A and B, 56 workers in all). (2) A cross-language check: every string misread in at least one language in either review (about 290–344 rows per language) was read again in every language. (3) A strict-count 150-row residual sample per language (seed 6101, every meaning change counts; pass = at most 5 rows with an error and at most 1 booking-critical). (4) A short-field sweep of every title, description, searchIntent, heading, FAQ question, keyword, section/table title, caption and country.json field (about 400 rows per language).
+
+| | de | fr | it | es | sv | nl | da | no | fi | pl | pt | cs | hu | ro |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Review 1: strings fixed | 33 | 19 | 10 | 31 | 21 | 18 | 28 | 16 | 45 | 25 | 25 | 14 | 54 | 26 |
+| Review 2: strings fixed | 30 | 26 | 26 | 31 | 39 | 34 | 42 | 22 | 26 | 39 | 22 | 16 | 44 | 30 |
+| Cross-language: strings fixed | 15 | 20 | 21 | 14 | 14 | 30 | 16 | 6 | 19 | 23 | 22 | 16 | 20 | 13 |
+| Short fields: strings fixed | 2 | 2 | 2 | 5 | 2 | 4 | 6 | 9 | 9 | 12 | 3 | 12 | 7 | 5 |
+| Sample 6101: rows with an error / booking-critical (of 150) | 1/0 | 2/0 | 2/1 | 0/0 | 1/0 | 1/0 | 2/0 | 1/0 | 0/0 | 4/1 | 1/0 | 1/0 | 1/0 | 2/0 |
+
+All 14 pass the acceptance rule. The two booking-critical sample rows: it "A late private transfer costs extra" (read as late evening; checked in all languages, the rest are right) and pl "shared city road transfer" (a direction "from the city and back" added). `translation_check.py`: 0 errors in all languages. Build and validate pass (420 pages, 244 indexable); unit tests 345 OK.
+
+**English sentences misread by the translator (added to the list above; check them first in future countries):** price "before X" still read as a time in several languages; "specifies / calls for / urges / says to" hardened to "requires" or softened to "recommends"; "with the appropriate ID" attached to residents only (it covers citizens too); "your own travel advice" (= your government's advice); "It lists no sockets" (= there are none); "quotes" (= states a price); "Keeping the room on Isla Colón" (= with the room there); "The Wailidub operator quotes" (the package's operator, not one on the island); "Look for the local civic programme" (official programme, not bourgeois or festive); "land visit" at the canal (from the shore, not mainland); "stay on the town side of the outing" calqued; "respectively" in the drink tiers lost; "may" dropped from "mobile coverage may be unreliable"; "What does the island come to" (= the island stay costs).
+
+**Correction to the brief:** "the return boat" / "return boats" / "shared return 4×4 transport" in the Guna Yala packages means the round trip (there and back), not the boat back. One round-2 brief said otherwise for a short time; every language was re-checked and these strings now say round trip.
+
+**Left as is:** country.json titles over 80 characters with the "| LatamVela" suffix (the English is 82–84; Mexico's precedent); several hu/es searchIntent strings over 170 (searchIntent has no limit). `translation_qa.py` register candidates (hu 96, da 22, es 10) are pattern false positives.
+
+## Translation — 30 November 2026 (stage `translated`)
+
+**Status: 18 guides + country.json translated into all 14 languages** (de fr it es sv nl da no fi pl pt cs hu ro), 1,541 strings per language, every overlay `review.status: translated`, translator stamp "Claude". Not reviewed: an independent reviewer (a different session, not the translator) does `latamvela-review-translation` next. Started from `main` at `ad9e2fa` (English merged in #25 as `fd69b1b`). Branch `claude/project-thread-80iqxg`.
+
+**How it was made.** Each language was translated in two halves by two fresh workers (brief `latamvela-translate/briefs/translator.md` plus the LatamVela error list: dropped modifiers in short fields, added directions on neutral transfers, dropped before / only / unless, pt você forms). Then a different worker read all 1,541 strings of the language against the English (`latamvela-precheck-translation/briefs/fidelity.md`), and every misreading found in one language went onto a shared list of hard English sentences (about 60) that one more worker per language checked (two rounds for de fr it es sv nl). Last, the price sentences where "before" means "excluding" were checked by hand in every language, and number formats were converted (`translation_numbers.py`; B/. amounts by hand, which the tool skips).
+
+| | de | fr | it | es | sv | nl | da | no | fi | pl | pt | cs | hu | ro |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Full fidelity read: real errors fixed | 41 | 52 | 45 | 46 | 52 | 38 | 38 | 66 | 84 | 66 | 59 | 56 | 49 | 61 |
+| Hard-sentence sweeps: strings fixed | 52 | 39 | 38 | 32 | 24 | 49 | 21 | 11 | 7 | 15 | 7 | 15 | 15 | 26 |
+
+`translation_check.py`: 0 errors in all 14 languages. `translation_qa.py`: 0 short strings; register candidates (es 10, da 22, no 5, cs 2, it 1, sv 1, hu 96) were read and are false positives (the hu pattern matches -ed/-od word endings); pt has no tu forms or Brazilian words. Build and validate pass (420 pages); unit tests 345 OK. The fix lists are in `.work/qa/panama/` (not committed).
+
+**English sentences most often misread (check these first in the review):** "before the road transfer / before drinks / before 8.5% local taxes" (= excluding); "Price both flight seats" (seats, not airfields); "restricts visits to Zapatilla 1" (on, not only to); "Land at the dock" (go ashore); "move the canal visit forward" (earlier); "quotes US$23" (states, not charges); "land cabin / above-ground cabin" (on the island, not overwater, not mainland); "a charge on the card deposit" (surcharge for paying the deposit by card); "US$416 ... for the balance and the two fees" (416 covers both); neutral "airport transfer", "David airport shuttle", "Tocumen sedan fares", "mainland transfers", "city transfers" given a direction; "scheduled services by day" (depending on the day); "rideshares" (ride-hailing apps); "Early / Dawn bands" (marching bands); "the baskets" (price estimate); "proof of funds requested at the border" (may be requested); "nine-night" read as nine-day; "Local events are not booked by the liturgical calendar" (dates not fixed by it).
+
+**Open for the reviewer:** a few long descriptions were cut to fit 170 characters and read tersely (fr health, it where-to-stay, es festivals). Names follow one form per language (e.g. de Panama-Stadt, fr Panama City, es Ciudad de Panamá, no Panama by, hu Panamaváros).
+
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
 **Status: all 18 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `d0fa82f`. Merged in [PR #25](https://github.com/YukiIkemori/latamvela/pull/25) as `fd69b1b` (fd69b1b23f46fb3ab15e7d30ee5e3663290fd775); translation starts from it.
