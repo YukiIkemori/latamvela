@@ -25,12 +25,12 @@ The budget guide compares the same ten nights for two people, 15–25 January 20
 | For two sharing | Saver | Mid-range | Private tour |
 | --- | ---: | ---: | ---: |
 | Eight room nights | 1,450 | 2,450 | 5,861 |
-| Meals and drinks outside the tour | 2,214 | 2,574 | 2,824 |
+| Meals and drinks outside the tour | 2,336 | 2,708 | 2,962 |
 | Domestic transport and priced transfers | 4,624 | 4,674 | 4,594 |
 | Circuit, museum visits, route entries and data | 4,760 | 5,560 | 14,260 |
-| Priced subtotal | 13,048 | 15,258 | 27,539 |
-| With 10% for incidentals, rounded | 14,353 | 16,784 | 30,293 |
-| Per person sharing, rounded | 7,177 | 8,392 | 15,147 |
+| Priced subtotal | 13,170 | 15,392 | 27,677 |
+| With 10% for incidentals, rounded | 14,487 | 16,931 | 30,445 |
+| Per person sharing, rounded | 7,244 | 8,466 | 15,223 |
 
 In the nine-night itinerary, the illustrated rooms alone total BOB 1,920 for two. Changing the lake stay, the salar excursion or the number of nights changes the comparison. For both examples the January rooms and flights still need a same-date quote.
 
