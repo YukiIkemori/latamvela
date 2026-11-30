@@ -1,0 +1,254 @@
+{
+ "stops": [
+  {
+   "id": "la-paz",
+   "name": "La Paz",
+   "at": [
+    -68.15,
+    -16.5
+   ],
+   "guide": "la-paz",
+   "nights": [
+    2,
+    1
+   ],
+   "label": "e"
+  },
+  {
+   "id": "copacabana",
+   "name": "Copacabana",
+   "at": [
+    -69.087,
+    -16.166
+   ],
+   "guide": "copacabana-and-isla-del-sol",
+   "nights": 1,
+   "label": "w"
+  },
+  {
+   "id": "uyuni",
+   "name": "Uyuni",
+   "at": [
+    -66.85,
+    -20.46
+   ],
+   "guide": "salar-de-uyuni",
+   "nights": 2,
+   "label": "s"
+  },
+  {
+   "id": "potosi",
+   "name": "Potosí",
+   "at": [
+    -65.753,
+    -19.59
+   ],
+   "guide": "potosi",
+   "nights": 1,
+   "label": "sw"
+  },
+  {
+   "id": "sucre",
+   "name": "Sucre",
+   "at": [
+    -65.261,
+    -19.048
+   ],
+   "guide": "sucre",
+   "nights": 2,
+   "label": "e"
+  }
+ ],
+ "via": [
+  {
+   "id": "isla-del-sol",
+   "name": "Isla del Sol",
+   "at": [
+    -69.144,
+    -16.04
+   ],
+   "label": "ne"
+  },
+  {
+   "id": "salt",
+   "name": "Salar de Uyuni",
+   "at": [
+    -67.48,
+    -20.13
+   ],
+   "label": "w"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "la-paz",
+    [
+     -68.19,
+     -16.51
+    ],
+    [
+     -68.39,
+     -16.32
+    ],
+    [
+     -68.6,
+     -16.2
+    ],
+    [
+     -68.85,
+     -16.22
+    ]
+   ]
+  },
+  {
+   "mode": "ferry",
+   "path": [
+    [
+     -68.85,
+     -16.22
+    ],
+    [
+     -68.86,
+     -16.21
+    ]
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    [
+     -68.86,
+     -16.21
+    ],
+    [
+     -68.98,
+     -16.24
+    ],
+    "copacabana"
+   ]
+  },
+  {
+   "mode": "ferry",
+   "path": [
+    "copacabana",
+    "isla-del-sol"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "copacabana",
+    [
+     -68.98,
+     -16.24
+    ],
+    [
+     -68.86,
+     -16.21
+    ]
+   ]
+  },
+  {
+   "mode": "ferry",
+   "path": [
+    [
+     -68.86,
+     -16.21
+    ],
+    [
+     -68.85,
+     -16.22
+    ]
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    [
+     -68.85,
+     -16.22
+    ],
+    [
+     -68.6,
+     -16.2
+    ],
+    [
+     -68.39,
+     -16.32
+    ],
+    [
+     -68.19,
+     -16.51
+    ],
+    "la-paz"
+   ]
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "la-paz",
+    "uyuni"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "uyuni",
+    [
+     -66.93,
+     -20.3
+    ],
+    "salt"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "uyuni",
+    [
+     -66.61,
+     -20.28
+    ],
+    [
+     -66.35,
+     -20.14
+    ],
+    [
+     -66.04,
+     -19.84
+    ],
+    "potosi"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "potosi",
+    [
+     -65.67,
+     -19.41
+    ],
+    [
+     -65.44,
+     -19.27
+    ],
+    [
+     -65.39,
+     -19.22
+    ],
+    "sucre"
+   ]
+  }
+ ],
+ "bbox": [
+  -70.65,
+  -21.05,
+  -64.25,
+  -15.25
+ ],
+ "legend": "sw"
+}

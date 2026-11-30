@@ -1,0 +1,129 @@
+{
+  "country": "bolivia",
+  "cc": "bo",
+  "scale": "country",
+  "bbox": [
+    -70.4,
+    -23.4,
+    -57.1,
+    -9.3
+  ],
+  "legend": "se",
+  "pages": {
+    "first-trip-bolivia": 0,
+    "best-time-bolivia": 2,
+    "where-to-stay-bolivia": 0
+  },
+  "areas": [
+    {
+      "id": "la-paz-department",
+      "name": "La Paz Department",
+      "color": "a",
+      "provinces": [
+        "BO-L"
+      ],
+      "labelAt": [
+        -68.1,
+        -14.1
+      ]
+    },
+    {
+      "id": "potosi-department",
+      "name": "Potosí Department",
+      "color": "b",
+      "provinces": [
+        "BO-P"
+      ],
+      "labelAt": [
+        -67.1,
+        -21.5
+      ]
+    },
+    {
+      "id": "chuquisaca-department",
+      "name": "Chuquisaca Department",
+      "color": "c",
+      "provinces": [
+        "BO-H"
+      ],
+      "labelAt": [
+        -63.6,
+        -20.9
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "la-paz",
+      "name": "La Paz",
+      "kind": "gateway",
+      "q": "La Paz, Bolivia",
+      "label": "e",
+      "osm": "relation/4499870",
+      "at": [
+        -68.13362,
+        -16.49555
+      ]
+    },
+    {
+      "id": "copacabana",
+      "name": "Copacabana",
+      "kind": "city",
+      "q": "Copacabana, Manco Kapac, Bolivia",
+      "label": "ne",
+      "osm": "node/795662927",
+      "at": [
+        -69.08544,
+        -16.16573
+      ]
+    },
+    {
+      "id": "uyuni",
+      "name": "Uyuni",
+      "kind": "city",
+      "q": "Uyuni, Potosí, Bolivia",
+      "label": "w",
+      "osm": "node/795493613",
+      "at": [
+        -66.82391,
+        -20.46284
+      ]
+    },
+    {
+      "id": "potosi",
+      "name": "Potosí",
+      "kind": "city",
+      "q": "Potosí, Bolivia",
+      "label": "w",
+      "osm": "node/277381654",
+      "at": [
+        -65.75347,
+        -19.58929
+      ]
+    },
+    {
+      "id": "sucre",
+      "name": "Sucre",
+      "kind": "gateway",
+      "q": "Sucre, Chuquisaca, Bolivia",
+      "label": "ne",
+      "osm": "node/313764484",
+      "at": [
+        -65.25943,
+        -19.04773
+      ]
+    },
+    {
+      "id": "santa-cruz",
+      "name": "Santa Cruz",
+      "kind": "gateway",
+      "q": "Santa Cruz de la Sierra, Bolivia",
+      "label": "e",
+      "osm": "relation/4511527",
+      "at": [
+        -63.18209,
+        -17.78342
+      ]
+    }
+  ]
+}
