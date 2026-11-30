@@ -1,5 +1,29 @@
 # Panama edition log
 
+## Translation review — 30 November 2026 (stage `translation-reviewed`)
+
+**Status: all 14 languages reviewed** (de fr it es sv nl da no fi pl pt cs hu ro), 18 overlays each, every overlay `review.status: reviewed` (252). `liveLanguages` stays `["en"]`: translated pages are built noindex until Yuki adds the languages. Branch `claude/project-thread-h3c7h5` (the #57 translation commits plus the review fixes).
+
+**Exception approved by Yuki (2026-11-30):** the translation was made by Claude and the review was also done by Claude, in a separate, fresh session that never translated these strings (the agent that checks a stage never produced it).
+
+**Method (strict, as asked).** (1) Two full fidelity reviews of every string from the start, each by a fresh worker per language and half (groups A and B, 56 workers in all). (2) A cross-language check: every string misread in at least one language in either review (about 290–344 rows per language) was read again in every language. (3) A strict-count 150-row residual sample per language (seed 6101, every meaning change counts; pass = at most 5 rows with an error and at most 1 booking-critical). (4) A short-field sweep of every title, description, searchIntent, heading, FAQ question, keyword, section/table title, caption and country.json field (about 400 rows per language).
+
+| | de | fr | it | es | sv | nl | da | no | fi | pl | pt | cs | hu | ro |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Review 1: strings fixed | 33 | 19 | 10 | 31 | 21 | 18 | 28 | 16 | 45 | 25 | 25 | 14 | 54 | 26 |
+| Review 2: strings fixed | 30 | 26 | 26 | 31 | 39 | 34 | 42 | 22 | 26 | 39 | 22 | 16 | 44 | 30 |
+| Cross-language: strings fixed | 15 | 20 | 21 | 14 | 14 | 30 | 16 | 6 | 19 | 23 | 22 | 16 | 20 | 13 |
+| Short fields: strings fixed | 2 | 2 | 2 | 5 | 2 | 4 | 6 | 9 | 9 | 12 | 3 | 12 | 7 | 5 |
+| Sample 6101: rows with an error / booking-critical (of 150) | 1/0 | 2/0 | 2/1 | 0/0 | 1/0 | 1/0 | 2/0 | 1/0 | 0/0 | 4/1 | 1/0 | 1/0 | 1/0 | 2/0 |
+
+All 14 pass the acceptance rule. The two booking-critical sample rows: it "A late private transfer costs extra" (read as late evening; checked in all languages, the rest are right) and pl "shared city road transfer" (a direction "from the city and back" added). `translation_check.py`: 0 errors in all languages. Build and validate pass (420 pages, 244 indexable); unit tests 345 OK.
+
+**English sentences misread by the translator (added to the list above; check them first in future countries):** price "before X" still read as a time in several languages; "specifies / calls for / urges / says to" hardened to "requires" or softened to "recommends"; "with the appropriate ID" attached to residents only (it covers citizens too); "your own travel advice" (= your government's advice); "It lists no sockets" (= there are none); "quotes" (= states a price); "Keeping the room on Isla Colón" (= with the room there); "The Wailidub operator quotes" (the package's operator, not one on the island); "Look for the local civic programme" (official programme, not bourgeois or festive); "land visit" at the canal (from the shore, not mainland); "stay on the town side of the outing" calqued; "respectively" in the drink tiers lost; "may" dropped from "mobile coverage may be unreliable"; "What does the island come to" (= the island stay costs).
+
+**Correction to the brief:** "the return boat" / "return boats" / "shared return 4×4 transport" in the Guna Yala packages means the round trip (there and back), not the boat back. One round-2 brief said otherwise for a short time; every language was re-checked and these strings now say round trip.
+
+**Left as is:** country.json titles over 80 characters with the "| LatamVela" suffix (the English is 82–84; Mexico's precedent); several hu/es searchIntent strings over 170 (searchIntent has no limit). `translation_qa.py` register candidates (hu 96, da 22, es 10) are pattern false positives.
+
 ## Translation — 30 November 2026 (stage `translated`)
 
 **Status: 18 guides + country.json translated into all 14 languages** (de fr it es sv nl da no fi pl pt cs hu ro), 1,541 strings per language, every overlay `review.status: translated`, translator stamp "Claude". Not reviewed: an independent reviewer (a different session, not the translator) does `latamvela-review-translation` next. Started from `main` at `ad9e2fa` (English merged in #25 as `fd69b1b`). Branch `claude/project-thread-80iqxg`.

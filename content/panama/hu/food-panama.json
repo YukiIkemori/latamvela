@@ -5,7 +5,7 @@
  "name": "Ételek Panamában",
  "province": "Panama",
  "title": "Mit egyen Panamában: a városi fondától a bocasi konyháig",
- "description": "Rendeljen sancochót Panamavárosban, keressen cevichét a vízparton, kóstolja meg a kókuszos rizst és babot Bastimentoson. Rendelés előtt kérdezze meg, mi jár az ételhez.",
+ "description": "Egyen sancochót Panamavárosban, cevichét a vízparton, kókuszos rizst és babot Bastimentoson. Rendelés előtt tudja meg, milyen köretek járnak az ételhez.",
  "searchIntent": "Rendeljen sancochót Panamavárosban, keressen cevichét a vízparton, és kóstolja meg a kókuszos rizst és babot Bastimentoson. Rendelés előtt tudja meg, mely köretek vannak benne az árban.",
  "intro": "Egy városi ebédlőpultnál az a hasznos kérdés, mi jár a tányérhoz. Egy tál csirke jamgyökérrel még helyet hagyhat egy rizsköretnek. Egy sült halas tányérhoz már járhat az a főzőbanán, amelyet éppen rendelni készült. Az ország másik végén, Bocasban a kókusz magába a rizses fazékba kerül.",
  "answer": "Meleg ebédhez válasszon fondát, cevichéhez a Mercado de Mariscost, kókuszos rizshez és babhoz pedig egy bocasi konyhát. A panamavárosi El Trapiche étlapján a csirkés sancocho USD 5,95, egy adag patacones köret pedig USD 1,50.",
@@ -49,7 +49,7 @@
  "faqs": [
   {
    "q": "Hogyan rendeljek ebédet, ha nincs nyomtatott étlap?",
-   "a": "Kérdezze meg: „¿Qué hay de almuerzo?”, így megtudja a napi ebédet, majd „¿Qué trae?” a köretekért. Kérdezze meg, mennyibe kerül a teljes tányér."
+   "a": "Kérdezze meg: „¿Qué hay de almuerzo?”, így megtudja a napi ebédet, majd azt, hogy „¿Qué trae?”, így megtudja, milyen köretek járnak hozzá. Kérdezze meg, mennyibe kerül a teljes tányér."
   },
   {
    "q": "Hol ehetek egy Albrookból induló távolsági busz előtt?",
@@ -74,7 +74,7 @@
   {
    "name": "Ceviche de pescado",
    "description": "Hidegen tálalt halétel.",
-   "whereToLook": "A Cinta Costera melletti tenger gyümölcsei piac.",
+   "whereToLook": "A Cinta Costera melletti halpiac.",
    "mealPlan": "Kérdezze meg a standnál, milyen hal van és mekkora az adag."
   },
   {
@@ -86,7 +86,7 @@
   {
    "name": "Carimañola",
    "description": "Töltött, sült yucatekercs.",
-   "whereToLook": "Az El Trapiche frituras részlege.",
+   "whereToLook": "Az El Trapiche étlapjának frituras része.",
    "mealPlan": "Rendeljen egyet harapnivalónak, mielőtt teljes tányért választana."
   },
   {
@@ -105,7 +105,7 @@
   },
   {
    "label": "Visit Panamá, panamavárosi útiterv",
-   "supports": "Tenger gyümölcsei piac a Cinta Costerán, ceviche és sült hal patacones-szel."
+   "supports": "Halpiac a Cinta Costerán, ceviche és sült hal patacones-szel."
   },
   {
    "label": "El Trapiche, főétlap",
@@ -137,16 +137,16 @@
  },
  "photos": {
   "food-panama-1": {
-   "alt": "Sült hal kókuszos rizzsel és patacones-szel Panamaváros tenger gyümölcsei piacán",
-   "caption": "Sült hal kókuszos rizzsel és patacones-szel Panamaváros tenger gyümölcsei piacán."
+   "alt": "Sült hal kókuszos rizzsel és patacones-szel a panamavárosi halpiacon",
+   "caption": "Sült hal kókuszos rizzsel és patacones-szel a panamavárosi halpiacon."
   },
   "food-panama-2": {
-   "alt": "Standok és pultok Panamaváros tenger gyümölcsei piacának csarnokában",
-   "caption": "Standok és pultok Panamaváros tenger gyümölcsei piacának csarnokában."
+   "alt": "Standok és pultok a panamavárosi halpiac csarnokában",
+   "caption": "Standok és pultok a panamavárosi halpiac csarnokában."
   },
   "food-panama-3": {
-   "alt": "Jégen kirakott garnélarák a panamavárosi tenger gyümölcsei piacon",
-   "caption": "Jégen kirakott garnélarák a panamavárosi tenger gyümölcsei piacon."
+   "alt": "Jégen kirakott garnélarák a panamavárosi halpiacon",
+   "caption": "Jégen kirakott garnélarák a panamavárosi halpiacon."
   },
   "food-panama-4": {
    "alt": "Halászhajók kikötve a panamavárosi halpiac mellett",
@@ -154,8 +154,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-30",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-11-30"
  }
 }
