@@ -107,7 +107,7 @@ Each guide was scored by a worker who had not edited it. The second readings fol
 
 ## 2026-11-30 Translation completed for review (stage `translated`)
 
-Branch `claude/project-thread-wlosz6` (draft PR, see below). English source: `f14fc71e` (the Guayaquil follow-up after PR #24); every overlay's `sourceModifiedAt` matches it. Statuses stay `translated`; the independent review of all 14 languages is still to come.
+Branch `claude/project-thread-wlosz6`, draft PR #58. English source: `f14fc71e` (the Guayaquil follow-up after PR #24); every overlay's `sourceModifiedAt` matches it. Statuses stay `translated`; the independent review of all 14 languages is still to come.
 
 - **es pt fr it sv da no** were translated by another account's Claude on branch `claude/clever-wright-jufgf6` (7 commits, no PR) before it hit its limit. Only mechanical work was added here: food-ecuador and festivals-and-events-ecuador have two English keywords and `translation_check.py` needs three, so each language got a third keyword in the overlay (local search phrase for "Carnival in Ecuador 2027" / "typical Ecuadorian food"). `translation_batch.py apply` rebuilds keywords from the English count, so a re-apply of these two guides drops the third keyword again (`.work/kw3.py` in the session re-adds it; or give the English a third keyword). These seven languages had no independent fidelity read.
 - **de nl fi pl cs hu ro** were translated by Claude (translator stamp "Claude"): 1,702 strings per language (19 guides + country.json) in four chunks, each by a separate worker. Then an independent fidelity read of every string by fresh workers (two per language, never the translator), then a cross-language sweep of 30 misreadings found in other languages.
