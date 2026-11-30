@@ -5,10 +5,10 @@
  "name": "Transportul în Chile",
  "province": "Chile",
  "title": "Transportul în Chile: aeroportul din Santiago, Calama și Patagonia",
- "description": "Alegeți o stație de autobuz de la aeroportul din Santiago, calculați metroul și prevedeți drumul pe șosea după zborul spre Calama, Natales sau Punta Arenas.",
- "searchIntent": "Alegeți o stație de autobuz de la aeroportul din Santiago, calculați metroul și prevedeți drumul pe șosea după zborul spre Calama, Natales sau Punta Arenas.",
+ "description": "Alegeți o stație a autobuzului de aeroport din Santiago, calculați o legătură cu metroul și drumul după zborul spre Calama, Puerto Natales sau Punta Arenas.",
+ "searchIntent": "Alegeți o stație a autobuzului de aeroport din Santiago, calculați o legătură cu metroul și drumul după zborul spre Calama, Puerto Natales sau Punta Arenas.",
  "intro": "Cel mai apropiat aeroport de pe hartă poate aparține altui oraș decât cel din confirmarea hotelului. Calama deservește oaza San Pedro. Punta Arenas poate deservi o călătorie care începe în Puerto Natales. Calculați prețul drumului pe șosea, nu doar al zborului.",
- "answer": "De la aeroportul din Santiago, Centropuerto afișează CLP 2.500 dus sau CLP 4.300 dus-întors. Alegeți Pajaritos pentru un tronson mai scurt de la aeroport sau República pentru o oprire mai adânc în oraș. Pentru a ajunge la San Pedro, zburați la Calama și prevedeți un transfer rutier de 100 km. Pentru a ajunge la Torres del Paine, potriviți datele parcului cu datele de deschidere ale aerodromului.",
+ "answer": "De la aeroportul din Santiago, Centropuerto afișează CLP 2.500 dus sau CLP 4.300 dus-întors. Alegeți Pajaritos pentru un tronson mai scurt de la aeroport sau República pentru o oprire mai adânc în oraș. Pentru a ajunge la San Pedro, zburați la Calama și prevedeți un transfer rutier de 100 km. Pentru a ajunge la Torres del Paine, potriviți datele parcului cu zilele de deschidere ale aerodromului.",
  "duration": "De la un transfer urban la o zi întreagă de călătorie interurbană",
  "base": "Santiago, Calama și Puerto Natales",
  "season": "Verificați calendarul pistei pentru o călătorie prin Puerto Natales.",
@@ -27,7 +27,7 @@
   {
    "title": "Transferuri cu metroul în Santiago",
    "paragraphs": [
-    "Tariful de adult pentru Metro și Tren Nos este de CLP 735 în intervalul de tarif redus, CLP 815 în afara orelor de vârf și CLP 895 la orele de vârf. Tariful obișnuit de adult pentru autobuzul urban este de CLP 795. Folosiți un card bip! sau un cod QR acceptat. Red permite până la două transferuri în două ore de la prima călătorie, în aceeași direcție, fără a repeta o linie de autobuz. Autocarul de la aeroport este un tarif separat."
+    "Tariful de adult pentru Metro și Tren Nos este de CLP 735 în intervalul de tarif redus, CLP 815 în afara orelor de vârf și CLP 895 la orele de vârf. Tariful obișnuit de adult pentru autobuzul urban este de CLP 795. Folosiți un card bip! sau un cod QR acceptat. Red permite până la două transferuri în două ore de la prima călătorie, în aceeași direcție, fără a repeta o linie de autobuz. Autocarul de la aeroport are un tarif separat."
    ]
   },
   {
@@ -44,9 +44,9 @@
    ]
   },
   {
-   "title": "Porțile de intrare din sud",
+   "title": "Aeroporturile de acces din sud",
    "paragraphs": [
-    "Aeroportul Puerto Montt deservește Puerto Varas și Frutillar pe șosea. SKY afișează tarife Santiago–Puerto Natales pentru fiecare lună, din noiembrie 2026 până în iulie 2027. Altfel, zburați la Punta Arenas și luați Ruta 9 spre Natales. Pentru Chiloé, deosebiți zborul spre Castro de aterizarea la Puerto Montt și drumul cu mașina și feribotul.",
+    "Aeroportul Puerto Montt deservește Puerto Varas și Frutillar pe șosea. SKY afișează tarife Santiago–Puerto Natales pentru fiecare lună, din noiembrie 2026 până în iulie 2027. Altfel, zburați la Punta Arenas și luați Ruta 9 spre Natales. Pentru Chiloé, deosebiți zborul spre Castro de aterizarea la Puerto Montt și drumul pe șosea și feribotul.",
     "Lucrările de conservare și îmbunătățire restricționează zborurile către Puerto Natales din 1 ianuarie până în 31 martie 2027. Aerodromul funcționează zilnic de la 1 până la 10 ianuarie, apoi doar în anumite date de vineri până duminică sau de sâmbătă până duminică. De exemplu, se închide de la 29 până la 31 martie. Într-o zi de închidere, zburați prin Punta Arenas. Pagina de rezervări a unei companii aeriene poate afișa în continuare zboruri într-o zi de închidere, așa că potriviți orice zbor spre Natales cu zilele de deschidere publicate."
    ]
   }
@@ -99,7 +99,7 @@
   },
   {
    "label": "Chile Travel · Puncte de belvedere din port",
-   "supports": "Puncte de belvedere din port, ascensoare, cartiere de pe dealuri și accesul din Santiago."
+   "supports": "Puncte de belvedere din port, funiculare (ascensores), cartiere de pe dealuri și accesul din Santiago."
   },
   {
    "label": "Chile Travel · San Pedro",
@@ -130,16 +130,16 @@
    "supports": "Bilet Valle de la Luna cumpărat în avans, tarif general și sectoarele rezervației Los Flamencos."
   },
   {
-   "label": "FlixBus Chile · Durata minimă a operatorului Santiago–Valparaíso",
-   "supports": "Durata minimă a operatorului Santiago–Valparaíso, distanța, prețul de pornire și adresele terminalelor."
+   "label": "FlixBus Chile · Durata minimă indicată de operator pentru Santiago–Valparaíso",
+   "supports": "Durata minimă indicată de operator pentru Santiago–Valparaíso, distanța, prețul de pornire și adresele terminalelor."
   },
   {
    "label": "Buses Transantin · Durata medie publicată Santiago–Valparaíso",
    "supports": "Durata medie publicată Santiago–Valparaíso."
   },
   {
-   "label": "Chile Travel · Disponibilitatea pistei din Puerto Natales și perioadele de restricții, pe date, ianuarie–martie 2027",
-   "supports": "Disponibilitatea pistei din Puerto Natales și perioadele de restricții, pe date, ianuarie–martie 2027."
+   "label": "Chile Travel · Disponibilitatea pistei din Puerto Natales și perioadele de restricții, pe date, din ianuarie până în martie 2027",
+   "supports": "Disponibilitatea pistei din Puerto Natales și perioadele de restricții, pe date, din ianuarie până în martie 2027."
   },
   {
    "label": "SKY Airline · De la Santiago la Puerto Natales",
