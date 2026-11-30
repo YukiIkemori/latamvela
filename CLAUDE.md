@@ -40,8 +40,8 @@ The basic English workflow (one writes, the other accepts, fixes and merges) is 
 
 - `site/generate.py` — the generator. Output goes to `site/dist/` (not committed; wiped on every build).
 - `site/partners.json` — every account ID (affiliates, GA4, Clarity). The affiliate IDs for Stay22, Viator,
-  GetYourGuide and 12Go are AsiaVela's, reused as on MenaVela; Klook (site AID), GA4 and Clarity are per site and stay
-  empty until LatamVela's own are issued. Empty = not set yet; never put placeholders there. `validate.py` fails a build with a public country while an ID is empty.
+  GetYourGuide and 12Go are AsiaVela's, reused as on MenaVela; Klook (site AID 145705), GA4 (G-5EGSG5Q66D)
+  and Clarity (zlizaoji39) are LatamVela's own (dots, 2026-11-30). Empty = not set yet; never put placeholders there. `validate.py` fails a build with a public country while an ID is empty.
 - `site/content.json` (front page), `site/ui.json` (article UI), `site/themes.json`, `site/calendar.json`,
   `site/entry-table.json`, `site/terms.json`, `site/privacy.json`, `site/contact.json` — 15-language copy.
 - `site/firebase.json` — headers and redirects. It carries a site-wide `X-Robots-Tag: noindex` until launch;
