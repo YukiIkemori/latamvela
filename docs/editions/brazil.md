@@ -122,3 +122,30 @@ The writer delivered 22 drafts on 29 November 2026. The independent findings abo
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
+
+## 2026-11-30 Translation precheck and review (Claude)
+
+**Status: all 14 languages `reviewed`** (22 guide overlays each; `reviewedAt` 2026-11-30). `liveLanguages` stays `["en"]`, so the translated pages are built noindex until Yuki adds a language. Translator: ChatGPT (Codex), draft PR #38. Reviewer: Claude (main account), lean method as for Peru and Argentina, with a stricter second round.
+
+Method: mechanical checks (translation_check 0 errors in every language; translation_numbers proposed only "SBFI AD 2.2" -> "2,2", rejected: aviation identifier) -> one full-fidelity reviewer per language over all 22 guides and country.json -> one fresh reviewer per language: 150-row residual sample (seed `7319`, drawn after the fidelity fixes; acceptance at most 5 real errors, at most 1 booking-critical) plus a sweep of every short field and of the hard sentences misread in any language. Languages that failed, or whose sampler fixed rows without counting them, got a second full review by a new worker (fr, cs, it, da, sv, pl) and/or a strict resample (seed `8423`, every meaning change counted). Polish failed 8423 on two borderline booking rows (now fixed) and passed a third sample (seed `9531`).
+
+| Language | Fidelity fixes (booking) | Sample 7319 | 2nd full review (booking) | Resample 8423 | Result |
+| --- | ---: | --- | ---: | --- | --- |
+| de | 31 (6) | 1 (0) | – | – | pass |
+| fr | 19 (2) | 8 (3) fail | 9 (1) | 5 (1) | pass (at limit) |
+| it | 42 (10) | 8 (2) fail | 29 (3) | 3 (1) | pass |
+| es | 26 (2) | 4 (1), undercounted | – | 2 (0) | pass |
+| sv | 65 (6) | 3 (0), undercounted | 13 (2) | 5 (0) | pass (at limit) |
+| nl | 21 (4) | 5 (1), undercounted | – | 4 (1) | pass |
+| da | 35 (9) | 8 (1) fail | 47 (1) | 3 (0) | pass |
+| no | 27 (6) | 5 (0) | – | – | pass (at limit) |
+| fi | 18 (1) | 4 (1), undercounted | – | 4 (1) | pass |
+| pl | 21 (6) | 7 (1) fail | 12 (2) | 4 (2) fail; 9531: 2 (0) | pass |
+| pt | 22 (5) | 3 (1), undercounted | – | 2 (0) | pass |
+| cs | 26 (2) | 7 (1) fail | 31 (8) | 4 (0) | pass |
+| hu | 32 (5) | 3 (0) | – | – | pass |
+| ro | 29 (5) | 5 (1) | – | – | pass (at limit) |
+
+Recurring misreadings (check these in Colombia): "before tax / drinks / extras / international flights / buffer" rendered as a time instead of "excluding"; twin and double rates read as prices per bed; "shared room" (two people sharing) read as a dorm; "starting fare" calqued as a taxi flag-fall or initial price; "the only affordable return" read as a round-trip ticket; "Japan's tourist exemption" / "the Chinese e-visa channel" read as destinations instead of passport holders; "the UK tells families to follow" softened to a recommendation; "compare its map and your insurer's terms" read as comparing one with the other; "check that registration and driver match (the booking)" losing "match"; "after dark" as dusk; "holidays" as weekends; "daytime/daylight visits" as day trips; "return ride" as the journey home from the country; directions added to neutral airport transfers and routes; "confirm its price" (the child ticket) losing "its"; "your chosen town" as your home town; short fields dropping "correct", "right", "full", "timed", "Amazon", "Metropolitan", "river stay", "before paying" and the Recife-vs-Rio contrast; "pepper" in acarajé fillings as black pepper; the Sambadrome "three-night pass" as overnight stays instead of parade evenings.
+
+English edit made during the review (meaning unchanged): `brazil-10-days` description "Use nine nights for Rio's coast …" now reads "Spend five nights on Rio's coast and Praça Mauá, then fly to São Paulo for four nights … from one hotel", matching the itinerary; all 14 translations already said 5 + 4. Danish source labels "Visit Brasil" restored to the English labels. The MASP thresholds stay as each English sentence says ("over 60" in one guide, "60 or older" in another): recheck the museum rule before publication.
