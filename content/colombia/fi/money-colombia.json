@@ -5,8 +5,8 @@
  "name": "Raha Kolumbiassa",
  "province": "Kolumbia",
  "title": "Raha Kolumbiassa – pesohinnat, kortin valuuttamuunnos ja automaatit",
- "description": "Käytä päivättyä COP–USD-viitekurssia, tulkitse paikallisia hintamerkintöjä ja selvitä, missä käteistä voi nostaa ja milloin se ilmoitetaan tullille.",
- "searchIntent": "Käytä päivättyä COP–USD-viitekurssia, tulkitse paikallisia hintamerkintöjä ja selvitä, missä käteistä voi nostaa ja milloin se ilmoitetaan tullille.",
+ "description": "Käytä päivättyä COP–USD-viitekurssia, tulkitse kolumbialaisten hintojen välimerkkejä ja selvitä, missä käteistä voi nostaa ja milloin se ilmoitetaan tullille.",
+ "searchIntent": "Käytä päivättyä COP–USD-viitekurssia, tulkitse kolumbialaisten hintojen välimerkkejä ja selvitä, missä käteistä voi nostaa ja milloin se ilmoitetaan tullille.",
  "intro": "Andrés Exprésin listalla kana-ajiacon hinta on $38.600 Kolumbian pesoina. Lontoon lentolippu voidaan hinnoitella punnissa. Kolumbialaisen ruokalistan dollarimerkki viittaa yleensä pesoihin. Merkitse jokaisen summan valuutta muistiin ennen lento-, hotelli- tai ateriahintojen vertaamista.",
  "answer": "Pidä laskelmat Kolumbian pesoissa (COP). Virallinen viitekurssi 28.–30. marraskuuta 2026 oli 3 498,46 COP per 1 USD. Kortista ja automaatista voi tulla lisäkuluja. Käytä päivällä sisäautomaattia paikassa, jossa on henkilökuntaa, ja säilytä nostetut rahat erillään muista varoistasi.",
  "duration": "Ennen lähtöä ja ensimmäisenä päivänä",
@@ -46,7 +46,7 @@
  ],
  "faqs": [
   {
-   "q": "Onko pankkini annettava TRM-kurssi?",
+   "q": "Onko pankkini pakko käyttää TRM-kurssia?",
    "a": "Ei. TRM on markkinaviite. Tarkista oman korttisi muuntokurssi ja kulut kortin myöntäjältä."
   },
   {
@@ -55,7 +55,7 @@
   },
   {
    "q": "Mistä kannattaa nostaa pesoja?",
-   "a": "Suosi päivänvalossa avoinna olevan pankin tai ostoskeskuksen sisäautomaattia."
+   "a": "Suosi päivänvalolla sisäautomaattia avoinna olevassa pankissa tai ostoskeskuksessa."
   },
   {
    "q": "Millä lomakkeella ilmoitan ilmoitusrajan ylittävän käteissumman?",
@@ -80,7 +80,7 @@
   },
   {
    "label": "Hotel AZ – Bogotá",
-   "supports": "Sijainti Corferiasissa, osoite sekä pari- ja erillisvuoteellisten huoneiden ja sviittien hinnat ennen veroja ja muita maksuja."
+   "supports": "Sijainti Corferiasissa, osoite sekä pari- ja erillisvuoteellisten huoneiden ja sviittien hinnat ilman veroja ja muita maksuja."
   },
   {
    "label": "Britannian ulkoministeriö – turvallisuus",
@@ -96,7 +96,7 @@
   },
   {
    "label": "Iberia – Lontoosta Bogotáan",
-   "supports": "Puntamääräinen hintavertailu maalis- ja huhtikuulle 2027."
+   "supports": "Puntamääräinen hintaesimerkki maalis- ja huhtikuulle 2027."
   },
   {
    "label": "Banco de la República – TRM:n määräytyminen",
@@ -125,8 +125,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)"
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-11-30"
  }
 }

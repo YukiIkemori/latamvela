@@ -5,8 +5,8 @@
  "name": "Se déplacer en Colombie",
  "province": "Colombie",
  "title": "Se déplacer en Colombie : bus d’aéroport, vols intérieurs et entrées des parcs",
- "description": "Repérez la correspondance de bus à l’aéroport de Bogotá, distinguez Medellín de Rionegro et choisissez l’entrée de Tayrona avant de réserver le transfert.",
- "searchIntent": "Repérez la correspondance de bus à l’aéroport de Bogotá, distinguez Medellín de Rionegro et choisissez l’entrée de Tayrona avant de réserver le transfert.",
+ "description": "Repérez la correspondance du bus de l’aéroport de Bogotá, distinguez Medellín de Rionegro et choisissez la bonne entrée de Tayrona avant de réserver le transfert.",
+ "searchIntent": "Repérez la correspondance du bus de l’aéroport de Bogotá, distinguez Medellín de Rionegro et choisissez la bonne entrée de Tayrona avant de réserver le transfert.",
  "intro": "La destination sur un billet peut laisser un long trajet à organiser. Le bus de l’aéroport de Bogotá passe par un pôle de correspondance, l’aéroport international de Medellín est à Rionegro et un billet pour Santa Marta mène en ville, pas à un sentier de Tayrona.",
  "answer": "À Bogotá, prenez les transports publics si vous arrivez de jour avec des bagages faciles à porter ou réservez un véhicule jusqu’à la porte. Sur le parcours des trois villes, prenez les vols Bogotá–Medellín et Medellín–Carthagène. Depuis Santa Marta, indiquez au chauffeur le nom de la porte du parc.",
  "duration": "Prévoyez une journée de transfert à chaque changement de lieu de séjour",
@@ -29,8 +29,8 @@
    "title": "Medellín : noter Rionegro",
    "paragraphs": [
     "José María Córdova dessert Medellín depuis Rionegro, relié à la ville par des bus et des taxis. Pour une prise en charge, communiquez votre numéro de vol à l’hôtel. Au retour, distinguez le transfert aéroportuaire et le trajet de métro à Medellín. Un horaire de train urbain renseigne peu sur le dernier tronçon jusqu’à l’avion.",
-    "Les billets COMBUSES entre l’aéroport de Rionegro et San Diego commencent à 20 000 COP par personne et par sens. Les exemples d’horaires prévoient 45 minutes dans les deux sens. Ajoutez une marge pour la circulation et le trajet distinct entre San Diego et votre hôtel.",
-    "À Medellín, une Cívica Eventual pour voyager occasionnellement coûte 12 100 COP avant chargement. Le métro affiche 4 400 COP pour le profil au porteur ou occasionnel des groupes d’intégration 1 à 4, avec des tarifs plus élevés pour d’autres groupes. Estadio, sur la ligne B, dessert l’Hotel Villa Real. La France conseille d’éviter les abords du stade Atanasio Girardot autour du métro Estadio les jours de match de football. À ces dates, utilisez une autre station et logez hors du secteur du stade."
+    "Les billets COMBUSES entre l’aéroport de Rionegro et San Diego commencent à 20 000 COP par personne et par sens. Les exemples d’horaires prévoient 45 minutes dans chaque sens. Ajoutez une marge pour la circulation et le trajet distinct entre San Diego et votre hôtel.",
+    "À Medellín, une Cívica Eventual pour voyager occasionnellement coûte 12 100 COP, hors crédit de trajets. Le métro affiche 4 400 COP pour le profil au porteur ou occasionnel des groupes d’intégration 1 à 4, avec des tarifs plus élevés pour d’autres groupes. Estadio, sur la ligne B, dessert l’Hotel Villa Real. La France conseille d’éviter les abords du stade Atanasio Girardot autour du métro Estadio les jours de match de football. À ces dates, utilisez une autre station et restez à l’écart du secteur du stade."
    ]
   },
   {
@@ -104,11 +104,11 @@
   },
   {
    "label": "Ministère britannique des Affaires étrangères, sécurité",
-   "supports": "Conseils en taxi, taxis agréés à El Dorado, vols à main armée dans les cars et trajets routiers de nuit."
+   "supports": "Conseils sur les taxis, taxis agréés à El Dorado, vols à main armée dans les cars et trajets routiers de nuit."
   },
   {
    "label": "COMBUSES, liaison aéroportuaire de San Diego",
-   "supports": "Liaison entre San Diego et l’aéroport, prix d’appel par trajet et exemples d’horaires dans les deux sens."
+   "supports": "Liaison entre San Diego et l’aéroport, prix d’appel de l’aller simple et exemples d’horaires dans les deux sens."
   },
   {
    "label": "TransMilenio, tarif 2026",
@@ -161,8 +161,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)"
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-11-30"
  }
 }

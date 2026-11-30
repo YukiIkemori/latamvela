@@ -5,8 +5,8 @@
  "name": "Maahantulo Kolumbiaan",
  "province": "Kolumbia",
  "title": "Kolumbian maahantulo – passi, Check-Mig ja oleskelun kesto",
- "description": "Tarkista passin kelpoisuus lyhyeen vierailuun, vapaaehtoinen tulolomake, jatkomatka, kanadalaisten maksu ja jatkoluvan kalenterivuosiraja.",
- "searchIntent": "Tarkista passin kelpoisuus lyhyeen vierailuun, vapaaehtoinen tulolomake, jatkomatka, kanadalaisten maksu ja jatkoluvan kalenterivuosiraja.",
+ "description": "Tarkista passin kelpoisuus lyhyeen vierailuun, vapaaehtoinen tulolomake, jatkomatka, kanadalaisten maahantulomaksu ja jatkoluvan kalenterivuosiraja.",
+ "searchIntent": "Tarkista passin kelpoisuus lyhyeen vierailuun, vapaaehtoinen tulolomake, jatkomatka, kanadalaisten maahantulomaksu ja jatkoluvan kalenterivuosiraja.",
  "intro": "Säilytä passintarkastuksessa saamasi tieto sallitusta oleskelusta. Jos aiot jatkaa vierailua, myös kuluvan kalenterivuoden aiemmat Kolumbian-jaksot lasketaan mukaan.",
  "answer": "Aloita alla olevasta passiluettelosta. Maahanmuuttovirkailija päättää oleskelusi keston. Migración Colombian mukaan Check-Mig on vapaaehtoinen ja ilmainen, mutta Kanada ohjeistaa kansalaisiaan täyttämään sen. Sähköisen lomakkeen voi täyttää aikaisintaan 72 tuntia ja viimeistään tunti ennen matkaa. Kanadalaisilta vierailijoilta perittävä vuoden 2026 tavallinen maahantulomaksu on 270 000 COP, mutta siihen on poikkeuksia.",
  "duration": "Ennen lähtöä ja ennen sallitun oleskelun päättymistä",
@@ -22,14 +22,14 @@
    "title": "Tarkista matkalla käyttämäsi passi",
    "paragraphs": [
     "Artikla 3 koskee lyhyitä vierailuja, joista ei makseta Kolumbiassa palvelupalkkioita eikä palkkaa. Viisumivapaiden tavallisten passien luetteloon kuuluvat Australia, Itävalta, Belgia, Brasilia, Kanada, Tšekki, Tanska, Suomi, Ranska, Saksa, Unkari, Irlanti, Italia, Japani, Alankomaat, Uusi-Seelanti, Norja, Puola, Portugali, Romania, Espanja, Ruotsi, Sveitsi, Britannia ja Yhdysvallat.",
-    "Lain sanamuodossa lyhyt oleskelu kestää alle 90 päivää. Britannian mukaan tavallisella Britannian kansalaisen passilla työasiassa tai turistina matkustava voi päästä viisumitta enintään 90 päiväksi Kolumbian maahanmuuttovirkailijan harkinnan mukaan.",
+    "Lain sanamuodossa lyhyt oleskelu kestää alle 90 päivää. Britannian mukaan täysivaltaisen Britannian kansalaisen passilla työasiassa tai turistina matkustava voi päästä viisumitta enintään 90 päiväksi Kolumbian maahanmuuttovirkailijan harkinnan mukaan.",
     "Jos passisi kuuluu ehdolliseen ryhmään, lue sen ryhmän ehdot. Jos tarvitset viisumin, hae sitä Cancillerían verkkopalvelussa ennen matkaa."
    ]
   },
   {
    "title": "Valmistaudu lentoyhtiön ja rajan tarkastuksiin",
    "paragraphs": [
-    "Britannian kansalaisen passin on oltava voimassa maahan saavuttaessa. Kolumbian viranomaiset suosittelevat passin olevan voimassa vielä kuusi kuukautta suunnitellun lähtöpäivän jälkeen. Pidä mukana todiste jatko- tai paluumatkasta 90 päivän kuluessa. Britannian ja Kolumbian kaksoiskansalaisen on saavuttava Kolumbiaan ja lähdettävä sieltä Kolumbian passilla ja kolumbialaisella henkilökortilla. Jos käytät muuta passia, lue oman maasi asiakirjaohjeet Kolumbian luettelon rinnalla. Alle 18-vuotiaat Kolumbian kansalaiset, myös kaksoiskansalaiset, sekä maassa asuvat lapset tarvitsevat maasta lähtöön lisäasiakirjoja: poissa olevalta vanhemmalta espanjankielinen, notaarin vahvistama lupa. Kanada mainitsee kanadalais-kolumbialaisille lapsille myös syntymätodistuksen."
+    "Britannian kansalaisen passin on oltava voimassa maahan saavuttaessa. Kolumbian viranomaiset suosittelevat passin olevan voimassa vielä kuusi kuukautta suunnitellun lähtöpäivän jälkeen. Pidä mukana todiste jatko- tai paluumatkasta 90 päivän kuluessa. Britannian ja Kolumbian kaksoiskansalaisen on saavuttava Kolumbiaan ja lähdettävä sieltä Kolumbian passilla ja kolumbialaisella henkilökortilla. Jos käytät muuta passia, lue oman maasi asiakirjaohjeet Kolumbian luettelon rinnalla. Alle 18-vuotiaat Kolumbian kansalaiset, myös kaksoiskansalaiset, sekä maassa asuvat lapset tarvitsevat maasta lähtöön lisäasiakirjoja: espanjankielinen, notaarin vahvistama lupa jokaiselta vanhemmalta, joka ei matkusta lapsen mukana. Kanada mainitsee kanadalais-kolumbialaisille lapsille myös syntymätodistuksen."
    ]
   },
   {
@@ -76,7 +76,7 @@
  "sources": [
   {
    "label": "Britannian ulkoministeriö – maahantulovaatimukset",
-   "supports": "Tavallinen Britannian kansalaisen passi, jatkomatka, harkinnanvarainen maahantulo, kaksoiskansalaiset ja maassa asuvien lasten maastapoistumisluvat."
+   "supports": "Täysivaltaisen Britannian kansalaisen passi, jatkomatka, harkinnanvarainen maahantulo, kaksoiskansalaiset ja maassa asuvien lasten maastapoistumisluvat."
   },
   {
    "label": "Migración Colombia – Check-Mig",
@@ -145,8 +145,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)"
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-11-30"
  }
 }

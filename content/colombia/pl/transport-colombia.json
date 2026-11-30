@@ -5,8 +5,8 @@
  "name": "Transport w Kolumbii",
  "province": "Kolumbia",
  "title": "Transport w Kolumbii: autobus lotniskowy, loty krajowe i wejścia do parku",
- "description": "Znajdź połączenie autobusowe z lotniska w Bogocie, odróżnij Medellín od Rionegro i wybierz wejście do Tayrony przed rezerwacją przejazdu.",
- "searchIntent": "Znajdź połączenie autobusowe z lotniska w Bogocie, odróżnij Medellín od Rionegro i wybierz wejście do Tayrony przed rezerwacją przejazdu.",
+ "description": "Znajdź połączenie autobusowe z lotniskiem w Bogocie, odróżnij Medellín od Rionegro i wybierz właściwe wejście do Tayrony przed rezerwacją przejazdu.",
+ "searchIntent": "Znajdź połączenie autobusowe z lotniskiem w Bogocie, odróżnij Medellín od Rionegro i wybierz właściwe wejście do Tayrony przed rezerwacją przejazdu.",
  "intro": "Miejsce docelowe na bilecie nie zawsze obejmuje całą drogę. W Bogocie autobus lotniskowy łączy się z siecią miejską przez węzeł przesiadkowy, międzynarodowe lotnisko Medellín leży w Rionegro, a z biletem do Santa Marty dotrzesz do miasta, skąd na szlak w Tayronie trzeba dojechać osobno.",
  "answer": "Przy dziennym przylocie do Bogoty z poręcznym bagażem skorzystaj z transportu publicznego lub zamów z wyprzedzeniem samochód pod drzwi. Na trasie trzech miast leć z Bogoty do Medellín, a potem do Cartageny. Wyjeżdżając z Santa Marty, podaj kierowcy nazwę wejścia do parku.",
  "duration": "Zaplanuj dzień na przejazd przy każdej zmianie bazy noclegowej",
@@ -21,16 +21,16 @@
   {
    "title": "Bogota: znajdź pierwszą przesiadkę",
    "paragraphs": [
-    "El Dorado kieruje pasażerów do sieci TransMilenio przez Portal El Dorado. Doładowywaną kartę TuLlave kupisz w kiosku w terminalu pierwszym na poziomie pierwszym naprzeciw drzwi numer jeden. Przed wejściem sprawdź kolejny odcinek do swojej dzielnicy. Jeśli masz bagaż lub przylatujesz późno, zamów wcześniej auto i porównaj je z rezerwacją albo na terminalu weź wyłącznie autoryzowaną taksówkę. W miastach zamawiaj taksówki przez aplikację, telefon lub hotel, zamiast zatrzymywać je na ulicy.",
+    "El Dorado kieruje pasażerów do sieci TransMilenio przez Portal El Dorado. Doładowywaną kartę TuLlave kupisz w kiosku w terminalu pierwszym na poziomie pierwszym naprzeciw drzwi numer jeden. Przed wejściem sprawdź kolejny odcinek do swojej dzielnicy. Jeśli masz bagaż lub przylatujesz późno, zamów wcześniej auto i sprawdź, czy zgadza się z rezerwacją albo na terminalu weź wyłącznie autoryzowaną taksówkę. W miastach zamawiaj taksówki przez aplikację, telefon lub hotel, zamiast zatrzymywać je na ulicy.",
     "W 2026 roku zwykła opłata w Bogocie wynosi 3550 COP za wejście do pojazdu, a podstawowa karta TuLlave kosztuje 8000 COP. Anonimowa karta nie daje ulgi przesiadkowej przysługującej na karcie imiennej."
    ]
   },
   {
    "title": "Medellín: zapisz nazwę Rionegro",
    "paragraphs": [
-    "Lotnisko José María Córdova obsługuje Medellín z Rionegro. Z miastem łączą je autobusy i taksówki. Podaj hotelowi numer lotu, jeśli umawiasz odbiór. W drodze powrotnej odróżnij dojazd na lotnisko od przejazdu metrem w samym Medellín. Rozkład pociągów w centrum niewiele mówi o ostatnim odcinku do samolotu.",
+    "Lotnisko José María Córdova obsługuje Medellín z Rionegro. Z miastem łączą je autobusy i taksówki. Podaj hotelowi numer lotu, aby mógł zorganizować odbiór. W drodze powrotnej odróżnij dojazd na lotnisko od przejazdu metrem w samym Medellín. Rozkład pociągów w centrum niewiele mówi o ostatnim odcinku do samolotu.",
     "Bilety COMBUSES między lotniskiem w Rionegro a San Diego kosztują od 20 000 COP za osobę w jedną stronę. Przykładowe kursy zajmują według rozkładu 45 minut w każdym kierunku. Dodaj zapas na korki i osobny przejazd między San Diego a hotelem.",
-    "W Medellín karta Cívica Eventual do okazjonalnych przejazdów kosztuje 12 100 COP przed doładowaniem. Operator metra podaje 4400 COP dla profilu na okaziciela lub okazjonalnego w grupach integracji 1–4. W pozostałych grupach stawki są wyższe. Stacja Estadio na linii B obsługuje okolicę Hotel Villa Real. Francja odradza odwiedzanie okolic stadionu Atanasio Girardot przy stacji Estadio w dni meczów piłkarskich. W tych dniach wybierz inną stację i zostań poza strefą stadionu."
+    "W Medellín karta Cívica Eventual do okazjonalnych przejazdów kosztuje 12 100 COP bez doładowania. Operator metra podaje 4400 COP dla profilu na okaziciela lub okazjonalnego w grupach integracji 1–4. W pozostałych grupach stawki są wyższe. Stacja Estadio na linii B obsługuje okolicę Hotel Villa Real. Francja odradza odwiedzanie okolic stadionu Atanasio Girardot przy stacji Estadio w dni meczów piłkarskich. W tych dniach wybierz inną stację i trzymaj się z dala od strefy stadionu."
    ]
   },
   {
@@ -76,7 +76,7 @@
   },
   {
    "label": "ProColombia — Bogota",
-   "supports": "La Candelaria, Plaza de Bolívar, sanktuaria na wzgórzach, wysokość, muzea, połączenia z regionem i lokalna kuchnia."
+   "supports": "La Candelaria, Plaza de Bolívar, sanktuaria na wzgórzach, wysokość, muzea, rola bramy do kraju i lokalna kuchnia."
   },
   {
    "label": "ProColombia — Medellín",
@@ -107,8 +107,8 @@
    "supports": "Porady dotyczące taksówek, autoryzowane taksówki na El Dorado, zbrojne napady w autobusach i nocne podróże drogowe."
   },
   {
-   "label": "COMBUSES — autobusy lotniskowe z San Diego",
-   "supports": "Połączenie lotniskowe z San Diego, cena początkowa w jedną stronę i przykładowe czasy rozkładowe w obu kierunkach."
+   "label": "COMBUSES — autobus między San Diego a lotniskiem",
+   "supports": "Autobus między San Diego a lotniskiem, najniższa cena w jedną stronę i przykładowe czasy rozkładowe w obu kierunkach."
   },
   {
    "label": "TransMilenio — taryfa na 2026 rok",
@@ -116,10 +116,10 @@
   },
   {
    "label": "TuLlave — rodzaje kart",
-   "supports": "Anonimowa karta kosztuje 8000 COP. Wyłączenia dotyczące przesiadek."
+   "supports": "Cena anonimowej karty (8000 COP) i wyłączenia dotyczące przesiadek."
   },
   {
-   "label": "Cartagena Indias — prywatny przejazd z lotniska",
+   "label": "Cartagena Indias — prywatny transfer lotniskowy",
    "supports": "Prywatny przejazd z lotniska dla jednej do czterech osób i przedział czasu podawany przez przewoźnika."
   },
   {
@@ -161,8 +161,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)"
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-11-30"
  }
 }

@@ -5,8 +5,8 @@
  "name": "Att resa runt i Colombia",
  "province": "Colombia",
  "title": "Resa runt i Colombia – flygbuss, inrikesflyg och parkentréer",
- "description": "Hitta bussförbindelsen från Bogotás flygplats, skilj mellan Medellín och Rionegro och välj rätt entré till Tayrona innan du bokar transfer.",
- "searchIntent": "Hitta bussförbindelsen från Bogotás flygplats, skilj mellan Medellín och Rionegro och välj rätt entré till Tayrona innan du bokar transfer.",
+ "description": "Hitta flygbussförbindelsen i Bogotá, skilj mellan Medellín och Rionegro och välj rätt entré till Tayrona innan du bokar transfer.",
+ "searchIntent": "Hitta flygbussförbindelsen i Bogotá, skilj mellan Medellín och Rionegro och välj rätt entré till Tayrona innan du bokar transfer.",
  "intro": "Destinationen på biljetten kan lämna en betydande del av resan åt dig att ordna. Bogotás flygbuss ansluter via en knutpunkt, Medellíns internationella flygplats ligger i Rionegro och en biljett till Santa Marta tar dig till staden. Därifrån återstår resan till leden i Tayrona.",
  "answer": "Använd Bogotás kollektivtrafik om du kommer i dagsljus med hanterligt bagage, eller förboka en bil till dörren. Flyg Bogotá–Medellín och Medellín–Cartagena på trestadsrutten. Från Santa Marta ska du ge föraren namnet på parkentrén.",
  "duration": "Avsätt en resdag varje gång du byter övernattningsort",
@@ -21,16 +21,16 @@
   {
    "title": "Bogotá – hitta första bytet",
    "paragraphs": [
-    "El Dorado hänvisar resenärer till TransMilenio via Portal El Dorado. Köp ett laddningsbart TuLlave i kiosken i terminal ett, på plan ett mitt emot dörr ett. Sök nästa delsträcka till din stadsdel innan du går ombord. Vid sen ankomst eller med bagage kan du förboka en bil och jämföra fordonet med bokningen, eller välja enbart auktoriserade taxibilar vid terminalen. I städerna, boka taxi via app, per telefon eller genom hotellet. Undvik att vinka in en på gatan.",
+    "El Dorado hänvisar resenärer till TransMilenio via Portal El Dorado. Köp ett laddningsbart TuLlave i kiosken i terminal ett, på plan ett mitt emot dörr ett. Sök nästa delsträcka till din stadsdel innan du går ombord. Vid sen ankomst eller med bagage kan du förboka en bil och kontrollera att fordonet stämmer med bokningen, eller välja enbart auktoriserade taxibilar vid terminalen. I städerna, boka taxi via app, per telefon eller genom hotellet. Undvik att vinka in en på gatan.",
     "För 2026 är ordinarie pris i Bogotá 3 550 COP per påstigning och ett enkelt TuLlave kostar 8 000 COP. Det opersonliga kortet ger inte samma bytesförmån som det personliga kortet."
    ]
   },
   {
    "title": "Medellín – skriv upp Rionegro",
    "paragraphs": [
-    "José María Córdova betjänar Medellín från Rionegro, med buss och taxi till staden. Ge hotellet ditt flygnummer för upphämtning. På återresan behöver du skilja mellan flygplatstransfern och tunnelbaneresan inne i Medellín. Stadens tågtidtabell säger lite om sista biten till flyget.",
-    "COMBUSES tar från COP 20 000 per person och riktning mellan Rionegros flygplats och San Diego. Exempelavgångarna avsätter 45 minuter åt båda håll. Lägg till tid för trafik och den separata resan mellan San Diego och hotellet.",
-    "I Medellín kostar ett Cívica Eventual för tillfälliga resor 12 100 COP innan du laddar det. Tunnelbaneoperatören anger 4 400 COP för opersonliga kort och kort för tillfälliga resor i kombinationsgrupperna 1–4, med högre pris i övriga grupper. Estadio på linje B ligger vid Hotel Villa Real. Frankrike avråder från området kring stadion Atanasio Girardot vid tunnelbanestationen Estadio på fotbollsmatchdagar. Välj en annan station och håll dig utanför stadionområdet de dagarna."
+    "José María Córdova betjänar Medellín från Rionegro, med buss och taxi till staden. Ge hotellet ditt flygnummer för upphämtning. På återresan behöver du skilja mellan flygplatstransfern och tunnelbaneresan inne i Medellín. En tidtabell för tåget i centrum säger inte mycket om sista biten till flyget.",
+    "COMBUSES tar från COP 20 000 per person och riktning mellan Rionegros flygplats och San Diego. Exempelavgångarna räknar med 45 minuter i vardera riktningen. Lägg till tid för trafik och den separata resan mellan San Diego och hotellet.",
+    "I Medellín kostar ett Cívica Eventual för tillfälliga resor 12 100 COP, exklusive laddat resesaldo. Tunnelbaneoperatören anger biljettpriset 4 400 COP per resa för profilen opersonligt kort/tillfälliga resor i kombinationsgrupperna 1–4, med högre pris i övriga grupper. Estadio på linje B ligger vid Hotel Villa Real. Frankrike avråder från området kring stadion Atanasio Girardot vid tunnelbanestationen Estadio på fotbollsmatchdagar. Välj en annan station och håll dig utanför stadionområdet de dagarna."
    ]
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "label": "ProColombia, Cartagena",
-   "supports": "Befästningar, gamla stan, kust, resor med flyg och längs väg samt det lokala köket."
+   "supports": "Befästningar, gamla stan, kust, förbindelser med flyg och landsväg samt det lokala köket."
   },
   {
    "label": "LATAM, från Bogotá till Medellín",
@@ -107,8 +107,8 @@
    "supports": "Taxiråd, auktoriserad taxi på El Dorado, väpnade bussrån och resor på väg nattetid."
   },
   {
-   "label": "COMBUSES, flygplatsbuss till San Diego",
-   "supports": "Flygplatsförbindelsen till San Diego, lägsta enkelpris och exempel på tidtabellstider i båda riktningarna."
+   "label": "COMBUSES, flygbussen mellan San Diego och flygplatsen",
+   "supports": "Flygbussen mellan San Diego och flygplatsen, lägsta enkelpris och exempel på tidtabellstider i båda riktningarna."
   },
   {
    "label": "TransMilenio, taxa 2026",
@@ -161,8 +161,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)"
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-11-30"
  }
 }

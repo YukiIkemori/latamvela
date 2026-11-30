@@ -5,10 +5,10 @@
  "name": "Wjazd do Kolumbii",
  "province": "Kolumbia",
  "title": "Wjazd do Kolumbii: paszport, Check-Mig i długość pobytu",
- "description": "Sprawdź zasady krótkiego pobytu, dobrowolny formularz, wymóg dalszego biletu, opłatę dla Kanadyjczyków i roczny limit przedłużenia pobytu.",
- "searchIntent": "Sprawdź zasady krótkiego pobytu, dobrowolny formularz, wymóg dalszego biletu, opłatę dla Kanadyjczyków i roczny limit przedłużenia pobytu.",
+ "description": "Sprawdź uprawnienia paszportu do krótkiego pobytu, dobrowolny formularz przyjazdowy, dalszą podróż, opłatę wjazdową Kanadyjczyków i limit przedłużeń w roku kalendarzowym.",
+ "searchIntent": "Sprawdź uprawnienia paszportu do krótkiego pobytu, dobrowolny formularz przyjazdowy, dalszą podróż, opłatę wjazdową Kanadyjczyków i limit przedłużeń w roku kalendarzowym.",
  "intro": "Po kontroli paszportowej zachowaj potwierdzenie dozwolonego pobytu. Jeśli chcesz go przedłużyć, liczy się czas spędzony już w Kolumbii w tym roku kalendarzowym.",
- "answer": "Zacznij od poniższej listy paszportów. O długości pobytu decyduje funkcjonariusz imigracyjny. Migración Colombia określa Check-Mig jako dobrowolny i bezpłatny, choć Kanada informuje swoich obywateli, że powinni go wypełnić. Formularz elektroniczny można przesłać od 72 godzin do godziny przed podróżą. Zwykła opłata imigracyjna dla Kanadyjczyków w 2026 roku wynosi 270 000 COP, z wyjątkami.",
+ "answer": "Zacznij od poniższej listy paszportów. O długości pobytu decyduje funkcjonariusz imigracyjny. Migración Colombia określa Check-Mig jako dobrowolny i bezpłatny, choć Kanada każe swoim obywatelom go wypełnić. Formularz elektroniczny można przesłać od 72 godzin do godziny przed podróżą. Zwykła opłata imigracyjna dla Kanadyjczyków w 2026 roku wynosi 270 000 COP, z wyjątkami.",
  "duration": "Przed wyjazdem i przed upływem dozwolonego pobytu",
  "base": "Pierwsza kontrola imigracyjna, również na przejściu lądowym",
  "season": "Sprawdź warunki ponownie krótko przed podróżą.",
@@ -76,7 +76,7 @@
  "sources": [
   {
    "label": "Brytyjskie FCDO — warunki wjazdu",
-   "supports": "Pełny paszport obywatela brytyjskiego, dalsza podróż, uznaniowa długość pobytu, podwójne obywatelstwo i zgody na wyjazd dzieci będących rezydentami."
+   "supports": "Pełny paszport obywatela brytyjskiego, dalsza podróż, uznaniowa decyzja o wpuszczeniu do kraju, podwójne obywatelstwo i zgody na wyjazd dzieci będących rezydentami."
   },
   {
    "label": "Migración Colombia — Check-Mig",
@@ -92,7 +92,7 @@
   },
   {
    "label": "Cancillería — ujednolicona lista zwolnień wizowych",
-   "supports": "Artykuł 3 część A zmieniona w 2026 roku oraz artykuł 7 o wizach uzyskiwanych przed podróżą."
+   "supports": "Część A artykułu 3, zmieniona w 2026 roku, oraz artykuł 7 o wizach uzyskiwanych przed podróżą."
   },
   {
    "label": "Migración Colombia — rezolucja 0599 z 2026 roku",
@@ -145,8 +145,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)"
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-11-30"
  }
 }

@@ -5,8 +5,8 @@
  "name": "Doprava po Kolumbii",
  "province": "Kolumbie",
  "title": "Doprava po Kolumbii: letištní autobus, vnitrostátní lety a vstupy do parku",
- "description": "Najděte spojení z letiště v Bogotě, rozlišujte Medellín a Rionegro a před rezervací transferu si vyberte správný vstup do Tayrony.",
- "searchIntent": "Najděte spojení z letiště v Bogotě, rozlišujte Medellín a Rionegro a před rezervací transferu si vyberte správný vstup do Tayrony.",
+ "description": "Najděte autobusové spojení s letištěm v Bogotě, rozlišujte Medellín a Rionegro a před rezervací transferu si vyberte správný vstup do Tayrony.",
+ "searchIntent": "Najděte autobusové spojení s letištěm v Bogotě, rozlišujte Medellín a Rionegro a před rezervací transferu si vyberte správný vstup do Tayrony.",
  "intro": "I po dosažení cíle na jízdence může zbývat nezanedbatelný úsek. Letištní autobus v Bogotě se napojuje na městskou dopravu přes přestupní uzel, mezinárodní letiště Medellínu je v Rionegru a jízdenka do Santa Marty vás doveze do města, nikoli na pěší stezku v Tayroně.",
  "answer": "Při příletu ve dne se zvládnutelnými zavazadly použijte v Bogotě veřejnou dopravu nebo si předem objednejte auto ke dveřím. Na trase třemi městy leťte Bogotá–Medellín a Medellín–Cartagena. Ze Santa Marty dejte řidiči název vstupu do parku.",
  "duration": "Při každé změně základny počítejte s dnem na přesun",
@@ -28,9 +28,9 @@
   {
    "title": "Medellín: poznamenejte si Rionegro",
    "paragraphs": [
-    "José María Córdova obsluhuje Medellín z Rionegra. S městem je spojují autobusy a taxíky. Při vyzvednutí sdělte hotelu číslo letu. Při návratu odlišujte letištní transfer od jízdy metrem po Medellínu. Jízdní řád v centru mnoho neřekne o posledním úseku k letadlu.",
-    "Jízdné COMBUSES mezi letištěm Rionegro a San Diegem začíná na COP 20 000 na osobu v každém směru. Ukázkové spoje počítají se 45 minutami oběma směry. Přidejte čas na provoz a samostatnou cestu mezi San Diegem a hotelem.",
-    "Cívica Eventual na příležitostné jízdy v Medellínu stojí COP 12 100 bez kreditu. Provozovatel metra uvádí COP 4 400 pro anonymní a příležitostné karty v integračních skupinách 1–4 a více v jiných skupinách. Pro Hotel Villa Real slouží stanice Estadio na lince B. Francie doporučuje vyhnout se ve dnech fotbalových zápasů okolí stadionu Atanasio Girardot u metra Estadio. V tyto dny použijte jinou stanici a bydlete mimo okolí stadionu."
+    "José María Córdova obsluhuje Medellín z Rionegra. S městem je spojují autobusy a taxíky. Má-li vás hotel vyzvednout, sdělte mu číslo letu. Při návratu odlišujte letištní transfer od jízdy metrem po Medellínu. Jízdní řád metra v centru mnoho neřekne o posledním úseku k letadlu.",
+    "Jízdné COMBUSES mezi letištěm Rionegro a San Diegem začíná na COP 20 000 na osobu v každém směru. Ukázkové spoje počítají se 45 minutami v každém směru. Přidejte čas na provoz a samostatnou cestu mezi San Diegem a hotelem.",
+    "Cívica Eventual na příležitostné jízdy v Medellínu stojí COP 12 100 bez kreditu. Provozovatel metra uvádí jízdné COP 4 400 za jízdu s anonymní či příležitostnou kartou v integračních skupinách 1–4, v jiných skupinách je jízdné vyšší. Pro Hotel Villa Real slouží stanice Estadio na lince B. Francie doporučuje vyhnout se ve dnech fotbalových zápasů okolí stadionu Atanasio Girardot u metra Estadio. V tyto dny použijte jinou stanici a zdržujte se mimo okolí stadionu."
    ]
   },
   {
@@ -108,7 +108,7 @@
   },
   {
    "label": "COMBUSES, letištní spoj San Diego",
-   "supports": "Letištní spoj San Diego, počáteční jednosměrná cena a příklady jízdních dob v obou směrech."
+   "supports": "Letištní spoj San Diego, nejnižší uváděná jednosměrná cena a příklady jízdních dob v obou směrech."
   },
   {
    "label": "TransMilenio, tarif 2026",
@@ -161,8 +161,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)"
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-11-30"
  }
 }

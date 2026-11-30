@@ -5,8 +5,8 @@
  "name": "Penge i Colombia",
  "province": "Colombia",
  "title": "Penge i Colombia med pesopriser, kortkurser og hæveautomater",
- "description": "Brug den daterede COP–USD-reference, læs colombianske prisangivelser, og se, hvor du kan hæve kontanter, og hvornår de skal deklareres.",
- "searchIntent": "Brug den daterede COP–USD-reference, læs colombianske prisangivelser, og se, hvor du kan hæve kontanter, og hvornår de skal deklareres.",
+ "description": "Brug den daterede COP–USD-reference, læs tegnsætningen i colombianske priser, og se, hvor du kan hæve kontanter, og hvornår de skal deklareres.",
+ "searchIntent": "Brug den daterede COP–USD-reference, læs tegnsætningen i colombianske priser, og se, hvor du kan hæve kontanter, og hvornår de skal deklareres.",
  "intro": "På Andrés Exprés' menu står kyllingeajiaco til $38.600 i colombianske pesos. En London-flybillet kan være angivet i pund. Dollartegnet på en colombiansk restaurantmenu betegner normalt en pesopris. Notér valutaen sammen med beløbet, før du sammenligner billet, hotel og måltid.",
  "answer": "Regn i COP. Den officielle referencekurs var 3.498,46 COP pr. 1 USD for 28.–30. november 2026. Kort og hæveautomat kan koste ekstra. Brug en indendørs automat et bemandet sted i dagslys, og opbevar hævede penge separat fra resten.",
  "duration": "Før afrejse og på første dag",
@@ -21,7 +21,7 @@
   {
    "title": "Læs prisen, som sælgeren angiver den",
    "paragraphs": [
-    "På Andrés Exprés' menu betyder $38.600 en pris på 38.600 COP. Hotel AZ angiver værelsespriser før skat og afgifter. Spørg efter slutbeløbet i pesos, og sammenlign på samme grundlag, fx et værelse for to pr. nat eller et måltid pr. person."
+    "På Andrés Exprés' menu betyder $38.600 en pris på 38.600 COP. Hotel AZ angiver værelsespriser ekskl. skat og afgifter, som kommer oveni. Spørg efter slutbeløbet i pesos, og sammenlign på samme grundlag: et værelse for to pr. nat er ikke det samme som et måltid pr. person."
    ]
   },
   {
@@ -34,7 +34,7 @@
   {
    "title": "Planlæg hævningen som et kort ærinde",
    "paragraphs": [
-    "Vælg en automat inde i en åben bank eller et åbent indkøbscenter. Skjul tastaturet, og afslå hjælp fra fremmede. Læg sedler og kort væk før udgangen. Spørg hotellet om betalingsmuligheder til større regninger, mens du stadig har et alternativ."
+    "Vælg en automat inde i en åben bank eller et åbent indkøbscenter. Skjul tastaturet, og afslå hjælp fra fremmede. Læg sedler og kort væk, før du går. Spørg hotellet om betalingsmuligheder til større regninger, mens du stadig har et alternativ."
    ]
   },
   {
@@ -80,7 +80,7 @@
   },
   {
    "label": "Hotel AZ i Bogotá",
-   "supports": "Adresse i Corferias samt priser på dobbeltværelse, to enkeltsenge og suite før skatter og afgifter."
+   "supports": "Beliggenhed ved Corferias, adresse samt priser på dobbeltværelse, værelse med to enkeltsenge og suite ekskl. skatter og afgifter."
   },
   {
    "label": "Britiske FCDO om sikkerhed",
@@ -125,8 +125,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)"
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-11-30"
  }
 }

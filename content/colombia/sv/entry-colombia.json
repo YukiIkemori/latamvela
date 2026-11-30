@@ -5,10 +5,10 @@
  "name": "Inresa i Colombia",
  "province": "Colombia",
  "title": "Inresa i Colombia – pass, Check-Mig och tillåten vistelsetid",
- "description": "Kontrollera pass för korta besök, frivilligt ankomstformulär, vidareresa, avgiften för kanadensare och gränsen för förlängning per kalenderår.",
- "searchIntent": "Kontrollera pass för korta besök, frivilligt ankomstformulär, vidareresa, avgiften för kanadensare och gränsen för förlängning per kalenderår.",
+ "description": "Kontrollera om passet ger rätt till kort vistelse, frivilligt ankomstformulär, vidareresa, inreseavgift för kanadensare och gränsen för förlängning per kalenderår.",
+ "searchIntent": "Kontrollera om passet ger rätt till kort vistelse, frivilligt ankomstformulär, vidareresa, inreseavgift för kanadensare och gränsen för förlängning per kalenderår.",
  "intro": "Spara beskedet om din tillåtna vistelsetid efter passkontrollen. Om du vill förlänga besöket spelar det roll hur länge du redan varit i Colombia under kalenderåret.",
- "answer": "Börja med passlistan nedan. Gränskontrollanten avgör hur länge du får stanna. Migración Colombia anger att Check-Mig är frivilligt och gratis, medan Kanada uppmanar sina medborgare att fylla i det. Det elektroniska formuläret kan skickas in från 72 timmar till en timme före resan. För kanadensiska besökare är den ordinarie migrationsavgiften 2026 på 270 000 COP, med vissa undantag.",
+ "answer": "Börja med passlistan nedan. Gränskontrollanten avgör hur länge du får stanna. Migración Colombia anger att Check-Mig är frivilligt och gratis, medan Kanada anger att dess medborgare måste fylla i det. Det elektroniska formuläret kan skickas in från 72 timmar till en timme före resan. För kanadensiska besökare är den ordinarie migrationsavgiften 2026 på 270 000 COP, med vissa undantag.",
  "duration": "Före avresan och innan den tillåtna vistelsetiden löper ut",
  "base": "Första gränskontrollen, även vid landgräns",
  "season": "Kontrollera villkoren igen strax före resan.",
@@ -62,7 +62,7 @@
    "a": "Nej. Colombias migrationsmyndighet tillhandahåller detta frivilliga reseformulär gratis."
   },
   {
-   "q": "Börjar dagarna under kalenderåret räknas om efter en kort utlandsresa?",
+   "q": "Nollställs räkningen för kalenderåret om jag gör en kort utlandsresa?",
    "a": "Migración räknar både avbrutna och sammanhängande vistelser när myndigheten prövar gränsen för förlängning."
   },
   {
@@ -145,8 +145,9 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "reviewed",
   "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)"
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-11-30"
  }
 }
