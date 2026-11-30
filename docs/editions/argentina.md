@@ -1,5 +1,84 @@
 # Argentina edition log
 
+## Stage 2 follow-up · 30 November 2026
+
+**The seven outstanding items in seed 317355079 have primary-source support.** The original draw recorded 33 supported and seven pending. After the follow-up, all 40 have support and there are zero factual misses in that draw. The subsequent draw and release checks still have open items.
+
+PR [#5](https://github.com/YukiIkemori/latamvela/pull/5) was open and draft on `codex/argentina-english` at `34e6574f79624e64114b9523c949e819443a0464` when this work resumed. The earlier HTTP 503 cleared and the original delivery was recovered on that branch. The revised articles and ledger are in `88e65098fa8e99789e6f9f0bc308aff129e0752d`. The earlier reports below retain their original results.
+
+| Prior draw rows | Primary-source follow-up |
+|---|---|
+| 11, 20 | The [Ushuaia station](https://worldweather.wmo.int/en/json/859_en.json) reports mean daily maxima of 14.5°C in January and 4.2°C in June. Both guide sentences agree. |
+| 12, 29 | The [Mendoza station](https://worldweather.wmo.int/en/json/856_en.json) gives January and June mean maxima of 32.3°C and 15.7°C, and a June mean minimum of 2.9°C. |
+| 37 | The [Bariloche station](https://worldweather.wmo.int/en/json/858_en.json) gives January and June mean maxima of 22.6°C and 6.9°C. For all three stations the actual response gives 1981 and 2010 as the averaging period. The month and the minimum/maximum columns were read together. |
+| 4 | The [airline search form](https://www.aerolineas.com.ar/) reproduced a two-adult Economy Base round trip on 30 January 2027 (AEP–MDZ) and 3 February (MDZ–AEP). The pre-purchase total was ARS 396,630, comprising ARS 233,590 fare, ARS 91,242.40 taxes and ARS 71,797.60 charges. The guide dates the quote to 29 November 2026. A direct link alone may not restore a selected fare. |
+| 2 | The provider’s [Spanish ARS tariff](https://wolcenviajes.com/traslados) identifies a private car for up to three people from ARS 34,900 per vehicle between the airport and a central hotel. Its [English tariff](https://wolcenviajes.com/en/traslados/transfer-aeropuerto) displayed USD 22. The two guides and their ledger entries now link to the peso tariff. The ARS 69,800 round-trip allowance uses the listed one-way minimum twice. Dated availability remains open. |
+
+**Fresh draw, seed 699738901.** The repository sampler drew 40 from 242 active sourced sentences. Independent readers found support for 37, zero factual contradictions, and three without fresh confirmation. Dates were added to the hotel and breakfast examples, the ledger was re-extracted, and the same seed was replayed against the final wording. The two revised row IDs appear below. The complete-sample gate remains open.
+
+| Row | Item that could not be confirmed afresh | Evidence retained |
+|---|---|---|
+| 5 | Circus private double in Buenos Aires, 30 January–3 February 2027 | The saved provider screen identifies the date range, ARS 62,410 per night, room only and excluded VAT. The independent reader opened the booking page but did not reproduce its ARS price. The guide dates the quote. |
+| 18 | El Federal breakfast, ARS 6,500 | The original menu reading records page 2 and the coffee-with-milk and two-medialunas set. The PDF could not be reopened reliably. The figure is identified as a November 2026 budget input. |
+| 23 | AEP–MDZ flight schedule on 30 January 2027 | The saved airline result lists 18:20 to 20:20. The independent timetable check could not reload those times. The separately reproduced two-passenger price above does not certify departure time. |
+
+The [Tienda León homepage](https://tiendaleon.com/) lists both directions of the airport coach routes, including normal and online prices. Six guides now use this working source. The budget totals are unchanged. The current ledger has 357 active rows (242 sourced, 111 editorial, four unresolved budget calculations or cross-references) and 144 resolved (91 fixed, five softened, 48 removed). Compared with the historical per-guide table below, the fixed count rose to 28 for the trip budget and four for the lodging guide. No other guide count changed.
+
+<details>
+<summary>Seed 699738901, final row IDs in draw order</summary>
+
+| Row | Claim | Fresh check |
+|---:|---|---|
+| 1 | `argentina-trip-cost:3b6dc5dfb438` | Supported |
+| 2 | `best-time-argentina:cf025da3a3f8` | Supported |
+| 3 | `festivals-and-events-argentina:fa903f39f0c3` | Supported |
+| 4 | `money-argentina:ecf8b53022d6` | Supported |
+| 5 | `where-to-stay-argentina:6d1d1567d528` | Unavailable |
+| 6 | `buenos-aires:2aa1c610223c` | Supported |
+| 7 | `el-chalten:9cc0eb7ee27a` | Supported |
+| 8 | `argentina-10-days:11f1aca445e7` | Supported |
+| 9 | `festivals-and-events-argentina:9d94076e169d` | Supported |
+| 10 | `entry-argentina:d29f1af16b7e` | Supported |
+| 11 | `el-chalten:c9bfb65ca9ac` | Supported |
+| 12 | `best-time-argentina:463baa89336d` | Supported |
+| 13 | `puerto-iguazu:32856e371685` | Supported |
+| 14 | `argentina-7-days:fc5b3f08da64` | Supported |
+| 15 | `el-calafate:fd57e6b5bf39` | Supported |
+| 16 | `ushuaia:1dc311565924` | Supported |
+| 17 | `where-to-stay-argentina:d6a557ad7b1a` | Supported |
+| 18 | `argentina-trip-cost:781dd59e34f3` | Unavailable |
+| 19 | `salta-and-jujuy:533b2a36e713` | Supported |
+| 20 | `argentina-7-days:4b5497b3a733` | Supported |
+| 21 | `puerto-iguazu:b46f921d4eeb` | Supported |
+| 22 | `food-argentina:948c525a1ef7` | Supported |
+| 23 | `argentina-7-days:b246cb0927aa` | Unavailable |
+| 24 | `health-and-safety-argentina:5adced795488` | Supported |
+| 25 | `argentina-trip-cost:00d6d047256c` | Supported |
+| 26 | `el-chalten:93cfc653ddd5` | Supported |
+| 27 | `salta-and-jujuy:8e38a4e666fd` | Supported |
+| 28 | `el-calafate:5ca8b9aa3880` | Supported |
+| 29 | `argentina-trip-cost:46136ae42860` | Supported |
+| 30 | `argentina-10-days:2ca61f92ee4d` | Supported |
+| 31 | `argentina-trip-cost:009df1a97af9` | Supported |
+| 32 | `argentina-trip-cost:b33e985c4d07` | Supported |
+| 33 | `buenos-aires:a7fec2b03500` | Supported |
+| 34 | `health-and-safety-argentina:1f38998a8cfe` | Supported |
+| 35 | `entry-argentina:0c6c8f34ad80` | Supported |
+| 36 | `best-time-argentina:653ae042621f` | Supported |
+| 37 | `first-trip-argentina:fc5b3f08da64` | Supported |
+| 38 | `ushuaia:51227dac1479` | Supported |
+| 39 | `entry-argentina:be245f11432a` | Supported |
+| 40 | `mendoza:3fda93260048` | Supported |
+
+</details>
+
+### Follow-up validation and acceptance items
+
+- Production generation and validation with origin `https://latamvela.com` produced 91 pages, zero indexable pages and zero published articles. All 21 private article renders passed in the reader template and at 390 px in Chromium, including source and credit panels and the two itinerary maps. Argentina remains hidden with noindex.
+- The full unit suite ran 343 tests with one existing skip. The claims checker returned zero problems. Edition lint reported zero errors, warnings or informational issues. The literal-quote verifier matched 31 of 40 on the final extraction. The manual draw above includes checks of the underlying tables and PDFs.
+- All 21 release-only article checks still flag the outstanding reviewer-owned `factCheckedOn` field. Seven live-link probes failed: 403 for the two Nominatim city searches, the provincial Vendimia press release and the Ushuaia tourism homepage; 404 for Tierra Mayor’s lamb experience and the Mendoza gastronomy-plan PDF; no response for the El Federal menu PDF. The independently accessible national Vendimia source remains in the festival guide.
+- Photo approval is outstanding for depicted artworks, including the Plaza España sculptures and tiles, and the eleven Commons records identified below. Previously checked licences and credits cover the photographs themselves. The same-date Mendoza room, international flights and 2027 tour and ticket inventory remain open as detailed in the original report.
+
 ## English draft
 
 29 November 2026 · `english-drafted` · branch `codex/argentina-english` · base `881e9586`.
