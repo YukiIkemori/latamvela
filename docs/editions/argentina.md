@@ -258,3 +258,30 @@ The audited content ends at `cd7d91eefb080552267ad0af6da8838a9804b678`. This log
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
+
+## 2026-11-30 Translation precheck and review (Claude)
+
+**Status: all 14 languages `reviewed`** (21 guide overlays each; `reviewedAt` 2026-11-30). `liveLanguages` stays `["en"]`, so the translated pages are built noindex until Yuki adds a language. Translator: ChatGPT (Codex), draft PR #35. Reviewer: Claude (main account), lean method as for Peru.
+
+Method: mechanical checks (translation_check 0 errors in every language, translation_numbers 0 proposals, build + validate + unit tests green) -> one full-fidelity reviewer per language over all 21 guides and country.json -> one fresh reviewer per language: 150-row residual sample (seed `6121`, drawn after the fidelity fixes; acceptance at most 5 real errors, at most 1 booking-critical), plus a sweep of every short field (title, description, searchIntent, answer, FAQ questions, section and offer titles) and of the hard sentences misread in any language.
+
+| Language | Fidelity fixes (booking) | Sample 6121 errors (booking) | Sweep fixes short + hard | Result |
+| --- | ---: | ---: | ---: | --- |
+| de | 23 (2) | 1 (0) | 5 + 0 | pass |
+| fr | 48 (5) | 5 (1) | 4 + 2 | pass (at limit) |
+| it | 32 (3) | 2 (1) | 2 + 5 | pass |
+| es | 16 (1) | 3 (1) | 5 + 4 | pass |
+| sv | 31 (5) | 2 (0) | 1 + 2 | pass |
+| nl | 20 (1) | 2 (0) | 4 + 3 | pass |
+| da | 19 (1) | 2 (1) | 4 + 3 | pass |
+| no | 50 (6) | 1 (1) | 8 + 3 | pass |
+| fi | 47 (4) | 4 (1) | 4 + 3 | pass |
+| pl | 22 (4) | 5 (1) | 4 + 9 | pass (at limit) |
+| pt | 27 (1) | 2 (1) | 6 + 3 | pass |
+| cs | 30 (2) | 5 (1) | 3 + 2 | pass (at limit) |
+| hu | 37 (2) | 4 (1) | 6 + 7 | pass |
+| ro | 24 (5) | 1 (0) | 8 + 6 | pass |
+
+Recurring misreadings (check these in Brazil and Colombia): a direction added to neutral transfers ("return airport transfer", "hotel transfers", "El Calafate airport transfers", "between Aeroparque and Pellegrini", "airport–central hotel transfer"); short fields dropping qualifiers and names ("Iguazú", "Lake", "glacier", "national", "timed", "one-way", "round trip", "return night", "alone", "city base", "evening return", "hotel address", "tradition"); "before collection of bags / before stops" meaning excluding; "The adult tariff is ARS 22,000" (the transfer's price) read as the boat fare; "national, provincial resident" park rates read as citizens' rates; "one-night visits" read as day visits; "the parade" read as Friday's Vía Blanca; "Its two heightened regional advisories" losing that they are Canada's; "the night-time park warning" made plural; "ride home" read as the journey home from the country; several country.json descriptions over 170 characters.
+
+English edits made during the review (meaning unchanged, all 14 languages updated): first-trip `sources[4].supports` reworded ("ARS 37,000, 50-minute" was parsed by the checker as two ARS amounts and forced garbled translations); el-calafate `sections[2].paragraphs[1]` now states that the 30 April 2027 date covers both the adult and the child price (the date checker read "aged 4–11 through 30 April" as 4 and 11 April); festivals `sections[1].paragraphs[0]` names the Carrusel instead of "the parade".
