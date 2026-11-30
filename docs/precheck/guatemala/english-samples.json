@@ -1,0 +1,2036 @@
+{
+ "fixedWriterHead": "ca7e165adf7c8b572559f7ad10bc2fea4f7218a6",
+ "country": "guatemala",
+ "runs": [
+  {
+   "seed": 2026113020,
+   "scope": "fixed writer head",
+   "population": 602,
+   "algorithm": "Python random.Random(integer_seed).sample(sorted(deduplicated extracted claim IDs), 40)",
+   "outcomes": {
+    "advice": 15,
+    "fact": 19,
+    "derived": 5,
+    "unresolved": 1
+   },
+   "sample": [
+    {
+     "index": 1,
+     "claim": "lake-atitlan:3d5adc046abb",
+     "sentence": "Does one ticket cover all villages?",
+     "judgment": "advice",
+     "basis": "Reader question, makes no claim about whether a pass exists.",
+     "sources": []
+    },
+    {
+     "index": 2,
+     "claim": "guatemala-10-days:ba7602036613",
+     "sentence": "Take the market return trip today, keeping Monday free for the road to GUA.",
+     "judgment": "advice",
+     "basis": "Day six is Sunday in this itinerary. Ajachel lists Thursday and Sunday round trips; preserving Monday for the airport is the proposed schedule, not an operator guarantee.",
+     "sources": [
+      "https://www.ajacheltravelagency.com/tienda/chichicastenango"
+     ]
+    },
+    {
+     "index": 3,
+     "claim": "flores-and-tikal:0f4ba0089d81",
+     "sentence": "Foreign visitors pay GTQ150 and Guatemalans pay GTQ25.",
+     "judgment": "fact",
+     "basis": "Culture Ministry admission table lists Q150 foreign and Q25 domestic. The next sentence in the article supplies the child exemption.",
+     "sources": [
+      "https://culturaguate.gob.gt/tikal/"
+     ]
+    },
+    {
+     "index": 4,
+     "claim": "guatemala-10-days:7ce3840e71fb",
+     "sentence": "Allow Q100 extra for foreign visitors, plus a separately hired authorized guide.",
+     "judgment": "fact",
+     "basis": "Catalogue names the Q100 foreign sunrise extra and separately contracted authorized guide, with regular admission separately required.",
+     "sources": [
+      "https://boletos.culturaguate.gob.gt/boletos-extranjeros/"
+     ]
+    },
+    {
+     "index": 5,
+     "claim": "antigua-guatemala:61a7c14daf68",
+     "sentence": "Antigua Tours names specific meeting points for weekdays and a different one for weekends and holidays.",
+     "judgment": "fact",
+     "basis": "Operator lists Las Capuchinas or San José El Viejo weekdays and Clínicas Panchoy IGSS on Saturdays, Sundays and holidays.",
+     "sources": [
+      "https://antiguatours.net/product/tour-de-cafe-finca-filadelfia/"
+     ]
+    },
+    {
+     "index": 6,
+     "claim": "where-to-stay-guatemala:5eb8a0df0fab",
+     "sentence": "Germany reports an increase in robberies in traffic in zone 13 near the airport.",
+     "judgment": "fact",
+     "basis": "German foreign office specifies increased robberies in traffic in Zone 13 near the international airport.",
+     "sources": [
+      "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882"
+     ]
+    },
+    {
+     "index": 7,
+     "claim": "guatemala-7-days:3d39300108e4",
+     "sentence": "A Tuesday arrival puts the market on Sunday.",
+     "judgment": "derived",
+     "basis": "Tuesday day 1 + 5 days = Sunday day 6; itinerary puts market on day 6 and agency offers its return shuttle Sundays.",
+     "sources": [
+      "https://www.ajacheltravelagency.com/tienda/chichicastenango"
+     ]
+    },
+    {
+     "index": 8,
+     "claim": "festivals-and-events-guatemala:8596388ce7ab",
+     "sentence": "Chichicastenango, 21 December",
+     "judgment": "fact",
+     "basis": "The Quiché departmental development plan’s December calendar names the 21st as the Santo Tomás feast in Chichicastenango (search the PDF for “la fecha 21 es el día de Santo Tomás”). It establishes the annual main day, not the 2027 event programme.",
+     "sources": [
+      "https://portal.segeplan.gob.gt/segeplan/wp-content/uploads/2024/02/14_PDD_QUICHE.pdf"
+     ]
+    },
+    {
+     "index": 9,
+     "claim": "solo-female-travel-guatemala:78245677ea96",
+     "sentence": "If the driver changes, call the hotel on the number from your booking.",
+     "judgment": "advice",
+     "basis": "Instruction to call a previously known hotel number, not a claim about official requirements.",
+     "sources": []
+    },
+    {
+     "index": 10,
+     "claim": "festivals-and-events-guatemala:bae28363f34e",
+     "sentence": "For November, give the kite towns the middle day of an Antigua stay.",
+     "judgment": "advice",
+     "basis": "The ministry documents annual exhibits on 1 November in Santiago and Sumpango. Making that date the middle of an Antigua stay is the article’s itinerary choice.",
+     "sources": [
+      "https://mcd.gob.gt/tecnica-de-elaboracion-de-los-barriletes-gigantes-de-santiago-y-sumpango-sacatepequez/"
+     ]
+    },
+    {
+     "index": 11,
+     "claim": "chichicastenango:a485676d4bed",
+     "sentence": "Ask a kitchen about its December cooking.",
+     "judgment": "advice",
+     "basis": "Question to ask locally; no claim about a dish being available in December.",
+     "sources": []
+    },
+    {
+     "index": 12,
+     "claim": "lake-atitlan:8da24dfe1bd8",
+     "sentence": "A one-way fare does not establish the price of a day touring the lake.",
+     "judgment": "derived",
+     "basis": "Local notice quotes Q25 per passage; it supplies no price for a whole day of multiple crossings.",
+     "sources": [
+      "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake"
+     ]
+    },
+    {
+     "index": 13,
+     "claim": "money-guatemala:d011b24a26d4",
+     "sentence": "Two people who set aside GTQ 500 have GTQ 100 left for food and purchases after those fares.",
+     "judgment": "derived",
+     "basis": "Q200 per passenger return means Q500 − (2 × Q200) = Q100. Does not assert the agency accepts cash.",
+     "sources": [
+      "https://www.ajacheltravelagency.com/tienda/chichicastenango"
+     ]
+    },
+    {
+     "index": 14,
+     "claim": "chichicastenango:6226f9904c1f",
+     "sentence": "Which ticket lets me end the day at the lake?",
+     "judgment": "advice",
+     "basis": "Reader question, makes no assertion of fare entitlement.",
+     "sources": []
+    },
+    {
+     "index": 15,
+     "claim": "guatemala-7-days:0abd633ee4d3",
+     "sentence": "Allow 3½–4 hours from pickup to return.",
+     "judgment": "fact",
+     "basis": "Coffee operator explicitly lists about 3½–4 hours pickup to return at Ermita de Santa Lucía.",
+     "sources": [
+      "https://www.dlgcoffee.org/coffee-tour"
+     ]
+    },
+    {
+     "index": 16,
+     "claim": "guatemala-7-days:c5bf78828a5a",
+     "sentence": "Canada advises against non-essential travel in city zones 1, 3, 5–7, 18 and 21.",
+     "judgment": "fact",
+     "basis": "Regional advisory lists city Zones 1, 3, 5–7, 18, 21 under avoid non-essential travel.",
+     "sources": [
+      "https://travel.gc.ca/destinations/guatemala"
+     ]
+    },
+    {
+     "index": 17,
+     "claim": "transport-guatemala:974c52bd906e",
+     "sentence": "Canada advises avoiding non-essential travel to Zone 1, where this coach departs, and using buses only during daylight.",
+     "judgment": "fact",
+     "basis": "Regional advisory lists Zone 1; bus section says travel only during daylight hours. Operator confirms Zone 1 station on https://adrenalinatours.com/product/shuttle-guatemala-city-to-flores/",
+     "sources": [
+      "https://travel.gc.ca/destinations/guatemala"
+     ]
+    },
+    {
+     "index": 18,
+     "claim": "first-trip-guatemala:aa363816ceca",
+     "sentence": "The ministry places the park 63 km from Flores.",
+     "judgment": "fact",
+     "basis": "Culture ministry states 63 km from the city of Flores, Petén.",
+     "sources": [
+      "https://culturaguate.gob.gt/tikal/"
+     ]
+    },
+    {
+     "index": 19,
+     "claim": "semuc-champey:b55b42b54835",
+     "sentence": "Opening hours alone cannot tell you whether a pool or the viewpoint is open.",
+     "judgment": "derived",
+     "basis": "CONAP lists overall Monday–Sunday opening hours, not current pool/viewpoint access. Scope inference, no current closure asserted.",
+     "sources": [
+      "https://turismo-sigap.conap.gob.gt/rutas-turisticas/ruta-aventura-dentro-de-la-selva-verapaces/monumento-natural-semuc-champey/"
+     ]
+    },
+    {
+     "index": 20,
+     "claim": "where-to-stay-guatemala:8b353dbffeef",
+     "sentence": "GTQ 300 buys a private bathroom and a fan.",
+     "judgment": "fact",
+     "basis": "Hotel room list identifies double room with fan at Q300, private bathroom included for that room type. Separate budget double Q150 is shown with shared bathroom.",
+     "sources": [
+      "https://hotelperegrino-peten.com/habitaciones"
+     ]
+    },
+    {
+     "index": 21,
+     "claim": "guatemala-10-days:c20555914040",
+     "sentence": "A local guide is a separate booking.",
+     "judgment": "unresolved",
+     "basis": "The shuttle conditions exclude park admission but do not expressly identify guiding as a separately sold item. The amended itinerary instead states that ordinary entry permits self-guided visits.",
+     "sources": [
+      "https://adrenalinatours.com/product/shuttle-flores-to-tikal-peten/"
+     ]
+    },
+    {
+     "index": 22,
+     "claim": "transport-guatemala:79d337206433",
+     "sentence": "A Flores air ticket also ends on the mainland, at Mundo Maya Airport.",
+     "judgment": "fact",
+     "basis": "Mundo Maya Airport is in Santa Elena, connected by the causeway to the island of Flores. The ministry and airport references support the separate legs.",
+     "sources": [
+      "https://prensa.gob.gt/comunicado/comunicado-oficial-30"
+     ]
+    },
+    {
+     "index": 23,
+     "claim": "guatemala-10-days:0ccc77aa15f2",
+     "sentence": "On old lava the rough surface is part of the walk, so ask how much climbing the permitted route involves before booking.",
+     "judgment": "advice",
+     "basis": "The operator describes rugged dried lava fields. Asking about the authorised climb is the guide’s practical recommendation.",
+     "sources": [
+      "https://adventureguatemala.com/tour/pacaya-volcano-day-hike"
+     ]
+    },
+    {
+     "index": 24,
+     "claim": "guatemala-10-days:cd1d89613f54",
+     "sentence": "If you arrive on another weekday, put the market on a Thursday or Sunday that you actually spend by the lake.",
+     "judgment": "advice",
+     "basis": "Thursday and Sunday are the operator’s market-service days. Moving the visit within the stay is itinerary advice.",
+     "sources": [
+      "https://www.guatemalatransportation.com/shuttle-schedule/"
+     ]
+    },
+    {
+     "index": 25,
+     "claim": "where-to-stay-guatemala:95008a3b81eb",
+     "sentence": "For Tikal, Adrenalina lists a USD 20 same-day return from the ‘I Love Petén’ letters.",
+     "judgment": "fact",
+     "basis": "The product gives the island entrance landmark, the per-person return fare and a same-day return.",
+     "sources": [
+      "https://adrenalinatours.com/product/shuttle-flores-to-tikal-peten/"
+     ]
+    },
+    {
+     "index": 26,
+     "claim": "flores-and-tikal:a36f031cb2d7",
+     "sentence": "During ordinary hours you can explore the marked routes independently.",
+     "judgment": "fact",
+     "basis": "During regular hours visitors can take the marked routes independently.",
+     "sources": [
+      "https://boletos.culturaguate.gob.gt/horarios-de-acceso-y-tipos-de-ingreso-al-parque-nacional-tikal/"
+     ]
+    },
+    {
+     "index": 27,
+     "claim": "guatemala-10-days:7a174aa6915a",
+     "sentence": "Day 6 · Sunday — Chichicastenango without the luggage",
+     "judgment": "derived",
+     "basis": "A Tuesday start places day six on Sunday. The operator lists a Sunday market round trip.",
+     "sources": [
+      "https://www.guatemalatransportation.com/shuttle-schedule/"
+     ]
+    },
+    {
+     "index": 28,
+     "claim": "guatemala-trip-cost:7bf1f2d31749",
+     "sentence": "Travel Mayan World lists USD 15 per vehicle to Flores island.",
+     "judgment": "fact",
+     "basis": "Opened operator’s airport-to-island booking page. Origin Aeropuerto Internacional Mundo Maya, destination Isla de Flores, Petén, beside “$15.00” and “USD por vehículo”. The displayed unit is a vehicle even though the description refers to a shared service. No reservation was made.",
+     "sources": [
+      "https://www.travelmayanworld.com/?route=transfer%2F41"
+     ]
+    },
+    {
+     "index": 29,
+     "claim": "first-trip-guatemala:7fa81a8d6f38",
+     "sentence": "ATITRANS gives two estimates on its airport-transfer page, about 4½ and 6½ hours before delays.",
+     "judgment": "fact",
+     "basis": "The operator’s same product page gives 6.5 hours in the summary and 4.5 hours in the description.",
+     "sources": [
+      "https://www.atitrans.net/shuttle/panajachel/to-guatemala-city-pgc/"
+     ]
+    },
+    {
+     "index": 30,
+     "claim": "health-and-safety-guatemala:501f530b0309",
+     "sentence": "Germany advises abandoning the ascent if licensed guides decline it.",
+     "judgment": "fact",
+     "basis": "German Foreign Office tells travellers to abandon the plan when licensed guides decline to guide them: “Wenn lizenzierte Führer eine Führung ablehnen, – sehen Sie von Ihrem Vorhaben ab.”",
+     "sources": [
+      "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882"
+     ]
+    },
+    {
+     "index": 31,
+     "claim": "guatemala-trip-cost:b857c09c89f7",
+     "sentence": "Two foreign adults share one private room, visit a coffee grower near Antigua, take a boat to San Juan La Laguna, reach Chichicastenango for the Sunday market and spend one ordinary-entry day at Tikal.",
+     "judgment": "advice",
+     "basis": "Defines the example budget party and itinerary. Sunday market corroborated by https://www.visitcentroamerica.com/en/visit/santo-tomas-church-pascual-abaj-shrine-and-chichicastenango-market/; these planned activities do not establish a composite reservation.",
+     "sources": [
+      "https://github.com/YukiIkemori/latamvela/blob/ca7e165adf7c8b572559f7ad10bc2fea4f7218a6/content/guatemala/en/guatemala-trip-cost.json"
+     ]
+    },
+    {
+     "index": 32,
+     "claim": "where-to-stay-guatemala:23304a0b1e20",
+     "sentence": "Canada advises arranging a pickup with your hotel or using an authorized airport cab.",
+     "judgment": "fact",
+     "basis": "Under Taxis, Canada expressly says to arrange hotel pickup before arrival by air or take an authorized cab at the airport.",
+     "sources": [
+      "https://travel.gc.ca/destinations/guatemala"
+     ]
+    },
+    {
+     "index": 33,
+     "claim": "guatemala-trip-cost:078ab73bb1fe",
+     "sentence": "Remove the Flores reserve if the property confirms its published rate is final.",
+     "judgment": "advice",
+     "basis": "Instruction for replacing a contingent tax allowance with an actual fully inclusive hotel quote. The hotel’s listed tariffs establish room bases, not tax inclusion.",
+     "sources": [
+      "https://hotelperegrino-peten.com/habitaciones"
+     ]
+    },
+    {
+     "index": 34,
+     "claim": "guatemala-10-days:91cb13e2c868",
+     "sentence": "For a hotel pickup, agree the fee, driver and meeting point in advance.",
+     "judgment": "advice",
+     "basis": "Agreeing the vehicle, price and meeting point is planning advice. The advisory supports prearranging the pickup.",
+     "sources": [
+      "https://travel.gc.ca/destinations/guatemala"
+     ]
+    },
+    {
+     "index": 35,
+     "claim": "volcano-hikes-near-antigua:0ad112006099",
+     "sentence": "The 29 November 2026 bulletin recorded explosions at Fuego and weak emissions of gas at Pacaya.",
+     "judgment": "fact",
+     "basis": "Read the actual image-only PDF dated 29 November 2026. Page 2, Fuego, records three to six weak-to-moderate explosions per hour. Page 4, Pacaya, reports weak degassing from the Mackenney crater. Bulletin concerns that date only.",
+     "sources": [
+      "https://insivumeh.gob.gt/wp-content/uploads/2026/11/BVD-2026-11-29.pdf"
+     ]
+    },
+    {
+     "index": 36,
+     "claim": "health-and-safety-guatemala:37a5e5c6a97f",
+     "sentence": "If your advisory excludes a municipality on that drive, have the operator identify a route outside the area or stay in Antigua.",
+     "judgment": "advice",
+     "basis": "Editorial contingency for routes that cross an excluded area. US advisory names Villa Nueva and specific other areas. It does not prescribe the alternative operator route.",
+     "sources": [
+      "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html"
+     ]
+    },
+    {
+     "index": 37,
+     "claim": "money-guatemala:c8166a8481a3",
+     "sentence": "Compare that amount, including fees, against the published reference.",
+     "judgment": "advice",
+     "basis": "Advice to compare the total cost inclusive of fees. The central bank publishes a dated official reference, which is not a promise of a consumer rate.",
+     "sources": [
+      "https://www.banguat.gob.gt/cambio/tc/tccc.asp"
+     ]
+    },
+    {
+     "index": 38,
+     "claim": "guatemala-10-days:c55adc96ae3e",
+     "sentence": "Allow 3½–4 hours door to door from the meeting point and reserve by the day before.",
+     "judgment": "fact",
+     "basis": "The operator specifies about 3½–4 hours pickup to drop-off and reservations at least the day before the visit.",
+     "sources": [
+      "https://www.dlgcoffee.org/coffee-tour"
+     ]
+    },
+    {
+     "index": 39,
+     "claim": "festivals-and-events-guatemala:27959b7f1cfb",
+     "sentence": "If a particular dance brings you here, wait for the organisers’ program before booking the return leg.",
+     "judgment": "advice",
+     "basis": "Booking advice conditional on a named dance; the departmental plan dates the feast, but cannot establish a particular 2027 performance time.",
+     "sources": [
+      "https://portal.segeplan.gob.gt/segeplan/wp-content/uploads/2024/02/14_PDD_QUICHE.pdf"
+     ]
+    },
+    {
+     "index": 40,
+     "claim": "guatemala-10-days:805cc798166a",
+     "sentence": "For sunrise, move the first Petén night near the park and arrange an authorized guide, regular admission and the extra sunrise ticket.",
+     "judgment": "advice",
+     "basis": "Moving the overnight stay is itinerary advice. Regular entry plus a special ticket and an authorised guide are explicit admission conditions.",
+     "sources": [
+      "https://boletos.culturaguate.gob.gt/horarios-de-acceso-y-tipos-de-ingreso-al-parque-nacional-tikal/"
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 2026113021,
+   "scope": "fixed writer head",
+   "population": 372,
+   "algorithm": "Copy eligible IDs in the supplied order; Python random.Random(integer_seed).shuffle(copy); take first 40.",
+   "outcomes": {
+    "supported": 32,
+    "miss": 7,
+    "unresolved": 1
+   },
+   "sample": [
+    {
+     "index": 1,
+     "claim": "money-guatemala:89697db75ce4",
+     "sentence": "The GTQ 200 is Ajachel’s advertised Thursday or Sunday return transport per person from Panajachel.",
+     "judgment": "supported",
+     "basis": "Original Ajachel product, line 23, explicitly specifies Panajachel–Chichicastenango two ways, Thursday/Sunday, per passenger Q200.",
+     "sources": [
+      "https://www.ajacheltravelagency.com/tienda/chichicastenango"
+     ]
+    },
+    {
+     "index": 2,
+     "claim": "where-to-stay-guatemala:74550f9e7953",
+     "sentence": "Mesón Panza Verde offers garden rooms and suites with breakfast, and adds 22% tax to its quote.",
+     "judgment": "supported",
+     "basis": "Hotel identifies its garden rooms and suites, room-specific complimentary breakfasts and omitted 22% government tax under Rates and Policies.",
+     "sources": [
+      "https://www.panzaverde.com/hotel"
+     ]
+    },
+    {
+     "index": 3,
+     "claim": "health-and-safety-guatemala:026e7f3c5f4b",
+     "sentence": "Canada advises avoiding non-essential travel in the capital’s zones 1, 3, 5 to 7, 18 and 21, selected municipalities and named border crossings, including Melchor de Mencos on the Belize border.",
+     "judgment": "supported",
+     "basis": "Canadian regional advisory enumerates all listed capital zones, named municipalities and CA-13 Melchor de Mencos at the Belize border.",
+     "sources": [
+      "https://travel.gc.ca/destinations/guatemala"
+     ]
+    },
+    {
+     "index": 4,
+     "claim": "best-time-guatemala:34d42ad14dd4",
+     "sentence": "February falls within Petén’s three least rainy months and outside 2027’s main Easter week in Antigua.",
+     "judgment": "supported",
+     "basis": "Petén Observatory climatology p.29 names February, March and April as driest; 2027 USCCB calendar p.6 dates Easter to March 28. This is seasonal climatology, not a forecast.",
+     "sources": [
+      "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/Peten%20Observatory%20preliminary%20report%20VF.pdf?VersionId=Mq.BPcM4ZqndTwML7yg2fRzM0mPjdnh5"
+     ]
+    },
+    {
+     "index": 5,
+     "claim": "money-guatemala:2cf5b3698567",
+     "sentence": "US and German advice includes exactly USD 10,000.",
+     "judgment": "supported",
+     "basis": "German advice uses ab einem Wert von 10.000 USD; US Department of State specifies 10,000 USD or more for both entry and exit. Both advisory thresholds include equality.",
+     "sources": [
+      "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882"
+     ]
+    },
+    {
+     "index": 6,
+     "claim": "guatemala-10-days:805cc798166a",
+     "sentence": "For sunrise, move the first Petén night near the park and arrange an authorized guide, regular admission and the extra sunrise ticket.",
+     "judgment": "supported",
+     "basis": "Culture Ministry requires ordinary plus special admission and an authorized guide arranged independently. Sleeping near the park is the writer’s scheduling advice.",
+     "sources": [
+      "https://boletos.culturaguate.gob.gt/en/access-hours-and-types-of-admission-to-tikal-national-park/"
+     ]
+    },
+    {
+     "index": 7,
+     "claim": "guatemala-10-days:3af984ecb2b2",
+     "sentence": "Two fan-cooled ensuite double nights at El Peregrino add Q600.",
+     "judgment": "supported",
+     "basis": "Original room listings distinguish fan-cooled double with private bath at Q300 from communal-bath rooms. Two nights at listed price × Q300 = Q600.",
+     "sources": [
+      "https://hotelperegrino-peten.com/habitaciones"
+     ]
+    },
+    {
+     "index": 8,
+     "claim": "guatemala-trip-cost:d063db8558d8",
+     "sentence": "Three lunches and three dinners at GTQ 75 each, the price of pepián, jocón or hilachas at Restaurante del Arco.",
+     "judgment": "supported",
+     "basis": "The three separate Antigua menu items Pepián de Pollo, Jocón del Pollo and Hilachas each show GTQ75. Frequency is the guide’s per-person meal allowance.",
+     "sources": [
+      "https://www.restaurantedelarcoantigua.com/ordenaenlinea"
+     ]
+    },
+    {
+     "index": 9,
+     "claim": "chichicastenango:ced406ec4519",
+     "sentence": "Ask separately about the December fiesta programme.",
+     "judgment": "miss",
+     "basis": "The official municipal plan supports the underlying December feast (18–22 December, main day 21). It does not make the advice to ask about the future programme a verified external fact.",
+     "sources": [
+      "https://portal.segeplan.gob.gt/segeplan/wp-content/uploads/2022/08/PDM_1406.pdf"
+     ],
+     "readerJudgment": "advice"
+    },
+    {
+     "index": 10,
+     "claim": "chichicastenango:ffa2b70d1b37",
+     "sentence": "A return seat from Panajachel is Q200 with Ajachel or USD 30 with Guatemala Transportation.",
+     "judgment": "miss",
+     "basis": "Ajachel’s product lists Q200. Guatemala Transportation lists USD30 per person for its Panajachel round trip. The ledger evidence quotes only departure times and carries neither fare; both prices were directly reproduced on the source pages.",
+     "sources": [
+      "https://www.ajacheltravelagency.com/tienda/panajachel-a-chichicastenango",
+      "https://www.guatemalatransportation.com/shuttle-schedule/"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 11,
+     "claim": "entry-guatemala:d4d7f6e1fb54",
+     "sentence": "Count the days from the first CA-4 stamp",
+     "judgment": "supported",
+     "basis": "Canada says the immigration officer at first CA-4 entry determines the amount of leave, up to 90 days, and advises checking the entry stamp. The guide uses the actual period granted.",
+     "sources": [
+      "https://travel.gc.ca/destinations/guatemala"
+     ]
+    },
+    {
+     "index": 12,
+     "claim": "guatemala-10-days:c01fb747013c",
+     "sentence": "Buy the foreign visitor’s regular ticket, Q150 per adult for access during 06:00–18:00.",
+     "judgment": "supported",
+     "basis": "Culture Ministry park page lists foreign tourists Q150 and regular hours 06:00–18:00. The separate booking rules distinguish regular and extraordinary tours.",
+     "sources": [
+      "https://culturaguate.gob.gt/tikal/"
+     ]
+    },
+    {
+     "index": 13,
+     "claim": "volcano-hikes-near-antigua:f36e23548ca9",
+     "sentence": "Ash, wind, heavy rain, thunderstorms and poor visibility can rule out either hike in any season.",
+     "judgment": "supported",
+     "basis": "CONRED instructs hikers to suspend the hike for strong winds, heavy rain, thunderstorms or poor visibility, and leave the area for ashfall. The page sets no seasonal exception.",
+     "sources": [
+      "https://conred.gob.gt/asciende-volcanes-con-seguridad-y-prevencion/"
+     ]
+    },
+    {
+     "index": 14,
+     "claim": "best-time-guatemala:a8eb72ee5153",
+     "sentence": "February for a combined route, late March 2027 for Holy Week",
+     "judgment": "supported",
+     "basis": "The Petén Observatory includes February among the driest months. The calendar puts Palm Sunday and Easter in late March 2027. February for a combined route is editorial advice.",
+     "sources": [
+      "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/Peten%20Observatory%20preliminary%20report%20VF.pdf?VersionId=Mq.BPcM4ZqndTwML7yg2fRzM0mPjdnh5"
+     ]
+    },
+    {
+     "index": 15,
+     "claim": "entry-guatemala:a92b54c5d944",
+     "sentence": "Article 81 of Guatemala’s Decree 15-2026 requires a declaration when cash, traveller’s cheques and bearer securities carried across the border total more than the equivalent of USD 10,000.",
+     "judgment": "supported",
+     "basis": "Independently downloaded the Central Bank’s original PDF and extracted article 81 with pdftotext. It covers inbound/outbound cash, traveller’s cheques and bearer instruments totalling more than USD10,000 or equivalent.",
+     "sources": [
+      "https://www.banguat.gob.gt/sites/default/files/banguat/leyes/2026/ley_integral_para_la_prevencion_y_represion_del_lavado_de_dinero_u_otros_activos_y_del_financiamiento_del_terrorismo.pdf"
+     ]
+    },
+    {
+     "index": 16,
+     "claim": "first-trip-guatemala:162ade671d8d",
+     "sentence": "The boatmen’s local notice dated 4 April 2025 listed GTQ25 a passage, equivalent to GTQ50 for the return outing at that rate.",
+     "judgment": "unresolved",
+     "basis": "The local tourism site confirms its 4 April 2025 date, the Q25 per-passage fare and both directions. It speaks about the boatmen’s association in the third person. The only explicit association credit is for the image; authorship of the notice as “the boatmen’s” is unverified.",
+     "sources": [
+      "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake"
+     ]
+    },
+    {
+     "index": 17,
+     "claim": "guatemala-10-days:73a369a41587",
+     "sentence": "Add Q150 per foreign adult for Tikal and an estimated Q50 per person for the lake boat using the 2025 fare.",
+     "judgment": "supported",
+     "basis": "4 April 2025 local notice lists Q25 per passage in both directions, so Q50 return per person. Ministry’s foreign shop separately lists Tikal general admission at Q150.",
+     "sources": [
+      "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake"
+     ]
+    },
+    {
+     "index": 18,
+     "claim": "guatemala-10-days:7ce3840e71fb",
+     "sentence": "Allow Q100 extra for foreign visitors, plus a separately hired authorized guide.",
+     "judgment": "supported",
+     "basis": "Ministry’s foreign ticket shop lists sunrise and sunset at Q100 each and explicitly requires separately contracting an authorized guide; regular admission is additional.",
+     "sources": [
+      "https://boletos.culturaguate.gob.gt/boletos-extranjeros/"
+     ]
+    },
+    {
+     "index": 19,
+     "claim": "guatemala-7-days:c5bf78828a5a",
+     "sentence": "Canada advises against non-essential travel in city zones 1, 3, 5–7, 18 and 21.",
+     "judgment": "miss",
+     "basis": "The Canadian risk section directly lists Zone 1, Zone 3, Zones 5–7, Zone 18 and Zone 21. The stored evidence consists of a generic “Avoid non-essential travel” label and does not identify any of those zones. The note lists them without an exact supporting quotation.",
+     "sources": [
+      "https://travel.gc.ca/destinations/guatemala"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 20,
+     "claim": "chichicastenango:704ddd2d3a70",
+     "sentence": "France specifically advises vigilance in the Chichicastenango market.",
+     "judgment": "supported",
+     "basis": "France specifically calls for vigilance in tourist markets and names Chichicastenango and Antigua in the same sentence.",
+     "sources": [
+      "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 21,
+     "claim": "guatemala-7-days:812e02f3237b",
+     "sentence": "France flags zones 6, 7, 12 and 18, as well as Villa Nueva, for essential travel only.",
+     "judgment": "supported",
+     "basis": "The regional security text explicitly lists all four capital sectors and Villa Nueva in its essential-travel-only category. The note and evidence supply both clauses.",
+     "sources": [
+      "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 22,
+     "claim": "volcano-hikes-near-antigua:146ea6d83e19",
+     "sentence": "Add Q100 foreign park admission in each case at the rates posted in November 2026.",
+     "judgment": "supported",
+     "basis": "The Pacaya visitor page labels Q100 foreign admission as its 2026 price. Acatenango municipal administration lists foreign admission Q100. This verifies the rates found in November, not November publication dates or a 2027 price guarantee.",
+     "sources": [
+      "https://www.volcandepacaya.com.gt/",
+      "https://www.acatenangovolcano.gt/"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 23,
+     "claim": "guatemala-7-days:f6b9857e5f5e",
+     "sentence": "The United States advises reconsidering travel to Guatemala and advises against travel to Zone 18 and the city of Villa Nueva.",
+     "judgment": "supported",
+     "basis": "The March 2026 US advisory says Level 3 nationally and Do Not Travel to both named places.",
+     "sources": [
+      "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 24,
+     "claim": "where-to-stay-guatemala:33b1859514ac",
+     "sentence": "Its included breakfast runs 08:30–10:00.",
+     "judgment": "supported",
+     "basis": "The named Dos Lunas double-room page directly lists FREE Breakfast 8:30–10:00hrs.",
+     "sources": [
+      "https://www.hoteldoslunas.com/rooms-list/double-room-private-bathroom/"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 25,
+     "claim": "chichicastenango:2dd37dca54b3",
+     "sentence": "Is the December fiesta part of every Sunday market?",
+     "judgment": "miss",
+     "basis": "The December festival and regular Sunday market are real but the sentence being scored is a question, not an assertion of fact. Reclassify the question; judge its answer separately.",
+     "sources": [
+      "https://portal.segeplan.gob.gt/segeplan/wp-content/uploads/2022/08/PDM_1406.pdf"
+     ],
+     "readerJudgment": "question"
+    },
+    {
+     "index": 26,
+     "claim": "entry-guatemala:fb58417ca31d",
+     "sentence": "Full British citizen passport holders can usually enter for up to 90 days and need two blank pages and at least six months of validity from arrival.",
+     "judgment": "supported",
+     "basis": "FCDO scopes this page to a full British citizen passport. It gives 6 months from arrival, 2 blank pages, and up to 90 days without a visa. The surrounding guide explains the shared CA-4 clock.",
+     "sources": [
+      "https://www.gov.uk/foreign-travel-advice/guatemala/entry-requirements"
+     ]
+    },
+    {
+     "index": 27,
+     "claim": "solo-female-travel-guatemala:de4c149eaf30",
+     "sentence": "INGUAT tourist assistance can be reached on 1500 and can help coordinate with the tourist police.",
+     "judgment": "miss",
+     "basis": "US State Department conditions short code 1500 on a Guatemalan phone number; UK FCDO restricts it to callers inside Guatemala. Both provide +502 2290 2810. The guide omits the condition and alternative from the body and FAQ. Coordination with DISETUR is substantiated.",
+     "sources": [
+      "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
+      "https://www.gov.uk/foreign-travel-advice/guatemala/getting-help"
+     ],
+     "readerJudgment": "missing condition"
+    },
+    {
+     "index": 28,
+     "claim": "where-to-stay-guatemala:80d358445fce",
+     "sentence": "Choose an Antigua address, a Panajachel base for village boats, an island room in Flores and a zone 13 hotel for the flight home.",
+     "judgment": "miss",
+     "basis": "Villa Toscana confirms the named property’s Zona 13 address. The sentence is a four-base lodging recommendation; neither the quote nor the cited hotel is evidence of a recommended four-stop route. The underlying address is corroborated.",
+     "sources": [
+      "https://www.hostalvillatoscana.com/"
+     ],
+     "readerJudgment": "advice"
+    },
+    {
+     "index": 29,
+     "claim": "health-and-safety-guatemala:501f530b0309",
+     "sentence": "Germany advises abandoning the ascent if licensed guides decline it.",
+     "judgment": "supported",
+     "basis": "German Foreign Office explicitly says to abandon the plan if licensed guides refuse to lead the trip.",
+     "sources": [
+      "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 30,
+     "claim": "food-guatemala:13640832ce22",
+     "sentence": "Either standard price is for participants aged five or older, with a minimum of two adults to run.",
+     "judgment": "supported",
+     "basis": "On each operator page the standard rate is USD45 from age five and the standard minimum is two adults. The immediately following draft sentence mentions the USD25 solo supplement, as the two operator pages do.",
+     "sources": [
+      "https://www.dlgcoffee.org/coffee-tour",
+      "https://www.dlgcoffee.org/pepian-cooking-class"
+     ]
+    },
+    {
+     "index": 31,
+     "claim": "food-guatemala:a3cf605147aa",
+     "sentence": "For two at lunch, one pepián and one jocón make Q150 at the listed dish prices, before drinks and any service charge.",
+     "judgment": "supported",
+     "basis": "Each of the two consecutive, individually named dishes (Pepián de Pollo and Jocón del Pollo) is GTQ75. One order of each for two gives GTQ150 before extras.",
+     "sources": [
+      "https://www.restaurantedelarcoantigua.com/ordenaenlinea"
+     ]
+    },
+    {
+     "index": 32,
+     "claim": "guatemala-10-days:acafd4cb1db6",
+     "sentence": "It requires regular admission as well.",
+     "judgment": "miss",
+     "basis": "MCD explicitly requires both a valid regular entrance ticket and matching tour ticket for special admission. The evidence field quotes only the guide requirement, answering a different question than the sampled sentence.",
+     "sources": [
+      "https://boletos.culturaguate.gob.gt/en/access-hours-and-types-of-admission-to-tikal-national-park/"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 33,
+     "claim": "money-guatemala:54fa3d376c17",
+     "sentence": "At the 29 November 2026 central-bank reference, USD 1 was GTQ 7.65281.",
+     "judgment": "supported",
+     "basis": "The official dated heading and rate reopened together: Sunday 29 November 2026, 7.65281. The page is a changing reference, so another opening may serve a different day; the ECB note is unnecessary to this claim.",
+     "sources": [
+      "https://www.banguat.gob.gt/cambio/tc/tccc.asp"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 34,
+     "claim": "guatemala-7-days:3d39300108e4",
+     "sentence": "A Tuesday arrival puts the market on Sunday.",
+     "judgment": "supported",
+     "basis": "The tourism authority identifies traditional Thursday and Sunday markets. In the guide the market outing is day six; Tuesday plus five days is Sunday. This is a calendar inference, independent of future seat availability.",
+     "sources": [
+      "https://www.visitcentroamerica.com/en/visit/santo-tomas-church-pascual-abaj-shrine-and-chichicastenango-market/"
+     ]
+    },
+    {
+     "index": 35,
+     "claim": "food-guatemala:ce7b2f67ad85",
+     "sentence": "Allow about 3½–4 hours from pickup to return and reserve at least the day before.",
+     "judgment": "supported",
+     "basis": "The operator gives 3½–4 h from pickup to dropoff and a day-before booking rule; late availability can be requested. The sentence gives planning advice consistent with that rule.",
+     "sources": [
+      "https://www.dlgcoffee.org/coffee-tour"
+     ]
+    },
+    {
+     "index": 36,
+     "claim": "best-time-guatemala:8669f8e98cba",
+     "sentence": "The Petén observatory places the start of the dry season in December or January and its end in April or May.",
+     "judgment": "supported",
+     "basis": "Preliminary report PDF p. 30 (zero-based page index 29) says the well-defined dry season runs December or January until April or May, with occasional rain. The sentence confines this timing to Petén.",
+     "sources": [
+      "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/Peten%20Observatory%20preliminary%20report%20VF.pdf?VersionId=Mq.BPcM4ZqndTwML7yg2fRzM0mPjdnh5"
+     ]
+    },
+    {
+     "index": 37,
+     "claim": "guatemala-7-days:a92a4ac7d7b0",
+     "sentence": "The 13:45 pickup at La Ermita de Santa Lucía on Antigua’s west side leaves the morning for the plaza.",
+     "judgment": "supported",
+     "basis": "Operator specifies 1:45 pm for afternoon tours and the west-side location at La Ermita de Santa Lucía church. 1:45 pm is 13:45; the free morning is an itinerary inference.",
+     "sources": [
+      "https://www.dlgcoffee.org/coffee-tour"
+     ]
+    },
+    {
+     "index": 38,
+     "claim": "antigua-guatemala:d7bfc3f49d3e",
+     "sentence": "On weekends and public holidays the meeting point changes to the front of Clínicas Panchoy IGSS.",
+     "judgment": "supported",
+     "basis": "The Antigua Tours Spanish product page assigns the alternate point opposite Clínicas Panchoy IGSS to Saturdays, Sundays and public holidays, distinguished from its weekday locations.",
+     "sources": [
+      "https://antiguatours.net/product/tour-de-cafe-finca-filadelfia/"
+     ]
+    },
+    {
+     "index": 39,
+     "claim": "solo-female-travel-guatemala:6746333d5200",
+     "sentence": "If you feel threatened, seek a staffed place and call the police on 110.",
+     "judgment": "supported",
+     "basis": "The advisory lists 110 for police. Seeking a staffed place is practical advice.",
+     "sources": [
+      "https://travel.gc.ca/destinations/guatemala"
+     ]
+    },
+    {
+     "index": 40,
+     "claim": "chichicastenango:b4b2a15cb117",
+     "sentence": "Both list 08:00 out and 14:00 back from the market.",
+     "judgment": "supported",
+     "basis": "Ajachel gives 8 am out and 14:00 return for its two-way Thursday/Sunday market service. Guatemala Transportation separately gives 08:00 out and 2 pm back to Panajachel for its Thursday/Sunday market round trip.",
+     "sources": [
+      "https://www.ajacheltravelagency.com/tienda/panajachel-a-chichicastenango",
+      "https://www.guatemalatransportation.com/shuttle-schedule/"
+     ]
+    }
+   ],
+   "eligibleIds": [
+    "antigua-guatemala:e2c96122b5d6",
+    "antigua-guatemala:97a859bd7212",
+    "antigua-guatemala:a79836db1377",
+    "antigua-guatemala:de44fc3fe5e1",
+    "antigua-guatemala:30f4e60c5a64",
+    "antigua-guatemala:1d881f534134",
+    "antigua-guatemala:cbc7f0bf1a8a",
+    "antigua-guatemala:50f19b4d9eeb",
+    "antigua-guatemala:a08c9ff00251",
+    "antigua-guatemala:d6385a27cc41",
+    "antigua-guatemala:d7bfc3f49d3e",
+    "antigua-guatemala:6e3758d0e500",
+    "antigua-guatemala:61a7c14daf68",
+    "best-time-guatemala:bcb03f593a92",
+    "best-time-guatemala:2981fb0af795",
+    "best-time-guatemala:345c1a056a65",
+    "best-time-guatemala:a8eb72ee5153",
+    "best-time-guatemala:ecc397933fa6",
+    "best-time-guatemala:0667c9755586",
+    "best-time-guatemala:8669f8e98cba",
+    "best-time-guatemala:ae524a3c4032",
+    "best-time-guatemala:4a6862e8c957",
+    "best-time-guatemala:6d99aeb2098b",
+    "best-time-guatemala:0c0f0c231974",
+    "best-time-guatemala:a6c5779db660",
+    "best-time-guatemala:89aeeacff7fe",
+    "best-time-guatemala:2845390909cf",
+    "best-time-guatemala:34d42ad14dd4",
+    "best-time-guatemala:4673d3ca7120",
+    "best-time-guatemala:9f4281af0bde",
+    "best-time-guatemala:200ab7c888ca",
+    "chichicastenango:d7e6e6b09b38",
+    "chichicastenango:d43569377b5d",
+    "chichicastenango:ae28f9a3341b",
+    "chichicastenango:ffa2b70d1b37",
+    "chichicastenango:b4b2a15cb117",
+    "chichicastenango:1a6aba287e16",
+    "chichicastenango:90d4c441daf3",
+    "chichicastenango:ced406ec4519",
+    "chichicastenango:68b3f7c0244e",
+    "chichicastenango:704ddd2d3a70",
+    "chichicastenango:e382fd5b1fb7",
+    "chichicastenango:168aac8f1267",
+    "chichicastenango:84350e2f4be5",
+    "chichicastenango:70ced163d2e6",
+    "chichicastenango:fe912a745949",
+    "chichicastenango:6375ee4c08c1",
+    "chichicastenango:1c9ab1fed742",
+    "chichicastenango:58b5df20b88f",
+    "chichicastenango:2dd37dca54b3",
+    "chichicastenango:a485676d4bed",
+    "chichicastenango:c02b8d66f81b",
+    "entry-guatemala:426ad7ab4245",
+    "entry-guatemala:4f602b6db23d",
+    "entry-guatemala:9490da9e7b6e",
+    "entry-guatemala:4df85a96d9e4",
+    "entry-guatemala:fb58417ca31d",
+    "entry-guatemala:990cb42778a5",
+    "entry-guatemala:f7c3a7d30c2a",
+    "entry-guatemala:fab55583790f",
+    "entry-guatemala:d4d7f6e1fb54",
+    "entry-guatemala:9c9f6f13420e",
+    "entry-guatemala:725b069bd1e5",
+    "entry-guatemala:c57c3aa51834",
+    "entry-guatemala:3fe9b5ca8fb6",
+    "entry-guatemala:a92b54c5d944",
+    "entry-guatemala:8c99d48bdeb3",
+    "entry-guatemala:283ae032e933",
+    "entry-guatemala:a5034b4bdd01",
+    "entry-guatemala:3f1739dc954e",
+    "entry-guatemala:ac443ca2a06d",
+    "entry-guatemala:b4e3b678b3db",
+    "entry-guatemala:2ed0445ed6be",
+    "entry-guatemala:b6f198886614",
+    "festivals-and-events-guatemala:1772f91199b7",
+    "festivals-and-events-guatemala:18a1cf5d75f0",
+    "festivals-and-events-guatemala:8db860f9d051",
+    "festivals-and-events-guatemala:050f45d3fc91",
+    "festivals-and-events-guatemala:05cc170f6f03",
+    "festivals-and-events-guatemala:49a68db772fd",
+    "festivals-and-events-guatemala:bbfc9a5c0100",
+    "festivals-and-events-guatemala:1088b3b913eb",
+    "festivals-and-events-guatemala:82e5995b7d94",
+    "festivals-and-events-guatemala:671d52867e7a",
+    "festivals-and-events-guatemala:8596388ce7ab",
+    "festivals-and-events-guatemala:0bdb2b0fa6f5",
+    "festivals-and-events-guatemala:ec7ed2169d3c",
+    "festivals-and-events-guatemala:d3ade82a8001",
+    "festivals-and-events-guatemala:08ef69d93855",
+    "festivals-and-events-guatemala:bae28363f34e",
+    "festivals-and-events-guatemala:4211028a66ec",
+    "festivals-and-events-guatemala:460d8582544d",
+    "festivals-and-events-guatemala:946e17e1bc55",
+    "festivals-and-events-guatemala:e69f1f11b40a",
+    "first-trip-guatemala:571d9dd0f60f",
+    "first-trip-guatemala:a42484d3eeb2",
+    "first-trip-guatemala:7fa81a8d6f38",
+    "first-trip-guatemala:2d099877a95f",
+    "first-trip-guatemala:162ade671d8d",
+    "first-trip-guatemala:288ccabbe76a",
+    "first-trip-guatemala:aa363816ceca",
+    "first-trip-guatemala:f73e735a4735",
+    "first-trip-guatemala:4353222f8590",
+    "first-trip-guatemala:d393b7b1e524",
+    "first-trip-guatemala:6d86af742d09",
+    "first-trip-guatemala:ebc4d720f3f0",
+    "first-trip-guatemala:126b73f30706",
+    "flores-and-tikal:bba3d0cb9e4f",
+    "flores-and-tikal:f67dc7231761",
+    "flores-and-tikal:a94606c0fabc",
+    "flores-and-tikal:22edb7cd2d64",
+    "flores-and-tikal:c0db9b773e28",
+    "flores-and-tikal:a14a5e708eda",
+    "flores-and-tikal:0f4ba0089d81",
+    "flores-and-tikal:b4f5498069c7",
+    "flores-and-tikal:53b5c9345cb8",
+    "flores-and-tikal:a36f031cb2d7",
+    "flores-and-tikal:6af9db26a75b",
+    "flores-and-tikal:fff02e129e2e",
+    "flores-and-tikal:00bf8c42aa66",
+    "flores-and-tikal:9f9bf6a306f8",
+    "flores-and-tikal:0ba5cbe90a88",
+    "flores-and-tikal:080dc650f2d9",
+    "flores-and-tikal:386e72d80d3a",
+    "flores-and-tikal:962665bc127d",
+    "flores-and-tikal:87b59d7ba4fa",
+    "flores-and-tikal:a1ea7cde0edb",
+    "flores-and-tikal:1dc34465560b",
+    "flores-and-tikal:16396a3e78da",
+    "flores-and-tikal:4950e34810b4",
+    "flores-and-tikal:58c0c0c275c1",
+    "flores-and-tikal:a2e55a169cea",
+    "food-guatemala:d9692f5a80c7",
+    "food-guatemala:07de41060351",
+    "food-guatemala:ca719b6bfda5",
+    "food-guatemala:0f339c71339b",
+    "food-guatemala:dbdc6751295e",
+    "food-guatemala:cc2ac77f0eff",
+    "food-guatemala:a3cf605147aa",
+    "food-guatemala:f82c5924447c",
+    "food-guatemala:ff2db51a3c90",
+    "food-guatemala:0ccaa0fefbb7",
+    "food-guatemala:ce7b2f67ad85",
+    "food-guatemala:0b60d57ba169",
+    "food-guatemala:13640832ce22",
+    "food-guatemala:b5c4ce7821fa",
+    "food-guatemala:1d08539c5984",
+    "food-guatemala:a21667c6557a",
+    "guatemala-10-days:6be5433402cc",
+    "guatemala-10-days:3d39300108e4",
+    "guatemala-10-days:a7b127ca7c2e",
+    "guatemala-10-days:bf28d1fc0ded",
+    "guatemala-10-days:c5bf78828a5a",
+    "guatemala-10-days:812e02f3237b",
+    "guatemala-10-days:671881d168f6",
+    "guatemala-10-days:c55adc96ae3e",
+    "guatemala-10-days:ca6f6b9c7717",
+    "guatemala-10-days:0ccc77aa15f2",
+    "guatemala-10-days:759afafe2978",
+    "guatemala-10-days:b7250bb716c0",
+    "guatemala-10-days:27e1d8e84d7b",
+    "guatemala-10-days:80aa9e57dd0b",
+    "guatemala-10-days:879b2a59d749",
+    "guatemala-10-days:bb0478fc54c1",
+    "guatemala-10-days:87d912f3a312",
+    "guatemala-10-days:cd1d89613f54",
+    "guatemala-10-days:b1bbcce3bd28",
+    "guatemala-10-days:a835b48937f9",
+    "guatemala-10-days:1060d8bee40d",
+    "guatemala-10-days:0b9c1ccf3fb4",
+    "guatemala-10-days:c669dfb9f366",
+    "guatemala-10-days:7fc6b28965b3",
+    "guatemala-10-days:b119d7b8f3b6",
+    "guatemala-10-days:8f784176a1c1",
+    "guatemala-10-days:c01fb747013c",
+    "guatemala-10-days:2d65aa9712f9",
+    "guatemala-10-days:7ce3840e71fb",
+    "guatemala-10-days:acafd4cb1db6",
+    "guatemala-10-days:b59db0038b47",
+    "guatemala-10-days:a53d4872f135",
+    "guatemala-10-days:c21627adb71a",
+    "guatemala-10-days:3af984ecb2b2",
+    "guatemala-10-days:66460e11a2b1",
+    "guatemala-10-days:7ce5037a8aa1",
+    "guatemala-10-days:73a369a41587",
+    "guatemala-10-days:805cc798166a",
+    "guatemala-7-days:3c87b65c2914",
+    "guatemala-7-days:6dff117c6515",
+    "guatemala-7-days:981e9cc7f745",
+    "guatemala-7-days:f9d988cbb8b8",
+    "guatemala-7-days:cb74e55ed2ab",
+    "guatemala-7-days:b20890faa7c5",
+    "guatemala-7-days:3d39300108e4",
+    "guatemala-7-days:1b38dfd02ba5",
+    "guatemala-7-days:f6b9857e5f5e",
+    "guatemala-7-days:c5bf78828a5a",
+    "guatemala-7-days:812e02f3237b",
+    "guatemala-7-days:4d518eebd46e",
+    "guatemala-7-days:a92a4ac7d7b0",
+    "guatemala-7-days:0abd633ee4d3",
+    "guatemala-7-days:b9104659a08c",
+    "guatemala-7-days:85ee184f0e70",
+    "guatemala-7-days:16fb6da0cf6e",
+    "guatemala-7-days:14347a72b4f5",
+    "guatemala-7-days:a2375c5946a7",
+    "guatemala-7-days:3a9a9e63d5a2",
+    "guatemala-7-days:3925ccb9d998",
+    "guatemala-7-days:fb59d8220c8a",
+    "guatemala-7-days:5a3aa885a799",
+    "guatemala-7-days:2abeffc5ac04",
+    "guatemala-7-days:568d43d82180",
+    "guatemala-7-days:b0c5c97bdbe5",
+    "guatemala-7-days:10094c5fa1bb",
+    "guatemala-7-days:73bc8f7f256b",
+    "guatemala-7-days:29b26e1cdc34",
+    "guatemala-7-days:0e9a2f01bb44",
+    "guatemala-7-days:16391116c4bf",
+    "guatemala-trip-cost:f1d80db45a0f",
+    "guatemala-trip-cost:a0d82a3700c1",
+    "guatemala-trip-cost:d063db8558d8",
+    "guatemala-trip-cost:70a597995775",
+    "guatemala-trip-cost:4300c9ebbeb3",
+    "guatemala-trip-cost:358e6c52d414",
+    "guatemala-trip-cost:d9afb23daa5a",
+    "guatemala-trip-cost:81bcefcdf730",
+    "guatemala-trip-cost:f08473dab675",
+    "guatemala-trip-cost:22fabb05fa1d",
+    "guatemala-trip-cost:2859974af91d",
+    "guatemala-trip-cost:c07aeaf8e5a0",
+    "guatemala-trip-cost:8ec8cf0671fa",
+    "guatemala-trip-cost:e56e5dc8b0e4",
+    "guatemala-trip-cost:25042a7e224c",
+    "guatemala-trip-cost:29af7f5a8cd3",
+    "guatemala-trip-cost:7bf1f2d31749",
+    "guatemala-trip-cost:5e565e8e740a",
+    "guatemala-trip-cost:8feb1b8182d0",
+    "guatemala-trip-cost:feeb37cd4a82",
+    "guatemala-trip-cost:171ea493f178",
+    "guatemala-trip-cost:cf0ba386a3c7",
+    "guatemala-trip-cost:2c60ed86fafe",
+    "guatemala-trip-cost:e5532dbf2876",
+    "guatemala-trip-cost:5ec9e5d1266c",
+    "guatemala-trip-cost:5f930a0fee82",
+    "guatemala-trip-cost:800dce06933f",
+    "guatemala-trip-cost:90256eb1b994",
+    "guatemala-trip-cost:863e6739f82b",
+    "health-and-safety-guatemala:6d86af742d09",
+    "health-and-safety-guatemala:1c9095aa28ef",
+    "health-and-safety-guatemala:5aea910b49a2",
+    "health-and-safety-guatemala:38fbdc9e3f7b",
+    "health-and-safety-guatemala:fa52dc4ef748",
+    "health-and-safety-guatemala:026e7f3c5f4b",
+    "health-and-safety-guatemala:9f74c3b09903",
+    "health-and-safety-guatemala:501f530b0309",
+    "health-and-safety-guatemala:0c8ed41a1ba2",
+    "health-and-safety-guatemala:03fd506ad738",
+    "lake-atitlan:812062ef8877",
+    "lake-atitlan:35218b8d6e7e",
+    "lake-atitlan:2e11934eb82a",
+    "lake-atitlan:7850bb2b839a",
+    "lake-atitlan:91dd9e35b993",
+    "lake-atitlan:abe5fd2dbd3b",
+    "lake-atitlan:70f1dc529ea5",
+    "lake-atitlan:dc5a370923b0",
+    "money-guatemala:7bc896bb7f64",
+    "money-guatemala:54fa3d376c17",
+    "money-guatemala:a6e76ca72ad9",
+    "money-guatemala:02ccc7747c8f",
+    "money-guatemala:50a9a18a6bdf",
+    "money-guatemala:cbe2f093bff0",
+    "money-guatemala:bcc9e14abed6",
+    "money-guatemala:2cf5b3698567",
+    "money-guatemala:33b58d0496da",
+    "money-guatemala:89697db75ce4",
+    "semuc-champey:ccf26d3343c5",
+    "semuc-champey:8f0ad145498b",
+    "semuc-champey:d38a57be6f53",
+    "semuc-champey:6b23395cf1c5",
+    "semuc-champey:e0c85468875d",
+    "semuc-champey:16c02d482ee1",
+    "semuc-champey:de42fb235837",
+    "semuc-champey:b1c55b893dad",
+    "semuc-champey:6d43011b7492",
+    "semuc-champey:b85ae7a317e3",
+    "semuc-champey:e5eb5424e024",
+    "semuc-champey:961b2da6eab2",
+    "solo-female-travel-guatemala:0cafb774aba8",
+    "solo-female-travel-guatemala:ab36004ba128",
+    "solo-female-travel-guatemala:bf8cbdd154d5",
+    "solo-female-travel-guatemala:bd7b80bf8793",
+    "solo-female-travel-guatemala:6746333d5200",
+    "solo-female-travel-guatemala:b87da1f1cb96",
+    "solo-female-travel-guatemala:de4c149eaf30",
+    "solo-female-travel-guatemala:1b26c0b5e780",
+    "transport-guatemala:0a057def2f17",
+    "transport-guatemala:cfff17fc943b",
+    "transport-guatemala:40822eb9d326",
+    "transport-guatemala:6386e43b15e4",
+    "transport-guatemala:08a641b40ff6",
+    "transport-guatemala:b561213b585f",
+    "transport-guatemala:ba77267e463a",
+    "transport-guatemala:8993c924be7f",
+    "transport-guatemala:b8406c90d9e9",
+    "transport-guatemala:a922781d7e7f",
+    "transport-guatemala:4952f00ac6b2",
+    "transport-guatemala:65dd2ddc6795",
+    "transport-guatemala:432900496b44",
+    "transport-guatemala:0ab83dc7f0cb",
+    "transport-guatemala:41f828eec76f",
+    "transport-guatemala:d7b91348cdb1",
+    "transport-guatemala:baee1853e2f5",
+    "transport-guatemala:974c52bd906e",
+    "transport-guatemala:77db12194636",
+    "transport-guatemala:e79f82eef616",
+    "transport-guatemala:69f792cca35d",
+    "transport-guatemala:f605534b9b5b",
+    "transport-guatemala:79d337206433",
+    "transport-guatemala:75585875bac7",
+    "volcano-hikes-near-antigua:146ea6d83e19",
+    "volcano-hikes-near-antigua:f36e23548ca9",
+    "volcano-hikes-near-antigua:0ad112006099",
+    "volcano-hikes-near-antigua:eea7c1f3fe77",
+    "volcano-hikes-near-antigua:1d74bb70b55c",
+    "volcano-hikes-near-antigua:e6578be6367d",
+    "volcano-hikes-near-antigua:cc21986cd6f9",
+    "volcano-hikes-near-antigua:d86a78b61da0",
+    "volcano-hikes-near-antigua:07052b25d218",
+    "volcano-hikes-near-antigua:ec74af7e6e6b",
+    "volcano-hikes-near-antigua:ef8a73fb520b",
+    "volcano-hikes-near-antigua:67106553bda6",
+    "volcano-hikes-near-antigua:106992c4d808",
+    "volcano-hikes-near-antigua:b6f931b9c22b",
+    "volcano-hikes-near-antigua:f132e4e45c81",
+    "volcano-hikes-near-antigua:d30330554bfa",
+    "volcano-hikes-near-antigua:60a453af58ea",
+    "volcano-hikes-near-antigua:ae5fcf67cba6",
+    "volcano-hikes-near-antigua:a2517e950bdf",
+    "volcano-hikes-near-antigua:839e005cfe4e",
+    "where-to-stay-guatemala:80d358445fce",
+    "where-to-stay-guatemala:619cf37745e8",
+    "where-to-stay-guatemala:2f9d863d8839",
+    "where-to-stay-guatemala:a4250473fd33",
+    "where-to-stay-guatemala:67343e677939",
+    "where-to-stay-guatemala:74550f9e7953",
+    "where-to-stay-guatemala:eda8887e197c",
+    "where-to-stay-guatemala:2279ca766838",
+    "where-to-stay-guatemala:284189e9f1ec",
+    "where-to-stay-guatemala:8b353dbffeef",
+    "where-to-stay-guatemala:95008a3b81eb",
+    "where-to-stay-guatemala:c1c0a126054e",
+    "where-to-stay-guatemala:5fdf333b0a01",
+    "where-to-stay-guatemala:2480ab80b20d",
+    "where-to-stay-guatemala:23304a0b1e20",
+    "where-to-stay-guatemala:5eb8a0df0fab",
+    "where-to-stay-guatemala:f68161a96163",
+    "where-to-stay-guatemala:bca83595a326",
+    "where-to-stay-guatemala:eaa0f4bca9b0",
+    "where-to-stay-guatemala:33b1859514ac",
+    "where-to-stay-guatemala:0f532f8201fd",
+    "where-to-stay-guatemala:694165724e57",
+    "where-to-stay-guatemala:863e6739f82b",
+    "where-to-stay-guatemala:cf2bbd0ca27a",
+    "where-to-stay-guatemala:a6493cb476bd",
+    "where-to-stay-guatemala:c395e8a35050",
+    "where-to-stay-guatemala:d094acf7cf92",
+    "where-to-stay-guatemala:aceebb536132",
+    "where-to-stay-guatemala:ffb3bdaef73c",
+    "where-to-stay-guatemala:71a333f7d592",
+    "where-to-stay-guatemala:f3cd98f4580c",
+    "where-to-stay-guatemala:896147ef7cc6",
+    "where-to-stay-guatemala:2b18485605fe",
+    "where-to-stay-guatemala:20b84f170918"
+   ]
+  },
+  {
+   "seed": 2026113022,
+   "scope": "corrected draft immediately before the public-facilities wording correction",
+   "population": 384,
+   "algorithm": "Copy eligible IDs in the supplied order; Python random.Random(integer_seed).shuffle(copy); take first 40.",
+   "outcomes": {
+    "supported": 39,
+    "miss": 1
+   },
+   "sample": [
+    {
+     "index": 1,
+     "claim": "guatemala-7-days:b20890faa7c5",
+     "sentence": "Antigua 3 nights, Panajachel 3 nights",
+     "judgment": "supported",
+     "basis": "The pinned plan specifies three Antigua and three Lake Atitlán nights. I reopened the pinned seven-day map identified by the note: Antigua and Panajachel each have nights=3. This is a reproducible itinerary choice. The plan alone gives no particular lakeside base.",
+     "sources": [
+      "https://github.com/YukiIkemori/latamvela/blob/ca7e165adf7c8b572559f7ad10bc2fea4f7218a6/docs/guatemala-plan.md"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 2,
+     "claim": "guatemala-trip-cost:8feb1b8182d0",
+     "sentence": "For the park itself the Ministry charges foreign visitors GTQ 150 each plus 2.30% when paying with an international card.",
+     "judgment": "supported",
+     "basis": "The MCD foreign ticket page names regular foreign admission at Q150 and an additional 2.30% per ticket when an international card is used. The model specifies two foreign adults in its initial section.",
+     "sources": [
+      "https://boletos.culturaguate.gob.gt/en/foreign-visitors-tickets/"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 3,
+     "claim": "entry-guatemala:4df85a96d9e4",
+     "sentence": "The US Department of State says the US passport must be valid on entry.",
+     "judgment": "supported",
+     "basis": "The US State Department explicitly requires validity at entry in the US passport section. The article scopes the sentence to the ordinary US passport.",
+     "sources": [
+      "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 4,
+     "claim": "guatemala-7-days:981e9cc7f745",
+     "sentence": "Antigua–Panajachel shuttle seats start at USD 20.",
+     "judgment": "supported",
+     "basis": "Atitrans’ Antigua Guatemala to Panajachel product is a shared shuttle. The booking price starts at $20, and the page uses USD for its dollar denomination.",
+     "sources": [
+      "https://www.atitranspanajachel.com/shuttle/antigua/panajachel/"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 5,
+     "claim": "food-guatemala:13640832ce22",
+     "sentence": "Either standard price is for participants aged five or older, with a minimum of two adults to run.",
+     "judgment": "supported",
+     "basis": "The coffee and cooking operator pages both give USD45 for ages five and older and a two-adult minimum to run the standard tour or class. The adjacent sentence separately explains the single-person supplement.",
+     "sources": [
+      "https://www.dlgcoffee.org/coffee-tour"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 6,
+     "claim": "health-and-safety-guatemala:03fd506ad738",
+     "sentence": "Rural clinics can have limited staff and supplies, and providers may ask for immediate payment.",
+     "judgment": "miss",
+     "basis": "Canada says quality varies in public or rural facilities. It expressly attributes understaffing and supply shortages to public facilities, not the geographic class of rural clinics. Immediate payment is corroborated. The reader advice is plausible and cautious but the file does not establish the exact staffing/supplies generalization for rural clinics; Australia independently supports limited rural facilities. A faithful scope would keep Canada's public and rural categories separate.",
+     "sources": [
+      "https://travel.gc.ca/destinations/guatemala"
+     ],
+     "readerJudgment": "partially supported; rural services and payment substantiated, precise staffing/supplies scope unverified"
+    },
+    {
+     "index": 7,
+     "claim": "guatemala-7-days:3a9a9e63d5a2",
+     "sentence": "A local visitor notice from April 2025 lists Q25 per person each way, a Q50 return if the fare still applies.",
+     "judgment": "supported",
+     "basis": "The local notice dated 04/04/2025 lists the two opposite-direction San Juan/Panajachel routes and Q25 per passage. Two passages cost Q50; the article explicitly qualifies the dated fare.",
+     "sources": [
+      "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 8,
+     "claim": "best-time-guatemala:0c0f0c231974",
+     "sentence": "An Antigua room that comes with a discount on other March nights can have different terms for this week.",
+     "judgment": "supported",
+     "basis": "Bam's own promotion for Hotel Los Pasos offers a March/April room rate and expressly excludes Semana Santa in its restrictions. An ordinary direct request returned HTTP 200; the indexed reader gave 403. The hypothetical in context is illustrated by this dated example and does not claim any 2027 inventory.",
+     "sources": [
+      "https://www.bam.com.gt/promociones/hotel-los-pasos/"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 9,
+     "claim": "guatemala-trip-cost:a0d82a3700c1",
+     "sentence": "For Panajachel, Clark Tours’ 2026 room tariff includes breakfast and 22% taxes.",
+     "judgment": "supported",
+     "basis": "Clark 2026 manual hotel-rate table includes the Lake Atitlán hotels, Regis among them, with the breakfast and 22% tax header. Holiday exceptions in adjacent text are preserved.",
+     "sources": [
+      "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-3d257bc2-eb6f-4fa4-86f7-1f1b512a1e41/9977f1f2-51c4-49da-a89e-ff32de525de6.pdf"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 10,
+     "claim": "where-to-stay-guatemala:23304a0b1e20",
+     "sentence": "Canada advises arranging a pickup with your hotel or using an authorized airport cab.",
+     "judgment": "supported",
+     "basis": "Canada's taxi section explicitly recommends hotel pickup arranged before flying or authorized cabs at the airport.",
+     "sources": [
+      "https://travel.gc.ca/destinations/guatemala"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 11,
+     "claim": "antigua-guatemala:88c6ba3a4f53",
+     "sentence": "The museum operator lists Monday–Friday, 09:00–16:00.",
+     "judgment": "supported",
+     "basis": "CNPAG identifies the colonial art museum at the former Capuchinas convent at this address, with Monday–Friday 09:00–16:00. The draft separately acknowledges the conflicting directory schedule.",
+     "sources": [
+      "https://cnpag.com/museos/"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 12,
+     "claim": "lake-atitlan:812062ef8877",
+     "sentence": "The local guide’s April 2025 fare implies Q50 per person for two Q25 passages.",
+     "judgment": "supported",
+     "basis": "The April 2025 local visitor notice gives Q25 per passage on this route. Multiplication by 2 and the historical framing are correct.",
+     "sources": [
+      "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 13,
+     "claim": "transport-guatemala:b8406c90d9e9",
+     "sentence": "Guatemala Transportation prices the seat at USD20.",
+     "judgment": "supported",
+     "basis": "The operator’s Antigua to Panajachel row lists 08:00 and USD$20 p/p. The sentence is a named operator benchmark.",
+     "sources": [
+      "https://www.guatemalatransportation.com/shuttle-schedule/"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 14,
+     "claim": "food-guatemala:b5c4ce7821fa",
+     "sentence": "A solo visitor who cannot join a group is quoted USD25 extra.",
+     "judgment": "supported",
+     "basis": "Both the coffee tour and cooking class pages state a USD25 surcharge for an individual unable to join a group, separately from the standard two-adult booking.",
+     "sources": [
+      "https://www.dlgcoffee.org/coffee-tour"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 15,
+     "claim": "guatemala-7-days:b0c5c97bdbe5",
+     "sentence": "Three garden-room nights at Porta Hotel del Lago start at USD 447 (USD 149 each).",
+     "judgment": "supported",
+     "basis": "The first Garden Room card displays a from-rate of $149. The hotel's page source explicitly sets defaultCurrency to USD. Three benchmark nights give USD447, with the room-tax uncertainty preserved in the paragraph.",
+     "sources": [
+      "https://www.portahoteldellago.com/rooms"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 16,
+     "claim": "first-trip-guatemala:f73e735a4735",
+     "sentence": "Ordinary foreign entry costs GTQ150 and permits independent visits between 06:00 and 18:00.",
+     "judgment": "supported",
+     "basis": "The MCD site lists Q150 for foreign tourists and 06:00–18:00; the separate MCD admission-rules page expressly permits an unguided regular visit during those hours. In this guide the rate is explicitly for a foreign adult.",
+     "sources": [
+      "https://culturaguate.gob.gt/tikal/"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 17,
+     "claim": "festivals-and-events-guatemala:1088b3b913eb",
+     "sentence": "Antigua, 21–28 March",
+     "judgment": "supported",
+     "basis": "The March 2027 liturgical calendar lists Palm Sunday 21 March and Easter Sunday 28 March. A date range for Holy Week is justified, without extending it to specific Antigua procession times.",
+     "sources": [
+      "https://www.usccb.org/resources/2027cal.pdf"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 18,
+     "claim": "guatemala-trip-cost:a466422f510e",
+     "sentence": "Reserve at least 48 hours ahead.",
+     "judgment": "supported",
+     "basis": "The operator requires bookings 48 hours in advance on its Flores-to-Tikal shuttle product. Immediately preceding text identifies the operator.",
+     "sources": [
+      "https://adrenalinatours.com/product/shuttle-flores-to-tikal-peten/"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 19,
+     "claim": "semuc-champey:6838919075dc",
+     "sentence": "The UK regional advisory does not list Cobán or Lanquín as restricted destinations.",
+     "judgment": "supported",
+     "basis": "The complete UK regional-risk page lists the border restrictions, San Marcos municipalities and Sololá roads; it does not designate Cobán or Lanquín. The inference is strictly about the UK named-region list; the rest of the paragraph mentions other route advice.",
+     "sources": [
+      "https://www.gov.uk/foreign-travel-advice/guatemala/regional-risks"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 20,
+     "claim": "food-guatemala:ca719b6bfda5",
+     "sentence": "For lunch in Antigua, Restaurante del Arco lists chicken pepián and chicken jocón at Q75 each.",
+     "judgment": "supported",
+     "basis": "The restaurant's Típicos menu associates separate Q75 rows with Pepián de Pollo and Jocón del Pollo, in Antigua. A menu item price is correctly scoped to the restaurant.",
+     "sources": [
+      "https://www.restaurantedelarcoantigua.com/ordenaenlinea"
+     ],
+     "readerJudgment": "supported"
+    },
+    {
+     "index": 21,
+     "claim": "entry-guatemala:fb58417ca31d",
+     "sentence": "Full British citizen passport holders can usually enter for up to 90 days and need two blank pages and at least six months of validity from arrival.",
+     "judgment": "supported",
+     "basis": "FCDO scopes the page to full British citizen passports and expressly specifies six months from arrival, two blank pages and up to 90 days without a visa.",
+     "sources": [
+      "https://www.gov.uk/foreign-travel-advice/guatemala/entry-requirements"
+     ]
+    },
+    {
+     "index": 22,
+     "claim": "flores-and-tikal:92e8bf30a27f",
+     "sentence": "Visiting the archaeological site on both days requires two regular admissions.",
+     "judgment": "supported",
+     "basis": "Jungle Lodge states one DAY TICKET for each day visiting the site. The Ministry FAQ confirms that a validated ticket is valid only on the day of validation.",
+     "sources": [
+      "https://junglelodgetikal.com/en/tikal-entrance-ticket-information/"
+     ]
+    },
+    {
+     "index": 23,
+     "claim": "volcano-hikes-near-antigua:b6f931b9c22b",
+     "sentence": "CONRED advises staying away from lava flows and fissures on the western flank, where the ground can fracture.",
+     "judgment": "supported",
+     "basis": "CONRED explicitly identifies the western-flank fissures and lava flows at Pacaya, and explains that ground can fracture.",
+     "sources": [
+      "https://conred.gob.gt/asciende-volcanes-con-seguridad-y-prevencion/"
+     ]
+    },
+    {
+     "index": 24,
+     "claim": "money-guatemala:02ccc7747c8f",
+     "sentence": "For sunrise or sunset, add GTQ 100 to each ordinary ticket.",
+     "judgment": "supported",
+     "basis": "Tikal Ministry tariff lists Q100 for each foreign special admission. Article paragraph scopes this to foreign adults; Ministry special-access rules require the regular ticket as well.",
+     "sources": [
+      "https://culturaguate.gob.gt/tikal/"
+     ]
+    },
+    {
+     "index": 25,
+     "claim": "first-trip-guatemala:aa363816ceca",
+     "sentence": "The ministry places the park 63 km from Flores.",
+     "judgment": "supported",
+     "basis": "Ministry location paragraph places Tikal 63 km from Flores in Petén.",
+     "sources": [
+      "https://culturaguate.gob.gt/tikal/"
+     ]
+    },
+    {
+     "index": 26,
+     "claim": "guatemala-10-days:c5ac6f117dfb",
+     "sentence": "The 07:45 shuttle returns from Tikal at 15:00 the same day.",
+     "judgment": "supported",
+     "basis": "Operator product pairs 07:45 departure with the 15:00 return, and restricts round trips to the same day. A separate general schedule also offers 15:15; it does not replace the explicit paired 15:00 return or verify future inventory.",
+     "sources": [
+      "https://adrenalinatours.com/product/shuttle-flores-to-tikal-peten/"
+     ]
+    },
+    {
+     "index": 27,
+     "claim": "food-guatemala:0ccaa0fefbb7",
+     "sentence": "Its morning shuttle meets at the Ermita de Santa Lucía church in western Antigua at 08:45.",
+     "judgment": "supported",
+     "basis": "De La Gente lists 08:45 and explicitly locates the pickup at La Ermita de Santa Lucía on the west side of Antigua.",
+     "sources": [
+      "https://www.dlgcoffee.org/coffee-tour"
+     ]
+    },
+    {
+     "index": 28,
+     "claim": "guatemala-10-days:0ccc77aa15f2",
+     "sentence": "On old lava the rough surface is part of the walk, so ask how much climbing the permitted route involves before booking.",
+     "judgment": "supported",
+     "basis": "Operator describes hiking the rugged dried-lava fields. Asking about amount of climbing on the permitted route is a reader instruction.",
+     "sources": [
+      "https://adventureguatemala.com/tour/pacaya-volcano-day-hike"
+     ]
+    },
+    {
+     "index": 29,
+     "claim": "food-guatemala:ff2db51a3c90",
+     "sentence": "The USD45 visit includes a bag of roasted coffee.",
+     "judgment": "supported",
+     "basis": "De La Gente lists a 12-ounce bag and USD45/person aged five or older. The following paragraph of the article states the two-adult minimum and solo supplement.",
+     "sources": [
+      "https://www.dlgcoffee.org/coffee-tour"
+     ]
+    },
+    {
+     "index": 30,
+     "claim": "health-and-safety-guatemala:1c9095aa28ef",
+     "sentence": "The US Department of State’s 12 March 2026 advisory asks travellers to reconsider Guatemala because of crime and terrorism.",
+     "judgment": "supported",
+     "basis": "US travel advisory lists March 12, 2026, Level 3 Reconsider travel, for crime and terrorism.",
+     "sources": [
+      "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html"
+     ]
+    },
+    {
+     "index": 31,
+     "claim": "guatemala-7-days:14347a72b4f5",
+     "sentence": "Atitrans gives about three hours and advertises seats from USD 20.",
+     "judgment": "supported",
+     "basis": "The operator lists approximately three hours and seats from USD 20 on the same product page.",
+     "sources": [
+      "https://www.atitranspanajachel.com/shuttle/antigua/panajachel/"
+     ]
+    },
+    {
+     "index": 32,
+     "claim": "health-and-safety-guatemala:9f74c3b09903",
+     "sentence": "A 30-day state of siege was declared in Izabal and Zacapa on 14 November 2026.",
+     "judgment": "supported",
+     "basis": "Canada says the 30-day siege was declared 14 November in Izabal and Zacapa. The Guatemalan Government’s report confirms declaration and duration.",
+     "sources": [
+      "https://travel.gc.ca/destinations/guatemala"
+     ]
+    },
+    {
+     "index": 33,
+     "claim": "guatemala-10-days:879b2a59d749",
+     "sentence": "Use Q50 per person as a return estimate and agree the current quetzal fare and a daylight boat home before setting out.",
+     "judgment": "supported",
+     "basis": "The 04/04/2025 local tourism notice lists Q25 per passage and both directions. Q25 × 2 = Q50; daylight and fare confirmation are recommendations.",
+     "sources": [
+      "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake"
+     ]
+    },
+    {
+     "index": 34,
+     "claim": "festivals-and-events-guatemala:05cc170f6f03",
+     "sentence": "Chichicastenango’s patronal feast falls on Tuesday 21 December.",
+     "judgment": "supported",
+     "basis": "Reopened departmental PDF with pdftotext; its December paragraph names Santo Tomás and Chichicastenango on the 21st. Independent Gregorian calendar calculation gives Tuesday for 2027-12-21.",
+     "sources": [
+      "https://portal.segeplan.gob.gt/segeplan/wp-content/uploads/2024/02/14_PDD_QUICHE.pdf"
+     ]
+    },
+    {
+     "index": 35,
+     "claim": "entry-guatemala:4f602b6db23d",
+     "sentence": "US, British, Canadian and German citizens can usually visit for up to 90 days without a tourist visa.",
+     "judgment": "supported",
+     "basis": "US Commerce normally grants 90 days without advance visa; UK explicitly permits up to 90 without visa, Canada states a tourist visa is unnecessary for up to 90, German Foreign Office states up to 90 days visa-free for German nationals.",
+     "sources": [
+      "https://www.trade.gov/country-commercial-guides/guatemala-business-travel"
+     ]
+    },
+    {
+     "index": 36,
+     "claim": "guatemala-trip-cost:358e6c52d414",
+     "sentence": "Four lunches at GTQ 45, 60, 65 and 60.",
+     "judgment": "supported",
+     "basis": "Hotel menu lists the chicken sandwich Q45, shredded beef Q60 and burrito Q65. Four budgeted meals use the Q60 choice twice.",
+     "sources": [
+      "https://hotelperegrino-peten.com/menu"
+     ]
+    },
+    {
+     "index": 37,
+     "claim": "health-and-safety-guatemala:fa52dc4ef748",
+     "sentence": "France advises against travel except for compelling reasons within 20 km of Mexico in San Marcos and Huehuetenango, within 20 km of Honduras, and in the capital’s zones 6, 7, 12 and 18 and Villa Nueva.",
+     "judgment": "supported",
+     "basis": "France lists both 20 km border belts, names San Marcos and Huehuetenango on the Mexican side, and applies the same risk class to the four capital zones and Villa Nueva.",
+     "sources": [
+      "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite"
+     ]
+    },
+    {
+     "index": 38,
+     "claim": "where-to-stay-guatemala:f3cd98f4580c",
+     "sentence": "GTQ 390 for two with a private bathroom.",
+     "judgment": "supported",
+     "basis": "The hostel room price is Q390 for two. The page assigns the room to Baño Privado.",
+     "sources": [
+      "https://www.hostalguatefriends.com/accommodation/habitacion-sd-ba-privado/"
+     ]
+    },
+    {
+     "index": 39,
+     "claim": "flores-and-tikal:a36f031cb2d7",
+     "sentence": "During ordinary hours you can explore the marked routes independently.",
+     "judgment": "supported",
+     "basis": "The Culture Ministry explicitly permits independent touring in ordinary hours, without a guide, on marked routes.",
+     "sources": [
+      "https://boletos.culturaguate.gob.gt/horarios-de-acceso-y-tipos-de-ingreso-al-parque-nacional-tikal/"
+     ]
+    },
+    {
+     "index": 40,
+     "claim": "flores-and-tikal:16396a3e78da",
+     "sentence": "A fan-cooled double at El Peregrino costs GTQ300 a night.",
+     "judgment": "supported",
+     "basis": "The operator’s double-room entry lists a fan at Q300 and air conditioning separately at Q370; the listing prices each night.",
+     "sources": [
+      "https://hotelperegrino-peten.com/habitaciones"
+     ]
+    }
+   ],
+   "eligibleIds": [
+    "antigua-guatemala:e2c96122b5d6",
+    "antigua-guatemala:97a859bd7212",
+    "antigua-guatemala:a79836db1377",
+    "antigua-guatemala:de44fc3fe5e1",
+    "antigua-guatemala:30f4e60c5a64",
+    "antigua-guatemala:88c6ba3a4f53",
+    "antigua-guatemala:947fce1262fa",
+    "antigua-guatemala:4595fa309cf4",
+    "antigua-guatemala:b640b7726be6",
+    "antigua-guatemala:50f19b4d9eeb",
+    "antigua-guatemala:a08c9ff00251",
+    "antigua-guatemala:d6385a27cc41",
+    "antigua-guatemala:d7bfc3f49d3e",
+    "antigua-guatemala:6e3758d0e500",
+    "antigua-guatemala:e8ff3d9be8a4",
+    "antigua-guatemala:61a7c14daf68",
+    "best-time-guatemala:bcb03f593a92",
+    "best-time-guatemala:2981fb0af795",
+    "best-time-guatemala:345c1a056a65",
+    "best-time-guatemala:a8eb72ee5153",
+    "best-time-guatemala:ecc397933fa6",
+    "best-time-guatemala:0667c9755586",
+    "best-time-guatemala:8669f8e98cba",
+    "best-time-guatemala:ae524a3c4032",
+    "best-time-guatemala:4a6862e8c957",
+    "best-time-guatemala:6d99aeb2098b",
+    "best-time-guatemala:0c0f0c231974",
+    "best-time-guatemala:a6c5779db660",
+    "best-time-guatemala:89aeeacff7fe",
+    "best-time-guatemala:2845390909cf",
+    "best-time-guatemala:34d42ad14dd4",
+    "best-time-guatemala:4673d3ca7120",
+    "best-time-guatemala:9f4281af0bde",
+    "best-time-guatemala:200ab7c888ca",
+    "chichicastenango:d7e6e6b09b38",
+    "chichicastenango:d43569377b5d",
+    "chichicastenango:ae28f9a3341b",
+    "chichicastenango:ffa2b70d1b37",
+    "chichicastenango:b4b2a15cb117",
+    "chichicastenango:1a6aba287e16",
+    "chichicastenango:90d4c441daf3",
+    "chichicastenango:68b3f7c0244e",
+    "chichicastenango:704ddd2d3a70",
+    "chichicastenango:e382fd5b1fb7",
+    "chichicastenango:168aac8f1267",
+    "chichicastenango:84350e2f4be5",
+    "chichicastenango:70ced163d2e6",
+    "chichicastenango:fe912a745949",
+    "chichicastenango:6375ee4c08c1",
+    "chichicastenango:1c9ab1fed742",
+    "chichicastenango:58b5df20b88f",
+    "entry-guatemala:426ad7ab4245",
+    "entry-guatemala:4f602b6db23d",
+    "entry-guatemala:9490da9e7b6e",
+    "entry-guatemala:4df85a96d9e4",
+    "entry-guatemala:fb58417ca31d",
+    "entry-guatemala:990cb42778a5",
+    "entry-guatemala:f7c3a7d30c2a",
+    "entry-guatemala:fab55583790f",
+    "entry-guatemala:fd781c9a85cc",
+    "entry-guatemala:d4d7f6e1fb54",
+    "entry-guatemala:9c9f6f13420e",
+    "entry-guatemala:725b069bd1e5",
+    "entry-guatemala:c57c3aa51834",
+    "entry-guatemala:3fe9b5ca8fb6",
+    "entry-guatemala:a92b54c5d944",
+    "entry-guatemala:8c99d48bdeb3",
+    "entry-guatemala:283ae032e933",
+    "entry-guatemala:a5034b4bdd01",
+    "entry-guatemala:3f1739dc954e",
+    "entry-guatemala:9b492996461f",
+    "entry-guatemala:ac443ca2a06d",
+    "entry-guatemala:39a33e9b4d15",
+    "entry-guatemala:b4e3b678b3db",
+    "entry-guatemala:2ed0445ed6be",
+    "entry-guatemala:b6f198886614",
+    "festivals-and-events-guatemala:18a1cf5d75f0",
+    "festivals-and-events-guatemala:8db860f9d051",
+    "festivals-and-events-guatemala:050f45d3fc91",
+    "festivals-and-events-guatemala:05cc170f6f03",
+    "festivals-and-events-guatemala:49a68db772fd",
+    "festivals-and-events-guatemala:bbfc9a5c0100",
+    "festivals-and-events-guatemala:1088b3b913eb",
+    "festivals-and-events-guatemala:82e5995b7d94",
+    "festivals-and-events-guatemala:671d52867e7a",
+    "festivals-and-events-guatemala:8596388ce7ab",
+    "festivals-and-events-guatemala:0bdb2b0fa6f5",
+    "festivals-and-events-guatemala:ec7ed2169d3c",
+    "festivals-and-events-guatemala:d3ade82a8001",
+    "festivals-and-events-guatemala:08ef69d93855",
+    "festivals-and-events-guatemala:460d8582544d",
+    "festivals-and-events-guatemala:946e17e1bc55",
+    "festivals-and-events-guatemala:e69f1f11b40a",
+    "first-trip-guatemala:571d9dd0f60f",
+    "first-trip-guatemala:a42484d3eeb2",
+    "first-trip-guatemala:7fa81a8d6f38",
+    "first-trip-guatemala:2d099877a95f",
+    "first-trip-guatemala:0875978e4b03",
+    "first-trip-guatemala:288ccabbe76a",
+    "first-trip-guatemala:aa363816ceca",
+    "first-trip-guatemala:f73e735a4735",
+    "first-trip-guatemala:4353222f8590",
+    "first-trip-guatemala:d393b7b1e524",
+    "first-trip-guatemala:6d86af742d09",
+    "first-trip-guatemala:ebc4d720f3f0",
+    "first-trip-guatemala:126b73f30706",
+    "flores-and-tikal:bba3d0cb9e4f",
+    "flores-and-tikal:f67dc7231761",
+    "flores-and-tikal:a94606c0fabc",
+    "flores-and-tikal:22edb7cd2d64",
+    "flores-and-tikal:c0db9b773e28",
+    "flores-and-tikal:a14a5e708eda",
+    "flores-and-tikal:0f4ba0089d81",
+    "flores-and-tikal:b4f5498069c7",
+    "flores-and-tikal:53b5c9345cb8",
+    "flores-and-tikal:a36f031cb2d7",
+    "flores-and-tikal:6af9db26a75b",
+    "flores-and-tikal:fff02e129e2e",
+    "flores-and-tikal:00bf8c42aa66",
+    "flores-and-tikal:9f9bf6a306f8",
+    "flores-and-tikal:080dc650f2d9",
+    "flores-and-tikal:91f36c7965ff",
+    "flores-and-tikal:06f227f38ea4",
+    "flores-and-tikal:b0f33f4304cc",
+    "flores-and-tikal:d7af3126993f",
+    "flores-and-tikal:962665bc127d",
+    "flores-and-tikal:bcb9aa1f9ee4",
+    "flores-and-tikal:98b81e1d8f42",
+    "flores-and-tikal:92e8bf30a27f",
+    "flores-and-tikal:87b59d7ba4fa",
+    "flores-and-tikal:a1ea7cde0edb",
+    "flores-and-tikal:1dc34465560b",
+    "flores-and-tikal:16396a3e78da",
+    "flores-and-tikal:4950e34810b4",
+    "flores-and-tikal:fb63e2b19543",
+    "flores-and-tikal:a466422f510e",
+    "flores-and-tikal:ac3fb916169a",
+    "food-guatemala:d9692f5a80c7",
+    "food-guatemala:07de41060351",
+    "food-guatemala:ca719b6bfda5",
+    "food-guatemala:0f339c71339b",
+    "food-guatemala:dbdc6751295e",
+    "food-guatemala:cc2ac77f0eff",
+    "food-guatemala:a3cf605147aa",
+    "food-guatemala:f82c5924447c",
+    "food-guatemala:ff2db51a3c90",
+    "food-guatemala:0ccaa0fefbb7",
+    "food-guatemala:ce7b2f67ad85",
+    "food-guatemala:0b60d57ba169",
+    "food-guatemala:13640832ce22",
+    "food-guatemala:b5c4ce7821fa",
+    "food-guatemala:1d08539c5984",
+    "food-guatemala:a21667c6557a",
+    "guatemala-10-days:6be5433402cc",
+    "guatemala-10-days:3d39300108e4",
+    "guatemala-10-days:a7b127ca7c2e",
+    "guatemala-10-days:bf28d1fc0ded",
+    "guatemala-10-days:c5bf78828a5a",
+    "guatemala-10-days:812e02f3237b",
+    "guatemala-10-days:671881d168f6",
+    "guatemala-10-days:c55adc96ae3e",
+    "guatemala-10-days:ca6f6b9c7717",
+    "guatemala-10-days:0ccc77aa15f2",
+    "guatemala-10-days:b7250bb716c0",
+    "guatemala-10-days:27e1d8e84d7b",
+    "guatemala-10-days:80aa9e57dd0b",
+    "guatemala-10-days:879b2a59d749",
+    "guatemala-10-days:bb0478fc54c1",
+    "guatemala-10-days:87d912f3a312",
+    "guatemala-10-days:cd1d89613f54",
+    "guatemala-10-days:a835b48937f9",
+    "guatemala-10-days:0b9c1ccf3fb4",
+    "guatemala-10-days:7fc6b28965b3",
+    "guatemala-10-days:b119d7b8f3b6",
+    "guatemala-10-days:8f784176a1c1",
+    "guatemala-10-days:c5ac6f117dfb",
+    "guatemala-10-days:59d85880ac69",
+    "guatemala-10-days:c01fb747013c",
+    "guatemala-10-days:2d65aa9712f9",
+    "guatemala-10-days:dfa11907e17a",
+    "guatemala-10-days:7ce3840e71fb",
+    "guatemala-10-days:acafd4cb1db6",
+    "guatemala-10-days:b59db0038b47",
+    "guatemala-10-days:a53d4872f135",
+    "guatemala-10-days:c21627adb71a",
+    "guatemala-10-days:3af984ecb2b2",
+    "guatemala-10-days:66460e11a2b1",
+    "guatemala-10-days:7ce5037a8aa1",
+    "guatemala-10-days:73a369a41587",
+    "guatemala-10-days:805cc798166a",
+    "guatemala-7-days:3c87b65c2914",
+    "guatemala-7-days:6dff117c6515",
+    "guatemala-7-days:981e9cc7f745",
+    "guatemala-7-days:f9d988cbb8b8",
+    "guatemala-7-days:cb74e55ed2ab",
+    "guatemala-7-days:b20890faa7c5",
+    "guatemala-7-days:3d39300108e4",
+    "guatemala-7-days:1b38dfd02ba5",
+    "guatemala-7-days:f6b9857e5f5e",
+    "guatemala-7-days:c5bf78828a5a",
+    "guatemala-7-days:812e02f3237b",
+    "guatemala-7-days:4d518eebd46e",
+    "guatemala-7-days:a92a4ac7d7b0",
+    "guatemala-7-days:0abd633ee4d3",
+    "guatemala-7-days:b9104659a08c",
+    "guatemala-7-days:85ee184f0e70",
+    "guatemala-7-days:14347a72b4f5",
+    "guatemala-7-days:3a9a9e63d5a2",
+    "guatemala-7-days:3925ccb9d998",
+    "guatemala-7-days:bfda110aaf48",
+    "guatemala-7-days:fb59d8220c8a",
+    "guatemala-7-days:5a3aa885a799",
+    "guatemala-7-days:2abeffc5ac04",
+    "guatemala-7-days:568d43d82180",
+    "guatemala-7-days:b0c5c97bdbe5",
+    "guatemala-7-days:10094c5fa1bb",
+    "guatemala-7-days:73bc8f7f256b",
+    "guatemala-7-days:29b26e1cdc34",
+    "guatemala-trip-cost:f1d80db45a0f",
+    "guatemala-trip-cost:a0d82a3700c1",
+    "guatemala-trip-cost:d063db8558d8",
+    "guatemala-trip-cost:70a597995775",
+    "guatemala-trip-cost:4300c9ebbeb3",
+    "guatemala-trip-cost:358e6c52d414",
+    "guatemala-trip-cost:d9afb23daa5a",
+    "guatemala-trip-cost:81bcefcdf730",
+    "guatemala-trip-cost:f08473dab675",
+    "guatemala-trip-cost:22fabb05fa1d",
+    "guatemala-trip-cost:2859974af91d",
+    "guatemala-trip-cost:c07aeaf8e5a0",
+    "guatemala-trip-cost:8ec8cf0671fa",
+    "guatemala-trip-cost:e56e5dc8b0e4",
+    "guatemala-trip-cost:25042a7e224c",
+    "guatemala-trip-cost:29af7f5a8cd3",
+    "guatemala-trip-cost:7bf1f2d31749",
+    "guatemala-trip-cost:cd2c06e7fd59",
+    "guatemala-trip-cost:a466422f510e",
+    "guatemala-trip-cost:8feb1b8182d0",
+    "guatemala-trip-cost:feeb37cd4a82",
+    "guatemala-trip-cost:171ea493f178",
+    "guatemala-trip-cost:cf0ba386a3c7",
+    "guatemala-trip-cost:2c60ed86fafe",
+    "guatemala-trip-cost:e5532dbf2876",
+    "guatemala-trip-cost:5ec9e5d1266c",
+    "guatemala-trip-cost:5f930a0fee82",
+    "guatemala-trip-cost:800dce06933f",
+    "guatemala-trip-cost:90256eb1b994",
+    "guatemala-trip-cost:863e6739f82b",
+    "health-and-safety-guatemala:6d86af742d09",
+    "health-and-safety-guatemala:1c9095aa28ef",
+    "health-and-safety-guatemala:5aea910b49a2",
+    "health-and-safety-guatemala:38fbdc9e3f7b",
+    "health-and-safety-guatemala:fa52dc4ef748",
+    "health-and-safety-guatemala:026e7f3c5f4b",
+    "health-and-safety-guatemala:8c2d00659a59",
+    "health-and-safety-guatemala:9f74c3b09903",
+    "health-and-safety-guatemala:501f530b0309",
+    "health-and-safety-guatemala:264656ab1e2c",
+    "health-and-safety-guatemala:3bbbd7be1f0b",
+    "health-and-safety-guatemala:03fd506ad738",
+    "lake-atitlan:812062ef8877",
+    "lake-atitlan:35218b8d6e7e",
+    "lake-atitlan:2e11934eb82a",
+    "lake-atitlan:7850bb2b839a",
+    "lake-atitlan:91dd9e35b993",
+    "lake-atitlan:abe5fd2dbd3b",
+    "lake-atitlan:70f1dc529ea5",
+    "lake-atitlan:dc5a370923b0",
+    "money-guatemala:7bc896bb7f64",
+    "money-guatemala:54fa3d376c17",
+    "money-guatemala:a6e76ca72ad9",
+    "money-guatemala:02ccc7747c8f",
+    "money-guatemala:50a9a18a6bdf",
+    "money-guatemala:cbe2f093bff0",
+    "money-guatemala:bcc9e14abed6",
+    "money-guatemala:2cf5b3698567",
+    "money-guatemala:33b58d0496da",
+    "money-guatemala:89697db75ce4",
+    "semuc-champey:ccf26d3343c5",
+    "semuc-champey:af160441d397",
+    "semuc-champey:aa1dd1ce9f57",
+    "semuc-champey:1c3f806a8244",
+    "semuc-champey:3d8f07350d1f",
+    "semuc-champey:9db84154f8e8",
+    "semuc-champey:738a642cb8ca",
+    "semuc-champey:5a45d57b80cf",
+    "semuc-champey:95f031b47bde",
+    "semuc-champey:6838919075dc",
+    "semuc-champey:6b23395cf1c5",
+    "semuc-champey:e0c85468875d",
+    "semuc-champey:16c02d482ee1",
+    "semuc-champey:de42fb235837",
+    "semuc-champey:b1c55b893dad",
+    "semuc-champey:6d43011b7492",
+    "semuc-champey:b85ae7a317e3",
+    "semuc-champey:e5eb5424e024",
+    "semuc-champey:c5c64963a9da",
+    "solo-female-travel-guatemala:0cafb774aba8",
+    "solo-female-travel-guatemala:7e1035725680",
+    "solo-female-travel-guatemala:ab36004ba128",
+    "solo-female-travel-guatemala:bf8cbdd154d5",
+    "solo-female-travel-guatemala:bd7b80bf8793",
+    "solo-female-travel-guatemala:6746333d5200",
+    "solo-female-travel-guatemala:b87da1f1cb96",
+    "solo-female-travel-guatemala:3bbbd7be1f0b",
+    "solo-female-travel-guatemala:26f628a0bb3f",
+    "transport-guatemala:0a057def2f17",
+    "transport-guatemala:cfff17fc943b",
+    "transport-guatemala:40822eb9d326",
+    "transport-guatemala:6386e43b15e4",
+    "transport-guatemala:08a641b40ff6",
+    "transport-guatemala:b561213b585f",
+    "transport-guatemala:ba77267e463a",
+    "transport-guatemala:8993c924be7f",
+    "transport-guatemala:b8406c90d9e9",
+    "transport-guatemala:a922781d7e7f",
+    "transport-guatemala:4952f00ac6b2",
+    "transport-guatemala:65dd2ddc6795",
+    "transport-guatemala:432900496b44",
+    "transport-guatemala:0ab83dc7f0cb",
+    "transport-guatemala:41f828eec76f",
+    "transport-guatemala:d7b91348cdb1",
+    "transport-guatemala:baee1853e2f5",
+    "transport-guatemala:974c52bd906e",
+    "transport-guatemala:77db12194636",
+    "transport-guatemala:e79f82eef616",
+    "transport-guatemala:69f792cca35d",
+    "transport-guatemala:f605534b9b5b",
+    "transport-guatemala:79d337206433",
+    "transport-guatemala:75585875bac7",
+    "volcano-hikes-near-antigua:146ea6d83e19",
+    "volcano-hikes-near-antigua:f36e23548ca9",
+    "volcano-hikes-near-antigua:0ad112006099",
+    "volcano-hikes-near-antigua:eea7c1f3fe77",
+    "volcano-hikes-near-antigua:1d74bb70b55c",
+    "volcano-hikes-near-antigua:e6578be6367d",
+    "volcano-hikes-near-antigua:cc21986cd6f9",
+    "volcano-hikes-near-antigua:d86a78b61da0",
+    "volcano-hikes-near-antigua:07052b25d218",
+    "volcano-hikes-near-antigua:ec74af7e6e6b",
+    "volcano-hikes-near-antigua:ef8a73fb520b",
+    "volcano-hikes-near-antigua:67106553bda6",
+    "volcano-hikes-near-antigua:106992c4d808",
+    "volcano-hikes-near-antigua:b6f931b9c22b",
+    "volcano-hikes-near-antigua:f132e4e45c81",
+    "volcano-hikes-near-antigua:d30330554bfa",
+    "volcano-hikes-near-antigua:60a453af58ea",
+    "volcano-hikes-near-antigua:ae5fcf67cba6",
+    "volcano-hikes-near-antigua:81e1308f83e7",
+    "volcano-hikes-near-antigua:a2517e950bdf",
+    "volcano-hikes-near-antigua:839e005cfe4e",
+    "where-to-stay-guatemala:2f9d863d8839",
+    "where-to-stay-guatemala:a4250473fd33",
+    "where-to-stay-guatemala:67343e677939",
+    "where-to-stay-guatemala:74550f9e7953",
+    "where-to-stay-guatemala:eda8887e197c",
+    "where-to-stay-guatemala:2279ca766838",
+    "where-to-stay-guatemala:284189e9f1ec",
+    "where-to-stay-guatemala:8b353dbffeef",
+    "where-to-stay-guatemala:95008a3b81eb",
+    "where-to-stay-guatemala:fb0168cb0673",
+    "where-to-stay-guatemala:c1c0a126054e",
+    "where-to-stay-guatemala:5fdf333b0a01",
+    "where-to-stay-guatemala:23304a0b1e20",
+    "where-to-stay-guatemala:5eb8a0df0fab",
+    "where-to-stay-guatemala:f68161a96163",
+    "where-to-stay-guatemala:bca83595a326",
+    "where-to-stay-guatemala:fafc76854f29",
+    "where-to-stay-guatemala:f4fda234ecf3",
+    "where-to-stay-guatemala:33b1859514ac",
+    "where-to-stay-guatemala:0f532f8201fd",
+    "where-to-stay-guatemala:694165724e57",
+    "where-to-stay-guatemala:863e6739f82b",
+    "where-to-stay-guatemala:cf2bbd0ca27a",
+    "where-to-stay-guatemala:a6493cb476bd",
+    "where-to-stay-guatemala:c395e8a35050",
+    "where-to-stay-guatemala:d094acf7cf92",
+    "where-to-stay-guatemala:aceebb536132",
+    "where-to-stay-guatemala:ffb3bdaef73c",
+    "where-to-stay-guatemala:71a333f7d592",
+    "where-to-stay-guatemala:f3cd98f4580c",
+    "where-to-stay-guatemala:896147ef7cc6",
+    "where-to-stay-guatemala:2b18485605fe",
+    "where-to-stay-guatemala:20b84f170918"
+   ]
+  }
+ ]
+}
