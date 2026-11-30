@@ -13,10 +13,8 @@
     "panama": "public"
   },
   "countriesNote": "hidden until an edition is reviewed and published (skill latamvela-publish). Order and slugs follow SLUGS in generate.py; slugs never change after launch.",
-  "liveLanguages": [
-    "en"
-  ],
-  "liveLanguagesNote": "Languages whose pages are indexed. Yuki 2026-11-30: English first; add a language when its translations of the public countries are reviewed and published. Pages in other languages are built but stay noindex, out of hreflang and the sitemaps.",
+  "liveLanguages": ["en", "de", "fr", "it", "es", "sv", "nl", "da", "no", "fi", "pl", "pt", "cs", "hu", "ro"],
+  "liveLanguagesNote": "Languages whose pages are indexed. Yuki 2026-11-30: English first (11 countries live in English on 2026-11-30); all 14 other languages added on 2026-12-01 once every public country's translations were reviewed and published. Pages in a language not listed here are built noindex and stay out of hreflang and the sitemaps.",
   "homeHero": "peru",
   "homeHeroCardGuide": null,
   "homeRegionsNote": "Display order and region headings for the home page country cards, the header and footer country lists and the 404 page. SLUGS order in generate.py stays the creation order: card colours depend on it.",
