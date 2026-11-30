@@ -2,7 +2,7 @@
 
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
-**Status: all 17 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `7b23284`. Merged in PR #29 (merge sha recorded in the next PR); translation starts from it.
+**Status: all 17 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `7b23284`. Merged in [PR #29](https://github.com/YukiIkemori/latamvela/pull/29) as `78f8ab5` (78f8ab58ee27beb93682b81deccfab4e603a5bee); translation starts from it.
 
 **Measurement** ([audit](../precheck/bolivia/audit.md)): recheck sample 33/40 agree, 4 misses fixed, 3 blocked. Every sentence was then checked in four packets and a cross-guide sweep: 80 string fixes. Ledger 464 claims, 0 problems.
 
