@@ -1,5 +1,15 @@
 # Mexico edition log
 
+## English acceptance — 30 November 2026 (stage `english-reviewed`)
+
+**Status: all 23 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `84bb800`. Merged in PR #30 (merge sha recorded in the next PR); translation starts from it.
+
+**Measurement** ([audit](../precheck/mexico/audit.md)): recheck sample 37/40 agree, 3 misses re-sourced. Every sentence was then checked in five packets and a cross-guide sweep: 110 string fixes. Ledger 850 claims, 0 problems.
+
+**Fixes:** Mexico City colonias and after-dark advice, the Teotihuacán attack and Moon Pyramid closure, Visitax as mandatory, Riviera Maya after-dark, nightlife and beach safety, coach advice, the compulsory customs declaration, minors' documents, malaria by state, US-only claims rebuilt, live fares removed, exact hotel rates, and one replaced photo (cancun-2, Mercado 28).
+
+**Open items:** travel.state.gov (403); INAH lugares pages reset intermittently; no official notice yet of the Moon Pyramid reopening; the 2027 Visitax amount depends on the 2027 UMA (from 1 February 2027); Xbalamqué's MXN 85.40 room charge and Posada 06's street are not on readable pages; the El Atrio menu is image-only; the route maps overlap at Oaxaca–Monte Albán and Playa–Cozumel (cosmetic).
+
 ## English draft · 30 November 2026
 
 Stage `english-drafted`, branch `codex/mexico-english`. The branch started at the merge of #16 (`034a717`) and fast-forwarded to the merge of #17 (`ac1bb50`) before the writing commit. The [branch history](https://github.com/YukiIkemori/latamvela/commits/codex/mexico-english/) identifies the handoff commit. Mexico remains hidden. The registry and all 23 English articles are drafted.
