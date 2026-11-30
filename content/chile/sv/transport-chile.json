@@ -8,7 +8,7 @@
  "description": "Välj hållplats för flygplatsbussen i Santiago, prissätt en tunnelbaneförbindelse och räkna med vägen efter flyget till Calama, Puerto Natales eller Punta Arenas.",
  "searchIntent": "Välj hållplats för flygplatsbussen i Santiago, prissätt en tunnelbaneförbindelse och räkna med vägen efter flyget till Calama, Puerto Natales eller Punta Arenas.",
  "intro": "Den närmaste flygplatsen på en karta kan tillhöra en annan stad än den som står i din hotellbekräftelse. Calama betjänar oasen San Pedro. Punta Arenas kan betjäna en resa som börjar i Puerto Natales. Räkna ut priset för vägen och för flyget.",
- "answer": "Från flygplatsen i Santiago anger Centropuerto CLP 2 500 enkel resa eller CLP 4 300 tur och retur. Välj Pajaritos för en kortare sträcka från flygplatsen eller República för ett stopp längre in i staden. För att ta dig till San Pedro flyger du till Calama och räknar med en vägtransfer på 100 km. För att ta dig till Torres del Paine bör du anpassa parkens datum efter flygfältets öppettider.",
+ "answer": "Från flygplatsen i Santiago anger Centropuerto CLP 2 500 enkel resa eller CLP 4 300 tur och retur. Välj Pajaritos för en kortare sträcka från flygplatsen eller República för ett stopp längre in i staden. För att ta dig till San Pedro flyger du till Calama och räknar med en vägtransfer på 100 km. För att ta dig till Torres del Paine bör du anpassa parkens datum efter flygfältets öppetdagar.",
  "duration": "Från en stadstransfer till en hel resedag mellan städer",
  "base": "Santiago, Calama och Puerto Natales",
  "season": "Kontrollera kalendern för landningsbanan för en resa via Puerto Natales.",
@@ -27,7 +27,7 @@
   {
    "title": "Byten med tunnelbanan i Santiago",
    "paragraphs": [
-    "Biljettpriset för vuxna på tunnelbanan och Tren Nos är CLP 735 i lågbandet, CLP 815 utanför rusningstid och CLP 895 i rusningstid. Det vanliga priset för vuxna på stadsbussen är CLP 795. Använd ett bip!-kort eller en godkänd QR-kod. Red tillåter upp till två byten inom två timmar från den första resan, i samma riktning, utan att upprepa en busslinje. Flygplatsbussen har ett separat pris."
+    "Biljettpriset för vuxna på tunnelbanan och Tren Nos är CLP 735 i den lägsta prisnivån, CLP 815 utanför rusningstid och CLP 895 i rusningstid. Det vanliga priset för vuxna på stadsbussen är CLP 795. Använd ett bip!-kort eller en godkänd QR-kod. Red tillåter upp till två byten inom två timmar från den första resan, i samma riktning, utan att upprepa en busslinje. Flygplatsbussen har ett separat pris."
    ]
   },
   {
@@ -46,8 +46,8 @@
   {
    "title": "Portarna i söder",
    "paragraphs": [
-    "Flygplatsen i Puerto Montt betjänar Puerto Varas och Frutillar på väg. SKY anger priser för Santiago–Puerto Natales för varje månad från november 2026 till och med juli 2027. I övrigt flyger du till Punta Arenas och tar väg 9 mot Natales. För Chiloé bör du skilja på att flyga till Castro och att landa i Puerto Montt och ta vägen och färjan.",
-    "Underhålls- och förbättringsarbeten begränsar flygen till Puerto Natales från 1 januari till 31 mars 2027. Flygfältet är öppet dagligen från 1 till 10 januari och därefter vissa dagar från fredag till söndag eller från lördag till söndag. Till exempel är det stängt från 29 till 31 mars. Flyg via Punta Arenas de dagar då det är stängt. En flygbolagssida för bokning kan fortfarande visa flyg på ett datum då det är stängt, så anpassa varje flyg till Natales efter de publicerade öppna dagarna."
+    "Flygplatsen i Puerto Montt betjänar Puerto Varas och Frutillar på väg. SKY anger priser för Santiago–Puerto Natales för varje månad från november 2026 till och med juli 2027. Annars flyger du till Punta Arenas och tar väg 9 mot Natales. För Chiloé bör du skilja på att flyga till Castro och att landa i Puerto Montt och ta vägen och färjan.",
+    "Underhålls- och förbättringsarbeten begränsar flygen till Puerto Natales från 1 januari till 31 mars 2027. Flygfältet är öppet dagligen från 1 till 10 januari och därefter vissa dagar från fredag till söndag eller från lördag till söndag. Till exempel är det stängt från 29 till 31 mars. Flyg via Punta Arenas de dagar då det är stängt. Ett flygbolags bokningssida kan fortfarande visa flyg på ett datum då det är stängt, så anpassa varje flyg till Natales efter de publicerade öppna dagarna."
    ]
   }
  ],
@@ -58,7 +58,7 @@
   },
   {
    "q": "Kan jag ta tunnelbanan i Santiago direkt från terminalen?",
-   "a": "De här resorna från flygplatsen använder en separat buss innan du går över till linje 1 vid en hållplats i staden."
+   "a": "På de här resorna från flygplatsen åker du först en separat buss och går sedan över till linje 1 vid en hållplats i staden."
   },
   {
    "q": "Är Calama basen för utflykterna i öknen?",
@@ -66,7 +66,7 @@
   },
   {
    "q": "Behöver jag bil för att nå Natales från Punta Arenas?",
-   "a": "Intercitybussar förbinder också städerna. Anpassa den faktiska tidtabellen efter din ankomst innan du bokar."
+   "a": "Intercitybussar förbinder också städerna. Kontrollera att den faktiska tidtabellen passar din ankomst innan du bokar."
   }
  ],
  "food": [],
