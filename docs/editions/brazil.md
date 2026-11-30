@@ -1,11 +1,77 @@
 # Brazil edition log
 
-## English draft
+## Independent English precheck • 29–30 November 2026
 
-29 November 2026. The Brazil English branch has 22 drafts: eleven planning guides, nine destinations and two mapped itineraries. There are 88 licensed photo selections. The production build exposes zero indexable pages and zero published articles. Every article remains in writer-draft status.
+**Stage 2 has open items.** All 22 English articles remain drafted. Brazil is hidden. Final acceptance belongs to Claude. [Draft PR #4](https://github.com/YukiIkemori/latamvela/pull/4)
 
-The first-trip route uses Rio and São Paulo. The mid-range ten-day domestic total is about R$3,580 per person sharing, calculated with nine room nights and the free reserved Tuesday at MASP. International transport is additional. The comfort-meals level uses the same Rio room reference; a premium hotel and matching open-jaw international fare still need live quotes.
+**Branch and revision.** `codex/brazil-english` started at `e19c855344ce979f9c9882eff69b08c9bfb9cb5a`. The content and ledger tested below are in [d05425f](https://github.com/YukiIkemori/latamvela/commit/d05425fd81032473bc05094c23428d6e303b39dc). The writer's PR had one commit and no review submissions or comments when checked. On resumption, the branch still matched that commit, while main had advanced 13 commits to `8f72a136c0aff8e3b33c746361a35104e8ddb560`. GitHub reported a merge conflict. Both histories add country rows at the same location in `site/official-sources.json`. Preserve all applicable rows during the later integration.
 
-[Writer handoff and per-guide blind scores](../runbooks/brazil-handoff-english.md) · [Country plan](../brazil-plan.md) · [Writing brief](../brazil-writing-brief.md) · [Claims ledger](../precheck/brazil/english-claims.json)
+### Decisions that affect a booking
 
-The independent acceptor owns the 8.5 editorial threshold, rechecking marked sources, advisory maps and dated charges. The Foz city-centre lodging box is withheld because of Canada's Paraguay border warning.
+- **Foz do Iguaçu.** Canada advises against non-essential travel within 20 km of Brazil’s Paraguay border. The IGU aerodrome reference point and the Brazilian park visitor centre both lie inside the band. The article leads with that decision, including on its preview card. A direct flight or a day trip through this entrance still goes inside it. The two-night recommendation and the IGU flight search were removed. The private reader render has zero flight, accommodation or excursion booking boxes. The Argentine park has its own ticket and entry rules. [Canada, Risk levels](https://travel.gc.ca/destinations/brazil#risk)
+- **Geographic check.** DECEA’s SBFI AD 2.2 gives the airport reference point as 25°36′01″S, 54°29′06″W, and the park operator gives the visitor centre as −25.613851, −54.479063. Their great-circle distances to the same Paraguayan river-boundary vertex at −25.56434, −54.59516 in INFONA’s Alto Paraná polygon are 11.75 km and 12.88 km respectively. Each distance gives an upper bound on the distance to the border. This establishes the result for those two points only. The SENATUR landmark PDF returned 403, so the published finding uses the independent official polygon. [DECEA](https://aisweb.decea.mil.br/eaip/A%2020-2026_2026_10_29/eAIP/AD%202%20SBFI-en-GB.html) · [Park visitor centre](https://cataratasdoiguacu.com.br/ajuda-e-cuidados/como-chegar/) · [INFONA department boundaries](https://visor.infona.gov.py/server/rest/services/sigi_limites/departamentos/FeatureServer/0)
+- **Borders and Rio.** Canada’s 50 km Venezuela band and its seven 20 km border bands are distinct. Only the Bolivia item excludes Pantanal National Park. Canada advises avoiding all travel to Complexo da Maré and Complexo da Penha in Rio. For Galeão journeys it advises avoiding public transport, particularly buses. France’s Venezuela and other mapped frontier zones have different warning levels. France also strongly discourages Rio favela visits and staying in Centro. Germany distinguishes the immediate Venezuela frontier and Rio favela visits. UK regional advice names particular Amazonas river sections and tributaries. A departure from Manaus alone cannot settle whether a river trip follows one. [Canada](https://travel.gc.ca/destinations/brazil) · [UK](https://www.gov.uk/foreign-travel-advice/brazil/regional-risks) · [Germany](https://www.auswaertiges-amt.de/de/service/laender/brasilien-node/brasiliensicherheit-201092) · [France](https://www.diplomatie.gouv.fr/fr/information-par-pays/bresil/conseils-aux-voyageurs-securite)
+- **Entry.** Ordinary US, Canadian and Australian tourist passport holders need visitor visas. The electronic option costs US$80.90 including the service charge before any applicable tax. Visa validity and length of stay are separate. The guide distinguishes the British, Irish, EU, Japanese chip-passport and Chinese rules. The Chinese tourist exemption in the diplomatic note runs through 31 December 2026. The separate Chinese e-visa channel is purpose-limited. A 2027 Chinese tourist exemption was not verified. San Francisco’s document checklist is attributed to that post. [VFS tourist application](https://brazil.vfsevisa.com/tourist-visa.html) · [Brazilian consulate](https://www.gov.br/mre/pt-br/consulado-sao-francisco/electronic-visitor-visa-e-visa) · [China exchange of notes](https://concordia.itamaraty.gov.br/ApiConcordia/Acordo/integra-acordo-html/13219)
+- **Ten-day cost, two adults sharing.** The middle local allowance amounts to R$3,652.70 for meals, local transport including two shared Galeão taxi journeys, visits and prepaid phone credit. The R$7,299.31 illustration adds room and domestic flight allowances and a 10% cushion. Its Rio room reference is in Lapa and its dated domestic airfare is SDU–CGH. For the actual route, substitute Botafogo rooms and Sunday GIG–GRU seats with bags. The March 2027 lodging check returned R$920 before tax for one Hotel Paraíso standard double, 14–18 March, subject to hotel confirmation. The ibis Botafogo public booking page did not return a price for 9–14 March. No combined London–Rio / São Paulo–London fare was returned by the airline forms. A London–São Paulo return for other dates cannot supply that missing price. The full date-matched air-and-hotel total remains open. [Hotel Paraíso](https://sphotelparaiso.com.br/?reserva) · [Galeão taxis](https://www.riogaleao.com/passageiros/como-chegar-e-sair/taxis-e-aplicativos/) · [Aerotáxi return card](https://www.aerotaxirio.com.br/)
+- **Events, seasons and access.** LIESA’s competitive parades are 7–9 February 2027 and the champions return on 13 February. Ticketmaster marked the specified grandstands, individual chairs and frisas sold out on 29 November. This observation does not determine hospitality availability. The Pantanal tour’s published 2027 per-person rates depend on occupancy. Exact room, pickup and boat places still require a dated response. ICMBio’s Pantanal national park requires advance authorisation. Federal Lençóis admission, municipal levies and accredited guiding or transport charges are separate. Current collection of the historic Barreirinhas rates, 2027 Parintins dates, and the 2027 Salvador/Olinda programmes remain open. Rio attraction and museum advice now distinguishes dated van prices, Sugarloaf peak slots, Corcovado access works, weekly and holiday closures, and compulsory reservations. [Ticketmaster Brasil](https://www.ticketmaster.com.br/event/riocarnaval/) · [LIESA](https://liesa.org.br/noticias/260909-ingressos.html) · [Pantanal lodge tour](https://gilspantanaldiscovery.com.br/tours/pantanal-jungle-lodge/)
+- **Photos and reader copy.** The independent photo check opened all 88 original file pages and examined the 800-pixel images. Nine selections were replaced, including a disputed Foz credit, a Salvador image without reliable local provenance, and a safety photo with unclear reuse terms. Ten further records received credit or caption corrections. The final selection has 80 CC BY or BY-SA photographs, seven CC0 and one historic Manaus photograph identified as public domain in Brazil and the US. Licence versions, named credits, source links, modification notices, full and small WebPs, and reuse were cross-checked. Source hashes are unique for all 88. The festival guide now opens with a daylight image. [Brazil photo ledger](../../content/brazil/photos.json)
+- **Wording for translation.** Airport advice and entry law now appear in separate sentences. The advice about a park day names the specific entrance. Visa validity is separate from stay duration. Rio taxi fares specify the direction, vehicle, tariff and return-card condition. The two itinerary lengths, maps and accommodation splits agree at three plus three, or five plus four nights. Price examples name the currency, party, inclusions and missing quote.
+
+### Claims and independent random checks
+
+The initial 383 ledger rows were all rejudged. After extraction and corrections, 421 current claims remain. Of these, 257 have primary-source support, 161 are editorial choices, questions or headings, and three are the trip-cost model amounts or table without a corresponding package quotation. The arithmetic for all three columns was independently reproduced. The ledger also retains 184 superseded sentences from successive extractions. It records 103 as fixed, two as softened and 79 as removed. These counts include wording and classification changes. Several guides trigger the ledger's advisory threshold for the share marked editorial, especially the itinerary day headings. The claims checker reports zero problems.
+
+| Draw | Eligible supported rows | Automated quote matches | Independent sentence-level result |
+| --- | ---: | ---: | --- |
+| 1403161510 | 264 | 34/40 | 36 agreed, 4 misses. Three rows mixed source facts with editorial directions. The fourth missed Rio's temporary December 2026 taxi rule. |
+| 3495115092 | 257 | 37/40 | 39 agreed, 1 miss. The official Portuguese menu calls the R$14 drink Nespresso coffee. The guide now gives that name and identifies the menu. Its arithmetic is unchanged. |
+
+The first judge examined 30 distinct primary URLs. The two consulates returned 429, so previously read official copies and independent official materials were compared. All four misses were corrected before the second draw. The second judge reopened all 23 cited URLs and consulted five additional official pages. The second sample meets the limit of one miss in 40. Its single miss was corrected, re-extracted and verified separately against the Portuguese menu. The original sample scores are retained. [Sampled IDs and findings](../precheck/brazil/stage-2-samples.json) · [Portuguese breakfast menu](https://icsaopaulo.com.br/menu-cafedamanha-portugues/) · [Rio gazette, 26 November 2026, p. 10](https://doweb.rio.rj.gov.br/portal/edicoes/download/15026)
+
+### Counts by guide
+
+The first four columns describe the current extraction. The last three count superseded sentences.
+
+| Guide | Active | Supported | Editorial | Unverified | Fixed | Softened | Removed |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| best-time-brazil | 19 | 14 | 5 | 0 | 2 | 0 | 2 |
+| brazil-10-days | 33 | 12 | 21 | 0 | 9 | 0 | 3 |
+| brazil-7-days | 39 | 13 | 26 | 0 | 6 | 0 | 2 |
+| brazil-trip-cost | 51 | 33 | 15 | 3 | 17 | 0 | 13 |
+| entry-brazil | 27 | 20 | 7 | 0 | 8 | 1 | 4 |
+| festivals-and-events-brazil | 19 | 12 | 7 | 0 | 3 | 0 | 6 |
+| first-trip-brazil | 14 | 10 | 4 | 0 | 4 | 0 | 1 |
+| florianopolis | 11 | 6 | 5 | 0 | 0 | 0 | 3 |
+| food-brazil | 9 | 6 | 3 | 0 | 1 | 0 | 1 |
+| foz-do-iguacu | 15 | 10 | 5 | 0 | 9 | 0 | 9 |
+| health-and-safety-brazil | 14 | 12 | 2 | 0 | 6 | 1 | 3 |
+| lencois-maranhenses | 21 | 14 | 7 | 0 | 5 | 0 | 1 |
+| manaus | 11 | 7 | 4 | 0 | 3 | 0 | 4 |
+| money-brazil | 9 | 4 | 5 | 0 | 3 | 0 | 1 |
+| pantanal | 15 | 9 | 6 | 0 | 2 | 0 | 5 |
+| paraty | 9 | 3 | 6 | 0 | 1 | 0 | 1 |
+| rio-de-janeiro | 16 | 12 | 4 | 0 | 1 | 0 | 5 |
+| salvador | 8 | 7 | 1 | 0 | 0 | 0 | 2 |
+| sao-paulo | 23 | 15 | 8 | 0 | 1 | 0 | 5 |
+| solo-female-travel-brazil | 11 | 7 | 4 | 0 | 5 | 0 | 6 |
+| transport-brazil | 33 | 22 | 11 | 0 | 12 | 0 | 0 |
+| where-to-stay-brazil | 14 | 9 | 5 | 0 | 5 | 0 | 2 |
+
+### Source, photo and release checks
+
+| Check | Result on the Brazil branch |
+| --- | --- |
+| Normal production-origin generation and validation | 91 pages. Zero indexable pages and zero published articles. Brazil is hidden in the build manifest. The sitemap and English article paths are absent in production output. Hosting retains its noindex header. |
+| Article release checker | 22 of 22 drafts fail the required final fact-check date. Foz also reports missing accommodation and airport fields. Supplying IGU would recreate a flight booking button within the Canadian warning area. These release checks remain open for the acceptor. |
+| Edition lint including URLs | Zero content errors, warnings or informational notices. Separate URL probe exceptions are listed below. |
+| Unit suite | 343 tests run, one skipped, zero failures. |
+| Private rendering | All 22 English drafts used the normal article template. At 390 px, images decoded, pages fit the viewport and the source and photo-credit disclosures opened. All 88 credits, related guides and two itinerary maps were checked. The Foz page has zero flight, hotel or excursion booking widgets. |
+| Claims and permissions | Every original ledger row and every new extracted sentence received a verdict. All 88 final photos have distinct original hashes. Sources and licence credits render. No release approval dates have been set. |
+
+**Link availability.** The final URL probe flagged 14 URLs separately from the zero editorial lint warnings. Two Nominatim lookups returned 403. Hotel Heritage, HMG, Malie and two Piuval pages returned 406. The San Francisco and Zurich consulates returned 429. The Rio gazette and two Rio taxi resolutions returned 503. Aerotáxi returned no HTTP status. The Barreirinhas gazette PDF returned 404 directly. Its municipal issue record was accessible and is linked in the article. The complete official gazette supported the historical rates. Actual collection remains open. Earlier checks also saw intermittent failures on a WMO station and the UNESCO Paraty PDF. The source checks distinguish those failures from facts directly read on an official page or in a full official document. The OSM lookup endpoints remained unavailable. The two route maps show city-level itinerary stops. [Barreirinhas issue 2253](https://transparencia.barreirinhas.ma.gov.br/index.php?class=export_file&method=export_file_pdf&token=1118&type=DocumentoDiario&extension=PDF)
+
+**For final acceptance.** Refresh live advisories, arrival-document rules, taxes, event inventory, lodging and flight prices for the chosen dates. Review date-dependent offers and any party-size requirements with the operator before setting approval dates. The published-only route graph and final editorial score remain with the acceptor. Resolve the shared advisory-directory conflict at integration. The three budget rows remain unverified as bookable packages even though the calculations reproduce.
+
+### Writer handoff
+
+The writer delivered 22 drafts on 29 November 2026. The independent findings above supersede the draft figures. [Writer handoff and original scores](../runbooks/brazil-handoff-english.md) · [Country plan](../brazil-plan.md) · [Writing brief](../brazil-writing-brief.md) · [Current ledger](../precheck/brazil/english-claims.json)
