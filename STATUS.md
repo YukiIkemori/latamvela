@@ -38,8 +38,8 @@ search rows of every `hidden` country after validation (`latamvela-hosting.yml`)
 404 and the language gate go live, all noindex. Accepted English guides stay in the repository until their
 country is published. Requested from dots on 2026-11-30 (relay event 045df4ec).
 
-- [ ] [dots] Firebase project and Hosting site on Blaze; site ID into `site/firebase.json` `hosting.site`.
-- [ ] [dots] Workload Identity for the two deploy workflows on `main` and the repository variables
+- [x] Firebase project and Hosting site `latamvela-a0bbc` on Blaze (dots, 2026-11-30).
+- [x] (dots, 2026-11-30) Workload Identity for the two deploy workflows on `main` and the repository variables
       `FIREBASE_PROJECT_ID`, `FIREBASE_SITE_ID`, `GCP_WIF_PROVIDER`, `GCP_SERVICE_ACCOUNT`.
 - [ ] [dots/Yuki] Connect latamvela.com and www (www → bare domain).
 - [ ] [dots] GA4 property and measurement ID, Clarity project, Klook site AID for latamvela.com; declare
