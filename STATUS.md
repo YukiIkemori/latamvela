@@ -27,14 +27,19 @@ dots receives requests through the relay.
 - [ ] Region copy still MenaVela's in 15 languages: the theme hubs (`site/themes.json`, paths already
       `south-america-*`), the festival calendar and entry table page copy (`site/calendar.json`,
       `site/entry-table.json`), and any Ramadan/Eid wording in them. Rewrite before the first country goes public.
-- [ ] Logo mark and icons are still MenaVela's (M): make an L mark.
+- [x] Logo mark and icons: L mark (header, favicon, touch icon, 512 logo), 2026-11-30.
 - [ ] Sister-site footer line names AsiaVela only (`ui.json` `sisterSite`): decide whether to add MenaVela.
 - [ ] [Yuki] Ruleset on `main`: PR required, 0 approvals, required check `check`, no force push or deletion.
 
-## B. Accounts and hosting (all to do, through dots)
+## B. Accounts and hosting (through dots)
 
-- [ ] [dots] Firebase project and Hosting site on Blaze; site ID into `site/firebase.json` `hosting.site`.
-- [ ] [dots] Workload Identity for the two deploy workflows on `main` and the repository variables
+Yuki 2026-11-30: build and connect the site now, without articles. The deploy removes the pages, photos and
+search rows of every `hidden` country after validation (`latamvela-hosting.yml`), so only the front pages,
+404 and the language gate go live, all noindex. Accepted English guides stay in the repository until their
+country is published. Requested from dots on 2026-11-30 (relay event 045df4ec).
+
+- [x] Firebase project and Hosting site `latamvela-a0bbc` on Blaze (dots, 2026-11-30).
+- [x] (dots, 2026-11-30) Workload Identity for the two deploy workflows on `main` and the repository variables
       `FIREBASE_PROJECT_ID`, `FIREBASE_SITE_ID`, `GCP_WIF_PROVIDER`, `GCP_SERVICE_ACCOUNT`.
 - [ ] [dots/Yuki] Connect latamvela.com and www (www → bare domain).
 - [ ] [dots] GA4 property and measurement ID, Clarity project, Klook site AID for latamvela.com; declare

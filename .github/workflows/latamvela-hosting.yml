@@ -56,6 +56,25 @@ jobs:
           echo "ORIGIN=$origin" >> "$GITHUB_ENV"
           python3 generate.py --origin "$origin"
           python3 ../tools/validate.py --origin "$origin"
+          # Hidden countries stay off the live site (Yuki 2026-11-30: infrastructure first, no articles yet).
+          # The generator builds their reviewed guides as unlinked noindex previews for local checks; the
+          # deploy drops those pages, their photos and their rows in the search index.
+          python3 - <<'PY'
+          import json, shutil
+          from pathlib import Path
+          dist = Path('dist')
+          hidden = [k for k, v in json.load(open('country-policy.json'))['countries'].items() if v == 'hidden']
+          gone = 0
+          for slug in hidden:
+              for d in [*dist.glob(f'*/{slug}'), dist / 'assets' / 'photos' / slug, dist / 'og' / slug]:
+                  if d.is_dir():
+                      gone += sum(1 for p in d.rglob('*.html'))
+                      shutil.rmtree(d)
+          for f in dist.glob('search/*.json'):
+              rows = [r for r in json.load(open(f)) if r[1].strip('/').split('/')[1:2] not in [[s] for s in hidden]]
+              f.write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')))
+          print(f'Hidden countries {hidden}: removed {gone} pages from the deploy')
+          PY
           # Site search: Pagefind indexes the built pages into dist/pagefind/ (loaded by assets/site.js on first open).
           npx --yes pagefind@1.4.0 --site dist
           python3 - <<'PY'
