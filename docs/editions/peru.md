@@ -2,7 +2,7 @@
 
 ## English acceptance — 29 November 2026 (stage `english-reviewed`)
 
-**Status: all 18 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `f06f0662`. Translation starts from the merged commit of this PR.
+**Status: all 18 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `f06f0662`. Merged in [PR #7](https://github.com/YukiIkemori/latamvela/pull/7) as `3c4fd5b` (3c4fd5b5587e37e8aae5282df06b054f102ee96c); translation starts from it.
 
 **Measured first** ([audit](../precheck/peru/audit.md)): verify 60 quotes (seed 7713) all found, 40-claim recheck (seed 20261129) 40/40.
 
