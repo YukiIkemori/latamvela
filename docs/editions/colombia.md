@@ -1,5 +1,17 @@
 # Colombia edition log
 
+## English acceptance — 30 November 2026 (stage `english-reviewed`)
+
+**Status: all 21 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `1faf845`. Translation starts from the merged commit of this PR.
+
+**Measured first** ([audit](../precheck/colombia/audit.md)): verify 60 quotes (seed 6102), 40-claim recheck (seed 20670) 36 agree, 1 miss (fixed), 3 blocked.
+
+**Full-text fact check of all 21 guides**, booking-critical guides (entry, health and safety, transport, first trip, money, Tayrona, San Andrés, cost, 7 and 10 days) a second time at depth. About 75 fixes: Canada's full regional advisory lists in the safety guide and the strictest wording in every city, stay and solo guide; Popayán Holy Week no longer recommended; Cali celebrations caution; cash limits both ways, minors' documents, Check-Mig, the COP 270,000 charge named correctly, extension lead time; Tayrona exemptions, gate hours, unlicensed boats, yellow-fever rule for all parks; San Andrés card rules; museum concessions and holiday closures; Cartagena "three nights" title; dated sentences softened; unused sources removed. Cost arithmetic and the 7/10-day night counts recomputed: correct. The changed sentences have ledger verdicts: 438 claims, 327 ok, 109 general, 2 unverifiable, 0 problems.
+
+**Photos and offers.** Photos rely on the precheck's opening of all 84 Commons pages and licences. Viator offers checked by product URL and title only (viator.com blocks scripts).
+
+**Open items (check before booking stays in the text):** US advisory not readable by script (403; the safety guide points US readers to it); Cartagena fortifications tariff PDF unreachable here (COP 38,000 rests on the precheck read); Iberia, LATAM, Wingo fares; El Dorado TuLlave kiosk location (bot wall); date-specific room and transfer totals.
+
 ## Independent English precheck · 30 November 2026
 
 PR [#6](https://github.com/YukiIkemori/latamvela/pull/6) is a draft on `codex/colombia-english`. The writing baseline was `63ad7bda486c8240d2369238334fc854c981452d`. The reviewed content and formal claims ledger are at `d155eeb58649d5359a758221cd57fe4593b9a5ce`. Colombia is hidden. All 21 articles are drafted. The last independent sample met the maximum of one miss. Stage 2 remains open for the outstanding booking and park checks. Exact two-person checkout prices and the Tayrona entrance-day procedure remain unverified. The release decision belongs to Claude.

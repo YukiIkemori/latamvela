@@ -79,6 +79,17 @@
    "note": "Headline dates; the Tuesday activity is provisional."
   },
   {
+   "id": "barranquilla:e924e68acd2e",
+   "slug": "barranquilla",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Canada advises against hailing taxis on the street: have the restaurant or your hotel book the ride, or use an app.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "Avoid hailing taxis on the street; Only use reputable taxi companies through establishments such as hotels or a ride-sharing app",
+   "note": ""
+  },
+  {
    "id": "barranquilla:150ef319678b",
    "slug": "barranquilla",
    "path": "sections[1].paragraphs[0]",
@@ -409,6 +420,17 @@
    "note": "Author's transfer choice for a late arrival."
   },
   {
+   "id": "bogota:37d77184e0f3",
+   "slug": "bogota",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The UK reports armed robberies of British nationals in La Candelaria: walk there in daylight, keep your phone out of sight, and after dark use a pre-booked or app-booked taxi rather than hailing one.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "British nationals have been robbed at gunpoint in the Candelaria area of Bogotá and across many cities in Colombia. ... Do not hail taxis on the street.",
+   "note": "Walking/phone advice is the guide’s own; the UK report and taxi advice are on the page."
+  },
+  {
    "id": "bogota:a69eb8a3ef88",
    "slug": "bogota",
    "path": "sections[1].paragraphs[1]",
@@ -420,15 +442,15 @@
    "note": "Tarifas lists COP 21,000 for extranjeros and COP 10,000 for nacionales and foreign residents."
   },
   {
-   "id": "bogota:0b64bbb4d225",
+   "id": "bogota:f86ea10d6f10",
    "slug": "bogota",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Gold Museum admission is free for everyone on Sundays.",
+   "sentence": "Gold Museum admission is free for everyone on Sundays, and children under 12, adults over 62 and people with disabilities, among other groups, enter free any day with the right documents.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://latiquetera.com/event/museo-del-oro",
-   "evidence": "free for everyone on Sundays",
-   "note": "The Gold Museum ticket office names Banco de la República as the responsible organiser. Conditions, Sunday admission."
+   "evidence": "Los domingos la entrada es gratuita para todos. Niños menores de 12 años, adultos mayores de 62 años, comunidades indígenas, personas con discapacidad ... ingresan gratis cualquier día con la documentación correspondiente",
+   "note": ""
   },
   {
    "id": "bogota:123cb43bd31a",
@@ -453,15 +475,15 @@
    "note": "Editorial recommendation, question or itinerary label. Underlying context checked: ProColombia's eastern hills section establishes that the sanctuary is on a hill. Cloud reducing the view is contingent travel advice."
   },
   {
-   "id": "bogota:497c10596d62",
+   "id": "bogota:fb823d182f90",
    "slug": "bogota",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The ordinary Monserrate round trip costs COP 35,000 Monday–Saturday and on public holidays, or COP 21,000 on Sundays.",
-   "kind": "date",
+   "sentence": "The ordinary Monserrate round trip costs COP 35,000 Monday–Saturday and on public holidays, or COP 21,000 on Sundays; over-62s pay less, and the Sunday senior fare requires a Colombian cédula.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://monserrate.co/es/horarios-y-tarifas/",
-   "evidence": "Ida y regreso $35.000",
-   "note": "Tarifas: ordinary round trip groups and Sunday price; Christmas evening exception follows."
+   "evidence": "Lunes a Sábados y Festivos / Ida y regreso $35.000 / Adulto mayor (Mayor de 62 años) $29.500 ... Domingo / Ida y regreso $21.000 / Adulto mayor (Mayor de 62 años) Tarifa aplica presentando la cédula de ciudadania. $16.500",
+   "note": ""
   },
   {
    "id": "bogota:f5b83faf1814",
@@ -541,15 +563,15 @@
    "note": "Recommended walking and lunch sequence."
   },
   {
-   "id": "cartagena:dec49fa29532",
+   "id": "cartagena:299e88fd70a4",
    "slug": "cartagena",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The full 2026 admission is COP 38,000 per visitor.",
-   "kind": "date",
-   "verdict": "ok",
+   "sentence": "The full general admission is COP 38,000 per visitor.",
+   "kind": "number",
+   "verdict": "unverifiable",
    "source": "https://fortificacionescartagena.com.co/wp-content/uploads/2026/01/RESOLUCION-MODIFICACION-POLITICA-TARIFA-2.pdf",
-   "evidence": "Tarifa Plena $ 38.000",
-   "note": "Article 1, 2026 Table 1 full rate. See separately the Fortificaciones directions (Avenida Antonio Arévalo, Pie del Cerro); its legacy tariffs were not used."
+   "evidence": "",
+   "note": "Resolution PDF reset the connection twice on 30 Nov (curl error 35); not worked around. fortificacionescartagena.com shows only the 2016 tariff. Earlier ledger verdicts on the same PDF quote \"Tarifa Plena $ 38.000\"."
   },
   {
    "id": "cartagena:1781c0c838e7",
@@ -583,6 +605,28 @@
    "source": "https://casahelenacartagena.com/",
    "evidence": "Getsemaní o el Centro Histórico",
    "note": "Property page lists the street addresses of both hotels."
+  },
+  {
+   "id": "cartagena:640a2e9d0ee6",
+   "slug": "cartagena",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "After dark, book taxis through your hotel, a restaurant or an app rather than hailing one on the street.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Use licensed telephone or internet-based taxi services whenever possible or book through your hotel. Many restaurants in Colombia will book a taxi for you. Do not hail taxis on the street.",
+   "note": ""
+  },
+  {
+   "id": "cartagena:fd1c6f3ff859",
+   "slug": "cartagena",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Keep your drink in sight, and meet dating-app contacts only in busy public places, never at your accommodation: the UK reports foreigners drugged and robbed after such meetings.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Criminals use dating applications and websites to identify and lure foreign nationals who are travelling alone and looking to meet local people. ... Victims are incapacitated and robbed. ... Do not accept invitations from strangers to their accommodation, and do not invite strangers to your accommodation. Do not leave food or drinks unattended",
+   "note": ""
   },
   {
    "id": "cartagena:25c04ed0ae02",
@@ -706,6 +750,28 @@
    "note": ""
   },
   {
+   "id": "colombia-10-days:dbcad738c1f2",
+   "slug": "colombia-10-days",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Book airport and evening rides through your hotel, a restaurant or an app rather than hailing a taxi on the street.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Use licensed telephone or internet-based taxi services whenever possible or book through your hotel. Many restaurants in Colombia will book a taxi for you. Do not hail taxis on the street.",
+   "note": ""
+  },
+  {
+   "id": "colombia-10-days:fd1c6f3ff859",
+   "slug": "colombia-10-days",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Keep your drink in sight, and meet dating-app contacts only in busy public places, never at your accommodation: the UK reports foreigners drugged and robbed after such meetings.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Criminals use dating applications and websites to identify and lure foreign nationals who are travelling alone and looking to meet local people. ... Victims are incapacitated and robbed. ... Do not accept invitations from strangers to their accommodation, and do not invite strangers to your accommodation.",
+   "note": ""
+  },
+  {
    "id": "colombia-10-days:9bb4c4020cca",
    "slug": "colombia-10-days",
    "path": "sections[1].title",
@@ -728,15 +794,26 @@
    "note": "The next category is resident foreigners at COP 10,000. Regular foreign adult price."
   },
   {
-   "id": "colombia-10-days:0b64bbb4d225",
+   "id": "colombia-10-days:840fb0fcf37d",
    "slug": "colombia-10-days",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Gold Museum admission is free for everyone on Sundays.",
+   "sentence": "Gold Museum admission is free for everyone on Sundays, and any day for children under 12 and adults over 62 with documents.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://latiquetera.com/event/museo-del-oro",
-   "evidence": "free for everyone on Sundays",
-   "note": "The Gold Museum ticket office names Banco de la República as the responsible organiser. Conditions, Sunday admission."
+   "evidence": "Los domingos la entrada es gratuita para todos. Niños menores de 12 años, adultos mayores de 62 años, comunidades indígenas, personas con discapacidad ... ingresan gratis cualquier día con la documentación correspondiente",
+   "note": ""
+  },
+  {
+   "id": "colombia-10-days:123cb43bd31a",
+   "slug": "colombia-10-days",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "The museum closes on Mondays, including holiday Mondays.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://latiquetera.com/event/museo-del-oro",
+   "evidence": "Lunes: cerrado al público (Incluido los lunes festivos).",
+   "note": ""
   },
   {
    "id": "colombia-10-days:b487fe9e4711",
@@ -849,15 +926,15 @@
    "note": "21 December 2026 is Monday. Published closures are 24, 25 and 31 December. Museum admission is excluded by the model."
   },
   {
-   "id": "colombia-10-days:52e121a33243",
+   "id": "colombia-10-days:2cd273d62f6c",
    "slug": "colombia-10-days",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "The modern art museum closes on Mondays.",
+   "sentence": "The modern art museum closes on Mondays and on Tuesdays after a public holiday.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.elmamm.org/visitanos/",
-   "evidence": "Todos los lunes y los martes después de festivo",
-   "note": "Museum closures. Day five of the cost model is Sunday 20 December 2026."
+   "evidence": "Todos los lunes y los martes después de festivo, el Museo cierra sus puertas.",
+   "note": ""
   },
   {
    "id": "colombia-10-days:fb1124fa6bd1",
@@ -1091,6 +1168,28 @@
    "note": ""
   },
   {
+   "id": "colombia-7-days:dbcad738c1f2",
+   "slug": "colombia-7-days",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Book airport and evening rides through your hotel, a restaurant or an app rather than hailing a taxi on the street.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Use licensed telephone or internet-based taxi services whenever possible or book through your hotel. Many restaurants in Colombia will book a taxi for you. Do not hail taxis on the street.",
+   "note": ""
+  },
+  {
+   "id": "colombia-7-days:fd1c6f3ff859",
+   "slug": "colombia-7-days",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Keep your drink in sight, and meet dating-app contacts only in busy public places, never at your accommodation: the UK reports foreigners drugged and robbed after such meetings.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Criminals use dating applications and websites to identify and lure foreign nationals who are travelling alone and looking to meet local people. ... Victims are incapacitated and robbed. ... Do not accept invitations from strangers to their accommodation, and do not invite strangers to your accommodation.",
+   "note": ""
+  },
+  {
    "id": "colombia-7-days:fef244439d84",
    "slug": "colombia-7-days",
    "path": "sections[1].title",
@@ -1113,15 +1212,26 @@
    "note": "The next category is resident foreigners at COP 10,000. Regular foreign adult price."
   },
   {
-   "id": "colombia-7-days:0b64bbb4d225",
+   "id": "colombia-7-days:840fb0fcf37d",
    "slug": "colombia-7-days",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Gold Museum admission is free for everyone on Sundays.",
+   "sentence": "Gold Museum admission is free for everyone on Sundays, and any day for children under 12 and adults over 62 with documents.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://latiquetera.com/event/museo-del-oro",
-   "evidence": "free for everyone on Sundays",
-   "note": "The Gold Museum ticket office names Banco de la República as the responsible organiser. Conditions, Sunday admission."
+   "evidence": "Los domingos la entrada es gratuita para todos. Niños menores de 12 años, adultos mayores de 62 años, comunidades indígenas, personas con discapacidad ... ingresan gratis cualquier día con la documentación correspondiente",
+   "note": ""
+  },
+  {
+   "id": "colombia-7-days:123cb43bd31a",
+   "slug": "colombia-7-days",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "The museum closes on Mondays, including holiday Mondays.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://latiquetera.com/event/museo-del-oro",
+   "evidence": "Lunes: cerrado al público (Incluido los lunes festivos).",
+   "note": ""
   },
   {
    "id": "colombia-7-days:b487fe9e4711",
@@ -1663,26 +1773,15 @@
    "note": "Three menu entries. Crispy beef arepa 40,000; crab rice 90,000; prawns 190,000, subject to availability."
   },
   {
-   "id": "colombia-trip-cost:928de6268555",
+   "id": "colombia-trip-cost:4e4169768227",
    "slug": "colombia-trip-cost",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "On 30 November 2026, Wingo advertised Bogotá–Rionegro on 19 December from COP 136,710 per person one way.",
-   "kind": "date",
+   "sentence": "This budget uses Wingo’s advertised starting fares: Bogotá–Rionegro on 19 December from COP 136,710 per person one way and Rionegro–Cartagena on 22 December from COP 246,493.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://www.wingo.com/es/vuelos-de-bogota-a-medellin",
-   "evidence": "BOG–MDE, 19/12/2026: Desde COP136,710",
-   "note": "One-way per traveller. Public page read on 30 November 2026; inventory for two was not priced."
-  },
-  {
-   "id": "colombia-trip-cost:6e692791e1e1",
-   "slug": "colombia-trip-cost",
-   "path": "sections[3].paragraphs[0]",
-   "sentence": "That day it advertised Rionegro–Cartagena on 22 December from COP 246,493 per person one way.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.wingo.com/es/vuelos-de-medellin-a-cartagena",
-   "evidence": "MDE–CTG, 22/12/2026: Desde COP246,493",
-   "note": "Official public calendar, 30 November 2026: 19 Dec BOG–MDE from 136,710 and 22 Dec MDE–CTG from 246,493, per traveller. Two travellers at the two advertised minima: 2 × (136,710 + 246,493) = 766,406. This is an assumption; two seats and any extras were not confirmed. First leg https://www.wingo.com/es/vuelos-de-bogota-a-medellin"
+   "evidence": "BOG–MDE, 19/12/2026: Desde COP136,710 | (vuelos-de-medellin-a-cartagena) MDE–CTG, 22/12/2026: Desde COP246,493",
+   "note": "Tipo de vuelo Ida / Económica; both calendars read 30 Nov."
   },
   {
    "id": "colombia-trip-cost:646e9c462bfa",
@@ -1773,6 +1872,17 @@
    "note": "Integrations 1–4. The bearer rates in groups 5–7, 8 and 9–10 are higher."
   },
   {
+   "id": "colombia-trip-cost:096d1179fa22",
+   "slug": "colombia-trip-cost",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "If you take a taxi for the last link to your hotel, book it through the hotel or an app rather than hailing one on the street.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Use licensed telephone or internet-based taxi services whenever possible or book through your hotel. Many restaurants in Colombia will book a taxi for you. Do not hail taxis on the street.",
+   "note": ""
+  },
+  {
    "id": "colombia-trip-cost:c71e1fd33a2c",
    "slug": "colombia-trip-cost",
    "path": "sections[4].paragraphs[0]",
@@ -1795,15 +1905,15 @@
    "note": "The Gold Museum ticket office names Banco de la República as the responsible organiser. Conditions, Sunday admission."
   },
   {
-   "id": "colombia-trip-cost:1976a2afcc0b",
+   "id": "colombia-trip-cost:a367b96121e2",
    "slug": "colombia-trip-cost",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "Allow COP 15,000 each for a ten-day Tigo prepaid data bundle based on the November tariff.",
+   "sentence": "Allow COP 15,000 each for a ten-day Tigo prepaid data bundle, the price in Tigo’s prepaid terms valid to 30 November 2026; check the current terms before buying.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://discovery-content-co.tigocloud.net/uploads/PLAN_PREPAGO_01_30_Noviembre_2026_a36d5699d4.pdf",
-   "evidence": "10 días      $ 15.000",
-   "note": "Tigo plan valid through 30 November 2026. November model rate and not a December offer."
+   "evidence": "Plan vigente al 30 de Noviembre del 2026. ... 3,5GB Voz Ilimitada + SMS Ilimit. Ncnal + WA + FB 10 días $ 15.000",
+   "note": ""
   },
   {
    "id": "colombia-trip-cost:4d74451315d8",
@@ -1817,15 +1927,15 @@
    "note": "Editorial recommendation, question or itinerary label. Underlying context checked: Carrier baggage exclusions are a factual premise. Checked the model's six included categories and Hotel AZ's separate VAT notice; the optional items are exclusions in this budget."
   },
   {
-   "id": "colombia-trip-cost:9d20bddec8f3",
+   "id": "colombia-trip-cost:80edccf54d5c",
    "slug": "colombia-trip-cost",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "During the sample week, visit the modern art museum on Sunday 20 December because it closes on Mondays.",
+   "sentence": "During the sample week, visit the modern art museum on Sunday 20 December because it closes on Mondays and on Tuesdays after a public holiday.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.elmamm.org/visitanos/",
-   "evidence": "Todos los lunes y los martes después de festivo",
-   "note": "Museum closures. Day five of the cost model is Sunday 20 December 2026."
+   "evidence": "Todos los lunes y los martes después de festivo, el Museo cierra sus puertas.",
+   "note": "20 Dec 2026 is a Sunday."
   },
   {
    "id": "colombia-trip-cost:708d7043d7f8",
@@ -1839,15 +1949,15 @@
    "note": "The museum sells admission, subject to exemptions, and is beside Plaza Botero. Model audit of its four admissions: both Bogotá visits, MAMM and San Felipe are included; this museum is excluded. No extra ticket is implied for the plaza."
   },
   {
-   "id": "colombia-trip-cost:f89bc83c7999",
+   "id": "colombia-trip-cost:de9316f4a7b1",
    "slug": "colombia-trip-cost",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "On 30 November 2026, Wingo advertised Cartagena–Bogotá on 25 December from COP 137,750 per person one way.",
-   "kind": "date",
+   "sentence": "For the return to Bogotá, budget Wingo’s advertised Cartagena–Bogotá starting fare on 25 December, from COP 137,750 per person one way.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://www.wingo.com/es/vuelos-de-cartagena-a-bogota",
    "evidence": "CTG–BOG, 25/12/2026: Desde COP137,750",
-   "note": "Mid-range per person COP 4,123,024 + separate CTG–BOG COP 137,750 = 4,260,774; separate Iberia example GBP 698, using 698 × 1.0957 ÷ 0.83504 × 3498.46 = COP 3,204,178.61, gives COP 7,464,952.61 rounded to 7,465,000. International dates differ from December. https://www.iberia.com/gb/cheap-flights/London-Bogota/"
+   "note": "One-way (Ida) calendar, read 30 Nov."
   },
   {
    "id": "colombia-trip-cost:dcd97a9969cb",
@@ -1861,15 +1971,15 @@
    "note": "Reader advice, question or stated inclusion/exclusion of this model; no external price or rule asserted."
   },
   {
-   "id": "colombia-trip-cost:2f945fdd0e07",
+   "id": "colombia-trip-cost:2683178b8492",
    "slug": "colombia-trip-cost",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "On 30 November, Iberia advertised a London–Bogotá return from GBP 698 per person for 15 March to 14 April 2027.",
+   "sentence": "For comparison, Iberia’s London–Bogotá page listed a return from GBP 698 per person for travel between 15 March and 14 April 2027; search your own dates.",
    "kind": "date",
-   "verdict": "ok",
+   "verdict": "unverifiable",
    "source": "https://www.iberia.com/gb/cheap-flights/London-Bogota/",
-   "evidence": "2027-03-15 - 2027-04-14 Return flights from 698 £",
-   "note": "Observed 30 November 2026. The offer refers to spring 2027; the domestic sample is in December 2026."
+   "evidence": "",
+   "note": "iberia.com blocks scripts; not worked around. No other official page gives this fare."
   },
   {
    "id": "colombia-trip-cost:5542d25ac916",
@@ -1993,15 +2103,15 @@
    "note": "Check-Mig is optional. Canada’s country advice https://travel.gc.ca/destinations/colombia confirms onward-ticket checks, the Canadian entry fee with exceptions, and a 180-day calendar-year maximum including extensions. The guide asks travellers to check passport eligibility, without promising any visa exemption."
   },
   {
-   "id": "entry-colombia:93de4f906b56",
+   "id": "entry-colombia:57401ccf1720",
    "slug": "entry-colombia",
    "path": "answer",
-   "sentence": "Check-Mig is optional and free; its electronic window runs from 72 hours to one hour before travel.",
+   "sentence": "Migración Colombia calls Check-Mig optional and free, though Canada tells its citizens to complete it; the electronic window runs from 72 hours to one hour before travel.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
-   "evidence": "de uso no obligatorio",
-   "note": "Description and Costos; same description specifies initial and final hours for optional free pre-registration."
+   "evidence": "Servicio gratuito y en línea, de uso no obligatorio que permite a los viajeros precargar la información relacionada con su viaje hasta con 72 horas de anticipación, o hasta una hora antes del mismo.",
+   "note": "Canada: \"You must complete a free electronic immigration form (Check-Mig) within 72 hours to 1 hour before\" (travel.gc.ca)."
   },
   {
    "id": "entry-colombia:c0bca8c5bc0b",
@@ -2103,15 +2213,26 @@
    "note": "Dual nationality: both passport and card, on entry and departure."
   },
   {
-   "id": "entry-colombia:2834454e52d2",
+   "id": "entry-colombia:45706e04c94e",
+   "slug": "entry-colombia",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Children under 18 who are Colombian nationals, including dual nationals, or Colombian residents need extra documents to leave Colombia: a notarised authorisation in Spanish from any parent not travelling with them, and Canada also lists a birth certificate for Canadian-Colombian children.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "underage Canadian-Colombian dual citizens must present: If under 18 and travelling alone or accompanied by a single parent: an authorization to travel from both parents, written in Spanish and notarized ... and a Colombian birth certificate ... or a long-form Canadian birth certificate",
+   "note": "Resident children: gov.uk entry requirements, \"Children aged 17 and under who have resident status in Colombia ... need a notarised letter of permission from any non-accompanying parents or parent (in Spanish)\"."
+  },
+  {
+   "id": "entry-colombia:a7bb85ea6991",
    "slug": "entry-colombia",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "Migración Colombia describes Check-Mig as optional and free.",
+   "sentence": "Migración Colombia describes Check-Mig as optional and free, but Canada tells its citizens they must complete it, so filling it in is the safer choice.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
-   "evidence": "de uso no obligatorio",
-   "note": "Service description and Costos, also explicit about no charge."
+   "evidence": "Servicio gratuito y en línea, de uso no obligatorio",
+   "note": "Canada: \"You must complete a free electronic immigration form (Check-Mig)\"."
   },
   {
    "id": "entry-colombia:399ee74ba75e",
@@ -2125,15 +2246,15 @@
    "note": "Service description."
   },
   {
-   "id": "entry-colombia:f408065006b0",
+   "id": "entry-colombia:695888a8fc10",
    "slug": "entry-colombia",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "At customs, DIAN’s Form 530 serves a different purpose: one trigger is carrying more than the equivalent of USD 10,000 in cash or monetary instruments.",
+   "sentence": "At customs, DIAN’s Form 530 serves a different purpose: one trigger is entering or leaving Colombia with more than the equivalent of USD 10,000 in cash or monetary instruments.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
-   "evidence": "superior a diez mil dólares",
-   "note": "Form 530, question on declaration conditions, item 2 includes cash and monetary instruments at entry or exit."
+   "evidence": "que el viajero porte al momento de su ingreso o salida del país, sea superior a diez mil dólares de los Estados Unidos de América (USD 10.000) o su equivalente en otras monedas.",
+   "note": ""
   },
   {
    "id": "entry-colombia:d40ae3d3cd1b",
@@ -2147,15 +2268,15 @@
    "note": "Canadian entry fee with exemptions; extension by application is addressed on the same country page."
   },
   {
-   "id": "entry-colombia:e5a713a6a59a",
+   "id": "entry-colombia:709dc2af4082",
    "slug": "entry-colombia",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "The 2026 reciprocity tariff for Canadians is COP 270,000.",
-   "kind": "date",
+   "sentence": "The 2026 immigration control and verification charge for Canadians is COP 270,000.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_0599_2026.htm",
-   "evidence": "CANADIENSES  | $270.000",
-   "note": "Art. 1 tariff table, COP, 2026."
+   "evidence": "CONTROL Y VERIFICACIÓN MIGRATORIA EN EL SISTEMA PLATINUM A CIUDADANOS CANADIENSES $270.000",
+   "note": "Resolución 599 de 2026 UAEMC."
   },
   {
    "id": "entry-colombia:9369f35a87b6",
@@ -2202,15 +2323,15 @@
    "note": "Límite de tiempo gives 180 days and the period."
   },
   {
-   "id": "entry-colombia:b90d7ff85fbc",
+   "id": "entry-colombia:8f9885d6e9fa",
    "slug": "entry-colombia",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "Apply while your entry permit is valid.",
+   "sentence": "Apply at least five working days before your current permit expires.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga",
-   "evidence": "PIP vigente al momento de la solicitud",
-   "note": "Requisitos y documentación, current entry permit required at application."
+   "evidence": "La solicitud debe realizarse 5 días hábiles antes del vencimiento del PIP.",
+   "note": ""
   },
   {
    "id": "entry-colombia:678b3b5696e3",
@@ -2477,15 +2598,15 @@
    "note": "Editorial booking or safety advice, not a claim about any session time or service availability."
   },
   {
-   "id": "festivals-and-events-colombia:64397798507c",
+   "id": "festivals-and-events-colombia:7105822bf946",
    "slug": "festivals-and-events-colombia",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "EXPECTED in 2027: Popayán’s five Holy Week processions traditionally take place Tuesday through Saturday before Easter, which corresponds to 23–27 March 2027.",
+   "sentence": "Popayán’s five Holy Week processions traditionally take place Tuesday through Saturday before Easter, which corresponds to 23–27 March 2027.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.unesco.org/archives/multimedia/document-318",
-   "evidence": "Tuesday to the Saturday before Easter",
-   "note": "UNESCO Archives names five processions. The USCCB calendar gives Easter Sunday as 28 March 2027, so the preceding Tuesday–Saturday falls on 23–27 March. No local 2027 programme was confirmed."
+   "evidence": "From the Tuesday to the Saturday before Easter, between 8 p.m. and 11 p.m., a series of processions take place. The five processions",
+   "note": "Easter Sunday 2027 = March 28, 2027 (bible.usccb.org/bible/readings/032827.cfm); Tue 23 – Sat 27 March."
   },
   {
    "id": "festivals-and-events-colombia:dd71344b6997",
@@ -2499,6 +2620,17 @@
    "note": "The organiser’s schedule still displays 2026. Compare UNESCO’s tradition description at https://ich.unesco.org/en/RL/processions-of-holy-week-in-popayan-00259."
   },
   {
+   "id": "festivals-and-events-colombia:f38c8e14f3a4",
+   "slug": "festivals-and-events-colombia",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Canada advises against non-essential travel to the city of Popayán and against all travel to the rest of Cauca, says to reach the city only by air, and reports dozens of attacks in Cauca and Valle del Cauca in late April 2026.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "Avoid all travel ... Cauca, excluding the city of Popayan ... Avoid non-essential travel ... city of Popayan ... If you intend to travel to any of the above excluded areas, do so by air. ... in late April 2026, dozens of terrorist attacks occurred in Cauca and Valle del Cauca departments",
+   "note": ""
+  },
+  {
    "id": "festivals-and-events-colombia:2501d8ed0f2b",
    "slug": "festivals-and-events-colombia",
    "path": "sections[4].paragraphs[0]",
@@ -2510,15 +2642,15 @@
    "note": "The organiser describes an annual window."
   },
   {
-   "id": "festivals-and-events-colombia:d4b2a3e4ee89",
+   "id": "festivals-and-events-colombia:0a02684f1302",
    "slug": "festivals-and-events-colombia",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "These expected festival windows do not confirm a specific procession route, parade session or ticket.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Question or editorial advice about what to book. No separate factual claim."
+   "sentence": "Cali is outside Canada’s regional advisories, but Canada lists explosive and firearm attacks in the city in 2025 and asks travellers to be particularly vigilant at public celebrations.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "Valle del Cauca, excluding the cities of: Buga Cali Palmira ... on June 10, 2025, several attacks occurred using explosives and firearms in the departments of Cauca and Valle del Cauca, including Cali ... Be particularly vigilant during: civic holidays public celebrations",
+   "note": "Cali is excluded from the avoid-non-essential list, so only the countrywide high-caution level applies."
   },
   {
    "id": "festivals-and-events-colombia:bd79ca9b3e08",
@@ -2730,6 +2862,17 @@
    "note": "Both directions and both stops are displayed in the route schedules."
   },
   {
+   "id": "first-trip-colombia:c11a17d11bb9",
+   "slug": "first-trip-colombia",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "The section from San Diego to your hotel is a separate journey: book that taxi by app or through your hotel rather than hailing one, as Canada advises, and avoid arriving on foot after dark.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "Avoid hailing taxis on the street; Only use reputable taxi companies through establishments such as hotels or a ride-sharing app; Avoid travelling alone after dark",
+   "note": ""
+  },
+  {
    "id": "first-trip-colombia:39a455e795ce",
    "slug": "first-trip-colombia",
    "path": "sections[2].paragraphs[1]",
@@ -2851,26 +2994,37 @@
    "note": "Suggested timing for a reader to review advisories."
   },
   {
-   "id": "health-and-safety-colombia:2253eed377a1",
+   "id": "health-and-safety-colombia:88bc5b0cee68",
    "slug": "health-and-safety-colombia",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "Canada advises against all travel within 50 km of Venezuela except Cúcuta, within 100 km of Panama, and within 50 km of Ecuador except the Ipiales crossing.",
-   "kind": "rule",
+   "sentence": "Canada’s avoid-all-travel list is the widest: Arauca; Caquetá except Florencia; Cauca except Popayán; Norte de Santander except Cúcuta; Chocó except Bahía Solano, Capurganá and Nuquí; González and Río de Oro in Cesar; the port of Tumaco and the city of Buenaventura; and land within 50 km of Venezuela (except Cúcuta), within 100 km of Panama and within 50 km of Ecuador (except the Ipiales crossing).",
+   "kind": "number",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/colombia",
-   "evidence": "within 100 km of the border with Panama",
-   "note": "Regional risks lists each of the three distances and exclusions. The revised following sentence gives the non-essential-travel category."
+   "evidence": "Arauca; Caquetá, excluding the city of Florencia; Cauca, excluding the city of Popayan; Cesar, in the municipalities of González and Río de Oro; Chocó, excluding the towns of: Bahía Solano Capurganá Nuquí; within 50 km of the border with Venezuela, excluding the city of Cúcuta; within 100 km of the border with Panama; within 50 km of the border with Ecuador, excluding the border crossing at Ipiales; Norte de Santander, excluding the city of Cúcuta; the Port of Tumaco and the city of Buenaventura",
+   "note": ""
   },
   {
-   "id": "health-and-safety-colombia:e601640cd7c3",
+   "id": "health-and-safety-colombia:36867cf4a94b",
    "slug": "health-and-safety-colombia",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "It advises against non-essential travel to Cúcuta, the city of Ipiales and the Ipiales crossing.",
+   "sentence": "It advises against non-essential travel to Cúcuta, Florencia, Popayán, the city of Ipiales and the Ipiales crossing; Nariño except Pasto; Valle del Cauca except Cali, Buga and Palmira; Meta except Caño Cristales and Villavicencio; Putumayo, Guainía, Guaviare, Vaupés and Vichada; Paramillo park in Córdoba; and parts of Antioquia and Amazonas.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/colombia",
-   "evidence": "city of Ipiales and Ipiales border crossing",
-   "note": "Regional advisory, also includes Cúcuta."
+   "evidence": "Amazonas, within 20 km of the border with Peru ... Antioquia, the area along the border with Choco ... Córdoba, in the Paramillo National Natural Park; city of Cúcuta; city of Florencia; city of Ipiales and Ipiales border crossing; city of Popayan; Guainía; Guaviare; Meta, excluding: Caño Cristales, city of Villavicencio; Nariño, excluding the city of Pasto; Putumayo ... Valle del Cauca, excluding the cities of: Buga Cali Palmira; Vaupés; Vichada",
+   "note": "The three Chocó towns on the same list are given in the next section of the guide."
+  },
+  {
+   "id": "health-and-safety-colombia:98834b9c9ed1",
+   "slug": "health-and-safety-colombia",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The UK advises against all but essential travel to further areas, including western Valle del Cauca and western Cauca, Jamundí, southern Córdoba and Bolívar, and Antioquia’s Urabá and Bajo Cauca, and against using the Colombia–Venezuela land crossings.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/regional-risks",
+   "evidence": "the western part of Valle del Cauca Department, including Buenaventura; the municipality of Jamundí, Valle del Cauca; the western part of Cauca Department ... the southern part of Córdoba Department; the Urabá and Bajo Cauca regions of Antioquia Department; the southern part of Bolívar Department ... You should not use any of the Colombia-Venezuela land crossings.",
+   "note": ""
   },
   {
    "id": "health-and-safety-colombia:43c0a61e0d58",
@@ -2884,15 +3038,15 @@
    "note": "Zones formellement déconseillées, border paragraphs and Cali road paragraph."
   },
   {
-   "id": "health-and-safety-colombia:68516ade44e4",
+   "id": "health-and-safety-colombia:258196470177",
    "slug": "health-and-safety-colombia",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "The UK advises against using the Colombia–Venezuela land crossings.",
+   "sentence": "US travellers should also read the State Department advisory.",
    "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/colombia/regional-risks",
-   "evidence": "Colombia-Venezuela land crossings",
-   "note": "Colombia-Venezuela border section advises against using any crossing."
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Pointer to another advisory; travel.state.gov blocks scripts."
   },
   {
    "id": "health-and-safety-colombia:df43e4331705",
@@ -2948,6 +3102,17 @@
    "source": "https://www.auswaertiges-amt.de/de/service/laender/kolumbien-node/kolumbiensicherheit-201516",
    "evidence": "zwischen Nationalpark Utría und Punta Arusi",
    "note": "Sicherheit, nonformal discouraged regions; also explicitly excepts Bahía Solano."
+  },
+  {
+   "id": "health-and-safety-colombia:564c974a123b",
+   "slug": "health-and-safety-colombia",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Do not hail taxis on the street: use a pre-booked, app-booked or hotel-booked ride, check the plate and driver, and at Bogotá’s El Dorado airport use only the authorised taxis.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Do not hail taxis on the street. There are authorised taxi booths at most airports in Colombia. Bogotá’s El Dorado International Airport only allows authorised taxis to pick up passengers at its terminals.",
+   "note": ""
   },
   {
    "id": "health-and-safety-colombia:643b48222bb2",
@@ -3159,6 +3324,17 @@
    "note": "France Diplomatie, Sécurité > Medellín lists the neighbourhoods around the stadium, with Estadio metro identified in parentheses. Hotel confirms its proximity."
   },
   {
+   "id": "medellin:523f9b088872",
+   "slug": "medellin",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Keep your phone and camera out of sight on busy streets, accept nothing from strangers, and have the restaurant or an app book the evening ride home instead of hailing a taxi.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "Keep cell phones, cameras and other electronic equipment out of sight ... Avoid hailing taxis on the street; Only use reputable taxi companies through establishments such as hotels or a ride-sharing app",
+   "note": ""
+  },
+  {
    "id": "medellin:a5b938eea19c",
    "slug": "medellin",
    "path": "sections[1].paragraphs[1]",
@@ -3346,15 +3522,15 @@
    "note": "Advice to consult the individual card contract; no fee or legal entitlement asserted."
   },
   {
-   "id": "money-colombia:1d66115ebc35",
+   "id": "money-colombia:2a043e1a43e3",
    "slug": "money-colombia",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "DIAN lists cash or monetary instruments over the equivalent of USD 10,000 among the conditions for its traveller declaration.",
+   "sentence": "DIAN lists cash or monetary instruments over the equivalent of USD 10,000, carried when entering or leaving Colombia, among the conditions for its traveller declaration.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
-   "evidence": "greater than USD 10,000",
-   "note": "DIAN lists cash and/or securities carried into or out of Colombia by a traveller or family unit. Foreign currency equivalence applies."
+   "evidence": "que el viajero porte al momento de su ingreso o salida del país, sea superior a diez mil dólares de los Estados Unidos de América (USD 10.000) o su equivalente en otras monedas.",
+   "note": ""
   },
   {
    "id": "money-colombia:613e9ebf6fb0",
@@ -3390,15 +3566,15 @@
    "note": "Menu currency is pesos colombianos."
   },
   {
-   "id": "money-colombia:c5935eb1c288",
+   "id": "money-colombia:fd766da978f9",
    "slug": "money-colombia",
    "path": "faqs[3].a",
-   "sentence": "Review DIAN form 530 and its conditions before crossing the border.",
+   "sentence": "Review DIAN form 530 and its conditions before you enter or leave Colombia.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
-   "evidence": "Travelers Form 530",
-   "note": "DIAN explains incoming and outgoing declarations above the threshold."
+   "evidence": "Declaración de Equipaje, de Dinero o Títulos representativos de Dinero – Viajeros Formulario 530 ... al momento de su ingreso o salida del país",
+   "note": ""
   },
   {
    "id": "salento-and-cocora:2197b6bcc279",
@@ -3443,6 +3619,17 @@
    "source": "",
    "evidence": "",
    "note": "Suggested stay."
+  },
+  {
+   "id": "salento-and-cocora:81a85639b9df",
+   "slug": "salento-and-cocora",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Make the road journey to Salento in daylight: the UK advises avoiding driving at night and reports armed robberies on buses.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Avoid driving at night, which can be particularly hazardous. ... There have been several recent incidents of armed robbery on buses.",
+   "note": ""
   },
   {
    "id": "salento-and-cocora:9ba5b13e135e",
@@ -3522,26 +3709,48 @@
    "note": "San Andres, Island, climateMonth; rainunit mm. January–April respectively 77, 38, 24, 33. May 131 and December 140. datab/datae are 1971 and 2000."
   },
   {
-   "id": "san-andres:e97255f19467",
+   "id": "san-andres:15a9c0d6c53f",
    "slug": "san-andres",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "The standard 2026 charge for a non-resident adult tourist is COP 153,000, including COP 116,000 for the card and COP 37,000 for tourist infrastructure.",
+   "sentence": "The standard 2026 charge for a non-resident tourist is COP 153,000, including COP 116,000 for the card and COP 37,000 for tourist infrastructure.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://tic.sanandres.gov.co/index.php/gobernacion/normatividad/decretos/21021-decreto-0010-reajusta-valor-de-la-tarjeta-de-turismo/file",
-   "evidence": "VALOR TARIFA TARJETA PARA EL AÑO 2026",
-   "note": "Scanned original, page 1, Article 1: the last row of the table gives $153,000; the two component rows immediately above it give $116,000 and $37,000. The preceding recitals address inclusion. Individual exemptions are separate."
+   "evidence": "VALOR TARJETA DE TURISMO 2026 $116,000 / CONTRIBUCION PARA EL USO DE LA INFRAESTRUCTURA PUBLICA TURISTICA 2026 $37,000 / VALOR TARIFA TARJETA PARA EL AÑO 2026 $153,000",
+   "note": "Scanned decree 0010 of 8 Jan 2026, read from page image."
   },
   {
-   "id": "san-andres:1974e90a1702",
+   "id": "san-andres:f207800a5cf2",
    "slug": "san-andres",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "The law includes the charge in the price of a return air or sea ticket or a tour package.",
+   "sentence": "The 2026 ordinance exempts officials, police and military on duty, diplomats, certain health professionals and clergy; it lists no exemption by age, so budget for children too unless your carrier confirms otherwise.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.asambleasai.gov.co/filedownload/show/title/ordenanza-001-de-2026",
+   "evidence": "ARTÍCULO 472. EXCEPCIONES. Quedan exentos del pago de tarjeta de turismo ...: 1. Los Servidores Públicos Nacionales ... 2. Los integrantes de las fuerzas militares o de policía, que ingresen en ejercicio de sus funciones. 3. Los Diplomáticos acreditados ... 4. Los profesionales especializados de la salud",
+   "note": "Scanned ordinance p.149 read from image; numeral 5 (clergy) added by Ordenanza 003/2026 (asambleasai fileid 1152): \"Los Clérigos, ministros y Religiosas\". No age exemption in art. 472."
+  },
+  {
+   "id": "san-andres:f44edbdeb258",
+   "slug": "san-andres",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The ordinance requires the charge to be included in the price of the air or sea ticket or the tour package.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.asambleasai.gov.co/filedownload/show/title/ordenanza-001-de-2026",
-   "evidence": "el tiquete aéreo o marítimo",
-   "note": "Art.483 requires package or transport ticket inclusion; Decree 0010 article 1 para.1 specifies return ticket."
+   "evidence": "ARTÍCULO 483. INCLUSIÓN DENTRO DE LOS PLANES Y PAQUETES TURÍSTICOS. El valor de la Tarjeta de Turismo y de la Contribución ... deberán estar incluidos dentro del paquete turístico, el tiquete aéreo o marítimo",
+   "note": "Scanned ordinance p.151, read from image."
+  },
+  {
+   "id": "san-andres:2eac6601cc3e",
+   "slug": "san-andres",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "A card is valid only until 31 December of the year it was issued.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.asambleasai.gov.co/filedownload/show/title/ordenanza-001-de-2026",
+   "evidence": "ARTÍCULO 484. VIGENCIA. Las tarjetas de turismo expedidas ... solo podrán usarse para el ingreso ... hasta el 31 de diciembre del año en el cual fueron expedidas.",
+   "note": "Scanned ordinance p.151, read from image."
   },
   {
    "id": "san-andres:fa3c610e3252",
@@ -3643,6 +3852,17 @@
    "note": "Calabazo access: 35 minutes by private car or local bus. Zaino access: 45 minutes by private car. Both are road timings."
   },
   {
+   "id": "santa-marta:b753ba24a886",
+   "slug": "santa-marta",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Canada notes that roadblocks have closed parts of this road (Route 90) in the past; check access on the morning you travel.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "In the past, parts of the Troncal del Caribe (Route 90) have been closed due to roadblocks. Route 90 is used to access Tayrona National Park.",
+   "note": ""
+  },
+  {
    "id": "santa-marta:fa5ddf417af3",
    "slug": "santa-marta",
    "path": "sections[2].paragraphs[2]",
@@ -3663,6 +3883,17 @@
    "source": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/municipios-riesgo-fiebre-amarilla.pdf",
    "evidence": "Santa Marta Alto Riesgo",
    "note": "MinSalud, municipal register dated 31 March 2026, municipality 47001, Magdalena. Table independently opened by health reviewer; browser table row checked against dated header."
+  },
+  {
+   "id": "santa-marta:20caebe69ad8",
+   "slug": "santa-marta",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Save the directions before the journey, and book evening taxis through your accommodation or an app rather than hailing one on the street.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Use licensed telephone or internet-based taxi services whenever possible or book through your hotel. Many restaurants in Colombia will book a taxi for you. Do not hail taxis on the street.",
+   "note": ""
   },
   {
    "id": "santa-marta:4304157778a1",
@@ -3742,15 +3973,15 @@
    "note": "Editorial recommendation, question or itinerary label. Underlying context checked: Villa Alta publishes the check-in limit and offers advance contact. It does not promise late check-in."
   },
   {
-   "id": "solo-female-travel-colombia:850dfa35d64a",
+   "id": "solo-female-travel-colombia:ddf7b5ae2378",
    "slug": "solo-female-travel-colombia",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Book a car through your accommodation or a recognised service and match driver and vehicle details.",
+   "sentence": "Book a car through your accommodation or a recognised service and match driver and vehicle details; do not hail taxis on the street.",
    "kind": "rule",
-   "verdict": "general",
-   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
-   "evidence": "",
-   "note": "Editorial recommendation, question or itinerary label. Underlying context checked: FCDO lists licensed taxis and hotel bookings; Canada recommends noting the plate and driver name: https://travel.gc.ca/destinations/colombia. Matching the car is advice."
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "Avoid hailing taxis on the street; Only use reputable taxi companies through establishments such as hotels or a ride-sharing app",
+   "note": ""
   },
   {
    "id": "solo-female-travel-colombia:fc79ffd57c5c",
@@ -3885,15 +4116,26 @@
    "note": "Editorial recommendation, question or itinerary label. Underlying context checked: The ticket heading presupposes real ticket sales. The official page describes its admission counter."
   },
   {
-   "id": "tayrona:b4b146e645c6",
+   "id": "tayrona:7d8003544166",
    "slug": "tayrona",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "For a land entrance, buy your ticket at the gate on the day, while places last.",
+   "sentence": "For a land entrance, buy your ticket at the gate on the day, while places last: Tayrona has no reservation system.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.parquesnacionales.gov.co/viaja-por-nuestros-parques/",
-   "evidence": "diariamente en la taquilla",
-   "note": "PNNC reservation exception for Tayrona: same-day counter sales, no advance reservation; capacity varies by attraction."
+   "evidence": "En el caso del Parque Tayrona, no aplica la consulta previa de cupos ni el sistema de reservas. La disponibilidad de tickets depende exclusivamente de las entradas que se venden diariamente en la taquilla.",
+   "note": ""
+  },
+  {
+   "id": "tayrona:40bdc0a4c1c5",
+   "slug": "tayrona",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Transport, guides, meals and lodging are bought separately from operators and are not part of the park fee.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-tayrona/",
+   "evidence": "Los servicios de guianza, interpretación, transporte, alojamiento, restaurante y pasadía se contratan y pagan directamente con agencias u operadores turísticos avalados. No hacen parte de la tarifa de ingreso.",
+   "note": ""
   },
   {
    "id": "tayrona:3da8c19c0b67",
@@ -3938,6 +4180,17 @@
    "source": "https://www.parquesnacionales.gov.co/wp-content/uploads/2026/02/RESOLUCION-551-DE-2025-ACTUALIZA-EL-VALOR-DERECHOS-DE-INGRESO-Y-SERVICIOS-COMPLEMENTARIOS-A-LAS-AREAS-PROTEGIDAS.pdf",
    "evidence": "Sector Bahía Concha. (Todo el año)",
    "note": "Art. 6: that row intersects the nonresident, non-CAN column at COP 43,500."
+  },
+  {
+   "id": "tayrona:045ac63b799a",
+   "slug": "tayrona",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "The resolution’s exemptions for children under 5 and adults over 62 cover only Colombians, residents and Andean Community nationals; visitors with a disability, Colombian or foreign, are exempt.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.parquesnacionales.gov.co/wp-content/uploads/2026/02/RESOLUCION-551-DE-2025-ACTUALIZA-EL-VALOR-DERECHOS-DE-INGRESO-Y-SERVICIOS-COMPLEMENTARIOS-A-LAS-AREAS-PROTEGIDAS.pdf",
+   "evidence": "Los niños nacionales o extranjeros residentes en Colombia o miembros de la Comunidad Andina de Naciones menores de 5 años, y los adultos nacionales o extranjeros mayores de 62 años residentes en Colombia o miembros de la Comunidad Andina ... 7. Los Nacionales o Extranjeros en condición de discapacidad.",
+   "note": ""
   },
   {
    "id": "tayrona:dd1fcfe22cf7",
@@ -4028,6 +4281,17 @@
    "note": "Horario, Calabazo rows are identical in both seasons: enter 06:00–13:00, leave by 17:00."
   },
   {
+   "id": "tayrona:80fc46e7eb8b",
+   "slug": "tayrona",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Bahía Concha takes entries 7 a.m.–2 p.m. with exit by 6 p.m. in high season, and 7 a.m.–3 p.m. with exit by 5 p.m. in low season.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-tayrona/",
+   "evidence": "Temporada alta: ... Bahía Concha: ingreso 7:00 am a 2:00 pm. Salida 6:00 pm. ... Temporada baja: ... Bahía Concha: ingreso 7:00 am a 3:00 pm. Salida: 5:00 pm",
+   "note": ""
+  },
+  {
    "id": "tayrona:7a32d806287c",
    "slug": "tayrona",
    "path": "sections[2].paragraphs[1]",
@@ -4072,15 +4336,15 @@
    "note": "Art. 2 para. 2: park in a high/very-high-risk zone, certificate before admission and vaccination ten days or more before travel. Art. 2.3 and paragraph 2, judiciary HTML."
   },
   {
-   "id": "tayrona:c803a470d732",
+   "id": "tayrona:a225bea32764",
    "slug": "tayrona",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "The health ministry listed Santa Marta as high risk on 31 March 2026.",
+   "sentence": "The health ministry listed Santa Marta as high risk on 31 March 2026, and the park authority’s 2025 notice applies the ten-day rule to Colombian and foreign visitors to its parks.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/municipios-riesgo-fiebre-amarilla.pdf",
-   "evidence": "47001 Magdalena Santa Marta Alto Riesgo",
-   "note": "Table updated 31 March 2026, row 47001 (municipal code, department, place, classification). The source does not establish November gate practice."
+   "source": "https://www.parquesnacionales.gov.co/sala-prensa/boletines/nuevo-requisito-para-visitar-nuestros-parques/",
+   "evidence": "ahora es obligatorio que la vacuna contra la fiebre amarilla haya sido aplicada al menos 10 días antes del ingreso a las áreas protegidas ... Esta medida aplica para visitantes nacionales y extranjeros",
+   "note": "MinSalud list \"a 31 de marzo de 2026\": \"47001 Magdalena Santa Marta Alto Riesgo\"."
   },
   {
    "id": "tayrona:e6f66ba2fe77",
@@ -4160,15 +4424,26 @@
    "note": "Editorial recommendation, question or itinerary label. Underlying context checked: Bogotá airport explains its public transport. Daylight and luggage considerations are advice. Authorised taxi guidance: https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security"
   },
   {
-   "id": "transport-colombia:fe2a27e7ed28",
+   "id": "transport-colombia:90e123c51afe",
    "slug": "transport-colombia",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "With luggage or a late arrival, use a pre-booked car and match the vehicle to the booking.",
+   "sentence": "With luggage or a late arrival, use a pre-booked car and match the vehicle to the booking, or take only an authorised taxi at the terminal.",
    "kind": "rule",
-   "verdict": "general",
+   "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
-   "evidence": "",
-   "note": "Editorial recommendation, question or itinerary label. Underlying context checked: FCDO describes licensed taxi services and authorised airport taxis. Luggage and matching details are advice."
+   "evidence": "Only use pre-booked taxis. ... There are authorised taxi booths at most airports in Colombia. Bogotá’s El Dorado International Airport only allows authorised taxis to pick up passengers at its terminals.",
+   "note": ""
+  },
+  {
+   "id": "transport-colombia:ed9a167982e4",
+   "slug": "transport-colombia",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "In the cities, book taxis by app, phone or through your hotel rather than hailing one on the street.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Use licensed telephone or internet-based taxi services whenever possible or book through your hotel. Many restaurants in Colombia will book a taxi for you. Do not hail taxis on the street.",
+   "note": ""
   },
   {
    "id": "transport-colombia:5300b30f29b9",
@@ -4314,6 +4589,17 @@
    "note": "Airport → central city hotels (one way); published duration is 15–30 minutes on the same page."
   },
   {
+   "id": "transport-colombia:59ffdef99fd5",
+   "slug": "transport-colombia",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Plan road journeys in daylight: the UK reports armed robberies on buses and advises against travelling at night.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "There have been several recent incidents of armed robbery on buses. ... Avoid travelling on your own or at night",
+   "note": ""
+  },
+  {
    "id": "transport-colombia:76470d4dd612",
    "slug": "transport-colombia",
    "path": "faqs[0].a",
@@ -4356,6 +4642,17 @@
    "source": "https://hotelaz.com.co/",
    "evidence": "240.975 por noche (+impuestos y cargos)",
    "note": "Habitación doble, maximum two persons."
+  },
+  {
+   "id": "where-to-stay-colombia:afd3c2c4de03",
+   "slug": "where-to-stay-colombia",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The UK reports armed robberies of British nationals in La Candelaria, so book a door-to-door ride for any arrival or return after dark.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "British nationals have been robbed at gunpoint in the Candelaria area of Bogotá ... Only use pre-booked taxis.",
+   "note": ""
   },
   {
    "id": "where-to-stay-colombia:c2b0eda0cb67",
