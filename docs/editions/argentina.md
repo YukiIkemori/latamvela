@@ -1,5 +1,32 @@
 # Argentina edition log
 
+## Translation draft · 30 November 2026
+
+Branch `codex/argentina-translation`. Source English commit `558569a588224a3f97e31439f3b52da8f8e6b636`. Compared all 21 English articles with main at `0ffee3b68a000feaa6ae2c7c52dff9f5ad489498`. Each language contains 21 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
+
+The cross-language checks cover ARS and foreign-currency comparisons, the nationality of the passport holder, departure country, destination, regional advisory scope, and per-person and shared prices.
+
+All 294 article overlays and 14 country hubs rendered. Normal generate/validate passed with 420 pages, 244 indexable. Hungarian has three structural errors from two English clauses. The validator parses the child age range 4–11 as April dates and a 50-minute tour as a second ARS amount. The Hungarian states ages 4–11, a tariff ending 30 April 2027, ARS 37,000 and a 50-minute visit. These findings remain for independent review.
+
+The structural checker and number-format patch check ran separately for every language. Structural warnings include lexical negation or number-expression candidates. Register and language detections are reported as candidates. Independent review and publication decisions remain pending.
+
+| Language | Guides | Errors | Structural warnings | Number patches | Short | Register candidates | Other-language candidates |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 21 | 0 | 6 | 0 | 0 | 0 | 0 |
+| fr | 21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| it | 21 | 0 | 19 | 0 | 0 | 0 | 0 |
+| es | 21 | 0 | 9 | 0 | 0 | 13 | 0 |
+| sv | 21 | 0 | 3 | 0 | 0 | 0 | 0 |
+| nl | 21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| da | 21 | 0 | 3 | 0 | 0 | 42 | 0 |
+| no | 21 | 0 | 6 | 0 | 0 | 0 | 0 |
+| fi | 21 | 0 | 9 | 0 | 0 | 0 | 0 |
+| pl | 21 | 0 | 4 | 0 | 0 | 0 | 0 |
+| pt | 21 | 0 | 9 | 0 | 0 | 0 | 0 |
+| cs | 21 | 0 | 15 | 0 | 0 | 0 | 0 |
+| hu | 21 | 3 | 6 | 0 | 0 | 42 | 0 |
+| ro | 21 | 0 | 0 | 0 | 0 | 0 | 0 |
+
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
 **Status: all 21 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `cc53dbd`. Merged in [PR #10](https://github.com/YukiIkemori/latamvela/pull/10) as `c1661ec` (c1661ec54d5153da38b228f437057ee151f750c3); translation starts from it.
