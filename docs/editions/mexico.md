@@ -1,5 +1,34 @@
 # Mexico edition log
 
+## 2026-11-30 Translation precheck and review (Claude)
+
+**Status: all 14 languages `reviewed`** (23 guide overlays each and the country hub; `reviewedAt` 2026-11-30). `liveLanguages` stays `["en"]`, so the translated pages are built noindex until Yuki adds a language. Translator: ChatGPT (Codex), draft PR #48 from English `1574c00` (Mexico English unchanged since). Reviewer: Claude (main account), the Colombia method with the strict counting rule, planning two full reviews from the start.
+
+Method: mechanical checks (0 errors; the es/da/hu register candidates were all false positives) -> one full-fidelity reviewer per language over all 23 guides and country.json, with the misreading list from Chile, Brazil and Colombia -> a second full review per language by a new worker that first checked every misread English sentence found in round 1 in its own language -> one fresh reviewer per language: 150-row residual sample (seed `4417`; at most 5 real errors and at most 1 booking-critical, every meaning change counted) plus a sweep of every title, description and searchIntent and of the round-2 misreadings. German, Czech and Danish failed that sample and got a third full review and a new sample (seeds `5525`, `5524`, `5523`). Two cross-language checks then took every booking-critical sentence found by any sample or third review into all other languages.
+
+| Language | Review 1 (booking) | Review 2 (booking) | Sample 4417 | Review 3 (booking) | Resample | Result |
+| --- | ---: | ---: | --- | ---: | --- | --- |
+| de | 41 (15) | 42 (17) | 6 (1) fail | 6 (3) | 5525: 5 (0) | pass (at limit) |
+| fr | 38 (12) | 23 (7) | 2 (1) | | | pass |
+| it | 31 (14) | 37 (16) | 2 (1) | | | pass |
+| es | 20 (3) | 34 (21) | 2 (1) | | | pass |
+| sv | 47 (23) | 24 (11) | 2 (0) | | | pass |
+| nl | 11 (9) | 31 (23) | 2 (0) | | | pass |
+| da | 42 (13) | 63 (40) | 3 (2) fail | 16 (5) | 5523: 0 (0) | pass |
+| no | 30 (5) | 45 (19) | 0 (0) | | | pass |
+| fi | 25 (13) | 16 (3) | 3 (1) | | | pass |
+| pl | 37 (20) | 30 (17) | 1 (1) | | | pass |
+| pt | 20 (6) | 37 (27) | 5 (0) | | | pass (at limit) |
+| cs | 25 (6) | 32 (13) | 5 (3) fail | 35 (9) | 5524: 1 (0) | pass |
+| hu | 25 (8) | 17 (7) | 3 (1) | | | pass |
+| ro | 29 (14) | 30 (19) | 1 (0) | | | pass |
+
+Sweeps and cross-language checks after the samples fixed about 220 more strings (2-17 per language in the sweeps; 0-8 per language in each cross-language check).
+
+Recurring misreadings (check these in the next country): "MXN 530 before transport, guiding or food" and every other "before X" in a price total rendered as a time instead of "excluding"; "return transport / a return transfer / a Mexico City return / ordinary adult visitor return / Reserve a return from Valladolid" (round trip) read as the way back, and "arrange the return / ride back" (to the hotel) read as the trip home; directions added to neutral items ("Cancún airport coach", "Its airport services connect with", "airport pickup", "Which airport should my transfer use?", "a Mexico City ticket", "the Chetumal transfer", "Oaxaca airport transfers", "Can I use the Playa coach to reach a Cancún flight?"); "Felipe Ángeles (NLU) needs its own pickup" read as a ride to NLU; "Canada says to carry the record", "The UK says to be very cautious after dark", "Germany says to avoid second- and third-class buses", "France asks visitors to keep close to the Zócalo" softened to "recommends"; "for two sharing a room / six shared hotel nights" read as a dorm; "The nine-night mid-range total of MXN 20,830 each" read as a nightly rate; "Its web package ... includes American breakfast at MXN 1,000" (the price belongs to the package); "Choosing MXN alone does not settle either fee" (settle = remove); "An early reserved return transfer" read as booked early; "Playa is one hour ahead of Valladolid" read as distance; "outward trip" read as leaving the country; "interterminal hours"; "the Moon Pyramid closed until further notice" put in the past; "Before buying a long return ticket" (= for a long stay); "Plan the southern arrival" read as arriving from the south; "Book a daylight ADO coach" read as booking in daylight; "exposed" paths (no shade) read as unprotected; "Keep this route on the west side of Oaxaca" read as a fact about Highway 190; "service" (charge) read as serving; "ride-hailing apps" shortened to "apps"; short fields dropping "festivals", "right", "named", "Peninsula", "real", "Great", "medical", "entry", "tourist" and "season".
+
+Checker note: the currency check reads "MXN 950 per adult in 2026 and MXN 1,050 in 2027" (bacalar) as three MXN amounts; Hungarian passes only with "MXN 950, 2026-ban; 2027-ben MXN 1050".
+
 ## Translation draft · 30 November 2026
 
 Branch `codex/mexico-translation`. Source English commit `1574c009ddc253a16e8b6fd50ebd6ddf18f4e98f`. Compared all 23 English articles with main at `dd507ca6f0fbed973b6fcee9f702cf3e5c00f1f0`. Each language contains 23 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
