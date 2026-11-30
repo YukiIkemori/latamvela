@@ -8,7 +8,7 @@
  "description": "Tervezze meg az étkezéseket régiónként, santiagói étlappéldákkal, egy chiloéi kagylós étellel és a Rapa Nui eltérő főzési hagyományaival.",
  "searchIntent": "Tervezze meg az étkezéseket régiónként, santiagói étlappéldákkal, egy chiloéi kagylós étellel és a Rapa Nui eltérő főzési hagyományaival.",
  "intro": "Az empanada egy santiagói ebédhez illik. A curanto más tájhoz és más asztalhoz tartozik. Az ételt a régió kiválasztása után válassza, különösen, ha a kagyló, a magasság vagy egy korai felvétel megváltoztatja a napot.",
- "answer": "Próbáljon empanada de pinót Közép-Chilében, curantót Chiloén, nyárson sült bárányt Patagóniában és szigeti tonhalat a Húsvét-szigeten. Santiagóban egy providenciai étlapon a kis chorrillana CLP 9900.",
+ "answer": "Próbáljon empanada de pinót Közép-Chilében, curantót Chiloén, nyárson sült bárányt Patagóniában és szigeti tonhalat Rapa Nuin. Santiagóban egy providenciai étlapon a kis chorrillana CLP 9900.",
  "duration": "Egy étkezés vagy egy regionális útvonal",
  "base": "Santiago, Chiloé, Patagónia és Rapa Nui",
  "season": "Egész évben",
@@ -33,14 +33,14 @@
   {
    "title": "Délre a szigeti konyhákon át",
    "paragraphs": [
-    "A hagyományos curanto kagylót, húst és burgonyát főz felhevített köveken, gyakran burgonyás ételekkel, például chapalelekkel. A keverék számít annak, aki kerüli a kagylót vagy a húst. Kérdezzen a teljes fazékról, a levesével együtt, ahelyett, hogy a látható tetejéből ítélne. Délebbre a cordero al palo nyárson sült bárány.",
+    "A hagyományos curanto kagylót, húst és burgonyát főz felhevített köveken, gyakran burgonyás ételekkel, például chapalelekkel. Az összetétel fontos annak, aki kerüli a kagylót vagy a húst. Kérdezzen rá a teljes fazék tartalmára, a levével együtt, ahelyett, hogy az étel látható felső rétege alapján ítélne. Délebbre a cordero al palo nyárson sült bárány.",
     "Castróban a városi turisztikai iroda felsorolja a Turismo Pehuén curanto al hoyo kirándulását. Foglalás előtt kérdezze meg az adott elkészítés dátumát, főzőhelyét és hozzávalóit."
    ]
   },
   {
    "title": "Egy sziget és egy sivatag szókincse",
    "paragraphs": [
-    "A Húsvét-szigeten az umu szintén forró köveket használ, a tunu ahi tonhalat, a po'e pedig banános vagy tökös étel. Északon keresse a chairót, egy húsos, burgonyás és kukoricás levest. Ezek külön regionális hagyományok. Egy szigeti étkezést a fogás és a konyha aznapi kínálata köré tervezzen."
+    "Rapa Nuin az umuhoz szintén forró köveket használnak, a tunu ahi fő alapanyaga a tonhal, a po'e pedig banános vagy tökös étel. Északon keresse a chairót, egy húsos, burgonyás és kukoricás levest. Ezek külön regionális hagyományok. Egy szigeti étkezést a fogás és a konyha aznapi kínálata köré tervezzen."
    ]
   }
  ],
@@ -59,7 +59,7 @@
   },
   {
    "q": "Egy santiagói étlapár érvényes San Pedróban is?",
-   "a": "Nem. Mindig azon a helyen használja az étlapot, ahol enni szándékozik."
+   "a": "Nem. Annak a helynek az étlapjából induljon ki, ahol enni szeretne."
   }
  ],
  "food": [
@@ -73,7 +73,7 @@
    "name": "Chairo",
    "description": "Északi leves húsból, burgonyából és kukoricából.",
    "whereToLook": "Kérje északi regionális konyhákban.",
-   "mealPlan": "Legyen a leves egy ebédmegálló."
+   "mealPlan": "Álljon meg ebédidőben egy tányér levesre."
   },
   {
    "name": "Curanto en hoyo",
@@ -83,7 +83,7 @@
   },
   {
    "name": "Cordero al palo",
-   "description": "Lassan nyárson sült bárány.",
+   "description": "Nyárson, lassan sült bárány.",
    "whereToLook": "Patagóniai konyhák, amelyek asadót készítenek.",
    "mealPlan": "Az este megtervezése előtt kérdezze meg a felszolgálás idejét."
   },
@@ -99,7 +99,7 @@
  "sources": [
   {
    "label": "Gennaros · Providencia étlapja",
-   "supports": "A Providencia étlapja, menüajánlatok és feltüntetett árak."
+   "supports": "A providenciai étlap, menüajánlatok és feltüntetett árak."
   },
   {
    "label": "Chile Travel · Regionális ételek",
@@ -136,8 +136,8 @@
    "caption": "Egy összehajtott chilei empanada de pino egy tányéron."
   },
   "food-chile-2": {
-   "alt": "Kagylók egy curantóban, amelyet Chiloén tárnak fel",
-   "caption": "Kagylók egy curantóban, amelyet Chiloén tárnak fel."
+   "alt": "Kagylók egy curanto kibontásakor Chiloén",
+   "caption": "Kagylók egy curanto kibontásakor Chiloén."
   },
   "food-chile-3": {
    "alt": "Marhahúsos cazuela burgonyával és zöldségekkel Valparaísóban",
