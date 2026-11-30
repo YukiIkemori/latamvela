@@ -8,8 +8,8 @@
  "description": "Calcolate dieci giorni a Rio e San Paolo per due persone in una camera. Confrontate i costi locali e aggiungete voli e preventivi degli hotel per le vostre date.",
  "searchIntent": "Costo di un viaggio indipendente in Brasile",
  "intro": "Un pranzo a peso e un breve volo si preventivano in modo diverso. Per questo itinerario di dieci giorni confrontate i pasti e i trasporti già verificabili con le camere e i voli da prenotare per le vostre date.",
- "answer": "Per due persone che dividono la camera, al livello intermedio calcolate R$3.652,70 per cibo, trasporti locali, visite e credito telefonico. Aggiungete nove notti in una camera, due biglietti aerei interni e i voli a lungo raggio. Usando le cifre indicative per camera e volo interno riportate sotto si arriva a circa R$7.300 per due (circa R$3.650 a testa) con il 10% di margine, prima dei voli internazionali. Chiedete un preventivo per le vostre date del 2027 prima di prenotare.",
- "duration": "10 giorni e 9 notti per due adulti in camera condivisa",
+ "answer": "Per due persone che dividono la camera, al livello intermedio calcolate R$3.652,70 per cibo, trasporti locali, visite e credito telefonico. Aggiungete nove notti in una camera, due biglietti aerei interni e i voli a lungo raggio. Usando le cifre indicative per camera e volo interno riportate sotto si arriva a circa R$7.300 per due (circa R$3.650 a testa) con il 10% di margine, voli internazionali esclusi. Chiedete un preventivo per le vostre date del 2027 prima di prenotare.",
+ "duration": "10 giorni e 9 notti per due adulti nella stessa camera",
  "base": "Rio de Janeiro e San Paolo",
  "season": "Arrivo di martedì, al di fuori di festività e grandi eventi.",
  "stayText": "Confrontate cinque notti a Rio e quattro a San Paolo con la cifra indicativa per le camere riportata sopra.",
@@ -23,7 +23,7 @@
    "title": "Dieci giorni in reais",
    "paragraphs": [
     "Il primo subtotale copre due adulti ed esclude camere, voli e margine. Le ultime due righe mostrano un esempio con le cifre indicative per camere e volo interno descritte sotto. Se l’aereo parte tardi, prevedete i pasti fino alla cena del giorno di partenza.",
-    "| Dieci giorni, R$ | Economico | Intermedio | Pasti di fascia superiore |\n| --- | ---: | ---: | ---: |\n| Pasti e bevande | 2.327,65 | 2.816,70 | 3.845,75 |\n| Trasporti locali, inclusi quelli aeroportuali | 432,00 | 432,00 | 432,00 |\n| Corcovado e due musei | 344,00 | 344,00 | 344,00 |\n| Due ricariche telefoniche prepagate | 60,00 | 60,00 | 60,00 |\n| Subtotale locale per due, senza camere e voli | 3.163,65 | 3.652,70 | 4.681,75 |\n| Esempio di camera condivisa, 9 notti | 1.670,00 | 2.110,00 | 2.230,00 |\n| Esempio di volo interno per due | 873,04 | 873,04 | 873,04 |\n| Esempio con volo interno, margine escluso | 5.706,69 | 6.635,74 | 7.784,79 |\n| Margine del 10% | 570,67 | 663,57 | 778,48 |\n| Esempio con volo interno per due | 6.277,36 | 7.299,31 | 8.563,27 |\n| Esempio a persona in camera condivisa | 3.138,68 | 3.649,66 | 4.281,64 |"
+    "| Dieci giorni, R$ | Economico | Intermedio | Pasti di fascia superiore |\n| --- | ---: | ---: | ---: |\n| Pasti e bevande | 2.327,65 | 2.816,70 | 3.845,75 |\n| Trasporti locali, inclusi quelli aeroportuali | 432,00 | 432,00 | 432,00 |\n| Corcovado e due musei | 344,00 | 344,00 | 344,00 |\n| Due ricariche telefoniche prepagate | 60,00 | 60,00 | 60,00 |\n| Subtotale locale per due, senza camere e voli | 3.163,65 | 3.652,70 | 4.681,75 |\n| Esempio di camera per due, 9 notti | 1.670,00 | 2.110,00 | 2.230,00 |\n| Esempio di volo interno per due | 873,04 | 873,04 | 873,04 |\n| Esempio con volo interno, margine escluso | 5.706,69 | 6.635,74 | 7.784,79 |\n| Margine del 10% | 570,67 | 663,57 | 778,48 |\n| Esempio con volo interno per due | 6.277,36 | 7.299,31 | 8.563,27 |\n| Esempio a persona, due in camera | 3.138,68 | 3.649,66 | 4.281,64 |"
    ]
   },
   {
@@ -72,7 +72,7 @@
   },
   {
    "q": "Come aggiorno il budget per il mio viaggio?",
-   "a": "Partite dal subtotale locale. Aggiungete una sola volta i preventivi delle camere condivise e i due biglietti interni con bagaglio. Applicate il margine del 10% alla somma, poi aggiungete il totale internazionale multidestinazione per entrambi gli adulti. Dividete per due per ottenere la cifra a persona."
+   "a": "Partite dal subtotale locale. Aggiungete una sola volta i preventivi della camera che condividete e i due biglietti interni con bagaglio. Applicate il margine del 10% alla somma, poi aggiungete il totale internazionale multidestinazione per entrambi gli adulti. Dividete per due per ottenere la cifra a persona."
   }
  ],
  "food": [],
@@ -118,7 +118,7 @@
   },
   {
    "label": "LATAM Airlines",
-   "supports": "LATAM pubblicizza la rotta da Rio de Janeiro a San Paolo e una tariffa di partenza."
+   "supports": "LATAM pubblicizza la rotta da Rio de Janeiro a San Paolo e una tariffa minima «a partire da»."
   },
   {
    "label": "MetrôRio e AGETRANSP",
