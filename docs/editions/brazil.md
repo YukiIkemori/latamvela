@@ -1,5 +1,32 @@
 # Brazil edition log
 
+## Translation draft · 30 November 2026
+
+Branch `codex/brazil-translation`. Source English commit `1a2a01172c3e3a968160a2178101e9a532ea037c`. Compared all 22 English articles with main at `1574c009ddc253a16e8b6fd50ebd6ddf18f4e98f`. Each language contains 22 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
+
+The cross-language checks cover BRL and foreign-currency comparisons, the nationality of the passport holder, departure country, destination, regional advisory scope, and per-person and shared prices.
+
+The ten-day descriptions distinguish the five nights in Rio and four in São Paulo, consistent with the English itinerary. Two accepted guides use different MASP senior thresholds (over 60 and 60 or older). Recheck the museum rule before publication. The number-format tool can propose changing the aviation identifier SBFI AD 2.2. Keep the identifier verbatim. All 308 article overlays and 14 hubs rendered locally. The normal build and validator passed with 420 pages and 244 indexable.
+
+The structural checker and number-format patch check ran separately for every language. Structural warnings include lexical negation or number-expression candidates. Register and language detections are reported as candidates. Independent review and publication decisions remain pending.
+
+| Language | Guides | Errors | Structural warnings | Number patches | Short | Register candidates | Other-language candidates |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 22 | 0 | 4 | 0 | 0 | 0 | 0 |
+| fr | 22 | 0 | 0 | 1 | 0 | 0 | 0 |
+| it | 22 | 0 | 21 | 1 | 0 | 4 | 0 |
+| es | 22 | 0 | 12 | 1 | 0 | 8 | 0 |
+| sv | 22 | 0 | 10 | 1 | 0 | 0 | 0 |
+| nl | 22 | 0 | 1 | 0 | 0 | 0 | 0 |
+| da | 22 | 0 | 11 | 1 | 0 | 37 | 0 |
+| no | 22 | 0 | 17 | 1 | 0 | 0 | 0 |
+| fi | 22 | 0 | 15 | 1 | 0 | 0 | 0 |
+| pl | 22 | 0 | 10 | 1 | 0 | 0 | 0 |
+| pt | 22 | 0 | 8 | 1 | 0 | 2 | 0 |
+| cs | 22 | 0 | 29 | 1 | 0 | 0 | 0 |
+| hu | 22 | 0 | 11 | 1 | 0 | 59 | 0 |
+| ro | 22 | 0 | 1 | 1 | 0 | 0 | 1 |
+
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
 **Status: all 22 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. `foz-do-iguacu` was accepted on 2026-11-30 after Yuki chose to publish it (see below). Acceptor: Claude, from the precheck head `6d51468`. Merged in [PR #11](https://github.com/YukiIkemori/latamvela/pull/11) as `473bcdd` (473bcdd1d4f601fb1fbbc498aa07131886bb274b); translation starts from it.
