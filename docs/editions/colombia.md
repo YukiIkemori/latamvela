@@ -1,17 +1,149 @@
 # Colombia edition log
 
-## Stage
+## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
-English: assigned to Codex (Yuki, 2026-11-29). Nothing written yet.
+**Status: all 21 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `1faf845`. Translation starts from the merged commit of this PR.
 
-## Start here
+**Measured first** ([audit](../precheck/colombia/audit.md)): verify 60 quotes (seed 6102), 40-claim recheck (seed 20670) 36 agree, 1 miss (fixed), 3 blocked.
 
-- Skill: `.claude/skills/latamvela-write-english/SKILL.md`; rules: `docs/english-edition-rules.md`.
-- Research (checked 2026-11-29): `YukiIkemori/others`, `research/south-america/colombia/` (ten files, `sources.md`
-  holds the source register and open questions; the region README has the editorial order and coverage table).
-  Re-open each official page before using a fact.
-- Branch from the latest `main`; open a draft PR; update this log at handover.
+**Full-text fact check of all 21 guides**, booking-critical guides (entry, health and safety, transport, first trip, money, Tayrona, San Andrés, cost, 7 and 10 days) a second time at depth. About 75 fixes: Canada's full regional advisory lists in the safety guide and the strictest wording in every city, stay and solo guide; Popayán Holy Week no longer recommended; Cali celebrations caution; cash limits both ways, minors' documents, Check-Mig, the COP 270,000 charge named correctly, extension lead time; Tayrona exemptions, gate hours, unlicensed boats, yellow-fever rule for all parks; San Andrés card rules; museum concessions and holiday closures; Cartagena "three nights" title; dated sentences softened; unused sources removed. Cost arithmetic and the 7/10-day night counts recomputed: correct. The changed sentences have ledger verdicts: 438 claims, 327 ok, 109 general, 2 unverifiable, 0 problems.
 
-## Open items
+**Photos and offers.** Photos rely on the precheck's opening of all 84 Commons pages and licences. Viator offers checked by product URL and title only (viator.com blocks scripts).
 
-- See the "Open questions" sections in the research files.
+**Open items (check before booking stays in the text):** US advisory not readable by script (403; the safety guide points US readers to it); Cartagena fortifications tariff PDF unreachable here (COP 38,000 rests on the precheck read); Iberia, LATAM, Wingo fares; El Dorado TuLlave kiosk location (bot wall); date-specific room and transfer totals.
+
+## Independent English precheck · 30 November 2026
+
+PR [#6](https://github.com/YukiIkemori/latamvela/pull/6) is a draft on `codex/colombia-english`. The writing baseline was `63ad7bda486c8240d2369238334fc854c981452d`. The reviewed content and formal claims ledger are at `d155eeb58649d5359a758221cd57fe4593b9a5ce`. Colombia is hidden. All 21 articles are drafted. The last independent sample met the maximum of one miss. Stage 2 remains open for the outstanding booking and park checks. Exact two-person checkout prices and the Tayrona entrance-day procedure remain unverified. The release decision belongs to Claude.
+
+The final ledger accounts for all 369 original claim IDs (169 ok, 102 general, 68 fixed, 12 softened, 18 removed). After edits and re-extraction the ledger contains 411 live claims (300 ok, 111 general). The 120 superseded claims (88 fixed, 13 softened, 19 removed) include intermediate sentences. The table counts the current and superseded sentences separately. A verified calculation or compound statement includes its component sources, conditions and method in the corresponding note. [Claims ledger](../precheck/colombia/english-claims.json)
+
+| Guide | Verified | Editorial | Unverifiable | Fixed | Softened | Removed |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| barranquilla | 7 | 5 | 0 | 1 | 1 | 1 |
+| best-time-colombia | 17 | 4 | 0 | 0 | 1 | 0 |
+| bogota | 10 | 3 | 0 | 3 | 0 | 1 |
+| cartagena | 7 | 2 | 0 | 1 | 0 | 0 |
+| colombia-10-days | 22 | 14 | 0 | 6 | 1 | 0 |
+| colombia-7-days | 17 | 15 | 0 | 4 | 0 | 0 |
+| colombia-trip-cost | 45 | 12 | 0 | 33 | 2 | 0 |
+| entry-colombia | 28 | 2 | 0 | 6 | 0 | 8 |
+| festivals-and-events-colombia | 18 | 8 | 0 | 3 | 0 | 0 |
+| first-trip-colombia | 9 | 6 | 0 | 2 | 0 | 0 |
+| food-colombia | 4 | 1 | 0 | 2 | 0 | 0 |
+| health-and-safety-colombia | 21 | 1 | 0 | 3 | 0 | 3 |
+| medellin | 12 | 5 | 0 | 3 | 0 | 0 |
+| money-colombia | 11 | 3 | 0 | 2 | 1 | 0 |
+| salento-and-cocora | 4 | 4 | 0 | 1 | 3 | 0 |
+| san-andres | 8 | 2 | 0 | 8 | 0 | 2 |
+| santa-marta | 5 | 3 | 0 | 1 | 0 | 0 |
+| solo-female-travel-colombia | 6 | 4 | 0 | 1 | 0 | 3 |
+| tayrona | 26 | 3 | 0 | 5 | 1 | 1 |
+| transport-colombia | 11 | 8 | 0 | 2 | 2 | 0 |
+| where-to-stay-colombia | 12 | 6 | 0 | 1 | 1 | 0 |
+
+### Independent samples
+
+| Seed | Verified pool | Automated quote matches | Human agreement | Human misses |
+| --- | ---: | ---: | ---: | ---: |
+| 2084061999 | 289 | 34/40 | 34 | 6 |
+| 1511559453 | 299 | 36/40 | 37 | 3 |
+| 1964500866 | 301 | 36/40 | 37 | 3 |
+| 1068172932 | 301 | 32/40 | 36 | 4 |
+| 284736905 | 300 | 34/40 | 39 | 1 |
+
+Each sample is a seeded draw without replacement from the verified claims at that point. A fresh reader opened the official sources. The initial six misses concerned the museum/library entrance, two moving airline displays, the castle source and two legal-document URLs. The second sample found a Monday private-group exception, a booking instruction misclassified as a fact, and an airline FAQ that could no longer be read. The next revision incorporated those corrections and checked the holiday opening conditions for the museums. In the third sample, the Johnny Cay fee needed an adult qualifier because the boat operator gives conflicting child conditions. The cited UNESCO page and visa application PDF could not be reopened. The guide now links the UNESCO audiovisual archive and the Foreign Ministry’s visa FAQ. The fourth sample found four misses. The UK’s business-or-tourism condition was added, a transport guide introduction was reclassified as editorial, the budget table’s ledger now lists its official inputs by row, and a second official copy of Circular 012 is linked. Its Brazilian-origin provision was confirmed independently despite the direct block on the gazette PDF. Both the fourth and fifth draws were split between two fresh readers, 20 different rows each. The fifth sample had one miss. The San Andrés adult amount and both components agree with the original decree, but the stored quotation and page number were wrong. The final ledger cites the printed table on page 1. The original sample judgment has been retained. A plain-text quote match alone is insufficient for a PDF, a live fare or a paragraph whose heading qualifies it. [Sample IDs, source URLs and outcomes](../precheck/colombia/english-samples.json)
+
+An additional random audit of the editorial category used seed `63061130` and a pool of 140. Of 30 sampled rows, 22 were appropriately classified. Seven contained verifiable premises or calculations and one assumed the gate would be printed on a Carnival ticket. Those rows and the corresponding patterns in the remaining guides were rechecked. The original audit result has been retained.
+
+### Booking decisions
+
+- For the 25 ordinary passports named in the entry guide, the controlling list is Article 3(A) of the consolidated visa resolution. The permitted activity must generate no service payments or salary in Colombia. The officer decides the individual stay. Check-Mig is optional and free, with an electronic window from 72 hours to one hour before travel. The 2026 Canadian entry charge is COP 270,000. The guide gives the exemptions and the proof needed when the archipelago is the final destination. A qualifying extension costs COP 150,000, with exemptions for Ecuadorian and EU citizens. The 180-day ceiling counts interrupted stays in the same calendar year.
+- For international arrivals, Circular 012/2025 §2.3.1.4 distinguishes travellers coming from Angola, the Democratic Republic of the Congo or Uganda from Colombian and foreign travellers coming from Brazil, who retain the border-certificate exemption. Circular 045/2025 ratifies 012, and Circular 023/2026 §4.2.3 directs compliance with both. Airline document guidance can differ. No blanket transit or age exception was inferred. For domestic natural parks, Resolution 691/2025 Art. 2 para. 2 requires proof of vaccination at least ten days before the trip in high- or very-high-risk zones. The 31 March 2026 ministry table lists municipality 47001, Santa Marta, as high risk. A later classification and enforcement on a particular day at a named Tayrona entrance remain open.
+- Tayrona’s ordinary foreign nonresident, non-Andean Community tariff is COP 81,000 in low season or COP 96,500 in high season. Bahía Concha is COP 43,500 year-round for that category. Visitor accident cover is separate. Land gates sell same-day tickets subject to capacity, while sea entry requires advance payment and insurance. Visitors register and attend a briefing. The three annual closures take precedence over high-season dates and gate hours. On the approach from Santa Marta, check for roadblocks on Route 90.
+- For San Andrés, Decree 0010/2026 gives the standard nonresident adult total of COP 153,000, comprising COP 116,000 for the card and COP 37,000 for infrastructure. The guide explains the statutory ticket or package provision and tells readers to check their receipt and their carrier’s collection procedure. A cash-at-counter instruction was removed when the airline FAQ could not be reread. The decree’s exemption cross-reference conflicts with the ordinance. The precise child age boundary and any individual exemption require confirmation.
+- Canada, France, Germany and the UK describe different restrictions in Chocó and on land frontiers. The guide now distinguishes Ipiales city and crossing, UK air-access conditions, France’s separate Capurganá sea-route warning and the German coastal exception. Neither itinerary crosses a land frontier or the Pacific coast. France advises avoiding the area around Atanasio Girardot stadium and Estadio metro on football match days. Hotel Villa Real is close to the stadium. The match venue and date for the proposed December stay were unconfirmed, so the itinerary includes an alternative lodging decision.
+- On Wingo’s December calendar the starting fare per traveller on Bogotá–Medellín on the 19th was COP 136,710. On 30 November the Medellín–Cartagena fare for the 22nd was COP 246,493. The model uses this figure. The 29 November calendar also displayed COP 229,833. The separate Cartagena–Bogotá leg on the 25th showed COP 137,750. These are advertised one-way fares. The cloud browser stopped at a TLS certificate error before it could select two passengers on Wingo, LATAM or Iberia. Inventory and the final price for two passengers with bags remain open. The December examples establish operation in that month. The itinerary makes no year-round frequency promise. Iberia’s GBP 698 return was for 15 March–14 April 2027 on the 30 November fare card.
+- For two sharing, the 16–25 December saver, mid-range and comfort totals are COP 6,592,058, 8,246,047 and 9,541,407. Per person they are COP 3,296,029, 4,123,024 and 4,770,704. The Bogotá saver room at Hotel AZ was quoted for two adults for 16–19 December at COP 774,174 before VAT. The other hotels use posted offers or seasonal tariffs. The outbound Cartagena car uses an estimate. Hotel taxes, baggage, exact seat and room inventory, transfer availability and any airport night require a live quote. The three local food baskets and 10% buffer were recalculated. El Paradero’s regular public service is Tuesday–Sunday, with Mondays reserved for private groups. COMBUSES advertises a starting fare per passenger and lists 45-minute sample airport journeys.
+- Barranquilla’s Bando and Guacherna fall before the four main Carnival days. The guide gives the organisers’ 2027 dates. Individual parade seats, prices and remaining local event programmes are open. At Monserrate, the Christmas evening fare also applies on Sundays. The 24 and 31 December ticket offices close early. MAMM falls on Sunday 20 December in the priced itinerary. Carrera 44 is part of the museum address. The entrance instructions in the library column apply only to the library. The Gold Museum in Bogotá admits everyone free on Sundays. The weather alternatives now account for Monday closures and Parque Explora’s separate holiday calendar. The regular Cartagena castle schedule does not establish special opening on Christmas Eve.
+- Nine photo captions and their alt text now describe the visible subjects. Three photographs carry the photographer’s requested attribution. All 84 Commons originals, creator and licence records, the 84 image identities and both WebP sizes were checked. Each of 21 articles has four distinct photographs. There were no duplicate images in the edition. The audited licences were CC BY-SA 4.0 (43), BY-SA 3.0 (23), BY 2.0 (7), BY 3.0 (4), BY-SA 2.0 (3), CC0 (2) and public domain (2).
+- The reader pass separated reception hours from check-in at Villa Alta, replaced the unofficial Cocora jeep fare with the operator’s own admission information, and attached caveats to the bookings they affect. Watch three distinctions during translation: arrival origin versus passport, transport by land versus by sea, and the difference between a date-specific advertised starting fare and a confirmed booking price.
+
+### Tests, links and integration
+
+- Normal generation and validation using `https://latamvela.com` produced 91 pages, zero indexable and zero published articles. The normal build contains none of the 21 article URLs. The hosting wildcard retains `X-Robots-Tag: noindex`.
+- The private article renderer produced all 21 articles with a heading, sources, photo credits, four photos and noindex. Headless Chromium loaded all 84 article images using the local assets at mobile (390 px) and desktop (1280 px) widths. Both itinerary SVGs and the budget table rendered. The three calculated budget columns agree with their displayed and structured totals.
+- All 343 unit tests ran with one skip. Formal claims validation reported zero problems. It flagged the share of editorial rows in 11 guides for attention; the separate editorial-category audit is recorded above. Editorial lint reported zero errors, warnings and information messages. The per-article release checker returns one error on each of 21 guides for the missing reviewer-owned `factCheckedOn`. Release sign-off remains open.
+- All 44 writing-stage link failures (42 HTTP 503, one 403, one 406) were reproduced as a list from the original article notes and tested. On 29 November, 37 responded with 2xx and seven remained non-2xx. After source replacements and additions, the final test of 116 distinct source URLs on 30 November had 106 successful responses and 10 exceptions (403 × 3, 406 × 1, 503 × 6, with 000 indicating no HTTP response). The affected source names and response codes are in each article’s review notes. A failed probe is distinct from a substantive reading of an official document. No authentication, rate or bot restriction was bypassed.
+- The airline and hotel checkout gaps, airline fare class, bag costs, current Tayrona insurance premium and gate checks, child-card exceptions, event tickets and the five private-tour party-size selectors remain for release review. No new approval dates were assigned.
+- The upstream integration conflict is confined to `site/official-sources.json` at main `8f72a136`. Both sides added entries to the original empty advisory directory. During final integration, retain Peru and Chile from main and Colombia from this draft.
+
+<details>
+<summary>All 44 writing-stage link exceptions, checked again on 30 November</summary>
+
+| Original source | Writing-stage response | 30 November response |
+| --- | ---: | ---: |
+| [Hotel Casa Deco, Bogotá](https://hotelcasadeco.com/tarifas-de-precios/) | 406 | 406 |
+| [MinSalud, Circular Externa 012 of 2025](https://normograma.supersalud.gov.co/compilacion/docs/circular_minsaludps_0012_2025.htm) | 503 | 503 |
+| [MinSalud, Circular Externa 023 of 2026](https://normograma.supersalud.gov.co/compilacion/docs/circular_minsaludps_0023_2026.htm) | 503 | 503 |
+| [MinSalud, Circular Externa 045 of 2025](https://normograma.supersalud.gov.co/compilacion/docs/circular_minsaludps_0045_2025.htm) | 503 | 503 |
+| [MinSalud, Resolution 691 of 2025](https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_0691_2025.htm) | 503 | 503 |
+| [MinSalud, yellow-fever advice for travellers](https://vacunacion.minsalud.gov.co/EV/Paginas/viajeros.aspx) | 503 | 503 |
+| [WMO World Weather Information Service, San Andrés](https://worldweather.wmo.int/en/json/885_en.json) | 503 | 2xx |
+| [Cancillería, applying for a Colombian visa](https://www.cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/abece-de-visas) | 403 | 403 |
+| [COMBUSES, San Diego airport service](https://www.combusessa.com/) | 503 | 2xx |
+| [Superintendencia Financiera, public TRM series](https://www.datos.gov.co/resource/32sa-8pi3.json?vigenciadesde=2026-11-28T00:00:00.000) | 503 | 2xx |
+| [DIAN, traveller declaration](https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx) | 503 | 2xx |
+| [France Diplomatie, Colombie – sécurité](https://www.diplomatie.gouv.fr/fr/information-par-pays/colombie/conseils-aux-voyageurs-securite) | 503 | 2xx |
+| [Museo de Arte Moderno de Medellín, visiting](https://www.elmamm.org/visitanos/) | 503 | 2xx |
+| [Feria de Cali, about the fair](https://www.feriadecali.com.co/sobre-la-feria/) | 503 | 2xx |
+| [UK FCDO, entry requirements](https://www.gov.uk/foreign-travel-advice/colombia/entry-requirements) | 503 | 2xx |
+| [UK FCDO, getting help](https://www.gov.uk/foreign-travel-advice/colombia/getting-help) | 503 | 2xx |
+| [UK FCDO, health](https://www.gov.uk/foreign-travel-advice/colombia/health) | 503 | 2xx |
+| [UK FCDO, regional risks](https://www.gov.uk/foreign-travel-advice/colombia/regional-risks) | 503 | 2xx |
+| [UK FCDO, safety and security](https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security) | 503 | 2xx |
+| [Granada Hostel, Bogotá](https://www.granada-hostels.com/en/) | 503 | 2xx |
+| [Granada Hostel, contact](https://www.granada-hostels.com/en/contact/) | 503 | 2xx |
+| [Hotel 3 Banderas, Cartagena](https://www.hotel3banderas.com/habitaciones) | 503 | 2xx |
+| [Hotel de la Opera, accommodation](https://www.hotelopera.com.co/en/) | 503 | 2xx |
+| [Hotel de la Opera, official map](https://www.hotelopera.com.co/en/map/) | 503 | 2xx |
+| [Hotel Salento Real](https://www.hotelsalentoreal.com/) | 503 | 2xx |
+| [Iberia, London–Bogotá](https://www.iberia.com/gb/cheap-flights/London-Bogota/) | 503 | 2xx |
+| [Iberia, Madrid–Bogotá](https://www.iberia.com/gb/cheap-flights/Madrid-Bogota/) | 503 | 2xx |
+| [LATAM, Bogotá to Cartagena](https://www.latamairlines.com/co/es/destinos/vuelos-desde-bogota-a-cartagena) | 503 | 2xx |
+| [LATAM, Bogotá to Medellín](https://www.latamairlines.com/co/es/destinos/vuelos-desde-bogota-a-medellin) | 503 | 2xx |
+| [LATAM, Medellín to Cartagena](https://www.latamairlines.com/co/es/destinos/vuelos-desde-medellin-a-cartagena) | 503 | 2xx |
+| [Metro de Medellín, user tariffs](https://www.metrodemedellin.gov.co/usuarios) | 503 | 2xx |
+| [Migración Colombia, Check-Mig](https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig) | 503 | 2xx |
+| [Migración Colombia, current tariffs](https://www.migracioncolombia.gov.co/tramites-y-servicios/tarifas/tarifas-vigentes) | 503 | 2xx |
+| [Migración Colombia, extension of temporary stay](https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga) | 503 | 2xx |
+| [Parques Nacionales Naturales, Tayrona](https://www.parquesnacionales.gov.co/nuestros-parques/pnn-tayrona/) | 503 | 2xx |
+| [Parques Nacionales Naturales, notice to visitors](https://www.parquesnacionales.gov.co/sala-prensa/boletines/nuevo-requisito-para-visitar-nuestros-parques/) | 503 | 2xx |
+| [Colombian National Police, Línea 155](https://www.policia.gov.co/contenido/linea-155-orientacion-mujeres-victimas) | 503 | 2xx |
+| [TransMilenio, 2026 tariff](https://www.transmilenio.gov.co/comunicaciones/noticias-de-transmilenio/comunicados-oficiales/nueva-tarifa-del-sitp) | 503 | 2xx |
+| [TuLlave, types of card](https://www.tullaveplus.gov.co/conoce-tullave/conoce-tu-tarjeta) | 503 | 2xx |
+| [Casa Tunido, Santa Marta](https://www.tunido.co/) | 503 | 2xx |
+| [Viajero Cartagena Centro](https://www.viajerohostels.com/en/destinations/colombia/viajero-cartagena-centro-hostel) | 503 | 2xx |
+| [Wingo, Bogotá to Medellín](https://www.wingo.com/es/vuelos-de-bogota-a-medellin) | 503 | 2xx |
+| [Wingo, Cartagena to Bogotá](https://www.wingo.com/es/vuelos-de-cartagena-a-bogota) | 503 | 2xx |
+| [Wingo, Medellín to Cartagena](https://www.wingo.com/es/vuelos-de-medellin-a-cartagena) | 503 | 2xx |
+
+</details>
+
+
+## Writing-stage record · 29 November 2026
+
+Branch `codex/colombia-english`, based on `881e9586d45cf9f634a24c6d6fba4691a3ba6d44`. The draft PR identifies the immutable writing commit. The country remains hidden and all 21 English articles have drafted review status.
+
+There are eight destination guides, eleven practical guides and two itineraries. Each article has four unique licensed photographs and dated source notes. The two itinerary maps use real city coordinates and show six and nine overnight stays respectively.
+
+The mid-range ten-day plan for two is COP 8,246,047, or COP 4,123,024 per person rounded half-up. The route has three nights each in Bogotá, Medellín and Cartagena and includes two domestic flights. The separate London fare example and the positioning flight back to Bogotá are explained in the cost guide.
+
+An independent reader scored all 21 original drafts. The author completed one revision round; the original scores, closed items and remaining questions are in the [English handoff](../runbooks/colombia-2026-11-handoff-english.md). A second reader verified the three budget calculations and the Colombian health rules. The author’s [40-row spot-check](../runbooks/colombia-english-author-sample-20261129.json) uses seed 20261129 and includes both external facts and editorial planning text. Independent full-claim adjudication and release acceptance are pending.
+
+### Open items at the writing handoff
+
+- Confirm the current municipality risk designation and actual gate procedure for Tayrona. The entry, health and park guides distinguish Brazil’s international certificate exemption from the three named arrival origins and the separate domestic risk-zone park proof.
+- Reprice exact rooms, domestic fare inventories, baggage, the Cartagena outbound car, any taxes and the reader’s own international itinerary. Iberia’s advertised London fare has different dates. Its published example does not show a cabin class.
+- Re-open the departmental San Andrés visitor-card amount, exact 2027 parade programmes, independent transfer fares and affiliate party-size selectors before publication. Some properties require dates to produce a room quote.
+- The per-article release check expects the reviewer-owned fact-check date. The writing stage has left this unset. The [source and writing brief](../colombia-writing-brief.md) and [21-guide plan](../colombia-plan.md) identify the inputs for acceptance.

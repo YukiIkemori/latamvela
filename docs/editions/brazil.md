@@ -2,7 +2,7 @@
 
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
-**Status: 21 of 22 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. **`foz-do-iguacu` stays `drafted`** (see below). Acceptor: Claude, from the precheck head `6d51468`. Translation starts from the merged commit of this PR.
+**Status: 21 of 22 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. **`foz-do-iguacu` stays `drafted`** (see below). Acceptor: Claude, from the precheck head `6d51468`. Merged in [PR #11](https://github.com/YukiIkemori/latamvela/pull/11) as `473bcdd` (473bcdd1d4f601fb1fbbc498aa07131886bb274b); translation starts from it.
 
 **Measured first** ([audit](../precheck/brazil/audit.md)): verify 60 quotes (seed 29996), 40-claim recheck (seed 17225) 34 agree, 1 ledger-only miss, 5 blocked.
 
