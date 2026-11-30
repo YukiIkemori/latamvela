@@ -100,3 +100,15 @@ The final link pass reported 12 HTTP 403 responses (nine Nominatim lookups, the 
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
+
+## 2026-11-30 Translation (stage `translated`)
+
+Branch `claude/clever-wright-jufgf6` (started from `origin/main` `e1e280c`), draft [PR #33](https://github.com/YukiIkemori/latamvela/pull/33). All 14 languages (de fr it es sv nl da no fi pl pt cs hu ro) of all 21 guides are applied and stamped `translated` (translator: Claude, written directly; one commit per language). English untouched; `liveLanguages` still `["en"]`. Not yet prechecked or reviewed: the next stage is `latamvela-precheck-translation` in a separate session.
+
+`translation_check.py` result (ERROR / WARNING): de 0/3, fr 0/0, it 0/29, es 0/10, sv 0/5, nl 0/0, da 0/0, no 0/0, fi 0/0, pl 0/3, pt 0/12, cs 0/6, hu 0/4, ro 0/24. `translation_qa.py short`: 0 in every language.
+
+Remaining WARNINGs are "extra numbers" (24, 4, 10, 2027 written as digits where English spells them out or states them once) and a few negation cues read by hand. `translation_numbers.py` wrongly proposes `21,070` / `19,913` for Law 21.070 / 19.913; not applied.
+
+For the precheck: the seven MenaVela error classes (lines/border, "Pass" names, per-person vs total, return = round trip, "book first", comma decimals/times/deadlines/nights, CLP separators) were checked by each translator and grep-swept across the 14 languages; they still need the independent read.
+
+English observations (not changed): lowercase "punta arenas" in a best-time source label; the Australian "day 90 ... return flight" sentence in entry-chile is awkward; "Conservation and improvement works" (transport) vs "Runway works" (best-time) for the same Natales closure; the Metro "low band" fare is vague.
