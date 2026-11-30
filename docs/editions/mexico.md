@@ -2,7 +2,7 @@
 
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
-**Status: all 23 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `84bb800`. Merged in PR #30 (merge sha recorded in the next PR); translation starts from it.
+**Status: all 23 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `84bb800`. Merged in [PR #30](https://github.com/YukiIkemori/latamvela/pull/30) as `405ee98`; translation starts from it.
 
 **Measurement** ([audit](../precheck/mexico/audit.md)): recheck sample 37/40 agree, 3 misses re-sourced. Every sentence was then checked in five packets and a cross-guide sweep: 110 string fixes. Ledger 850 claims, 0 problems.
 
