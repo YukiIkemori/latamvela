@@ -90,3 +90,48 @@ The translation branch is `codex/guatemala-translation`, draft [PR #51](https://
 The scope is 19 guides and one country hub per language, covering 1,806 English text fields per language. The working status is `translated`. The best-time, festivals and food guides have no English keyword list. Their translated overlays include three guide-specific search terms, as required by the translation checker. The private preview uses the ordinary hub and article templates with translated overlays enabled in memory. The normal production build uses the existing release settings.
 
 Translation and language-by-language verification are in progress.
+
+## 2026-11-30 Translation completed for review (Claude)
+
+Codex ran out of quota with 33 overlays missing, so Claude finished the translation on the same branch
+(`codex/guatemala-translation`, draft PR #51). English source unchanged (`a6f4b95`, PR #28). Statuses stay
+`translated`; the independent review is still to come.
+
+- **New translations (translator stamp "Claude"), 4,412 strings in 33 overlays:** sv, da, no
+  (guatemala-10-days, guatemala-7-days, guatemala-trip-cost, where-to-stay-guatemala); fi, ro
+  (volcano-hikes-near-antigua, where-to-stay-guatemala); pl (the four plus volcano-hikes); cs, hu (the
+  five plus antigua-guatemala). Terms and place names follow the existing overlays of each language.
+- **Independent fidelity read of the new overlays** (fresh readers, not the translators):
+
+| Lang | Strings read | Real errors fixed | Booking-critical |
+| --- | ---: | ---: | ---: |
+| sv | 560 | 7 | 0 |
+| da | 576 | 5 | 0 |
+| no | 563 | 8 | 0 |
+| fi | 224 | 5 | 0 |
+| pl | 730 | 17 | 0 |
+| cs | ~817 | 21 | 1 |
+| hu | 765 | 26 | 7 |
+| ro | 262 | 2 | 0 |
+
+  Booking-critical examples: hu "USD 20 a seat" read as "in some places"; hu France "advises against
+  travel without a compelling reason" read as "opposes travel for no reason" (fixed in 7 hu guides); hu
+  "six waters at GTQ 15" read as a total; hu "standard double" and "a two-bed room" made ambiguous; cs
+  "a daytime airport transfer" given a direction.
+- **Codex overlays, mechanical fixes:** 41 `translation_check` errors in fi, pl, cs, hu and ro (currency
+  codes, missing numbers, descriptions over 170 characters, titles over 80) fixed in 31 strings.
+  Edition-wide name consistency: no "Atitlánsjøen" and "Guatemala by"; pl "Międzynarodowe lotnisko La
+  Aurora"; sv "resemedicinsk mottagning"; cs "hlavní město Guatemaly", "Antigua Guatemala"; cs CDC
+  verb agreement. The Codex overlays were not re-read in full.
+- **Checks now:** `translation_check.py` 0 errors in all 14 languages (19 overlays each).
+  `translation_numbers.py` applied (it skips "Q1,560"-style prices, which were converted by hand to each
+  language's style). `translation_qa.py`: 1 short string (cs first-trip `faqs[2].q`, complete); register
+  candidates are false positives or plural address to a group or driver in Codex's sv/no overlays (sv
+  "ni" 21, no "dere" 33), left for the reviewer. Build and validate with origin pass.
+- **For the reviewer:** the English "The Antigua menu at Restaurante del Arco serves two"
+  (guatemala-7-days `food[2].whereToLook`) is read as "two pieces" in de, fr, hu and as "a portion for two"
+  in cs; the English owner should say which is meant. Sentences misread in at least one language: "a
+  weaving visit across Lake Atitlán", "a zone 13 hotel for the flight home", "Give up Sunday's market for
+  a morning road transfer" (direction added), "after the transfer" (made a return), "at or near the park
+  entrance the afternoon before", "Canada … with avoid-non-essential-travel advice, airport pickups, night
+  boating…" (the list after "advice" pulled under "avoid"), "For a hotel pickup".
