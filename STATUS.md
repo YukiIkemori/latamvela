@@ -77,3 +77,10 @@ country is published. Requested from dots on 2026-11-30 (relay event 045df4ec).
 
 Per country, besides the guides: `country.json`, `registry.json`, official-sources and entry-table rows,
 ministry pages in `site/readers.json`, country photo and licence, `make_og.py`, calendar rows, 12Go places.
+
+## 2026-12-01 All 15 languages live
+
+All 11 countries' translations (14 languages) were reviewed in separate threads (PRs #33, #37, #40, #46, #49,
+#52-#56, #59, #61). Every overlay is now `published` and `liveLanguages` lists all 15 languages: 3,766 pages,
+3,646 indexable. Theme copy for the 14 languages was rewritten for Latin America (#60). The festival calendar
+and entry table are still not built (no rows; their copy is still MenaVela's and must be rewritten with the rows).
