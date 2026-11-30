@@ -82,3 +82,11 @@ Final extraction after that wording correction yielded 631 distinct statements. 
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
+
+## 2026-12-01 Translation
+
+The translation branch is `codex/guatemala-translation`, draft [PR #51](https://github.com/YukiIkemori/latamvela/pull/51). The English source was checked out from `origin/main` at `dd507ca6f0fbed973b6fcee9f702cf3e5c00f1f0`, after [English review #28](https://github.com/YukiIkemori/latamvela/pull/28) merged at `a6f4b95856a37b4e0bb870855295ce52098d612e`.
+
+The scope is 19 guides and one country hub per language, covering 1,806 English text fields per language. The working status is `translated`. The best-time, festivals and food guides have no English keyword list. Their translated overlays include three guide-specific search terms, as required by the translation checker. The private preview uses the ordinary hub and article templates with translated overlays enabled in memory. The normal production build uses the existing release settings.
+
+Translation and language-by-language verification are in progress.
