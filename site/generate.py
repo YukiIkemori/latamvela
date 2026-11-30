@@ -76,12 +76,15 @@ READERS = json.loads((SITE / 'readers.json').read_text())
 # Calendar rows that also get schema.org Event JSON-LD (attendable events at a named place; see the file's note).
 EVENT_ROWS = json.loads((SITE / 'event-markup.json').read_text())['rows']
 # ISO 3166-1 alpha-2 code per country slug, for PostalAddress.addressCountry in structured data.
-COUNTRY_ISO = {'peru': 'PE', 'chile': 'CL', 'argentina': 'AR', 'brazil': 'BR', 'colombia': 'CO'}
+COUNTRY_ISO = {'peru': 'PE', 'chile': 'CL', 'argentina': 'AR', 'brazil': 'BR', 'colombia': 'CO', 'mexico': 'MX',
+               'costa-rica': 'CR', 'ecuador': 'EC', 'bolivia': 'BO', 'guatemala': 'GT', 'panama': 'PA'}
 ORIGIN = 'https://latamvela.com'
-SLUGS = ['peru', 'chile', 'argentina', 'brazil', 'colombia']
+SLUGS = ['peru', 'chile', 'argentina', 'brazil', 'colombia', 'mexico', 'costa-rica', 'ecuador', 'bolivia', 'guatemala', 'panama']
 CITIES = [['Lima', 'Cusco', 'Machu Picchu'], ['Santiago', 'Valparaíso', 'Torres del Paine'], ['Buenos Aires', 'Iguazú', 'Bariloche'],
-          ['Rio de Janeiro', 'Salvador', 'Iguaçu'], ['Cartagena', 'Bogotá', 'Medellín']]
-COLORS = ['#b8484f', '#2f6f8f', '#a65f38', '#547c64', '#985582']
+          ['Rio de Janeiro', 'Salvador', 'Iguaçu'], ['Cartagena', 'Bogotá', 'Medellín'],
+          ['Mexico City', 'Oaxaca', 'Chichén Itzá'], ['Arenal', 'Monteverde', 'Manuel Antonio'], ['Quito', 'Cotopaxi', 'Galápagos'],
+          ['La Paz', 'Salar de Uyuni', 'Sucre'], ['Antigua', 'Lake Atitlán', 'Tikal'], ['Panama City', 'Panama Canal', 'Guna Yala']]
+COLORS = ['#b8484f', '#2f6f8f', '#a65f38', '#547c64', '#985582', '#8c6f1f', '#3b796f', '#844969', '#ae6548', '#4f6f2f', '#1f7f9a']
 POLICY = json.loads((SITE / 'country-policy.json').read_text())
 COUNTRY_STATES = POLICY.get('countries', {})
 if set(COUNTRY_STATES) != set(SLUGS):

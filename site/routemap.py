@@ -33,7 +33,8 @@ import html, json, math
 from pathlib import Path
 
 GEO = json.loads((Path(__file__).resolve().parent / 'geo' / 'land.json').read_text())
-ISO = {'peru': 'PER', 'chile': 'CHL', 'argentina': 'ARG', 'brazil': 'BRA', 'colombia': 'COL'}
+ISO = {'peru': 'PER', 'chile': 'CHL', 'argentina': 'ARG', 'brazil': 'BRA', 'colombia': 'COL', 'mexico': 'MEX', 'costa-rica': 'CRI',
+       'ecuador': 'ECU', 'bolivia': 'BOL', 'guatemala': 'GTM', 'panama': 'PAN'}
 MODES = ['train', 'hsr', 'road', 'ferry', 'flight', 'walk']
 STROKE = {
     'train': 'stroke="#1f6f8b" stroke-width="3.5"',

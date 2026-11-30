@@ -7,6 +7,10 @@ dots receives requests through the relay.
 ## Decided
 
 - Countries (Yuki, 2026-11-29): Peru, Chile, Argentina, Brazil, Colombia, all `hidden` until published.
+- Added countries (Yuki, 2026-11-30): Mexico, Costa Rica, Ecuador, Bolivia, Guatemala, Panama, `hidden`. Lineups in
+  `docs/<country>-plan.md` (116 guides), English assigned to Codex with `docs/batch-2026-11-30-english-brief.md`.
+  Route-map land now reaches Mexico (`tools/route_geo.py` box widened). Front-page names and card lines added in
+  15 languages (needs the same independent language check as the first five).
 - Languages: the same 15 as AsiaVela and MenaVela (en de fr it es sv nl da no fi pl pt cs hu ro).
 - Domain: latamvela.com (registered by Yuki, 2026-11-29). Repository: YukiIkemori/latamvela.
 - Region pages: `/<lang>/south-america/`. Brand: LatamVela.
@@ -56,6 +60,12 @@ country is published. Requested from dots on 2026-11-30 (relay event 045df4ec).
 | Argentina | English: assigned to Codex | `docs/editions/argentina.md` |
 | Brazil | English: assigned to Codex | `docs/editions/brazil.md` |
 | Colombia | English: assigned to Codex | `docs/editions/colombia.md` |
+| Mexico | English: assigned to Codex (2026-11-30) | `docs/editions/mexico.md` |
+| Costa Rica | English: assigned to Codex (2026-11-30) | `docs/editions/costa-rica.md` |
+| Ecuador | English: assigned to Codex (2026-11-30) | `docs/editions/ecuador.md` |
+| Bolivia | English: assigned to Codex (2026-11-30) | `docs/editions/bolivia.md` |
+| Guatemala | English: assigned to Codex (2026-11-30) | `docs/editions/guatemala.md` |
+| Panama | English: assigned to Codex (2026-11-30) | `docs/editions/panama.md` |
 
 Per country, besides the guides: `country.json`, `registry.json`, official-sources and entry-table rows,
 ministry pages in `site/readers.json`, country photo and licence, `make_og.py`, calendar rows, 12Go places.
