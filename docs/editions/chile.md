@@ -20,7 +20,7 @@ Independent source sample: 39 of 40 booking-sensitive claims confirmed against t
 
 ## English acceptance — 29 November 2026 (stage `english-reviewed`)
 
-**Status: all 21 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `db437e2a`. Translation starts from the merged commit of this PR.
+**Status: all 21 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `db437e2a`. Merged in [PR #8](https://github.com/YukiIkemori/latamvela/pull/8) as `8f72a13` (8f72a136c0aff8e3b33c746361a35104e8ddb560); translation starts from it.
 
 **Measured first** ([audit](../precheck/chile/audit.md)): verify 60 quotes (seed 9191), 40-claim recheck (seed 4242) 38/40, both misses fixed.
 
