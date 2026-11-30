@@ -104,3 +104,34 @@ One editor read all 20 guides and checked the revisions against the initial find
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
+
+## 2026-11-30 Translation review (Claude)
+
+**Status: all 14 languages `reviewed`** (20 guide overlays each; `reviewedAt` 2026-11-30). `liveLanguages` stays `["en"]`, so the translated pages are built noindex until Yuki adds a language. Translator: ChatGPT (Codex), draft PR #47, from English source `1574c009` (unchanged on main). Reviewer: Claude (main account), with the strict counting rule from the start (Colombia lesson).
+
+Method: mechanical checks (translation_check 0 errors in every language; translation_numbers proposed no patches) -> round 1: two full-fidelity reviewers per language (group A: planning, entry, transport, money, health, solo, cost, itineraries, best time, country.json; group B: stay, festivals, food and the seven destinations) -> round 2: one fresh reviewer per language over all 20 guides and country.json, starting with a grep of every misreading found in round 1 -> one fresh sampler per language: 150-row residual sample (seed `3391`; acceptance at most 5 real errors and at most 1 booking-critical; every meaning change counted) plus a sweep of every title, description, searchIntent, answer and FAQ question. Languages that failed on the error count (ro, da, hu, pt) got a third full review and a new sample (seed `5527`); de and fi failed on the booking-critical limit only and passed a new sample (`5527`). A last cross-language check of 28 hard sentences in 13 languages fixed 18 strings (9 booking-critical; de fr it es cs pl nl ro); pt's third reviewer read the same sentences.
+
+Portuguese register: Codex wrote the whole pt edition with tu forms (Escolhe, podes, teu). Every other LatamVela pt edition uses European Portuguese with você verb forms, so all 20 guides and country.json were converted (about 535 strings) before the second review.
+
+| Language | Round 1 fixes | Round 2 fixes | Round 3 fixes | Samples: errors (booking) | Result |
+| --- | ---: | ---: | ---: | --- | --- |
+| de | 64 | 34 | – | 3391: 4 (2) fail; 5527: 3 (0) | pass |
+| fr | 58 | 14 | – | 3391: 5 (1) | pass (at limit) |
+| it | 60 | 44 | – | 3391: 4 (1) | pass |
+| es | 55 | 62 | – | 3391: 5 (1) | pass (at limit) |
+| sv | 51 | 29 | – | 3391: 5 (0) | pass (at limit) |
+| nl | 57 | 28 | – | 3391: 3 (0) | pass |
+| da | 39 | 32 | 38 | 3391: 8 (1) fail; 5527: 4 (0) | pass |
+| no | 59 | 34 | – | 3391: 2 (0), 5 counting close calls | pass |
+| fi | 62 | 25 | – | 3391: 3 (2) fail; 5527: 2 (1) | pass |
+| pl | 47 | 33 | – | 3391: 3 (1) | pass |
+| pt | 52 + register | 89 | 15 | 3391: 6 (0) fail; 5527: 3 (0) | pass |
+| cs | 68 | 22 | – | 3391: 3 (1) | pass |
+| hu | 82 | 28 | 24 | 3391: 7 (1) fail; 5527: 4 (1) | pass |
+| ro | 86 | 21 | 39 | 3391: 7 (1) fail; 5527: 1 (0) | pass |
+
+Fix counts include name-consistency fixes (tourism board, SJO airport, park and preserve names) and keyword fixes. Short-field sweeps fixed 1-6 more strings per language.
+
+Recurring misreadings (check these in the next country): "US$15 before 13% VAT", "before tax", "before waiting time / contingency / any out-of-zone charge / road delays", "3½ hours, before airport check-in" rendered as a time instead of "excluding"; "robberies by taxis waiting there" read as robberies inside taxis; "Crossing in either direction" / "shared service in either direction starts at US$45 ... or US$50 at 2 pm" read as a round trip, with "from" lost on the second price; "the Tuesday closure also applies when it is a public holiday" widened to every holiday; "two adults sharing" / "Ten shared room nights" read as a dorm; "after dark" as sunset; "night walk" as an evening walk; "the afternoon before the flight" left on the flight day; "UK guidance asks for", "Costa Rica requires", "says to pay by card" softened to recommendations or options; "unless explicitly included" reversed; "The daytime preserve has its own booking" garbled into a "day reserve"; "Its public breakfast service" (also non-guests); "an open day" read as opening day; "if your journey includes Peru" read as transit; Canada's "high degree of caution" merged with the US "increased caution"; "advance-booked hotel transfers" read as transfers between hotels; "noon" as a vague midday; invented bird names in captions (use the scientific name); keywords replaced with unrelated local terms; dropped qualifiers in short fields and noun phrases ("any guided nesting walk", "park permit", "Arenal park admission", "Santa Elena Reserve", "March holiday closures", "London airfare example", "nonresident child tariff", "scheduled shared shuttle").
+
+Open: the English caption `photos.corcovado-and-drake-bay-4.caption` says "Río Aguajitas" (as the Wikimedia file title does) while the body says Agujitas; translations use either spelling. Check the river's name before publication. In the San José FAQ "Can two people share the Jade Museum discount online?", "share" is dropped in some languages' question; the answer is correct everywhere.
