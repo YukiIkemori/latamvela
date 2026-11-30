@@ -1,5 +1,34 @@
 # Colombia edition log
 
+## Translation draft · 30 November 2026
+
+Branch `codex/colombia-translation`. Source English commit `1a2a01172c3e3a968160a2178101e9a532ea037c`. Compared all 21 English articles with main at `1574c009ddc253a16e8b6fd50ebd6ddf18f4e98f`. Each language contains 21 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
+
+The cross-language checks cover COP and foreign-currency comparisons, the nationality of the passport holder, departure country, destination, regional advisory scope, and per-person and shared prices.
+
+All 294 guide previews and 14 country hubs rendered with the production templates. Normal generate/validate passed (420 pages, 244 indexable). The 21 English article URLs were present and all 294 translated article URLs were absent from the normal build and sitemaps. The source tree for all 21 English articles remained identical to the checked main.
+
+The number formatter proposed punctuation changes to a literal Colombian menu price ($38.600) and numbered legal provisions (including 2.12). These retain the source notation. Language detection flagged Dutch prose naming Colombian food and Romanian prose with Spanish place names. Register and negation candidates are recorded below for independent review. The accepted trip-cost guide has a Bogotá-only search keyword despite pricing a three-city route. The English source remains unchanged.
+
+The structural checker and number-format patch check ran separately for every language. Structural warnings include lexical negation or number-expression candidates. Register and language detections are reported as candidates. Independent review and publication decisions remain pending.
+
+| Language | Guides | Errors | Structural warnings | Number suggestions retained | Short | Register candidates | Other-language candidates |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 21 | 0 | 8 | 5 | 0 | 0 | 0 |
+| fr | 21 | 0 | 3 | 5 | 0 | 0 | 0 |
+| it | 21 | 0 | 41 | 5 | 0 | 0 | 0 |
+| es | 21 | 0 | 16 | 5 | 0 | 13 | 0 |
+| sv | 21 | 0 | 9 | 5 | 0 | 0 | 0 |
+| nl | 21 | 0 | 0 | 3 | 0 | 0 | 1 |
+| da | 21 | 0 | 5 | 5 | 0 | 26 | 0 |
+| no | 21 | 0 | 0 | 5 | 0 | 0 | 0 |
+| fi | 21 | 0 | 9 | 5 | 0 | 0 | 0 |
+| pl | 21 | 0 | 6 | 5 | 0 | 0 | 0 |
+| pt | 21 | 0 | 6 | 5 | 0 | 0 | 0 |
+| cs | 21 | 0 | 18 | 5 | 0 | 0 | 0 |
+| hu | 21 | 0 | 13 | 5 | 0 | 65 | 0 |
+| ro | 21 | 0 | 3 | 5 | 0 | 0 | 2 |
+
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
 **Status: all 21 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `1faf845`. Merged in [PR #12](https://github.com/YukiIkemori/latamvela/pull/12) as `b7eb406` (b7eb4061d902e0611425ee952f6160ff445db29f); translation starts from it.
