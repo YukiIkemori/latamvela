@@ -71,3 +71,11 @@ The final URL sweep returned HTTP 403 for Universidad para el Desarrollo y la In
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
+
+## Translation draft · 1 December 2026
+
+The translation branch is `codex/bolivia-translation` ([draft PR #50](https://github.com/YukiIkemori/latamvela/pull/50)). The English source is the 17-guide edition accepted in PR #29, merged at `78f8ab58ee27beb93682b81deccfab4e603a5bee`. The branch started from `dd507ca6f0fbed973b6fcee9f702cf3e5c00f1f0`.
+
+At translation content commit `f548b72dd6a055bdae07f6b83b2757068e9d82fb`, all 14 country hubs were present. Article counts out of 17 were de 17, fr 17, it 17, es 17, sv 17, nl 17, da 17, no 17, fi 17, pl 15, pt 17, cs 16, hu 11, ro 11. Article overlays carry the translator’s `translated` stamp. Full-edition precheck is in progress.
+
+Cross-language checks restored the Bolivia tourist visa group and yellow-fever wording in entry metadata, and removed a direction added to the final airport transfer in the safety guide. The budget accounts for eight separately costed room nights across the towns and two lodge nights included in the Uyuni circuit. The local number checker proposed changing table identifiers 4.3–4.7 in the climate source to decimal commas. The identifiers retain the original dots.
