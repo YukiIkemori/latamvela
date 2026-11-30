@@ -2065,9 +2065,9 @@
    "sentence": "If you need a visa, apply through Cancillería’s online service before travelling.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.cancilleria.gov.co/sites/default/files/VIS-VisalineaWeb.pdf",
-   "evidence": "Crear solicitud de visa en línea",
-   "note": "SITAC manual §2.1; Resolution 5488 art.7 requires obtaining the visa before travel."
+   "source": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/abece-de-visas",
+   "evidence": "Diligenciar el formulario en línea",
+   "note": "Ministry FAQ describes the online form. Resolution 5488, article 7, requires the visa before travel."
   },
   {
    "id": "entry-colombia:19151ca1d7a7",
@@ -2483,9 +2483,9 @@
    "sentence": "EXPECTED in 2027: Popayán’s five Holy Week processions traditionally take place Tuesday through Saturday before Easter, which corresponds to 23–27 March 2027.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://ich.unesco.org/en/RL/processions-of-holy-week-in-popayan-00259",
+   "source": "https://www.unesco.org/archives/multimedia/document-318",
    "evidence": "Tuesday to the Saturday before Easter",
-   "note": "UNESCO names five traditional processions. Easter Sunday is 28 March 2027 in https://bible.usccb.org/bible/readings/032827.cfm; the five preceding dates are calculated, not an announced programme."
+   "note": "UNESCO Archives names five processions. The USCCB calendar gives Easter Sunday as 28 March 2027, so the preceding Tuesday–Saturday falls on 23–27 March. No local 2027 programme was confirmed."
   },
   {
    "id": "festivals-and-events-colombia:dd71344b6997",
@@ -3555,15 +3555,15 @@
    "note": "Johnny Cay section; describes calm-water ride, not a guaranteed crossing."
   },
   {
-   "id": "san-andres:6f5ccbee0b02",
+   "id": "san-andres:6137172da55d",
    "slug": "san-andres",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "Dolphins Travel lists its combined Johnny Cay and Acuario outing from Marina Toninos at COP 100,000 per person, plus COP 15,000 per person for park admission.",
+   "sentence": "For an adult, Dolphins Travel lists its combined Johnny Cay and Acuario outing from Marina Toninos at COP 100,000, plus COP 15,000 for park admission.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.dolphinstravel.com.co/service-page/tour-vip",
-   "evidence": "$100.000 pesos neto, por persona",
-   "note": "Service description and Marina de Toninos boarding instructions. The COP 15,000 ecological fee is excluded and separately stated per person. Displayed price, no selected-date inventory promised."
+   "evidence": "No incluye tarifa ecológica de $15.000",
+   "note": "The service description gives COP 100,000 per person, plus the ecological fee, with boarding at Marina de Toninos. Adult prices only. The operator gives conflicting child thresholds."
   },
   {
    "id": "san-andres:f02284e0b0ec",
@@ -3586,6 +3586,17 @@
    "source": "https://www.dolphinstravel.com.co/copia-de-contacto",
    "evidence": "fenómenos climáticos o naturales",
    "note": "Dolphins Travel refund policy, force-majeure paragraph. Statement reports this operator’s terms only."
+  },
+  {
+   "id": "san-andres:2648741c3da2",
+   "slug": "san-andres",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Before paying for children, ask which ages can board and what park fee applies.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Advice to ask before paying with children; the operator gives inconsistent thresholds."
   },
   {
    "id": "santa-marta:d61989c78c44",
@@ -5810,6 +5821,17 @@
    "source": "https://jetsmart.com/co/es/PreguntasFrecuentes",
    "evidence": "pagando en efectivo",
    "note": "The cited airline FAQ could not be reread during the independent check (403). See the carrier collection question in the FAQ."
+  },
+  {
+   "id": "san-andres:6f5ccbee0b02",
+   "slug": "san-andres",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Dolphins Travel lists its combined Johnny Cay and Acuario outing from Marina Toninos at COP 100,000 per person, plus COP 15,000 per person for park admission.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://www.dolphinstravel.com.co/service-page/tour-vip",
+   "evidence": "$100.000 pesos neto, por persona",
+   "note": "Operator gives inconsistent child thresholds. Limit the prices to adults and direct readers with children to confirm eligibility and fees."
   }
  ],
  "updated": "2026-11-30"
