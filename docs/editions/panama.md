@@ -1,5 +1,17 @@
 # Panama edition log
 
+## English acceptance — 30 November 2026 (stage `english-reviewed`)
+
+**Status: all 18 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `d0fa82f`. Merged in the PR "LatamVela Panama: review the English edition"; translation starts from its merge commit.
+
+**No ledger to measure** ([audit](../precheck/panama/audit.md)): the precheck left no claims ledger, so the acceptance checked every concrete sentence of all 18 guides against official pages instead of sampling.
+
+**Fixes (about 54 strings):** CDC malaria provinces, Canada's night road and boat warnings, Panama City district advice from France and Canada, the customs threshold wording, water-taxi payment, Zapatilla rules and refund terms, guides for Barú and the Quetzal trail as safety advice, the Guna Yala extra departure, partial-transit dates, MiAmbiente fees re-sourced, Copa's Tocumen–David flights; three photo captions (no Atlantic Bridge or altarpiece in the images; Albrook metro station); the Palmira coffee offer no longer names a farm the listing does not name.
+
+**Photos and offers.** Photos rely on the precheck's check of all 72 Commons pages; 10 re-sampled (seed 5101), all licences and places match. Viator offers 127626P84, 142023P1, 127626P12, 32283P1 and 31465P1 found by product code in search results (viator.com blocks scripts).
+
+**Open items:** travel.state.gov, tourismpanama.com, gacetaoficial.gob.pa, ihg.com, iberia.com and mupa.gob.pa block scripts (US advisory lines rest on the writer's reading; Holiday Inn Obarrio details; the €645 Iberia fare); no official Panama City–David coach fare page opened (US$20 kept as an estimate from a reseller listing); Barú summit road reopening after the July 2026 landslip; Air Panamá seat prices; whether the fish-market walk lies in a listed township.
+
 ## English writing · 30 November 2026
 
 Stage `english-drafted` on `codex/panama-english`. The isolated checkout began at `034a717bf46c9013d905e81113e5d1f22441a5ce`, the merge of #16. While writing was in progress the branch incorporated #17 by fast-forward to `ac1bb50f453271e82948bf0cbf3bc3a05a42ad21`. The article, image and itinerary snapshot is `83b238992eb03de5dc508f8840016eddf90673e2`. The country is hidden and all article and registry statuses are drafted. The 18 slugs match the [approved plan](../panama-plan.md). [Writing brief and primary sources](../panama-writing-brief.md)
