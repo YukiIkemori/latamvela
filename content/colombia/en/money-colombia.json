@@ -5,7 +5,7 @@
  "name": "Money in Colombia",
  "title": "Money in Colombia: peso prices, card conversion and ATM choices",
  "description": "Use the dated COP–USD benchmark, read Colombian price punctuation and decide where to withdraw or declare cash.",
- "intro": "A menu can say $38.600 and a British airline can quote £698. The dollar sign on a Colombian restaurant menu usually belongs to a peso price. Record each amount with its currency before comparing the cost of a ticket, hotel or meal.",
+ "intro": "The Andrés Exprés menu lists chicken ajiaco at $38.600 in Colombian pesos. A London airfare may be priced in pounds. The dollar sign on a Colombian restaurant menu usually belongs to a peso price. Record each amount with its currency before comparing the cost of a ticket, hotel or meal.",
  "answer": "Keep working prices in COP. The official reference rate was COP 3,498.46 per USD 1 for 28–30 November 2026. Your card and ATM can add costs. Use a staffed indoor ATM in daylight and keep withdrawals separate from the rest of your funds.",
  "duration": "Before departure and on the first day",
  "base": "Banks, payment terminals and accommodation",
@@ -29,7 +29,7 @@
    "title": "Use the TRM as a reference",
    "paragraphs": [
     "Colombia’s financial supervisor certifies the representative market rate. For the weekend of 28–29 November and Monday 30 November 2026 the published series records COP 3,498.46 per US dollar. Divide a peso amount by that number for a dated comparison. Card settlement or a cash exchange can differ.",
-    "At that reference rate the COP 38,600 chicken ajiaco is approximately USD 11.03. A foreign card statement can also contain an issuer fee, so compare the final debit in the account currency."
+    "At that reference rate the COP 38,600 chicken ajiaco is approximately USD 11.03. Compare the final debit in your account currency and check the fee on your card’s terms."
    ],
    "asOf": "2026-11-29"
   },
@@ -51,7 +51,7 @@
  "faqs": [
   {
    "q": "Is the TRM what my bank must give me?",
-   "a": "It is the official market reference. Check your issuer’s conversion and fees for your card."
+   "a": "No. The TRM is a market reference. Check your issuer’s conversion and fees for your card."
   },
   {
    "q": "Does a dot always mean a decimal point on a menu?",
@@ -78,7 +78,7 @@
   "health-and-safety-colombia"
  ],
  "publishedAt": "2026-11-29",
- "modifiedAt": "2026-11-29",
+ "modifiedAt": "2026-11-30",
  "sources": [
   {
    "label": "Banco de la República, TRM",
@@ -121,12 +121,25 @@
    "url": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
    "supports": "Circumstances requiring form 530 and cash declaration threshold.",
    "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "Iberia, London to Bogotá",
+   "url": "https://www.iberia.com/gb/cheap-flights/London-Bogota/",
+   "supports": "Sterling fare example for March and April 2027.",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "url": "https://banrep.gov.co/es/quien-calcula-tasa-representativa-del-mercado-trm-colombia-y-no-fijada-alguna-autoridad",
+   "label": "Banco de la República, how the TRM is set",
+   "supports": "The TRM is a market reference and is not a compulsory currency conversion rate.",
+   "checkedOn": "2026-11-30"
   }
  ],
  "review": {
   "status": "drafted",
   "notes": [
-   "The final automated URL check reported HTTP 503 for Superintendencia Financiera, public TRM series, UK FCDO, safety and security, DIAN, traveller declaration. These sources had previously been read through a normal public page or official web view. Check availability and wording again at acceptance."
+   "Stage 2 checked 30 November 2026. Current ledger: 11 ok, 3 general. Prior sentences revised or removed: 2 fixed, 1 softened. See the Colombia edition log for the independent sample and outstanding booking checks.",
+   "Stage 2 URL sweep on 30 November (HTTP or connection status): 000 Banco de la República, TRM. 000 Banco de la República, how the TRM is set. See the ledger for the sources actually read."
   ]
  },
  "photos": [
