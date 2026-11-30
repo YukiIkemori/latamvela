@@ -2,7 +2,7 @@
 
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
-**Status: all 20 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `7a90767`. Merged in PR #27 (merge sha recorded in the next PR); translation starts from it.
+**Status: all 20 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `7a90767`. Merged in [PR #27](https://github.com/YukiIkemori/latamvela/pull/27) as `9d45a45` (9d45a45ab39769d0cec5c3e40f8dc7afc7059e5e); translation starts from it.
 
 **Measurement** ([audit](../precheck/costa-rica/audit.md)): recheck sample 37/40 agree, 1 minor miss fixed, 2 blocked (travel.state.gov). Every sentence was then checked in four packets and a cross-guide sweep: 97 string fixes. Ledger 710 claims, 0 problems.
 
