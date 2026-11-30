@@ -100,21 +100,21 @@ PAGE_SLUGS = [slug for slug in SLUGS if COUNTRY_STATES[slug] != 'retired']
 HOME_REGIONS = POLICY.get('homeRegions', [])
 REGION_OF = {s: r for r in HOME_REGIONS for s in r['countries']}
 DISPLAY_SLUGS = [s for r in HOME_REGIONS for s in r['countries'] if s in PUBLIC_SLUGS] + [s for s in PUBLIC_SLUGS if s not in REGION_OF]
-# Region-wide pages (inherited from AsiaVela's /asia/, monthly "where to go in South America" guides): content/<REGION>/
+# Region-wide pages (inherited from AsiaVela's /asia/, monthly "where to go in Latin America" guides): content/<REGION>/
 # has the shape of a country folder and its guides render at /<lang>/<REGION>/<slug>/ with a hub at /<lang>/<REGION>/.
 # It is not a country: no country card, no place in SLUGS, the country counts, the nav country list or the calendar.
 # country-policy.json regionPages.slug is the folder and URL segment, regionPages.monthPrefix the month-guide slug prefix,
 # regionPages.name
 # is the breadcrumb name per language.
-REGION = POLICY.get('regionPages', {}).get('slug', 'south-america')
+REGION = POLICY.get('regionPages', {}).get('slug', 'latin-america')
 REGION_NAME = POLICY.get('regionPages', {}).get('name', {})
-MONTH_PREFIX = POLICY.get('regionPages', {}).get('monthPrefix', 'where-to-go-in-south-america-')
+MONTH_PREFIX = POLICY.get('regionPages', {}).get('monthPrefix', 'where-to-go-in-latin-america-')
 
 
 def place_name(lang, slug):
     """A country's name in `lang`, or the Region-wide section's."""
     if slug == REGION:
-        return REGION_NAME.get(lang) or REGION_NAME.get('en', 'South America')
+        return REGION_NAME.get(lang) or REGION_NAME.get('en', 'Latin America')
     return LANGS[lang]['countries'][SLUGS.index(slug)]
 
 
@@ -656,7 +656,7 @@ def llms_txt():
 
     others = [l for l in LANGS if l != 'en']
     out = ['# LatamVela', '',
-           f'> Independent travel guides to {n_countries(len(PUBLIC_SLUGS))} in South America: entry and visa rules, trip costs, where to stay, '
+           f'> Independent travel guides to {n_countries(len(PUBLIC_SLUGS))} in Latin America: entry and visa rules, trip costs, where to stay, '
            'day-by-day itineraries, festivals and destination guides. English is the source edition; most guides are also '
            f'published in up to {len(others)} other European languages at the same path under the language prefix.', '',
            'Each guide shows an "Updated" date (last change to the text) and a "Facts checked" date (last check of prices, '
@@ -915,7 +915,7 @@ def cards(lang, skip=None, home=False):
 
 def landing(lang, root, indexable):
     global ROOT_INTRO
-    ROOT_INTRO = f'Source-checked travel guides to {n_countries(len(PUBLIC_SLUGS))} in South America in {len(LANGS)} languages. Choose your language to start.'
+    ROOT_INTRO = f'Source-checked travel guides to {n_countries(len(PUBLIC_SLUGS))} in Latin America in {len(LANGS)} languages. Choose your language to start.'
     d = LANGS[lang]
     gate = ''
     if root:
@@ -1097,7 +1097,7 @@ MONTH_LINKS_HOLD = set()
 
 
 def month_links(lang, data, a):
-    """On a country's best-time guide: the twelve "where to go in South America in <month>" pages live in `lang` (2026-11-02)."""
+    """On a country's best-time guide: the twelve "where to go in Latin America in <month>" pages live in `lang` (2026-11-02)."""
     if not a['slug'].startswith('best-time-') or a['slug'] in MONTH_LINKS_HOLD or data['slug'] == REGION or not region_link(lang):
         return ''
     live = COUNTRIES[REGION]['byLang'].get(lang, {})
@@ -1110,7 +1110,7 @@ def month_links(lang, data, a):
 
 
 def hub_month_links(lang):
-    """On every country hub: the twelve "where to go in South America in <month>" pages (2026-11-11 SEO audit: the 180 month guides had
+    """On every country hub: the twelve "where to go in Latin America in <month>" pages (2026-11-11 SEO audit: the 180 month guides had
     35 internal links, only from the region hub and each other, while the country hubs are among the best-linked pages)."""
     if REGION not in COUNTRIES or not region_link(lang):
         return ''
