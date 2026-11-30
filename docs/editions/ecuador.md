@@ -105,6 +105,29 @@ Each guide was scored by a worker who had not edited it. The second readings fol
 - The 19 guides have 280 dated citations across 173 distinct source URLs. Every section carries its writing-stage `asOf` date. `edition_lint.py ecuador` and the `--urls` run both reported zero errors, warnings or info. On the last URL run, 162 sources returned HTTP 2xx. One source returned 301 (Mercure’s redirect loop), one 403 (the municipal ANT tariff index), four 406 (two TelefériQo URLs, Cooperativa Baños and Hotel Otavalo) and five 503 (Cancillería’s food-map PDF, Quito’s municipal terminal notice, the Interior Ministry extension PDF, Australia’s travel advice and the Labour Ministry wage PDF). Each affected guide records its link-check outcome in its own review notes. The automated link check leaves fresh access to those 11 URLs open. Other research-only gaps, including inaccessible booking engines, are recorded next to the affected guide.
 - Verified content revision: `4a21b6fe2d53d4352fc8bf1eed48af7346bf6b60`. The photo commit is `17b5b8b`. A subsequent documentation-only commit records these revisions and results.
 
+## 2026-11-30 Translation completed for review (stage `translated`)
+
+Branch `claude/project-thread-wlosz6` (draft PR, see below). English source: `f14fc71e` (the Guayaquil follow-up after PR #24); every overlay's `sourceModifiedAt` matches it. Statuses stay `translated`; the independent review of all 14 languages is still to come.
+
+- **es pt fr it sv da no** were translated by another account's Claude on branch `claude/clever-wright-jufgf6` (7 commits, no PR) before it hit its limit. Only mechanical work was added here: food-ecuador and festivals-and-events-ecuador have two English keywords and `translation_check.py` needs three, so each language got a third keyword in the overlay (local search phrase for "Carnival in Ecuador 2027" / "typical Ecuadorian food"). `translation_batch.py apply` rebuilds keywords from the English count, so a re-apply of these two guides drops the third keyword again (`.work/kw3.py` in the session re-adds it; or give the English a third keyword). These seven languages had no independent fidelity read.
+- **de nl fi pl cs hu ro** were translated by Claude (translator stamp "Claude"): 1,702 strings per language (19 guides + country.json) in four chunks, each by a separate worker. Then an independent fidelity read of every string by fresh workers (two per language, never the translator), then a cross-language sweep of 30 misreadings found in other languages.
+
+| Lang | Strings read | Fidelity fixes | of which booking-critical | Sweep fixes |
+| --- | ---: | ---: | ---: | ---: |
+| de | 1,702 | 41 | 7 | 12 (+1) |
+| nl | 1,704 | 54 | 2 | 27 (+2) |
+| fi | 1,698 | 70 | 6 | 7 |
+| pl | 1,702 | 44 | 3 | 28 (+1) |
+| cs | 1,702 | 49 | 1 | 10 (+1) |
+| hu | 1,702 | 67 | 8 | – (read with the full pattern list) |
+| ro | 1,702 | 74 | 2 | 13 |
+
+Fix counts include name-consistency fixes across the four chunks (Galápagos Governing Council, Biosecurity Agency, Tourism Observatory, UK FCDO labels, risk agency, Itabaca Channel and barge, Mariscal Sucre airport).
+
+- **Checks now:** `translation_check.py` 0 errors in all 14 languages (19 overlays each; remaining warnings are checked false positives: negation prefixes, "noon" as 12:00, "24 de ore din 24"). `translation_numbers.py` applied (8 fi strings). `translation_qa.py`: 0 short strings in every language; hu "register" 103 are suffix false positives ("USD", "majd", "marad"). Build and validate with origin pass (420 pages); unit tests 345 OK.
+- **For the reviewer, sentences misread in at least one language** (check them in all 14, including the seven not read here): ecuador-7-days `answer` "Reserve the two southern transfers" (not a direction; one runs north); Guayaquil "checks in again on the second floor" (= upstairs; galapagos sources[24], first-trip, transport); transport `faqs[2].a` "includes Quito city or the airport in its USD 110 sedan rate" (one or the other); solo-female "you may wait up to 48 hours"; cuenca "park ticket"; ecuador-10-days "Price the outward and return sectors for each passenger's residence category" and "protected itinerary"; trip-cost "before the buffer" (= excluding the 10% allowance) and "If they cannot get you through" (the operator); galapagos "nonresident foreign adult", "Digital declaration from 72 hours before travel"; entry "The island tourist year runs from the first entry" (to the islands), "Canada tells … to", "The health ministry directs … to complete it"; "parish" (administrative); "fresh cheese"; "Lobito bus" (operator); "A double or matrimonial room"; health-and-safety "The Tulcán corridor is for imperative journeys" (no added "only"); country.json "A highland road trip".
+- **Not fixed here (Codex-era languages):** country.json descriptions over 170 characters in pt (178) and fr (197); `translation_check.py` does not test country.json.
+
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
