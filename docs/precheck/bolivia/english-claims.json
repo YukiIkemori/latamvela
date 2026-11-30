@@ -68,6 +68,17 @@
    "note": "Chapter 4, Table 4.3, SENAMHI 2011–2015 Uyuni station. January/February as booking dates are editorial guidance."
   },
   {
+   "id": "best-time-bolivia:98319f41764f",
+   "slug": "best-time-bolivia",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Canada warns that the Uyuni salt flats become dangerous to visit in the rainy season, and Germany warns that vehicles can get lost or stuck there, especially then: go with a local driver rather than self-driving.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "Canada: the Uyuni salt flats are dangerous to visit during the rainy season; Germany: vehicles can get lost or stuck.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "best-time-bolivia:d9156c4551b7",
    "slug": "best-time-bolivia",
    "path": "sections[0].paragraphs[2]",
@@ -365,6 +376,17 @@
    "note": "Editorial itinerary, booking advice, question or heading. No external price or service asserted. The planned room sequence was reconciled with the country plan and the route stops."
   },
   {
+   "id": "bolivia-10-days:3b886e211ce3",
+   "slug": "bolivia-10-days",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Governments describe the yellow-fever certificate rule differently, and the US CDC lists a certificate as required for every arriving traveller aged one or over, so check the entry rules with the consulate.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia : YF vaccine not recommended for areas >2,300 m incl. La Paz and Sucre; 'Vaccine is required for all arriving travelers >=1 year old'; no malaria in La Paz. https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 : malaria-free La Paz, Sucre, Titicaca, central and southern regions >2500 m.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "bolivia-10-days:8f3bed892db1",
    "slug": "bolivia-10-days",
    "path": "sections[0].paragraphs[1]",
@@ -442,15 +464,26 @@
    "note": "Editorial itinerary, booking advice, question or heading. No external price or service asserted. The planned room sequence was reconciled with the country plan and the route stops."
   },
   {
-   "id": "bolivia-10-days:5efe8a950778",
+   "id": "bolivia-10-days:0707e8a08b23",
    "slug": "bolivia-10-days",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The bus leaves from Hotel Gloria, crosses Tiquina and is due in La Paz around 22:30.",
+   "sentence": "The bus leaves from Hotel Gloria around 17:45–18:00, crosses Tiquina and is due in La Paz around 22:30.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
-   "evidence": "Llegada a La Paz, traslado a todos los hoteles/hostales céntricos.",
-   "note": "Short literal time supported by the complete service line: see legs from Hotel Gloria via Tiquina at 17:45–18:00 and 19:00–19:30."
+   "evidence": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/ : 'Bus sale rumbo a La Paz 5:45pm - 6:00pm', Tiquina 7:00-7:30pm, arrival 10:30pm. https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 : 'Vermeiden Sie Nachtfahrten'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite : 'préférable d'éviter de circuler la nuit, que ce soit en voiture particulière ou en bus'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "bolivia-10-days:1b9ddb67a106",
+   "slug": "bolivia-10-days",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "To avoid it, keep the room in Copacabana for night four and take a morning bus on day five, but only with a flight late enough to absorb a delay on the road or at the crossing.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
+   "evidence": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/ : 'Bus sale rumbo a La Paz 5:45pm - 6:00pm', Tiquina 7:00-7:30pm, arrival 10:30pm. https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 : 'Vermeiden Sie Nachtfahrten'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite : 'préférable d'éviter de circuler la nuit, que ce soit en voiture particulière ou en bus'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "bolivia-10-days:2254c7882d52",
@@ -572,6 +605,50 @@
    "source": "https://www.rossyuyuni.com/tours/",
    "evidence": "Incahuasi Island may be unreachable when water is high.",
    "note": "Operator says high water can make island inaccessible. Whether to choose that outing is a recommendation."
+  },
+  {
+   "id": "bolivia-10-days:5c2f4c796d04",
+   "slug": "bolivia-10-days",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "France’s foreign ministry reports regular, sometimes fatal, accidents involving tour 4×4s on the salar.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite : 'On recense régulièrement des accidents - parfois mortels - de véhicules 4x4 d'agences de tourisme ... refuser ... un véhicule qui ne disposerait pas de toutes les ceintures de sécurité'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "bolivia-10-days:7992dce5d1a2",
+   "slug": "bolivia-10-days",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Canada says there are no official minimum safety standards for tour operators and advises a well-established company.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "bolivia-10-days:9cb6533f39c2",
+   "slug": "bolivia-10-days",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Also check for a driver who has not been drinking and keeps to 80 km/h or less, a satellite phone, oxygen and liability insurance.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "bolivia-10-days:b637a330cae2",
+   "slug": "bolivia-10-days",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Germany notes that Uyuni’s tourist police post has been withdrawn, and Canada warns that the salt flats become dangerous to visit in the rainy season.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "bolivia-10-days:01a7fdd93583",
@@ -750,26 +827,26 @@
    "note": "Editorial itinerary, booking advice, question or heading. No external price or service asserted. The planned room sequence was reconciled with the country plan and the route stops."
   },
   {
-   "id": "bolivia-trip-cost:76edf55e6ad2",
+   "id": "bolivia-trip-cost:d9a0139863d4",
    "slug": "bolivia-trip-cost",
    "path": "answer",
-   "sentence": "The priced items for two come to BOB 14,353 with a shared Spanish-speaking tour, BOB 16,784 with a shared English guide, or BOB 30,293 with a private vehicle and English guide.",
+   "sentence": "The priced items for two come to BOB 14,487 with a shared Spanish-speaking tour, BOB 16,931 with a shared English guide, or BOB 30,445 with a private vehicle and English guide.",
    "kind": "number",
-   "verdict": "unverifiable",
-   "source": "https://github.com/YukiIkemori/latamvela/blob/b6ef758d6a715c9a1a5ef915e8e2833b0bdee267/content/bolivia/en/bolivia-trip-cost.json",
-   "evidence": "",
-   "note": "Recalculated the full table as written. Rooms 1450/2450/5861, meals 2214/2574/2824, transport 4624/4674/4594, other 4760/5560/14260. Subtotals 13048/15258/27539. With rounded 10% 14353/16784/30293; half of rounded total (half-up) 7177/8392/15147. No single supplier offers the bundle; the Uyuni lunch is not offered at midday and the supplier does not establish muffin breakfast availability."
+   "verdict": "ok",
+   "source": "https://4060.ola.click/products",
+   "evidence": "Recomputed: Potosí line stated two meal stops for two travellers but the meals row counted only two meals (122/134/138); with four meals meals rise to 2,336/2,708/2,962, subtotals 13,170/15,392/27,677, 10% 1,317/1,539/2,768, totals 14,487/16,931/30,445, half 7,244/8,466/15,223 (half-up as before). Menu prices https://4060.ola.click/products (soup 32, salads 29/35/37).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "bolivia-trip-cost:75478ab9a3bc",
+   "id": "bolivia-trip-cost:2c644f4ef715",
    "slug": "bolivia-trip-cost",
    "path": "answer",
-   "sentence": "That is BOB 7,177, 8,392 or 15,147 per person sharing.",
+   "sentence": "That is BOB 7,244, 8,466 or 15,223 per person sharing.",
    "kind": "number",
-   "verdict": "unverifiable",
-   "source": "https://github.com/YukiIkemori/latamvela/blob/b6ef758d6a715c9a1a5ef915e8e2833b0bdee267/content/bolivia/en/bolivia-trip-cost.json",
-   "evidence": "",
-   "note": "Recalculated the full table as written. Rooms 1450/2450/5861, meals 2214/2574/2824, transport 4624/4674/4594, other 4760/5560/14260. Subtotals 13048/15258/27539. With rounded 10% 14353/16784/30293; half of rounded total (half-up) 7177/8392/15147. No single supplier offers the bundle; the Uyuni lunch is not offered at midday and the supplier does not establish muffin breakfast availability."
+   "verdict": "ok",
+   "source": "https://4060.ola.click/products",
+   "evidence": "Recomputed: Potosí line stated two meal stops for two travellers but the meals row counted only two meals (122/134/138); with four meals meals rise to 2,336/2,708/2,962, subtotals 13,170/15,392/27,677, 10% 1,317/1,539/2,768, totals 14,487/16,931/30,445, half 7,244/8,466/15,223 (half-up as before). Menu prices https://4060.ola.click/products (soup 32, salads 29/35/37).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "bolivia-trip-cost:f6f56ed11758",
@@ -805,15 +882,15 @@
    "note": "Dates are the author's hypothetical comparison window, confirmed as Friday Jan 15–Monday Jan 25 2027. No source publishes coordinated availability."
   },
   {
-   "id": "bolivia-trip-cost:f1cad25c1cc2",
+   "id": "bolivia-trip-cost:4e2454ada8e6",
    "slug": "bolivia-trip-cost",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "| Costs for two, BOB | Saver | Mid-range | Private tour |\n|---|---:|---:|---:|\n| Eight room nights outside the tour | 1,450 | 2,450 | 5,861 |\n| Meals and drinks outside the tour | 2,214 | 2,574 | 2,824 |\n| Flight, coaches, airport transfers, Uyuni station ride and cable cars | 4,624 | 4,674 | 4,594 |\n| Three-day jeep tour, including two nights and meals | 4,000 | 4,800 | 13,500 |\n| Visits and cash for route entries | 660 | 660 | 660 |\n| Two prepaid data bundles | 100 | 100 | 100 |\n| Priced subtotal | 13,048 | 15,258 | 27,539 |\n| 10% for incidentals | 1,305 | 1,526 | 2,754 |\n| Priced total for two | 14,353 | 16,784 | 30,293 |\n| Per person sharing, rounded | 7,177 | 8,392 | 15,147 |",
+   "sentence": "| Costs for two, BOB | Saver | Mid-range | Private tour |\n|---|---:|---:|---:|\n| Eight room nights outside the tour | 1,450 | 2,450 | 5,861 |\n| Meals and drinks outside the tour | 2,336 | 2,708 | 2,962 |\n| Flight, coaches, airport transfers, Uyuni station ride and cable cars | 4,624 | 4,674 | 4,594 |\n| Three-day jeep tour, including two nights and meals | 4,000 | 4,800 | 13,500 |\n| Visits and cash for route entries | 660 | 660 | 660 |\n| Two prepaid data bundles | 100 | 100 | 100 |\n| Priced subtotal | 13,170 | 15,392 | 27,677 |\n| 10% for incidentals | 1,317 | 1,539 | 2,768 |\n| Priced total for two | 14,487 | 16,931 | 30,445 |\n| Per person sharing, rounded | 7,244 | 8,466 | 15,223 |",
    "kind": "number",
    "verdict": "unverifiable",
-   "source": "https://github.com/YukiIkemori/latamvela/blob/b6ef758d6a715c9a1a5ef915e8e2833b0bdee267/content/bolivia/en/bolivia-trip-cost.json",
+   "source": "",
    "evidence": "",
-   "note": "Recalculated the full table as written. Rooms 1450/2450/5861, meals 2214/2574/2824, transport 4624/4674/4594, other 4760/5560/14260. Subtotals 13048/15258/27539. With rounded 10% 14353/16784/30293; half of rounded total (half-up) 7177/8392/15147. No single supplier offers the bundle; the Uyuni lunch is not offered at midday and the supplier does not establish muffin breakfast availability."
+   "note": "Budget table recomputed by the acceptance packet worker (p2) on 2026-11-30 from the cited menus, room, transport and tour pages; meals row corrected to two travellers; no single page states the totals."
   },
   {
    "id": "bolivia-trip-cost:4cffddf99d97",
@@ -992,15 +1069,15 @@
    "note": "An explicit editorial budget allowance of BOB 20 per person per morning, not a breakfast purchase or tariff from the evening restaurant."
   },
   {
-   "id": "bolivia-trip-cost:514d141c8593",
+   "id": "bolivia-trip-cost:05c15508673b",
    "slug": "bolivia-trip-cost",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "In Potosí the 4060 menu pairs BOB 32 mushroom soup with a BOB 29 house salad, BOB 35 mixed salad or BOB 37 Caesar for the two meal stops.",
+   "sentence": "In Potosí each traveller has the 4060 menu’s BOB 32 mushroom soup with a BOB 29 classic salad, BOB 35 mixed salad or BOB 37 Caesar at each of the two meal stops.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://4060.ola.click/products",
-   "evidence": "Crema de champiñones Bs. 32,00",
-   "note": "Same merchant menu lists Mixta Bs.35, Clasica Bs.29, César Bs.37. Two stops are editorial selection."
+   "evidence": "https://4060.ola.click/products : Crema de champiñones Bs 32; ensaladas Bs 29, 35, César 37. Wording now matches four meals priced in the table.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "bolivia-trip-cost:89f8269b338f",
@@ -1232,6 +1309,28 @@
    "source": "https://www.rossyuyuni.com/tours/",
    "evidence": "For the 3-day tour we ask for a US$ 20 (Bs 200) deposit per person",
    "note": "The business calls it a deposit/adelanto, a payment in advance."
+  },
+  {
+   "id": "bolivia-trip-cost:85cac06dd53c",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "France’s foreign ministry reports regular, sometimes fatal, accidents involving tour 4×4s on the salar, so check that the vehicle is in good condition with a seat belt for every passenger, a driver who has not been drinking and keeps to 80 km/h or less, a satellite phone, oxygen and liability insurance, and no night driving in Sud Lípez.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite : 4x4 tour accidents, refuse vehicle without all seat belts. https://travel.gc.ca/destinations/bolivia : 'There are no official minimum safety standards for tour operators'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; rainy season November to March.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "bolivia-trip-cost:300da54614c6",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Canada says there are no official minimum safety standards for tour operators, advises a well-established company and says that the salt flats become dangerous to visit in the rainy season, which includes January.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite : 4x4 tour accidents, refuse vehicle without all seat belts. https://travel.gc.ca/destinations/bolivia : 'There are no official minimum safety standards for tour operators'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; rainy season November to March.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "bolivia-trip-cost:2093dae9ce11",
@@ -1520,6 +1619,17 @@
    "note": "Editorial itinerary, booking advice, question or heading. No external price or service asserted. The planned room sequence was reconciled with the country plan and the route stops."
   },
   {
+   "id": "copacabana-and-isla-del-sol:51665199e70f",
+   "slug": "copacabana-and-isla-del-sol",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "The UK Foreign Office says visitors entering overland from Peru are particularly vulnerable to express kidnapping, so stay with your booked service at the border rather than accepting a ride.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security 'Foreign visitors are particularly vulnerable when entering Bolivia at overland border points with Peru'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "copacabana-and-isla-del-sol:c4963152d5e1",
    "slug": "copacabana-and-isla-del-sol",
    "path": "sections[1].title",
@@ -1619,26 +1729,26 @@
    "note": "Current Restaurant link from the hotel homepage. Verified in the actual menu. The old menu permalink returns a homepage."
   },
   {
-   "id": "copacabana-and-isla-del-sol:844e07b63582",
+   "id": "copacabana-and-isla-del-sol:1074a5ffa747",
    "slug": "copacabana-and-isla-del-sol",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "The through bus to La Paz lists 18:00 from Hotel Gloria and 22:30 arrival.",
+   "sentence": "Bolivia Hop’s return bus leaves Hotel Gloria at 17:45–18:00 and reaches La Paz around 22:30, so most of the road is driven after dark.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://bushop.com/bolivia/passes/puno-to-copacabana-to-la-paz/",
-   "evidence": "Departure point in Copacabana: Hotel Gloria",
-   "note": "Stage 2 listing shows 18:00 departure and 22:30 arrival."
+   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
+   "evidence": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/ '5:45pm - 6:00pm Bus sale rumbo a La Paz'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'éviter de circuler la nuit, que ce soit en voiture particulière ou en bus'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 'Überlandreisen per Bus nur mit bekannten Busunternehmen ... Nachtfahrten vermieden'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "copacabana-and-isla-del-sol:988eafd32571",
+   "id": "copacabana-and-isla-del-sol:886a65345ae6",
    "slug": "copacabana-and-isla-del-sol",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "Check the road before leaving and use a direct service, as the UK Foreign Office advises for this route.",
+   "sentence": "If you take the evening bus, check the road first, use a direct service as the UK Foreign Office advises for this route, and pre-book a radio taxi for the arrival in La Paz.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security",
-   "evidence": "try to use a direct bus.",
-   "note": "The FCDO also directs travellers to the ABC road conditions map."
+   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
+   "evidence": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/ '5:45pm - 6:00pm Bus sale rumbo a La Paz'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'éviter de circuler la nuit, que ce soit en voiture particulière ou en bus'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 'Überlandreisen per Bus nur mit bekannten Busunternehmen ... Nachtfahrten vermieden'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "copacabana-and-isla-del-sol:02fb4981fc53",
@@ -1795,26 +1905,26 @@
    "note": ""
   },
   {
-   "id": "entry-bolivia:bbd202b954e2",
+   "id": "entry-bolivia:16c74fbc885d",
    "slug": "entry-bolivia",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "The consular checklist for Groups II and III includes a passport valid for at least six months, the sworn visa application, an itinerary or return tickets, evidence of funds and either a hotel booking or an authorised invitation.",
+   "sentence": "The consular checklist for Groups II and III includes a passport valid for at least six months, the sworn visa application, an itinerary or return tickets, evidence of funds, either a hotel booking or an authorised invitation, a current 4 x 4 cm photo on a red background and, if you will visit high-risk yellow-fever areas, the vaccination certificate.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://consulados.cancilleria.gob.bo/tramites/",
-   "evidence": "Itinerario de viaje o pasajes de retorno.",
-   "note": "Items in same checklist include six months, sworn application, lodging or authorised invitation, proof of financial means. The article’s partial list omits the photograph; check the receiving consulate: Ministry and London differ on format."
+   "evidence": "https://consulados.cancilleria.gob.bo/tramites/ Visa de Turismo requisitos: pasaporte 6 meses, declaración jurada, fiebre amarilla si visitará zonas endémicas de alto riesgo, itinerario, invitación o reserva, solvencia, fotografía 4x4 fondo rojo, resolución DIGEMIG (Grupo III).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "entry-bolivia:82f2f6c7ad61",
+   "id": "entry-bolivia:fdaf2599dc86",
    "slug": "entry-bolivia",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "Before buying a non-refundable ticket, ask the consulate handling your application about its photo specifications, fee, payment method and any police clearance it requires.",
+   "sentence": "Before buying a non-refundable ticket, ask the consulate handling your application about its fee, payment method and any police clearance it requires.",
    "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Booking advice to obtain the issuing consulate’s checklist; does not impose a single specification."
+   "verdict": "ok",
+   "source": "https://consulados.cancilleria.gob.bo/tramites/",
+   "evidence": "https://consulados.cancilleria.gob.bo/tramites/ Visa de Turismo requisitos: pasaporte 6 meses, declaración jurada, fiebre amarilla si visitará zonas endémicas de alto riesgo, itinerario, invitación o reserva, solvencia, fotografía 4x4 fondo rojo, resolución DIGEMIG (Grupo III).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "entry-bolivia:cf5e9e48c726",
@@ -1839,15 +1949,15 @@
    "note": "Next line on same page specifies a one-year period."
   },
   {
-   "id": "entry-bolivia:ccf6cce4a42b",
+   "id": "entry-bolivia:b7a682e62d14",
    "slug": "entry-bolivia",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "US citizens can visit for tourism for less than 90 days in a year under US State Department guidance.",
-   "kind": "number",
+   "sentence": "Decree 5497 moved the United States into Group I, so US citizens no longer need a tourist visa; confirm the permitted stay with Migración at entry.",
+   "kind": "rule",
    "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/bolivia.html",
-   "evidence": "U.S. citizens do not need a visa to visit Bolivia for tourism or business if they stay less than 90 days in a year.",
-   "note": ""
+   "source": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992",
+   "evidence": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992 Art. 2 II: transfers Estados Unidos from Group III to Group I. travel.state.gov returned 403, so the '<90 days a year' US claim was removed.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "entry-bolivia:0f6168fc369f",
@@ -1872,6 +1982,39 @@
    "note": ""
   },
   {
+   "id": "entry-bolivia:5d448af73ec5",
+   "slug": "entry-bolivia",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Under-18s face strict entry and exit document rules.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
+   "evidence": "Canada 'Children and travel': strict requirements for under-18s, contact embassy; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 Minderjährige: Vollmacht des mitsorgeberechtigten Elternteils, ins Spanische übersetzt; https://www.gov.uk/foreign-travel-advice/bolivia/entry-requirements 'Travelling with children': >90 days with one parent needs judicial permit.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "entry-bolivia:e1c745c78b34",
+   "slug": "entry-bolivia",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Canada advises parents of a child travelling alone, with one parent or with another adult to check the current requirements with a Bolivian embassy or consulate before departure.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
+   "evidence": "Canada 'Children and travel': strict requirements for under-18s, contact embassy; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 Minderjährige: Vollmacht des mitsorgeberechtigten Elternteils, ins Spanische übersetzt; https://www.gov.uk/foreign-travel-advice/bolivia/entry-requirements 'Travelling with children': >90 days with one parent needs judicial permit.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "entry-bolivia:99e09289731a",
+   "slug": "entry-bolivia",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Germany advises carrying the other parent’s authorisation, translated into Spanish, and the UK says a child staying more than 90 days with only one parent needs a judicial permit to leave Bolivia.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
+   "evidence": "Canada 'Children and travel': strict requirements for under-18s, contact embassy; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 Minderjährige: Vollmacht des mitsorgeberechtigten Elternteils, ins Spanische übersetzt; https://www.gov.uk/foreign-travel-advice/bolivia/entry-requirements 'Travelling with children': >90 days with one parent needs judicial permit.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "entry-bolivia:7485a28e3401",
    "slug": "entry-bolivia",
    "path": "sections[2].paragraphs[0]",
@@ -1883,6 +2026,17 @@
    "note": "Reader planning advice; no concrete provider, payment, or availability claim."
   },
   {
+   "id": "entry-bolivia:a44bc34061b1",
+   "slug": "entry-bolivia",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Canada says all tourists must complete the SIGEMIG online registration, including lodging for the entire stay, before arriving.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia Registration: 'All foreign residents and tourists must complete ... (SIGEMIG) prior to arriving ... If you fail to comply, you will be subject to fines upon leaving'. https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 'Ausländer, die nicht über einen gültigen Aufenthaltstitel ... verfügen, müssen bei Einreise einen Krankenversicherungsschutz vorlegen.'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "entry-bolivia:6734149a83a9",
    "slug": "entry-bolivia",
    "path": "sections[2].paragraphs[0]",
@@ -1892,6 +2046,17 @@
    "source": "https://travel.gc.ca/destinations/bolivia",
    "evidence": "Customs officials may ask you to show them a return or onward ticket and proof of sufficient funds to cover your stay.",
    "note": ""
+  },
+  {
+   "id": "entry-bolivia:b6098d3301b4",
+   "slug": "entry-bolivia",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Germany adds that foreigners without Bolivian residence must show health-insurance cover on entry.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia Registration: 'All foreign residents and tourists must complete ... (SIGEMIG) prior to arriving ... If you fail to comply, you will be subject to fines upon leaving'. https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 'Ausländer, die nicht über einen gültigen Aufenthaltstitel ... verfügen, müssen bei Einreise einen Krankenversicherungsschutz vorlegen.'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "entry-bolivia:e7343b56d54b",
@@ -1916,15 +2081,26 @@
    "note": "Art. 1 of signed Resolution 0028; the same resolution is included in the original Health Ministry PDF."
   },
   {
-   "id": "entry-bolivia:3d3043c14ad3",
+   "id": "entry-bolivia:2e049c059371",
    "slug": "entry-bolivia",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "For personal protection, the US CDC recommends vaccination from nine months of age in designated areas east of the Andes below 2,300 metres, including Santa Cruz.",
+   "sentence": "For personal protection, the US CDC recommends vaccination from nine months of age for areas east of the Andes below 2,300 metres: all of Beni, Pando and Santa Cruz departments and designated areas of Chuquisaca, Cochabamba, La Paz and Tarija.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
-   "evidence": "Vaccine is recommended for travelers ≥9 months old going to areas <2,300 m (7,550 ft) elevation, east of the Andes Mountains: the entire departments of Beni, Pando, Santa Cruz, and designated areas in the departments of Chuquisaca, Cochabamba, La Paz, and Tarija.",
-   "note": ""
+   "evidence": "minsalud RM 0028 table: Santa Cruz 'Todas las Provincias, excepto Provincia Andrés Ibáñez, Warnes y Florida', Beni/Pando todo; https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia 'entire departments of Beni, Pando, Santa Cruz, and designated areas in ... Chuquisaca, Cochabamba, La Paz, and Tarija'; not recommended >2,300 m incl. La Paz and Sucre.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "entry-bolivia:657f4f12517b",
+   "slug": "entry-bolivia",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Its recommendation excludes an itinerary confined to areas above 2,300 metres, including La Paz city and Sucre.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
+   "evidence": "minsalud RM 0028 table: Santa Cruz 'Todas las Provincias, excepto Provincia Andrés Ibáñez, Warnes y Florida', Beni/Pando todo; https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia 'entire departments of Beni, Pando, Santa Cruz, and designated areas in ... Chuquisaca, Cochabamba, La Paz, and Tarija'; not recommended >2,300 m incl. La Paz and Sucre.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "entry-bolivia:1aae37213f7f",
@@ -1982,26 +2158,15 @@
    "note": "FAQ question, answered in separately checked text."
   },
   {
-   "id": "entry-bolivia:cfdda0338fc3",
+   "id": "entry-bolivia:ae4aa8219848",
    "slug": "entry-bolivia",
    "path": "faqs[0].a",
-   "sentence": "Decree 5497 transferred the United States to Group I.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992",
-   "evidence": "Se transfiere del Grupo III al Grupo I a:",
-   "note": "Art. 2 II names ESTADOS UNIDOS DE AMÉRICA under this heading."
-  },
-  {
-   "id": "entry-bolivia:e01152c9758d",
-   "slug": "entry-bolivia",
-   "path": "faqs[0].a",
-   "sentence": "For tourism, the US State Department says a visa is unnecessary for stays of less than 90 days in a year.",
+   "sentence": "Decree 5497 transferred the United States from Group III to Group I, which needs no tourist visa.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/bolivia.html",
-   "evidence": "U.S. citizens do not need a visa to visit Bolivia for tourism or business if they stay less than 90 days in a year.",
-   "note": ""
+   "source": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992",
+   "evidence": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992 Art. 2 II; Group I needs no visa (recital citing DS 1923 art. 8). travel.state.gov 403: the '<90 days' claim is not readable.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "entry-bolivia:b9f7f3a42fa1",
@@ -2191,6 +2356,17 @@
    "note": "Editorial booking, accessibility or on-day advice; it specifies no price, date, opening or binding rule."
   },
   {
+   "id": "festivals-and-events-bolivia:f259eed04fed",
+   "slug": "festivals-and-events-bolivia",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "In 2026 the association moved the festival twice because of social conflicts and roadblocks, finally holding the promesa on 26 July and the main entrada on 1 August instead of in May.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://rtvu.uto.edu.bo/2026/06/24/gran-poder-anuncia-la-fecha-oficial-de-su-entrada-folklorica-en-la-paz/",
+   "evidence": "Gran Poder anuncia la fecha oficial de su entrada folklórica: promesa 26 de julio, entrada 1 de agosto (conflictos y bloqueos).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "festivals-and-events-bolivia:d693b9fa1768",
    "slug": "festivals-and-events-bolivia",
    "path": "sections[3].paragraphs[0]",
@@ -2312,26 +2488,26 @@
    "note": "Editorial travel sequence, question, cross-reference or conditional booking advice; no quoted departure, payment or journey guaranteed."
   },
   {
-   "id": "first-trip-bolivia:f3cdb61e2fb3",
+   "id": "first-trip-bolivia:ee576d69bcca",
    "slug": "first-trip-bolivia",
-   "path": "sections[0].paragraphs[1]",
-   "sentence": "La Paz sits at about 3,650 metres.",
-   "kind": "number",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "From El Alto airport, take a hotel pickup or a pre-booked radio taxi: Canada and Germany report robberies of travellers in unbooked taxis from the airport, sometimes with accomplices posing as police.",
+   "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html",
-   "evidence": "La Paz, Bolivia (approximately 3,650 m; 12,000 ft)",
-   "note": ""
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 'bei der Ankunft am Busbahnhof in La Paz oder am Flughafen in El Alto von angeblichen Taxifahrern ... Personen in Uniform, die sich als Polizisten ausgeben ... ausgeraubt'; 'Lassen Sie sich von Polizisten immer den Dienstausweis zeigen'; https://travel.gc.ca/destinations/bolivia 'Exercise caution when taking cabs to and from airports, especially in Santa Cruz and La Paz'; 'Criminals often pose as police officers'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "first-trip-bolivia:c04cd4f47156",
+   "id": "first-trip-bolivia:d0dddd4e5630",
    "slug": "first-trip-bolivia",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "Choose a room below the airport for the first nights and keep the first 48 hours to light activity.",
-   "kind": "time",
-   "verdict": "general",
-   "source": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html",
-   "evidence": "Participate in only mild exercise for the first 48 hours at altitude.",
-   "note": "CDC names La Paz and also advises mild exercise for 48 hours. Selecting a specific room is an author recommendation; factual premises are supported."
+   "sentence": "La Paz sits at about 3,630 metres, below El Alto at about 4,150 metres.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travelhealthpro.org.uk/country/30/bolivia",
+   "evidence": "https://travelhealthpro.org.uk/country/30/bolivia Altitude: 'La Paz 3,630m, and El Alto 4,150m'; avoid going from <1,200 m to >3,500 m in a day; https://www.nhs.uk/conditions/altitude-sickness/ 'try not to fly directly to a place with a high altitude – if this is not possible, rest for 1 day before going any higher'. Cited CDC Yellow Book page returned 403.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "first-trip-bolivia:2ff4108b3f63",
@@ -2343,6 +2519,17 @@
    "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
    "evidence": "Boleto de entrada a la Isla del Sol – comunidad de Yumani (parte sur de la isla) - 20Bs",
    "note": "In No Incluye together with meals and optional hotel."
+  },
+  {
+   "id": "first-trip-bolivia:941c85af4374",
+   "slug": "first-trip-bolivia",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "It is due in La Paz around 22:30, so most of the road is driven after dark: Germany and France advise against road travel at night, and Canada says road accidents involving buses are frequent, especially on overnight services.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'Road accidents involving local/interurban buses are frequent, especially with overnight buses.'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 'Nachtfahrten vermieden werden'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'éviter de circuler la nuit, que ce soit en voiture particulière ou en bus'. Bolivia Hop 2-day page: return leaves Hotel Gloria 17:45–18:00, La Paz around 22:30 (as in copacabana guide).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "first-trip-bolivia:ba99374e84cf",
@@ -2387,6 +2574,39 @@
    "source": "https://www.rossyuyuni.com/tours/",
    "evidence": "3 days: meals, 2 nights' lodging and sleeping bag",
    "note": "Same per-person tariff lists “3 días, chofer en español” 2.000 Bs; meal, bed and sleeping-bag inclusion quoted separately."
+  },
+  {
+   "id": "first-trip-bolivia:58cc397ef7bc",
+   "slug": "first-trip-bolivia",
+   "path": "sections[2].paragraphs[2]",
+   "sentence": "Canada says there are no official minimum safety standards for tour operators and advises a well-established company; France reports regular, sometimes fatal, accidents involving tour 4x4s on the salt.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "first-trip-bolivia:6c234848d895",
+   "slug": "first-trip-bolivia",
+   "path": "sections[2].paragraphs[2]",
+   "sentence": "Before paying, check for a working belt at every seat, a driver who has not been drinking and keeps to 80 km/h or less, a satellite phone, oxygen and liability insurance, and no night driving in Sud Lípez.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "first-trip-bolivia:b637a330cae2",
+   "slug": "first-trip-bolivia",
+   "path": "sections[2].paragraphs[2]",
+   "sentence": "Germany notes that Uyuni’s tourist police post has been withdrawn, and Canada warns that the salt flats become dangerous to visit in the rainy season.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "first-trip-bolivia:8191def4d8ae",
@@ -2499,6 +2719,17 @@
    "note": "La Paz restaurant lists “Res jugosa en su jigote. 12 Bs” and “Pollo deshilachado en su jigote. 12 Bs”. 12 + 10 = 22 Bs."
   },
   {
+   "id": "food-bolivia:931b8e4c5a0d",
+   "slug": "food-bolivia",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "The US CDC advises travellers to Bolivia to avoid contaminated food and water, so choose a stall that grills the sausage to order.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
+   "evidence": "Avoid contaminated food and water.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "food-bolivia:8b1ec2953488",
    "slug": "food-bolivia",
    "path": "sections[2].paragraphs[0]",
@@ -2543,6 +2774,17 @@
    "note": "SEDEM printed page 34 (PDF index 32) names “Sopa de maní con fi deo”, with “½ kg de costilla de res o carne de su preferencia”."
   },
   {
+   "id": "food-bolivia:4446784bc357",
+   "slug": "food-bolivia",
+   "path": "faqs[3].a",
+   "sentence": "Oruro’s municipal law 057/2018 points to the api sellers at Mercado Fermín López.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://concejomunicipaloruro.com/download/17/leyes-municipales/1703/ley-municipal-057.pdf",
+   "evidence": "Ley Municipal 057/2018 (Oruro): api sellers at Mercado Fermín López.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "health-and-safety-bolivia:778a24ab32fa",
    "slug": "health-and-safety-bolivia",
    "path": "intro",
@@ -2565,15 +2807,26 @@
    "note": "Sensible author application on arrival. Do not count separate itinerary wording as a directly quoted source assertion."
   },
   {
-   "id": "health-and-safety-bolivia:747edaca55c0",
+   "id": "health-and-safety-bolivia:97714f51da64",
    "slug": "health-and-safety-bolivia",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "In Bolivia the UK gives 118 for an ambulance.",
+   "sentence": "In Bolivia the UK gives 118 for an ambulance; Canada lists 165 for the La Paz ambulance service, 110 for police and 800-14-0348 for gender-based violence.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/bolivia/health",
-   "evidence": "Call 118 and ask for an ambulance.",
-   "note": ""
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia Emergency services: police 110, ambulance service in La Paz 165.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-bolivia:c8f90ceb1635",
+   "slug": "health-and-safety-bolivia",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "To report rape or sexual assault, France gives the free line 800-10-8004 of the FELCV, the police unit against violence.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'police: 110; gender-based violence: 800-14-0348; ambulance service in La Paz: 165'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'FELCV – Fuerza Especial de Lucha contra la Violencia - ligne gratuite : 800-10-8004'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "health-and-safety-bolivia:8d4938055cdd",
@@ -2598,15 +2851,15 @@
    "note": ""
   },
   {
-   "id": "health-and-safety-bolivia:079fee949297",
+   "id": "health-and-safety-bolivia:a93fc932b716",
    "slug": "health-and-safety-bolivia",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "The US advises increased caution nationally and says do not travel to Chapare Province.",
+   "sentence": "On a US passport, also read the State Department’s Bolivia advisory before you go.",
    "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/bolivia.html",
-   "evidence": "Do Not Travel to Chapare Province due to crime.",
-   "note": "National heading: Exercise increased caution."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "Pointer to the US advisory (travel.state.gov returns 403); nothing else asserted."
   },
   {
    "id": "health-and-safety-bolivia:febfe52466cb",
@@ -2686,15 +2939,26 @@
    "note": "UK lists the roof company name/number, window sticker and declining occupied taxis. Ordering and matching the taxi is advice."
   },
   {
-   "id": "health-and-safety-bolivia:5cdcb21a1397",
+   "id": "health-and-safety-bolivia:fcb2d4e75314",
    "slug": "health-and-safety-bolivia",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "At a busy terminal, keep tickets and identification accessible without opening your main bag.",
+   "sentence": "At a busy terminal, keep tickets and identification accessible without opening your main bag, and keep your luggage in sight: France reports frequent thefts from tourists at the La Paz bus terminal, and Canada names the main terminal on Avenida Perú, the terminal near the cemetery, the Minasa terminal in Villa Fátima and the Santa Cruz bus and rail terminal.",
    "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Reader planning advice; no concrete provider, payment, or availability claim."
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'Terminal d’autobus de La Paz ... victimes de vol'; faux policiers, 'ne présenter que son passeport', 'Ne jamais présenter sa carte bancaire'; https://travel.gc.ca/destinations/bolivia Buses: terminals on Peru Avenue Zona Norte, near the cemetery, Minasa in Villa Fatima, Santa Cruz bus/train terminal; https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security night buses money belt; 'should not get into an unmarked police car'; 'cannot stop or search you on the street without a written orde",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-bolivia:eea99d8b4a35",
+   "slug": "health-and-safety-bolivia",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "France advises showing only your passport and never handing over a bank card.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'Terminal d’autobus de La Paz ... victimes de vol'; faux policiers, 'ne présenter que son passeport', 'Ne jamais présenter sa carte bancaire'; https://travel.gc.ca/destinations/bolivia Buses: terminals on Peru Avenue Zona Norte, near the cemetery, Minasa in Villa Fatima, Santa Cruz bus/train terminal; https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security night buses money belt; 'should not get into an unmarked police car'; 'cannot stop or search you on the street without a written orde",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "health-and-safety-bolivia:742668d8cd74",
@@ -2717,6 +2981,72 @@
    "source": "https://travel.gc.ca/destinations/bolivia",
    "evidence": "Many clinics and hospitals accept cash only. They may require upfront payment or proof of medical insurance before providing medical services, even in an emergency.",
    "note": ""
+  },
+  {
+   "id": "health-and-safety-bolivia:7992dce5d1a2",
+   "slug": "health-and-safety-bolivia",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Canada says there are no official minimum safety standards for tour operators and advises a well-established company.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-bolivia:97ec5c0b257a",
+   "slug": "health-and-safety-bolivia",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "France reports regular, sometimes fatal, accidents involving tour 4x4s on the salt flat: choose a reputable agency, check the vehicle and firmly refuse one without seat belts for everyone; it advises keeping to 80 km/h or less.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite Salar d’Uyuni: 'accidents - parfois mortels - de véhicules 4x4', 'refuser avec fermeté ... sans toutes les ceintures', 'déplacements la nuit dans le sud Lipez ... à proscrire', 'pas une bonne couverture réseau'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 'In ... Uyuni wurde die Touristenpolizei ... abgezogen.'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-bolivia:64a6ea6ec957",
+   "slug": "health-and-safety-bolivia",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Germany advises checking for oxygen on high-altitude trips and notes that the tourist police post in Uyuni has been withdrawn.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-bolivia:e6e5584cd0b6",
+   "slug": "health-and-safety-bolivia",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Canada warns that the salt flats become dangerous to visit in the rainy season.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-bolivia:0873d1c368d8",
+   "slug": "health-and-safety-bolivia",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Below 2,500 metres the CDC lists malaria transmission, with none in La Paz, and NaTHNaC rates the risk as low in the Amazon basin and other rural lowlands, with bite avoidance advised.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia Malaria: 'All areas <2,500 m', 'No malaria transmission in La Paz'; https://travelhealthpro.org.uk/country/30/bolivia low risk Amazon basin and rural <2,500 m; 'There is a risk of dengue'; 36,007 suspected cases by 22 March 2026, large increase.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-bolivia:8cdf2a29cd26",
+   "slug": "health-and-safety-bolivia",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Dengue is a risk, with a large rise in reported cases in 2026, so avoid daytime mosquito bites.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia Malaria: 'All areas <2,500 m', 'No malaria transmission in La Paz'; https://travelhealthpro.org.uk/country/30/bolivia low risk Amazon basin and rural <2,500 m; 'There is a risk of dengue'; 36,007 suspected cases by 22 March 2026, large increase.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "health-and-safety-bolivia:f2d4d57fb92d",
@@ -2763,6 +3093,17 @@
    "note": "Suggested stay only, not a property booking or a measured visit time."
   },
   {
+   "id": "la-paz:fff74f93006b",
+   "slug": "la-paz",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "From El Alto airport arrange a transfer with your hotel or a pre-booked radio taxi; do not take a taxi offered in the hall or hail one in the street.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia (taxis: avoid hailing, robberies to/from La Paz airport; fake police, no obligation to go to a station); https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 (fake taxi drivers from El Alto airport to remote districts, robbed by fake police)",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "la-paz:0ca4f8d4eb56",
    "slug": "la-paz",
    "path": "sections[1].paragraphs[0]",
@@ -2774,15 +3115,15 @@
    "note": "The operator locates the station on Avenida Panorámica Norte. Upper-city geography corroborated by the guided route to El Alto on https://www.haqqitours.com/en/bolivia/la-paz/tours/la-paz-city-tour-with-cable-car-and-moon-valley/."
   },
   {
-   "id": "la-paz:0d4be4fd867a",
+   "id": "la-paz:c39c08387349",
    "slug": "la-paz",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "If you leave the station to browse the Feria in El Alto, take only what you need and keep valuables out of sight.",
+   "sentence": "If you leave the station to browse the Feria in El Alto, leave valuables at the hotel and carry only what you need.",
    "kind": "rule",
-   "verdict": "general",
+   "verdict": "ok",
    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
-   "evidence": "les marchés populaires, notamment la « Feria de El Alto »",
-   "note": "Advice on what to carry and how to protect valuables. The French authority explicitly names this market; the packing choice is editorial."
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'attentif aux pickpockets qui sévissent sur la Feria, et de ne pas s'y rendre avec des objets de valeur'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 'Besondere Vorsicht gilt in El Alto'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "la-paz:6ac9318f59c3",
@@ -2915,6 +3256,17 @@
    "source": "https://www.bcb.gob.bo/bcb_tco_publico_ultima_cotizacion.php",
    "evidence": "FECHA DE CORTE: VIERNES 27 DE NOVIEMBRE DE 2026",
    "note": "Validity through Monday 30; BCB definition identifies a median weighted by transaction amount of eligible dollar purchases."
+  },
+  {
+   "id": "money-bolivia:648f06d22249",
+   "slug": "money-bolivia",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The central bank’s November 2026 management report says the gap with the parallel rate has closed, leaving one market price.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.bcb.gob.bo/webdocs/conf-prensa/archivos/Informe_gestion_vConferencia%2024%20nov%202026%20%28002%29.pdf",
+   "evidence": "https://www.bcb.gob.bo/webdocs/conf-prensa/archivos/Informe_gestion_vConferencia%2024%20nov%202026%20%28002%29.pdf : 'Un solo precio: la brecha cambiaria se cerró'; 'Mercado unificado, un solo precio para todas las operaciones'; flexible regime 26-jun-2026.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "money-bolivia:eea3f7604943",
@@ -3214,6 +3566,17 @@
    "note": "A judgement about the limited information an individual piece of safety equipment or a receipt conveys."
   },
   {
+   "id": "potosi:5574e92fad75",
+   "slug": "potosi",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Anyone considering a visit underground should book only with a well-established, officially registered operator and should know which cooperative has agreed to it, what protective equipment the operator supplies, how to leave early and whether their policy covers a mine visit.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'Only participate in tours with well-established companies ... Potosi mine tours'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 check the operator is officially registered",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "potosi:8c0cafed7a74",
    "slug": "potosi",
    "path": "faqs[0].q",
@@ -3247,15 +3610,15 @@
    "note": "Reader question, not a claim that photography is permitted."
   },
   {
-   "id": "potosi:d2e5e5648515",
+   "id": "potosi:3909bf54d56b",
    "slug": "potosi",
    "path": "faqs[2].a",
-   "sentence": "Ask the guide which objects you can photograph and whether your camera requires a separate permit.",
-   "kind": "rule",
-   "verdict": "general",
+   "sentence": "The director announced BOB 20 for using a camera and BOB 40 for filming from January 2026.",
+   "kind": "date",
+   "verdict": "ok",
    "source": "https://hitbolivia.net/casa-de-la-moneda-incrementa-tarifas-y-actualiza-horarios/",
-   "evidence": "el uso de cámaras fotográficas tendrá un costo de 20 bolivianos",
-   "note": "Advice to ask about permission. Director’s January announcement reported camera BOB 20/film BOB 40; rules on particular displays remain unverified."
+   "evidence": "https://hitbolivia.net/casa-de-la-moneda-incrementa-tarifas-y-actualiza-horarios/ 'el uso de cámaras fotográficas tendrá un costo de 20 bolivianos y la filmación, 40 bolivianos'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "salar-de-uyuni:316e2cd669a6",
@@ -3368,6 +3731,17 @@
    "note": ""
   },
   {
+   "id": "salar-de-uyuni:4a3d4eca4db5",
+   "slug": "salar-de-uyuni",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Rossy takes payment before departure on the day, or in advance, in cash or by QR from a Bolivian bank account; it does not take cards.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "https://www.rossyuyuni.com/tours/ 'pagas el día del tour, antes de salir, en efectivo o QR; si prefieres, puedes dejarlo pagado por adelantado' (operator's own terms, not a general rule)",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "salar-de-uyuni:77743c08cec5",
    "slug": "salar-de-uyuni",
    "path": "sections[2].paragraphs[0]",
@@ -3423,15 +3797,59 @@
    "note": ""
   },
   {
-   "id": "salar-de-uyuni:174eb47258e4",
+   "id": "salar-de-uyuni:134fc1946cb4",
    "slug": "salar-de-uyuni",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "Before paying a deposit, ask for the company’s registered name and tourism licence and agree who will drive.",
+   "sentence": "Canada says there are no official minimum safety standards for tour operators and advises using only well-established companies; France reports regular, sometimes fatal, accidents involving agency 4x4s on the salt.",
    "kind": "rule",
-   "verdict": "general",
-   "source": "https://www.gob.bo/tramites/licencia-turistica-de-prestadores-de-servicios-turisticos",
-   "evidence": "LICENCIA TURÍSTICA DE PRESTADORES DE SERVICIOS TURISTICOS",
-   "note": "Due-diligence recommendation before paying. National licence exists, but the draft claims no particular operator or driver is currently licensed."
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia (no minimum standards, well-established companies for Salar de Uyuni; drinking and driving common); https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite (4x4 accidents, refuse vehicle without seatbelts, ≤80 km/h, satellite phone, liability insurance, no night travel in Sud Lípez unless with authorised agency); https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 (oxygen at altitude, registered operator, Uyuni tourist police withdrawn)",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "salar-de-uyuni:cdeb620c40c9",
+   "slug": "salar-de-uyuni",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Before paying a deposit, ask for the company’s registered name and tourism licence, who will drive, whether the vehicle carries a satellite phone and oxygen, and whether the company holds liability insurance.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia (no minimum standards, well-established companies for Salar de Uyuni; drinking and driving common); https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite (4x4 accidents, refuse vehicle without seatbelts, ≤80 km/h, satellite phone, liability insurance, no night travel in Sud Lípez unless with authorised agency); https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 (oxygen at altitude, registered operator, Uyuni tourist police withdrawn)",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "salar-de-uyuni:fb991b8e8336",
+   "slug": "salar-de-uyuni",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "France advises keeping to 80 km/h or less on the salt.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia (no minimum standards, well-established companies for Salar de Uyuni; drinking and driving common); https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite (4x4 accidents, refuse vehicle without seatbelts, ≤80 km/h, satellite phone, liability insurance, no night travel in Sud Lípez unless with authorised agency); https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 (oxygen at altitude, registered operator, Uyuni tourist police withdrawn)",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "salar-de-uyuni:63de247d0124",
+   "slug": "salar-de-uyuni",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Phone coverage is poor in Sud Lípez, and France advises against travelling there at night unless with a duly authorised agency, which includes a pre-dawn start for the geysers.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia (no minimum standards, well-established companies for Salar de Uyuni; drinking and driving common); https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite (4x4 accidents, refuse vehicle without seatbelts, ≤80 km/h, satellite phone, liability insurance, no night travel in Sud Lípez unless with authorised agency); https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 (oxygen at altitude, registered operator, Uyuni tourist police withdrawn)",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "salar-de-uyuni:91ac37805ab9",
+   "slug": "salar-de-uyuni",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Avoid self-driving on the salt, especially in the rainy season.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia (no minimum standards, well-established companies for Salar de Uyuni; drinking and driving common); https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite (4x4 accidents, refuse vehicle without seatbelts, ≤80 km/h, satellite phone, liability insurance, no night travel in Sud Lípez unless with authorised agency); https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 (oxygen at altitude, registered operator, Uyuni tourist police withdrawn)",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "salar-de-uyuni:1f8e52823fe9",
@@ -3676,15 +4094,70 @@
    "note": ""
   },
   {
-   "id": "solo-female-travel-bolivia:6cd40a71441b",
+   "id": "solo-female-travel-bolivia:a549d037bb96",
+   "slug": "solo-female-travel-bolivia",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Canada says there are no official minimum safety standards for tour operators and advises a well-established company; France reports regular, sometimes fatal, accidents involving tour 4x4s on the salt and advises keeping to 80 km/h or less and no night driving in Sud Lípez.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "solo-female-travel-bolivia:1506c107de5c",
+   "slug": "solo-female-travel-bolivia",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "France also recommends a satellite phone and group liability cover for excursions around Uyuni and Sud Lípez, and Germany advises checking for oxygen on high-altitude trips.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "solo-female-travel-bolivia:b637a330cae2",
+   "slug": "solo-female-travel-bolivia",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Germany notes that Uyuni’s tourist police post has been withdrawn, and Canada warns that the salt flats become dangerous to visit in the rainy season.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia 'no official minimum safety standards for tour operators ... well-established companies ... Salar de Uyuni'; 'the Uyuni Salt Flats become dangerous to visit in the rainy season'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'accidents - parfois mortels - de véhicules 4x4 ... toutes les ceintures ... 80 km/h ... téléphone satellite, assurance responsabilité civile ... déplacements la nuit dans le sud Lipez ... à proscrire'; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherhe",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "solo-female-travel-bolivia:fb1aa36aadc7",
+   "slug": "solo-female-travel-bolivia",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Canada reports harassment of women travelling alone and sexual assaults, including on guided tours, and advises against accepting rides from strangers and to keep hotel doors and windows locked.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/bolivia",
+   "evidence": "https://travel.gc.ca/destinations/bolivia Women's safety: harassment, assaults incl. guided tours, 'Do not accept offers of transportation from strangers', 'Keep your hotel doors and windows locked'; https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security Sexual assault: 'rape and sexual assault incidents at clubs and hostels ... Lock your room'; https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite Risques spécifiques pour les femmes; https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428 K.-o.-Tropfen .",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "solo-female-travel-bolivia:cfd6f489eb91",
    "slug": "solo-female-travel-bolivia",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "Keep an offline copy of your insurer’s assistance details with your booking.",
+   "sentence": "France gives the free line 800-10-8004 of the FELCV, the police unit against violence, for reporting rape or sexual assault; Canada lists 800-14-0348 for gender-based violence and 110 for police.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'FELCV – Fuerza Especial de Lucha contra la Violencia - ligne gratuite : 800-10-8004'; https://travel.gc.ca/destinations/bolivia Emergency services: 'gender-based violence: 800-14-0348', 'police: 110'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "solo-female-travel-bolivia:713442ee4fd6",
+   "slug": "solo-female-travel-bolivia",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Contact your consulate for local support, and keep an offline copy of your insurer’s assistance details with your booking.",
    "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Reader planning advice; no concrete provider, payment, or availability claim."
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite 'FELCV – Fuerza Especial de Lucha contra la Violencia - ligne gratuite : 800-10-8004'; https://travel.gc.ca/destinations/bolivia Emergency services: 'gender-based violence: 800-14-0348', 'police: 110'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "solo-female-travel-bolivia:abc6c914d04b",
@@ -4182,26 +4655,26 @@
    "note": "First line and transfer rates confirmed, separate return/reentry policy not stated in this notice."
   },
   {
-   "id": "transport-bolivia:87350ebec012",
+   "id": "transport-bolivia:dc27ed02a39c",
    "slug": "transport-bolivia",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "From Uyuni, Mirrorland lists a Diana Tour bus at 09:00 that reaches Potosí at 13:00, at USD 9 per seat.",
+   "sentence": "From Uyuni, the ticket seller Mirrorland lists a Diana Tour bus at about 09:00, due in Potosí about four hours later, at USD 9 per seat.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://mirrorlanduyuni.com/es/page/reserva-de-buses/",
-   "evidence": "UYUNI - POTOSI  | DIANA TOUR  | 09:00  | 13:00  | 9",
-   "note": "Heading prices in US dollars; agency address at Avenida Ferroviaria is on this page."
+   "evidence": "Diana Tour Uyuni–Potosí 09:00 to 13:00, USD 9 (ticket seller, named as such).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "transport-bolivia:f2541d972bdc",
+   "id": "transport-bolivia:02f3922e2d89",
    "slug": "transport-bolivia",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "For the next leg, Tickets Bolivia lists Trans Emperador from Potosí at 10:00, arriving in Sucre at 14:00, from USD 7 per seat.",
+   "sentence": "For the next leg, the reseller Tickets Bolivia lists Trans Emperador from Potosí at about 10:00, due in Sucre about four hours later, from USD 7 per seat.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.ticketsbolivia.com/travel-by-bus/potosi-sucre.php",
-   "evidence": "Trans Emperador  | 10:00 AM  | 14:00 PM  | Normal bus  | $us 7",
-   "note": "The next line 57 lists 14:00–18:00 at the same fare. Listing only."
+   "evidence": "Trans Emperador Potosí–Sucre about 10:00, about four hours, from USD 7 (reseller, named as such).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "transport-bolivia:076bccc0523d",
@@ -4391,6 +4864,17 @@
    "note": "Operator lists hotel/hostel pickups, but precise hotel eligibility for the named district and traveller date has not been established."
   },
   {
+   "id": "where-to-stay-bolivia:d489580a7b52",
+   "slug": "where-to-stay-bolivia",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "The UK Foreign Office reports express-kidnapping incidents in Sopocachi and around the Cementerio General, and Germany advises particular caution in El Alto and parts of La Paz.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security",
+   "evidence": "Express kidnapping incidents in Sopocachi and around the Cementerio General (UK); Germany: besondere Vorsicht in El Alto und Teilen von La Paz.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "where-to-stay-bolivia:f40b90514d75",
    "slug": "where-to-stay-bolivia",
    "path": "sections[2].paragraphs[0]",
@@ -4400,6 +4884,17 @@
    "source": "https://www.rossyuyuni.com/",
    "evidence": "120 Bs / noche · 2 personas",
    "note": "The property describes habitaciones privadas and shared bath. FAQ asks whether it is a dorm; the answer is a private room for two."
+  },
+  {
+   "id": "where-to-stay-bolivia:78f12884b699",
+   "slug": "where-to-stay-bolivia",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Toñito, on Avenida Ferroviaria, has the Minuteman restaurant on site, where breakfast starts at 8:00.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.tonitouyuni.com/rooms",
+   "evidence": "Minuteman restaurant on site; breakfast from 8:00.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "where-to-stay-bolivia:9be98b06d424",
@@ -4435,15 +4930,15 @@
    "note": "FAQ is a question. Both weekend package categories show two nights for two; the excerpt is the junior suite price, not the night count."
   },
   {
-   "id": "where-to-stay-bolivia:b5a65dec7fb3",
+   "id": "where-to-stay-bolivia:4a1509ecb21a",
    "slug": "where-to-stay-bolivia",
    "path": "faqs[3].a",
-   "sentence": "The classic double is BOB 1,200 for the stay and the junior suite is BOB 1,700.",
+   "sentence": "The classic matrimonial (double-bed) room is BOB 1,200 for the stay and the junior suite is BOB 1,700.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.parador.com.bo/ofertas-paquetes",
-   "evidence": "Bs.  1700 (Dos personas)",
-   "note": "Weekend package: classic double 1200 for two, junior suite 1700 for two. Each includes 2 Noches de Hospedaje. No dated availability claimed."
+   "evidence": "Habitación clásica matrimonial Bs 1.200; Junior suite Bs 1.700 (two-night offer).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "where-to-stay-bolivia:168bd0846193",
@@ -4567,15 +5062,15 @@
    "note": "The property describes habitaciones privadas and shared bath. FAQ asks whether it is a dorm; the answer is a private room for two."
   },
   {
-   "id": "where-to-stay-bolivia:0cb9f29d4938",
+   "id": "where-to-stay-bolivia:585abeb98435",
    "slug": "where-to-stay-bolivia",
    "path": "hotelBases[3].hotels[1].rate",
-   "sentence": "BOB 160 per night for the twin or BOB 200 for the matrimonial room.",
+   "sentence": "BOB 160 per night for the double (doble) or BOB 200 for the matrimonial room.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.casadelturista.com/hostal/",
-   "evidence": "### 160 Bs. p/ noche",
-   "note": "Doble with two beds and matrimonial/queen list 160 and 200 Bs per night, respectively."
+   "evidence": "Habitación Doble 160 Bs; Matrimonial 200 Bs.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "where-to-stay-bolivia:3fe090df4068",
@@ -4600,15 +5095,15 @@
    "note": "Double/twin section confirms two beds and private bath."
   },
   {
-   "id": "where-to-stay-bolivia:f3d5b8a28f8a",
+   "id": "where-to-stay-bolivia:b3f297ef05d7",
    "slug": "where-to-stay-bolivia",
    "path": "hotelBases[4].hotels[2].rate",
-   "sentence": "The two-night weekend offer for two is BOB 1,200 for a classic double or BOB 1,700 for a junior suite; request the offer for your dates.",
+   "sentence": "The two-night weekend offer for two is BOB 1,200 for a classic matrimonial room or BOB 1,700 for a junior suite; request the offer for your dates.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.parador.com.bo/ofertas-paquetes",
-   "evidence": "Bs.  1700 (Dos personas)",
-   "note": "Weekend package: classic double 1200 for two, junior suite 1700 for two. Each includes 2 Noches de Hospedaje. No dated availability claimed."
+   "evidence": "Habitación clásica matrimonial Bs 1.200; Junior suite Bs 1.700 (two-night offer).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   }
  ],
  "resolved": [

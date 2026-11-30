@@ -1,5 +1,15 @@
 # Bolivia English edition
 
+## English acceptance — 30 November 2026 (stage `english-reviewed`)
+
+**Status: all 17 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `7b23284`. Merged in PR #29 (merge sha recorded in the next PR); translation starts from it.
+
+**Measurement** ([audit](../precheck/bolivia/audit.md)): recheck sample 33/40 agree, 4 misses fixed, 3 blocked. Every sentence was then checked in four packets and a cross-guide sweep: 80 string fixes. Ledger 464 claims, 0 problems.
+
+**Fixes:** La Paz and El Alto risk areas, airport and terminal taxis and fake police, night buses with daylight alternatives, the full Uyuni jeep-tour checklist, lake-boat life jackets, SIGEMIG and minors, yellow fever by department, malaria and dengue, the budget meals row (totals 14,487 / 16,931 / 30,445 BOB), the exchange-rate situation, and one replaced Viator offer.
+
+**Open items:** travel.state.gov, the BoA tariff PDF (BOB 825), lapaz.bo (Alasita and Gran Poder details), the UDI Copacabana PDF and terraaltauyuni.com could not be read; Diana Tour and Trans Emperador have no operator pages (times from named sellers); no official 2027 dates for Oruro Carnival, Gran Poder or Alasita's close; the Oasis Bolivia group-size basis.
+
 ## Writing handoff · 30 November 2026
 
 Stage `english-drafted`, branch `codex/bolivia-english`. The writing checkout started from `034a717bf46c9013d905e81113e5d1f22441a5ce`, the merge of PR #16. After saving the draft, the branch merged `origin/main` at `ac1bb50f453271e82948bf0cbf3bc3a05a42ad21` (PR #17). Its regional hub is `/latin-america/` and its month prefix is `where-to-go-in-latin-america-`. No Bolivia article needed a regional URL migration. The only shared content change is the Bolivia advisory-directory entry.
