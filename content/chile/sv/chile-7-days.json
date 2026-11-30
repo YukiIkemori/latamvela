@@ -5,9 +5,9 @@
  "name": "Chile på 7 dagar",
  "province": "Chile",
  "title": "Chile på 7 dagar: Santiago och två nätter i Valparaíso",
- "description": "Följ en resrutt på sex nätter längs vägen mellan Santiago och Valparaíso, med två nätter i kuperad terräng, museer och en sista natt i Santiago före flyget.",
- "searchIntent": "Följ en resrutt på sex nätter längs vägen mellan Santiago och Valparaíso, med två nätter i kuperad terräng, museer och en sista natt i Santiago före flyget.",
- "intro": "Sex nätter räcker för att se centrala Chile utan att lägga till ett inrikesflyg. Behåll ett rum i Santiago i slutet i stället för att försöka checka in till en internationell flygning från en hamnkulle.",
+ "description": "Följ en resrutt på sex nätter landvägen mellan Santiago och Valparaíso, med två nätter på kullarna i Valparaíso, museer och en sista natt i Santiago före flyget.",
+ "searchIntent": "Följ en resrutt på sex nätter landvägen mellan Santiago och Valparaíso, med två nätter på kullarna i Valparaíso, museer och en sista natt i Santiago före flyget.",
+ "intro": "Sex nätter räcker för att se centrala Chile utan att lägga till ett inrikesflyg. Behåll ett rum i Santiago i slutet i stället för att försöka checka in till en internationell flygning från en kulle i hamnstaden.",
  "answer": "Tillbringa tre nätter i Santiago, två i Valparaíso och en tillbaka i Santiago. Boka vistelsen vid kusten först om du behöver en ingång som går att nå med fordon. En enkelbiljett med flygplatsbussen Centropuerto kostar CLP 2 500. Vanligt inträde till det förcolumbianska museet för en utländsk besökare är CLP 12 000.",
  "duration": "7 dagar (6 nätter)",
  "base": "Santiago 3 nätter, Valparaíso 2, Santiago 1",
@@ -41,7 +41,7 @@
   {
    "title": "Dag 5 · stadsdelarna på kullarna",
    "paragraphs": [
-    "Ägna en förmiddag åt gränderna och utsiktsplatserna och en separat del av dagen åt La Sebastiana, beroende på dess öppettider. Kontrollera om Reina Victoria eller El Peral är i drift innan du litar på en bergbana. Sov i Valparaíso en natt till. Ordna hemfärden efter en sen måltid när du bokar bordet.",
+    "Ägna en förmiddag åt gränderna och utsiktsplatserna och en separat del av dagen åt La Sebastiana, beroende på dess öppettider. Kontrollera om Reina Victoria eller El Peral är i drift innan du litar på en bergbana. Sov i Valparaíso en natt till. Bestäm redan när du bokar bordet hur du tar dig tillbaka efter en sen middag.",
     "La Sebastiana tar emot besökare i den ordning de kommer, på Ricardo de Ferrari 692 på Cerro Bellavista. Det allmänna inträdet 2026 är CLP 11 000. Sista insläpp är kl. 18:00 från mars till december och kl. 19:00 i januari och februari, och museet har öppet från tisdag till söndag året runt. Om dag fem är en måndag flyttar du museibesöket till dag fyra eller dag sex."
    ]
   },
@@ -63,11 +63,11 @@
   },
   {
    "q": "Går det att passa in en vingård på resdagen mellan städerna?",
-   "a": "Bara med ett förbokat vingårdsbesök, ordnad förvaring av bagaget och vidare transport. Annars bör du hålla kustdagen intakt."
+   "a": "Bara med ett förbokat vingårdsbesök, en överenskommen lösning för bagaget och vidare transport. Annars bör du hålla kustdagen intakt."
   },
   {
    "q": "Kan jag tillbringa sista natten i Valparaíso?",
-   "a": "Den här planen går tillbaka till Santiago först, så att en försening på intercitybussen inte äter upp marginalen till flyget."
+   "a": "I den här planen återvänder du till Santiago först, så att en försening på intercitybussen inte äter upp marginalen till flyget."
   }
  ],
  "food": [
@@ -79,7 +79,7 @@
   },
   {
    "name": "Pastel de choclo",
-   "description": "En smakrik fyllning som gräddas under ett lock av majs.",
+   "description": "En matig fyllning som gräddas under ett täcke av majs.",
    "whereToLook": "Traditionella kök i centrala Chile.",
    "mealPlan": "En rejäl lunch snarare än en tillbehörsrätt."
   },
@@ -124,8 +124,8 @@
  ],
  "sources": [
   {
-   "label": "Centropuerto · Hållplatser vid flygplatsen",
-   "supports": "Hållplatser vid flygplatsen, turtäthet, uppskattade restider per riktning och priser för öppna biljetter."
+   "label": "Centropuerto · Flygbussens hållplatser",
+   "supports": "Flygbussens hållplatser, turtäthet, uppskattade restider per riktning och priser för öppna biljetter."
   },
   {
    "label": "Chile Travel · Kullarna",
@@ -141,7 +141,7 @@
   },
   {
    "label": "UNESCO · Det historiska hamnkvarteret",
-   "supports": "Det historiska hamnkvarteret, dess planlösning och arvet från transporterna på kullarna."
+   "supports": "Det historiska hamnkvarteret, dess stadsplan och arvet från transporterna på kullarna."
   },
   {
    "label": "Museo Chileno de Arte Precolombino · Inträde för utländska vuxna och rabatter",
@@ -153,7 +153,7 @@
   },
   {
    "label": "Chile Travel · Regional mat",
-   "supports": "Regional mat, bland annat pino, soppor från norr, curanto, patagoniskt lamm och rätter från ön."
+   "supports": "Regional mat, bland annat pino, soppor från norr, curanto, patagoniskt lamm och rätter från öarna."
   },
   {
    "label": "France Diplomatie · Skärpt vaksamhet i angivna områden i söder",
@@ -172,8 +172,8 @@
    "supports": "Representativa koordinater för orten till ruttkartan."
   },
   {
-   "label": "Hostal Forestal · Adressen Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet",
-   "supports": "Adressen Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet."
+   "label": "Hostal Forestal · Adressen på Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet",
+   "supports": "Adressen på Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet."
   },
   {
    "label": "Hostal Forestal · Startpriser per person och natt",
@@ -197,7 +197,7 @@
   },
   {
    "label": "Museo Chileno de Arte Precolombino · Öppettider",
-   "supports": "Öppna dagar, sista insläpp och tillfälligt stängda gallerier."
+   "supports": "Öppetdagar, sista insläpp och tillfälligt stängda gallerier."
   },
   {
    "label": "FlixBus · Valparaíso till Santiago",

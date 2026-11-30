@@ -5,10 +5,10 @@
  "name": "Transport i Chile",
  "province": "Chile",
  "title": "Transport i Chile: lufthavnen i Santiago, Calama og Patagonien",
- "description": "Vælg et stop for lufthavnsbussen i Santiago, find prisen på en forbindelse med metroen, og regn med vejen efter en flyvning til Calama, Puerto Natales eller Punta Arenas.",
- "searchIntent": "Vælg et stop for lufthavnsbussen i Santiago, find prisen på en forbindelse med metroen, og regn med vejen efter en flyvning til Calama, Puerto Natales eller Punta Arenas.",
- "intro": "Den nærmeste lufthavn på et kort kan høre til en anden by end den, der står på din hotelbekræftelse. Calama betjener oasen San Pedro. Punta Arenas kan betjene en tur, der starter i Puerto Natales. Find prisen på vejen såvel som på flyvningen.",
- "answer": "Fra lufthavnen i Santiago oplyser Centropuerto CLP 2.500 én vej eller CLP 4.300 tur-retur. Vælg Pajaritos for en kortere strækning fra lufthavnen eller República for et stop længere inde i byen. For at komme til San Pedro skal du flyve til Calama og regne med en transfer på 100 km ad vejen. For at komme til Torres del Paine skal du afstemme parkens datoer efter flyvepladsens åbningsdatoer.",
+ "description": "Vælg et stop for lufthavnsbussen i Santiago, find prisen på en metroforbindelse, og regn med vejen videre efter en flyvning til Calama, Puerto Natales eller Punta Arenas.",
+ "searchIntent": "Vælg et stop for lufthavnsbussen i Santiago, find prisen på en metroforbindelse, og regn med vejen videre efter en flyvning til Calama, Puerto Natales eller Punta Arenas.",
+ "intro": "Den nærmeste lufthavn på et kort kan høre til en anden by end den, der står på din hotelbekræftelse. Calama betjener oasen San Pedro. Punta Arenas kan betjene en tur, der starter i Puerto Natales. Find prisen på transporten ad vejen såvel som på flyvningen.",
+ "answer": "Fra lufthavnen i Santiago oplyser Centropuerto CLP 2.500 én vej eller CLP 4.300 tur-retur. Vælg Pajaritos for en kortere tur med lufthavnsbussen eller República for et stop længere inde i byen. For at komme til San Pedro skal du flyve til Calama og regne med en transfer på 100 km ad vejen. For at komme til Torres del Paine skal du afstemme parkens datoer efter flyvepladsens åbningsdatoer.",
  "duration": "Fra en transfer i byen til en hel rejsedag mellem byer",
  "base": "Santiago, Calama og Puerto Natales",
  "season": "Tjek landingsbanens kalender for en rejse via Puerto Natales.",
@@ -19,9 +19,9 @@
  ],
  "sections": [
   {
-   "title": "Vælg stoppestedet ved lufthavnen efter retning",
+   "title": "Vælg stoppestedet for lufthavnsbussen efter retning",
    "paragraphs": [
-    "Fra den internationale terminal T2 anslår Centropuerto 16 minutter til Pajaritos og 48 minutter til República. I retning mod lufthavnen oplyser den cirka 26 minutter fra Pajaritos eller 45 fra República til T2. Afgangen fra byen er på Echaurren 16 ved República, som erstatter Los Héroes."
+    "Fra den internationale terminal T2 anslår Centropuerto 16 minutter til Pajaritos og 48 minutter til República. I retning mod lufthavnen oplyser den cirka 26 minutter fra Pajaritos eller 45 fra República til T2. Afgangsstedet i byen er Echaurren 16 ved República; det erstatter Los Héroes."
    ]
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "q": "Kan jeg tage metroen i Santiago direkte fra terminalen?",
-   "a": "På disse ture fra lufthavnen tager du først en separat bus og skifter derefter til linje 1 ved et stop i byen."
+   "a": "På disse ture til og fra lufthavnen kører du med en separat bus, og skiftet til linje 1 sker ved et stop i byen."
   },
   {
    "q": "Er Calama basen for udflugterne i ørkenen?",
@@ -74,8 +74,8 @@
  "offers": [],
  "sources": [
   {
-   "label": "Centropuerto · Stop ved lufthavnen",
-   "supports": "Stop ved lufthavnen, afgangshyppighed, skøn over rejsetid i hver retning og priser for åbne billetter."
+   "label": "Centropuerto · Lufthavnsbussens stoppesteder",
+   "supports": "Lufthavnsbussens stoppesteder, afgangshyppighed, skøn over rejsetid i hver retning og priser for åbne billetter."
   },
   {
    "label": "Centropuerto · República erstatter afgangsstedet Los Héroes",

@@ -5,8 +5,8 @@
  "name": "Santiago",
  "province": "Regionen Santiago Metropolitana",
  "title": "Santiago på tre dagar: en kulle, en marknad och två museistadsdelar",
- "description": "Gå runt i Santiago från den historiska stadskärnan till Lastarria, välj en kulle för utsikten och räkna ut priset för flygplatstransfern och det förcolumbianska museet.",
- "searchIntent": "Gå runt i Santiago från den historiska stadskärnan till Lastarria, välj en kulle för utsikten och räkna ut priset för flygplatstransfern och det förcolumbianska museet.",
+ "description": "Gå runt i Santiago från den historiska stadskärnan till Lastarria, välj en kulle för utsikten och ta reda på vad flygplatstransfern och det förcolumbianska museet kostar.",
+ "searchIntent": "Gå runt i Santiago från den historiska stadskärnan till Lastarria, välj en kulle för utsikten och ta reda på vad flygplatstransfern och det förcolumbianska museet kostar.",
  "intro": "Från Plaza de Armas kan du bygga en första dag av korta promenader och stopp inomhus. Spara den längre utflykten på kullen till den klaraste förmiddagen du har.",
  "answer": "Ge Santiago två eller tre dagar för den historiska stadskärnan, Lastarria och San Cristóbal. En enkelbiljett med flygplatsbussen Centropuerto kostar CLP 2 500. Vanligt inträde till det förcolumbianska museet för en utländsk besökare är CLP 12 000.",
  "duration": "2 till 3 dagar",
@@ -28,7 +28,7 @@
   {
    "title": "Två kullar som hör till olika dagar",
    "paragraphs": [
-    "Kombinera Cerro Santa Lucía med Lastarria. Dess stigar är en naturlig paus mellan centrum och området kring Bellas Artes. Cerro San Cristóbal är en mer omfattande utflykt, så reservera en klar förmiddag för utsikten över Santiago och mot bergen. En väderprognos med regn är en anledning att byta plats på museidagen och kulledagen.",
+    "Kombinera Cerro Santa Lucía med Lastarria. Kullens stigar är en naturlig paus mellan centrum och området kring Bellas Artes. Cerro San Cristóbal är en mer omfattande utflykt, så reservera en klar förmiddag för utsikten över Santiago och mot bergen. En väderprognos med regn är en anledning att byta plats på museidagen och kulledagen.",
     "Bergbanan går från Pío Nono 450 i Providencia till toppen av San Cristóbal. På måndagar öppnar den bara på eftermiddagen, och den stänger för underhåll den första måndagen varje månad. Välj din nationalitet och ditt datum på den officiella biljettsidan för att se ditt pris."
    ]
   },
@@ -73,7 +73,7 @@
   },
   {
    "name": "Pastel de choclo",
-   "description": "En smakrik fyllning som gräddas under ett lock av majs.",
+   "description": "En matig fyllning som gräddas under ett täcke av majs.",
    "whereToLook": "Traditionella kök i centrala Chile.",
    "mealPlan": "En rejäl lunch snarare än en tillbehörsrätt."
   },
@@ -100,7 +100,7 @@
   {
    "title": "Privat halvdagstur i Santiago",
    "location": "Santiago",
-   "fit": "Välj hämtning från hotellet eller flygplatsen som erbjuds för produkten."
+   "fit": "Välj den avgång från hotellet eller flygplatsen som turen erbjuder."
   }
  ],
  "sources": [
@@ -117,8 +117,8 @@
    "supports": "Inträde för utländska vuxna och rabatter."
   },
   {
-   "label": "Centropuerto · Hållplatser vid flygplatsen",
-   "supports": "Hållplatser vid flygplatsen, turtäthet, uppskattade restider per riktning och priser för öppna biljetter."
+   "label": "Centropuerto · Flygbussens hållplatser",
+   "supports": "Flygbussens hållplatser, turtäthet, uppskattade restider per riktning och priser för öppna biljetter."
   },
   {
    "label": "Red Movilidad · Priser för vuxna på buss och tidsberoende priser för Metro/Tren Nos samt villkor för byten",
@@ -134,15 +134,15 @@
   },
   {
    "label": "Chile Travel · Regional mat",
-   "supports": "Regional mat, bland annat pino, soppor från norr, curanto, patagoniskt lamm och rätter från ön."
+   "supports": "Regional mat, bland annat pino, soppor från norr, curanto, patagoniskt lamm och rätter från öarna."
   },
   {
    "label": "UK FCDO · Taxi",
    "supports": "Taxi, spetsade drinkar, brott, protester och försiktighetsåtgärder vid jordbävning."
   },
   {
-   "label": "Hostal Forestal · Adressen Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet",
-   "supports": "Adressen Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet."
+   "label": "Hostal Forestal · Adressen på Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet",
+   "supports": "Adressen på Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet."
   },
   {
    "label": "Hostal Forestal · Startpriser per person och natt",
@@ -162,7 +162,7 @@
   },
   {
    "label": "Museo Chileno de Arte Precolombino · Öppettider",
-   "supports": "Öppna dagar, sista insläpp och tillfälligt stängda gallerier."
+   "supports": "Öppetdagar, sista insläpp och tillfälligt stängda gallerier."
   },
   {
    "label": "Funicular Santiago · Biljetter",
@@ -183,8 +183,8 @@
    "caption": "Gran Torre Santiago sedd från Cerro San Cristóbal."
   },
   "santiago-2": {
-   "alt": "Santiagos metropolitankatedral sedd över torget",
-   "caption": "Santiagos metropolitankatedral sedd över torget."
+   "alt": "Santiagos metropolitankatedral sedd från andra sidan torget",
+   "caption": "Santiagos metropolitankatedral sedd från andra sidan torget."
   },
   "santiago-3": {
    "alt": "Takstolarna i Santiagos Mercado Central",

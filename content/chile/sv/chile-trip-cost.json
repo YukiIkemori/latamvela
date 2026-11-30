@@ -5,8 +5,8 @@
  "name": "Kostnad för en resa i Chile",
  "province": "Chile",
  "title": "Vad kostar en resa i Chile på 10 dagar? Räkna på Santiago och Atacama",
- "description": "Räkna fram en budget för två personer och nio nätter i Santiago och San Pedro utifrån lokala priser på resor, rum och måltider, med oprissatta poster synliga.",
- "searchIntent": "Räkna fram en budget för två personer och nio nätter i Santiago och San Pedro utifrån lokala priser på resor, rum och måltider, med oprissatta poster synliga.",
+ "description": "Räkna fram en budget för två personer och nio nätter i Santiago och San Pedro utifrån lokala priser på resor, rum och måltider och se vilka poster som saknar pris.",
+ "searchIntent": "Räkna fram en budget för två personer och nio nätter i Santiago och San Pedro utifrån lokala priser på resor, rum och måltider och se vilka poster som saknar pris.",
  "intro": "Budgetera för fem nätter i Santiago och fyra i San Pedro. Du reser fyra gånger mellan flygplatsen i Santiago och staden och två gånger mellan flygplatsen i Calama och San Pedro.",
  "answer": "För tio dagar bör du budgetera cirka CLP 932 000 per person eller CLP 1 864 000 för två i mellanklassen. För två personer som delar rum är budgetvarianten cirka CLP 1 577 000 och komfortvarianten cirka CLP 3 104 000. Varje modell omfattar två inrikesflyg och en buffert på 10 %. Lägg till den internationella tur- och returresan för dina egna datum.",
  "duration": "10 dagar (9 nätter)",
@@ -37,7 +37,7 @@
   {
    "title": "Måltider och mindre utgifter",
    "paragraphs": [
-    "Ankomstdagen börjar med lunch. Frukost ingår först morgonen efter den första hotellnatten. Räkna med två köpta måltider om dagen: sex dagar prissatta i Santiago och fyra i San Pedro. På Gennaros i Providencia kostar den lilla chorrillanan CLP 9 900, lomito italiano CLP 9 990, kyckling med tillbehör CLP 12 700 och lomo a lo pobre CLP 15 950. På Restaurante Licancabur i San Pedro kostar en smörgås eller spaghetti CLP 9 500, kyckling med grönsaker CLP 13 500 och lomo a lo pobre CLP 17 500. Det här är exempel på dagliga utgifter; välj andra rätter allt eftersom.",
+    "Ankomstdagen börjar med lunch. Frukost ingår först morgonen efter den första hotellnatten. Räkna med två köpta måltider om dagen: sex dagar med priser från Santiago och fyra med priser från San Pedro. På Gennaros i Providencia kostar den lilla chorrillanan CLP 9 900, lomito italiano CLP 9 990, kyckling med tillbehör CLP 12 700 och lomo a lo pobre CLP 15 950. På Restaurante Licancabur i San Pedro kostar en smörgås eller spaghetti CLP 9 500, kyckling med grönsaker CLP 13 500 och lomo a lo pobre CLP 17 500. Det här är exempel på dagliga utgifter; välj andra rätter allt eftersom.",
     "För varje resenär bör du räkna med CLP 4 700 per dag i Santiago, med Gennaros flasköl som riktmärke, plus CLP 2 500 per dag i San Pedro, priset på Licancaburs 500 ml vatten: CLP 38 200 under hela resan. Budgetera för ett förbetalt Entel-paket för CLP 5 000 som delas av två i budgetalternativet, eller ett per person i de andra alternativen. Det ger samtalstid och data. Om du behöver ett Entel-SIM-kort lägger du till dess inköpspris separat. Aktiveringen kräver identitetskontroll; utländska besökare kan använda pass eller nationellt identitetsbevis."
    ]
   },
@@ -60,7 +60,7 @@
    "paragraphs": [
     "Behåll dubbelrummet med eget badrum i Santiago och uppgradera rummet i San Pedro till Cumbres. Räkna med motsvarigheter till kyckling och biff i varje stad. Frukost ingår på Cumbres och på Sincros utflykt till El Tatio. Ta med El Tatio och en guidad astronomikväll för CLP 35 000.",
     "För två: rum CLP 1 482 460, måltider CLP 591 800, transport CLP 233 880, museum och utflykter CLP 427 600, drycker och mobil CLP 86 400. Delsumma CLP 2 822 140. En buffert på 10 % lägger till CLP 282 214, vilket ger totalt CLP 3 104 354 för två, eller CLP 1 552 177 per person.",
-    "Cumbres debiterar vistelsen 14 dagar före ankomst. Vid incheckningen bör du räkna med USD 200 som deposition för de fyra nätterna, som återbetalas vid utcheckningen efter avdrag för eventuella extra kostnader."
+    "Cumbres debiterar vistelsen 14 dagar före ankomst. Vid incheckningen bör du räkna med en deposition på USD 200 för de fyra nätterna. Den återbetalas vid utcheckningen efter avdrag för eventuella extra kostnader."
    ]
   },
   {
@@ -110,8 +110,8 @@
    "supports": "Dubbelrum för CLP 60 000, sängkonfiguration, skatter och frukost."
   },
   {
-   "label": "Centropuerto · Hållplatser vid flygplatsen",
-   "supports": "Hållplatser vid flygplatsen, turtäthet, uppskattade restider per riktning och priser för öppna biljetter."
+   "label": "Centropuerto · Flygbussens hållplatser",
+   "supports": "Flygbussens hållplatser, turtäthet, uppskattade restider per riktning och priser för öppna biljetter."
   },
   {
    "label": "Red Movilidad · Priser för vuxna på buss och tidsberoende priser för Metro/Tren Nos samt villkor för byten",
@@ -150,8 +150,8 @@
    "supports": "San Pedro, saltslätterna, gejsrarna och vägförbindelsen från Calama."
   },
   {
-   "label": "Hostal Forestal · Adressen Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet",
-   "supports": "Adressen Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet."
+   "label": "Hostal Forestal · Adressen på Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet",
+   "supports": "Adressen på Coronel Santiago Bueras och flerspråkig reception som är öppen 24 timmar om dygnet."
   },
   {
    "label": "Hostal Forestal · Startpriser per person och natt",
@@ -195,7 +195,7 @@
   },
   {
    "label": "Hoteles Cumbres · Rumspriser, frukost och moms",
-   "supports": "Pris per rum och natt med frukost, villkor för moms och USD för personer som inte är bosatta i landet samt bokningsvillkor i San Pedro."
+   "supports": "Pris per rum och natt med frukost, villkor för USD-priser och moms för gäster som inte är bosatta i landet samt bokningsvillkor i San Pedro."
   },
   {
    "label": "Cumbres San Pedro · Betalning och deposition",
@@ -203,7 +203,7 @@
   },
   {
    "label": "Entel · Aktivering av förbetalt SIM-kort",
-   "supports": "Nummer på det fysiska SIM-kortet, biometrisk identitetskontroll och pass eller nationellt id-handling för utländska besökare."
+   "supports": "Nummer på det fysiska SIM-kortet, biometrisk identitetskontroll och pass eller nationell id-handling för utländska besökare."
   },
   {
    "label": "Hostal Terracota · Privata badrum",
