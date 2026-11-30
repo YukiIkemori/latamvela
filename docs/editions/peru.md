@@ -1,5 +1,30 @@
 # Peru English edition
 
+## Translation draft · 30 November 2026
+
+Branch `codex/peru-translation`. Source English commit `e1e280c76ca859bdd6021f732f59c7290f5537ad`. Compared all 18 English articles with main at `1a2a01172c3e3a968160a2178101e9a532ea037c`. Each language contains 18 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
+
+The merged English travel budget gives 10 days (9 nights), including eight hotel nights and one overnight coach. Each language keeps the distinction between a per-person price when two share and the total for two.
+
+The structural checker and number-format patch check ran separately for every language. Structural warnings include lexical negation or number-expression candidates. Register and language detections are reported as candidates. Independent review and publication decisions remain pending.
+
+| Language | Guides | Errors | Structural warnings | Number patches | Short | Register candidates | Other-language candidates |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 18 | 0 | 25 | 0 | 0 | 0 | 0 |
+| fr | 18 | 0 | 14 | 0 | 0 | 0 | 0 |
+| it | 18 | 0 | 13 | 0 | 0 | 2 | 0 |
+| es | 18 | 0 | 2 | 0 | 0 | 7 | 0 |
+| sv | 18 | 0 | 10 | 0 | 0 | 0 | 0 |
+| nl | 18 | 0 | 12 | 0 | 0 | 0 | 2 |
+| da | 18 | 0 | 12 | 0 | 0 | 42 | 0 |
+| no | 18 | 0 | 12 | 0 | 0 | 0 | 0 |
+| fi | 18 | 0 | 23 | 0 | 0 | 0 | 0 |
+| pl | 18 | 0 | 14 | 0 | 0 | 0 | 0 |
+| pt | 18 | 0 | 5 | 0 | 0 | 0 | 0 |
+| cs | 18 | 0 | 25 | 0 | 0 | 0 | 0 |
+| hu | 18 | 0 | 16 | 0 | 0 | 62 | 0 |
+| ro | 18 | 0 | 8 | 0 | 0 | 0 | 1 |
+
 ## English acceptance — 29 November 2026 (stage `english-reviewed`)
 
 **Status: all 18 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `f06f0662`. Merged in [PR #7](https://github.com/YukiIkemori/latamvela/pull/7) as `3c4fd5b` (3c4fd5b5587e37e8aae5282df06b054f102ee96c); translation starts from it.
