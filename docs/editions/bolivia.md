@@ -71,3 +71,75 @@ The final URL sweep returned HTTP 403 for Universidad para el Desarrollo y la In
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
+
+## Translation draft · 1 December 2026
+
+The translation branch is `codex/bolivia-translation` ([draft PR #50](https://github.com/YukiIkemori/latamvela/pull/50)). The English source is the 17-guide edition accepted in PR #29, merged at `78f8ab58ee27beb93682b81deccfab4e603a5bee`. The branch started from `dd507ca6f0fbed973b6fcee9f702cf3e5c00f1f0`.
+
+At translation content commit `f548b72dd6a055bdae07f6b83b2757068e9d82fb`, all 14 country hubs were present. Article counts out of 17 were de 17, fr 17, it 17, es 17, sv 17, nl 17, da 17, no 17, fi 17, pl 15, pt 17, cs 16, hu 11, ro 11. Article overlays carry the translator’s `translated` stamp. Full-edition precheck is in progress.
+
+Cross-language checks restored the Bolivia tourist visa group and yellow-fever wording in entry metadata, and removed a direction added to the final airport transfer in the safety guide. The budget accounts for eight separately costed room nights across the towns and two lodge nights included in the Uyuni circuit. The local number checker proposed changing table identifiers 4.3–4.7 in the climate source to decimal commas. The identifiers retain the original dots.
+
+## 2026-11-30 Translation precheck finished (Claude)
+
+Codex ran out of quota while prechecking pl, cs, hu and ro, so Claude finished the precheck on the same
+branch (`codex/bolivia-translation`, draft PR #50). Statuses stay `translated`; the independent review
+is still to come.
+
+- **Mechanical checks, all 14 languages:** `translation_check.py` 0 errors in every language (17 overlays
+  each). `translation_numbers.py` proposed 14 changes, all to the climate table identifiers "4.3–4.7" in
+  `best-time-bolivia` `sources[0].supports`; they are table numbers, so they were not applied.
+  `translation_qa.py`: 0 short strings in every language. Register candidates (es 35, da 40, hu 52, others
+  ≤5) were read: all false positives (es "cruce" = crossing and subjunctives, da "i" = in, hu verb endings
+  such as "majd", "halad"). The "other language" hits are tables and quoted Spanish.
+- **Independent full fidelity review of pl, cs, hu, ro** (every string of the 17 guides and country.json,
+  two groups per language, one fresh reader per group, none of them the translator):
+
+| Lang | Strings read | Real errors fixed | Booking-critical |
+| --- | ---: | ---: | ---: |
+| pl | 1,465 | 30 | 3 |
+| cs | 1,407 | 25 | 0 |
+| hu | ~1,636 | 33 | 1 |
+| ro | ~2,750 | 19 | 0 |
+
+  Booking-critical examples: pl "a mainland base for Isla del Sol" read as a base on the island; pl "ask
+  at the departure point about the return" read as the route back; hu "The foreign reserve fee alone is
+  BOB 150" read as "only 150".
+- **Name consistency:** hu "Tiquinai-szoros" and "Német Szövetségi Külügyi Hivatal" in every guide; ro
+  taxi sign "pe acoperișul mașinii" (was "plafon", a ceiling); cs "průliv Tiquina".
+- **English sentences that were misread and are worth checking in the other ten languages:** "advises
+  against all but essential travel" (read as recommending essential travel), "passport groups" (as visa
+  groups), "fake taxi drivers and fake police" (second "fake" dropped), "no night travel in Sud Lípez
+  without an authorised agency" (advice turned into a legal ban), "especially if the flight is your
+  connection home" (an extra change of planes added), "Which ticket should I price before the hotel in
+  Uyuni?", "keep the lake and fly home from La Paz", "the one-day salt-flat outing gives you the option of
+  coming back to a room you chose yourself".
+- de, fr, it, es, sv, nl, da, no, fi and pt were prechecked by Codex before it stopped (commits "Add
+  checked … Bolivia translation drafts"); they were not re-read here.
+
+## 2026-11-30 Translation review (Claude)
+
+**Status: all 14 languages `reviewed`** (17 guide overlays each; `reviewedAt` 2026-11-30). `liveLanguages` stays `["en"]`, so the translated pages are built noindex until Yuki adds a language. Translator: Codex (draft PR #50); pl/cs/hu/ro precheck finished by Claude in another thread. Reviewer: Claude, a separate thread, none of the workers being the translator or the prechecker.
+
+Method: mechanical checks (translation_check 0 errors in every language; translation_numbers again proposed only the climate-table identifiers "4.3–4.7", not applied; 0 short strings; register candidates read as false positives) -> full fidelity review of the ten languages the precheck had not read (two fresh readers per language) -> one fresh reader per language: strict 150-row residual sample (seed `3301`; acceptance at most 5 real errors and at most 1 booking-critical, every meaning change counted) plus every title, description, searchIntent, answer and FAQ question -> the five languages that failed got a second full review by new readers and a new sample (seed `4402`); French failed again (6 rows), got a third full review and passed seed `5503` -> three cross-language sweeps of every translation of the English sentences misread in any language (about 60 sentences, all 14 languages).
+
+| Language | 1st full review (booking) | Sample 3301 | 2nd full review (booking) | Resample | Cross-language fixes | Result |
+| --- | ---: | --- | ---: | --- | ---: | --- |
+| de | 26 (4) | 5 (1) | – | – | 27 | pass (at limit) |
+| fr | 14 (2) | 6 (2) fail | 20 (3); 3rd: 38 (11) | 4402: 6 (1) fail; 5503: 1 (0) | 0 | pass |
+| it | 27 (1) | 6 (1) fail | 31 (9) | 4402: 5 (0) | 28 | pass (at limit) |
+| es | 29 (1) | 2 (0) | – | – | 34 | pass |
+| sv | 33 (2) | 3 (2) fail | 12 (2) | 4402: 1 (0) | 10 | pass |
+| nl | 26 (2) | 4 (1) | – | – | 27 | pass |
+| da | 34 (1) | 3 (1) | – | – | 18 | pass |
+| no | 23 (8) | 3 (2) fail | 23 (6) | 4402: 1 (0) | 18 | pass |
+| fi | 26 (4) | 4 (1) | – | – | 12 | pass |
+| pl | precheck 30 (3) | 2 (2) fail | 24 (4) | 4402: 3 (1) | 29 | pass |
+| pt | 31 (3) | 3 (0) | – | – | 33 | pass |
+| cs | precheck 25 (0) | 4 (1) | – | – | 29 | pass |
+| hu | precheck 33 (1) | 5 (1) | – | – | 19 | pass (at limit) |
+| ro | precheck 19 (0) | 1 (0) | – | – | 36 | pass |
+
+Recurring misreadings (check these in the next country): "starting fare / tariff / prices" calqued as an initial, departure or flag-fall price (should be the lowest "from" price); "nightly / per night" tariffs as night-time rates; "dated" rate or ticket as "outdated"; "before entry fees" as a time instead of "excluding"; "either filling at BOB 12" as both together; "The lake operator" as an operator based at the lake; "fake taxi drivers and fake police" losing the second "fake"; "Salar de Uyuni and Potosí mine tours" losing "tours" (37 strings in six languages) and "well-established" losing "well"; "highways through it" (Chapare) narrowed to main roads; "full British citizen passports" as ordinary/regular passports; "especially if the flight is your connection home" and "a tight airport connection" as a change of planes; "Leave that road route out of a Santa Cruz connection" as a flight layover; "Give up a sightseeing day before risking a blocked road" as a time order instead of "rather than"; "Canada / the UK says to" softened to "recommends"; "while road access is disrupted" hardened to closed; "If the driver appears impaired" as merely unfit; "after dark" as dusk or sunset; "regular, sometimes fatal, accidents" as scheduled; "especially on overnight services" as "at night"; "rainy season" as "while it rains"; "For a visit later in the fair" as a second visit; "Keep any 2027 hold refundable" as an order to book; "ride the Red Line for BOB 3 on the first line" as "Line 1 costs 3"; "A weekend morning works better than an afternoon arrival" narrowed to weekend times; "The reserve appears on the three-day product" as the fee being included; "Copacabana room extra" as a separate room; "the mint" as "the coin" (da); "twin" and "Twin/double" collapsed into one room type; "The biggest upgrade" as the biggest extra cost; "This is a room subtotal" with an added "only"; the UK Foreign, Commonwealth & Development Office losing "Development".
+
+No English edits were made. Checked and left: the where-to-stay answer's "at the lake, a hotel double with breakfast is listed at BOB 470" is right (Hotel Gloria Copacabana lists BOB 470, as Hotel Gloria La Paz does).
