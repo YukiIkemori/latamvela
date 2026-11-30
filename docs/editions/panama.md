@@ -1,5 +1,22 @@
 # Panama edition log
 
+## Translation — 30 November 2026 (stage `translated`)
+
+**Status: 18 guides + country.json translated into all 14 languages** (de fr it es sv nl da no fi pl pt cs hu ro), 1,541 strings per language, every overlay `review.status: translated`, translator stamp "Claude". Not reviewed: an independent reviewer (a different session, not the translator) does `latamvela-review-translation` next. Started from `main` at `ad9e2fa` (English merged in #25 as `fd69b1b`). Branch `claude/project-thread-80iqxg`.
+
+**How it was made.** Each language was translated in two halves by two fresh workers (brief `latamvela-translate/briefs/translator.md` plus the LatamVela error list: dropped modifiers in short fields, added directions on neutral transfers, dropped before / only / unless, pt você forms). Then a different worker read all 1,541 strings of the language against the English (`latamvela-precheck-translation/briefs/fidelity.md`), and every misreading found in one language went onto a shared list of hard English sentences (about 60) that one more worker per language checked (two rounds for de fr it es sv nl). Last, the price sentences where "before" means "excluding" were checked by hand in every language, and number formats were converted (`translation_numbers.py`; B/. amounts by hand, which the tool skips).
+
+| | de | fr | it | es | sv | nl | da | no | fi | pl | pt | cs | hu | ro |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Full fidelity read: real errors fixed | 41 | 52 | 45 | 46 | 52 | 38 | 38 | 66 | 84 | 66 | 59 | 56 | 49 | 61 |
+| Hard-sentence sweeps: strings fixed | 52 | 39 | 38 | 32 | 24 | 49 | 21 | 11 | 7 | 15 | 7 | 15 | 15 | 26 |
+
+`translation_check.py`: 0 errors in all 14 languages. `translation_qa.py`: 0 short strings; register candidates (es 10, da 22, no 5, cs 2, it 1, sv 1, hu 96) were read and are false positives (the hu pattern matches -ed/-od word endings); pt has no tu forms or Brazilian words. Build and validate pass (420 pages); unit tests 345 OK. The fix lists are in `.work/qa/panama/` (not committed).
+
+**English sentences most often misread (check these first in the review):** "before the road transfer / before drinks / before 8.5% local taxes" (= excluding); "Price both flight seats" (seats, not airfields); "restricts visits to Zapatilla 1" (on, not only to); "Land at the dock" (go ashore); "move the canal visit forward" (earlier); "quotes US$23" (states, not charges); "land cabin / above-ground cabin" (on the island, not overwater, not mainland); "a charge on the card deposit" (surcharge for paying the deposit by card); "US$416 ... for the balance and the two fees" (416 covers both); neutral "airport transfer", "David airport shuttle", "Tocumen sedan fares", "mainland transfers", "city transfers" given a direction; "scheduled services by day" (depending on the day); "rideshares" (ride-hailing apps); "Early / Dawn bands" (marching bands); "the baskets" (price estimate); "proof of funds requested at the border" (may be requested); "nine-night" read as nine-day; "Local events are not booked by the liturgical calendar" (dates not fixed by it).
+
+**Open for the reviewer:** a few long descriptions were cut to fit 170 characters and read tersely (fr health, it where-to-stay, es festivals). Names follow one form per language (e.g. de Panama-Stadt, fr Panama City, es Ciudad de Panamá, no Panama by, hu Panamaváros).
+
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
 **Status: all 18 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `d0fa82f`. Merged in [PR #25](https://github.com/YukiIkemori/latamvela/pull/25) as `fd69b1b` (fd69b1b23f46fb3ab15e7d30ee5e3663290fd775); translation starts from it.
