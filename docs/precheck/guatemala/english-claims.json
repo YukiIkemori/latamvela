@@ -46,15 +46,48 @@
    "note": "Suggested duration chosen by the guide; no operator duration or minimum stay claimed."
   },
   {
-   "id": "antigua-guatemala:a79836db1377",
+   "id": "antigua-guatemala:4bd5860aab0f",
    "slug": "antigua-guatemala",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "The US advises against travel to Zone 18 and the city of Villa Nueva.",
+   "sentence": "Canada advises against non-essential travel to Guatemala City zones 1, 3, 5–7, 18 and 21 and to the municipalities of San Pedro Ayampuc and Villa Canales.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
-   "evidence": "Do Not Travel to Zone 18 in Guatemala City and the city of Villa Nueva",
-   "note": "Countrywide heading is “Level 3 - Reconsider travel”."
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "https://travel.gc.ca/destinations/guatemala (regional advisories: Zones 1, 3, 5-7, 18, 21, San Pedro Ayampuc, Villa Canales); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (zones 6, 7, 12, 18, Villa Nueva 'déconseillés sauf raison impérative'; 3, 6, 18, 19, 21, 24, parts of Mixco and Villa Nueva déconseillés; 1, 2, 4W, 5, 7, 8, 9, 17 daytime only). US page 403.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "antigua-guatemala:af13538b76b6",
+   "slug": "antigua-guatemala",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "France advises against travel without a compelling reason to zones 6, 7, 12 and 18 and Villa Nueva, discourages zones 3, 19, 21 and 24 and parts of Mixco, and advises daytime-only movement in zones 1, 2, 4 (west of 7th Avenue), 5, 8, 9 and 17.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, ",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "antigua-guatemala:2465c28984f5",
+   "slug": "antigua-guatemala",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The UK says the outer zones 18–25 have higher crime and zones 6, 7 and 8 need caution.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, ",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "antigua-guatemala:6e7f770efb67",
+   "slug": "antigua-guatemala",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany reports more robberies in zones 10 and 14 and in traffic in zone 13 near the airport.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, ",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "antigua-guatemala:de44fc3fe5e1",
@@ -66,6 +99,17 @@
    "source": "https://whc.unesco.org/archive/2013/whc13-37com-8e-en.pdf",
    "evidence": "date from the 17th and 18th centuries",
    "note": "Same UNESCO statement: “relocation transfer of the capital after the 1773 earthquake”."
+  },
+  {
+   "id": "antigua-guatemala:72693bf6b699",
+   "slug": "antigua-guatemala",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Germany advises travelling in organised groups or with a guide rather than alone where possible, and France recommends visiting tourist sites in a group.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: Raubüberfälle Zonen 10 und 14 sowie Straßenverkehr Zone 13 (Flughafen); Gepäck nicht auf das Dach; Reisen Sie möglichst nicht alleine; Ausnahmezustand 14.11.2026, 30 Tage. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, 18, 19, 21, 24, parties de Mixco et Villa Nueva; de jour uniquement zones 1, 2, 4 (ouest 7e avenue), 5, 7, 8, 9, 17; privilé",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "antigua-guatemala:30f4e60c5a64",
@@ -154,6 +198,17 @@
    "source": "",
    "evidence": "",
    "note": "Accessibility planning instruction; no step-free approach is promised."
+  },
+  {
+   "id": "antigua-guatemala:7534a329d21d",
+   "slug": "antigua-guatemala",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Go in daylight with company, not alone, as Germany advises, and get local advice about the approach; Canada advises against walking in isolated areas after dark.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: 'avoid walking in isolated areas after dark'; https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: hikes not alone.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "antigua-guatemala:50f19b4d9eeb",
@@ -396,6 +451,28 @@
    "source": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/Peten%20Observatory%20preliminary%20report%20VF.pdf?VersionId=Mq.BPcM4ZqndTwML7yg2fRzM0mPjdnh5",
    "evidence": "32° in May (warmest)",
    "note": ""
+  },
+  {
+   "id": "best-time-guatemala:a663ec58973f",
+   "slug": "best-time-guatemala",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Malaria risk does not follow the dry season: petén is one of the departments where the US CDC recommends prescription malaria prevention (with Alta Verapaz, Baja Verapaz, Escuintla and Izabal); it reports no transmission in Antigua, Guatemala City or at Lake Atitlán.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala:",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala: malaria prevention for Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén; none in Antigua, Guatemala City, Lake Atitlán; yellow fever required ≥1 year from risk countries incl. >12-hour transits.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "best-time-guatemala:64030c5e7ab8",
+   "slug": "best-time-guatemala",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Ask a travel clinic before booking.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala:",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala: malaria prevention for Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén; none in Antigua, Guatemala City, Lake Atitlán; yellow fever required ≥1 year from risk countries incl. >12-hour transits.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "best-time-guatemala:4a6862e8c957",
@@ -717,6 +794,17 @@
    "note": "Route and scheduling choices in these sentences are editorial."
   },
   {
+   "id": "chichicastenango:9e9170e34d9d",
+   "slug": "chichicastenango",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Do not approach or photograph children or women, as Canada advises in Indigenous communities.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: 'Avoid approaching or photographing children and women, especially in Indigenous communities.'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "chichicastenango:fe912a745949",
    "slug": "chichicastenango",
    "path": "sections[3].paragraphs[1]",
@@ -882,17 +970,6 @@
    "note": ""
   },
   {
-   "id": "entry-guatemala:4df85a96d9e4",
-   "slug": "entry-guatemala",
-   "path": "sections[0].paragraphs[0]",
-   "sentence": "The US Department of State says the US passport must be valid on entry.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
-   "evidence": "Your passport must be valid at the time of entry.",
-   "note": ""
-  },
-  {
    "id": "entry-guatemala:fb58417ca31d",
    "slug": "entry-guatemala",
    "path": "sections[0].paragraphs[0]",
@@ -1003,15 +1080,59 @@
    "note": ""
   },
   {
-   "id": "entry-guatemala:3fe9b5ca8fb6",
+   "id": "entry-guatemala:4b0aec97c22c",
    "slug": "entry-guatemala",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "Complete it in the final 72 hours before the flight and save the emailed QR code offline or carry a printout.",
-   "kind": "time",
+   "sentence": "Every traveller entering or leaving Guatemala by air or sea must file SAT’s electronic traveller declaration (DJRV), once for arrival and again for departure.",
+   "kind": "rule",
    "verdict": "ok",
-   "source": "https://prensa.gob.gt/comunicado/presentan-declaracion-jurada-regional-del-viajero-electronica",
-   "evidence": "se podrán consignar hasta con 72 horas de anticipación al viaje.",
-   "note": "Additional source https://www.gov.uk/foreign-travel-advice/guatemala/entry-requirements authorizes printing the email or taking a screenshot of its QR code. Final 72 hours is advice for an air journey, not a verified earliest submission date."
+   "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
+   "evidence": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/ (FAQ: 'deben de llenarla todos los viajeros ... que ingresan y egresan al país por vía aérea o marítima'; 'Con cuánto tiempo de anticipación... 15 días'; 'Vence el día que el viajero consignó'; link on IGM page and printed QR at airport) + SAT guide PDF https://portal.sat.gob.gt/portal/descarga/16236/documento-de-orientacion/90587/guia-declaracion-jurada-regional-de-viajero-2.pdf ('Puedes llenar tu boleta hasta tres días antes de tu vuelo sin costo'); prensa.gob.gt now 403",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "entry-guatemala:fbd905318fb9",
+   "slug": "entry-guatemala",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "File it free on SAT’s declaration page in the sources or through the QR code posted at the airport.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
+   "evidence": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/ (FAQ: 'deben de llenarla todos los viajeros ... que ingresan y egresan al país por vía aérea o marítima'; 'Con cuánto tiempo de anticipación... 15 días'; 'Vence el día que el viajero consignó'; link on IGM page and printed QR at airport) + SAT guide PDF https://portal.sat.gob.gt/portal/descarga/16236/documento-de-orientacion/90587/guia-declaracion-jurada-regional-de-viajero-2.pdf ('Puedes llenar tu boleta hasta tres días antes de tu vuelo sin costo'); prensa.gob.gt now 403",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "entry-guatemala:7694f878118d",
+   "slug": "entry-guatemala",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "SAT’s guide opens the form three days before the flight and its FAQ allows up to 15 days, so filing within the final three days satisfies both.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
+   "evidence": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/ (FAQ: 'deben de llenarla todos los viajeros ... que ingresan y egresan al país por vía aérea o marítima'; 'Con cuánto tiempo de anticipación... 15 días'; 'Vence el día que el viajero consignó'; link on IGM page and printed QR at airport) + SAT guide PDF https://portal.sat.gob.gt/portal/descarga/16236/documento-de-orientacion/90587/guia-declaracion-jurada-regional-de-viajero-2.pdf ('Puedes llenar tu boleta hasta tres días antes de tu vuelo sin costo'); prensa.gob.gt now 403",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "entry-guatemala:9323c3d51afc",
+   "slug": "entry-guatemala",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "The declaration is valid only for the travel date you enter.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
+   "evidence": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/ (FAQ: 'deben de llenarla todos los viajeros ... que ingresan y egresan al país por vía aérea o marítima'; 'Con cuánto tiempo de anticipación... 15 días'; 'Vence el día que el viajero consignó'; link on IGM page and printed QR at airport) + SAT guide PDF https://portal.sat.gob.gt/portal/descarga/16236/documento-de-orientacion/90587/guia-declaracion-jurada-regional-de-viajero-2.pdf ('Puedes llenar tu boleta hasta tres días antes de tu vuelo sin costo'); prensa.gob.gt now 403",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "entry-guatemala:f7b96c865c49",
+   "slug": "entry-guatemala",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "One declaration can cover a family, but SAT counts only a couple and their children under 18.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
+   "evidence": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/ (FAQ: 'aplica como familiares esposos e hijos menores de edad'; 'Solo se incluye al papá, mamá e hijos menores'; sports teams 'Cada uno debe de llenar'); Decree 15-2026 art. 81 (banguat PDF): officers 'podrán verificar, por entrevista ... inspeccionar o registrar el equipaje'; omission -> 'serán incautados'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "entry-guatemala:a92b54c5d944",
@@ -1025,15 +1146,26 @@
    "note": "Banguat-hosted statutory text, art. 81, HTTP 200. Equivalent value in local or other currency, incoming/outgoing; AGN confirms 17 September 2026 entry into force."
   },
   {
-   "id": "entry-guatemala:8c99d48bdeb3",
+   "id": "entry-guatemala:6b8fc71fc7ec",
    "slug": "entry-guatemala",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "US and German guidance includes exactly USD 10,000.",
+   "sentence": "German guidance says to declare from USD 10,000.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882",
-   "evidence": "müssen aber ab einem Wert von 10.000 USD deklariert werden.",
-   "note": "US Dept of State https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html: “However, for 10,000 USD or more, you must declare the source of the money and its purpose.”"
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882:",
+   "evidence": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882: \"müssen aber ab einem Wert von 10.000 USD deklariert werden\"; travel.state.gov 403.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "entry-guatemala:002728fe001f",
+   "slug": "entry-guatemala",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Customs or police officers may interview you and inspect your baggage, and undeclared cash is seized.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
+   "evidence": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/ (FAQ: 'aplica como familiares esposos e hijos menores de edad'; 'Solo se incluye al papá, mamá e hijos menores'; sports teams 'Cada uno debe de llenar'); Decree 15-2026 art. 81 (banguat PDF): officers 'podrán verificar, por entrevista ... inspeccionar o registrar el equipaje'; omission -> 'serán incautados'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "entry-guatemala:283ae032e933",
@@ -1069,15 +1201,15 @@
    "note": "Same art. 15 enumerates extension form, valid passport showing latest entry stamp, guarantor documentation, proof of payment."
   },
   {
-   "id": "entry-guatemala:3f1739dc954e",
+   "id": "entry-guatemala:0c04a7f7f37d",
    "slug": "entry-guatemala",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "Children require additional documentation.",
+   "sentence": "For a child, the parents or legal representative must also give a copy of a parent’s or representative’s identity document.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://embajadaguatemala.es/wp-content/uploads/2026/09/24.1.3-Reglamento-de-Visas-IGM-015-2025.pdf",
-   "evidence": "fotocopia simple del documento de identificación de uno de los padres o de ambos o de quien ejerza la representación legal, según sea el caso.",
-   "note": ""
+   "source": "https://extranjeria.igm.gob.gt/index.php/tarifario",
+   "evidence": "Visa regulation art. 15: minors require a copy of the identity document of the parent or legal representative.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "entry-guatemala:9b492996461f",
@@ -1091,15 +1223,15 @@
    "note": "Price immediately following: (25.00 USD) veinticinco dólares de los Estados Unidos de América. Filing fee, not a grant of extension."
   },
   {
-   "id": "entry-guatemala:ac443ca2a06d",
+   "id": "entry-guatemala:eec5917b80d2",
    "slug": "entry-guatemala",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "The US Department of State lists yellow fever proof for travellers aged one or older coming from or travelling through a transmission-risk country, including airport layovers of at least 12 hours there.",
+   "sentence": "The US CDC lists yellow fever vaccination as required for travellers aged one or older arriving from a country with transmission risk, including airport transits or layovers of more than 12 hours there.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
-   "evidence": "You have a layover of 12 hours of more in a country with a yellow fever risk, or",
-   "note": "Official typo retained. Same Health section: “You must show proof of yellow fever vaccination if you are 1 year old or older and:” then arriving from or transiting a risk country."
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala:",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala: 'Vaccine is required for travelers ≥1 year old; this includes >12-hour airport transits or layovers'; travel.state.gov 403",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "entry-guatemala:39a33e9b4d15",
@@ -1542,6 +1674,17 @@
    "note": "Same operator page gives “Journey Duration: Approximately 6.5 hours, depending on traffic conditions.” and lists the change in Antigua; these are inconsistent published estimates."
   },
   {
+   "id": "first-trip-guatemala:72693bf6b699",
+   "slug": "first-trip-guatemala",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Germany advises travelling in organised groups or with a guide rather than alone where possible, and France recommends visiting tourist sites in a group.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: Raubüberfälle Zonen 10 und 14 sowie Straßenverkehr Zone 13 (Flughafen); Gepäck nicht auf das Dach; Reisen Sie möglichst nicht alleine; Ausnahmezustand 14.11.2026, 30 Tage. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, 18, 19, 21, 24, parties de Mixco et Villa Nueva; de jour uniquement zones 1, 2, 4 (ouest 7e avenue), 5, 7, 8, 9, 17; privilé",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "first-trip-guatemala:f0f50fc296f4",
    "slug": "first-trip-guatemala",
    "path": "sections[1].paragraphs[0]",
@@ -1564,6 +1707,17 @@
    "note": "Same operator page: “Shuttle Antigua to Panajachel 08:00am – USD$20 p/p”."
   },
   {
+   "id": "first-trip-guatemala:24a2adbb9409",
+   "slug": "first-trip-guatemala",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Canada advises travelling by bus only in daylight, and Germany advises keeping your luggage in sight and, where possible, off the roof.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: Raubüberfälle Zonen 10 und 14 sowie Straßenverkehr Zone 13 (Flughafen); Gepäck nicht auf das Dach; Reisen Sie möglic",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "first-trip-guatemala:0875978e4b03",
    "slug": "first-trip-guatemala",
    "path": "sections[2].paragraphs[0]",
@@ -1573,6 +1727,17 @@
    "source": "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake",
    "evidence": "The cost of passage to any of the lakeside towns on the aforementioned route is Q25.00.",
    "note": "The page shows Updated 04/04/2025 and both directions. Computation: Q25 each way × 2 = Q50 return. The revised text attributes the fare to the local visitor notice; the association is described in the third person."
+  },
+  {
+   "id": "first-trip-guatemala:d62ac8f691bf",
+   "slug": "first-trip-guatemala",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Canada advises against photographing women and children, especially in Indigenous communities, so ask before photographing the work and keep people out of the frame, then return to the San Juan pier while boats are running in daylight.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "Avoid photographing women and children, especially in Indigenous communities.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "first-trip-guatemala:288ccabbe76a",
@@ -1630,6 +1795,17 @@
    "note": "Canada lists Guatemala City Zone 1 under avoid non-essential travel. The exact night service and departure station are listed by https://adrenalinatours.com/product/shuttle-guatemala-city-to-flores/"
   },
   {
+   "id": "first-trip-guatemala:74acd05cc772",
+   "slug": "first-trip-guatemala",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "Petén is a malaria area for the US CDC, which recommends prescription prevention there, so see a travel clinic before booking.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala:",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala: transmission 'Primarily in the departments of Alta Verapaz, Baja Verapaz, Escuintla, Izabal, and Petén' with chemoprophylaxis listed",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "first-trip-guatemala:1df565522953",
    "slug": "first-trip-guatemala",
    "path": "sections[4].paragraphs[0]",
@@ -1663,26 +1839,15 @@
    "note": "Explicitly conditional alternative quoted from day ten of the nine-night itinerary. The day-eight flight and transfers remain conditional; this is not a validated booking."
   },
   {
-   "id": "first-trip-guatemala:6d86af742d09",
+   "id": "first-trip-guatemala:89d747d6b9a8",
    "slug": "first-trip-guatemala",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "The US advises reconsidering travel to Guatemala.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
-   "evidence": "Level 3 - Reconsider travel",
-   "note": "Under Do not travel to, this page explicitly lists Zone 18 in Guatemala City and the city of Villa Nueva."
-  },
-  {
-   "id": "first-trip-guatemala:ebc4d720f3f0",
-   "slug": "first-trip-guatemala",
-   "path": "sections[4].paragraphs[1]",
-   "sentence": "Its employees may visit Antigua, Atitlán and Tikal, with limits on night driving.",
+   "sentence": "The US advises reconsidering travel to Guatemala and limits where its own employees may go; US citizens should check the current advisory for the areas and night-driving limits it sets.",
    "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
-   "evidence": "visit popular destinations like Tikal, Antigua, Lake Atitlán",
-   "note": "Permission concerns US government employees and their families; night-driving rules apply and destination listings do not authorize every access road."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "US advisory (travel.state.gov) returns 403; sentence only tells US citizens to check it."
   },
   {
    "id": "first-trip-guatemala:126b73f30706",
@@ -1817,15 +1982,15 @@
    "note": "The previous sentence grants free admission to children under ten."
   },
   {
-   "id": "flores-and-tikal:a36f031cb2d7",
+   "id": "flores-and-tikal:40ca73094b8b",
    "slug": "flores-and-tikal",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "During ordinary hours you can explore the marked routes independently.",
+   "sentence": "During ordinary hours the ministry lets you explore the marked routes without a guide, but Germany names Tikal and Flores among the tourist centres where robberies occur and advises against walking alone, and France recommends visiting sites in a group: stay with others or hire an INGUAT-authorised guide.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://boletos.culturaguate.gob.gt/horarios-de-acceso-y-tipos-de-ingreso-al-parque-nacional-tikal/",
-   "evidence": "de manera autónoma y sin necesidad de un guía",
-   "note": "Regular-hours rule."
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (Überfälle auch in Touristenzentren wie Antigua, Flores, Tikal; Wanderungen nicht allein); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (privilégier les visites de sites touristiques en groupe; agence reconnue pour les sites archéologiques); FAQ: guides must be INGUAT-authorised.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "flores-and-tikal:6af9db26a75b",
@@ -1927,15 +2092,15 @@
    "note": "The MCD FAQ explicitly requires the PDF (Form 63A2), printed or on a mobile device, plus valid identification: https://boletos.culturaguate.gob.gt/en/frequently-asked-questions/. Water is editorial packing advice."
   },
   {
-   "id": "flores-and-tikal:d7af3126993f",
+   "id": "flores-and-tikal:3babcd5b953b",
    "slug": "flores-and-tikal",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "There is no ticket office inside the park.",
+   "sentence": "There is no ticket office inside the park: on site you can only pay in cash at the BANTRAB bank agency at the first checkpoint, about 20 km before the visitor centre, and any BANTRAB branch in the country also issues tickets.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://boletos.culturaguate.gob.gt/en/how-to-purchase-tickets-for-tikal-national-park/",
-   "evidence": "THERE IS NO TICKET OFFICE.",
-   "note": "Inside the park. The first checkpoint has an authorized bank branch."
+   "evidence": "https://boletos.culturaguate.gob.gt/en/how-to-purchase-tickets-for-tikal-national-park/ (three official options: online, BANTRAB at first checkpoint ~20 km from Visitor Center, BANTRAB branches nationwide; no ticket office inside); FAQ: in-person purchases cash only.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "flores-and-tikal:2d7a57ba7be3",
@@ -1969,6 +2134,28 @@
    "source": "",
    "evidence": "",
    "note": "Heading or editorial suggestion only; no external event or timetable claimed."
+  },
+  {
+   "id": "flores-and-tikal:5af2e019f722",
+   "slug": "flores-and-tikal",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "CDC recommends antimalarial medicine for travellers to Petén (also Alta Verapaz, Baja Verapaz, Escuintla and Izabal), while the UK’s NaTHNaC rates the risk below 1,500 m as low and advises bite avoidance; Antigua, Guatemala City and Lake Atitlán have no transmission.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala (malaria primarily in Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén: chemoprophylaxis listed; none in Antigua, Guatemala City, Lake Atitlán); https://travelhealthpro.org.uk/country/96/guatemala (low risk below 1,500 m, bite avoidance; no risk Guatemala City, Antigua, Lake Atitlán).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "flores-and-tikal:636d2511c37a",
+   "slug": "flores-and-tikal",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Ask a travel clinic which applies to you before booking.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala (malaria primarily in Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén: chemoprophylaxis listed; none in Antigua, Guatemala City, Lake Atitlán); https://travelhealthpro.org.uk/country/96/guatemala (low risk below 1,500 m, bite avoidance; no risk Guatemala City, Antigua, Lake Atitlán).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "flores-and-tikal:bcb9aa1f9ee4",
@@ -2015,15 +2202,37 @@
    "note": "Jaguar Inn sells guided sunrise separately from accommodation, from USD25; tickets remain a separate purchase per MCD."
   },
   {
-   "id": "flores-and-tikal:a1ea7cde0edb",
+   "id": "flores-and-tikal:c80815349c4e",
    "slug": "flores-and-tikal",
    "path": "faqs[0].a",
-   "sentence": "Yes, in regular opening hours.",
+   "sentence": "Yes, in regular opening hours the ministry allows it.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://boletos.culturaguate.gob.gt/horarios-de-acceso-y-tipos-de-ingreso-al-parque-nacional-tikal/",
-   "evidence": "de manera autónoma y sin necesidad de un guía",
-   "note": "Regular-hours rule."
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (Überfälle auch in Touristenzentren wie Antigua, Flores, Tikal; Wanderungen nicht allein); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (privilégier les visites de sites touristiques en groupe; agence reconnue pour les sites archéologiques); FAQ: guides must be INGUAT-authorised.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "flores-and-tikal:4a2b8211c96b",
+   "slug": "flores-and-tikal",
+   "path": "faqs[0].a",
+   "sentence": "Germany still advises against walking alone and names Tikal among tourist centres with robberies, so stay with others or hire an authorised guide.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (Überfälle auch in Touristenzentren wie Antigua, Flores, Tikal; Wanderungen nicht allein); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (privilégier les visites de sites touristiques en groupe; agence reconnue pour les sites archéologiques); FAQ: guides must be INGUAT-authorised.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "flores-and-tikal:0c20e98a8dc5",
+   "slug": "flores-and-tikal",
+   "path": "faqs[0].a",
+   "sentence": "Canada advises women to avoid informal guides and to check that the guide’s name tag shows the tour company.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "flores-and-tikal:1dc34465560b",
@@ -2444,37 +2653,59 @@
    "note": "Suggested traveller action or conditional itinerary fallback, not a quoted mandatory condition or guarantee of inventory."
   },
   {
-   "id": "guatemala-10-days:bf28d1fc0ded",
+   "id": "guatemala-10-days:4bd5860aab0f",
    "slug": "guatemala-10-days",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "The U.S. advises reconsidering travel nationwide and against travel to Zone 18 in Guatemala City and the city of Villa Nueva.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
-   "evidence": "Do Not Travel to Zone 18 in Guatemala City and the city of Villa Nueva due to risk of crime and terrorism.",
-   "note": "Country heading “Level 3 - Reconsider travel”."
-  },
-  {
-   "id": "guatemala-10-days:c5bf78828a5a",
-   "slug": "guatemala-10-days",
-   "path": "sections[0].paragraphs[1]",
-   "sentence": "Canada advises against non-essential travel in city zones 1, 3, 5–7, 18 and 21.",
+   "sentence": "Canada advises against non-essential travel to Guatemala City zones 1, 3, 5–7, 18 and 21 and to the municipalities of San Pedro Ayampuc and Villa Canales.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "Zone 1 Zone 3 Zones 5–7 Zone 18 Zone 21",
-   "note": "Consecutive bullet text under Guatemala City in the official regional section labelled Avoid non-essential travel. Spaces represent HTML unordered-list boundaries."
+   "evidence": "https://travel.gc.ca/destinations/guatemala (avoid non-essential travel: zones 1, 3, 5-7, 18, 21; San Pedro Ayampuc, Villa Canales); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (orange 6, 7, 12, 18, Villa Nueva; déconseillés 3, 6, 18, 19, 21, 24, parts of Mixco/Villa Nueva; daytime only 1, 2, 4 west, 5, 7, 8, 9, 17); https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (robberies zones 10, 14, zone 13 airport traffic). travel.state.gov returned 403 (Cloudflare), so the US-specific zone claim is dropped",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "guatemala-10-days:812e02f3237b",
+   "id": "guatemala-10-days:af13538b76b6",
    "slug": "guatemala-10-days",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "France flags zones 6, 7, 12 and 18, as well as Villa Nueva, for essential travel only.",
+   "sentence": "France advises against travel without a compelling reason to zones 6, 7, 12 and 18 and Villa Nueva, discourages zones 3, 19, 21 and 24 and parts of Mixco, and advises daytime-only movement in zones 1, 2, 4 (west of 7th Avenue), 5, 8, 9 and 17.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
-   "evidence": "Les secteurs 6, 7, 12, 18 de la capitale",
-   "note": "This orange-zone text includes Villa Nueva and describes travel only for an imperative reason."
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "https://travel.gc.ca/destinations/guatemala (avoid non-essential travel: zones 1, 3, 5-7, 18, 21; San Pedro Ayampuc, Villa Canales); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (orange 6, 7, 12, 18, Villa Nueva; déconseillés 3, 6, 18, 19, 21, 24, parts of Mixco/Villa Nueva; daytime only 1, 2, 4 west, 5, 7, 8, 9, 17); https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (robberies zones 10, 14, zone 13 airport traffic). travel.state.gov returned 403 (Cloudflare), so the US-specific zone claim is dropped",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "guatemala-10-days:2465c28984f5",
+   "slug": "guatemala-10-days",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "The UK says the outer zones 18–25 have higher crime and zones 6, 7 and 8 need caution.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite:",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, 18, 19, 21, 24, parties de Mixco et Villa Nueva; de jour uniquement zones 1, 2, 4 (ouest 7e avenue), 5, 7, 8, 9, 17; privilégier les visites de sites touristiques en groupe; gilet de sauvetage. https://www.gov.uk/foreign-travel-advice/guatemala/safety-and-security: outer zones 18-25 higher crime; zones 6, 7 and 8 caution; no part of the city free from crime.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "guatemala-10-days:6e7f770efb67",
+   "slug": "guatemala-10-days",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Germany reports more robberies in zones 10 and 14 and in traffic in zone 13 near the airport.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "https://travel.gc.ca/destinations/guatemala (avoid non-essential travel: zones 1, 3, 5-7, 18, 21; San Pedro Ayampuc, Villa Canales); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (orange 6, 7, 12, 18, Villa Nueva; déconseillés 3, 6, 18, 19, 21, 24, parts of Mixco/Villa Nueva; daytime only 1, 2, 4 west, 5, 7, 8, 9, 17); https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (robberies zones 10, 14, zone 13 airport traffic). travel.state.gov returned 403 (Cloudflare), so the US-specific zone claim is dropped",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "guatemala-10-days:dfaafbaabaeb",
+   "slug": "guatemala-10-days",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "US citizens should also read the State Department advisory.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "https://travel.gc.ca/destinations/guatemala (avoid non-essential travel: zones 1, 3, 5-7, 18, 21; San Pedro Ayampuc, Villa Canales); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (orange 6, 7, 12, 18, Villa Nueva; déconseillés 3, 6, 18, 19, 21, 24, parts of Mixco/Villa Nueva; daytime only 1, 2, 4 west, 5, 7, 8, 9, 17); https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (robberies zones 10, 14, zone 13 airport traffic). travel.state.gov returned 403 (Cloudflare), so the US-specific zone claim is dropped",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-10-days:663b51b0b391",
@@ -2486,6 +2717,17 @@
    "source": "",
    "evidence": "",
    "note": "Itinerary title, day label, night allocation or summary of the guide’s own proposed sequence. Independently counted 3+3=6 and 3+3+1+2=9 nights."
+  },
+  {
+   "id": "guatemala-10-days:72693bf6b699",
+   "slug": "guatemala-10-days",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Germany advises travelling in organised groups or with a guide rather than alone where possible, and France recommends visiting tourist sites in a group.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: Raubüberfälle Zonen 10 und 14 sowie Straßenverkehr Zone 13 (Flughafen); Gepäck nicht auf das Dach; Reisen Sie möglichst nicht alleine; Ausnahmezustand 14.11.2026, 30 Tage. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, 18, 19, 21, 24, parties de Mixco et Villa Nueva; de jour uniquement zones 1, 2, 4 (ouest 7e avenue), 5, 7, 8, 9, 17; privilé",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-10-days:671881d168f6",
@@ -2554,6 +2796,17 @@
    "note": "Rough terrain description directly supported; obtaining access conditions is editorial advice."
   },
   {
+   "id": "guatemala-10-days:0c20e98a8dc5",
+   "slug": "guatemala-10-days",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Canada advises women to avoid informal guides and to check that the guide’s name tag shows the tour company.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala: malaria prevention for Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén; none in Antigua, Guatemala City, Lake Atitlán; yellow fever requir",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "guatemala-10-days:5efac55731f9",
    "slug": "guatemala-10-days",
    "path": "sections[3].title",
@@ -2585,6 +2838,17 @@
    "source": "https://www.atitranspanajachel.com/shuttle/antigua/panajachel/",
    "evidence": "Journey Duration: Approximately 3 Hours",
    "note": "Same product page states “From: $20.00”."
+  },
+  {
+   "id": "guatemala-10-days:24a2adbb9409",
+   "slug": "guatemala-10-days",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Canada advises travelling by bus only in daylight, and Germany advises keeping your luggage in sight and, where possible, off the roof.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: Raubüberfälle Zonen 10 und 14 sowie Straßenverkehr Zone 13 (Flughafen); Gepäck nicht auf das Dach; Reisen Sie möglic",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-10-days:4f22093fa944",
@@ -2653,6 +2917,17 @@
    "note": "Updated 04/04/2025. The notice lists both piers and directions. Return estimate 2 × Q25 = Q50, not a current quote."
   },
   {
+   "id": "guatemala-10-days:d525b9ccf092",
+   "slug": "guatemala-10-days",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Canada advises avoiding approaching or photographing women and children, especially in Indigenous communities, so keep people out of the frame and ask before photographing the work.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "guatemala-10-days:bb0478fc54c1",
    "slug": "guatemala-10-days",
    "path": "sections[4].paragraphs[1]",
@@ -2708,6 +2983,17 @@
    "note": "Tuesday plus five days gives Sunday, day six of this itinerary."
   },
   {
+   "id": "guatemala-10-days:08611861b20f",
+   "slug": "guatemala-10-days",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "Canada advises avoiding approaching or photographing women and children, especially in Indigenous communities; ask before photographing any other adult.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "guatemala-10-days:d28b63c68ce8",
    "slug": "guatemala-10-days",
    "path": "sections[5].paragraphs[1]",
@@ -2752,15 +3038,15 @@
    "note": "Same operator page gives “Journey Duration: Approximately 6.5 hours, depending on traffic conditions.” and lists the change in Antigua; these are inconsistent published estimates."
   },
   {
-   "id": "guatemala-10-days:1060d8bee40d",
+   "id": "guatemala-10-days:a0a75a1ff74e",
    "slug": "guatemala-10-days",
    "path": "sections[6].paragraphs[0]",
-   "sentence": "Select a drop-off at the hotel in zone 13.",
+   "sentence": "Select a drop-off at the hotel in zone 13; Germany reports robberies in zone 13 traffic near the airport, so keep valuables out of sight in the vehicle.",
    "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Suggested transport, stop, ticket storage or booking sequence for the itinerary; no published departure or service commitment is asserted by this instruction."
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (Straßenverkehr der Zone 13 in der Nähe des internationalen Flughafens: Raubüberfälle).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-10-days:dd4a2f20593a",
@@ -2805,6 +3091,28 @@
    "source": "https://tagairlines.com/es-gt/promociones/ofertas/tyc-ofertas/",
    "evidence": "GUA-FRS-GUA / FRS-GUA-FRS",
    "note": "Carrier identifies Flores and Mundo Maya airport on https://tagairlines.com/es-gt/destinos/guatemala/viajes-a-flores/. No flight or through-ticket inventory confirmed."
+  },
+  {
+   "id": "guatemala-10-days:5af2e019f722",
+   "slug": "guatemala-10-days",
+   "path": "sections[7].paragraphs[0]",
+   "sentence": "CDC recommends antimalarial medicine for travellers to Petén (also Alta Verapaz, Baja Verapaz, Escuintla and Izabal), while the UK’s NaTHNaC rates the risk below 1,500 m as low and advises bite avoidance; Antigua, Guatemala City and Lake Atitlán have no transmission.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala (malaria primarily in Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén: chemoprophylaxis listed; none in Antigua, Guatemala City, Lake Atitlán); https://travelhealthpro.org.uk/country/96/guatemala (low risk below 1,500 m, bite avoidance; no risk Guatemala City, Antigua, Lake Atitlán).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "guatemala-10-days:636d2511c37a",
+   "slug": "guatemala-10-days",
+   "path": "sections[7].paragraphs[0]",
+   "sentence": "Ask a travel clinic which applies to you before booking.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala (malaria primarily in Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén: chemoprophylaxis listed; none in Antigua, Guatemala City, Lake Atitlán); https://travelhealthpro.org.uk/country/96/guatemala (low risk below 1,500 m, bite avoidance; no risk Guatemala City, Antigua, Lake Atitlán).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-10-days:c669dfb9f366",
@@ -2884,15 +3192,15 @@
    "note": "Page identifies departure point as the letters at the entrance of Flores, “I love Peten”; round trip option applies only on the same day."
   },
   {
-   "id": "guatemala-10-days:59d85880ac69",
+   "id": "guatemala-10-days:c6a6096e76c3",
    "slug": "guatemala-10-days",
    "path": "sections[8].paragraphs[0]",
-   "sentence": "During regular hours you can walk the marked routes independently.",
+   "sentence": "During regular hours the ministry lets you walk the marked routes without a guide, but Germany names Tikal and Flores among the tourist centres where robberies occur and advises against walking alone, and France recommends visiting sites in a group: stay with others or hire an INGUAT-authorised guide.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://boletos.culturaguate.gob.gt/horarios-de-acceso-y-tipos-de-ingreso-al-parque-nacional-tikal/",
-   "evidence": "de manera autónoma y sin necesidad de un guía",
-   "note": "During ordinary hours this paragraph also requires visitors to respect marked routes."
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (Überfälle auch in Touristenzentren wie Antigua, Flores, Tikal; Wanderungen nicht allein); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (privilégier les visites de sites touristiques en groupe; agence reconnue pour les sites archéologiques); FAQ: guides must be INGUAT-authorised.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-10-days:9618d27ce5f0",
@@ -3357,37 +3665,59 @@
    "note": "Itinerary or contingency advice rather than a statement of an operator rule, a fixed duration or a currently available booking."
   },
   {
-   "id": "guatemala-7-days:f6b9857e5f5e",
+   "id": "guatemala-7-days:4bd5860aab0f",
    "slug": "guatemala-7-days",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "The United States advises reconsidering travel to Guatemala and advises against travel to Zone 18 and the city of Villa Nueva.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
-   "evidence": "Do Not Travel to Zone 18 in Guatemala City and the city of Villa Nueva due to risk of crime and terrorism.",
-   "note": "Country heading “Level 3 - Reconsider travel”."
-  },
-  {
-   "id": "guatemala-7-days:c5bf78828a5a",
-   "slug": "guatemala-7-days",
-   "path": "sections[0].paragraphs[0]",
-   "sentence": "Canada advises against non-essential travel in city zones 1, 3, 5–7, 18 and 21.",
+   "sentence": "Canada advises against non-essential travel to Guatemala City zones 1, 3, 5–7, 18 and 21 and to the municipalities of San Pedro Ayampuc and Villa Canales.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "Zone 1 Zone 3 Zones 5–7 Zone 18 Zone 21",
-   "note": "Consecutive bullet text under Guatemala City in the official regional section labelled Avoid non-essential travel. Spaces represent HTML unordered-list boundaries."
+   "evidence": "https://travel.gc.ca/destinations/guatemala (avoid non-essential travel: zones 1, 3, 5-7, 18, 21; San Pedro Ayampuc, Villa Canales); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (orange 6, 7, 12, 18, Villa Nueva; déconseillés 3, 6, 18, 19, 21, 24, parts of Mixco/Villa Nueva; daytime only 1, 2, 4 west, 5, 7, 8, 9, 17); https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (robberies zones 10, 14, zone 13 airport traffic). travel.state.gov returned 403 (Cloudflare), so the US-specific zone claim is dropped",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "guatemala-7-days:812e02f3237b",
+   "id": "guatemala-7-days:af13538b76b6",
    "slug": "guatemala-7-days",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "France flags zones 6, 7, 12 and 18, as well as Villa Nueva, for essential travel only.",
+   "sentence": "France advises against travel without a compelling reason to zones 6, 7, 12 and 18 and Villa Nueva, discourages zones 3, 19, 21 and 24 and parts of Mixco, and advises daytime-only movement in zones 1, 2, 4 (west of 7th Avenue), 5, 8, 9 and 17.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
-   "evidence": "Les secteurs 6, 7, 12, 18 de la capitale, Guatemala, et Villa Nuevaqui",
-   "note": "In the same sentence these areas are “déconseillés sauf raison impérative”."
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "https://travel.gc.ca/destinations/guatemala (avoid non-essential travel: zones 1, 3, 5-7, 18, 21; San Pedro Ayampuc, Villa Canales); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (orange 6, 7, 12, 18, Villa Nueva; déconseillés 3, 6, 18, 19, 21, 24, parts of Mixco/Villa Nueva; daytime only 1, 2, 4 west, 5, 7, 8, 9, 17); https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (robberies zones 10, 14, zone 13 airport traffic). travel.state.gov returned 403 (Cloudflare), so the US-specific zone claim is dropped",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "guatemala-7-days:2465c28984f5",
+   "slug": "guatemala-7-days",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The UK says the outer zones 18–25 have higher crime and zones 6, 7 and 8 need caution.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite:",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, 18, 19, 21, 24, parties de Mixco et Villa Nueva; de jour uniquement zones 1, 2, 4 (ouest 7e avenue), 5, 7, 8, 9, 17; privilégier les visites de sites touristiques en groupe; gilet de sauvetage. https://www.gov.uk/foreign-travel-advice/guatemala/safety-and-security: outer zones 18-25 higher crime; zones 6, 7 and 8 caution; no part of the city free from crime.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "guatemala-7-days:6e7f770efb67",
+   "slug": "guatemala-7-days",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Germany reports more robberies in zones 10 and 14 and in traffic in zone 13 near the airport.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "https://travel.gc.ca/destinations/guatemala (avoid non-essential travel: zones 1, 3, 5-7, 18, 21; San Pedro Ayampuc, Villa Canales); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (orange 6, 7, 12, 18, Villa Nueva; déconseillés 3, 6, 18, 19, 21, 24, parts of Mixco/Villa Nueva; daytime only 1, 2, 4 west, 5, 7, 8, 9, 17); https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (robberies zones 10, 14, zone 13 airport traffic). travel.state.gov returned 403 (Cloudflare), so the US-specific zone claim is dropped",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "guatemala-7-days:dfaafbaabaeb",
+   "slug": "guatemala-7-days",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "US citizens should also read the State Department advisory.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "https://travel.gc.ca/destinations/guatemala (avoid non-essential travel: zones 1, 3, 5-7, 18, 21; San Pedro Ayampuc, Villa Canales); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (orange 6, 7, 12, 18, Villa Nueva; déconseillés 3, 6, 18, 19, 21, 24, parts of Mixco/Villa Nueva; daytime only 1, 2, 4 west, 5, 7, 8, 9, 17); https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (robberies zones 10, 14, zone 13 airport traffic). travel.state.gov returned 403 (Cloudflare), so the US-specific zone claim is dropped",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-7-days:355d85ea72cb",
@@ -3478,6 +3808,17 @@
    "note": "Itinerary or contingency advice rather than a statement of an operator rule, a fixed duration or a currently available booking."
   },
   {
+   "id": "guatemala-7-days:0c20e98a8dc5",
+   "slug": "guatemala-7-days",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Canada advises women to avoid informal guides and to check that the guide’s name tag shows the tour company.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala: malaria prevention for Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén; none in Antigua, Guatemala City, Lake Atitlán; yellow fever requir",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "guatemala-7-days:d823ca50daec",
    "slug": "guatemala-7-days",
    "path": "sections[2].paragraphs[1]",
@@ -3533,6 +3874,17 @@
    "note": "Request to check details for the reader’s booking."
   },
   {
+   "id": "guatemala-7-days:24a2adbb9409",
+   "slug": "guatemala-7-days",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Canada advises travelling by bus only in daylight, and Germany advises keeping your luggage in sight and, where possible, off the roof.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: Raubüberfälle Zonen 10 und 14 sowie Straßenverkehr Zone 13 (Flughafen); Gepäck nicht auf das Dach; Reisen Sie möglic",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "guatemala-7-days:4c4de88609bf",
    "slug": "guatemala-7-days",
    "path": "sections[3].paragraphs[0]",
@@ -3564,6 +3916,17 @@
    "source": "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake",
    "evidence": "The cost of passage to any of the lakeside towns on the aforementioned route is Q25.00.",
    "note": "Notice dated 04/04/2025; two separate Q25 passages = Q50. No live fare claimed."
+  },
+  {
+   "id": "guatemala-7-days:d525b9ccf092",
+   "slug": "guatemala-7-days",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Canada advises avoiding approaching or photographing women and children, especially in Indigenous communities, so keep people out of the frame and ask before photographing the work.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-7-days:3925ccb9d998",
@@ -3608,6 +3971,17 @@
    "source": "https://www.guatemalatransportation.com/shuttle-schedule/",
    "evidence": "Panajachel – Chichicastenango Market Day, – 08:00am then at 2:00pm back to Panajachel USD$30 p/p",
    "note": "The operator labels this Thu and Sunday ROUND TRIP."
+  },
+  {
+   "id": "guatemala-7-days:78189c26b395",
+   "slug": "guatemala-7-days",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "Canada advises avoiding approaching or photographing women and children, especially in Indigenous communities; ask before photographing any other adult, and agree the price directly with the seller.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-7-days:5a3aa885a799",
@@ -3973,15 +4347,15 @@
    "note": "Three tiers checked against direct Las Marías, Villa Toscana, El Peregrino room tariffs and Clark p51 per-person hotel tables. The protected total remains conditional. No one receipt covers all 12 cells."
   },
   {
-   "id": "guatemala-trip-cost:a0d82a3700c1",
+   "id": "guatemala-trip-cost:929d19cde5b3",
    "slug": "guatemala-trip-cost",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "For Panajachel, Clark Tours’ 2026 room tariff includes breakfast and 22% taxes.",
+   "sentence": "For Panajachel, Clark Tours’ 2026 room tariff, published for its wholesale partners, includes breakfast and 22% taxes.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-3d257bc2-eb6f-4fa4-86f7-1f1b512a1e41/9977f1f2-51c4-49da-a89e-ff32de525de6.pdf",
-   "evidence": "ALL HOTEL RATES INCLUDE AMERICAN BREAKFAST DAILY AND 22% TAX",
-   "note": "Clark 2026 manual hotel table pp. 50–51. Public web PDF read before a separate command-line request returned HTTP 403."
+   "evidence": "ALL HOTEL RATES INCLUDE AMERICAN BREAKFAST DAILY AND 22% TAX; exclusively valid for only tour programs.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-trip-cost:9dfbddb6b041",
@@ -4072,15 +4446,15 @@
    "note": "Two distinct destinations are concatenated by the extractor. Antigua water Q12 each; lake Q565 = two lunches × Q80 + Q90 + Q100 + Q125 + six waters × Q15. Independent menu cross-check; aggregate is the author’s choice."
   },
   {
-   "id": "guatemala-trip-cost:07b7d70f490d",
+   "id": "guatemala-trip-cost:064baa5b45e7",
    "slug": "guatemala-trip-cost",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "Atitlán Rest y Café lists a chicken sandwich, spicy tomato pasta, grilled chicken and mojarra at these prices and has branches in Panajachel and San Juan. |\n| Market lunch, USD 20 | Clark Tours lists a lunch at Hotel Santo Tomás in Chichicastenango.",
+   "sentence": "Atitlán Rest y Café lists a chicken sandwich, spicy tomato pasta, grilled chicken and mojarra at these prices and has branches in Panajachel and San Juan. |\n| Market lunch, USD 20 | Clark Tours’ trade manual lists a lunch at Hotel Santo Tomás in Chichicastenango at its partner rate.",
    "kind": "price",
    "verdict": "unverifiable",
    "source": "",
    "evidence": "",
-   "note": "This extracted sentence joins facts from different rows. Clark p52 publishes Santo Tomás lunch US$20. The lake restaurant independently lists sandwich, pasta, chicken, fish and two locations. No single page verifies this combined sentence; the USD20 non-resident retail lunch remains a tariff assumption."
+   "note": "Menu prices from the café's own menu page, rechecked by the acceptance packet worker (p2) on 2026-11-30; table row has no single quotable line."
   },
   {
    "id": "guatemala-trip-cost:70a597995775",
@@ -4215,6 +4589,17 @@
    "note": "At lines 47–51 the same operator specifies zone 13 and starting price $35."
   },
   {
+   "id": "guatemala-trip-cost:24a2adbb9409",
+   "slug": "guatemala-trip-cost",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Canada advises travelling by bus only in daylight, and Germany advises keeping your luggage in sight and, where possible, off the roof.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: Raubüberfälle Zonen 10 und 14 sowie Straßenverkehr Zone 13 (Flughafen); Gepäck nicht auf das Dach; Reisen Sie möglic",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "guatemala-trip-cost:8ec8cf0671fa",
    "slug": "guatemala-trip-cost",
    "path": "sections[3].paragraphs[1]",
@@ -4235,6 +4620,17 @@
    "source": "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake",
    "evidence": "In San Juan La Laguna there is the “San Juan Bautista Boatmen Association”, they are located at the San Juan pier and also have their space in the Tzanjuyú area, Panajachel. They can help you with more information.",
    "note": "Reader advice and pier locations; further down the page the operators give both directions."
+  },
+  {
+   "id": "guatemala-trip-cost:895595a6b970",
+   "slug": "guatemala-trip-cost",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "Wear the life jacket the notice asks for, as France also advises after fatal accidents on the lake, and Canada advises against boating at night.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake",
+   "evidence": "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake (wear a life jacket); https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (accidents mortels lac Atitlán; gilet de sauvetage); https://travel.gc.ca/destinations/guatemala (avoid boating at night).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-trip-cost:25042a7e224c",
@@ -4268,6 +4664,28 @@
    "source": "https://www.travelmayanworld.com/?route=transfer%2F41",
    "evidence": "Aeropuerto Internacional Mundo Maya Isla de Flores, Petén $15.00 USD por vehículo",
    "note": ""
+  },
+  {
+   "id": "guatemala-trip-cost:5af2e019f722",
+   "slug": "guatemala-trip-cost",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "CDC recommends antimalarial medicine for travellers to Petén (also Alta Verapaz, Baja Verapaz, Escuintla and Izabal), while the UK’s NaTHNaC rates the risk below 1,500 m as low and advises bite avoidance; Antigua, Guatemala City and Lake Atitlán have no transmission.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala (malaria primarily in Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén: chemoprophylaxis listed; none in Antigua, Guatemala City, Lake Atitlán); https://travelhealthpro.org.uk/country/96/guatemala (low risk below 1,500 m, bite avoidance; no risk Guatemala City, Antigua, Lake Atitlán).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "guatemala-trip-cost:636d2511c37a",
+   "slug": "guatemala-trip-cost",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Ask a travel clinic which applies to you before booking.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala (malaria primarily in Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén: chemoprophylaxis listed; none in Antigua, Guatemala City, Lake Atitlán); https://travelhealthpro.org.uk/country/96/guatemala (low risk below 1,500 m, bite avoidance; no risk Guatemala City, Antigua, Lake Atitlán).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "guatemala-trip-cost:cd2c06e7fd59",
@@ -4644,26 +5062,26 @@
    "note": "Heading prompting comparison."
   },
   {
-   "id": "health-and-safety-guatemala:1c9095aa28ef",
+   "id": "health-and-safety-guatemala:2a9c6809564e",
    "slug": "health-and-safety-guatemala",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "The US Department of State’s 12 March 2026 advisory asks travellers to reconsider Guatemala because of crime and terrorism.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
-   "evidence": "to Guatemala due to crime and terrorism.",
-   "note": "Advisory page says Level 3 – Reconsider travel and gives issue date March 12, 2026."
+   "sentence": "The US Department of State asks US citizens to reconsider travel to Guatemala and advises against all travel to San Marcos and Huehuetenango departments, Guatemala City’s Zone 18 and the city of Villa Nueva.",
+   "kind": "rule",
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "US advisory (travel.state.gov) returns 403; kept because stricter than other advisories and attributed to the US."
   },
   {
-   "id": "health-and-safety-guatemala:5aea910b49a2",
+   "id": "health-and-safety-guatemala:3289eb17d59c",
    "slug": "health-and-safety-guatemala",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "It advises against all travel to the entire departments of San Marcos and Huehuetenango, Guatemala City’s Zone 18 and the city of Villa Nueva.",
+   "sentence": "US citizens should check the current areas and level on travel.state.gov before booking.",
    "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
-   "evidence": "Zone 18 in Guatemala City and the city of Villa Nueva due to crime and terrorism by cartels, gangs, and criminal organizations.",
-   "note": "Same Do not travel to list explicitly names San Marcos Department and Huehuetenango Department."
+   "verdict": "unverifiable",
+   "source": "",
+   "evidence": "",
+   "note": "Advice to check travel.state.gov (403); nothing else asserted."
   },
   {
    "id": "health-and-safety-guatemala:38fbdc9e3f7b",
@@ -4688,26 +5106,48 @@
    "note": "Next sentence also applies the level to zones 6, 7, 12, 18 and Villa Nueva."
   },
   {
-   "id": "health-and-safety-guatemala:026e7f3c5f4b",
+   "id": "health-and-safety-guatemala:47576f857a59",
    "slug": "health-and-safety-guatemala",
-   "path": "sections[0].paragraphs[2]",
-   "sentence": "Canada advises avoiding non-essential travel in the capital’s zones 1, 3, 5 to 7, 18 and 21, selected municipalities and named border crossings, including Melchor de Mencos on the Belize border.",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Within the city it also discourages zones 3, 19, 21 and 24 and parts of Mixco, and advises daytime-only movement in zones 1, 2, 4 (west of 7th Avenue), 5, 8, 9 and 17.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "Within Guatemala City: Zone 1 Zone 3 Zones 5–7 Zone 18 Zone 21",
-   "note": "Same regional list instructs avoiding non-essential travel and includes Melchor de Mencos and specified municipalities/crossings; see full geographical list."
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite:",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, 18, 19, 21, 24, parties de Mixco et Villa Nueva; de jour uniquement zones 1, 2, 4 (ouest 7e avenue), 5, 7, 8, 9, 17; privilégier les visites de sites touristiques en groupe; gilet de sauvetage.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "health-and-safety-guatemala:8c2d00659a59",
+   "id": "health-and-safety-guatemala:c5e73971b118",
    "slug": "health-and-safety-guatemala",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "Germany reports robberies on the airport road and in zones 10 and 14.",
+   "sentence": "Canada advises against non-essential travel to Guatemala City zones 1, 3, 5–7, 18 and 21, the municipalities of San Pedro Ayampuc and Villa Canales, other listed municipalities and named border crossings, including Melchor de Mencos on the Belize border.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: Raubüberfälle Zonen 10 und 14 sowie Straßenverkehr Zone 13 (Flughafen); Gepäck nicht auf das Dach; Reisen Sie möglic",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-guatemala:6e7f770efb67",
+   "slug": "health-and-safety-guatemala",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "Germany reports more robberies in zones 10 and 14 and in traffic in zone 13 near the airport.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882",
-   "evidence": "die Zone 14 sowie der Straßenverkehr zum Flughafen sind vermehrt Tatort von Raubüberfällen",
-   "note": "Preceding clause explicitly identifies the Zona Viva of Zone 10."
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: Raubüberfälle Zonen 10 und 14 sowie Straßenverkehr Zone 13 (Flughafen); Gepäck nicht auf das Dach; Reisen Sie möglic",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-guatemala:912e3380577d",
+   "slug": "health-and-safety-guatemala",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "The UK says no part of Guatemala City is free from crime, that the outer zones 18–25 have higher crime and that zones 6, 7 and 8 need caution.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/guatemala/regional-risks",
+   "evidence": "No part of Guatemala City is free from crime; zones 18-25 have higher crime; take care in zones 6, 7 and 8.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "health-and-safety-guatemala:ad2ec872e9bf",
@@ -4765,15 +5205,26 @@
    "note": "Conditional booking advice; no specific municipality asserted."
   },
   {
-   "id": "health-and-safety-guatemala:501f530b0309",
+   "id": "health-and-safety-guatemala:d1084bb99bcb",
    "slug": "health-and-safety-guatemala",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "Germany advises abandoning the ascent if licensed guides decline it.",
+   "sentence": "Go only in a group with an official guide: Germany advises volcano trips only with licensed guides or a police escort and abandoning the ascent if licensed guides decline it, and France recommends a tourist-police escort in isolated places and turning back if activity is high or the weather is bad.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882",
-   "evidence": "Wenn lizenzierte Führer eine Führung ablehnen, – sehen Sie von Ihrem Vorhaben ab.",
-   "note": ""
+   "evidence": "Vulkanbesteigungen nur mit lizenzierten Führern oder Polizeibegleitung.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "health-and-safety-guatemala:21373ce681ed",
+   "slug": "health-and-safety-guatemala",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "The US CDC advises against swimming in fresh, unchlorinated water such as lakes and rivers because of leptospirosis.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala:",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala: 'Leptospirosis ... Avoid swimming in fresh, unchlorinated water, such as lakes, ponds, or rivers.'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "health-and-safety-guatemala:0e71e59b4b80",
@@ -4785,6 +5236,17 @@
    "source": "",
    "evidence": "",
    "note": "Visitor precaution in case of closure and when in the water."
+  },
+  {
+   "id": "health-and-safety-guatemala:99d907c67c18",
+   "slug": "health-and-safety-guatemala",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "For entry, the CDC lists a yellow fever vaccination certificate as required for travellers aged one or older arriving from a country with transmission risk, including airport transits or layovers of more than 12 hours there; the UK’s NaTHNaC gives the same rule and reports no yellow fever risk in Guatemala itself.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala:",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala: malaria prevention for Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén; none in Antigua, Guatemala City, Lake Atitlán; yellow fever required ≥1 year from risk countries incl. >12-hour transits. https://travelhealthpro.org.uk/country/96/guatemala: no risk of yellow fever in Guatemala; certificate required from travellers over 1 year arriving from risk countries and after >12 h airport transit.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "health-and-safety-guatemala:264656ab1e2c",
@@ -4919,15 +5381,48 @@
    "note": "France https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite specifically reports fatal accidents on Atitlán and recommends “être équipé d’un gilet de sauvetage”."
   },
   {
-   "id": "lake-atitlan:abe5fd2dbd3b",
+   "id": "lake-atitlan:b1b1a64882a8",
    "slug": "lake-atitlan",
-   "path": "sections[2].paragraphs[1]",
-   "sentence": "Germany reports assaults around the lake and advises against hiking alone.",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Canada advises avoiding approaching or photographing women and children, especially in Indigenous communities, so keep people out of the frame and ask permission before photographing the work.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882",
-   "evidence": "auch sonstige Wanderungen oder Trekking-Touren sollten Sie nicht allein antreten.",
-   "note": "The source names the Atitlán-See among tourist areas with risk of Überfällen und Übergriffen."
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "lake-atitlan:5bb3d4765db4",
+   "slug": "lake-atitlan",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Germany says the risk of robbery and assault extends to Lake Atitlán and advises against hiking alone, and Canada advises an experienced guide from a reputable company.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: 'Risiko von Überfällen ... am Atitlán-See'; 'Wanderungen ... nicht allein'; https://travel.gc.ca/destinations/guatemala: 'consider hiring an experienced guide from a reputable company'; https://www.gov.uk/foreign-travel-advice/guatemala/safety-and-security: rural travel with a reputable tour company.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "lake-atitlan:fdf0142661b7",
+   "slug": "lake-atitlan",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Check the particular path with tourist assistance and walk it only with a licensed local guide.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: 'Risiko von Überfällen ... am Atitlán-See'; 'Wanderungen ... nicht allein'; https://travel.gc.ca/destinations/guatemala: 'consider hiring an experienced guide from a reputable company'; https://www.gov.uk/foreign-travel-advice/guatemala/safety-and-security: rural travel with a reputable tour company.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "lake-atitlan:0c20e98a8dc5",
+   "slug": "lake-atitlan",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Canada advises women to avoid informal guides and to check that the guide’s name tag shows the tour company.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "lake-atitlan:70f1dc529ea5",
@@ -4950,6 +5445,17 @@
    "source": "https://www.atitlanreserva.com/en/atracciones",
    "evidence": "the nature trails, the hanging bridges, the coati observation deck, the butterfly preserve",
    "note": ""
+  },
+  {
+   "id": "lake-atitlan:f21f469cc4ec",
+   "slug": "lake-atitlan",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Choose the exhibits you want, ask which paths are open and arrange a daylight transfer by car rather than tuk-tuk, which Canada advises against.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: 'Avoid riding in these two- or three-wheeled motorcycles with passenger cabins, which are unsafe.'",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "lake-atitlan:3d5adc046abb",
@@ -5139,6 +5645,17 @@
    "note": "Reader recommendation, question, or heading; no external price or legal requirement asserted."
   },
   {
+   "id": "money-guatemala:35a3f36adca5",
+   "slug": "money-guatemala",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "At Lake Atitlán, ask the boat operator for the particular crossing, number of passengers and a daylight return, and check life jackets are on board: France advises insisting on one after fatal accidents on the lake, and Canada advises against boating at night.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite (gilet de sauvetage, lac Atitlán); https://travel.gc.ca/destinations/guatemala (avoid boating at night).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "money-guatemala:def2bd58a035",
    "slug": "money-guatemala",
    "path": "sections[1].paragraphs[1]",
@@ -5172,6 +5689,17 @@
    "note": "Reader recommendation, question, or heading; no external price or legal requirement asserted."
   },
   {
+   "id": "money-guatemala:34c6be2aefd2",
+   "slug": "money-guatemala",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Canada says US dollars can be exchanged at most major banks and that Canadian dollars cannot be exchanged in Guatemala.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "https://travel.gc.ca/destinations/guatemala (You cannot exchange Canadian dollars; US dollars at most major banks); https://www.gov.uk/foreign-travel-advice/guatemala/entry-requirements (often not possible to exchange British pounds).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "money-guatemala:1544e72c4bfc",
    "slug": "money-guatemala",
    "path": "sections[3].paragraphs[0]",
@@ -5194,15 +5722,15 @@
    "note": "Official central-bank-hosted congressional text, art. 81. Includes incoming and outgoing transport, local and foreign currency equivalents."
   },
   {
-   "id": "money-guatemala:2cf5b3698567",
+   "id": "money-guatemala:2737da525cf5",
    "slug": "money-guatemala",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "US and German advice includes exactly USD 10,000.",
+   "sentence": "Germany’s Foreign Office says to declare from USD 10,000, so declare that amount as well.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882",
-   "evidence": "müssen aber ab einem Wert von 10.000 USD deklariert werden",
-   "note": "US State states “for 10,000 USD or more” in both arrival and departure entries at https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html ."
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882 (\"ab einem Wert von 10.000 USD deklariert werden\"); travel.state.gov 403.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "money-guatemala:be9f8b1313cb",
@@ -5381,26 +5909,59 @@
    "note": "Table 13 identifies the CA-9 from Guatemala City to El Rancho then CA-14 to Cobán. Government road account locates El Rancho in El Progreso and agency visitor guide places the CA-14 corridor in Baja Verapaz before Cobán: https://guatemala.gob.gt/civ-lanza-licitacion-publica-internacional-para-ampliar-a-4-carriles-la-ruta-ca-9-norte-entre-el-rancho-y-teculutan/ and https://agn.gt/ruta-de-la-aventura-dentro-de-la-selva-bosques-virgenes-colmados-de-naturaleza/"
   },
   {
-   "id": "semuc-champey:738a642cb8ca",
+   "id": "semuc-champey:3cd14507fb64",
    "slug": "semuc-champey",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Zone 18 is on the capital’s northeastern corridor.",
+   "sentence": "Zone 18 is on the capital’s CA-9 Norte corridor.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://mem.gob.gt/wp-content/uploads/2026/05/Precios-mas-bajos-de-combustibles-modalidad-autoservicio-y-servicio-completo-2026-05-06.pdf",
-   "evidence": "CA-9 NORTE RUTA AL ATLANTICO 10-21, ZONA 18",
-   "note": "Also see government highway department confirmation of Zone 18 access near km 5.3 at https://prensa.gob.gt/comunicado/reparacion-del-paso-desnivel-lomas-del-norte-entra-en-su-fase-final . No guarantee that a particular vehicle transits this zone."
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "Sample miss 738a642cb8ca: \"northeastern\" not in source. https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf r",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "semuc-champey:5a45d57b80cf",
+   "id": "semuc-champey:4bd5860aab0f",
    "slug": "semuc-champey",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "The US advises against all travel there, and Canada and France advise against non-essential travel there.",
+   "sentence": "Canada advises against non-essential travel to Guatemala City zones 1, 3, 5–7, 18 and 21 and to the municipalities of San Pedro Ayampuc and Villa Canales.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
-   "evidence": "Do Not Travel to Zone 18 in Guatemala City and the city of Villa Nueva",
-   "note": "Canada’s avoid non-essential list includes Zone 18: https://travel.gc.ca/destinations/guatemala ; France orange sauf raison impérative includes Zone 18: https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite"
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "https://travel.gc.ca/destinations/guatemala; https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite. US page 403, so the US-only claim was removed.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "semuc-champey:af13538b76b6",
+   "slug": "semuc-champey",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "France advises against travel without a compelling reason to zones 6, 7, 12 and 18 and Villa Nueva, discourages zones 3, 19, 21 and 24 and parts of Mixco, and advises daytime-only movement in zones 1, 2, 4 (west of 7th Avenue), 5, 8, 9 and 17.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "Sample miss 738a642cb8ca: \"northeastern\" not in source. https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf r",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "semuc-champey:2465c28984f5",
+   "slug": "semuc-champey",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "The UK says the outer zones 18–25 have higher crime and zones 6, 7 and 8 need caution.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "Sample miss 738a642cb8ca: \"northeastern\" not in source. https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf r",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "semuc-champey:6e7f770efb67",
+   "slug": "semuc-champey",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Germany reports more robberies in zones 10 and 14 and in traffic in zone 13 near the airport.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "Sample miss 738a642cb8ca: \"northeastern\" not in source. https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf r",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "semuc-champey:5ac766ac3396",
@@ -5436,15 +5997,15 @@
    "note": "Previous bullet calls for checking planned routes with INGUAT."
   },
   {
-   "id": "semuc-champey:6838919075dc",
+   "id": "semuc-champey:1963ff6e3574",
    "slug": "semuc-champey",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The UK regional advisory does not list Cobán or Lanquín as restricted destinations.",
+   "sentence": "The UK regional advisory does not list Cobán or Lanquín as restricted destinations, but for rural travel the UK advises a reputable tour company, and Canada advises taking buses only in daylight.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/guatemala/regional-risks",
-   "evidence": "It only covers regions where FCDO (Foreign, Commonwealth & Development Office) has specific advice.",
-   "note": "Inspected entire regional list, including Mexico-border areas and Sololá-specific road precautions. Cobán and Lanquín are not listed. This does not remove the nationwide precautions."
+   "source": "https://www.gov.uk/foreign-travel-advice/guatemala/safety-and-security:",
+   "evidence": "https://www.gov.uk/foreign-travel-advice/guatemala/safety-and-security: 'When travelling to more rural parts of Guatemala you should travel with a reputable tour company'; https://travel.gc.ca/destinations/guatemala: 'travel only during daylight hours'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "semuc-champey:6b23395cf1c5",
@@ -5478,6 +6039,17 @@
    "source": "https://turismo-sigap.conap.gob.gt/rutas-turisticas/ruta-aventura-dentro-de-la-selva-verapaces/monumento-natural-semuc-champey/",
    "evidence": "Ya en el centro de Lanquín se debe tomar la carretera que conduce hacia Semuc Champey (12 Km).",
    "note": "Arrival in town is distinct from arrival at the park."
+  },
+  {
+   "id": "semuc-champey:83fc6396cdb4",
+   "slug": "semuc-champey",
+   "path": "sections[1].paragraphs[3]",
+   "sentence": "Lanquín is in Alta Verapaz, where CDC advises malaria tablets; see a travel clinic before going.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala:",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala: chemoprophylaxis for Alta Verapaz; https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: 'Ganzjährig mittleres Risiko: Teilgebiete im Departement Alta Verapaz'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "semuc-champey:de42fb235837",
@@ -5667,15 +6239,26 @@
    "note": "Practical matching and contact instructions."
   },
   {
-   "id": "solo-female-travel-guatemala:7e1035725680",
+   "id": "solo-female-travel-guatemala:3681c05e2ed6",
    "slug": "solo-female-travel-guatemala",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "It advises travellers to avoid informal guides.",
+   "sentence": "It advises women to avoid travelling alone, with informal guides or with strangers, and to use only reputable guides whose name tag shows the tour company.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "Avoid travelling alone, with informal guides or with strangers, even if they appear friendly and helpful",
-   "note": ""
+   "evidence": "Women should avoid travelling alone, with informal guides or with strangers; use reputable guides whose name tag shows the company.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "solo-female-travel-guatemala:ed920aac0ea1",
+   "slug": "solo-female-travel-guatemala",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Germany advises against hiking alone.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882",
+   "evidence": "Meiden Sie Alleingänge (hiking alone).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "solo-female-travel-guatemala:43cbde975cf9",
@@ -5753,6 +6336,17 @@
    "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
    "evidence": "dialing 1500 from a Guatemalan phone number or (502) 2290-2810.",
    "note": ""
+  },
+  {
+   "id": "solo-female-travel-guatemala:40ef80cdea01",
+   "slug": "solo-female-travel-guatemala",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "France lists 1500 for the tourist police attached to INGUAT.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
+   "evidence": "Police touristique (INGUAT) : 1500.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "solo-female-travel-guatemala:1d7fb019c420",
@@ -5852,6 +6446,17 @@
    "source": "",
    "evidence": "",
    "note": "Traveller recommendation to retain the booking details and choose a reputable operator."
+  },
+  {
+   "id": "transport-guatemala:e06eb008e2c1",
+   "slug": "transport-guatemala",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Canada advises bus travel only in daylight, and Germany advises keeping your luggage in sight and, where possible, not letting it be loaded onto the roof.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "Travel by bus only during daylight hours; (Germany) Gepäck im Blick behalten, nicht auf dem Dach verladen lassen.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "transport-guatemala:b561213b585f",
@@ -5964,6 +6569,17 @@
    "note": "The cited paragraph names Lake Atitlán and advises demanding a life jacket from the navigation company."
   },
   {
+   "id": "transport-guatemala:0cafb774aba8",
+   "slug": "transport-guatemala",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Canada advises against boating at night.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "Avoid boating at night.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "transport-guatemala:41f828eec76f",
    "slug": "transport-guatemala",
    "path": "sections[3].paragraphs[0]",
@@ -5973,6 +6589,17 @@
    "source": "https://adrenalinatours.com/product/shuttle-flores-to-tikal-peten/",
    "evidence": "07:45 AM – Returning at 03:00 PM / 10:00 AM – Returning at 04:00 PM",
    "note": "Same operator: “The letters at the entrance of flores ” I love Peten “”, “15 USD p.p. one way (Not included entrances fee.) 20 USD p.p. round trip”. Only the 07:45 departure has the 15:00 return in the timetable."
+  },
+  {
+   "id": "transport-guatemala:64030c5e7ab8",
+   "slug": "transport-guatemala",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Ask a travel clinic before booking.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala:",
+   "evidence": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala: malaria prevention for Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén; none in Antigua, Guatemala City, Lake Atitlán; yellow fever required ≥1 year from risk countries incl. >12-hour transits.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "transport-guatemala:d7b91348cdb1",
@@ -6228,6 +6855,17 @@
    "note": "Questions to ask the tour operator."
   },
   {
+   "id": "volcano-hikes-near-antigua:0c20e98a8dc5",
+   "slug": "volcano-hikes-near-antigua",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Canada advises women to avoid informal guides and to check that the guide’s name tag shows the tour company.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "volcano-hikes-near-antigua:503d03c0e2df",
    "slug": "volcano-hikes-near-antigua",
    "path": "sections[0].paragraphs[1]",
@@ -6272,15 +6910,15 @@
    "note": ""
   },
   {
-   "id": "volcano-hikes-near-antigua:e6578be6367d",
+   "id": "volcano-hikes-near-antigua:1311267923b9",
    "slug": "volcano-hikes-near-antigua",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "In August, officials closed Acatenango to visitors during heightened Fuego activity.",
+   "sentence": "In August 2026, authorities temporarily restricted access to Acatenango during increased Fuego activity.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://prensa.gob.gt/comunicado/sistema-conred-resguarda-ingreso-al-volcan-acatenango",
-   "evidence": "La restricción al ascenso hacia el volcán de Acatenango responde a las condiciones de peligro generadas por la actividad del volcán de Fuego",
-   "note": "Dated 4 August 2026."
+   "source": "https://agn.gt/restringen-acceso-al-volcan-de-acatenango-por-incremento-de-actividad-del-volcan-de-fuego/",
+   "evidence": "https://agn.gt/restringen-acceso-al-volcan-de-acatenango-por-incremento-de-actividad-del-volcan-de-fuego/ (AGN, 4 Aug 2026): access to Acatenango temporarily restricted; prensa.gob.gt bot wall.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "volcano-hikes-near-antigua:cc21986cd6f9",
@@ -6349,26 +6987,48 @@
    "note": "Possible itinerary variation; no operator-specific route asserted."
   },
   {
-   "id": "volcano-hikes-near-antigua:67106553bda6",
+   "id": "volcano-hikes-near-antigua:4bd5860aab0f",
    "slug": "volcano-hikes-near-antigua",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The US advises against travel to the city of Villa Nueva and specifies that its employees cannot travel through it.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html",
-   "evidence": "U.S. government employees and their families are not allowed to travel to or through Zone 18 in Guatemala City and the city of Villa Nueva.",
-   "note": "Same section: Do Not Travel for the area."
-  },
-  {
-   "id": "volcano-hikes-near-antigua:106992c4d808",
-   "slug": "volcano-hikes-near-antigua",
-   "path": "sections[1].paragraphs[1]",
-   "sentence": "France also advises against travel there except for compelling reasons.",
+   "sentence": "Canada advises against non-essential travel to Guatemala City zones 1, 3, 5–7, 18 and 21 and to the municipalities of San Pedro Ayampuc and Villa Canales.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
-   "evidence": "sont également  \"déconseillés sauf raison impérative\" (en orange).",
-   "note": "Sentence names Villa Nueva."
+   "evidence": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite zones de vigilance; https://travel.gc.ca/destinations/guatemala regional advisories. US page 403, so the US-only claims were removed.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "volcano-hikes-near-antigua:af13538b76b6",
+   "slug": "volcano-hikes-near-antigua",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "France advises against travel without a compelling reason to zones 6, 7, 12 and 18 and Villa Nueva, discourages zones 3, 19, 21 and 24 and parts of Mixco, and advises daytime-only movement in zones 1, 2, 4 (west of 7th Avenue), 5, 8, 9 and 17.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, ",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "volcano-hikes-near-antigua:2465c28984f5",
+   "slug": "volcano-hikes-near-antigua",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "The UK says the outer zones 18–25 have higher crime and zones 6, 7 and 8 need caution.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, ",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "volcano-hikes-near-antigua:6e7f770efb67",
+   "slug": "volcano-hikes-near-antigua",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Germany reports more robberies in zones 10 and 14 and in traffic in zone 13 near the airport.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, ",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "volcano-hikes-near-antigua:b6f931b9c22b",
@@ -6459,15 +7119,26 @@
    "note": ""
   },
   {
-   "id": "volcano-hikes-near-antigua:839e005cfe4e",
+   "id": "volcano-hikes-near-antigua:f07a4c4943fb",
    "slug": "volcano-hikes-near-antigua",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "Germany advises going with police or a licensed guide and dropping the plan if licensed guides decline the outing.",
+   "sentence": "Germany says the risk of robbery extends to volcano visits, advises going only with police or a licensed guide and dropping the plan if licensed guides decline the outing.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882",
-   "evidence": "Unternehmen Sie Ausflüge zu den Vulkanen nur in Begleitung der Polizei oder lizenzierter Führer",
-   "note": "Same paragraph: Wenn lizenzierte Führer eine Führung ablehnen, – sehen Sie von Ihrem Vorhaben ab."
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: 'Risiko von Überfällen ... beim Besuch von Vulkanen'; https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: 'n'effectuer l'ascension qu'avec un guide officiel'; https://travel.gc.ca/destinations/guatemala: petty crime 'around volcanoes'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "volcano-hikes-near-antigua:d420bfaba39d",
+   "slug": "volcano-hikes-near-antigua",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "France says to climb only with an official guide.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882:",
+   "evidence": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882: 'Risiko von Überfällen ... beim Besuch von Vulkanen'; https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: 'n'effectuer l'ascension qu'avec un guide officiel'; https://travel.gc.ca/destinations/guatemala: petty crime 'around volcanoes'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "volcano-hikes-near-antigua:3efab6d29647",
@@ -6613,6 +7284,17 @@
    "note": "Page updated 04/04/2025. Lines 34–41 describe both directions."
   },
   {
+   "id": "where-to-stay-guatemala:fa038a5475f5",
+   "slug": "where-to-stay-guatemala",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "San Marcos La Laguna is in Sololá department, not the border department of San Marcos, where the UK warns of violent crime in Ixchiguán and Tajumulco and France advises against travel unless essential within 20 km of the Mexican border.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/guatemala/regional-risks",
+   "evidence": "Violent crime in Ixchiguán and Tajumulco (San Marcos department).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
    "id": "where-to-stay-guatemala:284189e9f1ec",
    "slug": "where-to-stay-guatemala",
    "path": "sections[2].paragraphs[0]",
@@ -6646,15 +7328,15 @@
    "note": "Reader recommendation, question, or heading; no external price or legal requirement asserted."
   },
   {
-   "id": "where-to-stay-guatemala:95008a3b81eb",
+   "id": "where-to-stay-guatemala:e999908cb4a2",
    "slug": "where-to-stay-guatemala",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "For Tikal, Adrenalina lists a USD 20 same-day return from the ‘I Love Petén’ letters.",
+   "sentence": "For Tikal, Adrenalina lists a USD 20 per-person same-day return from the ‘I Love Petén’ letters.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://adrenalinatours.com/product/shuttle-flores-to-tikal-peten/",
-   "evidence": "07:45 AM – Returning at 03:00 PM / 10:00 AM – Returning at 04:00 PM",
-   "note": "Same operator: “The letters at the entrance of flores ” I love Peten “”, “15 USD p.p. one way (Not included entrances fee.) 20 USD p.p. round trip”. Only the 07:45 departure has the 15:00 return in the timetable."
+   "source": "https://adrenalinatours.com/product/shuttle-flores-to-tikal-peten/:",
+   "evidence": "https://adrenalinatours.com/product/shuttle-flores-to-tikal-peten/: '20 USD p.p. round trip'.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "where-to-stay-guatemala:fb0168cb0673",
@@ -6666,6 +7348,17 @@
    "source": "https://adrenalinatours.com/product/shuttle-flores-to-tikal-peten/",
    "evidence": "The shuttle services need to be reserved 48 hours in advance",
    "note": "Same operator page separately states “Not included entrances fee.”"
+  },
+  {
+   "id": "where-to-stay-guatemala:64030c5e7ab8",
+   "slug": "where-to-stay-guatemala",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Ask a travel clinic before booking.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://agn.gt/coordinan-acciones-para-reparar-el-puente-que-conecta-la-isla-de-flores/",
+   "evidence": "https://agn.gt/coordinan-acciones-para-reparar-el-puente-que-conecta-la-isla-de-flores/ (AGN, 11 Aug 2025): the filled bridge connecting Flores island is its main access and has undermining; repair coordinated. prensa.gob.gt is a bot wall. https://wwwnc.cdc.gov/travel/destinations/traveler/none/guatemala: malaria prevention for Alta Verapaz, Baja Verapaz, Escuintla, Izabal, Petén; none in Antigua, Guatemala City, Lake Atitlán; yellow fever required ≥1 year from risk countries incl. >12-hour transits.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "where-to-stay-guatemala:c1c0a126054e",
@@ -6723,26 +7416,59 @@
    "note": "The preparation of the driver is editorial advice."
   },
   {
-   "id": "where-to-stay-guatemala:f68161a96163",
+   "id": "where-to-stay-guatemala:4bd5860aab0f",
    "slug": "where-to-stay-guatemala",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "Canada advises avoiding non-essential travel in Guatemala City zones 1, 3, 5–7, 18 and 21.",
+   "sentence": "Canada advises against non-essential travel to Guatemala City zones 1, 3, 5–7, 18 and 21 and to the municipalities of San Pedro Ayampuc and Villa Canales.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "Within Guatemala City: Zone 1 Zone 3 Zones 5–7 Zone 18 Zone 21",
-   "note": "These five bullets are under “Regional advisories - Avoid non-essential travel”, for very high levels of violent crime."
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, ",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
-   "id": "where-to-stay-guatemala:bca83595a326",
+   "id": "where-to-stay-guatemala:af13538b76b6",
    "slug": "where-to-stay-guatemala",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "France’s regional warning against travel unless essential includes sectors 6, 7, 12 and 18 and Villa Nueva.",
+   "sentence": "France advises against travel without a compelling reason to zones 6, 7, 12 and 18 and Villa Nueva, discourages zones 3, 19, 21 and 24 and parts of Mixco, and advises daytime-only movement in zones 1, 2, 4 (west of 7th Avenue), 5, 8, 9 and 17.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, ",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "where-to-stay-guatemala:2465c28984f5",
+   "slug": "where-to-stay-guatemala",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "The UK says the outer zones 18–25 have higher crime and zones 6, 7 and 8 need caution.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
-   "evidence": "Les secteurs 6, 7, 12, 18 de la capitale, Guatemala, et Villa Nuevaqui, qui font face à des taux d’homicide et d’agressions élevés, sont également \"déconseillés sauf raison impérative\" (en orange).",
-   "note": ""
+   "source": "https://www.gov.uk/foreign-travel-advice/guatemala/regional-risks",
+   "evidence": "Zones 18-25 have higher crime; take care in zones 6, 7 and 8.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "where-to-stay-guatemala:fe5f30e22361",
+   "slug": "where-to-stay-guatemala",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "Germany reports more robberies in zones 10 and 14.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/guatemala:",
+   "evidence": "https://travel.gc.ca/destinations/guatemala: zones 1, 3, 5–7, 18, 21, San Pedro Ayampuc, Villa Canales; buses only in daylight; avoid boating at night; avoid tuk-tuks; avoid approaching or photographing children and women in Indigenous communities; women avoid travelling alone, with informal guides or strangers, guide name tag; state of siege 14 Nov 2026, 30 days, monitor announcements. https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite: secteurs 6, 7, 12, 18 et Villa Nueva déconseillés sauf raison impérative; déplacements déconseillés zones 3, 6, ",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
+  },
+  {
+   "id": "where-to-stay-guatemala:7ec1d6dfc763",
+   "slug": "where-to-stay-guatemala",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "Zone 13 is on none of these lists, but Germany's warning about robberies in its traffic still applies.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882",
+   "evidence": "Überfälle im Straßenverkehr in Zone 13 (airport area).",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "where-to-stay-guatemala:fafc76854f29",
@@ -6833,15 +7559,15 @@
    "note": "Attributing 22% to Mesón Panza Verde’s rates, not a nationwide all-in price. Read the named room’s breakfast terms independently."
   },
   {
-   "id": "where-to-stay-guatemala:c395e8a35050",
+   "id": "where-to-stay-guatemala:582002b7e7fb",
    "slug": "where-to-stay-guatemala",
    "path": "hotelBases[1].hotels[1].rate",
-   "sentence": "Clark Tours' 2026 tariff lists USD 71 per person sharing, including breakfast and 22% tax, outside holiday exceptions.",
+   "sentence": "Clark Tours' 2026 tariff lists USD 71 per person sharing, with breakfast and 22% tax, but only for guests on its tour programmes; independent guests pay the hotel's own rate.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-3d257bc2-eb6f-4fa4-86f7-1f1b512a1e41/9977f1f2-51c4-49da-a89e-ff32de525de6.pdf",
-   "evidence": "$62.00 $71.00 $106.00 $30.00 $30.00",
-   "note": "Clark PDF p51 Regis, standard double column $71. Headings explicitly include breakfast and 22% and specify rates per person; holiday exception lives in the header and Regis row."
+   "evidence": "exclusively valid for only tour programs... charged rack rate directly by hotel; USD 71 double per person.",
+   "note": "Acceptance fix (Claude, 2026-11-30); the worker opened this page when making the fix."
   },
   {
    "id": "where-to-stay-guatemala:d094acf7cf92",

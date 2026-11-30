@@ -1,5 +1,17 @@
 # Guatemala edition log
 
+## English acceptance — 30 November 2026 (stage `english-reviewed`)
+
+**Status: all 19 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. Acceptor: Claude, from the precheck head `db1c742`. Merged in PR #28 (merge sha recorded in the next PR); translation starts from it.
+
+**Measurement** ([audit](../precheck/guatemala/audit.md)): recheck sample 33/40 agree, 2 minor misses fixed, 5 blocked. Every sentence was then checked in four packets and a cross-guide sweep: 124 string fixes. Ledger 697 claims, 0 problems.
+
+**Fixes:** complete Guatemala City zone lists (Canada, France, UK, Germany), CDC malaria by department and yellow fever, the SAT traveller declaration as required, minors and cash rules, daylight buses and luggage, lake-boat safety, licensed guides for volcanoes and walks, photographing women and children, women's advice in full, US-only and prensa.gob.gt claims re-sourced, wholesale rates labelled, state of siege wording.
+
+**Photos:** the 11 photos flagged for facility permission were opened on Commons: public outdoor ruins, airport exteriors and aircraft with free commercial licences and no restriction notice. Kept.
+
+**Open items:** travel.state.gov, gt.usembassy.gov, prensa.gob.gt, CONAP pages, IGM (USD 25 extension fee), Guatemala Transportation and OX Expeditions (406) could not be read; the Flores causeway vehicle access; the 2027 Antigua procession programme; whether the Zacapa and Izabal state of siege is extended after about 14 December 2026.
+
 ## English writing · 30 November 2026
 
 Stage `english-drafted` on `codex/guatemala-english`. The checkout began at `034a717bf46c9013d905e81113e5d1f22441a5ce` (#16). After the country index was saved, a normal merge brought in `ac1bb50f453271e82948bf0cbf3bc3a05a42ad21` (#17). The regional path is `/latin-america/`. None of these guides needs a regional monthly link.
