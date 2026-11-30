@@ -2,13 +2,15 @@
 
 ## English acceptance — 30 November 2026 (stage `english-reviewed`)
 
-**Status: 21 of 22 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. **`foz-do-iguacu` stays `drafted`** (see below). Acceptor: Claude, from the precheck head `6d51468`. Merged in [PR #11](https://github.com/YukiIkemori/latamvela/pull/11) as `473bcdd` (473bcdd1d4f601fb1fbbc498aa07131886bb274b); translation starts from it.
+**Status: all 22 guides reviewed** (`review.status` and registry `published`); the country stays `hidden` until Yuki decides to launch. `foz-do-iguacu` was accepted on 2026-11-30 after Yuki chose to publish it (see below). Acceptor: Claude, from the precheck head `6d51468`. Merged in [PR #11](https://github.com/YukiIkemori/latamvela/pull/11) as `473bcdd` (473bcdd1d4f601fb1fbbc498aa07131886bb274b); translation starts from it.
 
 **Measured first** ([audit](../precheck/brazil/audit.md)): verify 60 quotes (seed 29996), 40-claim recheck (seed 17225) 34 agree, 1 ledger-only miss, 5 blocked.
 
 **Full-text fact check of all 22 guides**, booking-critical guides (entry, health and safety, transport, first trip, money, Rio, Foz, cost, 7 and 10 days, Pantanal, Lençóis, Manaus) a second time at depth. About 75 fixes: safety advice aligned with the UK and Canada in the national, city, stay and solo guides; cash limits on departure and minors' documents in entry and money; concession and child rates; MASP holiday closures; Corcovado works and Paineiras refund terms; Lençóis boat crossing charge; yellow-fever entry vs recommendation in Pantanal and Manaus; Florianópolis cash at terminals "during 2026"; dated fare and sold-out sentences softened. Cost arithmetic and the 7/10-day night counts recomputed: correct. The changed sentences have ledger verdicts: 442 claims, 276 ok, 161 general, 5 unverifiable, 0 problems.
 
 **Foz do Iguaçu held as drafted.** Canada advises against non-essential travel within 20 km of the Paraguay border; IGU airport and the Brazilian park visitor centre are inside that band. The precheck removed the stay and flight fields, so the guide fails the release check (no hotel bases, no airport), and it would send readers into an advisory area. Decision for Yuki: keep it as a warning-only page without booking boxes (needs a generator exception), point readers to the Argentine side, or drop it.
+
+**Foz do Iguaçu accepted 2026-11-30.** Yuki chose to publish it. The warning stays in the title, description, intro, answer and FAQs. The base and airport are now Puerto Iguazú and IGR in Argentina (Canada's Argentina page names cautions only for Greater Buenos Aires and Rosario). No Brazilian base is offered: Foz centre is about 1.4 km and the falls-side area of the Brazilian park about 14.9 km from Paraguay (straight line to INFONA's Alto Paraná polygon), both inside the 20 km band. No booking offers. A new section explains the choice; 6 changed sentences have ledger verdicts (446 claims, 0 problems).
 
 **Photos and offers.** Photos rely on the precheck's opening of all 88 Commons pages and licences (9 replaced there). Viator offers checked by product URL and title only (viator.com blocks scripts).
 
