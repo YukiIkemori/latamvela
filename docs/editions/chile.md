@@ -2,7 +2,7 @@
 
 ## Stage
 
-English drafted on 29 November 2026. The 21 English guides remain hidden and carry no independent approval date. Branch `codex/chile-english` starts at `881e9586d45cf9f634a24c6d6fba4691a3ba6d44`. Use the draft PR head for the writer commit.
+`translation-reviewed` (30 November 2026, PR #33). English live since 30 November 2026; the 14 translations are reviewed but stay noindex because `liveLanguages` is still `["en"]`. Earlier: English drafted 29 November 2026 on `codex/chile-english` (`881e9586d45cf9f634a24c6d6fba4691a3ba6d44`).
 
 ## Review materials
 
@@ -100,3 +100,53 @@ The final link pass reported 12 HTTP 403 responses (nine Nominatim lookups, the 
 ## 2026-11-30 English live
 
 Country set to `public` with English only (`liveLanguages: ["en"]`, Yuki 2026-11-30: English first). Translations follow country by country.
+
+## 2026-11-30 Translation (stage `translated`)
+
+Branch `claude/clever-wright-jufgf6` (started from `origin/main` `e1e280c`), draft [PR #33](https://github.com/YukiIkemori/latamvela/pull/33). All 14 languages (de fr it es sv nl da no fi pl pt cs hu ro) of all 21 guides are applied and stamped `translated` (translator: Claude, written directly; one commit per language). English untouched; `liveLanguages` still `["en"]`. Not yet prechecked or reviewed: the next stage is `latamvela-precheck-translation` in a separate session.
+
+`translation_check.py` result (ERROR / WARNING): de 0/3, fr 0/0, it 0/29, es 0/10, sv 0/5, nl 0/0, da 0/0, no 0/0, fi 0/0, pl 0/3, pt 0/12, cs 0/6, hu 0/4, ro 0/24. `translation_qa.py short`: 0 in every language.
+
+Remaining WARNINGs are "extra numbers" (24, 4, 10, 2027 written as digits where English spells them out or states them once) and a few negation cues read by hand. `translation_numbers.py` wrongly proposes `21,070` / `19,913` for Law 21.070 / 19.913; not applied.
+
+For the precheck: the seven MenaVela error classes (lines/border, "Pass" names, per-person vs total, return = round trip, "book first", comma decimals/times/deadlines/nights, CLP separators) were checked by each translator and grep-swept across the 14 languages; they still need the independent read.
+
+English observations (not changed): lowercase "punta arenas" in a best-time source label; the Australian "day 90 ... return flight" sentence in entry-chile is awkward; "Conservation and improvement works" (transport) vs "Runway works" (best-time) for the same Natales closure; the Metro "low band" fare is vague.
+
+## 2026-11-30 Translation precheck and review (stage `translation-reviewed`)
+
+Done in one session that did not translate (skills `latamvela-precheck-translation` then `latamvela-review-translation`), on the PR #33 branch. Every check and fix went through `patch_strings.py`; English, photos and code unchanged.
+
+- Mechanical: `translation_check.py` 0 errors in all 14 languages; `translation_qa.py short` 0; 71 pt number formats fixed. `translation_numbers.py` proposals for Law 21.070 / 19.913 rejected (dot kept, as in the official names) and restored where earlier steps had changed them.
+- Full fidelity review of every string (about 1,790 per language) by fresh workers in two groups (A: country.json + planning/itineraries/cost/entry/money/transport/health; B: destinations, food, stays, solo, festivals).
+- Residual samples: 150 of the 231 long strings, precheck seed 5501, reviewer seed 9090; languages that failed got a second full review by new workers and a new sample (nl 6603 at precheck; da 7704, sv 7705, cs 7706 at review).
+
+| Lang | Full review A / B (real fixes, booking) | Precheck sample 5501 | Reviewer sample 9090 | After second review |
+|---|---|---|---|---|
+| de | 43 (5) / 40 (4) | 5/150, 1 | 3/150, 1 | |
+| fr | 35 (8) / 41 (4) | 1/150, 0 | 5/150, 1 | |
+| it | 16 (1) / 42 (4) | 3/150, 0 | 2/150, 1 | |
+| es | 36 (8) / 30 (2) | 3/150, 0 | 2/150, 0 | |
+| sv | 30 (2) / 45 (2) | 4/150, 1 | 7/150, 0 FAIL | A3 50 (2) / B3 131 (3); 7705: 0/150 |
+| nl | 31 (8) / 36 (4) | 4/150, 2 FAIL | 5/150, 0 | A2 34 (5) / B2 30 (4) before 9090; 6603: 0/150 |
+| da | 48 (6) / 41 (4) | 2/150, 0 | 8/150, 2 FAIL | A3 25 (2) / B3 20 (3); 7704: 2/150, 0 |
+| no | 33 (8) / 27 (2) | 2/150, 0 | 4/150, 0 | |
+| fi | 94 (9) / 84 (8) | 5/150, 0 | 3/150, 0 | |
+| pl | 57 (13) / 40 (4) | 1/150, 0 | 4/150, 1 | |
+| pt | 32 (5) / 60 (0) | 3/150, 0 | 2/150, 0 | |
+| cs | 63 (10) / 61 (2) | 1/150, 0 | 8/150, 1 FAIL | A3 134 (8) / B3 165 (1); 7706: 2/150, 0 |
+| hu | 71 (12) / 147 (25) | 2/150, 1 | 5/150, 1 | |
+| ro | 68 (19) / 118 (12) | 1/150, 0 | 4/150, 1 | |
+
+Cross-language sweeps (each pattern found in one language checked in all 14): airport and transfer direction (neutral "airport transfer", "Calama transfer", "airport journeys in both cities", 33 fixes), money-chile intro, "Price the road as well as the flight" (7), Centropuerto "Airport stops" = the airport bus's stops, "a mainland flight" = to or from the mainland, Valparaíso "overnight stay" (two nights), "exposed tidal shore", "qualifying invitation", the Rapa Nui 30-day count, Sincro's El Tatio trip, rapa-nui `sources[2].supports` (10 languages). hu now uses Rapa Nui throughout (not Húsvét-sziget).
+
+Recurring error classes (for the next countries' translators): "from 06:25 to before 21:15" ranges; "complete the form from one day before arrival" = at the earliest; conditions moved ("only if you feel well"); "superior twin" left in English or read as a double; "savoury" as spicy; drink spiking; funicular/ascensor as lift or cable car; "shore excursion"; "local service times" read as church services; Chilean street addresses reordered; dash date ranges; "gateway" literal; calques of "price/allow for the road".
+
+Open English items (not changed; English edits are outside this stage):
+- rapa-nui `sources[2].supports` "no refunds, date or name changes" can be read as "no changes" against the body (changes allowed within a year); translations follow the body.
+- chiloe `sections[2].paragraphs[0]` "Achao is one of the sixteen wooden churches" should say the church at Achao (translations already do).
+- chiloe "Look up local service times" is ambiguous (transport or church services).
+- Most languages keep official body names in source labels in English; pl localises some ("Gmina").
+- Earlier list above (punta arenas lowercase, Natales closure wording, Metro "low band").
+
+`liveLanguages` stays `["en"]` (coordinator instruction): the reviewed translations are built noindex until a language is added there.
