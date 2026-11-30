@@ -41,7 +41,7 @@
    "sentence": "The Ezeiza–Terminal Pellegrini coach lists ARS 20,000 per person each way, with an online fare of ARS 16,500.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://tiendaleon.com/?path=1_1_5&route=product%2Fcategory",
+   "source": "https://tiendaleon.com/",
    "evidence": "Precio de lista $20000",
    "note": "Ezeiza–Terminal Pellegrini and reverse, each also marked $16500 /Persona under Promo Web."
   },
@@ -316,7 +316,7 @@
    "sentence": "The Ezeiza–Terminal Pellegrini coach lists ARS 20,000 per person each way, with an online fare of ARS 16,500.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://tiendaleon.com/?path=1_1_5&route=product%2Fcategory",
+   "source": "https://tiendaleon.com/",
    "evidence": "Precio de lista $20000",
    "note": "Ezeiza–Terminal Pellegrini and reverse, each also marked $16500 /Persona under Promo Web."
   },
@@ -349,7 +349,7 @@
    "sentence": "On day one, the Ezeiza coach to Terminal Pellegrini has a listed one-hour journey.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://tiendaleon.com/?path=1_1_5&route=product%2Fcategory",
+   "source": "https://tiendaleon.com/",
    "evidence": "Aeropuerto Ezeiza » Terminal Pellegrini",
    "note": "Operator route cards: each direction 1h; ARS 20,000 list or ARS 16,500 online promotional rate per person."
   },
@@ -662,15 +662,15 @@
    "note": "Confirmed on both room-only cards in the booking engine."
   },
   {
-   "id": "argentina-trip-cost:aca3ce98de3f",
+   "id": "argentina-trip-cost:781dd59e34f3",
    "slug": "argentina-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "El Federal’s menu lists coffee with milk and two medialunas at ARS 6,500, used for each Buenos Aires breakfast.",
-   "kind": "number",
+   "sentence": "The breakfast allowance uses El Federal’s November 2026 menu price of ARS 6,500 for coffee with milk and two medialunas.",
+   "kind": "date",
    "verdict": "ok",
    "source": "https://www.losnotables.com.ar/cartas/carta-el-federal.pdf",
    "evidence": "Café con leche y 2 medialunas",
-   "note": "Owner menu, p. 2 (Desayunos armados), $6500. Initial official PDF open succeeded; later direct request was 403 without retry. Saved short extract in fares/federal-breakfast.txt."
+   "note": "Owner menu, p. 2 (Desayunos armados), $6500. Initial official PDF open succeeded; later direct request was 403 without retry. Saved short extract in fares/federal-breakfast.txt. Historical quotation only. Follow-up draw did not independently confirm a current price."
   },
   {
    "id": "argentina-trip-cost:dcd00cc52ed9",
@@ -794,15 +794,15 @@
    "note": "Menu read 29 November 2026. Bebidas: mineral water and Gaseosa are each 4,900. The model allows two per person."
   },
   {
-   "id": "argentina-trip-cost:b65c7a03bcd5",
+   "id": "argentina-trip-cost:34c0e32feafd",
    "slug": "argentina-trip-cost",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "For two adults, Aerolíneas Argentinas quoted ARS 396,630 for an Economy Base return: Aeroparque to Mendoza on 30 January 2027 and Mendoza to Aeroparque on 3 February.",
+   "sentence": "On 29 November 2026, Aerolíneas Argentinas showed ARS 396,630 for two adults flying Economy Base from Aeroparque to Mendoza on 30 January 2027 and back to Aeroparque on 3 February.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.aerolineas.com.ar/flights-offers?adt=2&inf=0&chd=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=AEP-MDZ-20270130&leg=MDZ-AEP-20270203",
    "evidence": "Total ARS 396630.00",
-   "note": "Rendered Economy Base offer summary, two adults, 30 Jan / 3 Feb 2027. ARS 233,590 + taxes 91,242.40 + charge 71,797.60 = 396,630. Dynamic page: select both evening Base fares to reproduce."
+   "note": "Observed 29 November 2026. Reproduced through the normal airline search form for two adults, Economy Base, 30 Jan/3 Feb. Fare 233,590 + taxes 91,242.40 + charges 71,797.60 = ARS 396,630."
   },
   {
    "id": "argentina-trip-cost:4cbaab06e046",
@@ -822,7 +822,7 @@
    "sentence": "For Buenos Aires airport rides, use Tienda León’s list fares of ARS 20,000 per person each way between Ezeiza and Terminal Pellegrini and ARS 9,000 between Aeroparque and Pellegrini.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://tiendaleon.com/?path=1_1_5&route=product%2Fcategory",
+   "source": "https://tiendaleon.com/",
    "evidence": "Precio de lista $9000",
    "note": "Both directions, Pellegrini–Aeroparque $9,000; Pellegrini–Ezeiza $20,000."
   },
@@ -833,7 +833,7 @@
    "sentence": "Its online offers were ARS 16,500 and ARS 7,500 respectively.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://tiendaleon.com/?path=1_1_5&route=product%2Fcategory",
+   "source": "https://tiendaleon.com/",
    "evidence": "Precio de lista $20000\n$16500 /Persona",
    "note": "Both directions, online promotion Ezeiza $16,500 and Aeroparque $7,500."
   },
@@ -855,9 +855,9 @@
    "sentence": "In Mendoza, Wolcen Viajes lists a private airport–central hotel car from ARS 34,900 each way for up to three passengers.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://wolcenviajes.com/en/traslados/transfer-aeropuerto",
-   "evidence": "From $34.900 ARS per vehicle",
-   "note": "Private car up to 3 passengers, airport ↔ city hotel. Two directions cost from 69,800 per car."
+   "source": "https://wolcenviajes.com/traslados",
+   "evidence": "Desde $34.900 por vehículo",
+   "note": "Spanish ARS listing, Transfers → Aeropuerto ↔ Hotel Ciudad, private car up to three. Two directions from ARS 69,800 per car; a starting price."
   },
   {
    "id": "argentina-trip-cost:0d77940f761a",
@@ -1416,7 +1416,7 @@
    "sentence": "Tienda León lists ARS 20,000 per person each way between Ezeiza and Terminal Pellegrini, with an online offer of ARS 16,500.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://tiendaleon.com/?path=1_1_5&route=product%2Fcategory",
+   "source": "https://tiendaleon.com/",
    "evidence": "$16500 /Persona",
    "note": "Both Ezeiza / Terminal Pellegrini direction cards list $20000 with the web offer below it."
   },
@@ -1548,7 +1548,7 @@
    "sentence": "From Ezeiza, Tienda León quotes one hour to Terminal Pellegrini, with the final leg to your hotel still to organise.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://tiendaleon.com/?path=1_1_5&route=product%2Fcategory",
+   "source": "https://tiendaleon.com/",
    "evidence": "Tiempo de viaje: 1h",
    "note": "Ezeiza to Terminal Pellegrini fare card. The onward hotel leg is planning advice."
   },
@@ -2307,7 +2307,7 @@
    "sentence": "The Ezeiza–Terminal Pellegrini coach lists ARS 20,000 per person each way, with an online fare of ARS 16,500.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://tiendaleon.com/?path=1_1_5&route=product%2Fcategory",
+   "source": "https://tiendaleon.com/",
    "evidence": "Precio de lista $20000",
    "note": "Ezeiza–Terminal Pellegrini and reverse, each also marked $16500 /Persona under Promo Web."
   },
@@ -3429,7 +3429,7 @@
    "sentence": "For a city stay, Tienda León lists Ezeiza–Terminal Pellegrini at one hour and ARS 20,000 per person each way before web promotions.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://tiendaleon.com/?path=1_1_5&route=product%2Fcategory",
+   "source": "https://tiendaleon.com/",
    "evidence": "Aeropuerto Ezeiza » Terminal Pellegrini",
    "note": "Operator route cards: each direction 1h; ARS 20,000 list or ARS 16,500 online promotional rate per person."
   },
@@ -3440,7 +3440,7 @@
    "sentence": "Aeroparque–Terminal Pellegrini is listed at 30 minutes and ARS 9,000 each way.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://tiendaleon.com/?path=1_1_5&route=product%2Fcategory",
+   "source": "https://tiendaleon.com/",
    "evidence": "Aeroparque » Terminal Pellegrini",
    "note": "Both direction cards state 30 min, ARS 9,000 list or ARS 7,500 web per person."
   },
@@ -3451,7 +3451,7 @@
    "sentence": "The operator also advertises web promotions of ARS 16,500 and ARS 7,500 respectively.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://tiendaleon.com/?path=1_1_5&route=product%2Fcategory",
+   "source": "https://tiendaleon.com/",
    "evidence": "Precio de lista $20000\n$16500 /Persona",
    "note": "Both directions, online promotion Ezeiza $16,500 and Aeroparque $7,500."
   },
@@ -3528,9 +3528,9 @@
    "sentence": "Wolcen Viajes lists a private car between Mendoza airport and a central hotel from ARS 34,900 each way for up to three people.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://wolcenviajes.com/en/traslados/transfer-aeropuerto",
-   "evidence": "From $34.900 ARS per vehicle",
-   "note": "Private car up to 3 passengers, airport ↔ city hotel. Two directions cost from 69,800 per car."
+   "source": "https://wolcenviajes.com/traslados",
+   "evidence": "Desde $34.900 por vehículo",
+   "note": "Spanish ARS listing, Transfers → Aeropuerto ↔ Hotel Ciudad, private car up to three. Two directions from ARS 69,800 per car; a starting price."
   },
   {
    "id": "transport-argentina:2b9c46099971",
@@ -3863,15 +3863,15 @@
    "note": "Park lake excursions, Isla Victoria / Bosque de Arrayanes. The municipal port page identifies the hotel opposite the pier: https://www.barilocheturismo.gob.ar/es/puerto-panuelo"
   },
   {
-   "id": "where-to-stay-argentina:c954cb1d1d74",
+   "id": "where-to-stay-argentina:6d1d1567d528",
    "slug": "where-to-stay-argentina",
    "path": "hotelBases[0].hotels[0].rate",
-   "sentence": "ARS 62,410 per night for a private double, room only, 30 January–3 February 2027.",
+   "sentence": "On 29 November 2026, Circus quoted ARS 62,410 per night for a private double, room only, for 30 January–3 February 2027.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://wubook.net/wbkd/wbk/?lcode=1726599458&dfrom=30/01/2027&nights=4&lang=en",
    "evidence": "Room only\n62.410 AR$",
-   "note": "Circus direct booking, 30 Jan–3 Feb 2027, double room. Select ARS from the currency menu. Dynamic observation saved to .work/precheck/argentina/north/ars-circus.txt."
+   "note": "Circus direct booking, 30 Jan–3 Feb 2027, double room. Select ARS from the currency menu. Dynamic observation saved to .work/precheck/argentina/north/ars-circus.txt. Historical quotation only. Follow-up draw did not independently confirm a current price."
   },
   {
    "id": "where-to-stay-argentina:c45bbc176bd6",
@@ -5480,7 +5480,40 @@
    "source": "https://nahuelhuapi.gov.ar/paseos-lacustres/",
    "evidence": "a 25 km del centro",
    "note": "Park lake excursions, Isla Victoria / Bosque de Arrayanes. The municipal port page identifies the hotel opposite the pier: https://www.barilocheturismo.gob.ar/es/puerto-panuelo"
+  },
+  {
+   "id": "argentina-trip-cost:b65c7a03bcd5",
+   "slug": "argentina-trip-cost",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "For two adults, Aerolíneas Argentinas quoted ARS 396,630 for an Economy Base return: Aeroparque to Mendoza on 30 January 2027 and Mendoza to Aeroparque on 3 February.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://www.aerolineas.com.ar/flights-offers?adt=2&inf=0&chd=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=AEP-MDZ-20270130&leg=MDZ-AEP-20270203",
+   "evidence": "Total ARS 396630.00",
+   "note": "Added the observation date from the original checkout capture to distinguish the historical fare from a current offer."
+  },
+  {
+   "id": "argentina-trip-cost:aca3ce98de3f",
+   "slug": "argentina-trip-cost",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "El Federal’s menu lists coffee with milk and two medialunas at ARS 6,500, used for each Buenos Aires breakfast.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://www.losnotables.com.ar/cartas/carta-el-federal.pdf",
+   "evidence": "Café con leche y 2 medialunas",
+   "note": "Qualified as a historical observation. A fresh independent price confirmation was unavailable during the follow-up draw."
+  },
+  {
+   "id": "where-to-stay-argentina:c954cb1d1d74",
+   "slug": "where-to-stay-argentina",
+   "path": "hotelBases[0].hotels[0].rate",
+   "sentence": "ARS 62,410 per night for a private double, room only, 30 January–3 February 2027.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://wubook.net/wbkd/wbk/?lcode=1726599458&dfrom=30/01/2027&nights=4&lang=en",
+   "evidence": "Room only\n62.410 AR$",
+   "note": "Qualified as a historical observation. A fresh independent price confirmation was unavailable during the follow-up draw."
   }
  ],
- "updated": "2026-11-29"
+ "updated": "2026-11-30"
 }
