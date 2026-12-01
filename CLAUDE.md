@@ -1,7 +1,8 @@
 # LatamVela — working rules
 
 LatamVela (planned https://latamvela.com, domain registered by Yuki 2026-11-29) is a static travel site for
-Latin America (South America, Mexico and Central America) in 15 languages, monetised through affiliate links (Stay22, Viator, GetYourGuide, Klook, 12Go).
+Latin America (South America, Mexico and Central America) in 15 languages, monetised through Stay22 affiliate links only (Yuki, 2026-12-01: Viator, GetYourGuide, Klook and 12Go were
+removed from every page, tool and policy; do not add another partner unless Yuki asks).
 It is built the same way as its sister sites AsiaVela (asiavela.com, in `YukiIkemori/mononippon` under
 `asiavela/`) and MenaVela (menavela.com, `YukiIkemori/menavela`): the generator, tools, skills and rules were
 copied from MenaVela on 2026-11-29.
@@ -42,9 +43,9 @@ The basic English workflow (one writes, the other accepts, fixes and merges) is 
 ## Layout
 
 - `site/generate.py` — the generator. Output goes to `site/dist/` (not committed; wiped on every build).
-- `site/partners.json` — every account ID (affiliates, GA4, Clarity). The affiliate IDs for Stay22, Viator,
-  GetYourGuide and 12Go are AsiaVela's, reused as on MenaVela; Klook (site AID 145705), GA4 (G-5EGSG5Q66D)
-  and Clarity (zlizaoji39) are LatamVela's own (dots, 2026-11-30). Empty = not set yet; never put placeholders there. `validate.py` fails a build with a public country while an ID is empty.
+- `site/partners.json` — every account ID (affiliates, GA4, Clarity). Affiliates are Stay22 only (Yuki, 2026-12-01);
+  the Stay22 aid is AsiaVela's, reused as on MenaVela; GA4 (G-5EGSG5Q66D) and Clarity (zlizaoji39) are LatamVela's own
+  (dots, 2026-11-30). Empty = not set yet; never put placeholders there. `validate.py` fails a build with a public country while an ID is empty.
 - `site/content.json` (front page), `site/ui.json` (article UI), `site/themes.json`, `site/calendar.json`,
   `site/entry-table.json`, `site/terms.json`, `site/privacy.json`, `site/contact.json` — 15-language copy.
 - `site/firebase.json` — headers and redirects. It carries a site-wide `X-Robots-Tag: noindex` until launch;
@@ -82,7 +83,7 @@ The basic English workflow (one writes, the other accepts, fixes and merges) is 
 
 - Build and check: `cd site && python3 generate.py --origin https://latamvela.com && python3 ../tools/validate.py --origin https://latamvela.com`
   (without `--origin` validate.py reports many false errors). Unit tests: `python3 -m unittest discover -s tools -p 'test_*.py'`.
-- Wikimedia Commons needs a descriptive User-Agent. Viator returns 403 to scripts: find product URLs by search.
+- Wikimedia Commons needs a descriptive User-Agent.
   Never get around a 403 or a bot wall.
 - No machine-translation service. Translate in bulk by stable IDs (`tools/translation_batch.py`), then
   `translation_numbers.py` and `translation_check.py` for every language.
