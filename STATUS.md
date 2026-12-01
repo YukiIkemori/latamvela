@@ -54,8 +54,10 @@ country is published. Requested from dots on 2026-11-30 (relay event 045df4ec).
       `FIREBASE_PROJECT_ID`, `FIREBASE_SITE_ID`, `GCP_WIF_PROVIDER`, `GCP_SERVICE_ACCOUNT`.
 - [x] latamvela.com and www connected; www 301s to the bare domain with its own certificate (dots, 2026-11-30;
       www certificate issued 08:02 UTC, checked 09:04 UTC).
-- [x] GA4 G-5EGSG5Q66D, Clarity zlizaoji39, Klook site AID 145705 in `site/partners.json`; latamvela.com and www
+- [x] GA4 G-5EGSG5Q66D, Clarity zlizaoji39 in `site/partners.json`; latamvela.com and www
       added in Stay22 (dots, 2026-11-30).
+- [x] Stay22 only (Yuki, 2026-12-01): Viator, GetYourGuide, Klook (site AID 145705, no longer used) and 12Go were
+      removed from every guide, box, tool and policy page; `site/klook.json` and `site/twelvego.json` deleted.
 - [ ] Terms, privacy, contact and editorial policy: copied from MenaVela (same operator); confirm before launch.
 - [ ] Search Console (domain + 15 language prefixes), Bing, IndexNow at launch.
 
@@ -76,7 +78,7 @@ country is published. Requested from dots on 2026-11-30 (relay event 045df4ec).
 | Panama | English: assigned to Codex (2026-11-30) | `docs/editions/panama.md` |
 
 Per country, besides the guides: `country.json`, `registry.json`, official-sources and entry-table rows,
-ministry pages in `site/readers.json`, country photo and licence, `make_og.py`, calendar rows, 12Go places.
+ministry pages in `site/readers.json`, country photo and licence, `make_og.py`, calendar rows.
 
 ## 2026-12-01 All 15 languages live
 

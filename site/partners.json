@@ -1,14 +1,6 @@
 {
-  "_note": "Every account ID in one place (read by site/generate.py, tools/validate.py and the tests). The affiliate IDs for Stay22, Viator, GetYourGuide and 12Go are AsiaVela's own, reused as on MenaVela (same operator, same partner accounts); sales are told apart by the campaign each link carries (language, country, article). Klook (site AID 145705), GA4 and Clarity are LatamVela's own (dots, 2026-11-30). Empty means not set yet: never invent a placeholder. validate.py fails a public build with an empty ID (Clarity excepted). Empty GA or Clarity IDs leave that tag out entirely.",
+  "_note": "Every account ID in one place (read by site/generate.py, tools/validate.py and the tests). Affiliates are Stay22 only since 2026-12-01 (Yuki: Viator, GetYourGuide, Klook and 12Go removed). The Stay22 aid is AsiaVela's own, reused as on MenaVela (same operator); LatamVela sales are told apart by the campaign each link carries (language, country, article). GA4 and Clarity are LatamVela's own (dots, 2026-11-30). Empty means not set yet: never invent a placeholder. validate.py fails a public build with an empty ID (Clarity excepted). Empty GA or Clarity IDs leave that tag out entirely.",
   "stay22Aid": "mononippon",
-  "viator": {
-    "pid": "P00322438",
-    "mcid": "42383",
-    "medium": "link"
-  },
-  "getYourGuidePartnerId": "KQFKPP4",
-  "klookAid": "145705",
-  "twelveGoId": "17390758",
   "ga4MeasurementId": "G-5EGSG5Q66D",
   "clarityProject": "zlizaoji39"
 }

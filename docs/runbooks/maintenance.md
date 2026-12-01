@@ -28,7 +28,7 @@ every fix is a normal edit and PR.
 
 | Section | Meaning | What to do |
 |---|---|---|
-| Broken links | 404/410, unknown host, Viator product gone | Open it in a browser first: a few government sites (boi.gov.in) answer 404 to any script; if so, add it to the ack file. Otherwise find the page that now holds the fact and re-read it, or drop the claim. A gone Viator product: choose another real product from a Viator search or remove the offer. **repeat** = broken in the previous report too: fix first. |
+| Broken links | 404/410, unknown host | Open it in a browser first: a few government sites (boi.gov.in) answer 404 to any script; if so, add it to the ack file. Otherwise find the page that now holds the fact and re-read it, or drop the claim. **repeat** = broken in the previous report too: fix first. |
 | Expired dates | a deadline or change date has passed (`tools/freshness.py`) | Re-check the fact; rewrite the sentence so it is true today. |
 | Old prices | price checked over 180 days ago, or resting on a price list over a year old (`tools/prices.py`) | Re-read the official price. Change the amount, or keep it and date the new check. |
 | Coming up | dates due within 60 days (120 for entry and transport); prices not checked for 90 days | Plan the next round; the weekly Issues give the 30- and 7-day notices. |
