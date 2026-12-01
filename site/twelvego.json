@@ -1,4 +1,35 @@
 {
   "_about": "12Go route buttons (Yuki, 4 November 2026; 12Go is the fifth affiliate partner, ID in generate.py). Each entry puts one small 'buses, trains and ferries on 12Go' box after the guide's section that describes that journey (section = 0-based index; at most two routes per box, three boxes per guide). 'from' and 'to' are English place names that must be in TWELVEGO_PLACES in generate.py (the 12Go route slug); an unknown place fails the build. Never in entry guides. Only journeys 12Go sells (bus, train, ferry, minivan).",
-  "items": []
+  "items": [
+    {"guide": "argentina/transport-argentina", "section": 2, "routes": [{"from": "Buenos Aires", "to": "Mendoza"}]},
+    {"guide": "argentina/argentina-7-days", "section": 2, "routes": [{"from": "Buenos Aires", "to": "Mendoza"}]},
+    {"guide": "bolivia/transport-bolivia", "section": 0, "routes": [{"from": "La Paz", "to": "Uyuni"}]},
+    {"guide": "bolivia/transport-bolivia", "section": 1, "routes": [{"from": "La Paz", "to": "Copacabana"}]},
+    {"guide": "bolivia/transport-bolivia", "section": 3, "routes": [{"from": "Uyuni", "to": "Potosí"}, {"from": "Potosí", "to": "Sucre"}]},
+    {"guide": "bolivia/bolivia-10-days", "section": 5, "routes": [{"from": "Uyuni", "to": "Potosí"}, {"from": "Potosí", "to": "Sucre"}]},
+    {"guide": "bolivia/copacabana-and-isla-del-sol", "section": 0, "routes": [{"from": "La Paz", "to": "Copacabana"}]},
+    {"guide": "brazil/paraty", "section": 0, "routes": [{"from": "Rio de Janeiro", "to": "Paraty"}]},
+    {"guide": "chile/transport-chile", "section": 2, "routes": [{"from": "Santiago", "to": "Valparaíso"}]},
+    {"guide": "chile/transport-chile", "section": 3, "routes": [{"from": "Calama Airport", "to": "San Pedro de Atacama"}]},
+    {"guide": "chile/chile-7-days", "section": 2, "routes": [{"from": "Santiago", "to": "Valparaíso"}]},
+    {"guide": "chile/valparaiso", "section": 3, "routes": [{"from": "Santiago", "to": "Valparaíso"}]},
+    {"guide": "costa-rica/transport-costa-rica", "section": 1, "routes": [{"from": "La Fortuna", "to": "Monteverde"}]},
+    {"guide": "costa-rica/transport-costa-rica", "section": 2, "routes": [{"from": "San José", "to": "Quepos"}, {"from": "San José", "to": "Manuel Antonio"}]},
+    {"guide": "costa-rica/first-trip-costa-rica", "section": 1, "routes": [{"from": "La Fortuna", "to": "Monteverde"}]},
+    {"guide": "ecuador/transport-ecuador", "section": 1, "routes": [{"from": "Quito", "to": "Otavalo"}]},
+    {"guide": "guatemala/transport-guatemala", "section": 1, "routes": [{"from": "Antigua", "to": "Panajachel"}]},
+    {"guide": "guatemala/guatemala-7-days", "section": 3, "routes": [{"from": "Antigua", "to": "Panajachel"}]},
+    {"guide": "guatemala/guatemala-10-days", "section": 3, "routes": [{"from": "Antigua", "to": "Panajachel"}]},
+    {"guide": "mexico/transport-mexico", "section": 3, "routes": [{"from": "Mérida", "to": "Valladolid"}, {"from": "Valladolid", "to": "Playa del Carmen"}]},
+    {"guide": "mexico/transport-mexico", "section": 5, "routes": [{"from": "Playa del Carmen", "to": "Cancún Airport"}]},
+    {"guide": "mexico/mexico-10-days", "section": 5, "routes": [{"from": "Mérida", "to": "Valladolid"}]},
+    {"guide": "mexico/mexico-10-days", "section": 6, "routes": [{"from": "Valladolid", "to": "Playa del Carmen"}]},
+    {"guide": "mexico/mexico-10-days", "section": 9, "routes": [{"from": "Playa del Carmen", "to": "Cancún Airport"}]},
+    {"guide": "mexico/chichen-itza-and-valladolid", "section": 0, "routes": [{"from": "Valladolid", "to": "Playa del Carmen"}]},
+    {"guide": "panama/transport-panama", "section": 2, "routes": [{"from": "Boquete", "to": "Bocas del Toro"}]},
+    {"guide": "panama/panama-10-days", "section": 5, "routes": [{"from": "Boquete", "to": "Bocas del Toro"}]},
+    {"guide": "panama/bocas-del-toro", "section": 0, "routes": [{"from": "Boquete", "to": "Bocas del Toro"}]},
+    {"guide": "peru/transport-peru", "section": 1, "routes": [{"from": "Lima", "to": "Arequipa"}]},
+    {"guide": "peru/peru-10-days", "section": 4, "routes": [{"from": "Arequipa", "to": "Lima"}]}
+  ]
 }
