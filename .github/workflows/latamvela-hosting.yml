@@ -23,7 +23,7 @@ env:
   FIREBASE_SITE_ID: ${{ vars.FIREBASE_SITE_ID }}
   # IndexNow (Bing, Yandex, Seznam, Naver...): the key is public by design and served at /<key>.txt.
   # AsiaVela added it late (Bing had indexed 188 of ~11,000 URLs); LatamVela has it from the first deploy.
-  INDEXNOW_KEY: be94df41c4822687466b26cd63494ce1   # LatamVela's own key (2026-11-28), not AsiaVela's
+  INDEXNOW_KEY: 110575e4765cc38e38c9d518446dda17   # LatamVela's own key (2026-12-01; until then it reused MenaVela's by copy), not AsiaVela's, MenaVela's or AfricaVela's
 jobs:
   publish:
     # Nothing to deploy to until the Firebase project exists and its IDs are set as repository variables.
