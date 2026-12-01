@@ -1,29 +1,282 @@
 {
-  "checkedOn": "2026-11-29",
-  "research": "",
+  "checkedOn": "2026-12-01",
+  "research": "docs/research/data-pages-2026-12-01.json",
   "nationalities": [
     "US",
     "CA",
-    "MX",
-    "BR",
-    "AR",
-    "CL",
-    "CO"
+    "AU"
   ],
-  "cells": {},
+  "cells": {
+    "peru": {
+      "US": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "peext"
+        ]
+      },
+      "CA": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "peext",
+          "ca365"
+        ]
+      },
+      "AU": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "peext"
+        ]
+      }
+    },
+    "chile": {
+      "US": {
+        "k": "free",
+        "d": 90
+      },
+      "CA": {
+        "k": "free",
+        "d": 90
+      },
+      "AU": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "au2025"
+        ]
+      }
+    },
+    "argentina": {
+      "US": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "arins"
+        ]
+      },
+      "CA": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "arins",
+          "nofee"
+        ]
+      },
+      "AU": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "arins"
+        ]
+      }
+    },
+    "brazil": {
+      "US": {
+        "k": "evisa",
+        "d": 90,
+        "n": [
+          "brevisa"
+        ]
+      },
+      "CA": {
+        "k": "evisa",
+        "d": 90,
+        "n": [
+          "brevisa"
+        ]
+      },
+      "AU": {
+        "k": "evisa",
+        "d": 90,
+        "n": [
+          "brevisa"
+        ]
+      }
+    },
+    "colombia": {
+      "US": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "officer",
+          "co180"
+        ]
+      },
+      "CA": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "officer",
+          "co180",
+          "cofee"
+        ]
+      },
+      "AU": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "officer",
+          "co180"
+        ]
+      }
+    },
+    "mexico": {
+      "US": {
+        "k": "free",
+        "d": 180,
+        "n": [
+          "officer"
+        ]
+      },
+      "CA": {
+        "k": "free",
+        "d": 180,
+        "n": [
+          "officer"
+        ]
+      },
+      "AU": {
+        "k": "free",
+        "d": 180,
+        "n": [
+          "officer"
+        ]
+      }
+    },
+    "costa-rica": {
+      "US": {
+        "k": "free",
+        "d": 180,
+        "n": [
+          "officer",
+          "crfunds"
+        ]
+      },
+      "CA": {
+        "k": "free",
+        "d": 180,
+        "n": [
+          "officer",
+          "crfunds"
+        ]
+      },
+      "AU": {
+        "k": "free",
+        "d": 180,
+        "n": [
+          "officer",
+          "crfunds"
+        ]
+      }
+    },
+    "ecuador": {
+      "US": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "ecext",
+          "galapagos"
+        ]
+      },
+      "CA": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "in12",
+          "galapagos"
+        ]
+      },
+      "AU": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "ecext",
+          "galapagos"
+        ]
+      }
+    },
+    "bolivia": {
+      "US": {
+        "k": "free",
+        "n": [
+          "unconfirmed",
+          "bo5497"
+        ]
+      },
+      "CA": {
+        "k": "free",
+        "d": 30,
+        "n": [
+          "bo30"
+        ]
+      },
+      "AU": {
+        "k": "free",
+        "d": 30,
+        "n": [
+          "bo30"
+        ]
+      }
+    },
+    "guatemala": {
+      "US": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "ca4"
+        ]
+      },
+      "CA": {
+        "k": "free",
+        "d": 90,
+        "n": [
+          "ca4"
+        ]
+      },
+      "AU": {
+        "k": "voa",
+        "d": 90,
+        "n": [
+          "ca4",
+          "gtcard"
+        ]
+      }
+    },
+    "panama": {
+      "US": {
+        "k": "free",
+        "d": 180,
+        "n": [
+          "pafunds"
+        ]
+      },
+      "CA": {
+        "k": "free",
+        "d": 180,
+        "n": [
+          "pafunds"
+        ]
+      },
+      "AU": {
+        "k": "free",
+        "m": 3,
+        "n": [
+          "pafunds"
+        ]
+      }
+    }
+  },
   "langs": {
     "en": {
-      "heading": "Passports from the Americas",
-      "intro": "US, Canadian, Mexican, Brazilian, Argentine, Chilean and Colombian ordinary passports, for a tourist visit arriving by air. Each cell shows what you need and the longest stay the official sources give. Fees, extensions, arrival cards and passport rules are in each country's guide and on the official sites.",
-      "checked": "Checked {date} against each destination's official lists and, for Canadian passports, Canada's travel advice.",
+      "heading": "US, Canadian and Australian passports",
+      "intro": "US, Canadian and Australian ordinary passports, for a tourist visit arriving by air. Each cell shows what you need and the longest stay the official sources give. Fees, extensions, arrival forms and passport rules are in each country's guide and on the official sites.",
+      "checked": "Checked {date} against each destination's official lists and, where they say more, the US, Canadian and Australian governments' travel advice.",
       "nat": {
         "US": "United States",
         "CA": "Canada",
-        "MX": "Mexico",
-        "BR": "Brazil",
-        "AR": "Argentina",
-        "CL": "Chile",
-        "CO": "Colombia"
+        "AU": "Australia"
       },
       "kind": {
         "free": "Visa-free",
@@ -35,12 +288,25 @@
       "days": "up to {n} days",
       "months": "up to {n} months",
       "notes": {
-        "in180": "The 90 days count within any 180-day period",
-        "unconfirmed": "Length of stay not confirmed",
-        "omansecond": "Only with a valid visa or residence permit for the United States, Canada, Australia, the United Kingdom, a Schengen country or Japan; otherwise an e-visa before travel",
-        "evisaalso": "The e-visa from visa2egypt.gov.eg is also open to this passport",
-        "singleentry": "Single-entry e-Visa from evisa.gov.tr",
-        "onemonth": "Stay of up to one month"
+        "officer": "The immigration officer decides the stay actually granted.",
+        "unconfirmed": "Length of stay not confirmed.",
+        "peext": "Peru's table allows one extension for the same period within 365 days of first entry.",
+        "ca365": "Canada tells its citizens: less than 90 days in any 365-day period.",
+        "au2025": "Visa-free since 17 September 2025.",
+        "arins": "Take medical or travel insurance; public hospitals charge uninsured foreigners except in emergencies.",
+        "nofee": "Argentina stopped charging Canadian-born citizens its old reciprocity fee from 1 January 2018.",
+        "brevisa": "eVisa through Brazil's official VFS Global portal, USD 80.90, required since 10 April 2025; print the approval.",
+        "co180": "Migración Colombia can extend the stay up to 180 days in a calendar year.",
+        "cofee": "Canadians pay an immigration charge of COP 270,000 (2026), with exemptions such as under-14s, over-79s and travel to San Andrés.",
+        "crfunds": "Carry an onward ticket and proof of USD 100 for each month or part of a month of stay.",
+        "in12": "Up to 90 days in any 12-month period; one 90-day extension is possible.",
+        "galapagos": "Galápagos: separate limit of 60 days a year and a USD 20 transit control card.",
+        "bo5497": "Visa-free since Bolivia's Decree 5497 (December 2025) moved the US to Group I; the old tourist visa no longer applies.",
+        "bo30": "30 days on entry; extensions up to 90 days in a calendar year.",
+        "ca4": "The 90 days are shared with El Salvador, Honduras and Nicaragua (CA-4).",
+        "gtcard": "Australia's government says Australians buy a tourist card at the airport; not confirmed on a Guatemalan source.",
+        "pafunds": "Show onward travel and funds of at least PAB 500.",
+        "ecext": "One extension of up to 90 days is possible."
       }
     },
     "de": {

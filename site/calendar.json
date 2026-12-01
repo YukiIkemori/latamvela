@@ -1,25 +1,25 @@
 {
   "path": "latin-america-festival-calendar",
   "year": 2027,
-  "checkedOn": "2026-11-29",
-  "modifiedAt": "2026-11-29",
+  "checkedOn": "2026-12-01",
+  "modifiedAt": "2026-12-01",
   "langs": {
     "en": {
-      "nav": "Middle East festival calendar 2027",
-      "title": "Middle East festival calendar 2027, month by month",
-      "description": "The festivals and holidays that shape a 2027 trip to the Middle East and North Africa, month by month: dates, where, what is official and when to book early.",
-      "heading": "Middle East festival calendar 2027",
-      "intro": "The festivals and public holidays that shape a trip to the Middle East and North Africa in 2027, in one calendar, from Ramadan and the two Eids to national days and music festivals. Each row says whether the date is official, provisional or only the usual timing, and flags periods when rooms or transport can be in high demand.",
+      "nav": "Latin America festival calendar 2027",
+      "title": "Latin America festival calendar 2027: {countries} countries, month by month",
+      "description": "{events} festivals and holidays that shape a 2027 trip to {countries} Latin American countries, month by month: dates, where, what is official and when to book early.",
+      "heading": "Latin America festival calendar 2027",
+      "intro": "The festivals and public holidays that shape a trip to Latin America in 2027, in one calendar: {events} dates across {countries} countries, from Carnival and Holy Week to Inti Raymi and the Day of the Dead. Each row says whether the date is official, provisional or only the usual timing, and flags periods when rooms or transport can be in high demand.",
       "checked": "Dates checked against official sources on",
-      "how": "Public holidays come from official 2027 lists: the government's own list where one has been published, otherwise another official calendar, such as an embassy's or a regulator's. Festivals that follow the moon or an organiser's programme can move: a provisional date can still change, often by a day, and an expected date is the usual day or season until the 2027 programme appears. A holiday does not by itself mean shops or sights close; each country's full calendar says what does.",
+      "how": "Public holidays come from official sources: the government's 2027 list where one has been published, otherwise the law that fixes the date. Festivals follow an organiser's or a town's programme and can move: a provisional date can still change, and an expected date is the usual day or season until the 2027 programme appears. A holiday does not by itself mean shops or sights close; check locally before you plan a museum day or a long bus ride.",
       "statusLabels": {
         "confirmed": "Official",
         "provisional": "Provisional",
         "expected": "Expected"
       },
       "statusText": {
-        "confirmed": "2027 date published officially.",
-        "provisional": "Date announced, but it can still move (often by a day, with the moon).",
+        "confirmed": "2027 date published officially or fixed by law.",
+        "provisional": "Date announced or set, but it can still move.",
         "expected": "Usual date or season; the 2027 date has not been announced."
       },
       "busy": "Book early",
@@ -34,14 +34,14 @@
       "colCountry": "Country",
       "nationwide": "Nationwide",
       "noResults": "Nothing in this calendar matches that month and country.",
-      "byCountry": "Full 2027 calendars by country",
-      "byCountryText": "Each country guide lists every holiday of the year, with what happens, what closes and how to plan around it.",
+      "byCountry": "Festival guides by country",
+      "byCountryText": "Each country's festival guide explains the biggest events in more depth: where to watch, what to book and how to plan around them.",
       "sourcesTitle": "Sources",
       "sourcesIntro": "Sources used for the events above, grouped by country.",
       "csv": "Download this calendar as a spreadsheet (CSV, English)",
-      "articleLink": "Festivals and holidays month by month: the Middle East festival calendar 2027",
-      "frontTitle": "Plan around the region's 2027 festivals",
-      "frontText": "Ramadan, Eid al-Fitr, Eid al-Adha and other dates in one calendar: which are official, which are still only expected, and when to book early.",
+      "articleLink": "All {countries} countries in one place: the Latin America festival calendar 2027",
+      "frontTitle": "Plan around Latin America's 2027 festivals",
+      "frontText": "Carnival, Holy Week, Inti Raymi and {others} more dates in one calendar: which are official, which are still only expected, and when to book early.",
       "frontButton": "Open the 2027 calendar",
       "colSource": "Source"
     },
@@ -620,5 +620,3823 @@
       "colSource": "Bron"
     }
   },
-  "rows": []
+  "rows": [
+    {
+      "id": "peru-new-year",
+      "country": "peru",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Day"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-candelaria-puno",
+      "country": "peru",
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "peru/puno-and-lake-titicaca"
+      ],
+      "name": {
+        "en": "Virgen de la Candelaria (Puno)"
+      },
+      "source": {
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2196",
+        "label": {
+          "en": "MINCETUR: Virgen de la Candelaria tourism inventory"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-ayacucho-holy-week",
+      "country": "peru",
+      "start": "2027-03-21",
+      "end": "2027-03-28",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "Ayacucho"
+      ],
+      "name": {
+        "en": "Holy Week in Ayacucho"
+      },
+      "source": {
+        "url": "https://www.gob.pe/institucion/cultura/noticias/663446-ministerio-de-cultura-declara-patrimonio-cultural-de-la-nacion-a-la-semana-santa-de-ayacucho",
+        "label": {
+          "en": "Ministry of Culture: Ayacucho Holy Week declared national heritage"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-holy-week",
+      "country": "peru",
+      "start": "2027-03-25",
+      "end": "2027-03-26",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Holy Thursday and Good Friday"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-qoyllurriti",
+      "country": "peru",
+      "start": "2027-05",
+      "end": "2027-05",
+      "status": "expected",
+      "busy": false,
+      "where": [
+        "Sinak'ara, Ocongate (Cusco region)"
+      ],
+      "name": {
+        "en": "Qoyllurit'i pilgrimage"
+      },
+      "source": {
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2690",
+        "label": {
+          "en": "MINCETUR: Qoyllurit'i tourism inventory"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-labour-day",
+      "country": "peru",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Labour Day"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-flag-day",
+      "country": "peru",
+      "start": "2027-06-07",
+      "end": "2027-06-07",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Battle of Arica and Flag Day"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-inti-raymi",
+      "country": "peru",
+      "start": "2027-06-24",
+      "end": "2027-06-24",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "peru/cusco"
+      ],
+      "name": {
+        "en": "Inti Raymi (Festival of the Sun)"
+      },
+      "source": {
+        "url": "https://www.emufec.gob.pe/inti-raymi",
+        "label": {
+          "en": "EMUFEC: Inti Raymi"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-san-pedro-san-pablo",
+      "country": "peru",
+      "start": "2027-06-29",
+      "end": "2027-06-29",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Saint Peter and Saint Paul"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-air-force-day",
+      "country": "peru",
+      "start": "2027-07-23",
+      "end": "2027-07-23",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Peruvian Air Force Day"
+      },
+      "source": {
+        "url": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31822-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31822, Air Force Day holiday"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-fiestas-patrias",
+      "country": "peru",
+      "start": "2027-07-28",
+      "end": "2027-07-29",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Fiestas Patrias (Independence Days)"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-battle-of-junin",
+      "country": "peru",
+      "start": "2027-08-06",
+      "end": "2027-08-06",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Battle of Junín"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-santa-rosa",
+      "country": "peru",
+      "start": "2027-08-30",
+      "end": "2027-08-30",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Santa Rosa de Lima"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-angamos",
+      "country": "peru",
+      "start": "2027-10-08",
+      "end": "2027-10-08",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Battle of Angamos"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-all-saints",
+      "country": "peru",
+      "start": "2027-11-01",
+      "end": "2027-11-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "All Saints' Day"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-immaculate-ayacucho",
+      "country": "peru",
+      "start": "2027-12-08",
+      "end": "2027-12-09",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Immaculate Conception; Battle of Ayacucho"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "peru-christmas",
+      "country": "peru",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Christmas Day"
+      },
+      "source": {
+        "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31788-TXM.pdf",
+        "label": {
+          "en": "Congress of Peru: Law 31788, national public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-new-year",
+      "country": "chile",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Day"
+      },
+      "source": {
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=23639",
+        "label": {
+          "en": "Library of Congress of Chile: Law 2,977 on public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-tapati",
+      "country": "chile",
+      "start": "2027-01-30",
+      "end": "2027-02-12",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "chile/rapa-nui"
+      ],
+      "name": {
+        "en": "Tapati Rapa Nui"
+      },
+      "source": {
+        "url": "https://chileestuyo.cl/eventos/tapati-2027/",
+        "label": {
+          "en": "SERNATUR (Chile es Tuyo): Tapati 2027"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-chiloe-costumbrista",
+      "country": "chile",
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "status": "expected",
+      "busy": false,
+      "where": [
+        "chile/chiloe"
+      ],
+      "name": {
+        "en": "Chilote Custom Festival (Castro)"
+      },
+      "source": {
+        "url": "https://chile.travel/en/blog/discover-the-typical-celebrations-of-chile/",
+        "label": {
+          "en": "Chile Travel: typical celebrations of Chile"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-vendimia",
+      "country": "chile",
+      "start": "2027-03",
+      "end": "2027-03",
+      "status": "expected",
+      "busy": false,
+      "where": [
+        "chile/chilean-wine-valleys"
+      ],
+      "name": {
+        "en": "Grape harvest festivals (Vendimia)"
+      },
+      "source": {
+        "url": "https://chile.travel/en/blog/discover-the-typical-celebrations-of-chile/",
+        "label": {
+          "en": "Chile Travel: typical celebrations of Chile"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-easter",
+      "country": "chile",
+      "start": "2027-03-26",
+      "end": "2027-03-27",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Good Friday and Holy Saturday"
+      },
+      "source": {
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=23639",
+        "label": {
+          "en": "Library of Congress of Chile: Law 2,977 on public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-labour-day",
+      "country": "chile",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Labour Day"
+      },
+      "source": {
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=230132",
+        "label": {
+          "en": "Library of Congress of Chile: Law 19,973 on public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-navy-day",
+      "country": "chile",
+      "start": "2027-05-21",
+      "end": "2027-05-21",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Navy Day"
+      },
+      "source": {
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=23639",
+        "label": {
+          "en": "Library of Congress of Chile: Law 2,977 on public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-indigenous-peoples-day",
+      "country": "chile",
+      "start": "2027-06-21",
+      "end": "2027-06-21",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "National Indigenous Peoples' Day"
+      },
+      "source": [
+        {
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1161743",
+          "label": {
+            "en": "Library of Congress of Chile: Law 21,357, Indigenous Peoples' Day"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://aa.usno.navy.mil/api/seasons?year=2027",
+          "label": {
+            "en": "US Naval Observatory: Earth seasons 2027"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "chile-san-pedro-san-pablo",
+      "country": "chile",
+      "start": "2027-06-28",
+      "end": "2027-06-28",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Saint Peter and Saint Paul"
+      },
+      "source": {
+        "url": "https://www.dt.gob.cl/portal/1628/w3-article-60252.html",
+        "label": {
+          "en": "Labour Directorate: holidays moved to Mondays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-la-tirana",
+      "country": "chile",
+      "start": "2027-07-10",
+      "end": "2027-07-20",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "La Tirana, Pozo Almonte (Tarapacá)"
+      ],
+      "name": {
+        "en": "Fiesta de La Tirana"
+      },
+      "source": {
+        "url": "https://chile.travel/en/blog/discover-the-typical-celebrations-of-chile/",
+        "label": {
+          "en": "Chile Travel: typical celebrations of Chile"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-virgen-del-carmen",
+      "country": "chile",
+      "start": "2027-07-16",
+      "end": "2027-07-16",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Virgen del Carmen"
+      },
+      "source": {
+        "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=recursoslegales%2F10221.3%2F36546%2F1%2FHL20148.pdf",
+        "label": {
+          "en": "Library of Congress of Chile: legislative history of Law 20,148"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-fiestas-patrias",
+      "country": "chile",
+      "start": "2027-09-17",
+      "end": "2027-09-19",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Fiestas Patrias"
+      },
+      "source": [
+        {
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=23639",
+          "label": {
+            "en": "Library of Congress of Chile: Law 2,977 on public holidays"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2016/12/30/41646/01/1161478.pdf",
+          "label": {
+            "en": "Diario Oficial: Law 20,983 (17 September holiday)"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "chile-encuentro-dos-mundos",
+      "country": "chile",
+      "start": "2027-10-11",
+      "end": "2027-10-11",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Meeting of Two Worlds Day"
+      },
+      "source": {
+        "url": "https://www.dt.gob.cl/portal/1628/w3-article-60252.html",
+        "label": {
+          "en": "Labour Directorate: holidays moved to Mondays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-all-saints",
+      "country": "chile",
+      "start": "2027-11-01",
+      "end": "2027-11-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "All Saints' Day"
+      },
+      "source": {
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=23639",
+        "label": {
+          "en": "Library of Congress of Chile: Law 2,977 on public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-immaculate-conception",
+      "country": "chile",
+      "start": "2027-12-08",
+      "end": "2027-12-08",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Immaculate Conception"
+      },
+      "source": {
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=23639",
+        "label": {
+          "en": "Library of Congress of Chile: Law 2,977 on public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "chile-christmas",
+      "country": "chile",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Christmas Day"
+      },
+      "source": {
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=23639",
+        "label": {
+          "en": "Library of Congress of Chile: Law 2,977 on public holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-new-year",
+      "country": "argentina",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Day"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-quebrada-carnival",
+      "country": "argentina",
+      "start": "2027-02",
+      "end": "2027-02",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "argentina/salta-and-jujuy"
+      ],
+      "name": {
+        "en": "Quebrada de Humahuaca Carnival"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/jujuy/musica-canto-y-festejo-en-el",
+        "label": {
+          "en": "Ministry of Culture: Carnival of the Quebrada de Humahuaca (Tilcara)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-carnival",
+      "country": "argentina",
+      "start": "2027-02-08",
+      "end": "2027-02-09",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Carnival Monday and Tuesday"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-vendimia",
+      "country": "argentina",
+      "start": "2027-02-27",
+      "end": "2027-03-07",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "argentina/mendoza"
+      ],
+      "name": {
+        "en": "Fiesta Nacional de la Vendimia"
+      },
+      "source": [
+        {
+          "url": "https://www.argentina.travel/novedades/que-hacer-en-mendoza-durante-la-vendimia-2027",
+          "label": {
+            "en": "Visit Argentina: Vendimia 2027 in Mendoza"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://prensa.mendoza.gob.ar/mendoza-se-prepara-para-vivir-la-fiesta-nacional-de-la-vendimia-2027-con-un-homenaje-historico-a-los-trovadores-de-cuyo-y-a-pocho-sosa/",
+          "label": {
+            "en": "Government of Mendoza: Vendimia 2027 official calendar"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "argentina-memory-day",
+      "country": "argentina",
+      "start": "2027-03-24",
+      "end": "2027-03-24",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Day of Remembrance for Truth and Justice"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-easter",
+      "country": "argentina",
+      "start": "2027-03-25",
+      "end": "2027-03-26",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Holy Thursday and Good Friday"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-malvinas",
+      "country": "argentina",
+      "start": "2027-04-02",
+      "end": "2027-04-02",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Malvinas Veterans' Day"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-may-revolution",
+      "country": "argentina",
+      "start": "2027-05-25",
+      "end": "2027-05-25",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "May Revolution Day"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-belgrano-guemes",
+      "country": "argentina",
+      "start": "2027-06-20",
+      "end": "2027-06-21",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Flag Day and Güemes Day"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-independence-day",
+      "country": "argentina",
+      "start": "2027-07-09",
+      "end": "2027-07-09",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Independence Day"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-tango-ba",
+      "country": "argentina",
+      "start": "2027-08",
+      "end": "2027-09",
+      "status": "expected",
+      "busy": false,
+      "where": [
+        "argentina/buenos-aires"
+      ],
+      "name": {
+        "en": "Tango BA Festival y Mundial"
+      },
+      "source": [
+        {
+          "url": "https://buenosaires.gob.ar/descubrir/agosto",
+          "label": {
+            "en": "Buenos Aires City: what's on in August"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://buenosaires.gob.ar/sites/default/files/2026-09/Bases%20y%20condiciones%20Internacionales%20-%20Tango%202027.pdf",
+          "label": {
+            "en": "Buenos Aires City: Tango 2027 international preliminary rules"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "argentina-san-martin",
+      "country": "argentina",
+      "start": "2027-08-16",
+      "end": "2027-08-16",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "General San Martín Day"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-cultural-diversity",
+      "country": "argentina",
+      "start": "2027-10-11",
+      "end": "2027-10-11",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Day of Respect for Cultural Diversity"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-sovereignty-day",
+      "country": "argentina",
+      "start": "2027-11-20",
+      "end": "2027-11-20",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "National Sovereignty Day"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-immaculate-conception",
+      "country": "argentina",
+      "start": "2027-12-08",
+      "end": "2027-12-08",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Immaculate Conception"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "argentina-christmas",
+      "country": "argentina",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Christmas Day"
+      },
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto",
+        "label": {
+          "en": "Government of Argentina: Law 27,399 on national holidays"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-new-year",
+      "country": "brazil",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Day"
+      },
+      "source": {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+        "label": {
+          "en": "Presidency of Brazil: Law 662/1949 (national holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-rio-carnival-parades",
+      "country": "brazil",
+      "start": "2027-02-07",
+      "end": "2027-02-09",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "brazil/rio-de-janeiro"
+      ],
+      "name": {
+        "en": "Rio Carnival: Sambadrome parades"
+      },
+      "guide": "brazil/festivals-and-events-brazil",
+      "source": {
+        "url": "https://liesa.org.br/noticias/260818-faq-ingressoss.html",
+        "label": {
+          "en": "LIESA: Rio Carnaval 2027 ticket FAQ"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-rio-champions-parade",
+      "country": "brazil",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "brazil/rio-de-janeiro"
+      ],
+      "name": {
+        "en": "Rio Carnival: Champions' Parade"
+      },
+      "source": {
+        "url": "https://liesa.org.br/noticias/260818-faq-ingressoss.html",
+        "label": {
+          "en": "LIESA: Rio Carnaval 2027 ticket FAQ"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-good-friday",
+      "country": "brazil",
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Good Friday"
+      },
+      "source": {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
+        "label": {
+          "en": "Presidency of Brazil: Law 9.093/1995 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-tiradentes",
+      "country": "brazil",
+      "start": "2027-04-21",
+      "end": "2027-04-21",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Tiradentes Day"
+      },
+      "source": {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+        "label": {
+          "en": "Presidency of Brazil: Law 662/1949 (national holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-labour-day",
+      "country": "brazil",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Labour Day"
+      },
+      "source": {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+        "label": {
+          "en": "Presidency of Brazil: Law 662/1949 (national holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-festas-juninas",
+      "country": "brazil",
+      "start": "2027-06",
+      "end": "2027-06",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Festas Juninas (São João)"
+      },
+      "source": {
+        "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/dia-de-sao-joao-e-celebrado-em-todo-o-brasil",
+        "label": {
+          "en": "Ministry of Tourism: São João celebrated across Brazil"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-parintins-festival",
+      "country": "brazil",
+      "start": "2027-06",
+      "end": "2027-06",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "Parintins, Amazonas"
+      ],
+      "name": {
+        "en": "Parintins Folklore Festival"
+      },
+      "source": [
+        {
+          "url": "https://www12.senado.leg.br/noticias/materias/2024/09/05/lei-reconhece-festival-de-parintins-como-manifestacao-da-cultura-nacional",
+          "label": {
+            "en": "Senado Notícias: law recognises the Parintins Festival"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://parintins.am.gov.br/noticia/caprichoso-e-garantido-encerram-espetaculos-na-arena-campeao-do-festival-de-parintins-sera-conhecido-nesta-segunda-feira",
+          "label": {
+            "en": "Parintins City Hall: 59th festival closing night (2026)"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "brazil-independence-day",
+      "country": "brazil",
+      "start": "2027-09-07",
+      "end": "2027-09-07",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Independence Day"
+      },
+      "source": {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+        "label": {
+          "en": "Presidency of Brazil: Law 662/1949 (national holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-nossa-senhora-aparecida",
+      "country": "brazil",
+      "start": "2027-10-12",
+      "end": "2027-10-12",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Our Lady of Aparecida Day"
+      },
+      "source": {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
+        "label": {
+          "en": "Presidency of Brazil: Law 6.802/1980"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-all-souls",
+      "country": "brazil",
+      "start": "2027-11-02",
+      "end": "2027-11-02",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "All Souls' Day (Finados)"
+      },
+      "source": {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+        "label": {
+          "en": "Presidency of Brazil: Law 662/1949 (national holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-republic-day",
+      "country": "brazil",
+      "start": "2027-11-15",
+      "end": "2027-11-15",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Proclamation of the Republic"
+      },
+      "source": {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+        "label": {
+          "en": "Presidency of Brazil: Law 662/1949 (national holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-black-consciousness",
+      "country": "brazil",
+      "start": "2027-11-20",
+      "end": "2027-11-20",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Black Consciousness Day"
+      },
+      "source": {
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
+        "label": {
+          "en": "Presidency of Brazil: Law 14.759/2023"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-christmas",
+      "country": "brazil",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Christmas Day"
+      },
+      "source": {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+        "label": {
+          "en": "Presidency of Brazil: Law 662/1949 (national holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "brazil-reveillon-copacabana",
+      "country": "brazil",
+      "start": "2027-12-31",
+      "end": "2027-12-31",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "brazil/rio-de-janeiro"
+      ],
+      "name": {
+        "en": "Réveillon (New Year's Eve) in Copacabana"
+      },
+      "source": {
+        "url": "https://riotur.rio/evento-calendario/rio-reveillon-2027-palco-rio/",
+        "label": {
+          "en": "Riotur: Rio Réveillon 2027 – Palco Rio"
+        },
+        "checkedOn": "2026-12-01"
+      },
+      "thisYear": {
+        "start": "2026-12-31",
+        "end": "2026-12-31"
+      }
+    },
+    {
+      "id": "colombia-new-year",
+      "country": "colombia",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Day"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-epiphany",
+      "country": "colombia",
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Epiphany holiday (Reyes)"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-guacherna",
+      "country": "colombia",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "colombia/barranquilla"
+      ],
+      "name": {
+        "en": "La Guacherna night parade"
+      },
+      "source": {
+        "url": "https://carnavaldebarranquilla.org/carnaval-de-barranquilla-2027/",
+        "label": {
+          "en": "Carnaval de Barranquilla: Carnaval 2027"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-barranquilla-carnival",
+      "country": "colombia",
+      "start": "2027-02-06",
+      "end": "2027-02-09",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "colombia/barranquilla"
+      ],
+      "name": {
+        "en": "Barranquilla Carnival"
+      },
+      "guide": "colombia/festivals-and-events-colombia",
+      "source": {
+        "url": "https://carnavaldebarranquilla.org/carnaval-de-barranquilla-2027/",
+        "label": {
+          "en": "Carnaval de Barranquilla: Carnaval 2027"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-st-joseph",
+      "country": "colombia",
+      "start": "2027-03-22",
+      "end": "2027-03-22",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "St Joseph's Day holiday"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-popayan-holy-week",
+      "country": "colombia",
+      "start": "2027-03-23",
+      "end": "2027-03-27",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "Popayán, Cauca"
+      ],
+      "name": {
+        "en": "Popayán Holy Week processions"
+      },
+      "source": {
+        "url": "https://www.procesionespopayan.com/programa",
+        "label": {
+          "en": "Fundación Junta Permanente Pro Semana Santa: programme"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-holy-week",
+      "country": "colombia",
+      "start": "2027-03-25",
+      "end": "2027-03-26",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Holy Thursday and Good Friday"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-vallenato-festival",
+      "country": "colombia",
+      "start": "2027-04-28",
+      "end": "2027-05-01",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "Valledupar, Cesar"
+      ],
+      "name": {
+        "en": "Vallenato Legend Festival"
+      },
+      "source": {
+        "url": "https://festivalvallenato.com/el-60-festival-de-la-leyenda-vallenata-sera-del-28-de-abril-al-1-de-mayo-de-2027/",
+        "label": {
+          "en": "Fundación Festival de la Leyenda Vallenata: 60th festival dates"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-labour-day",
+      "country": "colombia",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Labour Day"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-ascension",
+      "country": "colombia",
+      "start": "2027-05-10",
+      "end": "2027-05-10",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Ascension Day holiday"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-corpus-christi",
+      "country": "colombia",
+      "start": "2027-05-31",
+      "end": "2027-05-31",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Corpus Christi holiday"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-sacred-heart",
+      "country": "colombia",
+      "start": "2027-06-07",
+      "end": "2027-06-07",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Sacred Heart holiday"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-st-peter-and-paul",
+      "country": "colombia",
+      "start": "2027-07-05",
+      "end": "2027-07-05",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "St Peter and St Paul holiday"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-independence-day",
+      "country": "colombia",
+      "start": "2027-07-20",
+      "end": "2027-07-20",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Independence Day"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-feria-de-las-flores",
+      "country": "colombia",
+      "start": "2027-08",
+      "end": "2027-08",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "colombia/medellin"
+      ],
+      "name": {
+        "en": "Feria de las Flores (Flower Festival)"
+      },
+      "source": [
+        {
+          "url": "https://colombia.travel/en/medellin",
+          "label": {
+            "en": "ProColombia: Medellín"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.medellin.gov.co/es/proyectos/feria-de-las-flores/",
+          "label": {
+            "en": "Medellín City Hall: Feria de las Flores"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "colombia-battle-of-boyaca",
+      "country": "colombia",
+      "start": "2027-08-07",
+      "end": "2027-08-07",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Battle of Boyacá Day"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-assumption",
+      "country": "colombia",
+      "start": "2027-08-16",
+      "end": "2027-08-16",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Assumption Day holiday"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-dia-de-la-raza",
+      "country": "colombia",
+      "start": "2027-10-18",
+      "end": "2027-10-18",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Columbus Day (Día de la Raza) holiday"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-all-saints",
+      "country": "colombia",
+      "start": "2027-11-01",
+      "end": "2027-11-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "All Saints' Day"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-cartagena-independence",
+      "country": "colombia",
+      "start": "2027-11-15",
+      "end": "2027-11-15",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Independence of Cartagena holiday"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-immaculate-conception",
+      "country": "colombia",
+      "start": "2027-12-08",
+      "end": "2027-12-08",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Immaculate Conception"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-christmas",
+      "country": "colombia",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Christmas Day"
+      },
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0051_1983.htm",
+        "label": {
+          "en": "Colombian Foreign Ministry legal database: Law 51 of 1983 (holidays)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "colombia-feria-de-cali",
+      "country": "colombia",
+      "start": "2027-12-25",
+      "end": "2027-12-30",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "Cali, Valle del Cauca"
+      ],
+      "name": {
+        "en": "Feria de Cali"
+      },
+      "source": {
+        "url": "https://www.feriadecali.com.co/sobre-la-feria/",
+        "label": {
+          "en": "Feria de Cali: about the fair"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-new-year",
+      "country": "mexico",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Day"
+      },
+      "source": {
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+        "label": {
+          "en": "Chamber of Deputies: Federal Labour Law (LFT)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-constitution-day",
+      "country": "mexico",
+      "start": "2027-02-01",
+      "end": "2027-02-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Constitution Day (holiday Monday)"
+      },
+      "source": {
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+        "label": {
+          "en": "Chamber of Deputies: Federal Labour Law (LFT)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-benito-juarez",
+      "country": "mexico",
+      "start": "2027-03-15",
+      "end": "2027-03-15",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Benito Juárez's Birthday (holiday Monday)"
+      },
+      "source": {
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+        "label": {
+          "en": "Chamber of Deputies: Federal Labour Law (LFT)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-holy-week",
+      "country": "mexico",
+      "start": "2027-03-21",
+      "end": "2027-03-28",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Holy Week (Semana Santa)"
+      },
+      "source": {
+        "url": "https://www.usccb.org/resources/2027cal.pdf",
+        "label": {
+          "en": "USCCB: Liturgical Calendar 2027"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-iztapalapa-passion",
+      "country": "mexico",
+      "start": "2027-03-21",
+      "end": "2027-03-28",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "mexico/mexico-city"
+      ],
+      "name": {
+        "en": "Passion Play in Iztapalapa"
+      },
+      "source": [
+        {
+          "url": "https://ich.unesco.org/es/RL/la-representacion-de-la-pasion-muerte-y-resurreccion-de-cristo-en-iztapalapa-02237",
+          "label": {
+            "en": "UNESCO ICH: Passion in Iztapalapa"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.usccb.org/resources/2027cal.pdf",
+          "label": {
+            "en": "USCCB: Liturgical Calendar 2027"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "mexico-labour-day",
+      "country": "mexico",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Labour Day"
+      },
+      "source": {
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+        "label": {
+          "en": "Chamber of Deputies: Federal Labour Law (LFT)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-guelaguetza-1",
+      "country": "mexico",
+      "start": "2027-07-19",
+      "end": "2027-07-19",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "mexico/oaxaca"
+      ],
+      "name": {
+        "en": "Guelaguetza: first Lunes del Cerro"
+      },
+      "guide": "mexico/festivals-and-events-mexico",
+      "source": {
+        "url": "https://www.congresooaxaca.gob.mx/docs65.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Proteccion%2C_acceso_y_difusion_para_la_festividad_de_la_Guelaguetza_del_Edo_de_Oax_%28dto_ref_1419_LXV_Legis_11_may_2023_PO_Extra_12_may_2023%29.pdf",
+        "label": {
+          "en": "Oaxaca State Congress: Guelaguetza law"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-guelaguetza-2",
+      "country": "mexico",
+      "start": "2027-07-26",
+      "end": "2027-07-26",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "mexico/oaxaca"
+      ],
+      "name": {
+        "en": "Guelaguetza: second Lunes del Cerro"
+      },
+      "source": {
+        "url": "https://www.congresooaxaca.gob.mx/docs65.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Proteccion%2C_acceso_y_difusion_para_la_festividad_de_la_Guelaguetza_del_Edo_de_Oax_%28dto_ref_1419_LXV_Legis_11_may_2023_PO_Extra_12_may_2023%29.pdf",
+        "label": {
+          "en": "Oaxaca State Congress: Guelaguetza law"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-independence-day",
+      "country": "mexico",
+      "start": "2027-09-16",
+      "end": "2027-09-16",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Independence Day"
+      },
+      "source": {
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+        "label": {
+          "en": "Chamber of Deputies: Federal Labour Law (LFT)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-day-of-the-dead",
+      "country": "mexico",
+      "start": "2027-11-01",
+      "end": "2027-11-02",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Day of the Dead (Día de Muertos)"
+      },
+      "source": {
+        "url": "https://ich.unesco.org/es/RL/dia-de-muertos-00054",
+        "label": {
+          "en": "UNESCO ICH: Day of the Dead"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-revolution-day",
+      "country": "mexico",
+      "start": "2027-11-15",
+      "end": "2027-11-15",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Revolution Day (holiday Monday)"
+      },
+      "source": {
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+        "label": {
+          "en": "Chamber of Deputies: Federal Labour Law (LFT)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-virgin-of-guadalupe",
+      "country": "mexico",
+      "start": "2027-12-12",
+      "end": "2027-12-12",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "mexico/mexico-city"
+      ],
+      "name": {
+        "en": "Feast of the Virgin of Guadalupe"
+      },
+      "source": {
+        "url": "https://mexicocity.cdmx.gob.mx/venues/new-basilica-santa-maria-de-guadalupe/?lang=es",
+        "label": {
+          "en": "Mexico City Tourism: Basilica of Guadalupe"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "mexico-christmas",
+      "country": "mexico",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Christmas Day"
+      },
+      "source": {
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+        "label": {
+          "en": "Chamber of Deputies: Federal Labour Law (LFT)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "costa-rica-new-year",
+      "country": "costa-rica",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Day"
+      },
+      "source": [
+        {
+          "url": "https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf",
+          "label": {
+            "en": "Ministry of Labour (MTSS): Labour Code"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.tec.ac.cr/vacaciones-dias-asueto-2027",
+          "label": {
+            "en": "Costa Rica Institute of Technology: 2027 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-fiestas-de-palmares",
+      "country": "costa-rica",
+      "start": "2027-01-14",
+      "end": "2027-01-25",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "Palmares, Alajuela"
+      ],
+      "name": {
+        "en": "Fiestas de Palmares"
+      },
+      "guide": "costa-rica/festivals-and-events-costa-rica",
+      "source": {
+        "url": "https://www.fiestaspalmares.org/",
+        "label": {
+          "en": "Asociación Cívica Palmareña: Fiestas Palmares 2027"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "costa-rica-holy-week",
+      "country": "costa-rica",
+      "start": "2027-03-25",
+      "end": "2027-03-26",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Holy Thursday and Good Friday"
+      },
+      "source": [
+        {
+          "url": "https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf",
+          "label": {
+            "en": "Ministry of Labour (MTSS): Labour Code"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.tec.ac.cr/vacaciones-dias-asueto-2027",
+          "label": {
+            "en": "Costa Rica Institute of Technology: 2027 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-juan-santamaria",
+      "country": "costa-rica",
+      "start": "2027-04-11",
+      "end": "2027-04-11",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Juan Santamaría Day"
+      },
+      "source": [
+        {
+          "url": "https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf",
+          "label": {
+            "en": "Ministry of Labour (MTSS): Labour Code"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.tec.ac.cr/vacaciones-dias-asueto-2027",
+          "label": {
+            "en": "Costa Rica Institute of Technology: 2027 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-labour-day",
+      "country": "costa-rica",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Labour Day"
+      },
+      "source": [
+        {
+          "url": "https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf",
+          "label": {
+            "en": "Ministry of Labour (MTSS): Labour Code"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.tec.ac.cr/vacaciones-dias-asueto-2027",
+          "label": {
+            "en": "Costa Rica Institute of Technology: 2027 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-guanacaste-day",
+      "country": "costa-rica",
+      "start": "2027-07-25",
+      "end": "2027-07-25",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Annexation of Nicoya (Guanacaste Day)"
+      },
+      "source": [
+        {
+          "url": "https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf",
+          "label": {
+            "en": "Ministry of Labour (MTSS): Labour Code"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.tec.ac.cr/vacaciones-dias-asueto-2027",
+          "label": {
+            "en": "Costa Rica Institute of Technology: 2027 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-virgen-de-los-angeles",
+      "country": "costa-rica",
+      "start": "2027-08-02",
+      "end": "2027-08-02",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Our Lady of the Angels Day"
+      },
+      "source": [
+        {
+          "url": "https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf",
+          "label": {
+            "en": "Ministry of Labour (MTSS): Labour Code"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.tec.ac.cr/vacaciones-dias-asueto-2027",
+          "label": {
+            "en": "Costa Rica Institute of Technology: 2027 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-mothers-day",
+      "country": "costa-rica",
+      "start": "2027-08-15",
+      "end": "2027-08-15",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Mother's Day (Assumption)"
+      },
+      "source": [
+        {
+          "url": "https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf",
+          "label": {
+            "en": "Ministry of Labour (MTSS): Labour Code"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.tec.ac.cr/vacaciones-dias-asueto-2027",
+          "label": {
+            "en": "Costa Rica Institute of Technology: 2027 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-black-culture-day",
+      "country": "costa-rica",
+      "start": "2027-08-31",
+      "end": "2027-08-31",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "Puerto Limón, Limón"
+      ],
+      "name": {
+        "en": "Afro-Costa Rican Culture Day and Grand Parade"
+      },
+      "source": [
+        {
+          "url": "https://www.tec.ac.cr/vacaciones-dias-asueto-2027",
+          "label": {
+            "en": "Costa Rica Institute of Technology: 2027 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.visitcostarica.com/sites/default/files/2024-09/CARIBE_INGLES.pdf",
+          "label": {
+            "en": "Costa Rica Tourism Board: Caribbean guide"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-independence-day",
+      "country": "costa-rica",
+      "start": "2027-09-15",
+      "end": "2027-09-15",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Independence Day"
+      },
+      "source": [
+        {
+          "url": "https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf",
+          "label": {
+            "en": "Ministry of Labour (MTSS): Labour Code"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.tec.ac.cr/vacaciones-dias-asueto-2027",
+          "label": {
+            "en": "Costa Rica Institute of Technology: 2027 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-limon-carnival",
+      "country": "costa-rica",
+      "start": "2027-10",
+      "end": "2027-10",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "Puerto Limón, Limón"
+      ],
+      "name": {
+        "en": "Limón Carnival"
+      },
+      "source": [
+        {
+          "url": "https://www.visitcostarica.com/sites/default/files/2024-09/CARIBE_INGLES.pdf",
+          "label": {
+            "en": "Costa Rica Tourism Board: Caribbean guide"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://es.visitcostarica.com/things-to-do/events-and-festivals",
+          "label": {
+            "en": "Costa Rica Tourism Board: events and festivals"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-fiestas-de-zapote",
+      "country": "costa-rica",
+      "start": "2027-12",
+      "end": "2027-12",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "costa-rica/san-jose"
+      ],
+      "name": {
+        "en": "Fiestas de Zapote (year-end fair)"
+      },
+      "source": {
+        "url": "https://es.visitcostarica.com/things-to-do/events-and-festivals",
+        "label": {
+          "en": "Costa Rica Tourism Board: events and festivals"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "costa-rica-abolition-of-army",
+      "country": "costa-rica",
+      "start": "2027-12-01",
+      "end": "2027-12-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Abolition of the Army Day"
+      },
+      "source": [
+        {
+          "url": "https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf",
+          "label": {
+            "en": "Ministry of Labour (MTSS): Labour Code"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.tec.ac.cr/vacaciones-dias-asueto-2027",
+          "label": {
+            "en": "Costa Rica Institute of Technology: 2027 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-christmas",
+      "country": "costa-rica",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Christmas Day"
+      },
+      "source": [
+        {
+          "url": "https://www.mtss.go.cr/elministerio/marco-legal/documentos/codigo_trabajo_cr.pdf",
+          "label": {
+            "en": "Ministry of Labour (MTSS): Labour Code"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.tec.ac.cr/vacaciones-dias-asueto-2027",
+          "label": {
+            "en": "Costa Rica Institute of Technology: 2027 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "ecuador-new-year",
+      "country": "ecuador",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Day"
+      },
+      "source": {
+        "url": "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "label": {
+          "en": "Government of Ecuador: national holidays 2025-2030"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-ambato-fruit-flowers",
+      "country": "ecuador",
+      "start": "2027-02",
+      "end": "2027-02",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "Ambato, Tungurahua"
+      ],
+      "name": {
+        "en": "Fiesta de la Fruta y de las Flores"
+      },
+      "source": [
+        {
+          "url": "https://www.ecuadorencifras.gob.ec/institucional/frutas-flores-y-empleo-el-carnaval-que-impulsa-la-economia-local-en-ecuador/",
+          "label": {
+            "en": "INEC: the Ambato carnival of fruit and flowers"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://fiestasdeambato.com/",
+          "label": {
+            "en": "Fiesta de la Fruta y de las Flores committee: official site"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "ecuador-carnival",
+      "country": "ecuador",
+      "start": "2027-02-08",
+      "end": "2027-02-09",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Carnival"
+      },
+      "source": {
+        "url": "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "label": {
+          "en": "Government of Ecuador: national holidays 2025-2030"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-good-friday",
+      "country": "ecuador",
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Good Friday"
+      },
+      "source": {
+        "url": "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "label": {
+          "en": "Government of Ecuador: national holidays 2025-2030"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-labour-day",
+      "country": "ecuador",
+      "start": "2027-04-30",
+      "end": "2027-04-30",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Labour Day (observed)"
+      },
+      "source": {
+        "url": "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "label": {
+          "en": "Government of Ecuador: national holidays 2025-2030"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-battle-of-pichincha",
+      "country": "ecuador",
+      "start": "2027-05-24",
+      "end": "2027-05-24",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Battle of Pichincha"
+      },
+      "source": {
+        "url": "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "label": {
+          "en": "Government of Ecuador: national holidays 2025-2030"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-inti-raymi-peguche",
+      "country": "ecuador",
+      "start": "2027-06-22",
+      "end": "2027-06-22",
+      "status": "expected",
+      "busy": false,
+      "where": [
+        "ecuador/otavalo"
+      ],
+      "name": {
+        "en": "Inti Raymi at Peguche"
+      },
+      "source": {
+        "url": "https://www.otavalo.gob.ec/gestoresculturales/inti-jatun-raymi-la-pachamanca-el-temascal/",
+        "label": {
+          "en": "Municipality of Otavalo: Inti Jatun Raymi"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-independence-day",
+      "country": "ecuador",
+      "start": "2027-08-09",
+      "end": "2027-08-09",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "First Cry of Independence (observed)"
+      },
+      "source": {
+        "url": "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "label": {
+          "en": "Government of Ecuador: national holidays 2025-2030"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-mama-negra-september",
+      "country": "ecuador",
+      "start": "2027-09-24",
+      "end": "2027-09-28",
+      "status": "expected",
+      "busy": false,
+      "where": [
+        "Latacunga, Cotopaxi"
+      ],
+      "name": {
+        "en": "Mama Negra (September, Latacunga)"
+      },
+      "source": {
+        "url": "https://www.patrimoniocultural.gob.ec/fiesta-de-la-mama-negra-o-fiesta-de-la-capitania/",
+        "label": {
+          "en": "INPC: Mama Negra (Fiesta de la Capitanía)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-guayaquil-independence",
+      "country": "ecuador",
+      "start": "2027-10-08",
+      "end": "2027-10-08",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Guayaquil Independence (observed)"
+      },
+      "source": {
+        "url": "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "label": {
+          "en": "Government of Ecuador: national holidays 2025-2030"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-mama-negra-november",
+      "country": "ecuador",
+      "start": "2027-11",
+      "end": "2027-11",
+      "status": "expected",
+      "busy": false,
+      "where": [
+        "Latacunga, Cotopaxi"
+      ],
+      "name": {
+        "en": "Mama Negra (November, Latacunga)"
+      },
+      "source": {
+        "url": "https://www.patrimoniocultural.gob.ec/fiesta-de-la-mama-negra-o-fiesta-de-la-capitania/",
+        "label": {
+          "en": "INPC: Mama Negra (Fiesta de la Capitanía)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-difuntos-cuenca",
+      "country": "ecuador",
+      "start": "2027-11-01",
+      "end": "2027-11-02",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Day of the Dead and Cuenca Independence"
+      },
+      "source": {
+        "url": "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "label": {
+          "en": "Government of Ecuador: national holidays 2025-2030"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-fiestas-de-quito",
+      "country": "ecuador",
+      "start": "2027-12-01",
+      "end": "2027-12-06",
+      "status": "expected",
+      "busy": false,
+      "where": [
+        "ecuador/quito"
+      ],
+      "name": {
+        "en": "Fiestas de Quito (founding week)"
+      },
+      "source": {
+        "url": "https://visitquito.ec/es/quito-es-cultura-quito-es-fiesta/",
+        "label": {
+          "en": "Quito Turismo: Quito es cultura, Quito es fiesta"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "ecuador-christmas",
+      "country": "ecuador",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Christmas Day"
+      },
+      "source": {
+        "url": "https://www.produccion.gob.ec/wp-content/uploads/2026/11/Calendario-feriados-nacionales-2025-2030-1.pdf",
+        "label": {
+          "en": "Government of Ecuador: national holidays 2025-2030"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-new-year",
+      "country": "bolivia",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "status": "provisional",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Day"
+      },
+      "source": {
+        "url": "https://mintrabajo.gob.bo/wp-content/uploads/2025/12/COMUNICADO-DGTHSO-045-2025.pdf",
+        "label": {
+          "en": "Ministry of Labour of Bolivia: communiqué DGTHSO-045/2025 on the New Year holiday"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-plurinational-state-day",
+      "country": "bolivia",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "status": "provisional",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Plurinational State Foundation Day"
+      },
+      "source": {
+        "url": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf",
+        "label": {
+          "en": "Government of Bolivia: Supreme Decree 5521, 2026 holiday calendar"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-alasita",
+      "country": "bolivia",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "bolivia/la-paz"
+      ],
+      "name": {
+        "en": "Alasita fair (La Paz)"
+      },
+      "source": {
+        "url": "https://www.unesco.org/archives/multimedia/document-4663",
+        "label": {
+          "en": "Bolivian Ministry of Culture (UNESCO archive): Alasita rituals in La Paz"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-oruro-carnival",
+      "country": "bolivia",
+      "start": "2027-02",
+      "end": "2027-02",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "Oruro"
+      ],
+      "name": {
+        "en": "Oruro Carnival"
+      },
+      "source": [
+        {
+          "url": "https://ich.unesco.org/en/RL/carnival-of-oruro-00003",
+          "label": {
+            "en": "UNESCO: Carnival of Oruro"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://carnaval.gamo.gob.bo/",
+          "label": {
+            "en": "Municipality of Oruro: Carnaval de Oruro 2027 portal"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "bolivia-carnival",
+      "country": "bolivia",
+      "start": "2027-02-08",
+      "end": "2027-02-09",
+      "status": "provisional",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Carnival Monday and Tuesday"
+      },
+      "source": {
+        "url": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf",
+        "label": {
+          "en": "Government of Bolivia: Supreme Decree 5521, 2026 holiday calendar"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-good-friday",
+      "country": "bolivia",
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "status": "provisional",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Good Friday"
+      },
+      "source": {
+        "url": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf",
+        "label": {
+          "en": "Government of Bolivia: Supreme Decree 5521, 2026 holiday calendar"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-gran-poder",
+      "country": "bolivia",
+      "start": "2027-05",
+      "end": "2027-06",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "bolivia/la-paz"
+      ],
+      "name": {
+        "en": "Gran Poder (La Paz)"
+      },
+      "source": {
+        "url": "https://ich.unesco.org/en/RL/the-festival-of-the-santisima-trinidad-del-senor-jesus-del-gran-poder-in-the-city-of-la-paz-01389",
+        "label": {
+          "en": "UNESCO: Festival of the Señor Jesús del Gran Poder"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-labour-day",
+      "country": "bolivia",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "status": "provisional",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Labour Day"
+      },
+      "source": {
+        "url": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf",
+        "label": {
+          "en": "Government of Bolivia: Supreme Decree 5521, 2026 holiday calendar"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-corpus-christi",
+      "country": "bolivia",
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "status": "provisional",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Corpus Christi"
+      },
+      "source": {
+        "url": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf",
+        "label": {
+          "en": "Government of Bolivia: Supreme Decree 5521, 2026 holiday calendar"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-andean-new-year",
+      "country": "bolivia",
+      "start": "2027-06-21",
+      "end": "2027-06-21",
+      "status": "provisional",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Andean Amazonian New Year (Willkakuti)"
+      },
+      "source": {
+        "url": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf",
+        "label": {
+          "en": "Government of Bolivia: Supreme Decree 5521, 2026 holiday calendar"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-independence-day",
+      "country": "bolivia",
+      "start": "2027-08-06",
+      "end": "2027-08-06",
+      "status": "provisional",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Independence Day"
+      },
+      "source": {
+        "url": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf",
+        "label": {
+          "en": "Government of Bolivia: Supreme Decree 5521, 2026 holiday calendar"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-all-souls",
+      "country": "bolivia",
+      "start": "2027-11-02",
+      "end": "2027-11-02",
+      "status": "provisional",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "All Souls' Day"
+      },
+      "source": {
+        "url": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf",
+        "label": {
+          "en": "Government of Bolivia: Supreme Decree 5521, 2026 holiday calendar"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "bolivia-christmas",
+      "country": "bolivia",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "status": "provisional",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Christmas Day"
+      },
+      "source": {
+        "url": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf",
+        "label": {
+          "en": "Government of Bolivia: Supreme Decree 5521, 2026 holiday calendar"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-new-year",
+      "country": "guatemala",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Day"
+      },
+      "source": {
+        "url": "https://mcd.gob.gt/wp-content/uploads/2013/07/codigo-de-trabajo.pdf",
+        "label": {
+          "en": "Ministry of Culture of Guatemala: Labour Code (Decree 1441)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-holy-week-antigua",
+      "country": "guatemala",
+      "start": "2027-03-21",
+      "end": "2027-03-28",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "guatemala/antigua-guatemala"
+      ],
+      "name": {
+        "en": "Holy Week processions in Antigua"
+      },
+      "guide": "guatemala/festivals-and-events-guatemala",
+      "source": [
+        {
+          "url": "https://ich.unesco.org/en/RL/holy-week-in-guatemala-01854",
+          "label": {
+            "en": "UNESCO ICH: Holy Week in Guatemala"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.usccb.org/resources/2027cal.pdf",
+          "label": {
+            "en": "USCCB: Liturgical Calendar 2027"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "guatemala-holy-week-holidays",
+      "country": "guatemala",
+      "start": "2027-03-25",
+      "end": "2027-03-27",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Holy Thursday to Holy Saturday"
+      },
+      "source": {
+        "url": "https://mcd.gob.gt/wp-content/uploads/2013/07/codigo-de-trabajo.pdf",
+        "label": {
+          "en": "Ministry of Culture of Guatemala: Labour Code (Decree 1441)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-labour-day",
+      "country": "guatemala",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Labour Day"
+      },
+      "source": {
+        "url": "https://mcd.gob.gt/wp-content/uploads/2013/07/codigo-de-trabajo.pdf",
+        "label": {
+          "en": "Ministry of Culture of Guatemala: Labour Code (Decree 1441)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-army-day",
+      "country": "guatemala",
+      "start": "2027-06-28",
+      "end": "2027-06-28",
+      "status": "provisional",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Army Day holiday (moved to Monday)"
+      },
+      "source": [
+        {
+          "url": "https://mcd.gob.gt/wp-content/uploads/2013/07/codigo-de-trabajo.pdf",
+          "label": {
+            "en": "Ministry of Culture of Guatemala: Labour Code (Decree 1441)"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://agn.gt/asuetos-y-feriados-en-guatemala-para-el-2026/",
+          "label": {
+            "en": "AGN (government news agency): 2026 holidays"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "guatemala-independence-torches",
+      "country": "guatemala",
+      "start": "2027-09-14",
+      "end": "2027-09-14",
+      "status": "expected",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Independence torch runs"
+      },
+      "source": {
+        "url": "https://noticias.mcd.gob.gt/2026/08/27/antorchas-seguras-cinco-puntos-para-encender-el-fuego-patrio-este-14-de-septiembre/",
+        "label": {
+          "en": "Ministry of Culture and Sports: Antorchas Seguras 2026"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-independence-day",
+      "country": "guatemala",
+      "start": "2027-09-15",
+      "end": "2027-09-15",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Independence Day"
+      },
+      "source": {
+        "url": "https://mcd.gob.gt/wp-content/uploads/2013/07/codigo-de-trabajo.pdf",
+        "label": {
+          "en": "Ministry of Culture of Guatemala: Labour Code (Decree 1441)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-revolution-day",
+      "country": "guatemala",
+      "start": "2027-10-20",
+      "end": "2027-10-20",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Revolution Day"
+      },
+      "source": {
+        "url": "https://mcd.gob.gt/wp-content/uploads/2013/07/codigo-de-trabajo.pdf",
+        "label": {
+          "en": "Ministry of Culture of Guatemala: Labour Code (Decree 1441)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-all-saints",
+      "country": "guatemala",
+      "start": "2027-11-01",
+      "end": "2027-11-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "All Saints' Day"
+      },
+      "source": {
+        "url": "https://mcd.gob.gt/wp-content/uploads/2013/07/codigo-de-trabajo.pdf",
+        "label": {
+          "en": "Ministry of Culture of Guatemala: Labour Code (Decree 1441)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-giant-kites",
+      "country": "guatemala",
+      "start": "2027-11-01",
+      "end": "2027-11-01",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "Sumpango, Sacatepéquez",
+        "Santiago Sacatepéquez"
+      ],
+      "name": {
+        "en": "Giant Kite Festival (Barriletes Gigantes)"
+      },
+      "source": {
+        "url": "https://mcd.gob.gt/tecnica-de-elaboracion-de-los-barriletes-gigantes-de-santiago-y-sumpango-sacatepequez/",
+        "label": {
+          "en": "Ministry of Culture and Sports: giant kites of Santiago and Sumpango"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-burning-of-the-devil",
+      "country": "guatemala",
+      "start": "2027-12-07",
+      "end": "2027-12-07",
+      "status": "expected",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Burning of the Devil (Quema del Diablo)"
+      },
+      "source": {
+        "url": "https://noticias.mcd.gob.gt/2024/12/07/tradicion-de-siglos-sigue-ardiendo-con-fuegos-mas-modernos/",
+        "label": {
+          "en": "Ministry of Culture and Sports: Quema del Diablo"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-santo-tomas-chichicastenango",
+      "country": "guatemala",
+      "start": "2027-12-21",
+      "end": "2027-12-21",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "guatemala/chichicastenango"
+      ],
+      "name": {
+        "en": "Feast of Santo Tomás, Chichicastenango"
+      },
+      "source": {
+        "url": "https://portal.segeplan.gob.gt/segeplan/wp-content/uploads/2024/02/14_PDD_QUICHE.pdf",
+        "label": {
+          "en": "SEGEPLAN: Quiché departmental development plan"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-christmas",
+      "country": "guatemala",
+      "start": "2027-12-24",
+      "end": "2027-12-25",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Christmas Eve (from noon) and Christmas"
+      },
+      "source": {
+        "url": "https://mcd.gob.gt/wp-content/uploads/2013/07/codigo-de-trabajo.pdf",
+        "label": {
+          "en": "Ministry of Culture of Guatemala: Labour Code (Decree 1441)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "guatemala-new-years-eve",
+      "country": "guatemala",
+      "start": "2027-12-31",
+      "end": "2027-12-31",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Eve (from noon)"
+      },
+      "source": {
+        "url": "https://mcd.gob.gt/wp-content/uploads/2013/07/codigo-de-trabajo.pdf",
+        "label": {
+          "en": "Ministry of Culture of Guatemala: Labour Code (Decree 1441)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-boquete-flower-fair",
+      "country": "panama",
+      "start": "2027-01",
+      "end": "2027-01",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "panama/boquete"
+      ],
+      "name": {
+        "en": "Boquete Flower and Coffee Fair"
+      },
+      "source": {
+        "url": "https://www.atp.gob.pa/wp-content/uploads/2023/01/FERIAS-Y-FESTIVALES-2023-1.pdf",
+        "label": {
+          "en": "Tourism Authority of Panama: fairs and festivals 2023"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-new-year",
+      "country": "panama",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "New Year's Day"
+      },
+      "source": {
+        "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
+        "label": {
+          "en": "National Assembly of Panama: Law 28 of 2015 (Labour Code Art. 46-47)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-martyrs-day",
+      "country": "panama",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Martyrs' Day"
+      },
+      "source": {
+        "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
+        "label": {
+          "en": "National Assembly of Panama: Law 28 of 2015 (Labour Code Art. 46-47)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-carnival",
+      "country": "panama",
+      "start": "2027-02-06",
+      "end": "2027-02-09",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "Las Tablas, Los Santos",
+        "panama/panama-city"
+      ],
+      "name": {
+        "en": "Carnival"
+      },
+      "guide": "panama/festivals-and-events-panama",
+      "source": [
+        {
+          "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
+          "label": {
+            "en": "National Assembly of Panama: Law 28 of 2015 (Labour Code Art. 46-47)"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://mupa.gob.pa/alcaldia-de-panama-emite-decreto-que-regula-el-festival-carnavalistico-volumen-caribe-2026/",
+          "label": {
+            "en": "Panama City Hall: Volumen Caribe 2026 carnival decree"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "panama-carnival-tuesday",
+      "country": "panama",
+      "start": "2027-02-09",
+      "end": "2027-02-09",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Carnival Tuesday (public holiday)"
+      },
+      "source": {
+        "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
+        "label": {
+          "en": "National Assembly of Panama: Law 28 of 2015 (Labour Code Art. 46-47)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-good-friday",
+      "country": "panama",
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Good Friday"
+      },
+      "source": {
+        "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
+        "label": {
+          "en": "National Assembly of Panama: Law 28 of 2015 (Labour Code Art. 46-47)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-labour-day",
+      "country": "panama",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Labour Day"
+      },
+      "source": {
+        "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
+        "label": {
+          "en": "National Assembly of Panama: Law 28 of 2015 (Labour Code Art. 46-47)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-corpus-christi-la-villa",
+      "country": "panama",
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "status": "expected",
+      "busy": false,
+      "where": [
+        "La Villa de Los Santos, Los Santos"
+      ],
+      "name": {
+        "en": "Corpus Christi in La Villa de Los Santos"
+      },
+      "source": [
+        {
+          "url": "https://micultura.gob.pa/2025/06/21/panama-celebra-con-fe-y-tradicion-el-corpus-christi-en-todo-el-pais/",
+          "label": {
+            "en": "Ministry of Culture: Corpus Christi across Panama"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://www.usccb.org/resources/2027cal.pdf",
+          "label": {
+            "en": "USCCB: Liturgical Calendar 2027"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "panama-mejorana-festival",
+      "country": "panama",
+      "start": "2027-09",
+      "end": "2027-09",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "Guararé, Los Santos"
+      ],
+      "name": {
+        "en": "National Mejorana Festival"
+      },
+      "source": {
+        "url": "https://micultura.gob.pa/en/2026/09/16/ministerio-de-cultura-respalda-el-festival-nacional-de-la-mejorana-de-guarare/",
+        "label": {
+          "en": "Ministry of Culture: National Mejorana Festival 2026"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-black-christ-portobelo",
+      "country": "panama",
+      "start": "2027-10-21",
+      "end": "2027-10-21",
+      "status": "expected",
+      "busy": true,
+      "where": [
+        "Portobelo, Colón"
+      ],
+      "name": {
+        "en": "Black Christ Festival (Portobelo)"
+      },
+      "source": {
+        "url": "https://www.tourismpanama.com/places-to-visit/portobelo/",
+        "label": {
+          "en": "Tourism Panama: Portobelo"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-fiestas-patrias",
+      "country": "panama",
+      "start": "2027-11-03",
+      "end": "2027-11-05",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Fiestas Patrias: 3–5 November"
+      },
+      "guide": "panama/festivals-and-events-panama",
+      "source": [
+        {
+          "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
+          "label": {
+            "en": "National Assembly of Panama: Law 28 of 2015 (Labour Code Art. 46-47)"
+          },
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://embajadadepanamaenespana.gob.pa/fechas-importantes/",
+          "label": {
+            "en": "Embassy of Panama in Spain: important dates"
+          },
+          "checkedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "panama-los-santos-uprising",
+      "country": "panama",
+      "start": "2027-11-10",
+      "end": "2027-11-10",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "First Call for Independence (La Villa)"
+      },
+      "source": {
+        "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
+        "label": {
+          "en": "National Assembly of Panama: Law 28 of 2015 (Labour Code Art. 46-47)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-independence-from-spain",
+      "country": "panama",
+      "start": "2027-11-28",
+      "end": "2027-11-29",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Independence from Spain"
+      },
+      "source": {
+        "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
+        "label": {
+          "en": "National Assembly of Panama: Law 28 of 2015 (Labour Code Art. 46-47)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-mothers-day",
+      "country": "panama",
+      "start": "2027-12-08",
+      "end": "2027-12-08",
+      "status": "confirmed",
+      "busy": false,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Mothers' Day"
+      },
+      "source": {
+        "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
+        "label": {
+          "en": "National Assembly of Panama: Law 28 of 2015 (Labour Code Art. 46-47)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    },
+    {
+      "id": "panama-christmas",
+      "country": "panama",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "status": "confirmed",
+      "busy": true,
+      "where": [
+        "*"
+      ],
+      "name": {
+        "en": "Christmas Day"
+      },
+      "source": {
+        "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
+        "label": {
+          "en": "National Assembly of Panama: Law 28 of 2015 (Labour Code Art. 46-47)"
+        },
+        "checkedOn": "2026-12-01"
+      }
+    }
+  ]
 }

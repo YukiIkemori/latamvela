@@ -1,13 +1,13 @@
 {
   "path": "latin-america-entry-requirements",
-  "modifiedAt": "2026-11-29",
+  "modifiedAt": "2026-12-01",
   "langs": {
     "en": {
-      "nav": "Middle East entry rules at a glance",
-      "title": "Middle East entry requirements 2027: visa rules country by country",
-      "description": "Visa, e-visa, arrival and passport rules for UK, EU, Norwegian and Swiss passports, country by country across the Middle East and North Africa. See each guide for exceptions.",
-      "heading": "Middle East entry requirements at a glance",
-      "intro": "Entry rules for UK, EU, Norwegian and Swiss passport holders, country by country across the Middle East and North Africa: whether you need a visa or an e-visa, how long you can stay, what to file before you fly and how long your passport must be valid. Nationality coverage varies by row. Each row comes from our full entry guide for that country, checked against official sources.",
+      "nav": "Latin America entry rules at a glance",
+      "title": "Latin America entry requirements 2027: visa rules for {countries} countries",
+      "description": "Visa, online forms, yellow fever and passport rules for UK, EU, Norwegian and Swiss passports in {countries} Latin American countries, plus US, Canadian and Australian passports. See each guide for exceptions.",
+      "heading": "Latin America entry requirements at a glance",
+      "intro": "Entry rules for UK, EU, Norwegian and Swiss passport holders in {countries} Latin American countries: whether you need a visa, how long you can stay, what to file or carry before you fly, including yellow-fever certificates, and how long your passport must be valid. A second table covers US, Canadian and Australian passports. Each row comes from our full entry guide for that country, checked against official sources.",
       "how": "Entry rules depend on your exact nationality and passport, and they change. Use this table to see where you need to act, then open the country's guide for the full rules, fees and exceptions, and check the official site before you book. Coverage varies by row. If your Icelandic, Liechtenstein or other passport is not covered by a row, start from the guide and check its official nationality list.",
       "kindLabels": {
         "free": "Visa-free",
@@ -16,8 +16,8 @@
       },
       "kindText": {
         "free": "No visa for these passports for a short tourist visit.",
-        "mixed": "Visa-free for some European passports; others need a visa or an online authorisation.",
-        "visa": "Every passport in this group needs a visa, a visa on arrival or an online authorisation."
+        "mixed": "Visa-free for some of these passports; others need a visa or an online authorisation.",
+        "visa": "Every passport in this group needs a visa or an online authorisation."
       },
       "colCountry": "Country",
       "colVisa": "Visa and stay (UK, EU, Norwegian and Swiss passports)",
@@ -25,9 +25,9 @@
       "colPassport": "Passport",
       "seeGuide": "See the guide",
       "guideLink": "Full guide",
-      "articleLink": "Compare country by country: Middle East entry requirements at a glance",
-      "frontTitle": "Visa rules country by country, one table",
-      "frontText": "Where UK, EU, Norwegian and Swiss passports need a visa, an online authorisation or an arrival card, and how long you can stay. See each row and guide for nationality exceptions.",
+      "articleLink": "Compare all {countries} countries: Latin America entry requirements at a glance",
+      "frontTitle": "Visa rules for {countries} countries, one table",
+      "frontText": "Where UK, EU, Norwegian, Swiss, US, Canadian and Australian passports need a visa or an online form, how long you can stay and when a yellow-fever certificate is asked for.",
       "frontButton": "Compare entry rules",
       "officialLink": "Official source"
     },
@@ -438,5 +438,182 @@
       "officialLink": "Sursă oficială"
     }
   },
-  "rows": []
+  "rows": [
+    {
+      "country": "peru",
+      "guide": "entry-peru",
+      "kind": "free",
+      "checkedOn": "2026-12-01",
+      "visa": {
+        "en": "No visa for UK, EU, Norwegian or Swiss passports. Most EU, Norwegian and Swiss passports get up to 90 days in each 180-day period from first entry. UK and Irish passports get 90 days, which can be extended once for the same period within 365 days of first entry."
+      },
+      "before": {
+        "en": "Nothing to file for a tourist visit. At airports your entry is recorded digitally (virtual TAM); check the stay granted online. At a land border, get an entry stamp. Officers may ask for an onward ticket, accommodation details and proof of funds."
+      },
+      "passport": {
+        "en": "Valid for at least six months from the date you arrive."
+      },
+      "official": "https://cdn.www.gob.pe/uploads/document/file/10954395/2315744-requerimientos-y-exoneracion-de-visas-para-ciudadanos-extranjeros-que-cuenten-con-pasaportes-ordinarios.pdf?v=1794496901"
+    },
+    {
+      "country": "chile",
+      "guide": "entry-chile",
+      "kind": "free",
+      "checkedOn": "2026-12-01",
+      "visa": {
+        "en": "No visa for UK, EU, Norwegian or Swiss passports: up to 90 days. Before your tourist card expires, you can apply online to the migration service (SERMIG) for one extension of up to 90 days. It costs the equivalent of USD 100."
+      },
+      "before": {
+        "en": "Nothing to file for the mainland. Keep the tourist card you get on arrival and hand it in when you leave. Have proof of funds ready if asked. Declare food on the SAG agricultural declaration. For Rapa Nui (Easter Island), file the island entry form and carry a return ticket and a SERNATUR-registered booking."
+      },
+      "passport": {
+        "en": "Valid for your whole stay: the permit to stay cannot run past the passport's expiry date. UK advice: the expiry date must be after the day you leave Chile."
+      },
+      "official": "https://www.consulado.gob.cl/consulados/site/docs/20190220/20190220161313/cuadro_de_visas_corregido060326.pdf"
+    },
+    {
+      "country": "argentina",
+      "guide": "entry-argentina",
+      "kind": "free",
+      "checkedOn": "2026-12-01",
+      "visa": {
+        "en": "No visa for UK, EU, Norwegian or Swiss passports: up to 90 days. Migraciones can extend a tourist stay once for a similar period. Apply at a migration office in the last 10 days of your stay."
+      },
+      "before": {
+        "en": "Take medical or travel insurance. The insurance declaration in the 2025 decree is not being requested yet. But public hospitals treat foreigners without insurance only in emergencies, unless they pay. Officials may ask for a return ticket and proof of funds. Passports are no longer stamped on entry."
+      },
+      "passport": {
+        "en": "UK advice: valid for the whole proposed stay."
+      },
+      "official": "https://esuec.cancilleria.gob.ar/userfiles/v7/Visa%20requirements%20for%20regular%20passports_0.pdf"
+    },
+    {
+      "country": "brazil",
+      "guide": "entry-brazil",
+      "kind": "free",
+      "checkedOn": "2026-12-01",
+      "visa": {
+        "en": "No visa for UK, EU, Norwegian or Swiss passports: up to 90 days. For EU passports other than Irish, and for Swiss passports, the 90 days count within any 180-day period."
+      },
+      "before": {
+        "en": "Nothing to file for a tourist visit. Make sure your passport is stamped on arrival; without a stamp you may be fined when you leave. Irish advice: have proof of funds, a return ticket and your first night's booking. Brazil does not require yellow-fever proof for entry."
+      },
+      "passport": {
+        "en": "UK and Irish advice: valid for at least six months from the date you arrive."
+      },
+      "official": "https://www2.camara.leg.br/legin/fed/decret/2012/decreto-7821-5-outubro-2012-774312-publicacaooriginal-137774-pe.html"
+    },
+    {
+      "country": "colombia",
+      "guide": "entry-colombia",
+      "kind": "free",
+      "checkedOn": "2026-12-01",
+      "visa": {
+        "en": "No visa for UK, EU, Norwegian or Swiss passports. A short stay is under 90 days, and the immigration officer decides how long you get. Migración Colombia can extend it, up to 180 days in a calendar year."
+      },
+      "before": {
+        "en": "Check-Mig, the online migration form, is free and optional (72 hours to one hour before travel). Carry proof of onward or return travel within 90 days. You need a yellow-fever certificate only if arriving from Angola, the DR Congo or Uganda. Some parks and high-risk areas require vaccination ten days before."
+      },
+      "passport": {
+        "en": "Valid on entry. Colombian authorities recommend six months beyond your departure date."
+      },
+      "official": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5488_2022.htm"
+    },
+    {
+      "country": "mexico",
+      "guide": "entry-mexico",
+      "kind": "free",
+      "checkedOn": "2026-12-01",
+      "visa": {
+        "en": "No visa for UK, EU, Norwegian or Swiss passports: up to 180 days. The officer sets the number of days on the stamp or e-gate slip. Canada's advice says the stay cannot be extended from inside Mexico."
+      },
+      "before": {
+        "en": "By air, entry is recorded digitally; download the record (FMMd) from the INM portal within 60 days and keep any e-gate slip. By land, fill in the FMM form. Quintana Roo (Cancún, Tulum) charges a separate visitor tax (Visitax); show proof when you fly out."
+      },
+      "passport": {
+        "en": "Valid for the whole stay; Mexico sets no minimum. The Mexican embassy in the UK recommends 180 days of validity."
+      },
+      "official": "https://embamex.sre.gob.mx/canada/index.php/en/sconeng/11352-visitorsnovisarequired"
+    },
+    {
+      "country": "costa-rica",
+      "guide": "entry-costa-rica",
+      "kind": "free",
+      "checkedOn": "2026-12-01",
+      "visa": {
+        "en": "No visa for UK, EU, Norwegian or Swiss passports: up to 180 days. The immigration officer decides the stay. It cannot be extended, unless you were given under 90 days: then it can be extended to 90 days in total."
+      },
+      "before": {
+        "en": "Carry a return or onward ticket and proof of at least USD 100 for each month or part of a month of your stay. Arriving from a listed yellow-fever risk country (including Bolivia, Brazil, Colombia, Ecuador and Peru), you need a certificate. The USD 29 air departure tax is usually in the fare."
+      },
+      "passport": {
+        "en": "Machine-readable; valid for at least one day. The stay granted cannot run past the passport's expiry."
+      },
+      "official": "https://www.embajadadecostarica.org/wp-content/uploads/2025/12/Directrices-Generales-de-Visas-Noviembre-2025-Alcance-148-Gaceta-N%C2%B0-216-17-11-2025.pdf"
+    },
+    {
+      "country": "ecuador",
+      "guide": "entry-ecuador",
+      "kind": "free",
+      "checkedOn": "2026-12-01",
+      "visa": {
+        "en": "No visa for UK, EU, Norwegian or Swiss passports. Tourists are admitted for 90 days; UK advice counts them within any 12-month period. One extension of up to 90 days is possible, applied for on days 80 to 90 (fee: one third of the basic monthly wage). The Galápagos have a separate limit of 60 days a year."
+      },
+      "before": {
+        "en": "Show a return or onward booking if asked. For the Galápagos: a USD 20 transit control card, a return flight, a lodging booking and health insurance. No yellow-fever certificate needed from Colombia, Peru, Bolivia or Brazil. Arriving by land from Colombia or Peru needs a criminal-record certificate or a border check."
+      },
+      "passport": {
+        "en": "Valid for at least six months on arrival. National ID cards are accepted only for South American citizens."
+      },
+      "official": "https://www.ministeriodegobierno.gob.ec/requisitos-para-ingresar-a-ecuador/"
+    },
+    {
+      "country": "bolivia",
+      "guide": "entry-bolivia",
+      "kind": "mixed",
+      "checkedOn": "2026-12-01",
+      "visa": {
+        "en": "No visa for UK, Norwegian, Swiss and most EU passports; Bulgaria, Malta and Romania joined the visa-free group in December 2025. Cyprus still needs a visa or entry authorisation. The entry stamp usually shows 30 days. UK advice: British visitors may stay 90 days a year without a new stamp. Others should ask Migración before day 30."
+      },
+      "before": {
+        "en": "Register your lodging online (SIGEMIG) before arrival. Have your first accommodation address, a return ticket and funds ready. Get an entry stamp at land borders. Yellow-fever certificate if arriving from a risk country; also needed for Bolivia's lowland risk areas."
+      },
+      "passport": {
+        "en": "UK advice: valid for at least six months from arrival, with two blank pages."
+      },
+      "official": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992"
+    },
+    {
+      "country": "guatemala",
+      "guide": "entry-guatemala",
+      "kind": "free",
+      "checkedOn": "2026-12-01",
+      "visa": {
+        "en": "No visa for UK, Irish, German, French and Latvian passports: up to 90 days, shared with El Salvador, Honduras and Nicaragua (CA-4). Guatemala allows one extension for the same period, up to 180 days in total. Other EU, Norwegian and Swiss passports: check Guatemala's nationality list."
+      },
+      "before": {
+        "en": "File the free electronic traveller declaration (SAT) before you enter and again before you leave, and keep the QR code. Get your passport stamped on entry. Yellow-fever certificate if arriving from a transmission-risk country. The USD 30 departure tax is normally in the fare."
+      },
+      "passport": {
+        "en": "UK and German advice: valid for at least six months on arrival; UK adds two blank pages."
+      },
+      "official": "https://embajadaguatemala.es/wp-content/uploads/2026/09/24.1.3-Reglamento-de-Visas-IGM-015-2025.pdf"
+    },
+    {
+      "country": "panama",
+      "guide": "entry-panama",
+      "kind": "free",
+      "checkedOn": "2026-12-01",
+      "visa": {
+        "en": "No visa for UK, EU, Norwegian or Swiss passports: up to three months. Latvia is missing from the embassy's list, but a Latvia–Panama agreement allows 90 days without a visa. UK advice: the stay cannot normally be extended."
+      },
+      "before": {
+        "en": "Show a confirmed departure within your permitted stay and funds of at least PAB 500. UK advice: British visitors may be asked for USD 1,000 or a credit card, and a yellow-fever certificate if arriving from a risk country. Make sure your passport is stamped. Declare customs only above PAB 10,000."
+      },
+      "passport": {
+        "en": "Panama asks for at least three months' validity. UK advice: six months beyond your planned departure, with one blank page."
+      },
+      "official": "https://www.embassyofpanama.org/visas"
+    }
+  ]
 }
