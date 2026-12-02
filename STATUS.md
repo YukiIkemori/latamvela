@@ -96,3 +96,13 @@ publish the expanded English first: the 14 overlays of these guides are stale, s
 at those URLs, noindex (616 URLs), until they are re-translated; the theme hubs whose every guide is stale stay
 built, noindex. Next: wave 2 (78 destinations), wave 3 (the rest), then re-translation by country.
 Follow-ups for other guides: `docs/expansion-2026-12-followups.md`.
+
+## 2026-12-02 English expansion, wave 2 (destinations)
+
+All 78 destination guides went from a median of about 650 to about 2,300 words, each written, claims-checked,
+editor-scored, fixed and re-checked by separate agents (edition logs). The wave-1 guides were then brought in line with
+them (new stay bases: Bacalar, Castro, Laureles, San Andrés, Otavalo, Quilotoa Loop, Salta, Ushuaia, Chichicastenango,
+Lanquín, Tortuguero, Drake Bay; Mexico City base moved to Roma Norte/Condesa; Bolivia's route is now eleven days) and
+re-checked. As with wave 1, the 14 overlays of these guides are stale, so their URLs serve English, noindex (1,708 URLs
+in all after wave 2). Next: wave 3 (itineraries, transport, money, health and safety, best time, festivals, food, solo
+female travel), with the items in `docs/expansion-2026-12-followups.md`.

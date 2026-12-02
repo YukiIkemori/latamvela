@@ -33,3 +33,25 @@
 - panama: Casco Antiguo lies in San Felipe (France advice) — align panama-city, panama-10-days, health-and-safety with wave-1 wording; panama-10-days shuttle 'US$45.85' wording; Guna island count (editor-panama 12/2).
 - argentina: where-to-stay table claim (sections[0].paragraphs[2]) re-marked general after the El Chaltén nights edit; wave-2 checker should give it an ok verdict against the hotel/transfer pages.
 - chile: first-trip-chile 'drive 100 km from Puerto Montt to the ferry at Pargua' vs Chile Travel 60 km / MOP ~57 km (w2-chile-3) — chile wave-2 checker to resolve.
+
+## After wave 2 (2 December 2026): open for wave 3 and later
+
+Wave 2 settled the destination guides and brought the wave-1 guides in line with them. These items sit in guides
+that wave 3 rewrites (itineraries, transport, money, health and safety, best time, festivals, food, solo female
+travel); apply them there. Items above that wave 2 already settled are not repeated.
+
+- **All countries:** first-trip guides must name no hotel (rule 9); Guatemala's were removed, sweep the other ten.
+- **mexico-7-days, mexico-10-days:** Mexico City base is now Roma Norte/Condesa (France advises against colonia Centro); drop Hotel Estoril, Hampton Inn Centro and Downtown México; Chichén by Ekab minivan from Valladolid; follow mexico-trip-cost's totals.
+- **brazil-7-days, brazil-10-days:** SDU→CGH as in first-trip/trip-cost; MASP free Friday evening; Sugarloaf from R$210.
+- **chile-10-days:** CLP 45,980 is SKY's fare, not LATAM's; follow chile-trip-cost. festivals-and-events-chile: Rapa Nui ticket valid 10 consecutive days from the first site visit. first-trip-chile Pargua distance (Chile Travel 60 km) if it reappears.
+- **colombia-7-days, colombia-10-days:** Medellín days as in medellin (Arví, Museo de Antioquia, Guatapé on a fourth night), El Poblado or Laureles stay picks, Cartagena fourth night for the islands. festivals-and-events-colombia: Barranquilla nights Friday 5 to Wednesday 10 February 2027 (from Thursday 4 for the first Baila la Calle night). health-and-safety-colombia: France's advice on Medellín's hillside communes.
+- **ecuador-7-days, ecuador-10-days:** Puerto Ayora hotel from the where-to-stay picks; North Seymour from USD 240 (Feeling Galápagos); Limpiopungo closes at 15:00; Otavalo Saturday market 07:00-17:00; seven-day totals from ecuador-trip-cost. transport-ecuador: Quito airport 35-50 minutes. ecuador-trip-cost: Baños dinners are priced from a Quito menu (price locally).
+- **peru-10-days:** Arequipa five nights flying both ways (no overnight coach); Lima-Arequipa fares as in peru-trip-cost; Metropolitano S/3.20.
+- **argentina-10-days:** Athos Hotel location; hotels from where-to-stay; El Chaltén three nights. health-and-safety-argentina: Canada's 20 km tri-border advice as in puerto-iguazu. transport-argentina: SUBE fare; Uruguay, Salta, Iguazú legs. festivals-and-events-argentina: Vendimia source URL (prensa.mendoza.gob.ar).
+- **bolivia-10-days:** follow the eleven-day, ten-night route (Copacabana 2 with the 13:30 daylight return, Sucre 1, La Paz night after the evening flight), Potosí figures, 80 km/h attributed to France; route map. transport-bolivia: BoA fare, Potosí-Sucre coach time, the BOB 1,445 FAQ.
+- **guatemala-7-days, guatemala-10-days:** De La Gente pickup at Casa Paraíso; current shuttle and boat fares; GTQ notation. health-and-safety-guatemala: Semuc Champey stance as in semuc-champey. transport-guatemala: Lanquín legs.
+- **costa-rica-7-days, costa-rica-10-days:** La Fortuna plan (Místico on arrival, park day 2, waterfall and hot springs day 3, about 530 steps); Monteverde led by the Santa Elena reserve, night-walk transport US$8; San José stay picks. transport-costa-rica: MOPT plate rule; route 735 operator Empresarios Guapileños.
+- **panama-7-days, panama-10-days:** France's San Felipe and Santa Ana wording as in panama-city; hotels from where-to-stay; Copa about US$80; Panama City sights priced. transport-panama: Bocas flight 45 minutes in the air, scheduled at one hour.
+- **Long guides kept for their booking facts:** puerto-natales-and-torres-del-paine (about 2,900 words), boquete and bocas-del-toro (about 2,730), where-to-stay-ecuador, where-to-stay-colombia (about 3,000).
+- **Weak or dated sources to replace when an official page appears:** Barreirinhas tourist-fee law (gazette PDF 404); Semuc Champey and Lanquín cave fees (AGN and La Hora 2025; CONAP PDFs not opened); Bacalar fort fees (2023); Poás entry fee (inside SINAC booking only); Tabacón and El Trapiche prices (loaded by script).
+- argentina: KAYAK named in reader text in first-trip section 3 and argentina-trip-cost (fare search lines); argentina-7/10-days 'Ask for it at a restaurant' hedge; Confluencia 5 h (province) vs 6-8 h (mendoza.tur.ar).

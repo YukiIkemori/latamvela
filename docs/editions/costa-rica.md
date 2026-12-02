@@ -155,3 +155,25 @@ The editor scores are from the blind read before the writers' fix round; every f
 `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
 are stale until re-translated; the site serves the English text at those URLs, noindex.
 Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).
+
+## 2026-12 English expansion, wave 2: destinations (2 December 2026)
+
+Same procedure as wave 1 (`docs/expansion-2026-12.md`): one writer agent per group of guides, a separate checker
+(every new claim in `docs/precheck/costa-rica/english-claims.json` read against its page), a blind editor score, one fix round
+by the writers, then a re-check of every changed sentence by a checker who did not write it. Gates at handover:
+`claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+Destination guides name no hotel in their text; rooms are in the where-to-stay guide.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| corcovado-and-drake-bay | 864 | 2,350 | 8 | 6 | 37 | 7.2 |
+| la-fortuna-and-arenal | 737 | 2,235 | 8 | 6 | 32 | 7.5 |
+| manuel-antonio | 744 | 2,325 | 8 | 6 | 27 | 7.8 |
+| monteverde | 743 | 2,265 | 8 | 6 | 35 | 7.0 |
+| puerto-viejo-and-cahuita | 1,162 | 2,548 | 9 | 6 | 35 | 7.0 |
+| san-jose | 927 | 2,331 | 7 | 6 | 37 | 7.5 |
+| tortuguero | 843 | 2,385 | 8 | 6 | 30 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
+
+**Wave-1 guides brought in line with the destination guides** (re-checked the same way): MOPT plate rule; Paradise rates to 15 December 2026; La Fortuna and Monteverde plans as in the destination guides; new Tortuguero and Drake Bay bases; Místico added to the budget (where-to-stay, first-trip, trip-cost).

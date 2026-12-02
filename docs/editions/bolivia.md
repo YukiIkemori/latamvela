@@ -163,3 +163,23 @@ The editor scores are from the blind read before the writers' fix round; every f
 `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
 are stale until re-translated; the site serves the English text at those URLs, noindex.
 Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).
+
+## 2026-12 English expansion, wave 2: destinations (2 December 2026)
+
+Same procedure as wave 1 (`docs/expansion-2026-12.md`): one writer agent per group of guides, a separate checker
+(every new claim in `docs/precheck/bolivia/english-claims.json` read against its page), a blind editor score, one fix round
+by the writers, then a re-check of every changed sentence by a checker who did not write it. Gates at handover:
+`claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+Destination guides name no hotel in their text; rooms are in the where-to-stay guide.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| copacabana-and-isla-del-sol | 877 | 2,127 | 7 | 6 | 25 | 7.5 |
+| la-paz | 801 | 2,486 | 8 | 6 | 36 | 7.0 |
+| potosi | 623 | 2,090 | 8 | 6 | 31 | 7.3 |
+| salar-de-uyuni | 921 | 2,329 | 8 | 6 | 25 | 8.0 |
+| sucre | 649 | 2,304 | 7 | 6 | 39 | 7.7 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
+
+**Wave-1 guides brought in line with the destination guides** (re-checked the same way): La Paz night after the evening Sucre flight: the route is now eleven days, ten nights; flight text without aggregator names; Uyuni transfers; totals and per-day averages recomputed (first-trip, trip-cost, where-to-stay).

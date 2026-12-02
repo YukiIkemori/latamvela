@@ -184,3 +184,24 @@ The editor scores are from the blind read before the writers' fix round; every f
 `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
 are stale until re-translated; the site serves the English text at those URLs, noindex.
 Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).
+
+## 2026-12 English expansion, wave 2: destinations (2 December 2026)
+
+Same procedure as wave 1 (`docs/expansion-2026-12.md`): one writer agent per group of guides, a separate checker
+(every new claim in `docs/precheck/peru/english-claims.json` read against its page), a blind editor score, one fix round
+by the writers, then a re-check of every changed sentence by a checker who did not write it. Gates at handover:
+`claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+Destination guides name no hotel in their text; rooms are in the where-to-stay guide.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| arequipa | 666 | 2,315 | 8 | 6 | 29 | 7.5 |
+| cusco | 697 | 2,263 | 8 | 6 | 21 | 7.5 |
+| lima | 710 | 2,302 | 8 | 6 | 40 | 7.5 |
+| machu-picchu | 835 | 2,393 | 8 | 6 | 35 | 8.0 |
+| puno-and-lake-titicaca | 651 | 2,353 | 8 | 6 | 39 | 8.0 |
+| sacred-valley | 650 | 2,067 | 8 | 6 | 23 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
+
+**Wave-1 guides brought in line with the destination guides** (re-checked the same way): Machu Picchu ticket sale points and route closures; First Class fare includes the bus up (about S/1,480); Arequipa lower route five nights flying both ways; Metropolitano S/3.20; totals recomputed (first-trip, trip-cost).
