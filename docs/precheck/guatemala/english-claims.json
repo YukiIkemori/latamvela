@@ -5733,26 +5733,37 @@
    "note": "90 days shared CA-4 and land-border advice are covered by the sections below"
   },
   {
-   "id": "entry-guatemala:fb8ed85a1ed8",
+   "id": "entry-guatemala:3545a8dc1828",
    "slug": "entry-guatemala",
    "path": "answer",
-   "sentence": "US, British, Canadian, German and French citizens need no visa; immigration usually stamps up to 90 days, shared with El Salvador, Honduras and Nicaragua.",
+   "sentence": "US, British, Canadian, German and French citizens need no visa, and immigration usually stamps up to 90 days, shared with El Salvador, Honduras and Nicaragua.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/guatemala/entry-requirements",
-   "evidence": "You can travel between Guatemala, El Salvador, Honduras and Nicaragua for up to 90 days without a visa",
-   "note": "US: trade.gov; Canada, Germany, France each state visa-free stays"
+   "evidence": "You can visit Guatemala for up to 90 days without a visa.",
+   "note": "US (trade.gov), Canada 'not required for stays of up to 90 days', Germany 'bis zu 90 Tagen kein Visum', France 'Aucun visa d’entrée n’est requis pour des séjours inférieurs à trois mois'; CA-4 shared 90 days from UK/Canada/Germany"
   },
   {
-   "id": "entry-guatemala:ce07574fd675",
+   "id": "entry-guatemala:daf439205059",
    "slug": "entry-guatemala",
    "path": "answer",
-   "sentence": "Bring a passport valid six months beyond departure, and file SAT's free traveller declaration (DJRV) within the three days before your flight in and again before your flight out; keep the QR code offline.",
+   "sentence": "Other passports, other EU, Australian and New Zealand ones included, sit in one of three visa categories: look yours up in the foreign ministry's table before you book.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://embajadaguatemala.es/visas/",
+   "evidence": "Antes de solicitar la visa revise la categoría al que pertenece en función de su nacionalidad",
+   "note": "every nationality sits in category A (exempt), B or C; the sentence says no more than that for EU, Australian and New Zealand passports"
+  },
+  {
+   "id": "entry-guatemala:37d46849ed93",
+   "slug": "entry-guatemala",
+   "path": "answer",
+   "sentence": "Bring a passport valid six months beyond departure, and file SAT's free traveller declaration (DJRV) for your flight in and again for your flight out: up to 15 days ahead, and SAT suggests the last three.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://portal.sat.gob.gt/portal/descarga/16236/documento-de-orientacion/90587/guia-declaracion-jurada-regional-de-viajero-2.pdf",
-   "evidence": "Puedes llenar tu boleta hasta tres días antes de tu vuelo sin costo",
-   "note": "six months: Canada beyond departure, UK from arrival"
+   "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
+   "evidence": "15 días, normalmente las aerolíneas brindan el número de vuelo 3 días antes del viaje",
+   "note": "passport: Canada 'valid for at least 6 months beyond the date you expect to leave'; SAT FAQ: 15 days, airlines normally give the flight number 3 days before; SAT guide: 'Puedes llenar tu boleta hasta tres días antes de tu vuelo sin costo' and its FAQ answers 'Con tres días de anticipación'"
   },
   {
    "id": "entry-guatemala:b67330b44c04",
@@ -5777,15 +5788,15 @@
    "note": ""
   },
   {
-   "id": "entry-guatemala:2e338bba76f9",
+   "id": "entry-guatemala:c6d9fd465c37",
    "slug": "entry-guatemala",
    "path": "answer",
-   "sentence": "Fly in and out where you can: Canada advises against non-essential travel to most main land crossings.",
+   "sentence": "Between neighbouring countries, fly where you can: Canada advises against non-essential travel to most main land crossings.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "Avoid non-essential travel to the following areas due to very high levels of violent crime",
-   "note": "followed by 11 border crossings on CA-01, CA-02, CA-10, CA-11, CA-12, CA-13, PET-13"
+   "evidence": "Border crossings on the following highways: CA-01: La Mesilla border with Mexico",
+   "note": "Canada: avoid non-essential travel to eleven named crossings on CA-01, CA-02, CA-10, CA-11, CA-12, CA-13"
   },
   {
    "id": "entry-guatemala:4477835da811",
@@ -5821,42 +5832,31 @@
    "note": ""
   },
   {
-   "id": "entry-guatemala:12a220ebdaae",
+   "id": "entry-guatemala:7b01876524e1",
    "slug": "entry-guatemala",
-   "path": "sections[0].paragraphs[1]",
-   "sentence": "An ordinary US passport needs no visa, and visitors are normally granted 90 days.",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "| Passport | Visa for a tourist visit | Stay usually granted |\n| --- | --- | --- |\n| United States (ordinary) | None | 90 days |\n| United Kingdom | None | Up to 90 days |\n| Germany | None | Up to 90 days |\n| Canada (regular) | None | Up to 90 days |\n| France | None | Less than three months |\n| Any other | Category A, B or C in the ministry table | Up to 90 days |",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.trade.gov/country-commercial-guides/guatemala-business-travel",
-   "evidence": "visitors are normally granted a temporary stay of 90 days",
-   "note": ""
+   "source": "https://embajadaguatemala.es/wp-content/uploads/2026/09/24.1.3-Reglamento-de-Visas-IGM-015-2025.pdf",
+   "evidence": "no podrá exceder de 90 días, el cual podrá ser prorrogable por una sola vez",
+   "note": "rows: US trade.gov 90 days; UK 'up to 90 days without a visa'; Germany 'bis zu 90 Tagen kein Visum'; Canada 'not required for stays of up to 90 days'; France 'séjours inférieurs à trois mois'; other passports: embassy categories, art. 14 caps the tourist stay at 90 days (checker changed 'Set by the officer' to 'Up to 90 days')"
   },
   {
-   "id": "entry-guatemala:28b199a338b1",
+   "id": "entry-guatemala:a3bbafcaf49b",
    "slug": "entry-guatemala",
-   "path": "sections[0].paragraphs[1]",
-   "sentence": "British, German and regular Canadian passport holders can also visit for up to 90 days without one, and French citizens need none for less than three months.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882",
-   "evidence": "Deutsche Staatsangehörige benötigen für die Einreise und Aufenthalte in Guatemala bis zu 90 Tagen kein Visum",
-   "note": "UK: \"You can visit Guatemala for up to 90 days without a visa\"; Canada: \"Tourist visa: not required for stays of up to 90 days\"; France: \"Aucun visa d’entrée n’est requis pour des séjours inférieurs à trois mois\""
-  },
-  {
-   "id": "entry-guatemala:d351ccdaaa92",
-   "slug": "entry-guatemala",
-   "path": "sections[0].paragraphs[1]",
-   "sentence": "For a stay of more than three months, France says to apply for a long-stay visa at a Guatemalan embassy and then for a residence permit, which can take several months.",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "A French citizen staying longer than three months applies for a long-stay visa at a Guatemalan embassy before leaving, then for a residence permit, which can take several months.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-entree-sejour",
-   "evidence": "Pour un séjour supérieur à trois mois, un visa de long séjour doit être demandé à l’ambassade du Guatémala à Paris ou dans son pays de résidence. Une autorisation de résider doit ensuite être sollicitée",
-   "note": "Ces formalités peuvent être longues (plusieurs mois)"
+   "evidence": "Ces formalités peuvent être longues (plusieurs mois)",
+   "note": "long-stay visa from the Guatemalan embassy, then residence authorisation"
   },
   {
    "id": "entry-guatemala:f95416dd0489",
    "slug": "entry-guatemala",
-   "path": "sections[0].paragraphs[2]",
+   "path": "sections[0].paragraphs[4]",
    "sentence": "Under the 2025 visa regulation, a category B national with a valid US, Mexican, Canadian or Schengen visa is treated as category A and needs no Guatemalan visa, and a category C national with one is treated as B.",
    "kind": "date",
    "verdict": "ok",
@@ -5867,7 +5867,7 @@
   {
    "id": "entry-guatemala:5268bf15c26d",
    "slug": "entry-guatemala",
-   "path": "sections[0].paragraphs[2]",
+   "path": "sections[0].paragraphs[4]",
    "sentence": "Otherwise apply early: the embassy in Madrid, for example, wants the papers 15 working days before travel and charges EUR 50 for a single-entry visa or EUR 150 for a multiple-entry one.",
    "kind": "price",
    "verdict": "ok",
@@ -5887,15 +5887,26 @@
    "note": "heading"
   },
   {
-   "id": "entry-guatemala:2f64a42c8e50",
+   "id": "entry-guatemala:84ea38e3e1e1",
    "slug": "entry-guatemala",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "German citizens may enter on a temporary passport but not an identity card, a passport reported lost or stolen is refused, and Canada notes that an \"X\" gender marker may not be recognised.",
+   "sentence": "The UK counts the six months from arrival and Canada from the day you leave, and Germans may use a temporary passport but not an identity card.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882",
-   "evidence": "Vorläufiger Reisepass : Ja Personalausweis : Nein",
-   "note": "UK: denied entry with passport reported lost or stolen; Canada: X gender identifier may not be recognised"
+   "source": "https://www.gov.uk/foreign-travel-advice/guatemala/entry-requirements",
+   "evidence": "at least 6 months after the date you arrive and at least 2 blank pages",
+   "note": "Canada 'at least 6 months beyond the date you expect to leave'; Germany 'Vorläufiger Reisepass : Ja', 'Personalausweis : Nein'"
+  },
+  {
+   "id": "entry-guatemala:88eb01f770a9",
+   "slug": "entry-guatemala",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "A passport reported lost or stolen is refused, and an \"X\" gender marker may not be recognised.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/guatemala/entry-requirements",
+   "evidence": "try to use a passport that has been reported lost or stolen",
+   "note": "Canada X gender identifier: 'You might face entry restrictions in countries that do not recognize the “X” gender identifier'"
   },
   {
    "id": "entry-guatemala:d89eda091ddd",
@@ -5953,15 +5964,15 @@
    "note": ""
   },
   {
-   "id": "entry-guatemala:efdd53c44334",
+   "id": "entry-guatemala:b58a55d09ec5",
    "slug": "entry-guatemala",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "Canada says that when your total stay runs out you must change your status or leave the region, or face a fine and five days to go; after at least 72 hours outside you may try to re-enter, but the officer can refuse.",
+   "sentence": "When your total stay runs out you must change your status or leave the region, or face a fine and five days to go; after at least 72 hours outside you may try to re-enter, but the officer can refuse.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "If you fail to do so, you will be fined and given 5 days to leave",
-   "note": "72 hours: \"as long as 72 hours have passed since your exit. However, the immigration officer could deny your re-entry\""
+   "evidence": "If you fail to do so, you will be fined and given 5 days to leave.",
+   "note": "'change your migratory status / leave the CA-4 region'; 'as long as 72 hours have passed since your exit. However, the immigration officer could deny your re-entry'"
   },
   {
    "id": "entry-guatemala:4f75b200cba2",
@@ -6008,26 +6019,15 @@
    "note": "Page blocked by a Cloudflare challenge (403) on 2 December 2026 and not got around; evidence is the reviewer's quote from the 30 November 2026 read (source checkedOn 2026-11-30); recheck when the IGM site is reachable."
   },
   {
-   "id": "entry-guatemala:dde8d54361e3",
+   "id": "entry-guatemala:7d482cf94565",
    "slug": "entry-guatemala",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "Canada adds that if another CA-4 country has already extended you, Guatemala will not extend you again.",
+   "sentence": "If another CA-4 country has already extended your stay, Guatemala will not extend it again.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "if you receive an extension in another CA-4 country that leads to a total authorized stay of less than 180 days, you cannot request another extension in Guatemala",
-   "note": ""
-  },
-  {
-   "id": "entry-guatemala:3985d462bb72",
-   "slug": "entry-guatemala",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "The UK describes the extension as up to 30 days; where the two differ, the Guatemalan regulation decides.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/guatemala/entry-requirements",
-   "evidence": "You can extend your stay by up to 30 days by paying a fee before the 90 days expires",
-   "note": ""
+   "evidence": "you cannot request another extension in Guatemala",
+   "note": "extension received in another CA-4 country"
   },
   {
    "id": "entry-guatemala:f1d903bffbe9",
@@ -6041,15 +6041,15 @@
    "note": "free: guide \"sin costo\"; app: Guía para el uso de la App Móvil"
   },
   {
-   "id": "entry-guatemala:c82bc4257fd0",
+   "id": "entry-guatemala:1687cad96fe9",
    "slug": "entry-guatemala",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "SAT accepts the declaration up to 15 days ahead, but its guide puts filing in the three days before the flight, which is also when airlines usually issue the flight number.",
+   "sentence": "File it up to 15 days ahead; SAT suggests the last three, which is also when airlines usually issue the flight number.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
    "evidence": "15 días, normalmente las aerolíneas brindan el número de vuelo 3 días antes del viaje",
-   "note": "guide: Puedes llenar tu boleta hasta tres días antes de tu vuelo sin costo"
+   "note": "SAT FAQ: 15 days, airlines normally give the flight number 3 days before; SAT guide: 'Puedes llenar tu boleta hasta tres días antes de tu vuelo sin costo' and its FAQ answers 'Con tres días de anticipación'"
   },
   {
    "id": "entry-guatemala:c9836f446b77",
@@ -6129,26 +6129,15 @@
    "note": ""
   },
   {
-   "id": "entry-guatemala:414af23b8d5f",
+   "id": "entry-guatemala:280982adf198",
    "slug": "entry-guatemala",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "Germany adds that fresh meat, sausage and dairy may not be brought in, and that a pet needs a veterinary health certificate, vaccination records and certifications from the vet authorities and the Guatemalan embassy.",
+   "sentence": "Fresh meat, sausage and dairy may not be brought in, and a pet needs a veterinary health certificate, vaccination records and certifications from the vet authorities and the Guatemalan embassy.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882",
-   "evidence": "ist die Einfuhr frischer Produkte tierischer Herkunft (z. B. Fleisch- und Wurstwaren, Milchprodukte, Rohwolle etc.) verboten",
-   "note": "pets: \"Internationales tierärztliches Gesundheitszeugnis, ein Impf- bzw. besser der EU -Heimtierausweis, und Beglaubigungen von Veterinärämtern und der Botschaft Guatemalas\""
-  },
-  {
-   "id": "entry-guatemala:83f717bf8262",
-   "slug": "entry-guatemala",
-   "path": "sections[5].paragraphs[1]",
-   "sentence": "Drug offences carry heavy penalties, and Germany advises never to carry a parcel for someone else.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guatemalasicherheit-221882",
-   "evidence": "Vermeiden Sie unter allen Umständen, Briefe, Päckchen etc. für andere Personen mit über die Grenze zu nehmen",
-   "note": ""
+   "evidence": "die Einfuhr frischer Produkte tierischer Herkunft (z. B. Fleisch",
+   "note": "'Wurstwaren, Milchprodukte'; pets: 'Internationales tierärztliches Gesundheitszeugnis, ein Impf- bzw. besser der EU -Heimtierausweis, und Beglaubigungen von Veterinärämtern und der Botschaft Guatemalas'"
   },
   {
    "id": "entry-guatemala:db6b27910c89",
@@ -6173,15 +6162,15 @@
    "note": "Germany: \"ab dem ersten Lebensjahr empfohlen\""
   },
   {
-   "id": "entry-guatemala:5bb4603abcbf",
+   "id": "entry-guatemala:985ddec7aa63",
    "slug": "entry-guatemala",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "A child aged 17 or under travelling alone or with one parent needs consent from the parent or parents not travelling.",
+   "sentence": "A child aged 17 or under travelling alone or with one parent needs a notarised consent letter from the parent or parents not travelling.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/guatemala/entry-requirements",
-   "evidence": "children aged 17 and under travelling alone or with only one parent or legal guardian must have a notarised letter in Spanish from the parents or guardians not travelling with them",
-   "note": ""
+   "evidence": "children aged 17 and under travelling alone or with only one parent or legal guardian must have a notarised letter",
+   "note": "from the parents or guardians not travelling with them"
   },
   {
    "id": "entry-guatemala:dd9b5b87e53c",
@@ -6195,9 +6184,31 @@
    "note": ""
   },
   {
+   "id": "entry-guatemala:a71bade36aa5",
+   "slug": "entry-guatemala",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "By road, Guatemala Transportation sells the common routes: Antigua to Copán Ruinas in Honduras at 03:30 for USD 50 per person, a Pullman coach from Guatemala City to San Salvador at 06:00, 13:00 and 15:00 for USD 50 (about four hours), Antigua to San Cristóbal de las Casas in Mexico on weekdays at 03:30 for USD 70 with a change at the border, and Flores to Belize City at 06:00 for USD 40.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.guatemalatransportation.com/shuttle-schedule/",
+   "evidence": "Shuttle Antigua to Copan Ruinas, Honduras 03:30am – USD$50 p/p",
+   "note": "Pullman Guatemala City to San Salvador 6:00am – 1:00pm – 3:00 pm USD$50 (4 hrs); Antigua to San Cristobal de las Casas Monday-Fridays 03:30am USD$70 (bus change at the border); Flores to Belize City 06:00am USD$40"
+  },
+  {
+   "id": "entry-guatemala:3882fbe0be7c",
+   "slug": "entry-guatemala",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "The early starts run in the dark that Canada advises avoiding, and France reports occasional extortion near the borders on regular coach lines.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
+   "evidence": "Des cas d’extorsions (opérées à proximité des frontières) sont signalés occasionnellement sur les lignes régulières d’autocar",
+   "note": "Canada at land borders: 'avoid travelling after dark'; departures at 03:30 and 06:00 are before or around dawn"
+  },
+  {
    "id": "entry-guatemala:f3d226416faf",
    "slug": "entry-guatemala",
-   "path": "sections[7].paragraphs[0]",
+   "path": "sections[7].paragraphs[2]",
    "sentence": "Canada advises against non-essential travel to eleven named crossings because of violent crime; the UK advises against all but essential travel within 5 km of the Mexican border from the Pacific up to and including Gracias a Dios; France advises against travel, except for a compelling reason, in 20 km strips along the Mexican border in San Marcos and Huehuetenango and along the Honduran border.",
    "kind": "rule",
    "verdict": "ok",
@@ -6208,7 +6219,7 @@
   {
    "id": "entry-guatemala:c2cf9795fe68",
    "slug": "entry-guatemala",
-   "path": "sections[7].paragraphs[1]",
+   "path": "sections[7].paragraphs[3]",
    "sentence": "| Crossing | Neighbour | Highway | Advice that covers it |\n| --- | --- | --- | --- |\n| Tecún Umán | Mexico | CA-02 | Canada, UK 5 km strip, France 20 km strip |\n| El Carmen | Mexico | CA-02 | Canada, UK 5 km strip, France 20 km strip |\n| La Mesilla | Mexico | CA-01 | Canada, UK 5 km strip, France 20 km strip |\n| Gracias a Dios | Mexico | No highway listed | UK 5 km strip, France 20 km strip; not on Canada's list |\n| El Ceibo | Mexico | PET-13 | Canada |\n| Melchor de Mencos | Belize | CA-13 | Canada; the UK asks for care near the Belize border |",
    "kind": "number",
    "verdict": "ok",
@@ -6219,7 +6230,7 @@
   {
    "id": "entry-guatemala:f4703cea8304",
    "slug": "entry-guatemala",
-   "path": "sections[7].paragraphs[3]",
+   "path": "sections[7].paragraphs[5]",
    "sentence": "| Crossing | Neighbour | Highway | Advice that covers it |\n| --- | --- | --- | --- |\n| Pedro de Alvarado–La Hachadura | El Salvador | CA-02 | Canada |\n| San Cristóbal | El Salvador | CA-01 | Canada |\n| La Ermita–Anguiatú | El Salvador | CA-12 | Canada |\n| El Florido | Honduras | CA-11 | Canada, France 20 km strip |\n| Agua Caliente | Honduras | CA-10 | Canada, France 20 km strip |\n| El Corinto | Honduras | CA-13 | Canada, France 20 km strip |",
    "kind": "number",
    "verdict": "ok",
@@ -6230,7 +6241,7 @@
   {
    "id": "entry-guatemala:08fa171f3ba7",
    "slug": "entry-guatemala",
-   "path": "sections[7].paragraphs[4]",
+   "path": "sections[7].paragraphs[6]",
    "sentence": "The integrated post at La Ermita–Anguiatú has been open 24 hours since June 2025; Melchor de Mencos, towards Belize from Flores, is at kilometre 647 of the CA-13.",
    "kind": "time",
    "verdict": "ok",
@@ -6241,7 +6252,7 @@
   {
    "id": "entry-guatemala:19747cba425e",
    "slug": "entry-guatemala",
-   "path": "sections[7].paragraphs[4]",
+   "path": "sections[7].paragraphs[6]",
    "sentence": "Cross only at an official post, by daylight.",
    "kind": "rule",
    "verdict": "ok",
@@ -6250,31 +6261,9 @@
    "note": ""
   },
   {
-   "id": "entry-guatemala:d78c8495b6d8",
-   "slug": "entry-guatemala",
-   "path": "sections[7].paragraphs[5]",
-   "sentence": "Guatemala Transportation sells the common routes: Antigua to Copán Ruinas in Honduras at 03:30 for USD 50 per person, a Pullman coach from Guatemala City to San Salvador at 06:00, 13:00 and 15:00 for USD 50 (about four hours), Antigua to San Cristóbal de las Casas in Mexico on weekdays at 03:30 for USD 70 with a change at the border, and Flores to Belize City at 06:00 for USD 40.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.guatemalatransportation.com/shuttle-schedule/",
-   "evidence": "Shuttle Antigua to Copan Ruinas, Honduras 03:30am – USD$50 p/p",
-   "note": "also: \"Pullman Bus Guatemala City to San Salvador 6:00am – 1:00pm – 3:00 pm USD$50 p/p -(4 hrs\"; \"Shuttle Antigua to San Cristobal de las Casas, Mexico 03:30am – USD$70 p/p (bus change at the border)\" (Monday-Fridays); \"Shuttle Flores to Belize City 06:00am USD$40 p/p\""
-  },
-  {
-   "id": "entry-guatemala:09567e42a418",
-   "slug": "entry-guatemala",
-   "path": "sections[7].paragraphs[5]",
-   "sentence": "The pre-dawn starts run in the dark Canada advises avoiding, and France reports occasional extortion near the borders on regular coach lines, recommending premium coaches, agency transport or flights.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
-   "evidence": "Des cas d’extorsions (opérées à proximité des frontières) sont signalés occasionnellement sur les lignes régulières d’autocar",
-   "note": "Canada: avoid travelling after dark at land borders"
-  },
-  {
    "id": "entry-guatemala:3f32f239bc8b",
    "slug": "entry-guatemala",
-   "path": "sections[7].paragraphs[6]",
+   "path": "sections[7].paragraphs[7]",
    "sentence": "Officials sometimes ask for an \"entry fee\", which the UK says is illegal: ask for an official receipt, and turn down helpers offering to handle your papers.",
    "kind": "price",
    "verdict": "ok",
@@ -6285,13 +6274,24 @@
   {
    "id": "entry-guatemala:a9acced36701",
    "slug": "entry-guatemala",
-   "path": "sections[7].paragraphs[6]",
+   "path": "sections[7].paragraphs[7]",
    "sentence": "A car gets a temporary import form with a deadline, and Canada says each extra day is fined.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/guatemala",
    "evidence": "If you fail to leave Guatemala with your vehicle by the expiry date, you will be subject to a fine for the extra days",
    "note": ""
+  },
+  {
+   "id": "entry-guatemala:0c0f46a40970",
+   "slug": "entry-guatemala",
+   "path": "sections[8].paragraphs[0]",
+   "sentence": "File the departure declaration up to 15 days ahead (SAT suggests the last three) and keep the QR code with your boarding pass.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
+   "evidence": "15 días, normalmente las aerolíneas brindan el número de vuelo 3 días antes del viaje",
+   "note": "SAT FAQ: 15 days, airlines normally give the flight number 3 days before; SAT guide: 'Puedes llenar tu boleta hasta tres días antes de tu vuelo sin costo' and its FAQ answers 'Con tres días de anticipación'; QR code: SAT guide"
   },
   {
    "id": "entry-guatemala:a68d683f0e9e",
@@ -6358,6 +6358,17 @@
    "source": "https://www.gov.uk/foreign-travel-advice/guatemala/entry-requirements",
    "evidence": "The 90-day period starts when you enter any of these countries and does not restart when you cross borders",
    "note": ""
+  },
+  {
+   "id": "entry-guatemala:d329c8c4c7cb",
+   "slug": "entry-guatemala",
+   "path": "faqs[2].a",
+   "sentence": "Up to 15 days ahead; SAT suggests the last three.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
+   "evidence": "15 días, normalmente las aerolíneas brindan el número de vuelo 3 días antes del viaje",
+   "note": "SAT FAQ: 15 days, airlines normally give the flight number 3 days before; SAT guide: 'Puedes llenar tu boleta hasta tres días antes de tu vuelo sin costo' and its FAQ answers 'Con tres días de anticipación'"
   },
   {
    "id": "entry-guatemala:ebb55d8cc0e0",
@@ -6492,15 +6503,15 @@
    "note": "Tikal: \"Entrada al parque (Extranjeros) Q 150.00\""
   },
   {
-   "id": "first-trip-guatemala:3cbb50be4a37",
+   "id": "first-trip-guatemala:e127b1d7c178",
    "slug": "first-trip-guatemala",
    "path": "answer",
-   "sentence": "All in, the ten-day trip costs about GTQ 6,780, 9,570 or 15,110 per person (budget, mid-range, comfort) for two sharing a room, before the international flight.",
+   "sentence": "All in, the ten-day trip costs about GTQ 6,520, 8,990 or 14,960 per person (budget, mid-range, comfort) for two sharing a room, before the international flight.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "figures from guatemala-trip-cost, corrected ledger .work/precheck/guatemala/cost_ledger_checked.py: 6,777.54 / 9,573.76 / 15,113.43"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker: 10 days 6,521.16 / 8,988.40 / 14,956.13 pp; 7 days 3,844.69 / 5,882.58 / 10,512.05; per day 652 / 899 / 1,496"
   },
   {
    "id": "first-trip-guatemala:affebf9f6c9c",
@@ -6602,70 +6613,70 @@
    "note": "planning advice derived from the route"
   },
   {
-   "id": "first-trip-guatemala:c9057179952e",
+   "id": "first-trip-guatemala:34e87b51bd1a",
    "slug": "first-trip-guatemala",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Antigua was Santiago de los Caballeros, capital of the kingdom of Guatemala, which flourished in the Panchoy Valley from the 16th to the 18th century.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://cnpag.com/",
-   "evidence": "La ciudad de Santiago de los Caballeros de Guatemala floreció en el Valle de Panchoy durante los siglos XVI al XVIII",
-   "note": ""
-  },
-  {
-   "id": "first-trip-guatemala:1cdfac36f12b",
-   "slug": "first-trip-guatemala",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "The earthquakes of 1773 sent the capital to the site of today’s Guatemala City, the residents refused to leave, and in 1799 the town was renamed La Antigua Guatemala.",
+   "sentence": "Antigua was Santiago de los Caballeros, capital of the kingdom of Guatemala, until the earthquakes of 1773 sent the government to the site of today’s Guatemala City; the residents stayed, and in 1799 the town was renamed La Antigua Guatemala.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://cnpag.com/",
-   "evidence": "a pesar de la ruina imperante el vecindario se resistió a abandonar la Ciudad. Mediante Auto de la Audiencia de Guatemala, el 7 de abril de 1799 la Ciudad fue oficialmente denominada como La Antigua Guatemala",
-   "note": ""
+   "evidence": "el 7 de abril de 1799 la Ciudad fue oficialmente denominada como La Antigua Guate",
+   "note": "'Los terremotos de 1773 motivaron el traslado de las autoridades y por consiguiente de la Capital'; residents resisted leaving"
   },
   {
-   "id": "first-trip-guatemala:71af7fbc9091",
+   "id": "first-trip-guatemala:96095099863b",
    "slug": "first-trip-guatemala",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Las Capuchinas, a restored convent at 2a Avenida Norte and 2a Calle Oriente, shows colonial art and archaeology for GTQ 40 to foreign visitors.",
-   "kind": "number",
+   "sentence": "The nuns of Santa Catalina lived in seclusion, and the arch, authorised in 1693, carried a closed corridor in which they crossed the street without being seen.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://agn.gt/el-arco-de-santa-catalina-icono-de-antigua-guatemala",
+   "evidence": "Las autoridades autorizaron la construcción de un puente en 1693. Así fue como se construyó el arco con un corredor cerrado donde las religiosas caminaban sin ser vistas",
+   "note": "'el carácter del convento fue de reclusión'; checker replaced the Porta Hotel pages (hotel visitor notes) with AGN and SICA; La Merced, cathedral detail and walk time dropped"
+  },
+  {
+   "id": "first-trip-guatemala:588975cc99cb",
+   "slug": "first-trip-guatemala",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Las Capuchinas, a restored convent at 2a Avenida Norte and 2a Calle Oriente, shows colonial art and archaeology for GTQ 40 to foreign visitors, and De La Gente’s coffee tour in San Miguel Escobar costs USD 45, 3½ to 4 hours from Antigua.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://museosdeguatemala.org/museo/museo-de-capuchinas/",
-   "evidence": "Extranjeros: Q.40.00",
-   "note": "address \"2a Avenida Norte y 2a Calle Oriente\"; \"arte colonial, arqueología, etnología y arte contemporáneo\""
+   "evidence": "Extranjeros: Q.40.00 Estudiantes extranjeros: Q.20.00",
+   "note": "'2a Avenida Norte y 2a Calle Oriente'; De La Gente 'USD 45.00 per person', 'approximately 3 1⁄2 to 4 hours', San Miguel Escobar"
   },
   {
-   "id": "first-trip-guatemala:33c065980574",
-   "slug": "first-trip-guatemala",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "In the village of San Miguel Escobar, coffee growers show visitors their fields: De La Gente’s tour costs USD 45 and takes 3½ to 4 hours from Antigua.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.dlgcoffee.org/coffee-tour",
-   "evidence": "USD 45.00 per person (ages 5 and older)",
-   "note": "\"lasts approximately 3 1⁄2 to 4 hours\"; Coffee Growers of San Miguel Escobar lead you through their fields"
-  },
-  {
-   "id": "first-trip-guatemala:7fa91a5c9c15",
+   "id": "first-trip-guatemala:7d7e66c8afaf",
    "slug": "first-trip-guatemala",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Two active volcanoes stand near Antigua: Fuego, close to the town, and Pacaya, in Escuintla on the edge of the capital, which is the easy climb: OX Expeditions’ day trip (USD 59, plus GTQ 100 park admission for foreigners) walks up through farmland and cloud forest to the lava fields in 1 to 1½ hours, six to seven hours door to door.",
-   "kind": "price",
+   "sentence": "Two active volcanoes stand near Antigua: Fuego, close to the town, and Pacaya, in Escuintla on the edge of the capital, which is the easy climb: up through farmland and cloud forest to the lava fields in 1 to 1½ hours.",
+   "kind": "time",
    "verdict": "ok",
    "source": "https://oxexpeditions.com/tours/pacaya-volcano-hike-day-trip/",
    "evidence": "We start hiking in farmland which we quickly leave behind and start into cloud forest zone",
-   "note": "\"$ 59.00\", \"6-7 hours\", \"reach the lava fields after about 1 – 1 1/2 hours\"; park: volcandepacaya.com.gt \"Extranjero: 100 quetzales\"; France: Pacaya \"dans le département d’Escuintla aux abords de la capitale\", Fuego \"proche de la ville d’Antigua\""
+   "note": "'we should reach the lava fields after about 1 – 1 1/2 hours'; Fuego and Pacaya active per France security page (first pass)"
   },
   {
-   "id": "first-trip-guatemala:d1d0084ca259",
+   "id": "first-trip-guatemala:260754fdf5d7",
    "slug": "first-trip-guatemala",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Before any climb, check the INSIVUMEH bulletin and CONRED’s access notices, go with a licensed guide and turn back if the guide declines, as Germany advises; the UK points out that Guatemala has no mountain rescue service.",
+   "sentence": "Pacaya Tours’ shared group trip from Antigua costs from USD 25 and OX Expeditions’ day trip USD 59, both plus GTQ 100 park admission for foreigners, six to seven hours door to door.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://pacayatours.com/product/pacaya-group-tour-from-antigua-guatemala/",
+   "evidence": "Entrance fee to Pacaya Volcano : Q100 per foreign visitor",
+   "note": "Pacaya Tours 'FROM $39.00 $25.00', 'approximately 6 hours'; OX '$ 59.00', '6-7 hours', park fee not included"
+  },
+  {
+   "id": "first-trip-guatemala:731e551efc9a",
+   "slug": "first-trip-guatemala",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Before any climb, check the INSIVUMEH bulletin and CONRED’s access notices and book a licensed guide, turning back if the guide declines, as Germany advises.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.auswaertiges-amt.de/de/service/laender/guatemala-node/guatemalasicherheit-221882",
-   "evidence": "Unternehmen Sie Ausflüge zu den Vulkanen nur in Begleitung der Polizei oder lizenzierter Führer",
-   "note": "\"Wenn lizenzierte Führer eine Führung ablehnen, – sehen Sie von Ihrem Vorhaben ab\"; CONRED and INSIVUMEH named; UK \"There is no mountain rescue service\""
+   "evidence": "Wenn lizenzierte Führer eine Führung ablehnen, – sehen Sie von Ihrem Vorhaben ab.",
+   "note": "'Unternehmen Sie Ausflüge zu den Vulkanen nur in Begleitung der Polizei oder lizenzierter Führer'; CONRED and INSIVUMEH named"
   },
   {
    "id": "first-trip-guatemala:ab50eebab0f4",
@@ -6679,15 +6690,15 @@
    "note": "stops Santa Cruz, Jaibalito, Tzununá, San Marcos, San Pablo; Q25.00; association space in Tzanjuyú"
   },
   {
-   "id": "first-trip-guatemala:fc06453def50",
+   "id": "first-trip-guatemala:bbfa5ec4ee64",
    "slug": "first-trip-guatemala",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "Wear the life jacket, as France asks after fatal accidents on the lake, and be back on your shore before dark: Canada advises against boating at night.",
+   "sentence": "Be back on your shore before dark: Canada advises against boating at night.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
-   "evidence": "Il est recommandé d’exiger de la compagnie de navigation d’être équipé d’un gilet de sauvetage",
-   "note": "Canada: \"avoid boating at night\""
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "If you are planning to go boating: avoid boating at night",
+   "note": ""
   },
   {
    "id": "first-trip-guatemala:45a8796493ad",
@@ -6723,15 +6734,15 @@
    "note": ""
   },
   {
-   "id": "first-trip-guatemala:2ca2cb45b1b6",
+   "id": "first-trip-guatemala:97255c4cc906",
    "slug": "first-trip-guatemala",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The old town of Flores stands on an island in Lake Petén Itzá, five minutes from Mundo Maya airport.",
+   "sentence": "The old town of Flores sits on an island in Lake Petén Itzá, five minutes from Mundo Maya airport, and is full of hotels and restaurants; El Peregrino is a few steps from the central park and the malecón, the lakeside walk, and Hotel Isla de Flores has a terrace that faces the sunset over the lake.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://tagairlines.com/es-gt/destinos/guatemala/viajes-a-flores/",
-   "evidence": "el casco antiguo de Flores se encuentra en la Isla de Flores",
-   "note": "\"Aeropuerto Internacional Mundo Maya, a solo 5 minutos\""
+   "evidence": "tiene muchos hoteles y restaurantes, incluidos excelentes restaurantes",
+   "note": "Mundo Maya 'a solo 5 minutos'; El Peregrino 'a pocos pasos del malecón y el parque central'; Isla de Flores 'desde la terraza más confortable de la isla, y contemple los extraordinarios atardeceres' (checker rewrote: the hotel facts now attributed to each hotel)"
   },
   {
    "id": "first-trip-guatemala:7282491dc731",
@@ -6855,26 +6866,15 @@
    "note": "under Ciudad de Guatemala ⇄ Antigua; \"Cubre aeropuerto La Aurora\""
   },
   {
-   "id": "first-trip-guatemala:30ab0efce035",
+   "id": "first-trip-guatemala:50aacb150a8f",
    "slug": "first-trip-guatemala",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "Canada advises against the local “chicken buses”, old school buses that are often overcrowded and robbed, and against bus travel after dark.",
+   "sentence": "Canada advises against the local “chicken buses”, old school buses that are often overcrowded and robbed, and against bus travel after dark, so book the shuttles on morning or midday departures.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/guatemala",
    "evidence": "Avoid using local public buses, known as “chicken buses.”",
-   "note": "\"If you travel by bus: travel only during daylight hours\""
-  },
-  {
-   "id": "first-trip-guatemala:d679bff5e0a7",
-   "slug": "first-trip-guatemala",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "On the road to the lake, PROATUR, Guatemala’s tourist assistance service, advises taking the Pan-American Highway to Sololá rather than the isolated Godínez bypass through Patzún, and avoiding the road from Cocales to San Lucas Tolimán; boats between the lakeside towns are the safer alternative.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/guatemala/regional-risks",
-   "evidence": "to avoid the Godinez bypass between Guatemala City and Panajachel (which passes through Patzún) which is an isolated area with high risks of criminality",
-   "note": "Cocales–San Lucas Toliman; boats \"may be a safer alternative\""
+   "note": "overcrowded, armed robbery on board; 'travel only during daylight hours'"
   },
   {
    "id": "first-trip-guatemala:722355fc7141",
@@ -6921,15 +6921,15 @@
    "note": "\"servicio de traslado colectivo\""
   },
   {
-   "id": "first-trip-guatemala:60745c86fe93",
+   "id": "first-trip-guatemala:f96a2d3fc8a1",
    "slug": "first-trip-guatemala",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "Coaches also run to Flores, from USD 45, but the road takes about nine hours.",
+   "sentence": "Coaches also run to Flores, from USD 45, but the road takes about nine hours; before booking one, check whether it crosses Zacapa or Izabal, where a 30-day state of siege was declared on 14 November 2026.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.guatemalatransportation.com/shuttle-schedule/",
-   "evidence": "Pullman Bus 1st Class Guatemala City to Flores 10:30am – 2:30pm-8:00pm-10:00pm USD$45pp",
-   "note": "nine hours: culturaguate \"484 km de la Ciudad de Guatemala (9 horas)\""
+   "source": "https://travel.gc.ca/destinations/guatemala",
+   "evidence": "declared a 30-day state of siege in the departments of Izabal and Zacapa",
+   "note": "On November 14, 2026; coaches GT 'Pullman Bus 1st Class Guatemala City to Flores ... USD$45pp'; Tikal 484 km (9 hours) from Guatemala City (culturaguate)"
   },
   {
    "id": "first-trip-guatemala:3047b916559a",
@@ -7042,15 +7042,15 @@
    "note": "cross-reference"
   },
   {
-   "id": "first-trip-guatemala:e2e7db6defcf",
+   "id": "first-trip-guatemala:2df3016adc83",
    "slug": "first-trip-guatemala",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "Before you fly in, and again before you fly out, file the electronic traveller declaration (DJRV) with SAT, the tax and customs agency; you can do it up to 15 days ahead, and you receive a QR code by email; keep it on your phone or printed.",
+   "sentence": "File it up to 15 days ahead; SAT suggests the last three.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
-   "evidence": "¿Con cuánto tiempo de anticipación se puede llenar la declaración? 15 días",
-   "note": "QR by email: SAT guide"
+   "evidence": "15 días, normalmente las aerolíneas brindan el número de vuelo 3 días antes del viaje",
+   "note": "SAT FAQ 15 days; SAT guide 'Puedes llenar tu boleta hasta tres días antes de tu vuelo sin costo' and 'Con tres días de anticipación' (same wording as entry-guatemala)"
   },
   {
    "id": "first-trip-guatemala:5cc052a9d959",
@@ -7130,26 +7130,26 @@
    "note": ""
   },
   {
-   "id": "first-trip-guatemala:9c7440c7fc2e",
+   "id": "first-trip-guatemala:d6d99d7cbe1f",
    "slug": "first-trip-guatemala",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "All in, the ten-day trip costs about GTQ 6,780 per person on a budget, GTQ 9,570 mid-range or GTQ 15,110 in comfort, for two people sharing a room: about GTQ 680, 960 or 1,510 a day.",
+   "sentence": "All in, the ten-day trip costs about GTQ 6,520 per person on a budget, GTQ 8,990 mid-range or GTQ 14,960 in comfort, for two people sharing a room: about GTQ 650, 900 or 1,500 a day.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "figures from guatemala-trip-cost, corrected ledger .work/precheck/guatemala/cost_ledger_checked.py: per day 677.8 / 957.4 / 1,511.3"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker: 10 days 6,521.16 / 8,988.40 / 14,956.13 pp; 7 days 3,844.69 / 5,882.58 / 10,512.05; per day 652 / 899 / 1,496"
   },
   {
-   "id": "first-trip-guatemala:da4a1fca0c19",
+   "id": "first-trip-guatemala:4c765305b5a5",
    "slug": "first-trip-guatemala",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "That covers nine hotel nights, meals, the Flores flights, the shuttles, Pacaya, the lake boat, the market day, Tikal and a data plan each; the seven-day highland week costs about GTQ 4,100, 6,470 or 10,510 a person.",
+   "sentence": "That covers nine hotel nights, meals, the Flores flights, the shuttles, Pacaya, the lake boat, the market day, Tikal and a data plan each; the seven-day highland week costs about GTQ 3,840, 5,880 or 10,510 a person.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "figures from guatemala-trip-cost, corrected ledger .work/precheck/guatemala/cost_ledger_checked.py: 7 days 4,101.06 / 6,467.94 / 10,512.05"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker: 10 days 6,521.16 / 8,988.40 / 14,956.13 pp; 7 days 3,844.69 / 5,882.58 / 10,512.05; per day 652 / 899 / 1,496"
   },
   {
    "id": "first-trip-guatemala:c2397592e4cb",
@@ -7163,37 +7163,26 @@
    "note": "rounded to 50 per the budget rules"
   },
   {
-   "id": "first-trip-guatemala:a19b890ad2af",
+   "id": "first-trip-guatemala:34440ac0c5de",
    "slug": "first-trip-guatemala",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "Canada advises a high degree of caution across Guatemala because of crime, roadblocks and demonstrations, and advises against non-essential travel to Guatemala City’s zones 1, 3, 5 to 7, 18 and 21, several municipalities and eleven border crossings.",
+   "sentence": "Both routes are built around the travel advice: shuttles by day, a flight to Petén, no night in the city centre, and the airport night in zone 13, outside the Guatemala City zones 1, 3, 5 to 7, 18 and 21 and the municipalities of San Pedro Ayampuc and Villa Canales, where Canada advises against non-essential travel.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "Exercise a high degree of caution in Guatemala due to high levels of crime roadblocks and demonstrations",
-   "note": "zones 1, 3, 5–7, 18, 21, municipalities, 11 crossings listed"
+   "evidence": "Within Guatemala City: Zone 1 Zone 3 Zones 5–7 Zone 18 Zone 21",
+   "note": "San Pedro Ayampuc and Villa Canales named"
   },
   {
-   "id": "first-trip-guatemala:4a2055df65ab",
+   "id": "first-trip-guatemala:c7982ad2d1e1",
    "slug": "first-trip-guatemala",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "France advises against zones 6, 7, 12 and 18 and Villa Nueva except for a compelling reason, and against travel at night or on secondary roads.",
-   "kind": "rule",
+   "sentence": "France says you can go about zone 13 by day and in the evening with the usual care; Germany reports robberies in the traffic heading to the airport, so ride in the hotel’s or the shuttle’s car.",
+   "kind": "number",
    "verdict": "ok",
    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
-   "evidence": "Les secteurs 6, 7, 12, 18 de la capitale, Guatemala, et Villa Nuevaqui",
-   "note": "\"Il est vivement déconseillé de circuler de nuit et d’emprunter les routes secondaires\""
-  },
-  {
-   "id": "first-trip-guatemala:e4d4be75d20f",
-   "slug": "first-trip-guatemala",
-   "path": "sections[7].paragraphs[0]",
-   "sentence": "The UK reports armed attacks or robberies on most tourist routes between Guatemala City, Antigua, Tikal, Petén and Lake Atitlán and advises a reputable tour company and daylight travel in rural areas, and Germany warns of robbery in Antigua, Flores, Tikal and at the lake and advises travelling in organised groups.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/guatemala/safety-and-security",
-   "evidence": "There have been armed attacks or robberies on most tourist routes between Guatemala City, Antigua, Tikal, Petén and Lake Atitlán",
-   "note": "Germany: \"Touristenzentren wie Antigua, Flores, Tikal und am Atitlán-See\" and \"in organisierten Gruppen\""
+   "evidence": "de jour et en soirée, en prenant toutes les précautions utiles, dans la partie la plus fréquentée des zones 4",
+   "note": "zones 10, 13, 14, 15 et 16; Germany: 'der Straßenverkehr zum Flughafen sind vermehrt Tatort von Raubüberfällen'"
   },
   {
    "id": "first-trip-guatemala:a4d85a6c5b03",
@@ -7205,28 +7194,6 @@
    "source": "",
    "evidence": "",
    "note": "cross-reference"
-  },
-  {
-   "id": "first-trip-guatemala:72675f007b3e",
-   "slug": "first-trip-guatemala",
-   "path": "sections[7].paragraphs[1]",
-   "sentence": "Both routes are built around that advice: pre-booked shuttles by day, a flight to Petén, no night in the city centre, and the airport night in zone 13, where France says you can go by day and in the evening with the usual care; Germany reports robberies in the traffic heading to the airport, so ride in the hotel’s or the shuttle’s car.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
-   "evidence": "Il est possible de se rendre de jour et en soirée, en prenant toutes les précautions utiles, dans la partie la plus fréquentée des zones 4 (partie est, proche du centre culturel américain), 10, 13, 14, 15 et 16",
-   "note": "Germany: \"der Straßenverkehr zum Flughafen sind vermehrt Tatort von Raubüberfällen\""
-  },
-  {
-   "id": "first-trip-guatemala:7108c267be8f",
-   "slug": "first-trip-guatemala",
-   "path": "sections[7].paragraphs[1]",
-   "sentence": "Ask before you photograph anyone: Canada advises against photographing women and children, especially in Indigenous communities, and the UK reports attacks linked to fears of child kidnapping, notably in Quiché and Petén.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "Avoid approaching or photographing children and women, especially in Indigenous communities",
-   "note": "UK: \"Quiché, Petén, San Marcos and Chiquimula ... attacks related to accusations and fears of child kidnapping\""
   },
   {
    "id": "first-trip-guatemala:b71de6554e00",
@@ -7273,15 +7240,26 @@
    "note": "CA-4 shared"
   },
   {
-   "id": "first-trip-guatemala:b32445699beb",
+   "id": "first-trip-guatemala:d37fdc2183e2",
+   "slug": "first-trip-guatemala",
+   "path": "faqs[2].a",
+   "sentence": "File SAT’s electronic traveller declaration before each flight in and out, up to 15 days ahead; the entry guide has the rules by nationality.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://portal.sat.gob.gt/portal/preguntas-frecuentes/temas-aduaneros/",
+   "evidence": "15 días, normalmente las aerolíneas brindan el número de vuelo 3 días antes del viaje",
+   "note": ""
+  },
+  {
+   "id": "first-trip-guatemala:97b06a684763",
    "slug": "first-trip-guatemala",
    "path": "faqs[3].a",
-   "sentence": "Ten days with Tikal cost about GTQ 6,780, 9,570 or 15,110 per person at budget, mid-range and comfort level for two sharing a room, before the international flight; the seven-day highland week about GTQ 4,100, 6,470 or 10,510.",
+   "sentence": "Ten days with Tikal cost about GTQ 6,520, 8,990 or 14,960 per person at budget, mid-range and comfort level for two sharing a room, before the international flight; the seven-day highland week about GTQ 3,840, 5,880 or 10,510.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "figures from guatemala-trip-cost, corrected ledger .work/precheck/guatemala/cost_ledger_checked.py: 10 days and 7 days per person"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker: 10 days 6,521.16 / 8,988.40 / 14,956.13 pp; 7 days 3,844.69 / 5,882.58 / 10,512.05; per day 652 / 899 / 1,496"
   },
   {
    "id": "first-trip-guatemala:9440d42dd8ad",
@@ -7295,26 +7273,15 @@
    "note": "rounded to 50"
   },
   {
-   "id": "first-trip-guatemala:28965c95b50d",
+   "id": "first-trip-guatemala:04dd1d8c821a",
    "slug": "first-trip-guatemala",
    "path": "faqs[4].a",
-   "sentence": "Use pre-booked tourist shuttles by day, such as Guatemala Transportation’s USD 18 ride from the airport to Antigua.",
+   "sentence": "Use pre-booked tourist shuttles by day, such as Guatemala Transportation’s USD 18 ride from the airport to Antigua, rather than the local chicken buses; these routes fly to Flores rather than take the nine-hour road north.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.guatemalatransportation.com/shuttle-schedule/",
    "evidence": "Shuttle Service – 05:30am – Guatemala City/Airport to Antigua USD$18 p/p",
-   "note": ""
-  },
-  {
-   "id": "first-trip-guatemala:36aa51f50c0f",
-   "slug": "first-trip-guatemala",
-   "path": "faqs[4].a",
-   "sentence": "Canada advises against the local chicken buses and against bus travel after dark, and these routes fly to Flores rather than take the long road north.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "Avoid using local public buses, known as “chicken buses.”",
-   "note": "travel only during daylight hours"
+   "note": "Canada chicken buses; road to Flores about nine hours"
   },
   {
    "id": "first-trip-guatemala:7ad70d7bf958",
@@ -7339,15 +7306,15 @@
    "note": "Palm Sunday 21 March 2027; UNESCO carpets and processions"
   },
   {
-   "id": "guatemala-trip-cost:75346d866c38",
+   "id": "guatemala-trip-cost:0ec5c6aa9370",
    "slug": "guatemala-trip-cost",
    "path": "answer",
-   "sentence": "Ten days in Guatemala cost about **GTQ 6,780 per person on a budget**, **GTQ 9,570 mid-range** or **GTQ 15,110 in comfort**, for two people sharing a room, before the international flight.",
+   "sentence": "Ten days in Guatemala cost about **GTQ 6,520 per person on a budget**, **GTQ 8,990 mid-range** or **GTQ 14,960 in comfort**, for two people sharing a room, before the international flight.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "corrected ledger .work/precheck/guatemala/cost_ledger_checked.py (El Peregrino breakfasts include coffee): per person 6,777.54 / 9,573.76 / 15,113.43"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): 6,521.16 / 8,988.40 / 14,956.13 pp"
   },
   {
    "id": "guatemala-trip-cost:af0eed545b2b",
@@ -7394,15 +7361,15 @@
    "note": "nights per base, matching guatemala-10-days hotelBases"
   },
   {
-   "id": "guatemala-trip-cost:0aa710e64184",
+   "id": "guatemala-trip-cost:a07057718074",
    "slug": "guatemala-trip-cost",
    "path": "season",
-   "sentence": "Priced on each hotel's average weeknight rate as booked on KAYAK in the second half of November 2026, at the start of the dry season; the domestic flight at its yearly average fare.",
+   "sentence": "Priced on weeknight hotel rates for the second half of November 2026 (KAYAK averages, or the hotel’s own rate), at the start of the dry season; weekends and March cost more in Antigua; the domestic flight at its yearly average fare.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Antigua-Hotels-Posada-Don-Valentino.258831.ksp",
    "evidence": "Average Sun - Thu price over the last 2 weeks",
-   "note": "read 2 December 2026; dry season from mid-November (Canada: rainy season mid-May to mid-November)"
+   "note": "read 2 December 2026; own rates Dos Lunas, Las Marías, El Peregrino; weekends higher (DV $72 vs $42); March high season (DV +114%, CSD +72%); flight average $144; Canada rainy season mid-May to mid-November"
   },
   {
    "id": "guatemala-trip-cost:ad31d0cdfc2f",
@@ -7416,42 +7383,75 @@
    "note": "box text"
   },
   {
-   "id": "guatemala-trip-cost:72e22d8fb88a",
+   "id": "guatemala-trip-cost:909977fdbdad",
    "slug": "guatemala-trip-cost",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n| --- | ---: | ---: | ---: |\n| Budget | GTQ 6,780 (GBP 680) | GTQ 13,560 (GBP 1,360) | GTQ 3,360 |\n| Mid-range | GTQ 9,570 (GBP 960) | GTQ 19,150 (GBP 1,920) | GTQ 6,720 |\n| Comfort | GTQ 15,110 (GBP 1,510) | GTQ 30,230 (GBP 3,030) | GTQ 13,970 |",
-   "kind": "number",
+   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two | Antigua in March, add per person |\n| --- | ---: | ---: | ---: | ---: |\n| Budget | GTQ 6,520 (GBP 650) | GTQ 13,040 (GBP 1,310) | GTQ 3,360 | GTQ 550 |\n| Mid-range | GTQ 8,990 (GBP 900) | GTQ 17,980 (GBP 1,800) | GTQ 5,550 | none listed |\n| Comfort | GTQ 14,960 (GBP 1,500) | GTQ 29,910 (GBP 3,000) | GTQ 13,970 | GTQ 2,530 |",
+   "kind": "date",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "corrected ledger .work/precheck/guatemala/cost_ledger_checked.py (El Peregrino breakfasts include coffee): two 13,555 / 19,148 / 30,227; GBP at 9.986: 678.7 / 958.7 / 1,513.4 pp, 1,357 / 1,917 / 3,027 for two; rooms 3,361 / 6,716 / 13,967"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): pp 6,521 / 8,988 / 14,956; two 13,042 / 17,977 / 29,912; rooms 3,361 / 5,545 / 13,967; GBP at 9.986: 653 / 900 / 1,498, two 1,306 / 1,800 / 2,995; March add: DV 42x1.14x3/2x7.649 = 549, CSD 306x0.72x3/2x7.649 = 2,528"
   },
   {
-   "id": "guatemala-trip-cost:df52ff6d7174",
+   "id": "guatemala-trip-cost:740a7d91ccd6",
    "slug": "guatemala-trip-cost",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "The totals cover nine hotel nights, three meals a day from the first afternoon to the last breakfast, the Flores return flight, the shuttles and transfers, Pacaya with its park fee, Las Capuchinas, two lake crossings, Tikal, a data eSIM each and a 10% buffer for snacks, water, tips and small entries.",
+   "sentence": "The totals cover nine hotel nights, meals from the first afternoon to the last breakfast except lunch at the Chichicastenango market, the Flores return flight, shuttles and transfers, the sights and park fees, a data eSIM each and a 10% buffer for snacks, water, tips and small entries, added to everything except the rooms.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com/flight-routes/Guatemala-City-GUA/Flores-FRS",
-   "evidence": "Round-trip flights from Guatemala City to Flores range from $110 to $190, with an average of $144",
-   "note": "items per ledger; buffer 10% of non-room"
+   "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): items and 10% buffer on non-room costs; Chichicastenango lunch excluded"
   },
   {
-   "id": "guatemala-trip-cost:798f3f6c5191",
+   "id": "guatemala-trip-cost:5362f89f96f3",
    "slug": "guatemala-trip-cost",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "Without the rooms, the trip costs about GTQ 5,100, 6,220 or 8,130 a person.",
+   "sentence": "Without the rooms, the trip costs about GTQ 4,840, 6,220 or 7,970 a person.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "corrected ledger .work/precheck/guatemala/cost_ledger_checked.py (El Peregrino breakfasts include coffee): non-room pp 5,096.88 / 6,215.81 / 8,129.81"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): non-room pp 4,840.5 / 6,215.8 / 7,972.5"
+  },
+  {
+   "id": "guatemala-trip-cost:2d33a5b28db5",
+   "slug": "guatemala-trip-cost",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "On KAYAK, March is the high season at Don Valentino and Casa Santo Domingo, with average rises of 114% and 72% (the last column, for three nights); Las Marías lists one rate.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Antigua-Hotels-Posada-Don-Valentino.258831.ksp",
+   "evidence": "Most expensive month to stay with an average 114% rise in price.",
+   "note": "High season March at Don Valentino and at Casa Santo Domingo ('Most expensive month to stay with an average 72% rise in price.'); the same pages' FAQ text names January and October as most expensive, so the checker reworded 'dearest month' to 'high season'; Las Marías own page lists one rate"
+  },
+  {
+   "id": "guatemala-trip-cost:63d66b6727f4",
+   "slug": "guatemala-trip-cost",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "Friday and Saturday nights average USD 72 against 42 at Don Valentino, 343 against 306 at Casa Santo Domingo, 151 against 92 at Regis and 202 against 160 at Porta.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Antigua-Hotels-Posada-Don-Valentino.258831.ksp",
+   "evidence": "Average price (weekend night) September March $42 $72",
+   "note": "CSD $306/$343; Regis $92/$151; Porta $160/$202"
+  },
+  {
+   "id": "guatemala-trip-cost:8a51a28efa71",
+   "slug": "guatemala-trip-cost",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "KAYAK has no Holy Week figure; in 2027 it runs from 21 to 28 March, so book Antigua first.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.usccb.org/resources/2027cal.pdf",
+   "evidence": "Easter Sunday March 28, 2027",
+   "note": "Palm Sunday 21 March 2027"
   },
   {
    "id": "guatemala-trip-cost:ed7304b74665",
    "slug": "guatemala-trip-cost",
-   "path": "sections[0].paragraphs[3]",
+   "path": "sections[0].paragraphs[4]",
    "sentence": "We convert at the Banco de Guatemala reference rate for 1 December 2026 (USD 1 = GTQ 7.64909) and the European Central Bank’s of the same day (GBP 1 = about GTQ 9.99), and round totals to GTQ 10 and GBP 10.",
    "kind": "price",
    "verdict": "ok",
@@ -7460,59 +7460,48 @@
    "note": "ECB 1 Dec 2026: USD 1.0907/EUR, GBP 0.83543/EUR -> GTQ 9.986 per GBP"
   },
   {
-   "id": "guatemala-trip-cost:a6be776a7ba4",
+   "id": "guatemala-trip-cost:85b68b36fd91",
    "slug": "guatemala-trip-cost",
-   "path": "sections[0].paragraphs[3]",
-   "sentence": "Over ten days that is about GTQ 680, 960 or 1,510 a day per person with the room, or GTQ 510, 620 or 810 without it.",
+   "path": "sections[0].paragraphs[4]",
+   "sentence": "Over ten days that is about GTQ 650, 900 or 1,500 a day per person with the room, or GTQ 480, 620 or 800 without it.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "corrected ledger .work/precheck/guatemala/cost_ledger_checked.py (El Peregrino breakfasts include coffee): per day 677.8 / 957.4 / 1,511.3; without room 509.7 / 621.6 / 813.0"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): per day 652.1 / 898.8 / 1,495.6; without room 484.1 / 621.6 / 797.3"
   },
   {
-   "id": "guatemala-trip-cost:06f23ff35cb0",
+   "id": "guatemala-trip-cost:780af0db686f",
    "slug": "guatemala-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Two adults follow the Guatemala in 10 days route: Antigua’s plaza, cathedral and Las Capuchinas convent (GTQ 40 for foreign visitors) on day 2, with a coffee farm in the afternoon at mid-range and comfort level; Pacaya, the volcano whose lava fields you reach on a guided trip of six to seven hours, on day 3; the shuttle to Panajachel on day 4, the boat to San Juan La Laguna on day 5 and the Sunday market at Chichicastenango on day 6.",
-   "kind": "time",
+   "sentence": "Two adults follow the Guatemala in 10 days route: Antigua and Las Capuchinas (GTQ 40 for foreign visitors) on day 2, with a coffee farm at mid-range and comfort level; Pacaya on day 3; Panajachel, the boat to San Juan La Laguna and the Sunday market at Chichicastenango on days 4 to 6; a zone 13 airport hotel on day 7; Flores and Tikal on days 8 and 9; and on day 10 the flight back to Guatemala City, booked on the same ticket as the flight home.",
+   "kind": "date",
    "verdict": "ok",
    "source": "https://museosdeguatemala.org/museo/museo-de-capuchinas/",
-   "evidence": "Extranjeros: Q.40.00",
-   "note": "Pacaya OX \"6-7 hours\"; day plan from guatemala-10-days"
+   "evidence": "Extranjeros: Q.40.00 Estudiantes extranjeros: Q.20.00",
+   "note": "route of guatemala-10-days"
   },
   {
-   "id": "guatemala-trip-cost:24f8815ad90b",
+   "id": "guatemala-trip-cost:8ee5a7060602",
    "slug": "guatemala-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Day 7 is the ride to a zone 13 hotel by the airport, day 8 the flight to Flores, day 9 Tikal, and day 10 the flight back to Guatemala City for the flight home on one protected ticket.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "summary of guatemala-10-days days 7-10"
-  },
-  {
-   "id": "guatemala-trip-cost:75b94713bdd4",
-   "slug": "guatemala-trip-cost",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "With separate tickets, add a second airport night: about GTQ 810 for two at mid-range level with dinner.",
+   "sentence": "On separate tickets, add a second airport night: about GTQ 810 for two at mid-range level with dinner.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.kayak.com/Ciudad-de-Guatemala-Hotels-Hostal-Villa-Toscana.2093018.ksp",
-   "evidence": "Average price (weekend night) ... $71",
-   "note": "arithmetic: USD 71 x 7.64909 = GTQ 543 + Villa Toscana dinner 2 x (Q95 + Gallo Q25) + 10% on dinner = about GTQ 807"
+   "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "Villa Toscana USD 71 x 7.649 = 543 + dinner 2 x 120 = 240 + 10% on dinner 24 = 807"
   },
   {
-   "id": "guatemala-trip-cost:d3e9de1f74e5",
+   "id": "guatemala-trip-cost:0aceeb717667",
    "slug": "guatemala-trip-cost",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Rooms are priced at KAYAK’s average weeknight rate for each hotel over the two weeks before 2 December 2026, except Dos Lunas and El Peregrino, priced from their own sites; they are the hotels of our where-to-stay guide.",
+   "sentence": "Rooms are priced at KAYAK’s average weeknight rate for each hotel over the two weeks before 2 December 2026, except Dos Lunas, Hotel Las Marías and El Peregrino, priced from their own sites; they are the hotels of our where-to-stay guide.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.kayak.com/Antigua-Hotels-Posada-Don-Valentino.258831.ksp",
    "evidence": "Average Sun - Thu price over the last 2 weeks",
-   "note": "Dos Lunas USD 52 and El Peregrino Q300 from own sites"
+   "note": "Dos Lunas, Las Marías and El Peregrino priced from own pages"
   },
   {
    "id": "guatemala-trip-cost:5f25d3f2a3e8",
@@ -7526,26 +7515,26 @@
    "note": "Dos Lunas \"FREE Breakfast\"; KAYAK: Ayari \"Free full breakfast\", Las Marías \"Free full breakfast\", Hotel Petén \"Free cooked-to-order breakfast\""
   },
   {
-   "id": "guatemala-trip-cost:64b0daffda3c",
+   "id": "guatemala-trip-cost:9a9368c950f3",
    "slug": "guatemala-trip-cost",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "Meals come from the menus of Restaurante del Arco and ITZAM in Antigua, Atitlán Rest y Café in Panajachel and San Juan, Villa Toscana in zone 13 and El Peregrino in Flores, tax included.",
+   "sentence": "Meals come from the menus of Restaurante del Arco and ITZAM in Antigua, Atitlán Rest y Café in Panajachel and San Juan, Villa Toscana in zone 13, and El Peregrino, Café Mena and Hotel Isla de Flores in Flores, tax included.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.atitlanrestaurantes.com/carta/restaurante/",
-   "evidence": "Los precios están en quetzales e incluyen impuestos",
-   "note": "menus: Del Arco, ITZAM, Atitlán Rest y Café (Embarcadero, Playa Pública, San Juan), Villa Toscana PDF, El Peregrino"
+   "source": "https://hotelsantanapeten.com/restaurante-cafe-mena/",
+   "evidence": "Todos nuestros desayunos incluyen café de la casa y pan o tortilla.",
+   "note": "menus: Del Arco, ITZAM, Atitlán Rest y Café, Villa Toscana PDF, El Peregrino, Café Mena, Hotel Isla de Flores gastronomy page; prices to the consumer include IVA"
   },
   {
-   "id": "guatemala-trip-cost:3fcdc8362f60",
+   "id": "guatemala-trip-cost:2ce475dce0e1",
    "slug": "guatemala-trip-cost",
    "path": "sections[1].paragraphs[3]",
-   "sentence": "The shared shuttles are Guatemala Transportation’s, including the Thursday and Sunday market run that leaves Panajachel at 08:00 and the market at 14:00, and ATITRANS’s ride from the lake, which stops an hour in Antigua and drops you at your zone 13 hotel.",
+   "sentence": "The shared shuttles are Guatemala Transportation’s, including the market run from Panajachel, and ATITRANS’s ride from the lake, which stops an hour in Antigua and drops you at your zone 13 hotel.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://www.guatemalatransportation.com/shuttle-schedule/",
-   "evidence": "Shuttle Thu and Sunday ROUND TRIP – Panajachel – Chichicastenango Market Day, – 08:00am then at 2:00pm back to Panajachel USD$30 p/p",
-   "note": "ATITRANS: \"You need to wait 1 hour in Antigua Guatemala\"; drop-off zones 10, 13 and airport"
+   "source": "https://www.atitrans.net/shuttle/panajachel/to-guatemala-city-pgc/",
+   "evidence": "there is a one-hour wait in Antigua Guatemala",
+   "note": "drop-off in zones 10 and 13 and La Aurora; GT market run from Panajachel"
   },
   {
    "id": "guatemala-trip-cost:8ed0d9098a1e",
@@ -7559,15 +7548,15 @@
    "note": ""
   },
   {
-   "id": "guatemala-trip-cost:715ef6a8687d",
+   "id": "guatemala-trip-cost:66f83dd18c44",
    "slug": "guatemala-trip-cost",
    "path": "sections[2].title",
-   "sentence": "Budget: about GTQ 13,560 for two",
+   "sentence": "Budget: about GTQ 13,040 for two",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "corrected ledger .work/precheck/guatemala/cost_ledger_checked.py (El Peregrino breakfasts include coffee): budget for two 13,555.08"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): budget for two 13,042.33"
   },
   {
    "id": "guatemala-trip-cost:cd225b346b7f",
@@ -7592,48 +7581,48 @@
    "note": "Utz Jay \"5a Calle 2-50 Zona 2\" $61; Dos Lunas \"$52.00 per night\", \"Airport drop off (free from 4:00hrs)\", \"FREE Breakfast\"; El Peregrino \"Habitación Doble ... Con ventilador Q 300\""
   },
   {
-   "id": "guatemala-trip-cost:cc62026574b2",
+   "id": "guatemala-trip-cost:9a304dbbb368",
    "slug": "guatemala-trip-cost",
    "path": "sections[2].bullets[1]",
-   "sentence": "**Food, about GTQ 3,130.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://hotelperegrino-peten.com/menu",
-   "evidence": "Todos nuestros desayunos incluyen Café negro, con refill",
-   "note": "corrected ledger .work/precheck/guatemala/cost_ledger_checked.py (El Peregrino breakfasts include coffee): budget food 1,567 pp, 3,134 for two"
-  },
-  {
-   "id": "guatemala-trip-cost:d27be62787c5",
-   "slug": "guatemala-trip-cost",
-   "path": "sections[2].bullets[1]",
-   "sentence": "In Antigua, about GTQ 160 a day each: oatmeal with cinnamon and fruit (GTQ 35) and enchiladas guatemaltecas, crisp tostadas with beetroot, meat and egg (GTQ 39), at Restaurante del Arco, and ITZAM’s corn croquettes with chile sauce (GTQ 60).",
+   "sentence": "**Food, about GTQ 3,190.**",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.restaurantedelarcoantigua.com/ordenaenlinea",
-   "evidence": "Avena de la Abue Avena cocida con leche, aromatizada con canela y pasas, acompañada de fruta de la estación. GTQ 35.00",
-   "note": "Enchiladas Guatemaltecas GTQ 39.00 (tostadas con curtido de remolacha, carne ... huevo); ITZAM \"Croqueta de maíz Q60\" with chile iguashte; day 35+12+39+12+60 = 158"
+   "evidence": "Guiso típico guatemalteco de res y pollo a base de tomates y chiles secos",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): budget food 1,594 pp, 3,188 for two"
   },
   {
-   "id": "guatemala-trip-cost:c333807df2a2",
+   "id": "guatemala-trip-cost:69b6b5687478",
    "slug": "guatemala-trip-cost",
    "path": "sections[2].bullets[1]",
-   "sentence": "At the lake, about GTQ 220: eggs, beans and plantains (GTQ 50), vegetable soup (GTQ 60) and a chicken sandwich (GTQ 80) at Atitlán Rest y Café.",
+   "sentence": "In Antigua, about GTQ 170 a day each at Restaurante del Arco: oatmeal with fruit (GTQ 35), enchiladas guatemaltecas (GTQ 39) and estofado, a beef and chicken stew (GTQ 69).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.restaurantedelarcoantigua.com/ordenaenlinea",
+   "evidence": "Avena cocida con leche, aromatizada con canela y pasas, acompañada de fruta de la estación.",
+   "note": "Avena GTQ 35, Enchiladas Guatemaltecas GTQ 39, Estofado GTQ 69; with drinks 47 + 51 + 69 = 167"
+  },
+  {
+   "id": "guatemala-trip-cost:0d8a054e2136",
+   "slug": "guatemala-trip-cost",
+   "path": "sections[2].bullets[1]",
+   "sentence": "At the lake, about GTQ 220 at Atitlán Rest y Café: eggs, beans and plantains (GTQ 50), vegetable soup (GTQ 60) and a chicken sandwich (GTQ 80).",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.atitlanrestaurantes.com/carta/restaurante/",
-   "evidence": "Desayuno Tradicional Q50 Huevos, frijoles volteados, plátanos fritos y tortillas",
-   "note": "Sopa de la Huerta Q60, Sándwich de Pollo Q80, Agua pura Q15; day 220"
+   "evidence": "Huevos, frijoles volteados, plátanos fritos y tortillas.",
+   "note": "Desayuno Tradicional Q50, Sopa de la Huerta Q60, Sándwich de Pollo Q80; with drinks 50 + 75 + 95 = 220"
   },
   {
-   "id": "guatemala-trip-cost:c1578e880501",
+   "id": "guatemala-trip-cost:44b1aed3d370",
    "slug": "guatemala-trip-cost",
    "path": "sections[2].bullets[1]",
-   "sentence": "In Flores, about GTQ 180 at El Peregrino: the desayuno típico with its included coffee (GTQ 49), a chicken sandwich (GTQ 45), packed for Tikal, and pepián, the national chicken stew in a roasted-seed sauce (GTQ 67).",
+   "sentence": "In Flores, about GTQ 180 at El Peregrino: the desayuno típico with coffee (GTQ 49), a chicken sandwich packed for Tikal (GTQ 45) and pepián, the national chicken stew (GTQ 67).",
    "kind": "number",
    "verdict": "ok",
    "source": "https://hotelperegrino-peten.com/menu",
    "evidence": "Todos nuestros desayunos incluyen Café negro, con refill",
-   "note": "Desayuno Típico Q 49; Sándwich de Pollo Q 45; Pepián de Pollo Q 67 (semillas tostadas); Agua Purificada Q 10; day 49 + 55 + 77 = 181"
+   "note": "Desayuno Típico Q 49; Sándwich de Pollo Q 45; Pepián de Pollo Q 67; water Q 10; 49 + 55 + 77 = 181"
   },
   {
    "id": "guatemala-trip-cost:e3e04f9c27bc",
@@ -7658,26 +7647,26 @@
    "note": "18 + 20 + 30 (market) + ATITRANS 35 = 103; KAYAK GUA-FRS average $144; Travel Mayan World $15.00 USD por vehículo; Adrenalina \"20 USD p.p. round trip\""
   },
   {
-   "id": "guatemala-trip-cost:aa9b5a48d1ba",
+   "id": "guatemala-trip-cost:e14162b74737",
    "slug": "guatemala-trip-cost",
    "path": "sections[2].bullets[3]",
-   "sentence": "**Sights, about GTQ 1,590.**",
+   "sentence": "**Sights, about GTQ 1,070.**",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://oxexpeditions.com/tours/pacaya-volcano-hike-day-trip/",
-   "evidence": "Pacaya Volcano Day Trip ... $ 59.00",
-   "note": "ledger: Q40 + 59 x 7.64909 + Q100 + 2 x Q25 + Q150 x 1.023 = GTQ 794.75 pp, 1,590 for two"
+   "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): budget sights 534.68 pp, 1,069 for two"
   },
   {
-   "id": "guatemala-trip-cost:0268bf02c938",
+   "id": "guatemala-trip-cost:9a30c3536209",
    "slug": "guatemala-trip-cost",
    "path": "sections[2].bullets[3]",
-   "sentence": "OX Expeditions’ Pacaya day trip (USD 59) plus the GTQ 100 park fee for foreigners, Las Capuchinas (GTQ 40), two boat passages to San Juan at GTQ 25 each, and the Tikal ticket, GTQ 150 plus the 2.30% surcharge for an international card.",
+   "sentence": "Pacaya Tours’ shared group trip from Antigua (from USD 25, with hotel pickup and a certified guide, about six hours) plus the GTQ 100 park fee for foreigners, Las Capuchinas (GTQ 40), two boat passages to San Juan at GTQ 25 each, and the Tikal ticket, GTQ 150 plus the 2.30% surcharge for an international card.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.volcandepacaya.com.gt/",
-   "evidence": "Extranjero: 100 quetzales (13 dólares)",
-   "note": "OX $59; Capuchinas Q40; San Juan boat Q25.00; Tikal Q150 + 2.30% international card"
+   "source": "https://pacayatours.com/product/pacaya-group-tour-from-antigua-guatemala/",
+   "evidence": "Entrance fee to Pacaya Volcano : Q100 per foreign visitor",
+   "note": "'FROM $39.00 $25.00'; 'Hotel or Airbnb pickup in central Antigua'; 'Certified local guide licensed by the Government'; 'approximately 6 hours'; Capuchinas Q40; boats Q25; Tikal Q150 + 2.30%"
   },
   {
    "id": "guatemala-trip-cost:c5c9665dd3d3",
@@ -7702,48 +7691,48 @@
    "note": ""
   },
   {
-   "id": "guatemala-trip-cost:dfad5965d4dc",
+   "id": "guatemala-trip-cost:29582384d669",
    "slug": "guatemala-trip-cost",
    "path": "sections[2].bullets[5]",
-   "sentence": "**Buffer, about GTQ 930.**",
+   "sentence": "**Buffer, about GTQ 880.**",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "buffer 10% of non-room costs: 463.35 x 2 = 927 (corrected ledger) -> 930"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): budget buffer 440.05 pp, 880 for two"
   },
   {
-   "id": "guatemala-trip-cost:d7f7ef3b0dfc",
+   "id": "guatemala-trip-cost:dbe9e0f0b0a7",
    "slug": "guatemala-trip-cost",
    "path": "sections[3].title",
-   "sentence": "Mid-range: about GTQ 19,150 for two",
+   "sentence": "Mid-range: about GTQ 17,980 for two",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.kayak.com/Antigua-Hotels-Hotel-Las-Marias.208216.ksp",
-   "evidence": "Average price (weekend night) July April $119 $168",
-   "note": "ledger total for two 19,147.52"
+   "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): mid for two 17,976.79"
   },
   {
-   "id": "guatemala-trip-cost:a6ca9d419aac",
+   "id": "guatemala-trip-cost:abcb566a006f",
    "slug": "guatemala-trip-cost",
    "path": "sections[3].bullets[0]",
-   "sentence": "**Rooms, about GTQ 6,720.**",
+   "sentence": "**Rooms, about GTQ 5,550.**",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.kayak.com/Antigua-Hotels-Hotel-Las-Marias.208216.ksp",
-   "evidence": "Average price (weekend night) July April $119 $168",
-   "note": "(119x3 + 92x3 + 71 + 87x2) x 7.64909 = 6,716"
+   "source": "https://hotellasmariasantigua.com/es/precios-y-tarifas/",
+   "evidence": "Las tarifas incluyen todos los impuestos y desayuno completo y continental.",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): mid rooms 520x3 + (92x3 + 71 + 87x2) x 7.649 = 5,545"
   },
   {
-   "id": "guatemala-trip-cost:10d1cb898bec",
+   "id": "guatemala-trip-cost:e49e266b1301",
    "slug": "guatemala-trip-cost",
    "path": "sections[3].bullets[0]",
-   "sentence": "Three nights at Hotel Las Marías, Lotificación Las Jacarandas 7 on the road to San Bartolomé Becerra (about USD 119 a night with breakfast), three at Regis Hotel & Spa, 3a Avenida 3-47 in Panajachel (about USD 92), one at Hostal Villa Toscana, 16 Calle 8-20 in zone 13 (about USD 71, with breakfast and the airport transfer between 05:00 and 19:00) and two at Hotel Petén, Calle 30 de Junio on Flores island (about USD 87, with breakfast and an indoor and an outdoor pool).",
+   "sentence": "Three nights at Hotel Las Marías, Lotificación Las Jacarandas 7 on the road to San Bartolomé Becerra (GTQ 520 a night for a double on its own rate page, with taxes and breakfast), three at Regis Hotel & Spa, 3a Avenida 3-47 in Panajachel (about USD 92), one at Hostal Villa Toscana, 16 Calle 8-20 in zone 13 (about USD 71, with breakfast and the airport transfer between 05:00 and 19:00) and two at Hotel Petén, Calle 30 de Junio on Flores island (about USD 87, with breakfast).",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com/Antigua-Hotels-Hotel-Las-Marias.208216.ksp",
-   "evidence": "Calle A San Bartolo, Las Jacarandas, Lote 7 , Antigua 3001",
-   "note": "$119 Las Marías; Regis \"3a Avenida 3-47 Zona 2\" $92; Villa Toscana \"16 Calle 8-20 Zona 13\" $71 and own site transfers 5:00-19:00; Hotel Petén \"Calle 30 de Junio\" $87, \"indoor pool, an outdoor pool\", free cooked-to-order breakfast"
+   "source": "https://hotellasmariasantigua.com/es/precios-y-tarifas/",
+   "evidence": "Habitación Estándard con cama queen o cama doble Doble Q.520.00",
+   "note": "taxes and breakfast included; address KAYAK 'Calle A San Bartolo, Las Jacarandas, Lote 7'; Regis $92 '3a Avenida 3-47'; Villa Toscana $71, transfers 05:00-19:00; Hotel Petén $87, 'Free cooked-to-order breakfast'"
   },
   {
    "id": "guatemala-trip-cost:ae8555194cb4",
@@ -7757,15 +7746,15 @@
    "note": "ledger food 2,240 pp, 4,480 for two"
   },
   {
-   "id": "guatemala-trip-cost:8d6132286858",
+   "id": "guatemala-trip-cost:bf01ff6a0d72",
    "slug": "guatemala-trip-cost",
    "path": "sections[3].bullets[1]",
-   "sentence": "In Antigua, about GTQ 250 a day each: chicken pepián (GTQ 75) at Restaurante del Arco, then ITZAM’s churrasquito, beef cooked for 16 hours with beans and avocado (GTQ 125).",
-   "kind": "time",
+   "sentence": "In Antigua, about GTQ 250 a day each: chicken pepián (GTQ 75) at Restaurante del Arco, then ITZAM’s churrasquito, slow-cooked beef (GTQ 125).",
+   "kind": "number",
    "verdict": "ok",
    "source": "https://www.itzam.com.gt/es/fullmenu",
-   "evidence": "«Churrasquito» Q125 Carne cocinada a fuego lento (16 horas), jugo de la carne, cebollas asadas, frijol cremoso, ensalada fresca y aguacate",
-   "note": "Del Arco Pepián de Pollo GTQ 75.00, Limonada 19; ITZAM refresher Q35; day 254"
+   "evidence": "«Churrasquito» Q125",
+   "note": "Carne cocinada a fuego lento (16 horas); Del Arco Pepián de Pollo GTQ 75; with drinks 94 + 160 = 254"
   },
   {
    "id": "guatemala-trip-cost:381db3f8111e",
@@ -7801,15 +7790,15 @@
    "note": "ledger 1,138.96 pp -> 2,278 for two"
   },
   {
-   "id": "guatemala-trip-cost:5ce2c9a00527",
+   "id": "guatemala-trip-cost:51ed494f62f5",
    "slug": "guatemala-trip-cost",
    "path": "sections[3].bullets[3]",
-   "sentence": "The budget level’s sights and De La Gente’s coffee tour in San Miguel Escobar (USD 45 a person), 3½ to 4 hours from Antigua with the shuttle, a walk through the coffee plots and a roasting and grinding demonstration.",
+   "sentence": "OX Expeditions’ Pacaya day trip (USD 59, six to seven hours door to door) in place of the group trip, the other budget sights, and De La Gente’s coffee tour in San Miguel Escobar (USD 45 a person), 3½ to 4 hours from Antigua with the shuttle, a walk through the growers’ fields and each processing step from bean to cup.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.dlgcoffee.org/coffee-tour",
-   "evidence": "Tour through the coffee fields including a demonstration of traditional roasting and grinding",
-   "note": "\"lasts approximately 3 1⁄2 to 4 hours\""
+   "evidence": "walk you through each processing step from bean to brew",
+   "note": "USD 45.00 per person; 3 1/2 to 4 hours from pick-up; OX $ 59.00, 6-7 hours; checker replaced 'roasting and grinding demonstration' with the page's own description"
   },
   {
    "id": "guatemala-trip-cost:e19da83b8c02",
@@ -7823,15 +7812,15 @@
    "note": "buffer 565.07 x 2 = 1,130"
   },
   {
-   "id": "guatemala-trip-cost:5d6dd406916d",
+   "id": "guatemala-trip-cost:8dadd1871cc9",
    "slug": "guatemala-trip-cost",
    "path": "sections[4].title",
-   "sentence": "Comfort: about GTQ 30,230 for two",
+   "sentence": "Comfort: about GTQ 29,910 for two",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "corrected ledger .work/precheck/guatemala/cost_ledger_checked.py (El Peregrino breakfasts include coffee): comfort for two 30,226.86"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): comfort for two 29,912.26"
   },
   {
    "id": "guatemala-trip-cost:2878616674c4",
@@ -7845,37 +7834,37 @@
    "note": "(306x3 + 160x3 + 94 + 167x2) x 7.64909 = 13,967"
   },
   {
-   "id": "guatemala-trip-cost:dfee0ab57d42",
+   "id": "guatemala-trip-cost:d07ec4207742",
    "slug": "guatemala-trip-cost",
    "path": "sections[4].bullets[0]",
-   "sentence": "Three nights at Hotel Museo Casa Santo Domingo, 3a Calle Oriente 28 A in Antigua (about USD 306 a night), three at Porta Hotel del Lago, 2a Avenida 6-17 in Panajachel (about USD 160), one at Ayari, 16 Calle 7-59 in zone 13 (about USD 94, with breakfast and a free airport shuttle) and two at Hotel Isla de Flores, Avenida La Reforma (about USD 167, with a rooftop terrace, a pool and a free airport shuttle).",
+   "sentence": "Three nights at Hotel Museo Casa Santo Domingo, 3a Calle Oriente 28 A in Antigua (about USD 306 a night), three at Porta Hotel del Lago, 2a Avenida 6-17 in Panajachel (about USD 160), one at Ayari, 16 Calle 7-59 in zone 13 (about USD 94, with breakfast and a free airport shuttle) and two at Hotel Isla de Flores, Avenida La Reforma (about USD 167, with a free airport shuttle).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Antigua-Hotels-Hotel-Museo-Spa-Casa-Santo-Domingo.94601.ksp",
-   "evidence": "3a Calle Oriente No 28 A , Antigua 3001",
-   "note": "Porta \"2a Avenida 06-17 Zona 2\" $160; Ayari \"16 Calle 7-59 Zona 13\" $94, \"Free full breakfast ... free airport pick-up\", \"Free airport shuttle\"; Isla de Flores \"Avenida la Reforma\" $167, \"outdoor pool\", \"rooftop terrace\", \"free airport shuttle\""
+   "evidence": "Average price (weekend night) June March $306 $343",
+   "note": "Porta $160 '2a Avenida 06-17'; Ayari $94 free full breakfast and free airport pick-up; Isla de Flores $167 free airport shuttle, 'Avenida la Reforma'"
   },
   {
-   "id": "guatemala-trip-cost:c4607b1ceebe",
+   "id": "guatemala-trip-cost:ad340d95ad60",
    "slug": "guatemala-trip-cost",
    "path": "sections[4].bullets[1]",
-   "sentence": "**Food, about GTQ 7,070.**",
+   "sentence": "**Food, about GTQ 6,780.**",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://hotelperegrino-peten.com/menu",
-   "evidence": "Todos nuestros desayunos incluyen Café negro, con refill",
-   "note": "corrected ledger .work/precheck/guatemala/cost_ledger_checked.py (El Peregrino breakfasts include coffee): comfort food 3,533 pp, 7,066 for two"
+   "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): comfort food 3,390 pp, 6,780 for two"
   },
   {
-   "id": "guatemala-trip-cost:54181ae7976e",
+   "id": "guatemala-trip-cost:3efa0d731f91",
    "slug": "guatemala-trip-cost",
    "path": "sections[4].bullets[1]",
-   "sentence": "In Antigua, about GTQ 440 a day each: huevos montados, fried eggs on grilled tenderloin (GTQ 79), and jocón, chicken in green tomatillo sauce (GTQ 75), at Restaurante del Arco, then ITZAM’s pork muñón glazed with chile and tomato (GTQ 155) and a cocktail (GTQ 85).",
+   "sentence": "In Antigua, about GTQ 440 a day each: huevos montados, fried eggs on grilled tenderloin (GTQ 79), and jocón, chicken in green tomatillo sauce (GTQ 75), at Restaurante del Arco, then ITZAM’s pork muñón (GTQ 155) and a cocktail (GTQ 85).",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.restaurantedelarcoantigua.com/ordenaenlinea",
-   "evidence": "Dos huevos estrellados sobre un jugoso lomito al término de su elección",
-   "note": "Huevos Montados GTQ 79.00; Jocón del Pollo (miltomate) GTQ 75.00; ITZAM \"Muñon de Cerdo Q155 ... glaseado con una reducción de chile y tomate\", cocktails Q85; day 442"
+   "source": "https://www.itzam.com.gt/es/fullmenu",
+   "evidence": "Muñon de Cerdo Q155",
+   "note": "Del Arco Huevos Montados GTQ 79, Jocón del Pollo GTQ 75; cocktail 85; 98 + 104 + 240 = 442"
   },
   {
    "id": "guatemala-trip-cost:e3fce509a142",
@@ -7889,15 +7878,15 @@
    "note": "Ceviche de Pescado Q140; Lomito Importado Q170; drinks Q40; day 495"
   },
   {
-   "id": "guatemala-trip-cost:f4f4320905a2",
+   "id": "guatemala-trip-cost:2b1493284758",
    "slug": "guatemala-trip-cost",
    "path": "sections[4].bullets[1]",
-   "sentence": "In Flores, the Itzá breakfast (GTQ 89) and the catch of the day (GTQ 150) with a glass of wine at El Peregrino.",
+   "sentence": "In Flores, Café Mena, Hotel Santana’s island restaurant, for breakfast with coffee (GTQ 75-105) and dinner, a puyazo steak (GTQ 115) or seafood pasta (GTQ 105); lunch on arrival at the hotel, chicken in chiltepe sauce (GTQ 80).",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://hotelperegrino-peten.com/menu",
-   "evidence": "Desayuno Itzá Q 89",
-   "note": "Pescado mediano Q150; Vino de la Casa Copa Q30"
+   "source": "https://hotelsantanapeten.com/restaurante-cafe-mena/",
+   "evidence": "Café Mena es el restaurante y cafetería de Hotel Santana Petén, en Isla de Flores.",
+   "note": "MALECÓN 50 Q75, EL FINQUERO Q105 (breakfasts include coffee), CHICO 50 Q115 'Corte de puyazo asado', FRUTOS DEL MAR Q105 pasta; Isla de Flores gastronomy page 'Pollo salsa chiltepe Q80' (outlet not named, so 'at the hotel')"
   },
   {
    "id": "guatemala-trip-cost:9414bffd1508",
@@ -7944,26 +7933,26 @@
    "note": "\"During the 3 to 4-hour tour\"; \"Groups no bigger than 10 PAX\"; includes Tour Guide, Entrance Fee, Lunch; \"04:30 pm We are Back in Flores\""
   },
   {
-   "id": "guatemala-trip-cost:ba373c5c90dd",
+   "id": "guatemala-trip-cost:6a15860ba0d6",
    "slug": "guatemala-trip-cost",
    "path": "sections[4].bullets[5]",
-   "sentence": "**Buffer, about GTQ 1,480.**",
+   "sentence": "**Buffer, about GTQ 1,450.**",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "buffer 739.07 x 2 = 1,478 (corrected ledger) -> 1,480"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): comfort buffer 724.77 pp, 1,450 for two"
   },
   {
-   "id": "guatemala-trip-cost:a43ef4cb5418",
+   "id": "guatemala-trip-cost:f0d70b27debe",
    "slug": "guatemala-trip-cost",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "Day 9 is the Tikal day from Flores; the park opens 06:00-18:00 every day, and in those hours you may walk the marked trails without a guide.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://boletos.culturaguate.gob.gt/horarios-de-acceso-y-tipos-de-ingreso-al-parque-nacional-tikal/",
-   "evidence": "los visitantes pueden recorrer el sitio de manera autónoma y sin necesidad de un guía",
-   "note": "06:00-18:00 every day (culturaguate.gob.gt/tikal)"
+   "sentence": "Day 9 is the Tikal day from Flores.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "route framing"
   },
   {
    "id": "guatemala-trip-cost:514abfdbf889",
@@ -7988,15 +7977,15 @@
    "note": "152.98 + 153.45 + 181 = 487.4; x1.1 = 536.2; + 150 = 686"
   },
   {
-   "id": "guatemala-trip-cost:a6824802509f",
+   "id": "guatemala-trip-cost:21ba27141dd8",
    "slug": "guatemala-trip-cost",
    "path": "sections[5].bullets[0]",
-   "sentence": "Adrenalina’s 07:45 shuttle, back from Tikal at 15:00 (USD 20 return, booked 48 hours ahead), the ticket (about GTQ 153 with the card surcharge) and the day’s food at El Peregrino with a packed sandwich (GTQ 181) make about GTQ 490, about GTQ 540 with the buffer; half of the El Peregrino room (GTQ 150) brings it to about GTQ 690.",
+   "sentence": "Adrenalina’s 07:45 shuttle, back at 15:00 (USD 20 return, booked 48 hours ahead), the ticket with the card surcharge (about GTQ 153) and the day’s food at El Peregrino (GTQ 181) come to about GTQ 540 with the buffer; half the room (GTQ 150) makes about GTQ 690.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://adrenalinatours.com/product/shuttle-flores-to-tikal-peten/",
    "evidence": "07:45 AM – Returning at 03:00 PM",
-   "note": "20 USD p.p. round trip; 48 hours; Q150 x 1.023 = 153.45; El Peregrino day 181; room Q300/2"
+   "note": "20 USD p.p. round trip, 48 hours (30 November read); 152.98 + 153.45 + 181 = 487.4 x 1.1 = 536; + 150 = 686"
   },
   {
    "id": "guatemala-trip-cost:6b51cc6d2d31",
@@ -8010,37 +7999,37 @@
    "note": "152.98 + 153.45 + 164 = 470; x1.1 = 517; + 332.7 = 850"
   },
   {
-   "id": "guatemala-trip-cost:d58091d144e2",
+   "id": "guatemala-trip-cost:cef7c537cae2",
    "slug": "guatemala-trip-cost",
    "path": "sections[5].bullets[1]",
-   "sentence": "The same shuttle and ticket, the packed lunch and a churrasquito dinner (GTQ 164) make about GTQ 470, about GTQ 520 with the buffer; half of the Hotel Petén room (about GTQ 333) brings it to about GTQ 850.",
+   "sentence": "The same shuttle and ticket, the packed lunch and a churrasquito dinner (GTQ 164) come to about GTQ 520 with the buffer; half the Hotel Petén room (about GTQ 333) makes about GTQ 850.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://adrenalinatours.com/product/shuttle-flores-to-tikal-peten/",
-   "evidence": "20 USD p.p. round trip",
-   "note": "El Peregrino sándwich Q45 + agua Q10 + churrasquito Q89 + Gallo Q20 = 164; Hotel Petén $87/2 x 7.64909 = 332.7"
+   "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "152.98 + 153.45 + 55 + 109 = 470.4 x 1.1 = 517.5; Hotel Petén 87 x 7.649 / 2 = 332.7; total 850"
   },
   {
-   "id": "guatemala-trip-cost:4564e4d4b5af",
+   "id": "guatemala-trip-cost:385880db834d",
    "slug": "guatemala-trip-cost",
    "path": "sections[5].bullets[2]",
-   "sentence": "**Comfort, about GTQ 1,810.**",
+   "sentence": "**Comfort, about GTQ 1,710.**",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "795.5 + 269 = 1,064.5; x1.1 = 1,171; + 638.7 = 1,809.6"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "Tikal Go 104 x 7.649 = 795.5; Café Mena 75 + 105 = 180; x 1.1 = 1,073; + 167 x 7.649 / 2 = 638.7; total 1,712"
   },
   {
-   "id": "guatemala-trip-cost:fa02a6fa1a0d",
+   "id": "guatemala-trip-cost:6a818082a9ec",
    "slug": "guatemala-trip-cost",
    "path": "sections[5].bullets[2]",
-   "sentence": "The Tikal Go tour with ticket, guide and lunch (USD 104, about GTQ 796), breakfast and dinner at El Peregrino (GTQ 269) make about GTQ 1,060, about GTQ 1,170 with the buffer; half of the Isla de Flores room (about GTQ 639) brings it to about GTQ 1,810.",
-   "kind": "price",
+   "sentence": "The Tikal Go tour (about GTQ 796) and breakfast and dinner at Café Mena (GTQ 180) come to about GTQ 1,070 with the buffer; half the Isla de Flores room (about GTQ 639) makes about GTQ 1,710.",
+   "kind": "number",
    "verdict": "ok",
    "source": "https://tikalgo.com/tikal-group-tour-from-flores/",
-   "evidence": "TIKAL GROUP TOUR FROM FLORES ... $104 1 PAX",
-   "note": "104 x 7.64909 = 795.5; El Peregrino Desayuno Itzá Q89 + pescado mediano Q150 + vino Q30 = 269; Isla de Flores $167/2 x 7.64909 = 638.7"
+   "evidence": "TIKAL GROUP TOUR FROM FLORES",
+   "note": "$104 1 PAX; Café Mena breakfast Q75 and dinner Q105; total 1,712"
   },
   {
    "id": "guatemala-trip-cost:6531bda06709",
@@ -8054,37 +8043,37 @@
    "note": "structure from guatemala-7-days"
   },
   {
-   "id": "guatemala-trip-cost:0ffe48bcc970",
+   "id": "guatemala-trip-cost:59dc7251ba74",
    "slug": "guatemala-trip-cost",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n| --- | ---: | ---: | ---: |\n| Budget | GTQ 4,100 (GBP 410) | GTQ 8,200 (GBP 820) | GTQ 2,360 |\n| Mid-range | GTQ 6,470 (GBP 650) | GTQ 12,940 (GBP 1,300) | GTQ 4,840 |\n| Comfort | GTQ 10,510 (GBP 1,050) | GTQ 21,020 (GBP 2,110) | GTQ 10,690 |",
+   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n| --- | ---: | ---: | ---: |\n| Budget | GTQ 3,840 (GBP 380) | GTQ 7,690 (GBP 770) | GTQ 2,360 |\n| Mid-range | GTQ 5,880 (GBP 590) | GTQ 11,770 (GBP 1,180) | GTQ 3,670 |\n| Comfort | GTQ 10,510 (GBP 1,050) | GTQ 21,020 (GBP 2,110) | GTQ 10,690 |",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "ledger 7 days: 4,101.06 / 6,467.94 / 10,512.05 pp; two 8,202 / 12,936 / 21,024; rooms 2,364 / 4,842 / 10,693; GBP at 9.986"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): 7 days 3,844.69 / 5,882.58 / 10,512.05 pp; two 7,689 / 11,765 / 21,024; rooms 2,364 / 3,671 / 10,693; GBP 385 / 589 / 1,053, two 770 / 1,178 / 2,105"
   },
   {
-   "id": "guatemala-trip-cost:78e35b7f53ce",
+   "id": "guatemala-trip-cost:cb7f7de2ea7e",
    "slug": "guatemala-trip-cost",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "Leaving out Flores saves about GTQ 2,680 a person on a budget and GTQ 3,100 mid-range; the first-trip guide weighs what Tikal adds.",
+   "sentence": "Leaving out Flores saves about GTQ 2,680 a person on a budget and GTQ 3,110 mid-range; the first-trip guide weighs what Tikal adds.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "corrected ledger .work/precheck/guatemala/cost_ledger_checked.py (El Peregrino breakfasts include coffee): 6,777.54 - 4,101.06 = 2,676; 9,573.76 - 6,467.94 = 3,106 (shown totals 9,570 - 6,470 = 3,100)"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "6,521.16 - 3,844.69 = 2,676; 8,988.40 - 5,882.58 = 3,106"
   },
   {
-   "id": "guatemala-trip-cost:e60c549a2694",
+   "id": "guatemala-trip-cost:1513687fb244",
    "slug": "guatemala-trip-cost",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "KAYAK’s London to Guatemala City page gives GBP 663-844 as the typical range for a return, with one or two stops, in Madrid, Mexico City or Bogotá among others; February is the cheapest month and December the dearest.",
+   "sentence": "KAYAK’s London to Guatemala City page gives GBP 663-844 as the typical range for a return with one or two stops; February is the cheapest month and December the dearest.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.kayak.co.uk/flight-routes/London-LON/Guatemala-City-GUA",
-   "evidence": "Return flights from London to Guatemala City typically range from £663 to £844",
-   "note": "\"February is the cheapest month\", \"December (£884) and July (£827) are the most expensive months\"; stops via Madrid Barajas, Mexico City, Bogotá El Dorado"
+   "evidence": "February is the cheapest month to fly from London to Guatemala City at £695 return",
+   "note": "typical £663 to £844; 'December (£884) and July (£827) are the most expensive months'"
   },
   {
    "id": "guatemala-trip-cost:bbe0ef7b3053",
@@ -8098,26 +8087,26 @@
    "note": "rounded to 50"
   },
   {
-   "id": "guatemala-trip-cost:40d189d6fdd7",
+   "id": "guatemala-trip-cost:71ee2632653e",
    "slug": "guatemala-trip-cost",
    "path": "sections[7].paragraphs[1]",
-   "sentence": "| Level | Per person, GBP | For two, GBP |\n| --- | ---: | ---: |\n| Budget | 1,330-1,530 | 2,660-3,060 |\n| Mid-range | 1,610-1,810 | 3,220-3,620 |\n| Comfort | 2,160-2,360 | 4,330-4,730 |",
+   "sentence": "| Level | Per person, GBP | For two, GBP |\n| --- | ---: | ---: |\n| Budget | 1,300-1,500 | 2,610-3,010 |\n| Mid-range | 1,550-1,750 | 3,100-3,500 |\n| Comfort | 2,150-2,350 | 4,300-4,700 |",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.kayak.co.uk/flight-routes/London-LON/Guatemala-City-GUA",
    "evidence": "Return flights from London to Guatemala City typically range from £663 to £844",
-   "note": "680/960/1,510 + 650-850; two 1,360/1,920/3,030 + 1,300-1,700"
+   "note": "GBP 650 / 900 / 1,500 pp plus 650-850; two 1,310 / 1,800 / 3,000 plus 1,300-1,700"
   },
   {
-   "id": "guatemala-trip-cost:f7152dbd4ce8",
+   "id": "guatemala-trip-cost:6498dac58a0c",
    "slug": "guatemala-trip-cost",
    "path": "sections[7].paragraphs[2]",
-   "sentence": "TAG Airlines and Avianca fly the route nonstop in about an hour; KAYAK gives USD 110-190 as the typical return, USD 144 on average, USD 181 in December and USD 118 in May.",
+   "sentence": "TAG Airlines and Avianca fly Guatemala City–Flores nonstop in about an hour; KAYAK gives USD 110-190 as the typical return, USD 144 on average, USD 181 in December and USD 118 in May.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Guatemala-City-GUA/Flores-FRS",
    "evidence": "November ($183) and December ($181) are the most expensive months",
-   "note": "\"TAG Airlines and Avianca fly nonstop on this route\"; \"57m average duration\"; $110-190, average $144; May cheapest at $118"
+   "note": "TAG and Avianca nonstop, 57m; $110-190, average $144; May $118"
   },
   {
    "id": "guatemala-trip-cost:99fa9eba0daa",
@@ -8142,15 +8131,15 @@
    "note": "FAQ question"
   },
   {
-   "id": "guatemala-trip-cost:e38e5d540682",
+   "id": "guatemala-trip-cost:c34e0d6926a5",
    "slug": "guatemala-trip-cost",
    "path": "faqs[0].a",
-   "sentence": "For two people sharing a room, about GTQ 6,780 per person on a budget (GBP 680), GTQ 9,570 mid-range (GBP 960) or GTQ 15,110 in comfort (GBP 1,510), with nine hotel nights, meals, the Flores flights, shuttles, Pacaya, Tikal and a data eSIM.",
+   "sentence": "For two sharing a room, about GTQ 6,520 per person on a budget (GBP 650), GTQ 8,990 mid-range (GBP 900) or GTQ 14,960 in comfort (GBP 1,500), with nine hotel nights, meals, the Flores flights, shuttles, sights and data.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
-   "evidence": "Tipo de Cambio de Referencia al martes 1 de diciembre de 2026 7.64909",
-   "note": "corrected ledger .work/precheck/guatemala/cost_ledger_checked.py (El Peregrino breakfasts include coffee): 6,777.54 / 9,573.76 / 15,113.43 pp; GBP 678.7 / 958.7 / 1,513.4"
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): GBP at 9.986: 653 / 900 / 1,498"
   },
   {
    "id": "guatemala-trip-cost:a6aaa2e00cb1",
@@ -8164,26 +8153,26 @@
    "note": "FAQ; rounded to 50"
   },
   {
-   "id": "guatemala-trip-cost:9bc6adb1ad1e",
+   "id": "guatemala-trip-cost:ac313d1d66d8",
    "slug": "guatemala-trip-cost",
    "path": "faqs[1].a",
-   "sentence": "The nine nights are priced at named hotels: about GTQ 3,360 for two on a budget, GTQ 6,720 mid-range and GTQ 13,970 in comfort, mostly at KAYAK’s average weeknight rates.",
+   "sentence": "The nine nights are priced at named hotels: about GTQ 3,360 for two on a budget, GTQ 5,550 mid-range and GTQ 13,970 in comfort, mostly at KAYAK’s average weeknight rates.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.kayak.com/Antigua-Hotels-Posada-Don-Valentino.258831.ksp",
-   "evidence": "Average Sun - Thu price over the last 2 weeks",
-   "note": "rooms for two 3,361 / 6,716 / 13,967"
+   "source": "https://www.banguat.gob.gt/cambio/tctemp.asp",
+   "evidence": "Tipo de Cambio de Referencia al martes 01/12/2026 7.64909",
+   "note": "ledger .work/expansion/guatemala/cost_ledger_v3.py reproduced by the checker (Las Marías GTQ 520, budget Pacaya USD 25, estofado Q69, comfort Flores meals Café Mena and hotel): rooms for two 3,361 / 5,545 / 13,967"
   },
   {
-   "id": "guatemala-trip-cost:8e86e8c97fd5",
+   "id": "guatemala-trip-cost:8c390cc38c3d",
    "slug": "guatemala-trip-cost",
    "path": "faqs[1].a",
-   "sentence": "Breakfast is included at the zone 13 hotels, at Hotel Las Marías and at Hotel Petén.",
-   "kind": "number",
+   "sentence": "Antigua costs more at weekends and in March.",
+   "kind": "date",
    "verdict": "ok",
-   "source": "https://www.hostalvillatoscana.com/",
-   "evidence": "Los desayunos están incluidos en la tarifa de la habitación",
-   "note": "Dos Lunas, Ayari, Las Marías, Hotel Petén breakfast included"
+   "source": "https://www.kayak.com/Antigua-Hotels-Posada-Don-Valentino.258831.ksp",
+   "evidence": "Average price (weekend night) September March $42 $72",
+   "note": "March high season +114%"
   },
   {
    "id": "guatemala-trip-cost:d01380f72ce2",
@@ -8197,17 +8186,6 @@
    "note": "\"Children under 10 years of age enter free of charge\""
   },
   {
-   "id": "guatemala-trip-cost:6cd818480e87",
-   "slug": "guatemala-trip-cost",
-   "path": "faqs[2].a",
-   "sentence": "Sunrise or sunset costs GTQ 100 more and needs an authorised guide.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://boletos.culturaguate.gob.gt/en/foreign-visitors-tickets/",
-   "evidence": "The Sunrise and Sunset Tours DO NOT include guide services. Visitors must hire an authorized guide on their own",
-   "note": "Boleto amanecer/atardecer Q 100.00"
-  },
-  {
    "id": "guatemala-trip-cost:dd9a83b7aabe",
    "slug": "guatemala-trip-cost",
    "path": "faqs[2].a",
@@ -8219,26 +8197,15 @@
    "note": "Adrenalina \"20 USD p.p. round trip\""
   },
   {
-   "id": "guatemala-trip-cost:531ad38d8ed0",
+   "id": "guatemala-trip-cost:56fd09ea32e3",
    "slug": "guatemala-trip-cost",
    "path": "faqs[3].a",
-   "sentence": "Yes: Pullman seats from Guatemala City cost from USD 45, against about USD 72 each way by air.",
+   "sentence": "Yes: Pullman seats from Guatemala City cost from USD 45, against about USD 72 each way by air, but the road takes about nine hours and Canada advises travelling by bus only in daylight, so these budgets fly.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.guatemalatransportation.com/shuttle-schedule/",
-   "evidence": "Pullman Bus 1st Class Guatemala City to Flores 10:30am – 2:30pm-8:00pm-10:00pm USD$45pp",
-   "note": "air: KAYAK average $144 return / 2 = 72"
-  },
-  {
-   "id": "guatemala-trip-cost:f9d9ba613b16",
-   "slug": "guatemala-trip-cost",
-   "path": "faqs[3].a",
-   "sentence": "But the road takes about nine hours and Canada advises travelling by bus only in daylight, so these budgets fly.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://culturaguate.gob.gt/tikal/",
-   "evidence": "a 484 km de la Ciudad de Guatemala (9 horas)",
-   "note": "Canada \"travel only during daylight hours\""
+   "evidence": "Pullman Bus 1st Class Guatemala City to Flores 10:30am",
+   "note": "USD$45pp; KAYAK average $144 return = 72 each way; Canada 'travel only during daylight hours'; 484 km (9 hours) culturaguate"
   },
   {
    "id": "guatemala-trip-cost:16ccd93434d8",
@@ -8318,15 +8285,15 @@
    "note": "weeknight value listed first after \"Average price (weeknight) / Average price (weekend night)\"; KAYAK hotel own-rate page"
   },
   {
-   "id": "guatemala-trip-cost:022ffcac7627",
+   "id": "guatemala-trip-cost:89778eef16ba",
    "slug": "guatemala-trip-cost",
    "path": "hotelBases[0].hotels[1].rate",
-   "sentence": "About USD 119 a night, KAYAK average weeknight rate, 2 December 2026",
-   "kind": "price",
+   "sentence": "GTQ 520 a night for a queen or double room for two, taxes and breakfast included, hotel’s own rate page, 2 December 2026",
+   "kind": "date",
    "verdict": "ok",
-   "source": "https://www.kayak.com/Antigua-Hotels-Hotel-Las-Marias.208216.ksp",
-   "evidence": "Average price (weekend night) ... $119",
-   "note": "weeknight value listed first after \"Average price (weeknight) / Average price (weekend night)\"; KAYAK hotel own-rate page"
+   "source": "https://hotellasmariasantigua.com/es/precios-y-tarifas/",
+   "evidence": "Habitación Estándard con cama queen o cama doble Doble Q.520.00",
+   "note": "Las tarifas incluyen todos los impuestos y desayuno; page undated, read 2 December 2026"
   },
   {
    "id": "guatemala-trip-cost:3b70cdbc6515",
@@ -8494,37 +8461,26 @@
    "note": "weeknight value listed first after \"Average price (weeknight) / Average price (weekend night)\"; KAYAK hotel own-rate page"
   },
   {
-   "id": "where-to-stay-guatemala:5780d0bbbabe",
+   "id": "where-to-stay-guatemala:5da2c6f11408",
    "slug": "where-to-stay-guatemala",
    "path": "answer",
-   "sentence": "For a week, book three nights in Antigua and three in Panajachel, on the lake.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "route nights"
-  },
-  {
-   "id": "where-to-stay-guatemala:c3c1c7d2b1c6",
-   "slug": "where-to-stay-guatemala",
-   "path": "answer",
-   "sentence": "For ten days, add one night in zone 13 by La Aurora airport and two on Flores island for Tikal, swapping one of them for a lodge inside the park if you want the sunrise.",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "route nights; Tikal lodge option described in section 6"
-  },
-  {
-   "id": "where-to-stay-guatemala:53d7c285f070",
-   "slug": "where-to-stay-guatemala",
-   "path": "answer",
-   "sentence": "Book Antigua first if your dates touch Holy Week (21–28 March 2027).",
+   "sentence": "Book your flights first, then the Antigua and Flores rooms, Antigua before anything else if your dates touch Holy Week (21–28 March 2027).",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.usccb.org/resources/2027cal.pdf",
    "evidence": "Easter Sunday March 28, 2027",
-   "note": "Palm Sunday 21 March 2027; booking advice"
+   "note": "Palm Sunday 21 March 2027; booking-order advice"
+  },
+  {
+   "id": "where-to-stay-guatemala:4659c16ae4bc",
+   "slug": "where-to-stay-guatemala",
+   "path": "answer",
+   "sentence": "For ten days, add one night in zone 13 by La Aurora airport and two on Flores island for Tikal, swapping the first for a lodge inside the park if you want sunset and sunrise.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "route nights; Tikal lodge night for sunset and sunrise described in section 6"
   },
   {
    "id": "where-to-stay-guatemala:3b53a949393c",
@@ -8626,81 +8582,70 @@
    "note": "table note"
   },
   {
-   "id": "where-to-stay-guatemala:cebd9a395d69",
+   "id": "where-to-stay-guatemala:d100ee173968",
    "slug": "where-to-stay-guatemala",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "| Base | Nights | Where to sleep | From the airport | Best for |\n| --- | --- | --- | --- | --- |\n| Antigua | Three | Inside the grid around Parque Central | Shared shuttle from La Aurora, USD 18, about 1.5 hours | Churches, ruins, cafés and volcano views |\n| Panajachel | Three | Zona 2, near the lake | Shared shuttle from La Aurora via Antigua, USD 35, about 6.5 hours | Boats to the villages and the Chichicastenango market |\n| San Pedro La Laguna | Two or three, instead of Panajachel | Near the San Pedro pier | Shuttle to Antigua (USD 18, 1.5 hours), then Antigua to San Pedro (USD 20, 4.5 hours) | Quieter lake mornings and the weaving village of San Juan |\n| Zone 13, Guatemala City | One | Aurora I and Aurora II, by the airport | Hotel pickup, free within each hotel's hours; a minute's drive from Villa Toscana | A late landing or an early flight |\n| Flores island | Two | On the island | Mundo Maya airport to the island, USD 15 a vehicle, 10 to 15 minutes | Lake evenings and the Tikal shuttle |\n| Tikal National Park | One, instead of a Flores night | The lodges by the ruins | Mundo Maya airport, then 63 km, about an hour; Flores–Tikal shuttle USD 20 return | Sunrise and sunset in the park |",
+   "sentence": "| Base | Nights | Where to sleep | From the airport | Best for |\n| --- | --- | --- | --- | --- |\n| Antigua | Three | Inside the grid around Parque Central | Shared shuttle from La Aurora, USD 18, about 1.5 hours | Churches, ruins, cafés and volcano views |\n| Panajachel | Three | Zona 2, near the lake | Shared shuttle from La Aurora via Antigua, USD 35, about 6.5 hours | Boats to the villages and the Chichicastenango market |\n| San Pedro La Laguna | Two or three, instead of Panajachel | Near the San Pedro pier | Shuttle to Antigua (USD 18, 1.5 hours), then Antigua to San Pedro (USD 20, 4.5 hours) | Village life, Spanish schools and the weavers of San Juan |\n| Zone 13, Guatemala City | One | Aurora I and Aurora II, by the airport | The hotel's own pickup, free at Dos Lunas until 23:00 and at Villa Toscana from 05:00 to 19:00 | A late landing or an early flight |\n| Flores island | Two | On the island | Mundo Maya airport to the island, USD 15 a vehicle, 10 to 15 minutes | Lake evenings and the Tikal shuttle |\n| Tikal National Park | One, instead of a Flores night | The lodges by the ruins | Tikal Inn's shuttle from Mundo Maya airport, 65 km, about 1 hour 15 minutes; Flores–Tikal shuttle USD 20 return | Sunrise and sunset in the park |",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.atitrans.net/shuttle/guatemala-city/to-panajachel-gcp/",
    "evidence": "Travel Duration: Approximately 6.5 hours, depending on traffic conditions",
-   "note": "\"Bus change in Antigua\"; GT airport-Antigua USD 18; ATITRANS 1.5 h; Antigua-San Pedro 4:30 h from $20; Travel Mayan World $15 per vehicle 10-15 min; Villa Toscana 1 minute from airport; Tikal 63 km 1 h; Adrenalina USD 20 return"
+   "note": "GT airport-Antigua USD$18; ATITRANS GUA-Antigua 1.5 hours; Antigua-San Pedro 'Journey Duration: 4:30 hours Drop off Place : San Pedro Pier From: $ 20.00'; Dos Lunas free pickup until 23:00; Villa Toscana 05:00-19:00; Travel Mayan World $15.00 USD por vehículo; Tikal Inn shuttle 65 kms 1 hour 15 minutes (checker aligned the Tikal row with section 6); Adrenalina USD 20 return"
   },
   {
-   "id": "where-to-stay-guatemala:5f0059551a90",
-   "slug": "where-to-stay-guatemala",
-   "path": "sections[0].paragraphs[3]",
-   "sentence": "Governments draw their lines differently in Guatemala, so read our health and safety guide and your own government's advice before booking, and plan every transfer below to end in daylight.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "cross-reference and daylight advice"
-  },
-  {
-   "id": "where-to-stay-guatemala:097a60e1041d",
+   "id": "where-to-stay-guatemala:d23adf6115dd",
    "slug": "where-to-stay-guatemala",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Antigua is a colonial city of cobbled streets, churches and convent ruins, a UNESCO World Heritage Site since 1979; the Santa Marta earthquake of 1773 left convents such as Santo Domingo in ruins.",
+   "sentence": "Antigua is a colonial city of cobbled streets, churches and convent ruins and a UNESCO World Heritage Site since 1979.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.casasantodomingo.com.gt/",
-   "evidence": "In 1979, UNESCO declared the colonial city of La Antigua Guatemala a World Cultural Heritage Site",
-   "note": "\"in 1773, the Santa Marta earthquake nearly obliterated it\""
+   "source": "https://www.visitcentroamerica.com/en/visit/la-antigua-guatemala/",
+   "evidence": "was declared a World Heritage Site by UNESCO in 1979",
+   "note": "colonial city, temples, monasteries, cobblestone streets"
   },
   {
-   "id": "where-to-stay-guatemala:c8af1e94df65",
+   "id": "where-to-stay-guatemala:7ae8e2c41326",
    "slug": "where-to-stay-guatemala",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The budget pick, **Hotel Don Valentino**, at 5a Calle Poniente 28, has 20 fan-cooled rooms around a garden and a 24-hour desk, at about USD 42 a night.",
+   "sentence": "The budget pick, **Hotel Don Valentino**, at 5a Calle Poniente 28, is the cheapest way to sleep inside the grid: 20 fan-cooled rooms around a garden, a few blocks west of the park, at about USD 42 a night.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Antigua-Hotels-Posada-Don-Valentino.258831.ksp",
-   "evidence": "Don Valentino offers 20 accommodations with fans",
-   "note": "\"5ta Calle Poniente No. 28\"; garden; 24-hour front desk; weeknight $42"
+   "evidence": "Don Valentino offers 20 accommodations with fans.",
+   "note": "'5ta Calle Poniente No. 28, 0.4 miles from the center of Antigua'; garden; weeknight $42; cheapest of the three Antigua picks"
   },
   {
-   "id": "where-to-stay-guatemala:031bdc7e1bd4",
+   "id": "where-to-stay-guatemala:7247abc343a5",
    "slug": "where-to-stay-guatemala",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The mid-range pick, **Hotel Las Marías**, on the road to San Bartolomé Becerra at the edge of town, about 1 km from the centre, serves breakfast, at about USD 119; give your driver the full address.",
+   "sentence": "The mid-range pick, **Hotel Las Marías**, is the one outside it: it stands on the road to San Bartolomé Becerra about 1 km from the centre, so every outing starts with that walk or a ride; in return, GTQ 520 (about USD 68) buys a double with breakfast and taxes included; give your driver the full address.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com/Antigua-Hotels-Hotel-Las-Marias.208216.ksp",
-   "evidence": "Hotel Las Marías By Mondasch is located at Calle A San Bartolo, Las Jacarandas, Lote 7, 0.7 miles from the center of Antigua",
-   "note": "Free full breakfast; weeknight $119"
+   "source": "https://hotellasmariasantigua.com/es/precios-y-tarifas/",
+   "evidence": "Habitación Estándard con cama queen o cama doble Doble Q.520.00",
+   "note": "'Las tarifas incluyen todos los impuestos y desayuno completo y continental'; KAYAK 'Calle A San Bartolo, Las Jacarandas, Lote 7, 0.7 miles from the center'; 520 / 7.649 = 68"
   },
   {
-   "id": "where-to-stay-guatemala:ace697e19577",
+   "id": "where-to-stay-guatemala:f28257e46804",
    "slug": "where-to-stay-guatemala",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The upper pick, **Hotel Museo Casa Santo Domingo**, at 3a Calle Oriente 28 A, is built into the ruins of the Dominican convent, once one of the largest in the Americas, which the 1773 earthquake nearly destroyed; most rooms have a terrace or balcony and a fireplace, at about USD 306.",
+   "sentence": "The upper pick, **Hotel Museo Casa Santo Domingo**, at 3a Calle Oriente 28 A, is the one to book to sleep inside a ruin: it is built into the Dominican convent, once one of the largest in the Americas, which the 1773 earthquake nearly destroyed, and most rooms have a terrace or balcony and a fireplace, at about USD 306.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.casasantodomingo.com.gt/",
-   "evidence": "During the 17th century, the Convent of Santo Domingo stood as one of the largest in the Americas",
-   "note": "\"Most of them ... feature a charming terrace or balcony, as well as fireplace\"; KAYAK \"3a Calle Oriente No 28 A\", weeknight $306"
+   "evidence": "the Convent of Santo Domingo stood as one of the largest in the Americas",
+   "note": "'in 1773, the Santa Marta earthquake nearly'; 'feature a charming terrace or balcony, as well as fireplace'; KAYAK $306"
   },
   {
-   "id": "where-to-stay-guatemala:24bb8a72e8dd",
+   "id": "where-to-stay-guatemala:1a5b22d483ad",
    "slug": "where-to-stay-guatemala",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "Boats leave from the Tzanjuyú landing: the San Juan Bautista boatmen run to Santa Cruz, Jaibalito, Tzununá, San Marcos, San Pablo and San Juan La Laguna about every 20 minutes from 07:00 to 19:00, at GTQ 25 a crossing.",
+   "sentence": "Boats leave from the Tzanjuyú landing: the San Juan Bautista boatmen run to the villages as far as San Juan La Laguna about every 20 minutes from 07:00 to 19:00, at GTQ 25 a crossing.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake",
    "evidence": "From Panajachel to San Juan La Laguna, schedule from 7:00 AM to 7:00 PM, they operate every 20 minutes",
-   "note": "Q25.00; stops listed"
+   "note": "Q25.00; stops on the way"
   },
   {
    "id": "where-to-stay-guatemala:36b772ea17ac",
@@ -8714,81 +8659,81 @@
    "note": "PROATUR advice"
   },
   {
-   "id": "where-to-stay-guatemala:b3044954fae5",
+   "id": "where-to-stay-guatemala:e147600a48fe",
    "slug": "where-to-stay-guatemala",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The budget pick, **Hotel Utz Jay**, at 5a Calle 2-50, zona 2, is two blocks from the lake on a quiet street, with gardens, a Mayan-style herb sauna and garden-view balconies, at about USD 61 a night.",
+   "sentence": "The budget pick, **Hotel Utz Jay**, at 5a Calle 2-50, zona 2, is the one for a garden and a Mayan-style herb sauna two blocks from the lake, with garden-view balconies, at about USD 61 a night.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Panajachel-Hotels-Hotel-Utz-Jay.2093023.ksp",
-   "evidence": "Hotel Utz Jay is located 2 blocks from Lake Atitlan in Panajachel. It offers lush gardens and fruit trees, a hot tub and a Mayan-style sauna",
-   "note": "\"5a Calle 2-50 Zona 2\"; balcony with garden views; weeknight $61"
+   "evidence": "Hotel Utz Jay is located 2 blocks from Lake Atitlan in Panajachel.",
+   "note": "gardens, Mayan-style sauna, balconies with garden views, '5a Calle 2-50 Zona 2', $61"
   },
   {
-   "id": "where-to-stay-guatemala:5d6c2dfc2f6b",
+   "id": "where-to-stay-guatemala:092db67d4bc9",
    "slug": "where-to-stay-guatemala",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The mid-range pick, **Regis Hotel & Spa**, at 3a Avenida 3-47, zona 2, has a full-service spa and rooms opening onto patios, at about USD 92.",
+   "sentence": "The mid-range pick, **Regis Hotel & Spa**, at 3a Avenida 3-47, zona 2, is the one for a full-service spa, with rooms opening onto patios, at about USD 92.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Panajachel-Hotels-Regis-Hotel-Spa.244617.ksp",
    "evidence": "This smoke-free hotel features a full-service spa",
-   "note": "\"Rooms open to patios\"; \"3a Avenida 3-47 Zona 2\"; $92"
+   "note": "'Rooms open to patios'; '3a Avenida 3-47 Zona 2'; $92"
   },
   {
-   "id": "where-to-stay-guatemala:5914a2596785",
+   "id": "where-to-stay-guatemala:3055a57569d9",
    "slug": "where-to-stay-guatemala",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The upper pick, **Porta Hotel del Lago**, at 2a Avenida 6-17, zona 2, has rooms with lake-facing balconies and an accessible room, at about USD 160.",
+   "sentence": "The upper pick, **Porta Hotel del Lago**, at 2a Avenida 6-17, zona 2, is the one for a lake-facing balcony, at about USD 160.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.portahoteldellago.com/rooms",
    "evidence": "Lake View Room Located on third floor, with balcony and views to the lake",
-   "note": "\"Garden Accessible Room\"; KAYAK \"2a Avenida 06-17 Zona 2\", weeknight $160"
+   "note": "KAYAK '2a Avenida 06-17 Zona 2', $160"
   },
   {
-   "id": "where-to-stay-guatemala:360374eca650",
+   "id": "where-to-stay-guatemala:9f6ddbb858a6",
    "slug": "where-to-stay-guatemala",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "Canada advises against boating at night, France advises wearing a lifejacket after fatal accidents on the lake, and Germany advises against hiking alone, so join a group for the dawn hike up the Rostro Maya.",
+   "sentence": "Cross only by day, as Canada advises, and wear a lifejacket; if wind stops the boats, stay on your shore and keep a spare night before the shuttle out.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/guatemala",
-   "evidence": "avoid boating at night",
-   "note": "France gilet de sauvetage after accidents mortels on lac Atitlán; Germany \"auch sonstige Wanderungen oder Trekking-Touren sollten Sie nicht allein antreten\"; Rostro Maya hike offered by Mikaso"
+   "evidence": "If you are planning to go boating: avoid boating at night",
+   "note": "France: 'exiger de la compagnie de navigation d’être équipé d’un gilet de sauvetage'; wind and spare night are advice"
   },
   {
-   "id": "where-to-stay-guatemala:2a8764ec475f",
+   "id": "where-to-stay-guatemala:d50bb4c0ef14",
    "slug": "where-to-stay-guatemala",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "The budget pick, **Mikaso Hotel**, at 4 Callejón A 1-82, zona 2, in Cantón Chuacante, is a colonial-style inn on the shore, a little outside the village centre, with kayaks to rent and views of the sunrise between the volcanoes, at about USD 47 a night.",
+   "sentence": "The budget pick, **Mikaso Hotel**, at 4 Callejón A 1-82, zona 2, in Cantón Chuacante, is the one for distance from the bars: a colonial-style inn on the shore, a little outside the village centre, with kayaks to rent and the sunrise between the volcanoes, at about USD 47 a night.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.mikasohotel.com/",
    "evidence": "Juste assez éloigné du centre du village de San Pedro La Laguna",
-   "note": "colonial-style auberge on the shore, kayaks, sunrise between the volcanoes; KAYAK \"4 Callejon A I-82 Zona 2, Canton Chuacante\", weeknight $47"
+   "note": "colonial-style inn on the shore, kayaks, sunrise between the volcanoes; KAYAK address and $47"
   },
   {
-   "id": "where-to-stay-guatemala:1cd0359fcebc",
+   "id": "where-to-stay-guatemala:c69cac598695",
    "slug": "where-to-stay-guatemala",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "The mid-range pick, **Hotel Sak'cari El Amanecer**, at 7a Avenida 2-12, zona 2, has 18 rooms around a garden and an outdoor pool, at about USD 65.",
+   "sentence": "The mid-range pick, **Hotel Sak'cari El Amanecer**, at 7a Avenida 2-12, zona 2, is the one for a pool in the village, with 18 rooms around the garden, at about USD 65.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/San-Pedro-La-Laguna-Hotels-Hotel-Sak-cari-El-Amanecer.777685.ksp",
    "evidence": "Hotel Sak'cari El Amanecer offers 18 accommodations",
-   "note": "in the page JSON description (\"Along with an outdoor pool, this smoke-free hotel has a garden\"); \"7 Av 2-12 Zona 2\"; weeknight $65"
+   "note": "outdoor pool and garden; '7 Av 2-12 Zona 2'; $65"
   },
   {
-   "id": "where-to-stay-guatemala:0bfe54cc3a47",
+   "id": "where-to-stay-guatemala:6dc1c36f83f7",
    "slug": "where-to-stay-guatemala",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "The upper pick, **Sababa Resort**, on Acceso 8 María, zona 1, faces the water with an outdoor pool, a garden and a Mediterranean restaurant, at about USD 142.",
+   "sentence": "The upper pick, **Sababa Resort**, on Acceso 8 María, zona 1, is the one for a room on the water a few minutes' walk from the village, with an outdoor pool and a Mediterranean restaurant, at about USD 142.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com/San-Pedro-La-Laguna-Hotels-Sababa-Resort.5578364.ksp",
-   "evidence": "Facing the beachfront, Sababa Resort offers 4-star accommodation in San Pedro La Laguna and features an outdoor swimming pool, garden and terrace",
-   "note": "restaurant serving Mediterranean cuisine; \"Acceso 8 Maria Zona 1\"; weeknight $142"
+   "source": "https://www.sababaresort.com/",
+   "evidence": "San Pedro a unos minutos caminando",
+   "note": "KAYAK 'Facing the beachfront', outdoor pool, Mediterranean restaurant, 'Acceso 8 Maria Zona 1', $142"
   },
   {
    "id": "where-to-stay-guatemala:4b3a4f64cd3b",
@@ -8813,48 +8758,37 @@
    "note": "Ayari Aurora 1; Dos Lunas Aurora II; each offers airport pickup"
   },
   {
-   "id": "where-to-stay-guatemala:7022b7e6e994",
-   "slug": "where-to-stay-guatemala",
-   "path": "sections[4].paragraphs[0]",
-   "sentence": "Canada's list of Guatemala City zones to avoid does not include zone 13, and France describes it as usable by day and in the evening with care; Germany reports robberies in traffic in zone 13 near the airport, so take the hotel's car rather than a taxi from the street.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/guatemala/conseils-aux-voyageurs-securite",
-   "evidence": "Il est possible de se rendre de jour et en soirée, en prenant toutes les précautions utiles, dans la partie la plus fréquentée des zones 4 (partie est, proche du centre culturel américain), 10, 13, 14, 15 et 16",
-   "note": "Canada list zones 1, 3, 5-7, 18, 21; Germany \"im Straßenverkehr der Zone 13 (in der Nähe des internationalen Flughafens) kommt es vermehrt zu Raubüberfällen\""
-  },
-  {
-   "id": "where-to-stay-guatemala:2285743abdcf",
+   "id": "where-to-stay-guatemala:06f9a0ea81fe",
    "slug": "where-to-stay-guatemala",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "The budget pick, **Dos Lunas**, at 21 Calle 10-92, zona 13, Aurora II, is a small bed and breakfast whose ensuite double costs USD 52 a night for two on its own site, with breakfast included and a free airport pickup until 23:00.",
+   "sentence": "The budget pick, **Dos Lunas**, at 21 Calle 10-92, zona 13, Aurora II, is the one for a landing up to 23:00: its airport pickup is free until then, and its ensuite double costs USD 52 a night for two on its own site, breakfast included.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.hoteldoslunas.com/rooms-list/double-room-private-bathroom/",
-   "evidence": "Double room private bathroom Ensuite $52.00 per night",
-   "note": "\"Airport pick up (free until 23:00 hrs.)\"; \"FREE Breakfast\"; \"21 Calle 10-92 zona 13 Aurora II\""
+   "evidence": "Airport pick up (free until 23:00 hrs.)",
+   "note": "'Double room private bathroom Ensuite $52.00 per night', free breakfast; 21 Calle 10-92 zona 13"
   },
   {
-   "id": "where-to-stay-guatemala:86f1ddc49510",
+   "id": "where-to-stay-guatemala:80c8278b2173",
    "slug": "where-to-stay-guatemala",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "The mid-range pick, **Hostal Villa Toscana**, at 16 Calle 8-20, zona 13, Aurora I, includes breakfast, an early-morning breakfast box and the airport transfer from 05:00 to 19:00 for up to three guests (USD 15 or GTQ 100 outside those hours), at about USD 71.",
+   "sentence": "The mid-range pick, **Hostal Villa Toscana**, at 16 Calle 8-20, zona 13, Aurora I, is the one for an early flight: breakfast, an early-morning breakfast box and the airport transfer from 05:00 to 19:00 for up to three guests are included (USD 15 or GTQ 100 outside those hours), at about USD 71.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.hostalvillatoscana.com/",
-   "evidence": "Los traslados están incluidos en la tarifa de 5:00Hrs. a 19:00Hrs. del o hacia el Aeropuerto Internacional La Aurora únicamente",
-   "note": "max 3 persons; \"De 19:00 a 05:00Hrs, tiene un costo de US$15.00 o Q.100.00\"; breakfast included and \"Box Breakfast\"; KAYAK $71"
+   "evidence": "Los traslados están incluidos en la tarifa de 5:00Hrs. a 19:00Hrs.",
+   "note": "max 3 persons; 'De 19:00 a 05:00Hrs, tiene un costo de US$15.00 o Q.100.00'; breakfast and box breakfast; KAYAK $71"
   },
   {
-   "id": "where-to-stay-guatemala:62b1bf493816",
+   "id": "where-to-stay-guatemala:e6fb13d63485",
    "slug": "where-to-stay-guatemala",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "The upper pick, **Ayari**, at 16 Calle 7-59, zona 13, Aurora I, is a 17-room hotel with a 24-hour desk, full breakfast and an airport pickup, at about USD 94.",
+   "sentence": "The upper pick, **Ayari**, at 16 Calle 7-59, zona 13, Aurora I, is the one for a landing after 23:00: its desk never closes, and it has 17 rooms, full breakfast and an airport pickup, at about USD 94.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Guatemala-City-Hotels-Ayari.1072761763.ksp",
    "evidence": "Ayari By Mondasch offers 17 accommodations",
-   "note": "24-hour front desk, free full breakfast, free airport pick-up; \"16 Calle 7-59 Zona 13 Aurora 1\"; $94"
+   "note": "24-hour front desk, free full breakfast, free airport pick-up; '16 Calle 7-59 Zona 13 Aurora 1'; $94"
   },
   {
    "id": "where-to-stay-guatemala:f8cf8b3f4c63",
@@ -8879,125 +8813,147 @@
    "note": "culturaguate: 63 km de Flores (1 hora)"
   },
   {
-   "id": "where-to-stay-guatemala:62f43773d648",
+   "id": "where-to-stay-guatemala:836d125b8c0b",
    "slug": "where-to-stay-guatemala",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "The budget pick, **Hotel El Peregrino**, a family hotel on the island since 1965, two minutes from the lakeside promenade, charges GTQ 300 a night for a double with a private bathroom and a fan, or GTQ 370 with air conditioning, on its own site.",
-   "kind": "price",
+   "sentence": "The budget pick, **Hotel El Peregrino**, has been run by one family since 1965, two minutes from the lakeside promenade: GTQ 300 a night for a double with a private bathroom and a fan, or GTQ 370 with air conditioning, on its own site.",
+   "kind": "time",
    "verdict": "ok",
    "source": "https://hotelperegrino-peten.com/habitaciones",
    "evidence": "Con ventilador Q 300 Con aire acondicionado Q 370",
-   "note": "\"A 2 minutos del malecón, con la hospitalidad de una familia petenera desde 1965\""
+   "note": "'A 2 minutos del malecón, con la hospitalidad de una familia petenera desde 1965'"
   },
   {
-   "id": "where-to-stay-guatemala:fcb09b1af5fd",
+   "id": "where-to-stay-guatemala:bce0173fbb4b",
    "slug": "where-to-stay-guatemala",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "The mid-range pick, **Hotel Petén**, on Calle 30 de Junio, has 24 air-conditioned rooms, an indoor and an outdoor pool and a 24-hour desk, at about USD 87.",
+   "sentence": "The mid-range pick, **Hotel Petén**, on Calle 30 de Junio, is the one for a swim after Tikal, with an indoor and an outdoor pool and 24 air-conditioned rooms, at about USD 87.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.hotelesdepeten.com/hotels/peten",
    "evidence": "24 habitaciones disponibles (sencillas, dobles y triples). Todas equipadas con baño privado, aire acondicionado",
-   "note": "\"2 piscinas\", \"recepción 24 horas\"; KAYAK indoor and outdoor pool, \"Calle 30 de Junio\", $87"
+   "note": "'2 piscinas'; KAYAK indoor and outdoor pool, 'Calle 30 de Junio', $87"
   },
   {
-   "id": "where-to-stay-guatemala:4458934ea277",
+   "id": "where-to-stay-guatemala:3ee0e56962f8",
    "slug": "where-to-stay-guatemala",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "The upper pick, **Hotel Isla de Flores**, on Avenida La Reforma, is a 30-room hotel in a traditional island building with an outdoor pool and a rooftop terrace, at about USD 167.",
+   "sentence": "The upper pick, **Hotel Isla de Flores**, on Avenida La Reforma, is the one for a rooftop terrace and a pool in a traditional island building of 30 rooms, at about USD 167.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Flores-Hotels-Isla-De-Flores-Hotel.772358.ksp",
    "evidence": "Isla de Flores Hotel offers 30 accommodations",
-   "note": "outdoor pool, rooftop terrace, \"Avenida la Reforma\", $167; own site \"uno de los recintos clásicos de la isla que conserva la arquitectura\""
+   "note": "outdoor pool, rooftop terrace, 'Avenida la Reforma', $167"
   },
   {
-   "id": "where-to-stay-guatemala:6edd1813c290",
+   "id": "where-to-stay-guatemala:302c5da98e28",
    "slug": "where-to-stay-guatemala",
    "path": "sections[6].paragraphs[0]",
-   "sentence": "The park opens to day visitors from 06:00 to 18:00, but a sunrise visit runs from 04:00 to 06:00 and a sunset visit from 18:00 to 20:00, each with an authorised guide you hire separately.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://culturaguate.gob.gt/tikal/",
-   "evidence": "En horario extraordinario se establece el tour de amanecer de 04:00 a 06:00 horas y el tour de atardecer de 18:00 a 20:00 horas",
-   "note": "06:00 a 18:00; guide hired separately: boletos \"Visitors must hire an authorized guide on their own\""
-  },
-  {
-   "id": "where-to-stay-guatemala:606035e05bea",
-   "slug": "where-to-stay-guatemala",
-   "path": "sections[6].paragraphs[0]",
-   "sentence": "A foreign visitor pays GTQ 150 for each day ticket and GTQ 100 more for sunrise or sunset.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://boletos.culturaguate.gob.gt/en/foreign-visitors-tickets/",
-   "evidence": "Entrada al parque (Extranjeros) Q 150.00",
-   "note": "Boleto amanecer/atardecer (Extranjeros) Q 100.00"
-  },
-  {
-   "id": "where-to-stay-guatemala:d2280ae23e88",
-   "slug": "where-to-stay-guatemala",
-   "path": "sections[6].paragraphs[0]",
-   "sentence": "Jungle Lodge and Tikal Inn are each about a ten-minute walk from the Great Plaza, but you need at least one ticket to pass the park gate, 17 km before the visitor centre, even to reach the hotel.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://junglelodgetikal.com/en/tikal-entrance-ticket-information/",
-   "evidence": "require visitors to bring or purchase at the entrance gate (17KM from the visitor’s center) at least one entry ticket to be able to enter the hotel area",
-   "note": "Jungle Lodge \"10 minutes walk from the central square\"; Tikal Inn \"only a ten minute walk from the center of the Mayan Ruins (Plaza Mayor)\""
-  },
-  {
-   "id": "where-to-stay-guatemala:bbe23d6be7e9",
-   "slug": "where-to-stay-guatemala",
-   "path": "sections[6].paragraphs[0]",
-   "sentence": "Arrive in daylight, swap one Flores night for the lodge, and book the guide with the room.",
-   "kind": "rule",
+   "sentence": "On the ten-day itinerary, make it night 8, in place of the first Flores night.",
+   "kind": "number",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "booking advice"
+   "note": "itinerary framing"
   },
   {
-   "id": "where-to-stay-guatemala:6efb69158a01",
+   "id": "where-to-stay-guatemala:b116ea456a13",
+   "slug": "where-to-stay-guatemala",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "Fly to Mundo Maya airport in the morning and take Tikal Inn's shared shuttle from the airport to the park, 65 km and about 1 hour 15 minutes, at USD 31 per person for two or more (USD 55 alone); check-in is from 14:00.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.tikalinn.com/en/transport/flores-airport-bus-stations-tikal",
+   "evidence": "one guest $55.00 USD 2 guest and above $31.00 USD per person Travel time 1 hour and 15 minutes 65 kms.",
+   "note": "'Collective Shuttle From Flores Airport /Bus station /Flores Hotels to Tikal'; 'Check-in: from 14:00'"
+  },
+  {
+   "id": "where-to-stay-guatemala:39846dbac428",
+   "slug": "where-to-stay-guatemala",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "You need a day ticket, GTQ 150 for a foreign visitor, to pass the park gate 17 km before the visitor centre, even to reach the hotel.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://junglelodgetikal.com/en/tikal-entrance-ticket-information/",
+   "evidence": "at least one entry ticket to be able to enter th",
+   "note": "'entrance gate (17KM from the visitor’s center)'; foreign day ticket Q150 (culturaguate)"
+  },
+  {
+   "id": "where-to-stay-guatemala:96e8dd2f2540",
+   "slug": "where-to-stay-guatemala",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "Take the sunset visit, 18:00 to 20:00, that evening and the sunrise visit, 04:00 to 06:00, the next morning, each GTQ 100 more and each with an authorised guide you hire separately; book the guide with the room.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://culturaguate.gob.gt/tikal/",
+   "evidence": "el tour de amanecer de 04:00 a 06:00 horas y el tour de atardecer de 18:00 a 20:00 horas",
+   "note": "Q100 each, guide hired separately ('Visitors must hire an authorized guide on their own')"
+  },
+  {
+   "id": "where-to-stay-guatemala:b1cea74bd019",
+   "slug": "where-to-stay-guatemala",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "Meals are at the lodges, each with its own restaurant, and Jungle Lodge and Tikal Inn are each about a ten-minute walk from the Great Plaza.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.tikalinn.com/",
+   "evidence": "only a ten minute walk from the center of the Mayan Ruins (Plaza Mayor)",
+   "note": "Tikal Inn 'Restaurant, Bar'; Jungle Lodge 'Panela Restaurant', '10 minutes walk from the central square'; Jaguar Inn 'restaurant service'"
+  },
+  {
+   "id": "where-to-stay-guatemala:81c7521c6f12",
+   "slug": "where-to-stay-guatemala",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "After the sunrise, keep the morning for the park and ride back to Flores for night 9.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "itinerary framing"
+  },
+  {
+   "id": "where-to-stay-guatemala:24b4cf194caa",
    "slug": "where-to-stay-guatemala",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "The budget pick, **Hotel Jaguar Inn Tikal**, is a solar-powered lodge of 13 rooms with ceiling fans, opening onto balconies or patios, at about USD 95 a night.",
+   "sentence": "The budget pick, **Hotel Jaguar Inn Tikal**, is the one for a small solar-powered lodge, 13 rooms with ceiling fans opening onto balconies or patios, at about USD 95 a night.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Tikal-Hotels-Hotel-Jaguar-Inn-Tikal.702418.ksp",
-   "evidence": "Hotel Jaguar Inn Tikal offers 13 accommodations with complimentary toiletries and ceiling fans. Rooms open to balconies or patios",
-   "note": "own site \"powered entirely by solar energy\"; $95"
+   "evidence": "Hotel Jaguar Inn Tikal offers 13 accommodations with complimentary toiletries and ceiling fans",
+   "note": "'Rooms open to balconies or patios'; own site solar-powered; $95"
   },
   {
-   "id": "where-to-stay-guatemala:570d98e80bf6",
+   "id": "where-to-stay-guatemala:922eb987f922",
    "slug": "where-to-stay-guatemala",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "The mid-range pick, **Hotel Tikal Inn**, is built in traditional Maya style and runs a shared shuttle from Flores hotels and the airport, at about USD 107.",
+   "sentence": "The mid-range pick, **Hotel Tikal Inn**, is the one that also runs the shuttle from the airport, in buildings of traditional Maya style, at about USD 107.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.tikalinn.com/",
    "evidence": "The Inn's traditional Mayan architecture provides a comfortable setting",
-   "note": "\"Collective Shuttle from Flores Hotels/ Airport /Bus stations to Tikal\"; KAYAK $107"
+   "note": "airport shuttle page; KAYAK $107"
   },
   {
-   "id": "where-to-stay-guatemala:cba22c27e63c",
+   "id": "where-to-stay-guatemala:60da75c10e68",
    "slug": "where-to-stay-guatemala",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "The upper pick, **Jungle Lodge Hotel**, has 36 rooms, an outdoor pool and a poolside bar, at about USD 208.",
+   "sentence": "The upper pick, **Jungle Lodge Hotel**, is the one for a pool and a poolside bar after the temples, with 36 rooms, at about USD 208.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Tikal-Hotels-Jungle-Lodge-Hotel.786599.ksp",
    "evidence": "Jungle Lodge Hotel offers 36 accommodations",
-   "note": "outdoor pool, poolside bar; weeknight $208"
+   "note": "outdoor pool, poolside bar; $208"
   },
   {
-   "id": "where-to-stay-guatemala:f73c6a3b2936",
+   "id": "where-to-stay-guatemala:d7e8c38f9334",
    "slug": "where-to-stay-guatemala",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "The prices in this guide are KAYAK's average weeknight rate for a room at each hotel, Sunday to Thursday, over the two weeks to 2 December 2026, in US dollars; two hotels without a KAYAK page, El Peregrino and Dos Lunas, are priced from their own sites.",
+   "sentence": "The prices in this guide are KAYAK's average weeknight rate for a room at each hotel, Sunday to Thursday, over the two weeks to 2 December 2026, in US dollars; three hotels are priced from their own sites: El Peregrino and Dos Lunas, which have no KAYAK page, and Las Marías, whose own rate includes taxes and breakfast.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.kayak.com/Antigua-Hotels-Posada-Don-Valentino.258831.ksp",
    "evidence": "Average Sun - Thu price over the last 2 weeks",
-   "note": "El Peregrino and Dos Lunas from own sites"
+   "note": "El Peregrino, Dos Lunas own sites; Las Marías own rate with taxes and breakfast"
   },
   {
    "id": "where-to-stay-guatemala:768849a09bef",
@@ -9011,26 +8967,15 @@
    "note": "300 / 7.64909 = 39.2"
   },
   {
-   "id": "where-to-stay-guatemala:95254fa1c8bb",
+   "id": "where-to-stay-guatemala:f305712df107",
    "slug": "where-to-stay-guatemala",
    "path": "sections[7].paragraphs[1]",
-   "sentence": "Weekends cost more in Antigua: Las Marías averages about USD 168 on Friday and Saturday nights and Don Valentino about USD 72.",
+   "sentence": "Weekends cost more in Antigua: Don Valentino averages about USD 72 on Friday and Saturday nights against USD 42 on weeknights, and in March, its high season on KAYAK, its rates more than double.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com/Antigua-Hotels-Hotel-Las-Marias.208216.ksp",
-   "evidence": "Average price (weekend night) July April $119 $168",
-   "note": "Don Valentino weekend $72"
-  },
-  {
-   "id": "where-to-stay-guatemala:6b9d81c93bb0",
-   "slug": "where-to-stay-guatemala",
-   "path": "sections[7].paragraphs[1]",
-   "sentence": "The dearest month is April at Las Marías, with rates on average 74% above normal, and March at Don Valentino, where they more than double.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.kayak.com/Antigua-Hotels-Hotel-Las-Marias.208216.ksp",
-   "evidence": "Most expensive month to stay with an average 74% rise in price",
-   "note": "high season April; Don Valentino March, 114% rise"
+   "source": "https://www.kayak.com/Antigua-Hotels-Posada-Don-Valentino.258831.ksp",
+   "evidence": "Average price (weekend night) September March $42 $72",
+   "note": "'Most expensive month to stay with an average 114% rise in price.' under High season March (checker: 'dearest month' became 'high season on KAYAK' because the page's FAQ text names January)"
   },
   {
    "id": "where-to-stay-guatemala:ea9fbcc3a127",
@@ -9088,26 +9033,26 @@
    "note": "Villa Toscana and Ayari pickups"
   },
   {
-   "id": "where-to-stay-guatemala:509200bf4c39",
+   "id": "where-to-stay-guatemala:826ffd5cdd39",
    "slug": "where-to-stay-guatemala",
    "path": "faqs[3].a",
-   "sentence": "Inside the park for sunrise or sunset, which need the extra GTQ 100 ticket and an authorised guide.",
+   "sentence": "Inside the park for sunset and the next sunrise, each with the extra GTQ 100 ticket and an authorised guide; meals are at the lodges.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://boletos.culturaguate.gob.gt/en/foreign-visitors-tickets/",
-   "evidence": "The Sunrise and Sunset Tours DO NOT include guide services. Visitors must hire an authorized guide on their own",
-   "note": "Q 100.00"
+   "evidence": "The Sunrise and Sunset Tours DO NOT include guide services",
+   "note": "Q 100.00 each; lodge restaurants"
   },
   {
-   "id": "where-to-stay-guatemala:0e223d1fecac",
+   "id": "where-to-stay-guatemala:4a02b442cd0b",
    "slug": "where-to-stay-guatemala",
    "path": "faqs[4].a",
-   "sentence": "On KAYAK's weeknight averages and two hotels' own rates, a simple double costs about USD 39 (GTQ 300) on Flores island, USD 42 in Antigua and USD 47 at the lake; the grandest, in Antigua, about USD 306.",
+   "sentence": "On KAYAK's weeknight averages and three hotels' own rates, a simple double costs about USD 39 (GTQ 300) on Flores island, USD 42 in Antigua and USD 47 at the lake; the grandest, in Antigua, about USD 306.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/San-Pedro-La-Laguna-Hotels-Mikaso-Hotel.2064939.ksp",
    "evidence": "Average price (weekend night) July December $47 $49",
-   "note": "El Peregrino Q300 = USD 39; Don Valentino $42; Santo Domingo $306"
+   "note": "El Peregrino Q300 = USD 39; Don Valentino $42; Casa Santo Domingo $306; three own-rate hotels"
   },
   {
    "id": "where-to-stay-guatemala:380d6e2be12e",
@@ -9165,26 +9110,26 @@
    "note": "first figure = Average price (weeknight); KAYAK page for the hotel itself"
   },
   {
-   "id": "where-to-stay-guatemala:287ffeeeaeeb",
+   "id": "where-to-stay-guatemala:c4e629e56823",
    "slug": "where-to-stay-guatemala",
    "path": "hotelBases[0].hotels[1].note",
-   "sentence": "Breakfast included, at the edge of town about 1 km from the centre.",
+   "sentence": "Breakfast and taxes included, for a walk of about 1 km into the centre.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.kayak.com/Antigua-Hotels-Hotel-Las-Marias.208216.ksp",
-   "evidence": "0.7 miles from the center of Antigua",
-   "note": "Free full breakfast"
+   "source": "https://hotellasmariasantigua.com/es/precios-y-tarifas/",
+   "evidence": "Las tarifas incluyen todos los impuestos y desayuno completo y continental.",
+   "note": "KAYAK 0.7 miles from the center"
   },
   {
-   "id": "where-to-stay-guatemala:022ffcac7627",
+   "id": "where-to-stay-guatemala:f3536313b01a",
    "slug": "where-to-stay-guatemala",
    "path": "hotelBases[0].hotels[1].rate",
-   "sentence": "About USD 119 a night, KAYAK average weeknight rate, 2 December 2026",
-   "kind": "price",
+   "sentence": "GTQ 520 a night for a double for two, taxes and breakfast included, on the hotel's own rate page, 2 December 2026",
+   "kind": "date",
    "verdict": "ok",
-   "source": "https://www.kayak.com/Antigua-Hotels-Hotel-Las-Marias.208216.ksp",
-   "evidence": "Average price (weekend night) July April $119 $168",
-   "note": "first figure = Average price (weeknight); KAYAK page for the hotel itself"
+   "source": "https://hotellasmariasantigua.com/es/precios-y-tarifas/",
+   "evidence": "Habitación Estándard con cama queen o cama doble Doble Q.520.00",
+   "note": "rates page undated, read 2 December 2026"
   },
   {
    "id": "where-to-stay-guatemala:3b70cdbc6515",
@@ -9264,6 +9209,17 @@
    "note": "first figure = Average price (weeknight); KAYAK page for the hotel itself"
   },
   {
+   "id": "where-to-stay-guatemala:c68debcd3df6",
+   "slug": "where-to-stay-guatemala",
+   "path": "hotelBases[2].hotels[2].note",
+   "sentence": "A room on the water a few minutes' walk from the village.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.sababaresort.com/",
+   "evidence": "San Pedro a unos minutos caminando",
+   "note": "habitaciones frente al agua"
+  },
+  {
    "id": "where-to-stay-guatemala:a741a3c9cda9",
    "slug": "where-to-stay-guatemala",
    "path": "hotelBases[2].hotels[2].rate",
@@ -9275,10 +9231,10 @@
    "note": "first figure = Average price (weeknight); KAYAK page for the hotel itself"
   },
   {
-   "id": "where-to-stay-guatemala:4d0954f524a5",
+   "id": "where-to-stay-guatemala:1a4b6177f6f3",
    "slug": "where-to-stay-guatemala",
    "path": "hotelBases[3].hotels[0].note",
-   "sentence": "A small bed and breakfast with a free airport pickup until 23:00.",
+   "sentence": "For a landing up to 23:00: the airport pickup is free until then.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.hoteldoslunas.com/rooms-list/double-room-private-bathroom/",
@@ -9297,15 +9253,15 @@
    "note": "FREE Breakfast"
   },
   {
-   "id": "where-to-stay-guatemala:80a7b75d7684",
+   "id": "where-to-stay-guatemala:43e5c8a224e3",
    "slug": "where-to-stay-guatemala",
    "path": "hotelBases[3].hotels[1].note",
-   "sentence": "Airport transfer included from 05:00 to 19:00 and a breakfast box for early flights.",
+   "sentence": "For an early flight: transfer from 05:00 and a breakfast box.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.hostalvillatoscana.com/",
    "evidence": "Los traslados están incluidos en la tarifa de 5:00Hrs. a 19:00Hrs.",
-   "note": "\"Box Breakfast\" para llevar"
+   "note": "box breakfast"
   },
   {
    "id": "where-to-stay-guatemala:406e124d5d99",
@@ -9319,15 +9275,15 @@
    "note": "first figure = Average price (weeknight); KAYAK page for the hotel itself"
   },
   {
-   "id": "where-to-stay-guatemala:5f066e7753a1",
+   "id": "where-to-stay-guatemala:f94fea427a27",
    "slug": "where-to-stay-guatemala",
    "path": "hotelBases[3].hotels[2].note",
-   "sentence": "A 17-room hotel with a 24-hour desk, full breakfast and an airport pickup.",
+   "sentence": "For a landing after 23:00: the desk never closes.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.kayak.com/Guatemala-City-Hotels-Ayari.1072761763.ksp",
    "evidence": "Ayari By Mondasch offers 17 accommodations",
-   "note": "24-hour front desk, free full breakfast, airport pick-up"
+   "note": "24-hour front desk"
   },
   {
    "id": "where-to-stay-guatemala:2df0b8ebc3ce",
@@ -9341,10 +9297,10 @@
    "note": "first figure = Average price (weeknight); KAYAK page for the hotel itself"
   },
   {
-   "id": "where-to-stay-guatemala:f73fd733caf1",
+   "id": "where-to-stay-guatemala:903f0afe81f2",
    "slug": "where-to-stay-guatemala",
    "path": "hotelBases[4].hotels[0].note",
-   "sentence": "A family hotel since 1965, two minutes from the lakeside promenade.",
+   "sentence": "Family-run since 1965, two minutes from the lakeside promenade.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://hotelperegrino-peten.com/habitaciones",
@@ -9361,17 +9317,6 @@
    "source": "https://hotelperegrino-peten.com/habitaciones",
    "evidence": "Con ventilador Q 300 Con aire acondicionado Q 370",
    "note": ""
-  },
-  {
-   "id": "where-to-stay-guatemala:44c06028e29e",
-   "slug": "where-to-stay-guatemala",
-   "path": "hotelBases[4].hotels[1].note",
-   "sentence": "Air-conditioned rooms, two pools and a 24-hour desk.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://www.hotelesdepeten.com/hotels/peten",
-   "evidence": "Los huéspedes disfrutan de piscina cubierta, recepción 24 horas",
-   "note": "\"2 piscinas\"; \"Todas equipadas con baño privado, aire acondicionado\""
   },
   {
    "id": "where-to-stay-guatemala:afeab28604b0",
@@ -9396,6 +9341,17 @@
    "note": "first figure = Average price (weeknight); KAYAK page for the hotel itself"
   },
   {
+   "id": "where-to-stay-guatemala:bc41712b55ca",
+   "slug": "where-to-stay-guatemala",
+   "path": "hotelBases[5].hotels[0].note",
+   "sentence": "A small lodge of 13 solar-powered rooms.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Tikal-Hotels-Hotel-Jaguar-Inn-Tikal.702418.ksp",
+   "evidence": "Hotel Jaguar Inn Tikal offers 13 accommodations",
+   "note": "solar-powered per own site; checker changed 'The smallest lodge' (Tikal Inn's room count is not published) to 'A small lodge'"
+  },
+  {
    "id": "where-to-stay-guatemala:f491affe3cf7",
    "slug": "where-to-stay-guatemala",
    "path": "hotelBases[5].hotels[0].rate",
@@ -9407,15 +9363,15 @@
    "note": "first figure = Average price (weeknight); KAYAK page for the hotel itself"
   },
   {
-   "id": "where-to-stay-guatemala:e17e68ade560",
+   "id": "where-to-stay-guatemala:5b236f6ba22e",
    "slug": "where-to-stay-guatemala",
    "path": "hotelBases[5].hotels[1].note",
-   "sentence": "Traditional Maya-style buildings and a shared shuttle from Flores, ten minutes' walk from the Great Plaza.",
+   "sentence": "Runs its own shuttle from the airport; ten minutes' walk from the Great Plaza.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.tikalinn.com/",
-   "evidence": "It sits on the edge of the jungle only a ten minute walk from the center of the Mayan Ruins (Plaza Mayor)",
-   "note": "traditional Mayan architecture; Collective Shuttle from Flores Hotels/Airport"
+   "evidence": "only a ten minute walk from the center of the Mayan Ruins (Plaza Mayor)",
+   "note": "shuttle from Flores airport"
   },
   {
    "id": "where-to-stay-guatemala:4151e95fac63",
@@ -9427,17 +9383,6 @@
    "source": "https://www.kayak.com/Tikal-Hotels-Hotel-Tikal-Inn.2250931.ksp",
    "evidence": "Average price (weekend night) September November $107 $95",
    "note": "first figure = Average price (weeknight); KAYAK page for the hotel itself"
-  },
-  {
-   "id": "where-to-stay-guatemala:b4503a4fbdcd",
-   "slug": "where-to-stay-guatemala",
-   "path": "hotelBases[5].hotels[2].note",
-   "sentence": "A lodge of 36 rooms with a pool and a poolside bar.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.kayak.com/Tikal-Hotels-Jungle-Lodge-Hotel.786599.ksp",
-   "evidence": "Jungle Lodge Hotel offers 36 accommodations",
-   "note": "outdoor pool and poolside bar"
   },
   {
    "id": "where-to-stay-guatemala:bdf23dd1abb2",
