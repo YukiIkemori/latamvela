@@ -32,3 +32,4 @@
 - panama: bocas-del-toro, transport-panama Bocas flight 1 h vs 45 min; panama-city lists 4 of Canada's districts (stay guide now complete) (checker-panama 12/2).
 - panama: Casco Antiguo lies in San Felipe (France advice) — align panama-city, panama-10-days, health-and-safety with wave-1 wording; panama-10-days shuttle 'US$45.85' wording; Guna island count (editor-panama 12/2).
 - argentina: where-to-stay table claim (sections[0].paragraphs[2]) re-marked general after the El Chaltén nights edit; wave-2 checker should give it an ok verdict against the hotel/transfer pages.
+- chile: first-trip-chile 'drive 100 km from Puerto Montt to the ferry at Pargua' vs Chile Travel 60 km / MOP ~57 km (w2-chile-3) — chile wave-2 checker to resolve.
