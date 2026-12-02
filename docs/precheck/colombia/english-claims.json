@@ -3511,26 +3511,15 @@
    "note": "Arithmetic: .work/expansion/colombia/trip_cost_calc.py (rechecked by the checker; output matches the figures)."
   },
   {
-   "id": "colombia-trip-cost:ad33ddd95aab",
+   "id": "colombia-trip-cost:c2c86ef12b32",
    "slug": "colombia-trip-cost",
    "path": "answer",
-   "sentence": "Without the rooms it is about COP 1,410,000, 2,440,000 or 2,980,000 a person.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.datos.gov.co/resource/32sa-8pi3.csv?vigenciadesde=2026-12-02T00:00:00.000",
-   "evidence": "\"3490.6\",\"COP\",\"2026-12-02",
-   "note": "Arithmetic: .work/expansion/colombia/trip_cost_calc.py (rechecked by the checker; output matches the figures)."
-  },
-  {
-   "id": "colombia-trip-cost:29503b8dd6a7",
-   "slug": "colombia-trip-cost",
-   "path": "answer",
-   "sentence": "Two prices to know: Wingo's lowest February fares were COP 59,900 from Bogotá to Medellín and COP 101,314 on to Cartagena, and the castle costs COP 38,000.",
+   "sentence": "Two prices to know: Wingo's lowest February fare from Bogotá to Medellín was COP 59,900, and the castle costs COP 38,000.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://fortificacionescartagena.com.co/wp-content/uploads/2026/01/RESOLUCION-MODIFICACION-POLITICA-TARIFA-2.pdf",
-   "evidence": "Tarifa Plena $ 38.000",
-   "note": "Wingo: Feb 2027 Desde COP59,900 (BOG-MDE), Desde COP101,314 (MDE-CTG)."
+   "source": "https://www.wingo.com/es/vuelos-de-bogota-a-medellin",
+   "evidence": "Feb 2027 Desde COP59,900",
+   "note": "Castle: Tarifa Plena $38.000 (fortificacionescartagena resolution)."
   },
   {
    "id": "colombia-trip-cost:9981e07efc03",
@@ -3542,17 +3531,6 @@
    "source": "",
    "evidence": "",
    "note": ""
-  },
-  {
-   "id": "colombia-trip-cost:04bdd52da234",
-   "slug": "colombia-trip-cost",
-   "path": "answer",
-   "sentence": "A London return to Bogotá adds about £700–1,100 a person.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Bogota-BOG",
-   "evidence": "Typical prices: £713-£1,080",
-   "note": "KAYAK route page (fare data only); \"Cheapest return flight\"."
   },
   {
    "id": "colombia-trip-cost:3f9d4b63f099",
@@ -3571,7 +3549,7 @@
    "path": "season",
    "sentence": "Weeknights outside the Christmas-to-mid-January and Easter peaks",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -3619,6 +3597,17 @@
    "source": "https://www.datos.gov.co/resource/32sa-8pi3.csv?vigenciadesde=2026-12-02T00:00:00.000",
    "evidence": "\"3490.6\",\"COP\",\"2026-12-02",
    "note": "Arithmetic: .work/expansion/colombia/trip_cost_calc.py (rechecked by the checker; output matches the figures)."
+  },
+  {
+   "id": "colombia-trip-cost:3288844898b6",
+   "slug": "colombia-trip-cost",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "Without the rooms, the ten days cost about COP 1,410,000, 2,440,000 or 2,980,000 a person.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.datos.gov.co/resource/32sa-8pi3.csv?vigenciadesde=2026-12-02T00:00:00.000",
+   "evidence": "\"3490.6\",\"COP\",\"2026-12-02",
+   "note": "Arithmetic: (4,600,000-1,770,000)/2=1,415,000; (8,460,000-3,570,000)/2=2,445,000; (12,330,000-6,370,000)/2=2,980,000 (rounded table figures); totals from trip_cost_calc.py."
   },
   {
    "id": "colombia-trip-cost:f8ce2aab9381",
@@ -3681,7 +3670,7 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "Prices are for weeknights outside the Christmas-to-mid-January and Easter peaks.",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -3692,10 +3681,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "Every room is KAYAK's average Sunday-to-Thursday price for that hotel over two weeks of late November, and the budget flights are Wingo's lowest February fares.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Bogota-Hotels-Hotel-Casa-de-la-Vega.2626491.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May June $58",
+   "note": "KAYAK: \"Average Sun - Thu price over the last 2 weeks\", read 2 December; Wingo Feb 2027 lows."
   },
   {
    "id": "colombia-trip-cost:7d4561401669",
@@ -3736,10 +3725,10 @@
    "path": "sections[1].paragraphs[3]",
    "sentence": "Tigo's ten-day prepaid package with 3.5 GB of data cost COP 15,000 under its November 2026 terms.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://discovery-content-co.tigocloud.net/uploads/PLAN_PREPAGO_01_30_Noviembre_2026_a36d5699d4.pdf",
+   "evidence": "3,5GB Voz Ilimitada + SMS Ilimit. Ncnal + WA + FB 10 días $ 15.000",
+   "note": "PDF titled Plan Prepago 01-30 Noviembre 2026."
   },
   {
    "id": "colombia-trip-cost:31bdb715d1e5",
@@ -3780,7 +3769,7 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "This level means small hotels in each old quarter, set lunches and arepa breakfasts, Wingo's lowest fares and public transport everywhere except a private car to and from Cartagena's airport.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -3868,10 +3857,10 @@
    "path": "sections[2].paragraphs[3]",
    "sentence": "Each person pays COP 8,000 for a TransMilenio card and COP 3,550 for each of eight rides, airport legs included; COP 59,900 and COP 101,314 for the two Wingo flights; COP 20,000 each way on COMBUSES; COP 12,100 for a Cívica card and COP 4,400 for each of six metro rides; and half of a transfer company's private car from Cartagena's airport (COP 50,000 for up to four people), with about the same counted for the ride back.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.cartagena-indias.com/Toures/aeropuerto-cartagena.html",
+   "evidence": "PRECIO POR EL GRUPO 1-4 50.000 cop",
+   "note": "Return car \"about the same\" is an estimate on that price; TransMilenio $3.550, tullave $8.000, Wingo lows, COMBUSES $20.000, Cívica $12.100, ride $4.400."
   },
   {
    "id": "colombia-trip-cost:3745ece11b4d",
@@ -3945,10 +3934,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "Three nights at Hotel Casa Deco on Calle 12C in La Candelaria (about USD 88, COP 307,000); three at Hotel Du Parc on Calle 9 in El Poblado, with suites and a spa (about USD 133, COP 464,000); and three at Hotel 3 Banderas, 24 rooms around patios on Calle Cochera del Hobo in San Diego (about USD 120, COP 419,000; its own site lists COP 390,000–530,000 for a standard double by season).",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.hotel3banderas.com/habitaciones",
+   "evidence": "Las 24 habitaciones del hotel",
+   "note": "Standard double COP 390,000-530,000 before VAT; KAYAK Casa Deco $88, Du Parc $133, 3 Banderas $120; Du Parc suites and Spa Aqualuna on hotelduparc.com.co."
   },
   {
    "id": "colombia-trip-cost:237b3584acc2",
@@ -4099,10 +4088,10 @@
    "path": "sections[4].paragraphs[3]",
    "sentence": "As at mid-range, but with a taxi instead of the bus between Medellín and José María Córdova airport: COP 132,000 per car at the city's fixed fare for the run to the airport, and about the same counted for the ride in.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/desde-este-lunes-2-de-febrero-regiran-las-nuevas-tarifas-de-taxi-en-medellin/",
+   "evidence": "tarifa al aeropuerto José María Córdova de $132.000",
+   "note": "Inbound taxi is an \"about\" estimate on the same fare."
   },
   {
    "id": "colombia-trip-cost:dba350be17da",
@@ -4204,26 +4193,15 @@
    "note": "Arithmetic: .work/expansion/colombia/trip_cost_calc.py (rechecked by the checker; output matches the figures)."
   },
   {
-   "id": "colombia-trip-cost:321fffee6701",
+   "id": "colombia-trip-cost:0bb0339a0137",
    "slug": "colombia-trip-cost",
    "path": "sections[6].paragraphs[0]",
-   "sentence": "Avianca flies non-stop from Heathrow to Bogotá in about 11 hours.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Bogota-BOG",
-   "evidence": "You can fly direct with Avianca . Average duration is 11h",
-   "note": "LHR - BOG Direct. avianca.com route page refused access (403), so the aggregator is the only page read."
-  },
-  {
-   "id": "colombia-trip-cost:801e0f296c6a",
-   "slug": "colombia-trip-cost",
-   "path": "sections[6].paragraphs[0]",
-   "sentence": "KAYAK's London page gives £713–1,080 as the typical return to Bogotá, so allow about **£700–1,100 per person**.",
+   "sentence": "KAYAK's London page gives £713–1,080 as the typical return fare to Bogotá, so allow about **£700–1,100 per person**.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.co.uk/flight-routes/London-LON/Bogota-BOG",
    "evidence": "Typical prices: £713-£1,080",
-   "note": ""
+   "note": "Aggregator's own fare figure, attributed to KAYAK."
   },
   {
    "id": "colombia-trip-cost:c85465df129b",
@@ -4308,10 +4286,10 @@
    "path": "faqs[1].a",
    "sentence": "The nine nights are priced at named hotels: about COP 1,770,000 for two on a budget, COP 3,570,000 mid-range and COP 6,370,000 in comfort, for three nights each in La Candelaria, El Poblado and Cartagena's walled city or Getsemaní next to it.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.datos.gov.co/resource/32sa-8pi3.csv?vigenciadesde=2026-12-02T00:00:00.000",
+   "evidence": "\"3490.6\",\"COP\",\"2026-12-02",
+   "note": "Arithmetic: .work/expansion/colombia/trip_cost_calc.py; text change only, totals unchanged."
   },
   {
    "id": "colombia-trip-cost:519f42fd9b92",
@@ -4528,10 +4506,10 @@
    "path": "intro",
    "sentence": "Most visitors from Europe, the US, Australia and New Zealand reach Colombia with a passport and a ticket home: no visa, no fee and no compulsory form.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5488_2022.htm",
+   "evidence": "Estados Unidos de América",
+   "note": "List A includes the EU states, the US, Australia and New Zealand; Check-Mig \"de uso no obligatorio\"; the only entry charges in the 2026 tariff are for Canadians and Nicaraguans."
   },
   {
    "id": "entry-colombia:0d6314dbb48d",
@@ -4660,10 +4638,10 @@
    "path": "sections[0].paragraphs[0]",
    "sentence": "A short visit is a stay of under 90 days that earns no payment, salary or fee in Colombia.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5488_2022.htm",
+   "evidence": "Se entiende como actividad de corta estancia aquella cuya duración es menor de 90 días",
+   "note": "No payment, salary or fee: Article 3."
   },
   {
    "id": "entry-colombia:8a4cf924ff74",
@@ -4704,10 +4682,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "Everyone else needs a visa before travelling, applied for online on Cancillería's visa platform.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/abece-de-visas",
+   "evidence": "Diligenciar el formulario en línea dispuesto en el sitio web oficial del Ministerio de Relaciones Exteriores",
+   "note": "Visa required at entry when the nationality needs one: Migración requisitos page."
   },
   {
    "id": "entry-colombia:388d24ccd1e8",
@@ -5045,10 +5023,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "| You carry | Declare on Form 530? |\n| --- | --- |\n| Cash or monetary instruments over USD 10,000 or the equivalent, on arrival or departure | Yes; the limit applies to a family travelling together |\n| Goods other than personal effects worth over USD 2,000 | Yes, and import duty may be due |\n| Goods in commercial quantities | Yes |\n| Plants, animals, agricultural products or a pet | Yes |\n| Works of art or other cultural heritage | Yes |\n| Professional equipment you will take home again | Yes, to bring it in duty-free temporarily |\n| Clothes, a laptop, a phone and other personal effects | No |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
+   "evidence": "Cuando el viajero traiga en su equipaje mercancías que constituyan cantidades comerciales.",
+   "note": "Other rows: USD 10,000 family unit, USD 2,000, plants/animals/pets, cultural heritage and works of art, temporary professional items; personal effects definition."
   },
   {
    "id": "entry-colombia:d7379d652040",
@@ -5056,10 +5034,10 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "Airlines must give passengers Form 530, and the land and sea posts keep copies.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
+   "evidence": "están en la obligación de suministrar a los viajeros el Formulario 530",
+   "note": "Land and sea: disponible en los puestos de control aduanero, en los puertos y pasos fronterizos."
   },
   {
    "id": "entry-colombia:25d4e2b9ca42",
@@ -5243,10 +5221,10 @@
    "path": "sections[7].paragraphs[4]",
    "sentence": "**Brazil and Peru at Leticia:** at the Amazon triple frontier, Migración's river post on the Amazon at Leticia opens 08:00–17:00 from December to June and 08:00–16:00 from July to November, when low water moves the floating office; get your exit or entry recorded there before you cross into Brazil or Peru.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/acerca-de-migracion-colombia/directorios/puntos-de-atencion",
+   "evidence": "Para los meses de diciembre a junio, en horario de 8:00 a.m. a 5:00 p.m.",
+   "note": "July-November 8:00-16:00 when the balsa moves for the dry season."
   },
   {
    "id": "entry-colombia:9127618b6541",
@@ -5491,15 +5469,15 @@
    "note": ""
   },
   {
-   "id": "first-trip-colombia:3eeab128d133",
+   "id": "first-trip-colombia:c661b08f7629",
    "slug": "first-trip-colombia",
    "path": "answer",
-   "sentence": "Book the two domestic flights and the Cartagena rooms first: Wingo's lowest February fares were COP 59,900 from Bogotá to Medellín and COP 101,314 on to Cartagena, and the return ride up Monserrate costs COP 35,000 on weekdays.",
+   "sentence": "Book the two domestic flights and the Cartagena rooms first: Wingo's lowest February fare from Bogotá to Medellín was COP 59,900, and the return ride up Monserrate costs COP 35,000 from Monday to Saturday.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://monserrate.co/es/horarios-y-tarifas/",
-   "evidence": "Lunes a Sábados y Festivos Ida y regreso $35.000",
-   "note": "Wingo Feb 2027 lows 59,900 and 101,314."
+   "source": "https://www.wingo.com/es/vuelos-de-bogota-a-medellin",
+   "evidence": "Feb 2027 Desde COP59,900",
+   "note": "Monserrate: Lunes a Sábados y Festivos Ida y regreso $35.000 (monserrate.co)."
   },
   {
    "id": "first-trip-colombia:bddf59877a4e",
@@ -5513,26 +5491,15 @@
    "note": "Visa-exempt list: Resolution 5488 Article 3."
   },
   {
-   "id": "first-trip-colombia:6558710c9f7d",
+   "id": "first-trip-colombia:247045f69648",
    "slug": "first-trip-colombia",
    "path": "answer",
-   "sentence": "All in, the ten days cost about COP 2,300,000, 4,230,000 or 6,160,000 per person (budget, mid-range, comfort) for two sharing a room, about COP 230,000, 420,000 or 620,000 a day; a London return adds about £700–1,100.",
-   "kind": "price",
+   "sentence": "All in, the ten days cost about COP 2,300,000, 4,230,000 or 6,160,000 per person (budget, mid-range, comfort) for two sharing a room.",
+   "kind": "number",
    "verdict": "ok",
    "source": "https://www.datos.gov.co/resource/32sa-8pi3.csv?vigenciadesde=2026-12-02T00:00:00.000",
    "evidence": "\"3490.6\",\"COP\",\"2026-12-02",
-   "note": "Same figures as colombia-trip-cost (arithmetic in .work/expansion/colombia/trip_cost_calc.py)."
-  },
-  {
-   "id": "first-trip-colombia:4d9b6c76b01b",
-   "slug": "first-trip-colombia",
-   "path": "answer",
-   "sentence": "Book every taxi through an app or your hotel, never on the street.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
-   "evidence": "Do not hail taxis on the street.",
-   "note": ""
+   "note": "Same totals as colombia-trip-cost (trip_cost_calc.py)."
   },
   {
    "id": "first-trip-colombia:c13a9fd1ae5c",
@@ -5551,10 +5518,10 @@
    "path": "season",
    "sentence": "December to February is the driest stretch in all three cities.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/159_en.json",
+   "evidence": "\"month\":1,\"maxTemp\":\"27.6\"",
+   "note": "WMO normals: Medellín Dec-Feb 94/65/80 mm (lowest three months); Bogotá Dec-Feb 53/29/44; Cartagena Dec-Mar 35/4/1/2."
   },
   {
    "id": "first-trip-colombia:8beff7a41325",
@@ -5573,10 +5540,10 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "Days are mild, with highs of about 15–17°C all year, and the nights cool.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/157_en.json",
+   "evidence": "\"month\":1,\"maxTemp\":\"16.4\"",
+   "note": "Monthly highs 14.9-16.7°C."
   },
   {
    "id": "first-trip-colombia:59c5e06418da",
@@ -5595,10 +5562,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "Tickets cost COP 21,000 for foreign visitors, and the museum opens Tuesday to Saturday 09:00–19:00 and on Sundays and holidays 10:00–17:00, closed on Mondays, holiday Mondays included.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitbogota.co/es/que-hacer-en-bogota/cultura-entretenimiento-y-vida-nocturna/museo-del-oro",
+   "evidence": "De martes a sábado: 9:00 a. m. a 7:00 p. m.",
+   "note": "Extranjeros COP $21.000; Domingos y festivos 10:00-17:00; Cerrado los lunes, incluso los lunes festivos."
   },
   {
    "id": "first-trip-colombia:286d21672140",
@@ -5683,10 +5650,10 @@
    "path": "sections[2].paragraphs[2]",
    "sentence": "COMBUSES runs every 15 minutes, day and night, between the airport and Terminal San Diego, about 35 minutes, from COP 20,000 a person; a taxi to the airport costs the city's fixed fare of COP 132,000 per car.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/desde-este-lunes-2-de-febrero-regiran-las-nuevas-tarifas-de-taxi-en-medellin/",
+   "evidence": "tarifa al aeropuerto José María Córdova de $132.000",
+   "note": "COMBUSES: 24 horas, cada 15 minutos, 35 minutos, desde $20.000."
   },
   {
    "id": "first-trip-colombia:0c1751a8e93c",
@@ -5705,10 +5672,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "It is hot all year, with highs of 30–32°C, so walk the walls early and keep the middle of the day for a long lunch indoors.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/161_en.json",
+   "evidence": "\"month\":1,\"maxTemp\":\"30.5\"",
+   "note": "Monthly highs 30.5-31.6°C."
   },
   {
    "id": "first-trip-colombia:4c615ee5810f",
@@ -5727,10 +5694,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "From Rafael Núñez airport (CTG), the old town is 15–30 minutes by road, and a transfer company's private car for up to four people costs COP 50,000.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.cartagena-indias.com/Toures/aeropuerto-cartagena.html",
+   "evidence": "Duración : 15-30 minutos",
+   "note": "Private service 1-4 people 50.000 cop (Cartagena-Indias, a transfer company)."
   },
   {
    "id": "first-trip-colombia:873837b745fe",
@@ -5815,7 +5782,7 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "The last section covers how to book taxis and why any overland leg to Salento or Santa Marta belongs in daylight.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -5837,10 +5804,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "December to February is the driest stretch in all three cities, and Cartagena stays almost dry until March.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/161_en.json",
+   "evidence": "\"month\":3,\"maxTemp\":\"30.8\"",
+   "note": "Cartagena March 2 mm; Dec-Feb lowest across the three cities (see season verdict)."
   },
   {
    "id": "first-trip-colombia:730363a45850",
@@ -5848,10 +5815,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "In Bogotá, January is the driest month, with about 29 mm of rain, while April and October bring over 100 mm, and July and August are nearly as dry as February.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/157_en.json",
+   "evidence": "\"month\":1,\"maxTemp\":\"16.4\",\"minTemp\":\"5.6\"",
+   "note": "Bogotá: January 29 mm, February 44, April 101, July 43, August 46, October 107."
   },
   {
    "id": "first-trip-colombia:aadb85ace086",
@@ -5881,10 +5848,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "December–January and Easter week are high season, when Tayrona charges its high-season fees and domestic fares rise: Wingo's daily December fares from Bogotá to Medellín ran up to COP 427,590, against a February low of COP 59,900.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-tayrona/",
+   "evidence": "1 de diciembre a 31 de enero | 1 de junio a 31 de julio | Semana Santa",
+   "note": "Wingo BOG-MDE December range up to COP427,590; February low COP59,900."
   },
   {
    "id": "first-trip-colombia:d06ee38cff41",
@@ -5892,10 +5859,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "Late January and February balance dry weather and lower fares; Tayrona is closed from 1 to 15 February.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-tayrona/",
+   "evidence": "1 al 15 de febrero (época de Kugkui shikasa )",
+   "note": "Wingo January and February lows (59,900) below the December low (89,900)."
   },
   {
    "id": "first-trip-colombia:a19a2c007312",
@@ -6013,10 +5980,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "Tigo's ten-day prepaid package with 3.5 GB of data cost COP 15,000 under its November 2026 terms.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://discovery-content-co.tigocloud.net/uploads/PLAN_PREPAGO_01_30_Noviembre_2026_a36d5699d4.pdf",
+   "evidence": "3,5GB Voz Ilimitada + SMS Ilimit. Ncnal + WA + FB 10 días $ 15.000",
+   "note": "PDF titled Plan Prepago 01-30 Noviembre 2026."
   },
   {
    "id": "first-trip-colombia:9a996aa37d86",
@@ -6039,6 +6006,17 @@
    "source": "https://www.datos.gov.co/resource/32sa-8pi3.csv?vigenciadesde=2026-12-02T00:00:00.000",
    "evidence": "\"3490.6\",\"COP\",\"2026-12-02",
    "note": "Same figures as colombia-trip-cost (arithmetic in .work/expansion/colombia/trip_cost_calc.py)."
+  },
+  {
+   "id": "first-trip-colombia:ef9756db3fe0",
+   "slug": "first-trip-colombia",
+   "path": "sections[7].paragraphs[2]",
+   "sentence": "A return flight from London to Bogotá adds about £700–1,100 a person.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Bogota-BOG",
+   "evidence": "Typical prices: £713-£1,080",
+   "note": "KAYAK typical return, rounded to £700–1,100 as in colombia-trip-cost."
   },
   {
    "id": "first-trip-colombia:7bfa55a22c1d",
@@ -6134,10 +6112,10 @@
    "path": "faqs[4].a",
    "sentence": "December to February, the driest stretch in Bogotá, Medellín and Cartagena; Cartagena stays dry until March.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/161_en.json",
+   "evidence": "\"month\":3,\"maxTemp\":\"30.8\"",
+   "note": "See season verdict; WMO normals for the three cities."
   },
   {
    "id": "first-trip-colombia:46b634033e3c",
@@ -6145,10 +6123,10 @@
    "path": "faqs[4].a",
    "sentence": "Christmas to mid-January and Easter week are the busiest and most expensive; late January and February balance dry weather and lower fares.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-tayrona/",
+   "evidence": "1 de diciembre a 31 de enero",
+   "note": "Easter: Semana Santa high season; Wingo January/February lows."
   },
   {
    "id": "first-trip-colombia:f2844d342bc8",
@@ -6211,10 +6189,10 @@
    "path": "answer",
    "sentence": "Two prices to know: Medellín's fixed taxi fare for the run to José María Córdova airport is **COP 132,000** in 2026, and a transfer company's private car from Cartagena's airport to an old-town hotel costs **COP 50,000** for up to four people.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/desde-este-lunes-2-de-febrero-regiran-las-nuevas-tarifas-de-taxi-en-medellin/",
+   "evidence": "tarifa al aeropuerto José María Córdova de $132.000",
+   "note": "Cartagena-Indias private service 1-4 people 50.000 cop."
   },
   {
    "id": "where-to-stay-colombia:973578c2f0bd",
@@ -6266,10 +6244,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "| Base | Nights | Where to sleep | Room for two, a weeknight | From the airport | Best for |\n| --- | --- | --- | --- | --- | --- |\n| Bogotá | Three | La Candelaria | USD 58–153 | Bus M86 from doors 1 and 8 along Calle 26 and Carrera 7, COP 3,550 a ride, every 7 minutes on weekdays; or a taxi on the meter plus an airport surcharge of COP 8,000–8,600 | Plaza de Bolívar, the colonial streets and Monserrate |\n| Medellín | Three | El Poblado | USD 59–177 | Taxi at the city's fixed airport fare, COP 132,000; or COMBUSES from COP 20,000 a person, 35 minutes to San Diego, then a short taxi | Restaurants, Parque Lleras and Provenza |\n| Cartagena | Three | The walled city (Centro and San Diego) | USD 66–278 | A transfer company's private car, COP 50,000 for one to four people, 15–30 minutes | Plazas, balconies and the walls at sunset |\n| Cartagena, for less | Three | Getsemaní | USD 52–160 | A transfer company's private car, COP 50,000 for one to four people, 15–30 minutes | Street art and evenings a walk from the walls |\n| Salento | Two | The town around the main square | USD 65–114 | Armenia airport is 15 km south of Armenia, then 25 km (about 25 minutes) to Salento; taxi or hotel transfer | The Cocora Valley and coffee farms |\n| Santa Marta | Two | The historic centre | USD 41–135 | Taxi, about 15 minutes | Tayrona's gates and the waterfront |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=192138",
+   "evidence": "Recargo hacia y desde el Aeropuerto o",
+   "note": "Decree 042 of 2026 taximeter table: 50 units, $8.000 / $8.600. Bogotá M86: puertas 1 y 8, Calle 26 and Carrera 7, 7 minutos (bogota.gov.co); $3.550 (TransMilenio). Room ranges: KAYAK weeknight averages. Cartagena-Indias 50.000 cop, 15-30 min. Santa Marta 15 minutes (colombia.travel)."
   },
   {
    "id": "where-to-stay-colombia:e83f5c3ef431",
@@ -6277,10 +6255,10 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "The city sits at 2,600 metres, with daytime highs of about 15–17°C all year and cool nights, so pack a warm layer.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/157_en.json",
+   "evidence": "\"month\":1,\"maxTemp\":\"16.4\"",
+   "note": "2,600 metres: colombia.travel/en/bogota; highs 14.9-16.7°C."
   },
   {
    "id": "where-to-stay-colombia:309863495340",
@@ -6332,10 +6310,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "The upper pick, **Hotel de la Opera**, at Calle 10 No.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Bogota-Hotels-Hotel-de-la-Opera.188808.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May April $153",
+   "note": "Calle 10 No. 5-72."
   },
   {
    "id": "where-to-stay-colombia:d95ce02bac01",
@@ -6343,10 +6321,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "5-72, fills restored colonial and republican houses and has a spa, next to the Teatro Colón and a block from Plaza de Bolívar, at about USD 153.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.hotelopera.com.co/en/",
+   "evidence": "adapting the Colonial house and the Republican house, to open a hotel",
+   "note": "Next to Teatro Colón, one block from Plaza de Bolívar; SPA CANDELARIA; KAYAK $153."
   },
   {
    "id": "where-to-stay-colombia:da19521861dc",
@@ -6409,10 +6387,10 @@
    "path": "sections[2].paragraphs[2]",
    "sentence": "The mid-range pick, **Hotel Du Parc**, at Calle 9 No.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Medellin-Hotels-Hotel-Du-Parc-Royal.2002090.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) November August $133",
+   "note": "Calle 9 No 41 - 36."
   },
   {
    "id": "where-to-stay-colombia:8f01c8744b8b",
@@ -6420,10 +6398,10 @@
    "path": "sections[2].paragraphs[2]",
    "sentence": "41-36 near Parque Lleras, is a hotel of suites with a restaurant and a spa, at about USD 133.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://hotelduparc.com.co/",
+   "evidence": "Salones para eventos Restaurante Spa Aqualuna",
+   "note": "SUITES, Restaurante on the same site; KAYAK: Parque Lleras 201 yd; weeknight $133."
   },
   {
    "id": "where-to-stay-colombia:f1f2f237cf05",
@@ -6453,10 +6431,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "The airport is close: a transfer company's private car costs COP 50,000 for one to four people and takes 15–30 minutes.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.cartagena-indias.com/Toures/aeropuerto-cartagena.html",
+   "evidence": "Duración : 15-30 minutos",
+   "note": "1-4 50.000 cop."
   },
   {
    "id": "where-to-stay-colombia:3271e04e678d",
@@ -6464,10 +6442,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "9-42 in San Diego, is a small hotel of 14 rooms with a 24-hour front desk, at about USD 66 a weeknight for two.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Hotel-Santa-Alejandria.2288571.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) July February $66",
+   "note": "Santa Alejandría Hotel is located at Calle de la Cruz No.9-42 in San Diego; 14 accommodations; 24-hour front desk."
   },
   {
    "id": "where-to-stay-colombia:ea9e6bea384b",
@@ -6475,10 +6453,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "The mid-range pick, **Hotel 3 Banderas**, at Calle Cochera del Hobo 38-66 in San Diego, has 24 rooms around patios, at about USD 120; its own site quotes its rates before 19% VAT, which foreign tourists do not pay.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.hotel3banderas.com/habitaciones",
+   "evidence": "Estos precios no incluyen IVA. Extranjeros exentos de pagar IVA (19%).",
+   "note": "Las 24 habitaciones; Wi-Fi en los patios; KAYAK weeknight $120."
   },
   {
    "id": "where-to-stay-colombia:826474f15a26",
@@ -6486,10 +6464,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "36-77 in Centro, is a restored colonial building with a pool and a rooftop terrace, and runs private airport transfers booked ahead, at about USD 278.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.anandahotelboutique.com/en",
+   "evidence": "Enjoy a private transfer between Anandá and Rafael Núñez International Airport. Advance booking is required",
+   "note": "Pool, rooftop terrace; KAYAK $278."
   },
   {
    "id": "where-to-stay-colombia:3e43114e933d",
@@ -6519,10 +6497,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "The mid-range pick, **Casa Villa Colonial**, at Calle de la Media Luna 10-89, is a hotel of 24 rooms with a 24-hour front desk, at about USD 113.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Casa-Villa-Colonial.412651.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) June September $113",
+   "note": "KAYAK description: 24 accommodations, 24-hour front desk."
   },
   {
    "id": "where-to-stay-colombia:e3840c3ee126",
@@ -6530,10 +6508,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "25-28), is a hotel of the GHL chain, at about USD 160.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Ghl-Hotel-Armeria-Real.650865.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) June April $160",
+   "note": "Calle Larga Con Pedregal Esquina No 25-28 in Getsemani."
   },
   {
    "id": "where-to-stay-colombia:2959e61259e5",
@@ -6585,10 +6563,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "The budget pick, **Hotel El Jardín**, at Calle 7 # 5-22 close to the main square, is a small hotel at about USD 65 a weeknight for two.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Salento-Hotels-Hotel-El-Jardin.2213241.ksp",
+   "evidence": "Average price (weeknight) October May $65",
+   "note": "\"conveniently located close to the main square\"; Calle 7 # 5-22."
   },
   {
    "id": "where-to-stay-colombia:3d95b47d0afd",
@@ -6673,10 +6651,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "The mid-range pick, **Casa de Isabella, a Kali Hotel**, at Carrera 2 No.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Santa-Marta-Hotels-Casa-de-Isabella-a-Kali-Hotel.629909.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) November December $73",
+   "note": "Carrera 2 No. 19-20."
   },
   {
    "id": "where-to-stay-colombia:ca94b1c7e57a",
@@ -6684,10 +6662,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "19-20 near Parque de los Novios, costs about USD 73.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Santa-Marta-Hotels-Casa-de-Isabella-a-Kali-Hotel.629909.ksp",
+   "evidence": "Parque de Los Novios is the closest landmark to Casa de Isabella, a Kali Hotel.",
+   "note": "Weeknight $73."
   },
   {
    "id": "where-to-stay-colombia:c010a1b6dcdc",
@@ -6794,9 +6772,9 @@
    "path": "faqs[3].a",
    "sentence": "By taxi: the city's fixed fare for the run to the airport is COP 132,000 in 2026.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/desde-este-lunes-2-de-febrero-regiran-las-nuevas-tarifas-de-taxi-en-medellin/",
+   "evidence": "tarifa al aeropuerto José María Córdova de $132.000",
    "note": ""
   },
   {
@@ -6833,15 +6811,15 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-colombia:83069142d0f9",
+   "id": "where-to-stay-colombia:eabadc72832c",
    "slug": "where-to-stay-colombia",
    "path": "hotelBases[2].note",
-   "sentence": "Three nights inside the walls, in Centro or the quieter San Diego; book these first.",
+   "sentence": "Three nights inside the walls, in Centro or San Diego; book these first.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Advice to book Cartagena first; base note."
   },
   {
    "id": "where-to-stay-colombia:b705828211c2",
@@ -6926,10 +6904,10 @@
    "path": "hotelBases[2].hotels[0].note",
    "sentence": "A small hotel of 14 rooms with a 24-hour front desk in San Diego, the least expensive of the three inside the walls.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Hotel-Santa-Alejandria.2288571.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) July February $66",
+   "note": "14 accommodations; 24-hour front desk; cheapest of the three walled-city picks (66 < 120 < 278)."
   },
   {
    "id": "where-to-stay-colombia:bfc05fe92b92",
@@ -6937,9 +6915,9 @@
    "path": "hotelBases[2].hotels[0].rate",
    "sentence": "About USD 66 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Hotel-Santa-Alejandria.2288571.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) July February $66",
    "note": ""
   },
   {
@@ -6948,10 +6926,10 @@
    "path": "hotelBases[2].hotels[1].note",
    "sentence": "A hotel of 24 rooms around patios in San Diego, the mid-range choice inside the walls and the hotel of our ten-day route.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.hotel3banderas.com/habitaciones",
+   "evidence": "Las 24 habitaciones del hotel",
+   "note": "Patios; colombia-10-days names it for Cartagena."
   },
   {
    "id": "where-to-stay-colombia:6244f483fc13",
@@ -6959,10 +6937,10 @@
    "path": "hotelBases[2].hotels[1].rate",
    "sentence": "About USD 120 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "fixed",
-   "source": "",
-   "evidence": "",
-   "note": "Rate stays (KAYAK $120) but the entry moves to the mid band; see 6a236687e4f0."
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Hotel-3-Banderas.362052.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) January November $120",
+   "note": "Now the mid band, as in colombia-trip-cost."
   },
   {
    "id": "where-to-stay-colombia:c2bba79405ee",
@@ -6992,10 +6970,10 @@
    "path": "hotelBases[3].hotels[1].note",
    "sentence": "A hotel of 24 rooms on Calle de la Media Luna, a few minutes' walk from the walls.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Casa-Villa-Colonial.412651.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) June September $113",
+   "note": "Calle de la Media Luna 10-89; 24 accommodations."
   },
   {
    "id": "where-to-stay-colombia:72479cf855b1",
@@ -8857,6 +8835,17 @@
    "source": "",
    "evidence": "",
    "note": "\"guesthouse\" not supported; KAYAK: hotel with 24 accommodations and a 24-hour front desk."
+  },
+  {
+   "id": "colombia-trip-cost:321fffee6701",
+   "slug": "colombia-trip-cost",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "Avianca flies non-stop from Heathrow to Bogotá in about 11 hours.",
+   "kind": "time",
+   "verdict": "softened",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Bogota-BOG",
+   "evidence": "",
+   "note": "Avianca's Heathrow non-stop and its 11-hour time rested only on an aggregator (avianca.com and heathrow.com unreadable: 403/empty); sentence cut, the KAYAK typical fare kept as the aggregator's own figure."
   }
  ],
  "updated": "2026-12-02"
