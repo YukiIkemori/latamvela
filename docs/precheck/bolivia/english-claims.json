@@ -3522,6 +3522,1150 @@
    "note": "No Incluye lines 191–195 list food, lodging and the entry individually."
   },
   {
+   "id": "bolivia-trip-cost:59247b0d0844",
+   "slug": "bolivia-trip-cost",
+   "path": "intro",
+   "sentence": "Every room, meal, transfer, domestic flight, tour and museum ticket is in the totals, priced at named hotels, restaurants and operators, and the flight from London comes at the end.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "method statement; every line is priced below"
+  },
+  {
+   "id": "bolivia-trip-cost:04b9a33ed313",
+   "slug": "bolivia-trip-cost",
+   "path": "answer",
+   "sentence": "Ten days on our La Paz to Sucre route cost about **BOB 6,620 per person on a budget**, **BOB 10,820 mid-range** or **BOB 15,940 in comfort** (about GBP 430, 690 or 1,020), for two people sharing a room, before the flight from home.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:4ae9ade9894b",
+   "slug": "bolivia-trip-cost",
+   "path": "answer",
+   "sentence": "The flight to Uyuni is the largest single cost, at about **USD 155** one way: book it first, then the Uyuni rooms and the shared salt-flat tour (**BOB 400** a person).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Priced at the midpoint, USD 155; Rossy: Con Isla Incahuasi 400 Bs."
+  },
+  {
+   "id": "bolivia-trip-cost:8ed943600288",
+   "slug": "bolivia-trip-cost",
+   "path": "duration",
+   "sentence": "10 days, 9 nights: 2 in La Paz, 2 in Copacabana, 1 more in La Paz, 2 in Uyuni, 1 in Potosí and 1 in Sucre",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "route outline"
+  },
+  {
+   "id": "bolivia-trip-cost:a890b05b599f",
+   "slug": "bolivia-trip-cost",
+   "path": "season",
+   "sentence": "Priced for an ordinary week at weeknight hotel rates as listed in early December 2026; the salt-flat day runs in the dry and the wet months.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Desliza para comparar el mismo salar con lluvia y en época seca",
+   "note": "Salidas todos los días · 10:30; hotel rates read 2 December 2026."
+  },
+  {
+   "id": "bolivia-trip-cost:ad31d0cdfc2f",
+   "slug": "bolivia-trip-cost",
+   "path": "stayText",
+   "sentence": "Book these rooms in {places} for your own dates; the totals above use their rates.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "booking widget text"
+  },
+  {
+   "id": "bolivia-trip-cost:ea9dd76703bf",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n|---|---:|---:|---:|\n| Budget | BOB 6,620 (GBP 430) | BOB 13,240 (GBP 850) | BOB 2,210 |\n| Mid-range | BOB 10,820 (GBP 690) | BOB 21,640 (GBP 1,390) | BOB 6,060 |\n| Comfort | BOB 15,940 (GBP 1,020) | BOB 31,880 (GBP 2,050) | BOB 12,660 |",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:e09ad4e1fa0e",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "The totals cover nine hotel nights, three meals a day with drinks, all transport inside Bolivia, the salt-flat tour, the island ticket, two museums, an Entel data bundle each and a 10% buffer for snacks, tips, terminal taxis and other small costs, added to everything except the rooms.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "inventory of the model (matches cost_calc_v3.py)"
+  },
+  {
+   "id": "bolivia-trip-cost:312b3933ccec",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "Without the rooms, the trip costs about BOB 5,520, 7,790 or 9,610 a person.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:f1fa796ed66d",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "Spread over ten days, that is about BOB 660, 1,080 or 1,590 a person a day with the room, or BOB 550, 780 or 960 without it.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:c02b25fa4c6e",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "Dollar prices are converted at the central bank's official BOB 11.96 to the US dollar and sterling at BOB 15.57, except the salt-flat tours, which the operator converts at its own BOB 10 to the dollar; the money guide explains cards and cash.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Tipo de cambio fijo: 1 US$ = 10 Bs.",
+   "note": "BCB table: USD 11.96, LIBRA GBP 15.56947."
+  },
+  {
+   "id": "bolivia-trip-cost:d0cba5bc7e2d",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Two adults follow the Bolivia in 10 days route with two changes: a second night in Copacabana, so that no bus runs after dark, and one night in Sucre instead of two.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "route difference from the itinerary"
+  },
+  {
+   "id": "bolivia-trip-cost:12274d4dd264",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Days 1 and 2 are in La Paz.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "day numbers"
+  },
+  {
+   "id": "bolivia-trip-cost:5e78dcb33cfb",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "On day 3 the 07:00 direct bus from the La Paz Bus Terminal reaches Copacabana at about 11:00; on day 4 the 08:30 boat from the pier crosses to Yumani on Isla del Sol; on day 5 the 13:30 bus from Plaza Sucre is due in La Paz at 17:30.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.ticketsbolivia.com/travel-by-bus/la_paz-copacabana.php",
+   "evidence": "Manco Kapac 07:00 AM 11:00 AM Normal bus $us 7",
+   "note": "Bolivia Hop island guide: Boats leave Copacabana’s main pier every day at 08:30; Tickets Bolivia Copacabana–La Paz: 13:30 PM 17:30 PM."
+  },
+  {
+   "id": "bolivia-trip-cost:94820074f03d",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Day 6 is the flight to Uyuni, day 7 the salt flat, day 8 the coach to Potosí, day 9 the mint and the afternoon coach to Sucre, and day 10 Sucre and the flight from Alcantarí to La Paz.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://mirrorlanduyuni.com/es/page/reserva-de-buses/",
+   "evidence": "UYUNI - POTOSI DIANA TOUR 09:00 13:00 9",
+   "note": "Tickets Bolivia: Trans Emperador 14:00 PM 18:00 PM; day numbers from the route."
+  },
+  {
+   "id": "bolivia-trip-cost:6d4f31e87d9a",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Breakfast is in the room price only where the hotel or its listing says so.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "pricing rule"
+  },
+  {
+   "id": "bolivia-trip-cost:aaa7aaffc5b4",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Both flights are priced at the one-way fares KAYAK showed on 2 December 2026, at every level.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Sucre–La Paz: Recent one-way flight deals from Sucre to La Paz $55-$94."
+  },
+  {
+   "id": "bolivia-trip-cost:75cbc6c36e50",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "No visa fee is counted; the entry guide lists who needs one.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "cross-reference to the entry guide"
+  },
+  {
+   "id": "bolivia-trip-cost:dd73cec40692",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "Germany and France advise against road travel at night, which is why the lake buses here leave at 07:00 and 13:30 rather than on the evening return of the two-day lake tours.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
+   "evidence": "Vermeiden Sie Nachtfahrten, insbesondere wegen der erhöhten Unfallgefahr.",
+   "note": "France: éviter de circuler la nuit; Bolivia Hop two-day tour: 5:45pm bus, 10:30pm Llegada a La Paz."
+  },
+  {
+   "id": "bolivia-trip-cost:2753f97112e8",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "Whichever salt-flat operator you choose, Canada advises a well-established company, and France asks for a seat belt for every passenger and no more than 80 km/h on the salt.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
+   "evidence": "refuser avec fermeté de voyager dans un véhicule qui ne disposerait pas de toutes les ceintures de sécurité",
+   "note": "'ne dépasse pas les 80 km/h'; Canada: 'Only participate in tours with well-established companies'."
+  },
+  {
+   "id": "bolivia-trip-cost:cb5fbc7e8672",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[1].paragraphs[3]",
+   "sentence": "For the coloured lagoons and geysers south of the salt, swap the day tour for Posada Rossy's three-day circuit: BOB 2,000 a person shared or BOB 2,400 with an English-speaking guide, with meals and two nights in basic lodges, plus BOB 210 in cash entrances.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Chofer en español Spanish-speaking driver 2.000 Bs US$ 200",
+   "note": "Guía en inglés 2.400 Bs; comidas, 2 noches de alojamiento; home page 'Entradas a parques (unos 210 Bs)'."
+  },
+  {
+   "id": "bolivia-trip-cost:0ba25d0c575a",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[1].paragraphs[3]",
+   "sentence": "That adds two days and about BOB 1,990 a person on a budget or BOB 2,120 at mid-range, and about BOB 11,290 for two in comfort with Rossy's private circuit (USD 620 a person for two, plus USD 110 for a guide).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "3 días (hostales) 3 days (hostels) 1.150 620 440 340 290 +110",
+   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). 3-day variant: budget pp 1,990, mid pp 2,120, comfort two 11,290."
+  },
+  {
+   "id": "bolivia-trip-cost:7f6f9c640dae",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].title",
+   "sentence": "Budget: about BOB 13,240 for two",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:3d6bee90f4fd",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[0]",
+   "sentence": "**Rooms, about BOB 2,210.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://hoteltiquina.com/Rooms.php",
+   "evidence": "Desde Bs. 190 Habitación Doble o Matrimonial",
+   "note": "3x190 + 2x470 + 2x120 + 200 + 260 = 2,210."
+  },
+  {
+   "id": "bolivia-trip-cost:50bdc38fec37",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[0]",
+   "sentence": "Three nights at Hotel Tiquina Palace in central La Paz (from BOB 190 for a double with its own bathroom), two at Hotel Gloria Copacabana (BOB 470 with breakfast), two at Posada Rossy in Uyuni (BOB 120 for two, shared bathroom), one at Hostal La Casona in Potosí (BOB 200 for a double with its own bathroom and breakfast) and one at Las Torres Hostal in Sucre (BOB 260 for a twin).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://hoteltiquina.com/Rooms.php",
+   "evidence": "Desde Bs. 190 Habitación Doble o Matrimonial",
+   "note": "Gloria Copacabana Incluye desayuno Bs. 470; Rossy Pareja 120 Bs, baño compartido; La Casona Double Private Bathroom BOB 200, Desayuno Incluido; Las Torres Precio: 260 Bs."
+  },
+  {
+   "id": "bolivia-trip-cost:4df50dd3b6c4",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[1]",
+   "sentence": "**Food, about BOB 2,270.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://loscastoresbol.com/LaPaz/menu",
+   "evidence": "Carne Res jugosa en su jigote. 12 Bs",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:e159a99a9b2c",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[1]",
+   "sentence": "In La Paz, two salteñas and a coffee at Los Castores for breakfast (BOB 29), a set lunch in the Mercado Yungas (about BOB 35) and toast or a llama burger at Café del Mundo (BOB 42-52).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://loscastoresbol.com/LaPaz/menu",
+   "evidence": "Café con agua 5 Bs",
+   "note": "Salteñas 12 Bs; Correo del Sur: Mercado Yungas Bs 35; Café del Mundo toast 42bs, Llama Burger 52bs."
+  },
+  {
+   "id": "bolivia-trip-cost:ab41030c2803",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[1]",
+   "sentence": "In Copacabana, grilled trout on the waterfront (BOB 35-50 a plate), and La Cúpula's island sandwich (BOB 47), papa a la huancaína (BOB 53) and quinoa salad (BOB 44).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://bushop.com/bolivia/guides/copacabana-bolivia-guide-lake-titicaca-isla-del-sol-travel-tips/",
+   "evidence": "Most plates come with potatoes, rice, salad, and a slice of lime for around 35 to 50 Bs.",
+   "note": "La Cúpula: ISLA DEL SOL ( 47bs ); PAPA A LA HUANCAYNA ( 53bs ); ENSALADA DE QUINUA ( 44bs )."
+  },
+  {
+   "id": "bolivia-trip-cost:18e57e5f3c2a",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[1]",
+   "sentence": "In Uyuni, api and a pastel for breakfast (about BOB 20), a set lunch (about BOB 60) and one small pizza at Minuteman (BOB 80-90 with water); Bolivia Hop's cost guides put the first two at about USD 1.50 and USD 5-8, and the tour lunch is included.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://bushop.com/bolivia/guides/how-much-does-it-cost-to-visit-the-uyuni-salt-flats-full-budget-breakdown/",
+   "evidence": "$5 to $8 in Uyuni",
+   "note": "Bolivia Travel Costs (August 2026): 'api and pastel for breakfast around $1.50'; Minuteman Small 70-80 + Water Small 10. USD converted at 11.96; Bolivia Hop states its own rate assumption of about 6.9."
+  },
+  {
+   "id": "bolivia-trip-cost:ac2546f64927",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[1]",
+   "sentence": "In Potosí, sandwiches, cream soups and salads at 4060 (BOB 49-61 a meal).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://4060.ola.click/products",
+   "evidence": "Clasica Lechuga, tomate, cebolla, aceitunas y huevo Bs. 29,00",
+   "note": "Crema de pollo Bs. 32,00 (32+29=61); Lomito Clásico 39 + agua 10 = 49 from the page's embedded __NUXT_DATA__ menu."
+  },
+  {
+   "id": "bolivia-trip-cost:3f3efb10485d",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[1]",
+   "sentence": "In Sucre, Cosmo Café's continental breakfast (BOB 35), its quinoa soup and quinoa burger (BOB 80) and half its pique a lo macho for two (BOB 65).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.soysucre.info/wp-content/uploads/2025/06/menu_cosmo_a4_19-06-2025-final.pdf",
+   "evidence": "Quinoa Burger: with fries 45 Bs.",
+   "note": "Continental 35 Bs; Quinoa soup with vegetables 35 Bs; Pique para 2 personas para compartir 130 Bs."
+  },
+  {
+   "id": "bolivia-trip-cost:97f269511dd9",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[2]",
+   "sentence": "**Getting around, about BOB 6,580.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:90aeda692a3e",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[2]",
+   "sentence": "The regulated El Alto airport taxi to central La Paz on days 1 and 6 (BOB 62 a car each way in ATT's 2018 tariff), the two lake buses (USD 7 each, plus BOB 2 at Tiquina), the boat to Isla del Sol (about BOB 40 return), cable cars (BOB 20 each), the flights to Uyuni (about USD 155 each) and from Sucre (about USD 75 each), a town taxi each way in Uyuni (about BOB 40 a car; Bolivia Hop puts La Paz city rides at USD 2-6), the coaches to Potosí (USD 9) and Sucre (USD 7) and the Tu Lobo minibus to Alcantarí (BOB 15 each).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.att.gob.bo/sites/default/files/archivos_portada/2021-08/RAR-TARIFAS%20AEROPUERTO%20-%20CIUDAD%20EL%20ALTO.pdf",
+   "evidence": "Área 1 65 Área 2 67 Área 3 62",
+   "note": "Tickets Bolivia La Paz–Copacabana $us 7 + Tiquina 2 bolivianos; island boat return 30 to 40 Bolivianos; cable car Bs 3 + Bs 2; KAYAK 129-181 and 55-94; Bolivia Hop: City taxis. $2 to $6 for most journeys in La Paz; Mirrorland Diana Tour 9; Trans Emperador $us 7; Tu Lobo 15 bolivianos."
+  },
+  {
+   "id": "bolivia-trip-cost:ec6dd8aee107",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[3]",
+   "sentence": "**Sights and tours, BOB 1,080.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Con Isla Incahuasi With Incahuasi 400 Bs",
+   "note": "(400 + 20 + 70 + 50) x 2 = 1,080."
+  },
+  {
+   "id": "bolivia-trip-cost:d72f46bece5d",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[3]",
+   "sentence": "Posada Rossy's shared full day with Isla Incahuasi (BOB 400 each, island fee included), the Yumani community ticket on Isla del Sol (BOB 20), the Casa Nacional de Moneda (BOB 70) and the Casa de la Libertad (BOB 50) for each of you.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "El Full Day con isla ya incluye la entrada a Incahuasi.",
+   "note": "Yumani 20Bs (Bolivia Hop); mint extranjeros 70 bolivianos (Radio Hit); Casa de la Libertad Extranjeros Bs. 50."
+  },
+  {
+   "id": "bolivia-trip-cost:675723c55cc3",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[4]",
+   "sentence": "**SIM data, BOB 100.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.entel.bo/MovilPrepago",
+   "evidence": "Bs20,00 Bs50,00 MB 800 1.100 2.200 3.000 6.000 15.000",
+   "note": "2 x BOB 50."
+  },
+  {
+   "id": "bolivia-trip-cost:e0f5fb289635",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[4]",
+   "sentence": "An Entel prepaid bundle of 15,000 MB for 30 days each (BOB 50).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.entel.bo/MovilPrepago",
+   "evidence": "Bs20,00 Bs50,00 MB 800 1.100 2.200 3.000 6.000 15.000",
+   "note": "Vigencia ... 7 días 30 días (MEGAS PRO 50)."
+  },
+  {
+   "id": "bolivia-trip-cost:d85c247d1c07",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[2].bullets[5]",
+   "sentence": "**Buffer, about BOB 1,000.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:7b83dae69485",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].title",
+   "sentence": "Mid-range: about BOB 21,640 for two",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:d997dad5cbe1",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[0]",
+   "sentence": "**Rooms, about BOB 6,060.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://lapaz.hotelgloriatravel.com/",
+   "evidence": "Habitación Doble Bs. 470",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:f611b950115a",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[0]",
+   "sentence": "Three nights at Hotel Gloria La Paz on Calle Potosí (BOB 470), two at Hotel La Cúpula below Cerro Calvario in Copacabana (about USD 64 with breakfast), two at Las Tholas Hotel in Uyuni (about USD 75 with breakfast), one at Hotel Santa Teresa near the mint in Potosí (about USD 54 with breakfast) and one at Hotel Villa Antigua in Sucre (about USD 57).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.hotelgloria.com.bo/contactos.php",
+   "evidence": "Hotel Gloria La Paz Dirección: c. Potosí Nro. 909",
+   "note": "Gloria La Paz Bs. 470; KAYAK La Cúpula $64 free continental breakfast; hotelcupula.com 'ubicado al pie del Calvario'; KAYAK Las Tholas $75, Free buffet breakfast; KAYAK Santa Teresa $54, desayuno buffet incluido; TCP 'Cerca ... de la Casa Nacional de Moneda'; KAYAK Villa Antigua $57."
+  },
+  {
+   "id": "bolivia-trip-cost:1a9be197d70b",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[1]",
+   "sentence": "**Food, about BOB 3,460.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://static1.squarespace.com/static/56cc6476f699bb3574c4e3e0/t/68b723c938fea842c50e0162/1756832713508/MENU%2BCDM%2BINGLES%2B2025%2Bbc.pdf",
+   "evidence": "1.Salida del Sol 49bs.-",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:47088b601533",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[1]",
+   "sentence": "In La Paz, Café del Mundo's Salida del Sol breakfast (BOB 49), salteñas and a juice at Los Castores for lunch (BOB 34) and a llama burger with a lemonade (BOB 70).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://static1.squarespace.com/static/56cc6476f699bb3574c4e3e0/t/68b723c938fea842c50e0162/1756832713508/MENU%2BCDM%2BINGLES%2B2025%2Bbc.pdf",
+   "evidence": "1.Salida del Sol 49bs.-",
+   "note": "Llama Burger 52bs + Fresh Lemonade 18bs = 70; Los Castores salteñas 12 Bs, jugo 10 Bs con agua (34)."
+  },
+  {
+   "id": "bolivia-trip-cost:60e1faa80163",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[1]",
+   "sentence": "In Copacabana, La Cúpula's grilled trout (BOB 76) and island box lunch (BOB 66), and trout on the waterfront.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.hotelcupula.com/?page_id=170",
+   "evidence": "BOX LUNCH : ISLA DEL SOL ( 66bs )",
+   "note": "TRUCHA A LA PARILLA ( 76bs ); Bolivia Hop guide: waterfront trout 35 to 50 Bs."
+  },
+  {
+   "id": "bolivia-trip-cost:b35d83eca7e2",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[1]",
+   "sentence": "In Uyuni, a sit-down dinner of a main and a drink (about BOB 180; Bolivia Hop's Uyuni cost guide puts mid-range mains at USD 10-20).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://bushop.com/bolivia/guides/how-much-does-it-cost-to-visit-the-uyuni-salt-flats-full-budget-breakdown/",
+   "evidence": "Mid-range sit-down restaurant. $8 to $15 per main in La Paz, $10 to $20 in Uyuni",
+   "note": "About BOB 180 = a main near USD 13-15 at 11.96 plus a drink; estimate stated as such."
+  },
+  {
+   "id": "bolivia-trip-cost:e288ddf15a2b",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[1]",
+   "sentence": "In Potosí, silpancho or pique macho at 4060 (BOB 85).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://4060.ola.click/products",
+   "evidence": "4060 - Restaurante - Pide en línea. Menú, Precios y Teléfonos.",
+   "note": "Silpancho 85 and Pique Macho 85 in the page's embedded __NUXT_DATA__ menu (readpage text shows only the first sections)."
+  },
+  {
+   "id": "bolivia-trip-cost:c9ec71acc547",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[1]",
+   "sentence": "In Sucre, Cosmo Café's Bolivian breakfast (BOB 49), grilled lake trout (BOB 90) and half the pique for two (BOB 65) with a glass of Aranjuez wine.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.soysucre.info/wp-content/uploads/2025/06/menu_cosmo_a4_19-06-2025-final.pdf",
+   "evidence": "Trucha a la Plancha: Del lago Titicaca",
+   "note": "Boliviano 49 Bs; trucha a la plancha 90 Bs; Pique para 2 personas 130 Bs; copa Aranjuez Terruño 25 Bs."
+  },
+  {
+   "id": "bolivia-trip-cost:a9dd5e48e98c",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[2]",
+   "sentence": "**Getting around, about BOB 8,960.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:f8705658f0c0",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[2]",
+   "sentence": "As on the budget level, with Tangol's private El Alto airport transfers instead of the taxi (USD 38 a person each way for two, at its 2027 rate), Oasis Bolivia's Uyuni airport and bus-terminal transfers (USD 19 and 11 each) and the authorised taxi to Alcantarí (BOB 80 for the car).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.tangol.com/en/la-paz/transfers/transfer-from-the-airport-to-the-city-center-of-la-paz/t-2719",
+   "evidence": "2 - 2 per person 01/01/2027 - 31/12/2027 Adult: USD 38",
+   "note": "Oasis 2 pax daytime: terminal 11, airport 19; Chuquisaca taxi 80 bolivianos."
+  },
+  {
+   "id": "bolivia-trip-cost:acd37efaa34e",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[3]",
+   "sentence": "**Sights and tours, BOB 1,640.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Con guía en inglés English guide 650 Bs US$ 65",
+   "note": "(650 + 30 + 20 + 70 + 50) x 2 = 1,640."
+  },
+  {
+   "id": "bolivia-trip-cost:d28fa6577150",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[3]",
+   "sentence": "Rossy's shared full day with an English-speaking guide (BOB 650 each) and BOB 30 each in cash for Incahuasi, the island ticket and the two museums.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Isla Incahuasi Incahuasi Island 30 Bs",
+   "note": "Con guía en inglés 650 Bs; Las entradas a parques e islas se pagan aparte, en efectivo."
+  },
+  {
+   "id": "bolivia-trip-cost:5d757d1fed96",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[3].bullets[5]",
+   "sentence": "**Buffer, about BOB 1,420.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:6c06d61479ba",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].title",
+   "sentence": "Comfort: about BOB 31,880 for two",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:b9f7ae152e90",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "This level means the upper hotels of our where-to-stay guide, longer meals and a private 4×4 with an English-speaking guide on the salt.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "level description"
+  },
+  {
+   "id": "bolivia-trip-cost:5432125aecfd",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].bullets[0]",
+   "sentence": "**Rooms, about BOB 12,660.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.hotelpresidente.com.bo/habitaciones.html",
+   "evidence": "Habitación Doble Tarífa Bs. 1.187 / noche",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:c6f00edf3d54",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].bullets[0]",
+   "sentence": "Three nights at Hotel Presidente on Calle Potosí in La Paz (BOB 1,187 for a double), two at Hotel Rosario Lago Titicaca on the Copacabana waterfront (about USD 105 with breakfast), two at Hotel Jardines de Uyuni, with its heated pool (about USD 185 with breakfast), one at Colonial Hostal in Potosí (about USD 100) and one at Parador Santa María La Real, a colonial mansion a block from Sucre's main square (about USD 81).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.hotelpresidente.com.bo/habitaciones.html",
+   "evidence": "Habitación Doble Tarífa Bs. 1.187 / noche",
+   "note": "KAYAK Rosario $105 free buffet breakfast; Jardines $185 complimentary breakfast, Piscina climatizada; Colonial Hostal $100; Parador $81, 18th-century colonial building, 1 block from 25 de Mayo Square."
+  },
+  {
+   "id": "bolivia-trip-cost:62fc4e382947",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].bullets[1]",
+   "sentence": "**Food, about BOB 4,470.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://static1.squarespace.com/static/56cc6476f699bb3574c4e3e0/t/68b723c938fea842c50e0162/1756832713508/MENU%2BCDM%2BINGLES%2B2025%2Bbc.pdf",
+   "evidence": "4 . E l R o b u st o 59bs.-",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:6bcd5e3e434a",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].bullets[1]",
+   "sentence": "In La Paz, El Robusto at Café del Mundo (BOB 59) and a burger with a quinoa beer in the evening (BOB 86).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://static1.squarespace.com/static/56cc6476f699bb3574c4e3e0/t/68b723c938fea842c50e0162/1756832713508/MENU%2BCDM%2BINGLES%2B2025%2Bbc.pdf",
+   "evidence": "4 . E l R o b u st o 59bs.-",
+   "note": "Mega Burger 59bs + Quinoa Beer 27bs = 86."
+  },
+  {
+   "id": "bolivia-trip-cost:3a76b347e654",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].bullets[1]",
+   "sentence": "In Copacabana, stuffed trout (BOB 85) and trout in caper sauce with a quinoa salad (BOB 128) at La Cúpula.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.hotelcupula.com/?page_id=170",
+   "evidence": "TRUCHA EN SALSA DE ALCAPARRAS ( 84bs )",
+   "note": "TRUCHA A LA RELLENA ( 85bs ); ENSALADA DE QUINUA ( 44bs ); 84+44 = 128."
+  },
+  {
+   "id": "bolivia-trip-cost:f2c06e68629c",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].bullets[1]",
+   "sentence": "In Uyuni, dinner with wine or beer (about BOB 260, at the top of Bolivia Hop's USD 10-20 for a main).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://bushop.com/bolivia/guides/how-much-does-it-cost-to-visit-the-uyuni-salt-flats-full-budget-breakdown/",
+   "evidence": "Mid-range sit-down restaurant. $8 to $15 per main in La Paz, $10 to $20 in Uyuni",
+   "note": "USD 20 x 11.96 = 239 + a drink = about 260."
+  },
+  {
+   "id": "bolivia-trip-cost:4a19ba183032",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].bullets[1]",
+   "sentence": "In Potosí, lomo saltado, and trout with a cream soup and a Huari beer, at 4060 (BOB 100 and 149).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://4060.ola.click/products",
+   "evidence": "Crema de pollo Bs. 32,00",
+   "note": "Lomo saltado 85 + jugo 15 = 100; Trucha 4.060 95 + crema 32 + Huari 22 = 149 (embedded __NUXT_DATA__ menu)."
+  },
+  {
+   "id": "bolivia-trip-cost:b98d741fd813",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].bullets[1]",
+   "sentence": "In Sucre, Cosmo Café's full breakfast (BOB 65) and trout curry or steak with a glass of wine (BOB 120-135).",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.soysucre.info/wp-content/uploads/2025/06/menu_cosmo_a4_19-06-2025-final.pdf",
+   "evidence": "Trucha al Curry: Camote, papa blanca, espinacas, zuchini, arvejas y puerro frito. 110 Bs.",
+   "note": "Inglés full 65 Bs; Lomo con salsa de Albahaca 95 Bs; copa Aranjuez 25 Bs (120-135)."
+  },
+  {
+   "id": "bolivia-trip-cost:d8025580a0a4",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].bullets[3]",
+   "sentence": "**Sights and tours, BOB 3,940.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Full Day 260 140 95 75 60 +80",
+   "note": "(140x2 + 80) x 10 = 3,600 + (30+20+70+50) x 2 = 3,940."
+  },
+  {
+   "id": "bolivia-trip-cost:4df088799642",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].bullets[3]",
+   "sentence": "Rossy's private full day for two (USD 140 a person, plus USD 80 for an English-speaking guide for the group: BOB 3,600) and BOB 30 each in cash for Incahuasi, with the island ticket and the two museums.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Full Day 260 140 95 75 60 +80",
+   "note": "(140x2+80)x10 = 3,600 at Tipo de cambio fijo 1 US$ = 10 Bs; Isla Incahuasi 30 Bs cash."
+  },
+  {
+   "id": "bolivia-trip-cost:b3cb1c23845b",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[4].bullets[5]",
+   "sentence": "**Buffer, about BOB 1,750.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:3504ce17f73e",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[5].paragraphs[0]",
+   "sentence": "Day 7 is the salt-flat day: a 10:30 hotel pickup, the train cemetery, the salt and Isla Incahuasi, lunch on the tour and dinner in town.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Full Day Salar de Uyuni Salt Flat Cementerio de Trenes Train Cemetery",
+   "note": "10:30; Recojo en tu alojamiento; Almuerzo en el Full Day; Isla Incahuasi."
+  },
+  {
+   "id": "bolivia-trip-cost:13cef070bf79",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[5].bullets[0]",
+   "sentence": "**Budget, about BOB 590.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Con Isla Incahuasi With Incahuasi 400 Bs",
+   "note": "day7 budget 588 (cost_calc_v3.py)."
+  },
+  {
+   "id": "bolivia-trip-cost:b791ae661820",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[5].bullets[0]",
+   "sentence": "Breakfast (about BOB 20), the shared tour with the island (BOB 400) and a local dinner (about BOB 60) make BOB 480, about BOB 530 with the 10% buffer; half of the Posada Rossy room (BOB 60) brings it to about BOB 590.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Con Isla Incahuasi With Incahuasi 400 Bs",
+   "note": "20 + 400 + 60 = 480; x1.1 = 528; + Rossy 120/2 = 588. Breakfast and dinner from Bolivia Hop's USD 1.50 and USD 5-8."
+  },
+  {
+   "id": "bolivia-trip-cost:1e7317572e61",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[5].bullets[1]",
+   "sentence": "**Mid-range, about BOB 1,400.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Con guía en inglés English guide 650 Bs US$ 65",
+   "note": "day7 mid 1,395 (model rounds to 1,390; the parts 950 + 450 read 1,400)."
+  },
+  {
+   "id": "bolivia-trip-cost:a694cb980ee6",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[5].bullets[1]",
+   "sentence": "The English-guided tour and the island fee (BOB 680) and a sit-down dinner (about BOB 180) make BOB 860, about BOB 950 with the buffer; half of the Las Tholas room (about BOB 450) brings it to about BOB 1,400.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Con guía en inglés English guide 650 Bs US$ 65",
+   "note": "650 + 30 = 680; + 180 = 860; x1.1 = 946; Las Tholas $75 x 11.96 / 2 = 449."
+  },
+  {
+   "id": "bolivia-trip-cost:d6fd8ab849e4",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[5].bullets[2]",
+   "sentence": "**Comfort, about BOB 3,410.**",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Full Day 260 140 95 75 60 +80",
+   "note": "day7 comfort 3,405."
+  },
+  {
+   "id": "bolivia-trip-cost:4eea416e7e64",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[5].bullets[2]",
+   "sentence": "Half of the private tour with its guide and the island fee (BOB 1,830) and dinner (about BOB 260) make BOB 2,090, about BOB 2,300 with the buffer; half of the Jardines de Uyuni room (about BOB 1,110) brings it to about BOB 3,410.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Full Day 260 140 95 75 60 +80",
+   "note": "1,800 + 30 = 1,830; + 260 = 2,090; x1.1 = 2,299; Jardines $185 x 11.96 / 2 = 1,106."
+  },
+  {
+   "id": "bolivia-trip-cost:d6079bbf61b0",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "Book the BoA flight from La Paz to Uyuni first, since the rest of the route hangs on it.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "booking advice"
+  },
+  {
+   "id": "bolivia-trip-cost:da4fd3eb4b38",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "On 2 December 2026 KAYAK's typical one-way fares on that route ran from USD 129 to USD 181, so we price it at about USD 155; from Sucre to La Paz its recent one-way fares ran from USD 55 to USD 94, priced here at about USD 75.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Sucre–La Paz recent one-way deals $55 to $94 (BoA, one stop in Cochabamba)."
+  },
+  {
+   "id": "bolivia-trip-cost:40bcacb114c0",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[6].paragraphs[1]",
+   "sentence": "KAYAK's London to La Paz page shows connections through Madrid and Bogotá and gives GBP 1,030-1,420 as the usual range for a return, so allow about **GBP 1,050-1,400 per person**.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/La-Paz-El-Alto-Intl-LPB",
+   "evidence": "Return flights from London to La Paz range from £1,030 to £1,420",
+   "note": "2 stops Madrid Barajas Bogotá El Dorado."
+  },
+  {
+   "id": "bolivia-trip-cost:a4326280b44f",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[6].paragraphs[2]",
+   "sentence": "| Level | Per person, GBP | For two, GBP |\n|---|---:|---:|\n| Budget | 1,480-1,830 | 2,950-3,650 |\n| Mid-range | 1,740-2,090 | 3,490-4,190 |\n| Comfort | 2,070-2,420 | 4,150-4,850 |",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/La-Paz-El-Alto-Intl-LPB",
+   "evidence": "Return flights from London to La Paz range from £1,030 to £1,420",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. +London pp 1,480-1,830 / 1,740-2,090 / 2,070-2,420."
+  },
+  {
+   "id": "bolivia-trip-cost:f8e5d1261cbb",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[6].paragraphs[3]",
+   "sentence": "The flight from Sucre lands at El Alto on day 10; leave an afternoon before the flight home.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/Sucre-SRE/La-Paz-El-Alto-Intl-LPB",
+   "evidence": "Recent one-way flight deals from Sucre to La Paz",
+   "note": "Advice to leave an afternoon is general."
+  },
+  {
+   "id": "bolivia-trip-cost:e9de59bb5c50",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[6].paragraphs[3]",
+   "sentence": "If your fare ends at Viru Viru in Santa Cruz, Bolivia's main intercontinental airport, add the ticket to La Paz before you compare.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.naabol.gob.bo/aeropuerto-viruviru",
+   "evidence": "es el principal centro de conexiones intercontinentales de Bolivia",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:b980eca84254",
+   "slug": "bolivia-trip-cost",
+   "path": "faqs[0].a",
+   "sentence": "For two people sharing a room, about BOB 6,620 per person on a budget (GBP 430), BOB 10,820 mid-range (GBP 690) or BOB 15,940 in comfort (GBP 1,020), all in.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:afbcf9e11a80",
+   "slug": "bolivia-trip-cost",
+   "path": "faqs[0].a",
+   "sentence": "A London return adds about GBP 1,050-1,400.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/La-Paz-El-Alto-Intl-LPB",
+   "evidence": "Return flights from London to La Paz range from £1,030 to £1,420",
+   "note": "Rounded."
+  },
+  {
+   "id": "bolivia-trip-cost:a4c7d99b141d",
+   "slug": "bolivia-trip-cost",
+   "path": "faqs[1].a",
+   "sentence": "Yes, the nine nights at named hotels: about BOB 2,210 for two on a budget, BOB 6,060 mid-range and BOB 12,660 in comfort.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://hoteltiquina.com/Rooms.php",
+   "evidence": "Desde Bs. 190 Habitación Doble o Matrimonial",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:d470aa7f4e99",
+   "slug": "bolivia-trip-cost",
+   "path": "faqs[2].a",
+   "sentence": "On this route, about BOB 660 per person a day on a budget, BOB 1,080 mid-range and BOB 1,590 in comfort with the room, or BOB 550, 780 and 960 without it, averaged over ten days.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Budget 13,240 two; rooms 2,210 / 6,060 / 12,660; food 2,270 / 3,460 / 4,470; transport 6,580 / 8,960 / 8,960; buffer 1,000 / 1,420 / 1,750; without rooms pp 5,520 / 7,790 / 9,610; GBP 430 / 690 / 1,020."
+  },
+  {
+   "id": "bolivia-trip-cost:4077e76f90a9",
+   "slug": "bolivia-trip-cost",
+   "path": "faqs[3].a",
+   "sentence": "Posada Rossy's shared full day costs BOB 350 a person without the island, BOB 400 with Isla Incahuasi (fee included) and BOB 650 with an English-speaking guide; lunch and hotel pickup are included.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Hotel pickup, 4x4 and lunch are included.",
+   "note": "Sin isla 350; Con Isla Incahuasi 400; English guide 650; El Full Day con isla ya incluye la entrada a Incahuasi."
+  },
+  {
+   "id": "bolivia-trip-cost:6e76060a41ec",
+   "slug": "bolivia-trip-cost",
+   "path": "faqs[4].a",
+   "sentence": "The direct buses from La Paz and back cost USD 7 each way, plus BOB 2 for the crossing at Tiquina, and the public boat to Isla del Sol about BOB 30-40 return; the Yumani community ticket on the island is BOB 20.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.ticketsbolivia.com/travel-by-bus/la_paz-copacabana.php",
+   "evidence": "which costs an additional 2 bolivianos",
+   "note": "Manco Kapac 07:00 $us 7; Copacabana–La Paz $us 7; island guide 30 to 40 Bolivianos return; Bolivia Hop: Yumani - 20Bs."
+  },
+  {
+   "id": "bolivia-trip-cost:be897ece6211",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[0].note",
+   "sentence": "Nights 1-2 and night 5, after the lake.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "night numbers"
+  },
+  {
+   "id": "bolivia-trip-cost:413a4dac50c3",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[1].note",
+   "sentence": "Nights 3-4, either side of the day on Isla del Sol.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "night numbers"
+  },
+  {
+   "id": "bolivia-trip-cost:871241d2b5a1",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[2].note",
+   "sentence": "Nights 6-7, either side of the salt-flat day.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "night numbers"
+  },
+  {
+   "id": "bolivia-trip-cost:03ec889b3d45",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[3].note",
+   "sentence": "Night 8, near the Casa Nacional de Moneda.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://bicentenariocpe.tcpbolivia.bo/guia-turistica/lugar/hotel-santa-teresa",
+   "evidence": "Cerca del Museo-Convento de Santa Teresa y de la Casa Nacional de Moneda",
+   "note": "Night number from the route."
+  },
+  {
+   "id": "bolivia-trip-cost:edc0651fa856",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[4].note",
+   "sentence": "Night 9, before the flight from Alcantarí.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "night numbers"
+  },
+  {
+   "id": "bolivia-trip-cost:6223a8b17c17",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[0].hotels[0].rate",
+   "sentence": "From BOB 190 a night for a double on the hotel's own site, 2 December 2026",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://hoteltiquina.com/Rooms.php",
+   "evidence": "Desde Bs. 190 Habitación Doble o Matrimonial",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:3ea52d1aa969",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[0].hotels[1].rate",
+   "sentence": "BOB 470 a night for a double on the hotel's own site, 2 December 2026",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://lapaz.hotelgloriatravel.com/",
+   "evidence": "Habitación Doble Bs. 470",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:4061ae1712c7",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[0].hotels[2].rate",
+   "sentence": "BOB 1,187 a night for a double on the hotel's own site, 2 December 2026",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.hotelpresidente.com.bo/habitaciones.html",
+   "evidence": "Habitación Doble Tarífa Bs. 1.187 / noche",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:a9502c6d9020",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[1].hotels[0].rate",
+   "sentence": "BOB 470 a night for a double with breakfast on the hotel's own site, 2 December 2026",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://copacabana.hotelgloriatravel.com/",
+   "evidence": "Habitación Simple o Doble - Incluye desayuno Bs. 470",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:59cc46f8748d",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[1].hotels[1].rate",
+   "sentence": "About USD 64 a night (KAYAK's average weeknight price), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Copacabana-Hotels-Hotel-La-Cupula.3324902.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) February August $64",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:cea120f474ef",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[1].hotels[2].rate",
+   "sentence": "About USD 105 a night (KAYAK's average weeknight price), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Copacabana-Hotels-Hotel-Rosario-Lago-Titicaca.377558.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) August March $105",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:1aa64bacd106",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[2].hotels[0].rate",
+   "sentence": "BOB 120 a night for two, shared bathroom, on the hotel's own site, 2 December 2026",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.rossyuyuni.com/",
+   "evidence": "Pareja 120 Bs / noche · 2 personas",
+   "note": "baño compartido on the same page."
+  },
+  {
+   "id": "bolivia-trip-cost:7ed90a7dc941",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[2].hotels[1].rate",
+   "sentence": "About USD 75 a night (KAYAK's average weeknight price), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Uyuni-Hotels-Las-Tholas-Hotel.2618061.ksp",
+   "evidence": "Average price (weeknight) July November $75",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:19fdd0de6d04",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[2].hotels[2].rate",
+   "sentence": "About USD 185 a night (KAYAK's average weeknight price), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Uyuni-Hotels-Hotel-Jardines-de-Uyuni.389255.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) February April $185",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:362597ddf846",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[3].hotels[0].rate",
+   "sentence": "BOB 200 a night for a double with private bathroom on the hotel's own site, 2 December 2026",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.hotelpotosi.com/Accommodation",
+   "evidence": "Double Private Bathroom BOB 200 /night",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:afe719f0540f",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[3].hotels[1].rate",
+   "sentence": "About USD 54 a night (KAYAK's average weeknight price), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.es.kayak.com/Potosi-Hoteles-Hotel-Santa-Teresa.622069.ksp",
+   "evidence": "Precio promedio (entre semana) Precio promedio (fin de semana) abril febrero $54",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:69e235b3c56d",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[3].hotels[2].rate",
+   "sentence": "About USD 100 a night (KAYAK's average weeknight price), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.es.kayak.com/Potosi-Hoteles-Colonial-Hostal.116393.ksp",
+   "evidence": "Precio promedio (entre semana) Precio promedio (fin de semana) abril agosto $100",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:9440c78fdf68",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[4].hotels[0].rate",
+   "sentence": "BOB 260 a night for a twin on the hotel's own site, 2 December 2026",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://lastorreshostal.com/",
+   "evidence": "Precio: 260 Bs. (37.4 USD)",
+   "note": "Room with 'dos camas confortables'."
+  },
+  {
+   "id": "bolivia-trip-cost:942904e65bc3",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[4].hotels[1].rate",
+   "sentence": "About USD 57 a night (KAYAK's average weeknight price), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Sucre-Hotels-Villa-Antigua.350565.ksp",
+   "evidence": "Average price (weeknight) August November $57",
+   "note": ""
+  },
+  {
+   "id": "bolivia-trip-cost:ce4b17d5b480",
+   "slug": "bolivia-trip-cost",
+   "path": "hotelBases[4].hotels[2].rate",
+   "sentence": "About USD 81 a night (KAYAK's average weeknight price), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Sucre-Hotels-Parador-Santa-Maria-La-Real.160502.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) September November $81",
+   "note": ""
+  },
+  {
    "id": "entry-bolivia:292f9319cd26",
    "slug": "entry-bolivia",
    "path": "description",
@@ -3544,26 +4688,37 @@
    "note": "Embassy Group I table (all EU states but Cyprus with the decree's Bulgaria, Malta, Romania; Australia, Canada, Japan, NZ, Mexico, South American states) plus Decree 5497 adding Korea and the US."
   },
   {
-   "id": "entry-bolivia:5ec3cc43c51e",
+   "id": "entry-bolivia:a810057f0822",
    "slug": "entry-bolivia",
    "path": "answer",
-   "sentence": "India, China and Russia are in Group II, which needs a visa or an entry authorisation; Group III, a short list that includes Pakistan, Indonesia and Nigeria, needs the migration authority’s approval before a consulate issues the visa.",
+   "sentence": "India, China and Russia are in Group II, which needs a consular visa; Group III, a short list that includes Pakistan, Indonesia and Nigeria, needs the migration authority’s approval before a consulate issues the visa.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992",
-   "evidence": "Países Grupo II: Las personas extranjeras pertenecientes al Grupo II de países requieren visa de turismo o visita, o autorización de ingreso por turismo o visita",
-   "note": "India, China (incl. HK/Taiwan/Macau) and Russia in the embassy's Group II table; Pakistan, Indonesia, Nigeria in its Group III table; Group III definition in the same recital (previa verificación ... y autorización de la Dirección General de Migración)."
+   "source": "https://bolivianembassy.co.uk/visa-grupos-1-2-3/",
+   "evidence": "PAKISTAN ASIA 30 $us TBA NIGERIA AFRICA 30 $us TBA",
+   "note": "Group II table lists INDIA, CHINA (INCLUYENDO HONG KONG, TAIWAN, MACAO), FEDERACION DE RUSIA; INDONESIA in the Group III table; Decree 1923: Grupo III requires 'previa verificación de requisitos por la Dirección General de Migración'."
   },
   {
-   "id": "entry-bolivia:19510b6bb2c7",
+   "id": "entry-bolivia:9d445d39cfc9",
    "slug": "entry-bolivia",
    "path": "answer",
-   "sentence": "Bring a passport valid for six months, the address of your first night and a return ticket, and expect a 30-day stamp; Canada describes free extensions with the migration authority up to 90 days in a calendar year.",
+   "sentence": "Bring a passport valid for six months, the address of your first night and a return ticket.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bolivia/entry-requirements",
+   "evidence": "You may need to show proof of your accommodation, for example, a hotel or hostel booking and its address, at least for your first night in Bolivia.",
+   "note": "Six months: UK; return ticket: Canada 'return or onward ticket'."
+  },
+  {
+   "id": "entry-bolivia:341652d2faf3",
+   "slug": "entry-bolivia",
+   "path": "answer",
+   "sentence": "The stamp gives **30 days**, which the migration authority extends free, twice, up to 90 days in a calendar year.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/bolivia",
    "evidence": "A 30-day extension can be obtained twice, at no extra cost and to a maximum of 90 days during one calendar year.",
-   "note": "Six months: UK and consular checklist; first-night address: UK; return ticket: Canada; 30 days: Canada and UK."
+   "note": ""
   },
   {
    "id": "entry-bolivia:ad2ea26d7be9",
@@ -3577,17 +4732,6 @@
    "note": "Form 250 digital on entry and exit (art. 10); USD 1,000 allowance art. 14."
   },
   {
-   "id": "entry-bolivia:94a0009a3bdc",
-   "slug": "entry-bolivia",
-   "path": "answer",
-   "sentence": "Groups II and III should book the consular appointment before anything else.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://bolivianembassy.co.uk/visa-grupos-1-2-3/",
-   "evidence": "requesting an Appointment for the Visa Application",
-   "note": "Advice following the consular appointment procedure."
-  },
-  {
    "id": "entry-bolivia:95a95fff856b",
    "slug": "entry-bolivia",
    "path": "sections[0].paragraphs[0]",
@@ -3599,15 +4743,15 @@
    "note": "Groups I, II, III."
   },
   {
-   "id": "entry-bolivia:197c49c0f662",
+   "id": "entry-bolivia:7d18273de505",
    "slug": "entry-bolivia",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "The foreign ministry keeps it, and Supreme Decree 5497 of 1 December 2025 last changed it, moving eight countries into the visa-free group.",
-   "kind": "price",
+   "sentence": "The foreign ministry keeps it, and Supreme Decree 5497 of 1 December 2025 last changed it, moving South Korea, South Africa, Bulgaria, Malta, Romania and the United Arab Emirates from Group II, and Israel and the United States from Group III, into Group I.",
+   "kind": "date",
    "verdict": "ok",
    "source": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992",
-   "evidence": "la lista de exoneración y extensión de visas, estará a cargo del Ministerio de Relaciones Exteriores",
-   "note": "Article 2: Korea, South Africa, Bulgaria, Malta, Romania, UAE from II to I; Israel and US from III to I = eight; dated 1 Dec 2025."
+   "evidence": "Se transfiere del Grupo II al Grupo I a: COREA, REP. DE SUD ÁFRICA, REP. DE BULGARIA, REP. DE MALTA, REP. DE RUMANIA EMIRATOS ÁRABES UNIDOS",
+   "note": "'Se transfiere del Grupo III al Grupo I a: ISRAEL, ESTADO DE ESTADOS UNIDOS DE AMÉRICA'; Law 370 art. 21: list 'a cargo del Ministerio de Relaciones Exteriores'."
   },
   {
    "id": "entry-bolivia:000dda41c07e",
@@ -3621,15 +4765,15 @@
    "note": ""
   },
   {
-   "id": "entry-bolivia:f37a3bcbab99",
+   "id": "entry-bolivia:45ca734260ad",
    "slug": "entry-bolivia",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "Group II needs a tourist visa or an entry authorisation.",
+   "sentence": "Group II needs a tourist visa.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992",
-   "evidence": "Países Grupo II: Las personas extranjeras pertenecientes al Grupo II de países requieren visa de turismo o visita, o autorización de ingreso por turismo o visita",
-   "note": ""
+   "source": "https://www.lexivox.org/norms/BO-DS-N1923.html",
+   "evidence": "Las personas extranjeras pertenecientes al Grupo II de países, requieren visa de ingreso por turismo o visita",
+   "note": "Decree 1923 text (lexivox, legal-text site)."
   },
   {
    "id": "entry-bolivia:109793766076",
@@ -3676,136 +4820,103 @@
    "note": "Checklist: passport 6 months, sworn form, yellow-fever certificate for high-risk zones, itinerary or return tickets, invitation from DIGEMIG-registered resident or lodging booking, bank statement and/or credit card, photo; required of Groups II and III."
   },
   {
-   "id": "entry-bolivia:24d83cab6efe",
+   "id": "entry-bolivia:f9059d9ff9d1",
    "slug": "entry-bolivia",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The embassy in London takes the documents as PDFs by email to book an appointment, asks for three months of bank statements, adds a police clearance certificate for Group III, and charges the fee in pounds at the consular exchange rate.",
+   "sentence": "The consular tariff for a tourist visa is USD 50, subject to reciprocity, and the embassy in London charges it in pounds at the consular rate, takes the documents as PDFs by email to book an appointment, asks for three months of bank statements and adds a police clearance certificate for Group III.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://bolivianembassy.co.uk/visa-grupos-1-2-3/",
-   "evidence": "Send the above requirements/paperwork on .pdf format to the Consulate email address",
-   "note": "Bank statements last 3 months; Police Clearance Certificate in Group III list; fees in pounds at current exchange rates."
+   "source": "https://consulados.cancilleria.gob.bo/la-quiaca/?p=537",
+   "evidence": "Visas de Turismo, conforme a normativa vigente y reciprocidad 50",
+   "note": "London embassy: 'The payment must be in pounds according to the consular fees updated to the current exchange rates'; .pdf format to the Consulate email ... requesting an Appointment; Bank statements (Last 3 months); Police Clearance Certificate in the Group III list."
   },
   {
-   "id": "entry-bolivia:d8f3e0707f10",
+   "id": "entry-bolivia:f06a369cdaf9",
    "slug": "entry-bolivia",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Its Group III table gives a stay of 30 days.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://bolivianembassy.co.uk/visa-grupos-1-2-3/",
-   "evidence": "PERMANENCIA (DIAS)",
-   "note": "Group III table: AFGANISTÁN ASIA 30 under PERMANENCIA (DIAS)."
-  },
-  {
-   "id": "entry-bolivia:e5b410c7e51c",
-   "slug": "entry-bolivia",
-   "path": "sections[1].paragraphs[1]",
-   "sentence": "Because DIGEMIG must approve a Group III file before the consulate can act, apply well ahead and keep the flight refundable until the visa is in your passport.",
+   "sentence": "A Group III file goes to Bolivia for DIGEMIG’s approval, which takes about 30 working days at the embassy in Ottawa, so apply well ahead and keep the flight refundable until the visa is in your passport.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://consulados.cancilleria.gob.bo/visas/",
-   "evidence": "previa consulta de la Oficina Consular que corresponda a la Dirección General de Migración (DIGEMIG) de Bolivia",
-   "note": "Advice (apply early, refundable flight) follows from the prior DIGEMIG consultation."
+   "source": "https://bolivianembassy.ca/?p=23446",
+   "evidence": "The process takes about 30 days working days.",
+   "note": "Foreign Affairs for the authorization by the National Immigration Service."
   },
   {
-   "id": "entry-bolivia:9f92fa5a1ac0",
+   "id": "entry-bolivia:c5c4291d88f0",
    "slug": "entry-bolivia",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Group II travellers may also be admitted with an entry authorisation instead of a visa; ask the consulate whether one is issued at your arrival point before you rely on it.",
-   "kind": "date",
+   "sentence": "The migration regulations let DIGEMIG issue a 30-day Group II visa at airport and land border posts only to a traveller who could not reach a consulate, so do not plan on it.",
+   "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280992",
-   "evidence": "requieren visa de turismo o visita, o autorización de ingreso por turismo o visita",
-   "note": "Where an authorisation is issued is not published; the sentence sends the reader to the consulate."
+   "source": "https://www.lexivox.org/norms/BO-DS-N1923.html",
+   "evidence": "Cuando la persona extranjera no haya podido acceder a una representación consular, la Dirección General de Migración podrá emitir la visa de turismo o visita en los puestos de control fronterizo terrestres y aeroportuarios",
+   "note": "Visa de turismo 'otorgada por treinta (30) días calendario'."
   },
   {
-   "id": "entry-bolivia:bc06b5916a42",
+   "id": "entry-bolivia:0eb9ba1f7bac",
    "slug": "entry-bolivia",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "Immigration stamps your passport with the date of entry, and the stamp a tourist receives usually covers 30 days.",
+   "sentence": "Immigration stamps your passport with the date of entry, and a tourist stay is granted for 30 days.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/bolivia/entry-requirements",
-   "evidence": "Border officials issue 30-day stamps",
-   "note": "Date-of-entry stamp: Germany (Einreisestempel mit dem Einreisedatum)."
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
+   "evidence": "wird in der Regel ein Einreisestempel mit dem Einreisedatum im Pass eingetragen",
+   "note": "Decree 1923: Visa de turismo o visita: Es otorgada por treinta (30) días calendario; Canada: not required for stays up to 30 days."
   },
   {
-   "id": "entry-bolivia:2b6537b18650",
+   "id": "entry-bolivia:7e34fc147ba6",
    "slug": "entry-bolivia",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "Canada sets out the extension for its citizens: apply to DIGEMIG before the 30 days end, and it grants 30 more days at a time, twice, free of charge, up to 90 days in a calendar year; an overstay without authorisation can be fined when you leave.",
+   "sentence": "Before they end, DIGEMIG extends the stay twice by 30 days, free of charge, up to 90 days in a calendar year; an overstay without authorisation can be fined when you leave.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/bolivia",
-   "evidence": "Applications for tourist visa extensions must be submitted to the General Directorate of Migration before the end of the 30-day period",
-   "note": "Twice, free, max 90 days per calendar year; overstay fined upon departure."
+   "evidence": "If you overstay the 90-day period without proper authorization, you may be fined upon departure.",
+   "note": "A 30-day extension can be obtained twice, at no extra cost and to a maximum of 90 days during one calendar year."
   },
   {
-   "id": "entry-bolivia:6eddd56c1219",
+   "id": "entry-bolivia:70c010321d77",
    "slug": "entry-bolivia",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "The UK says British visitors receive 30-day stamps but may stay 90 days without a new stamp, within 90 days in a one-year period.",
+   "sentence": "British visitors may stay 90 days on a 30-day stamp, and Germany notes that airport stamps often carry no expiry date.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/bolivia/entry-requirements",
    "evidence": "Border officials issue 30-day stamps, but you can stay for 90 days without any new stamp.",
-   "note": "Also: 90 days of visa-free travel in a one-year period."
+   "note": "Germany: 'jedoch oft kein Gültigkeitsdatum'."
   },
   {
-   "id": "entry-bolivia:cd15c0d6b44e",
-   "slug": "entry-bolivia",
-   "path": "sections[2].paragraphs[0]",
-   "sentence": "Germany says German tourists are granted 90 days per calendar year and that airport stamps often carry no expiry date.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
-   "evidence": "Deutschen Touristen wird eine Aufenthaltserlaubnis für 90 Tage erteilt.",
-   "note": "Also: 'jedoch oft kein Gültigkeitsdatum' and 90 Tage pro Kalenderjahr."
-  },
-  {
-   "id": "entry-bolivia:069273fdee49",
+   "id": "entry-bolivia:320edd390047",
    "slug": "entry-bolivia",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "Your passport should be valid for at least six months from the day you arrive, as the UK, Canada and the foreign ministry’s visa checklist all say, and the UK asks for two blank pages.",
+   "sentence": "Your passport should be valid for at least six months from the day you arrive, with two blank pages.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/bolivia/entry-requirements",
-   "evidence": "your passport should have an ‘expiry date’ at least 6 months after the date you arrive and at least two blank pages",
-   "note": "Canada: valid at least 6 months from arrival; consular checklist: vigencia mínima de seis (6) meses."
+   "evidence": "at least 6 months after the date you arrive and at least two blank pages",
+   "note": ""
   },
   {
-   "id": "entry-bolivia:40bd9ece68eb",
+   "id": "entry-bolivia:7bbac12fb532",
    "slug": "entry-bolivia",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "Keep copies of the passport and the entry-stamp page apart from the passport itself: Canada notes that police and immigration carry out identity checks and that hotels may ask for the passport at check-in.",
+   "sentence": "Keep copies of the passport and the entry-stamp page apart from the passport itself: police and immigration officials carry out occasional identity checks, and hotels may ask for the passport at check-in.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/bolivia",
    "evidence": "Police and immigration officials occasionally conduct identification checks. You may have to present your passport upon check-in at hotels",
-   "note": "Canada also: carry copies of passport and entry stamp pages."
+   "note": "Carry copies of your passport and Bolivian entry stamp pages of your passport."
   },
   {
-   "id": "entry-bolivia:a97074a16125",
+   "id": "entry-bolivia:75797e4b1bcc",
    "slug": "entry-bolivia",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "At the immigration desk, have the address of your first night ready: the UK says you may have to show a hotel or hostel booking.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/bolivia/entry-requirements",
-   "evidence": "You may need to show proof of your accommodation, for example, a hotel or hostel booking and its address, at least for your first night in Bolivia.",
-   "note": ""
-  },
-  {
-   "id": "entry-bolivia:1e2e8035258f",
-   "slug": "entry-bolivia",
-   "path": "sections[3].paragraphs[0]",
-   "sentence": "Canada adds that you may be asked for a return or onward ticket and proof of enough money for the stay, and Germany that foreigners without Bolivian residence must show health-insurance cover on entry, so carry the policy document.",
+   "sentence": "At the immigration desk, have the address of your first night ready: you may have to show a hotel or hostel booking, a return or onward ticket and proof of enough money for the stay, and foreigners without Bolivian residence must show health-insurance cover on entry, so carry the policy document.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/bolivia",
    "evidence": "Customs officials may ask you to show them a return or onward ticket and proof of sufficient funds to cover your stay.",
-   "note": "Germany: Ausländer ... müssen bei Einreise einen Krankenversicherungsschutz vorlegen."
+   "note": "UK: hotel or hostel booking and its address; Germany: 'müssen bei Einreise einen Krankenversicherungsschutz vorlegen'."
   },
   {
    "id": "entry-bolivia:4b5f07df49af",
@@ -3828,17 +4939,6 @@
    "source": "https://www.aduana.gob.bo/sites/default/files/ReglamentoVigente/RD-01-044-25%20%20%3D%20%2027_06_2025%20REGLAMENTO%20DEL%20R%C3%89GIMEN%20DE%20VIAJEROS%20Y%20CONTROL%20DE%20DIVISAS%20V3.pdf",
    "evidence": "Toda persona, nacional o extranjera, que ingrese o salga de territorio nacional, tiene la obligación de presentar a la AA el Formulario N* 250",
    "note": "Digital QR also at 'áreas de control integrado' (land borders)."
-  },
-  {
-   "id": "entry-bolivia:38a463747ffa",
-   "slug": "entry-bolivia",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "It is filled in digitally: scan the QR code posted in the international airports and the integrated border posts, or use the customs website or its AN Viajero app, and keep the QR code the form generates; Canada says you must show it before baggage screening and that all luggage is X-rayed on arrival.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.aduana.gob.bo/sites/default/files/ReglamentoVigente/RD-01-044-25%20%20%3D%20%2027_06_2025%20REGLAMENTO%20DEL%20R%C3%89GIMEN%20DE%20VIAJEROS%20Y%20CONTROL%20DE%20DIVISAS%20V3.pdf",
-   "evidence": "disponible en los aeropuertos internacionales y áreas de control integrado",
-   "note": "Canada: 'You must complete an online declaration form prior to luggage screening and show an electronic or printed version of the QR code'; 'All luggage is routinely X-rayed upon arrival'."
   },
   {
    "id": "entry-bolivia:120594b55a75",
@@ -3984,15 +5084,15 @@
    "note": "Altura: 4.678 mts; Putre; Ruta CH-11."
   },
   {
-   "id": "entry-bolivia:1fc55de9b233",
+   "id": "entry-bolivia:45047097c580",
    "slug": "entry-bolivia",
    "path": "sections[6].paragraphs[0]",
-   "sentence": "Chile publishes no fixed hours for either complex, so plan to cross in daylight: France advises against travelling at night in Sud Lípez, especially near the Chilean border, unless you are with a duly authorised agency.",
-   "kind": "time",
+   "sentence": "Plan to cross in daylight: France advises against travelling at night in Sud Lípez, especially near the Chilean border, unless you are with a duly authorised agency.",
+   "kind": "rule",
    "verdict": "ok",
    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
    "evidence": "les déplacements la nuit dans le sud Lipez, et particulièrement à la frontière avec le Chili, sont à proscrire à moins d’être accompagné par une agence dûment autorisée",
-   "note": "Both Chilean complex pages list name, vehicles, altitude, town and route and no hours."
+   "note": ""
   },
   {
    "id": "entry-bolivia:1edcb5d856d0",
@@ -4028,81 +5128,70 @@
    "note": "Also: ne pas s’attarder ... notamment à Guayaramerin (département de Béni)."
   },
   {
-   "id": "entry-bolivia:f97515aac198",
+   "id": "entry-bolivia:d50542506d53",
    "slug": "entry-bolivia",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "If you drive your own vehicle in from any neighbour, Germany says you present the SIVETUR form on entry and exit, that the border sets how long the vehicle may stay, and that it can be confiscated if that time runs out.",
+   "sentence": "If you drive your own vehicle in from any neighbour, you present the SIVETUR form on entry and exit; the border sets how long the vehicle may stay, and it can be confiscated if that time runs out.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
    "evidence": "Bei Ein- und Ausreise ist das sog. SIVETUR-Formular vorzulegen.",
-   "note": "Stay fixed at entry; Beschlagnahmung after the deadline."
+   "note": "'wird festgelegt, wie lang dieses im Land verbleiben darf'; 'Bei der Überschreitung der Frist muss mit der endgültigen Beschlagnahmung'."
   },
   {
-   "id": "entry-bolivia:c996bf8e90c4",
+   "id": "entry-bolivia:055dd7866177",
    "slug": "entry-bolivia",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "Bolivia’s health ministry requires foreign visitors to its listed high-risk areas to carry the yellow-fever vaccination certificate, or to be vaccinated ten days before entering those areas.",
+   "sentence": "And Bolivia’s health ministry requires foreign visitors to its high-risk areas to carry the certificate or be vaccinated ten days before entering them: all of Beni and Pando, Santa Cruz apart from three provinces (Andrés Ibáñez, which includes the city, Warnes and Florida), and named municipalities in Chuquisaca, La Paz, Cochabamba and Tarija.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.minsalud.gob.bo/component/jdownloads/send/2-resolucion/124-resolucion-ministerial-n-0028?Itemid=637",
-   "evidence": "Vacunación.contra la Fiebre Amarilla o ser vacunados con 10 días de anticipación",
-   "note": "Article 1: foreigners visiting high-risk zones."
+   "evidence": "deben contar obligatoriamente con el Certificado de Vacunación.contra la Fiebre Amarilla o ser vacunados con 10 días de anticipación",
+   "note": "Santa Cruz 'Todas las Provincias, exceptó Provincia. Andrés. Ibáñez: - Warnes y Florida'; Beni and Pando 'Todo el Departamento'; municipal list for the other departments."
   },
   {
-   "id": "entry-bolivia:687081860319",
+   "id": "entry-bolivia:6e982db0e5be",
    "slug": "entry-bolivia",
-   "path": "sections[7].paragraphs[0]",
-   "sentence": "For your own protection, the US CDC recommends vaccination from nine months of age for areas east of the Andes below 2,300 metres: all of Beni, Pando and Santa Cruz departments and designated areas of Chuquisaca, Cochabamba, La Paz and Tarija.",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "For your own protection, the US CDC recommends the vaccine from nine months of age for areas east of the Andes below 2,300 metres, and not for an itinerary confined to higher ground, such as La Paz city and Sucre.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
    "evidence": "Vaccine is recommended for travelers ≥9 months old going to areas <2,300 m (7,550 ft) elevation, east of the Andes Mountains",
-   "note": "Entire Beni, Pando, Santa Cruz; designated areas of Chuquisaca, Cochabamba, La Paz, Tarija."
+   "note": "'not recommended for travel limited to areas >2,300 m ... including the cities of La Paz (administrative capital) and Sucr[e]'."
   },
   {
-   "id": "entry-bolivia:7f72e848c6f8",
-   "slug": "entry-bolivia",
-   "path": "sections[7].paragraphs[0]",
-   "sentence": "It does not recommend it for an itinerary confined to areas above 2,300 metres, such as La Paz city and Sucre.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
-   "evidence": "Vaccine is not recommended for travel limited to areas >2,300 m (7,550 ft) elevation",
-   "note": "Including the cities of La Paz and Sucre."
-  },
-  {
-   "id": "entry-bolivia:44ffaac55252",
+   "id": "entry-bolivia:bb9af664ad41",
    "slug": "entry-bolivia",
    "path": "sections[8].paragraphs[0]",
-   "sentence": "Bolivia has strict rules on documents for under-18s entering and leaving, and Canada advises parents of a child travelling alone, with one parent or with another adult to check the current requirements with a Bolivian embassy or consulate before departure.",
-   "kind": "rule",
+   "sentence": "Bolivia has strict rules on documents for under-18s entering and leaving, so check the current requirements with a Bolivian consulate before departure when a child travels alone, with one parent or with another adult.",
+   "kind": "number",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/bolivia",
    "evidence": "Bolivia has strict requirements for the entry and exit of persons under the age of 18, including special documentation.",
-   "note": "Parents of children travelling alone, with one parent or with another individual ... contact the nearest Bolivian embassy or consulate before departure."
+   "note": "Parents of children travelling alone, with one parent or with another individual are strongly encouraged to c[heck with the nearest diplomatic office]."
   },
   {
-   "id": "entry-bolivia:d1314fee5542",
+   "id": "entry-bolivia:8dee61d86c38",
    "slug": "entry-bolivia",
    "path": "sections[8].paragraphs[0]",
-   "sentence": "Germany advises carrying the other parent’s written authorisation, translated into Spanish, when a child travels with only one parent, and says a child travelling alone for more than 90 days also needs permission from a Bolivian juvenile court to leave.",
+   "sentence": "When only one parent travels, carry the other parent’s written authorisation, translated into Spanish.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
    "evidence": "Diese Vollmacht sollte ins Spanische übersetzt sein.",
-   "note": "Over 90 days: alleinreisende Minderjährige ... Genehmigung des örtlichen bolivianischen Jugendgerichts."
+   "note": "Vollmacht des mitsorgeberechtigten Elternteils."
   },
   {
-   "id": "entry-bolivia:f629256de3f7",
+   "id": "entry-bolivia:1214413c3503",
    "slug": "entry-bolivia",
    "path": "sections[8].paragraphs[0]",
-   "sentence": "The UK says a child who stays more than 90 days with only one parent needs a judicial permit to leave Bolivia.",
+   "sentence": "A child who stays more than 90 days with only one parent, or travels alone for that long, needs a Bolivian judge’s permission to leave.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/bolivia/entry-requirements",
    "evidence": "If you stay for more than 90 days, the child will need a judicial permit to leave Bolivia with only one parent.",
-   "note": ""
+   "note": "Germany: alleinreisende Minderjährige over 90 days need 'eine Genehmigung des örtlichen bolivianischen Jugendgerichts'."
   },
   {
    "id": "entry-bolivia:23bfb8181296",
@@ -4138,15 +5227,26 @@
    "note": "question"
   },
   {
-   "id": "entry-bolivia:96d1267fb0f3",
+   "id": "entry-bolivia:bdeff0c300f0",
    "slug": "entry-bolivia",
    "path": "faqs[1].a",
-   "sentence": "Apply to the Bolivian consulate for your place of residence through the foreign ministry’s online visa form, and ask it whether an entry authorisation is available at your arrival point before you rely on one.",
+   "sentence": "Apply to the Bolivian consulate for your place of residence through the foreign ministry’s online visa form; the tourist visa is USD 50, subject to reciprocity.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://consulados.cancilleria.gob.bo/la-quiaca/?p=537",
+   "evidence": "Visas de Turismo, conforme a normativa vigente y reciprocidad 50",
+   "note": "Online form on the foreign ministry portal: London embassy page / consulados.cancilleria.gob.bo/visas."
+  },
+  {
+   "id": "entry-bolivia:d7d2c3883402",
+   "slug": "entry-bolivia",
+   "path": "faqs[1].a",
+   "sentence": "DIGEMIG issues one at the border only to travellers who could not reach a consulate.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://bolivianembassy.co.uk/visa-grupos-1-2-3/",
-   "evidence": "Application form https://visas.cancilleria.gob.bo/#/",
-   "note": "Decree recital: Group II visa or entry authorisation."
+   "source": "https://www.lexivox.org/norms/BO-DS-N1923.html",
+   "evidence": "Cuando la persona extranjera no haya podido acceder a una representación consular",
+   "note": "Article 10."
   },
   {
    "id": "entry-bolivia:845feac08e74",
@@ -4160,26 +5260,15 @@
    "note": "question"
   },
   {
-   "id": "entry-bolivia:0784f8c25d5d",
+   "id": "entry-bolivia:c295d9f6a04d",
    "slug": "entry-bolivia",
    "path": "faqs[2].a",
-   "sentence": "Canada tells its citizens to extend with DIGEMIG before the first 30 days end, twice at most, free, up to 90 days a calendar year.",
+   "sentence": "The stamp covers 30 days, and DIGEMIG extends it twice by 30 days, free, up to 90 days in a calendar year; British visitors may stay 90 days on a 30-day stamp.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/bolivia",
    "evidence": "A 30-day extension can be obtained twice, at no extra cost and to a maximum of 90 days during one calendar year.",
-   "note": ""
-  },
-  {
-   "id": "entry-bolivia:312b452d3cee",
-   "slug": "entry-bolivia",
-   "path": "faqs[2].a",
-   "sentence": "The UK says British visitors may stay 90 days on a 30-day stamp.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/bolivia/entry-requirements",
-   "evidence": "Border officials issue 30-day stamps, but you can stay for 90 days without any new stamp.",
-   "note": ""
+   "note": "UK: Border officials issue 30-day stamps, but you can stay for 90 days."
   },
   {
    "id": "entry-bolivia:6ea3319969ac",
@@ -4204,15 +5293,26 @@
    "note": "question"
   },
   {
-   "id": "entry-bolivia:8adb4dcd0446",
+   "id": "entry-bolivia:5f05b6f5605e",
    "slug": "entry-bolivia",
    "path": "faqs[5].a",
-   "sentence": "Not for your own protection: the US CDC does not recommend the vaccine for a trip above 2,300 metres.",
+   "sentence": "Not for those places: none is a listed risk area, and the US CDC does not recommend the vaccine above 2,300 metres.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
    "evidence": "Vaccine is not recommended for travel limited to areas >2,300 m (7,550 ft) elevation",
-   "note": "Uyuni is at 3,656 m (Canada)."
+   "note": "Minsalud list: Santa Cruz (except three provinces), Beni, Pando and named municipalities; the FAQ's places are not on it."
+  },
+  {
+   "id": "entry-bolivia:948f4346fef7",
+   "slug": "entry-bolivia",
+   "path": "faqs[5].a",
+   "sentence": "You need the certificate at the border only if you arrive from a country with yellow-fever risk.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travelhealthpro.org.uk/country/30/bolivia",
+   "evidence": "proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission",
+   "note": ""
   },
   {
    "id": "first-trip-bolivia:a0ac6ff3b481",
@@ -4226,59 +5326,37 @@
    "note": "card description"
   },
   {
-   "id": "first-trip-bolivia:80a3ab0b45d1",
+   "id": "first-trip-bolivia:d2861825821d",
    "slug": "first-trip-bolivia",
-   "path": "intro",
-   "sentence": "This guide covers the length, the order of the stops, transport, the season, the altitude, the cost and what to book first.",
-   "kind": "date",
+   "path": "answer",
+   "sentence": "Book the BoA flight from La Paz to Uyuni first, then the salt-flat day.",
+   "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "guide outline"
+   "note": "booking order advice"
   },
   {
-   "id": "first-trip-bolivia:5706da404718",
+   "id": "first-trip-bolivia:39bc43db933c",
    "slug": "first-trip-bolivia",
    "path": "answer",
-   "sentence": "Book the BoA flight from La Paz to Uyuni first, then the salt-flat day (BOB 400 a person shared, with Isla Incahuasi) and the lake trip (USD 59 for the bus and boats).",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Con Isla Incahuasi With Incahuasi 400 Bs",
-   "note": "Bolivia Hop two-day trip 'Precio desde: $59' with bus and boats."
-  },
-  {
-   "id": "first-trip-bolivia:ec3234e8a29f",
-   "slug": "first-trip-bolivia",
-   "path": "answer",
-   "sentence": "All in, the ten days cost about BOB 6,830, 9,880 or 15,480 per person (budget, mid-range, comfort) for two sharing a room, about BOB 680, 990 or 1,550 a day; a London return adds about GBP 1,050-1,400.",
+   "sentence": "All in, the ten days cost about BOB 6,620, 10,820 or 15,940 per person (budget, mid-range, comfort) for two sharing a room.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.kayak.co.uk/flight-routes/London-LON/La-Paz-El-Alto-Intl-LPB",
-   "evidence": "Return flights from London to La Paz range from £1,030 to £1,420",
-   "note": "Totals from bolivia-trip-cost (cost_calc_check.py: 6,830 / 9,880 / 15,480 pp; 680 / 990 / 1,550 a day)."
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day. Same figures as bolivia-trip-cost."
   },
   {
-   "id": "first-trip-bolivia:51a61290721a",
-   "slug": "first-trip-bolivia",
-   "path": "answer",
-   "sentence": "Give the first two days to the altitude, and read the safety section before you book, because roadblocks can close roads at short notice.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security",
-   "evidence": "Blockades can disrupt public transport at very short notice.",
-   "note": "NHS: rest for 1 day before going any higher."
-  },
-  {
-   "id": "first-trip-bolivia:ef5288e7a5fb",
+   "id": "first-trip-bolivia:32c33aa6bbae",
    "slug": "first-trip-bolivia",
    "path": "duration",
-   "sentence": "10 days / 9 nights (La Paz 2, Copacabana 1, La Paz 1, Uyuni 2, Potosí 1, Sucre 2), or 12 days with the three-day salt-flat circuit",
+   "sentence": "10 days / 9 nights (La Paz 2, Copacabana 2, La Paz 1, Uyuni 2, Potosí 1, Sucre 1), or 12 days with the three-day salt-flat circuit",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.rossyuyuni.com/tours/",
    "evidence": "10:30 · 3 días / 2 noches 10:30 · 3 days / 2 nights",
-   "note": "Night count of the route; three-day circuit adds two days."
+   "note": "Route outline; the circuit adds two days."
   },
   {
    "id": "first-trip-bolivia:7330c85fdb1e",
@@ -4290,6 +5368,39 @@
    "source": "https://www.rossyuyuni.com/tours/",
    "evidence": "Cielos muy despejados y noches frías, con temperaturas bajo cero de junio a agosto.",
    "note": "Hexágonos de sal may–nov; Diciembre – abril · lluvias mirror."
+  },
+  {
+   "id": "first-trip-bolivia:f3c732756277",
+   "slug": "first-trip-bolivia",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "Rurrenabaque, on the Río Beni about 430 km by road north of the city, is the gateway to the rainforest of Madidi National Park; EcoJet flies there direct in about 40 minutes, from about USD 100 one way on KAYAK, and lodge programmes in Madidi start at three days and two nights.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Rurrenabaque-RBQ",
+   "evidence": "You can fly direct with EcoJet . Average duration is 40m",
+   "note": "Typical prices: $100-$107 one-way; Rough Guides: 'Río Beni some 430km by road north of La Paz'; Chalalán: Paquete Jochi 3 días – 2 noches."
+  },
+  {
+   "id": "first-trip-bolivia:a07985af9fc3",
+   "slug": "first-trip-bolivia",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "The other is the Yungas road, the old Death Road: a guided day on a mountain bike from La Cumbre at 4,700 metres down 64 km to Yolosa at about 1,200 metres, USD 154 with Gravity Bolivia at its 2027 rate, lunch included.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.gravitybolivia.com/death-road",
+   "evidence": "We begin biking at wind-swept La Cumbre at 4,700m/15,400 ft of altitude.",
+   "note": "64kms of downhill riding; Yolosa ... 1,200m; January 1, 2027 To December 31, 2027 Adult+18: $ 154; late pasta and salad buffet lunch at La Senda Verde."
+  },
+  {
+   "id": "first-trip-bolivia:7cfc52520c48",
+   "slug": "first-trip-bolivia",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "The UK advises checking the bikes and that the guide carries safety and first-aid kit.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security",
+   "evidence": "make sure the bikes are in good condition. Check your guide is carrying safety equipment and first-aid kit.",
+   "note": ""
   },
   {
    "id": "first-trip-bolivia:80e680c760fa",
@@ -4347,6 +5458,17 @@
    "note": "Basílica española del siglo XVI; El Calvario: algunas de las mejores vistas panorámicas ... especialmente al momento del atardecer."
   },
   {
+   "id": "first-trip-bolivia:bc1f3ee9fa56",
+   "slug": "first-trip-bolivia",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Isla del Sol, which Inca mythology holds to be the birthplace of the sun, is about an hour and a half away by boat; boats land at Yumani on the southern shore, where a stairway of Inca steps climbs from the harbour to the village.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://bushop.com/bolivia/guides/isla-del-sol-travel-guide-how-to-visit-from-copacabana/",
+   "evidence": "The crossing takes about 1.5 hours to the south of the island (Yumani)",
+   "note": "'considered by Inca mythology to be the birthplace of the sun'; 'The Inca Steps. A staircase of exactly 206 stones leading up from the harbor to Yumani village'."
+  },
+  {
    "id": "first-trip-bolivia:dacdb74d0b03",
    "slug": "first-trip-bolivia",
    "path": "sections[1].paragraphs[2]",
@@ -4391,26 +5513,15 @@
    "note": "Hoy es un museo que conserva documentos, retratos y objetos de los primeros años de la República; Dirección Plaza 25 de Mayo."
   },
   {
-   "id": "first-trip-bolivia:336d59228f56",
+   "id": "first-trip-bolivia:1e931de90cfc",
    "slug": "first-trip-bolivia",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "Viru Viru (VVI) in Santa Cruz is Bolivia's main intercontinental hub, so a long-haul fare ending there still needs a domestic flight to La Paz before the route can start.",
+   "sentence": "Viru Viru (VVI) in Santa Cruz is Bolivia's main intercontinental hub, so a long-haul fare ending there still needs a domestic flight to La Paz; fly that leg, because the road to the highlands crosses the Chapare region named in the travel-advice section below.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.naabol.gob.bo/aeropuerto-viruviru",
    "evidence": "es el principal centro de conexiones intercontinentales de Bolivia",
-   "note": ""
-  },
-  {
-   "id": "first-trip-bolivia:8eb244838489",
-   "slug": "first-trip-bolivia",
-   "path": "sections[2].paragraphs[0]",
-   "sentence": "Leave Santa Cruz by air: Canada advises against all travel to the Chapare region, including Villa Tunari and the highways through it, which the road to the highlands crosses.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/bolivia",
-   "evidence": "Avoid all travel to the Chapare Region, including Villa Tunari and major highway routes crossing the area",
-   "note": "Canada also lists 'the Chapare region between Santa Cruz and Cochabamba'."
+   "note": "Canada: Avoid all travel to the Chapare Region, including ... major highway routes crossing the area."
   },
   {
    "id": "first-trip-bolivia:9e1c5110a506",
@@ -4419,9 +5530,9 @@
    "sentence": "Taxis have no meters, so agree the fare before you get in; Tangol's private transfer for two costs USD 38 a person each way at its 2027 rate.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/bolivia",
-   "evidence": "Confirm the fare in advance , as taxis are not equipped with meters",
-   "note": "Tangol: 2 - 2 per person 01/01/2027 - 31/12/2027 Adult: USD 38."
+   "source": "https://www.tangol.com/en/la-paz/transfers/transfer-from-the-airport-to-the-city-center-of-la-paz/t-2719",
+   "evidence": "2 - 2 per person 01/01/2027 - 31/12/2027 Adult: USD 38",
+   "note": "Canada: Confirm the fare in advance, as taxis are not equipped with meters."
   },
   {
    "id": "first-trip-bolivia:88a2d6efa1b4",
@@ -4457,59 +5568,59 @@
    "note": "Copacabana 3,841 m (Bolivia Hop guide)."
   },
   {
-   "id": "first-trip-bolivia:887428a73313",
+   "id": "first-trip-bolivia:edae4979f088",
    "slug": "first-trip-bolivia",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "For the lake, Bolivia Hop's two-day trip with a night in Copacabana collects you from a central hotel between 06:30 and 07:00, crosses the Strait of Tiquina and reaches Copacabana at about 11:00-11:30.",
+   "sentence": "For the lake, take the direct bus that leaves the La Paz Bus Terminal at 07:00 and reaches Copacabana at about 11:00 (USD 7, plus BOB 2 for the crossing at the Strait of Tiquina).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.ticketsbolivia.com/travel-by-bus/la_paz-copacabana.php",
+   "evidence": "Manco Kapac 07:00 AM 11:00 AM Normal bus $us 7",
+   "note": "'The journey takes you accross the Tiquina strait, which costs an additional 2 bolivianos'; 'leave from the Bus Terminal'."
+  },
+  {
+   "id": "first-trip-bolivia:5e8331fbb37d",
+   "slug": "first-trip-bolivia",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Next morning the 08:30 boat from Copacabana's pier crosses to Yumani (about BOB 30-40 return, plus the BOB 20 community ticket), and an open return ticket lets you come back on any of the same company's boats.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
-   "evidence": "Recojo a hoteles/hosteles céntricos en La Paz.",
-   "note": "6:30am - 7:00am; Transporte por el estrecho de Tiquina; 11:00am - 11:30am Llegada a Copacabana."
+   "source": "https://bushop.com/bolivia/guides/isla-del-sol-travel-guide-how-to-visit-from-copacabana/",
+   "evidence": "you can buy “open” tickets that let you return on any same-company boat for the next several days",
+   "note": "Boats leave Copacabana’s main pier every day at 08:30; return 30 to 40 Bolivianos; Yumani 20Bs (Bolivia Hop two-day page)."
   },
   {
-   "id": "first-trip-bolivia:09ecb7386e90",
+   "id": "first-trip-bolivia:3d38678e736a",
    "slug": "first-trip-bolivia",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "The next day its boat leaves at 12:30 for Pilkokaina, returns from Yumani at 15:00, and the bus leaves Copacabana at 17:45-18:00 and reaches La Paz at about 22:30.",
+   "sentence": "On the third day the 13:30 direct bus from Plaza Sucre is due in La Paz at 17:30.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
-   "evidence": "Bote sale de regreso a Copacabana desde Yumani.",
-   "note": "12:30pm boat to Pilkokaina; 3:00pm from Yumani; 5:45pm - 6:00pm bus; 10:30pm La Paz."
+   "source": "https://www.ticketsbolivia.com/travel-by-bus/copacabana-la_paz.php",
+   "evidence": "Direct buses from Copacabana to La Paz leave from the main square on Plaza Sucre from 1:30pm",
+   "note": "13:30 PM 17:30 PM."
   },
   {
-   "id": "first-trip-bolivia:db9c89e55dce",
-   "slug": "first-trip-bolivia",
-   "path": "sections[3].paragraphs[0]",
-   "sentence": "The USD 59 fare covers the bus, the boats and the hotel drop-off; the room, meals and the BOB 20 Yumani community ticket are extra.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
-   "evidence": "$59 TODO INCLUIDO. Todo el transporte y el viaje en barco están incluidos.",
-   "note": "No Incluye: Comida; Boleto de entrada a la Isla del Sol – comunidad de Yumani - 20Bs; hospedaje can be added; drop-off at central hotels."
-  },
-  {
-   "id": "first-trip-bolivia:97de40aee2ca",
+   "id": "first-trip-bolivia:4a5a01d6d237",
    "slug": "first-trip-bolivia",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "BoA flies from El Alto to Uyuni's Joya Andina airport; the transport regulator ATT caps the ticket at BOB 1,445, including the BOB 15 airport charge.",
+   "sentence": "BoA flies from El Alto to Uyuni's Joya Andina airport; on 2 December 2026 KAYAK's typical one-way fares were USD 129-181.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Uyuni (UYU)",
-   "note": "Row 1.430 + 15 = 1.445; NAABOL Joya Andina serves Uyuni."
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "LPB - UYU Non-stop; NAABOL: Aeropuerto Joya Andina."
   },
   {
-   "id": "first-trip-bolivia:52284fcb2edf",
+   "id": "first-trip-bolivia:300516ef01b5",
    "slug": "first-trip-bolivia",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "The overnight coaches from La Paz save the fare but arrive at dawn before a long day on the salt, and Germany and France both advise against travelling by road at night.",
+   "sentence": "The overnight coaches from La Paz save the fare but arrive at dawn before a long day on the salt.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
-   "evidence": "Il est préférable d’éviter de circuler la nuit, que ce soit en voiture particulière ou en bus.",
-   "note": "Germany: Nachtfahrten vermieden werden. Mirrorland: La Paz–Uyuni coaches 19:00-21:00 arriving 07:00-07:30."
+   "source": "https://mirrorlanduyuni.com/es/page/reserva-de-buses/",
+   "evidence": "LA PAZ - UYUNI PANASUR 19:00 07:00 25 30",
+   "note": "Overnight coaches arrive 07:00; the salt-flat day starts 10:30."
   },
   {
    "id": "first-trip-bolivia:03d0c2848ffc",
@@ -4523,26 +5634,26 @@
    "note": "UYUNI - POTOSI DIANA TOUR 09:00 13:00 9; EMPERADOR 10:00."
   },
   {
-   "id": "first-trip-bolivia:da3f4288aaa0",
+   "id": "first-trip-bolivia:8ab6ae9d3a5a",
    "slug": "first-trip-bolivia",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "From Potosí's Nueva Terminal on Avenida Las Banderas about 13 buses a day leave for Sucre between 06:00 and 19:00; Trans Emperador's 14:00 departure, due at 18:00, costs USD 7 and leaves the morning free for the mint.",
+   "sentence": "From Potosí about 13 buses a day leave for Sucre; Trans Emperador's 14:00 departure, due at 18:00, costs USD 7 and leaves the morning free for the mint.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.ticketsbolivia.com/travel-by-bus/potosi-sucre.php",
    "evidence": "we have 13 daily departures. Buses leave between 6:00am and 7:00pm from the new bus terminal located on Avenida Las Banderas",
-   "note": "Trans Emperador 14:00 PM 18:00 PM $us 7."
+   "note": "Trans Emperador 14:00 PM 18:00 PM Normal bus $us 7."
   },
   {
-   "id": "first-trip-bolivia:61d22c3c0a76",
+   "id": "first-trip-bolivia:2b88e3779bd0",
    "slug": "first-trip-bolivia",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "To finish, take the authorised taxi from central Sucre to Alcantarí airport (BOB 80) or the Tu Lobo minibus from Las Plantitas (BOB 15 a person), and fly to La Paz, where ATT's maximum ticket is BOB 788.",
-   "kind": "rule",
+   "sentence": "To finish, take the authorised taxi from central Sucre to Alcantarí airport (BOB 80) or the Tu Lobo minibus from Las Plantitas (BOB 15 a person), and fly to La Paz; KAYAK's recent one-way fares on that route ran from USD 55 to USD 94.",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://chuquisaca.gob.bo/portal/2026/07/31/gobernacion-garantizo-el-servicio-legal-de-transporte-entre-sucre-y-el-aeropuerto-alcantari-con-tarifas-oficiales/",
-   "evidence": "el servicio de taxi tenía un costo de 80 bolivianos desde el centro de la ciudad",
-   "note": "Tu Lobo minibus 15 bolivianos por persona; ATT La Paz (LPB) - Sucre (SRE) 788."
+   "source": "https://www.kayak.com/flight-routes/Sucre-SRE/La-Paz-El-Alto-Intl-LPB",
+   "evidence": "Recent one-way flight deals from Sucre to La Paz",
+   "note": "Deals $55 to $91 (BoA, one stop in Cochabamba); Chuquisaca: taxi 80 bolivianos desde el centro, minibús 15 bolivianos, Las Plantitas."
   },
   {
    "id": "first-trip-bolivia:560d1c37a2bc",
@@ -4600,26 +5711,15 @@
    "note": ""
   },
   {
-   "id": "first-trip-bolivia:156f469b2064",
+   "id": "first-trip-bolivia:37af70a1c0cc",
    "slug": "first-trip-bolivia",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "Germany describes the rainy season in Bolivia as usually running from November to April, with floods and landslides that can close mountain roads for days, especially in the hills.",
+   "sentence": "For a first trip that wants both the white salt and easy roads, the dry months from May to November are the safer choice; for the mirror, come between December and April and keep a spare day in Uyuni.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
-   "evidence": "Während der Regenzeit, die normalerweise von November bis April dauert",
-   "note": "Straßen werden oft für mehrere Tage unpassierbar."
-  },
-  {
-   "id": "first-trip-bolivia:2289786a7e3d",
-   "slug": "first-trip-bolivia",
-   "path": "sections[4].paragraphs[1]",
-   "sentence": "For a first trip that wants both the white salt and easy roads, the dry months from May to October are the safer choice; for the mirror, come between January and March and keep a spare day in Uyuni.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
-   "evidence": "die normalerweise von November bis April dauert",
-   "note": "Advice derived from Germany's rainy season and Rossy's seasons; January-March sits inside Rossy's December-April mirror season."
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Con lluvia · dic–abr Rainy · Dec–Apr Época seca · may–nov Dry · May–Nov",
+   "note": "'Algunas rutas cambian y la Isla Incahuasi puede quedar sin acceso cuando hay mucha agua'; advice."
   },
   {
    "id": "first-trip-bolivia:609c854786de",
@@ -4677,15 +5777,15 @@
    "note": "heading"
   },
   {
-   "id": "first-trip-bolivia:b5def52ca427",
+   "id": "first-trip-bolivia:370a744ef41b",
    "slug": "first-trip-bolivia",
    "path": "sections[6].paragraphs[0]",
-   "sentence": "On the ten-day route, for two people sharing a room, the whole trip costs about BOB 6,830 per person on a budget, BOB 9,880 mid-range or BOB 15,480 in comfort, about BOB 680, 990 or 1,550 a day.",
+   "sentence": "On the ten-day route, for two people sharing a room, the whole trip costs about BOB 6,620 per person on a budget, BOB 10,820 mid-range or BOB 15,940 in comfort, about BOB 660, 1,080 or 1,590 a day.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.kayak.co.uk/flight-routes/London-LON/La-Paz-El-Alto-Intl-LPB",
-   "evidence": "Return flights from London to La Paz range from £1,030 to £1,420",
-   "note": "Totals from bolivia-trip-cost (cost_calc_check.py)."
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "Totals from .work/expansion/bolivia/cost_calc_v3.py, reproduced by the checker: 6,620 / 10,820 / 15,940 pp; 660 / 1,080 / 1,590 a day."
   },
   {
    "id": "first-trip-bolivia:91ee74f2fec7",
@@ -4710,26 +5810,26 @@
    "note": "editorial"
   },
   {
-   "id": "first-trip-bolivia:aed8a33474f8",
+   "id": "first-trip-bolivia:a754452f4bf8",
    "slug": "first-trip-bolivia",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "First the flight from La Paz to Uyuni for day 5, because the rest of the route hangs on it.",
+   "sentence": "First the flight from La Paz to Uyuni for day 6, because the rest of the route hangs on it.",
    "kind": "number",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "booking advice, no fact"
+   "note": "booking order"
   },
   {
-   "id": "first-trip-bolivia:6ec2f59cb162",
+   "id": "first-trip-bolivia:a978afea5672",
    "slug": "first-trip-bolivia",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "Then the two Uyuni nights and the salt-flat tour: the shared full-day tour we price costs BOB 350 a person, BOB 400 with Isla Incahuasi and BOB 650 with an English-speaking guide, with lunch and hotel pickup; the three-day circuit is in the FAQ below.",
+   "sentence": "Then the two Uyuni nights and the salt-flat tour: the shared full-day tour we price costs BOB 350 a person, BOB 400 with Isla Incahuasi and BOB 650 with an English-speaking guide, with lunch and hotel pickup.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Con guía en inglés English guide 650 Bs US$ 65",
-   "note": "Sin isla 350; Con Isla Incahuasi 400; Almuerzo en el Full Day; Recojo en tu alojamiento; Mirrorland/Tickets Bolivia list coach seats."
+   "evidence": "Hotel pickup, 4x4 and lunch are included.",
+   "note": "Sin isla 350; Con Isla Incahuasi 400; English guide 650."
   },
   {
    "id": "first-trip-bolivia:eae229a415d9",
@@ -4787,15 +5887,15 @@
    "note": "advice"
   },
   {
-   "id": "first-trip-bolivia:c243ae7633ea",
+   "id": "first-trip-bolivia:56f85fdba5f7",
    "slug": "first-trip-bolivia",
    "path": "sections[7].paragraphs[2]",
-   "sentence": "The one night journey on this route is the bus back from the lake; to keep to the German and French advice against night travel, stay a second night in Copacabana, take the 13:30 direct bus from Plaza Sucre, due in La Paz at 17:30, and fly to Uyuni a day later; the UK also advises a direct bus on that road.",
-   "kind": "time",
+   "sentence": "Germany and France advise against road travel at night, and the UK advises a direct bus between Copacabana and La Paz; this route keeps every bus in daylight, which is why it spends two nights at the lake.",
+   "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.ticketsbolivia.com/travel-by-bus/copacabana-la_paz.php",
-   "evidence": "Direct buses from Copacabana to La Paz leave from the main square on Plaza Sucre from 1:30pm",
-   "note": "13:30 PM 17:30 PM $us 7; UK: try to use a direct bus; DE/FR night travel."
+   "source": "https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security",
+   "evidence": "If you’re travelling from the town of Copacabana to La Paz, try to use a direct bus.",
+   "note": "Germany: Nachtfahrten vermieden werden; France: éviter de circuler la nuit."
   },
   {
    "id": "first-trip-bolivia:e0e6ca01aac1",
@@ -4875,1172 +5975,6 @@
    "note": ""
   },
   {
-   "id": "bolivia-trip-cost:59247b0d0844",
-   "slug": "bolivia-trip-cost",
-   "path": "intro",
-   "sentence": "Every room, meal, transfer, domestic flight, tour and museum ticket is in the totals, priced at named hotels, restaurants and operators, and the flight from London comes at the end.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "method statement; every line is priced below"
-  },
-  {
-   "id": "bolivia-trip-cost:215a98cdb361",
-   "slug": "bolivia-trip-cost",
-   "path": "answer",
-   "sentence": "Ten days on our La Paz to Sucre route cost about **BOB 6,830 per person on a budget**, **BOB 9,880 mid-range** or **BOB 15,480 in comfort** (about GBP 440, 630 or 990), for two people sharing a room, before the flight from home.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Budget 13,666 two / 6,833 pp; mid 9,875; comfort 15,485; GBP 439/634/995 at 15.56947."
-  },
-  {
-   "id": "bolivia-trip-cost:d91bdc6afcf5",
-   "slug": "bolivia-trip-cost",
-   "path": "answer",
-   "sentence": "Two prices to know: the shared full-day salt-flat tour with Isla Incahuasi costs **BOB 400** a person, and the bus-and-boat trip to Copacabana and Isla del Sol **USD 59**.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Con Isla Incahuasi With Incahuasi 400 Bs",
-   "note": "Bolivia Hop: Precio desde: $59 / $59 TODO INCLUIDO."
-  },
-  {
-   "id": "bolivia-trip-cost:a1db727153b0",
-   "slug": "bolivia-trip-cost",
-   "path": "answer",
-   "sentence": "Book the flight to Uyuni first, then the Uyuni rooms and the lake trip.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "booking advice"
-  },
-  {
-   "id": "bolivia-trip-cost:91ee74f2fec7",
-   "slug": "bolivia-trip-cost",
-   "path": "answer",
-   "sentence": "A London return adds about GBP 1,050-1,400 a person.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.kayak.co.uk/flight-routes/London-LON/La-Paz-El-Alto-Intl-LPB",
-   "evidence": "Return flights from London to La Paz range from £1,030 to £1,420",
-   "note": "Rounded to GBP 1,050-1,400."
-  },
-  {
-   "id": "bolivia-trip-cost:d1a279569c7a",
-   "slug": "bolivia-trip-cost",
-   "path": "duration",
-   "sentence": "10 days, 9 nights: 2 in La Paz, 1 in Copacabana, 1 more in La Paz, 2 in Uyuni, 1 in Potosí and 2 in Sucre",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "route outline"
-  },
-  {
-   "id": "bolivia-trip-cost:a890b05b599f",
-   "slug": "bolivia-trip-cost",
-   "path": "season",
-   "sentence": "Priced for an ordinary week at weeknight hotel rates as listed in early December 2026; the salt-flat day runs in the dry and the wet months.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Desliza para comparar el mismo salar con lluvia y en época seca",
-   "note": "Salidas todos los días · 10:30; hotel rates read 2 December 2026."
-  },
-  {
-   "id": "bolivia-trip-cost:ad31d0cdfc2f",
-   "slug": "bolivia-trip-cost",
-   "path": "stayText",
-   "sentence": "Book these rooms in {places} for your own dates; the totals above use their rates.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "booking widget text"
-  },
-  {
-   "id": "bolivia-trip-cost:dc4c3796b004",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[0].paragraphs[1]",
-   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n|---|---:|---:|---:|\n| Budget | BOB 6,830 (GBP 440) | BOB 13,670 (GBP 880) | BOB 2,000 |\n| Mid-range | BOB 9,880 (GBP 630) | BOB 19,750 (GBP 1,270) | BOB 4,500 |\n| Comfort | BOB 15,480 (GBP 990) | BOB 30,970 (GBP 1,990) | BOB 12,380 |",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://hoteltiquina.com/Rooms.php",
-   "evidence": "Desde Bs. 190 Habitación Doble o Matrimonial",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Rooms 2,000 / 4,505 / 12,376."
-  },
-  {
-   "id": "bolivia-trip-cost:d997f40c53a6",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[0].paragraphs[2]",
-   "sentence": "The totals cover nine hotel nights, three meals a day with drinks, the airport transfers, the lake trip, Mi Teleférico, the flights to Uyuni and from Sucre to La Paz, the two coaches, the salt-flat tour, the island ticket, two museums, an Entel data bundle each and a 10% buffer for snacks, tips, terminal taxis and other small costs.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "inventory of what the model includes (matches cost_calc_check.py)"
-  },
-  {
-   "id": "bolivia-trip-cost:e70012cefc91",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[0].paragraphs[2]",
-   "sentence": "Without the rooms, the trip costs about BOB 5,830, 7,620 or 9,300 a person.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Without rooms pp 5,833 / 7,623 / 9,297."
-  },
-  {
-   "id": "bolivia-trip-cost:864fcf8db34f",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[0].paragraphs[3]",
-   "sentence": "Spread over ten days, that is about BOB 680, 990 or 1,550 a person a day with the room, or BOB 580, 760 or 930 without it.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Per day 683/988/1,548; no room 583/762/930."
-  },
-  {
-   "id": "bolivia-trip-cost:cde6ded4b2cc",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[0].paragraphs[3]",
-   "sentence": "Dollar prices are converted at the central bank's official BOB 11.96 to the US dollar and sterling at BOB 15.57; the money guide explains cards and cash.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://www.bcb.gob.bo/librerias/indicadores/otras/otras_imprimir2.php?qaa=2026&qdd=2&qmm=12",
-   "evidence": "REINO UNIDO LIBRA GBP 15.56947",
-   "note": "USD 11.96 on the same table."
-  },
-  {
-   "id": "bolivia-trip-cost:43aa2a7be10c",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[0].paragraphs[3]",
-   "sentence": "Totals are rounded to BOB 10 and GBP 10.",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "rounding rule"
-  },
-  {
-   "id": "bolivia-trip-cost:7634e18c3ed7",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "Two adults follow the Bolivia in 10 days route.",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "cross-reference"
-  },
-  {
-   "id": "bolivia-trip-cost:878c57c6d9b4",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "Days 1 and 2 are in La Paz, with the cable cars over the city.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.oopp.gob.bo/nota_prensa/mi-teleferico-atendera-hasta-las-2300-las-tarifas-se-mantienen/",
-   "evidence": "Las tarifas se mantienen: Bs 3 en la primera línea y Bs 2 en transbordo",
-   "note": "Day numbers are the route outline."
-  },
-  {
-   "id": "bolivia-trip-cost:4301da1d9e7d",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "On day 3 Bolivia Hop takes you over the Strait of Tiquina to Copacabana; on day 4 its boat lands at Pilkokaina on Isla del Sol, you walk to Yumani, and the bus back leaves Copacabana at about 17:45, reaching La Paz around 22:30.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
-   "evidence": "5:45pm - 6:00pm Bus sale rumbo a La Paz",
-   "note": "Transporte por el estrecho de Tiquina; Te dejamos en Pilkokaina; Camina ... costa de Yumani; 10:30pm Llegada a La Paz."
-  },
-  {
-   "id": "bolivia-trip-cost:9d21a754db49",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "Day 5 is the flight to Uyuni, day 6 the salt flat, day 7 the coach to Potosí, day 8 the mint and the afternoon coach to Sucre, day 9 Sucre, and day 10 the flight from Alcantarí to La Paz.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://mirrorlanduyuni.com/es/page/reserva-de-buses/",
-   "evidence": "UYUNI - POTOSI DIANA TOUR 09:00 13:00 9",
-   "note": "Tickets Bolivia: Trans Emperador 14:00 Potosí–Sucre; ATT LPB–SRE route; day numbers from the route."
-  },
-  {
-   "id": "bolivia-trip-cost:9ba3f4c8a731",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[1].paragraphs[1]",
-   "sentence": "Both flights are priced at the regulator ATT's maximum reference ticket, airport charge included: BOB 1,445 for Boliviana de Aviación's (BoA) flight to Uyuni and BOB 788 from Sucre to La Paz, at every level.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "La Paz (LPB) - Uyuni (UYU) 1.430 15 1.445; Valor del Billete TMR+DUA."
-  },
-  {
-   "id": "bolivia-trip-cost:75cbc6c36e50",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[1].paragraphs[2]",
-   "sentence": "No visa fee is counted; the entry guide lists who needs one.",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "cross-reference to the entry guide"
-  },
-  {
-   "id": "bolivia-trip-cost:5e85a58eb7e8",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[1].paragraphs[2]",
-   "sentence": "To avoid it, keep the Copacabana room a second night and take the 13:30 direct bus from Plaza Sucre, due in La Paz at 17:30 (USD 7 each), flying to Uyuni on day 6: that adds a day and BOB 470 to 1,260 for the room.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.ticketsbolivia.com/travel-by-bus/copacabana-la_paz.php",
-   "evidence": "Direct buses from Copacabana to La Paz leave from the main square on Plaza Sucre from 1:30pm",
-   "note": "13:30 PM 17:30 PM $us 7; room range Gloria BOB 470 to Rosario USD 105 (1,256)."
-  },
-  {
-   "id": "bolivia-trip-cost:2753f97112e8",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[1].paragraphs[2]",
-   "sentence": "Whichever salt-flat operator you choose, Canada advises a well-established company, and France asks for a seat belt for every passenger and no more than 80 km/h on the salt.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bolivie/conseils-aux-voyageurs-securite",
-   "evidence": "refuser avec fermeté de voyager dans un véhicule qui ne disposerait pas de toutes les ceintures de sécurité",
-   "note": "'ne dépasse pas les 80 km/h'; Canada: 'Only participate in tours with well-established companies'."
-  },
-  {
-   "id": "bolivia-trip-cost:c1b8a7a6974c",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[1].paragraphs[3]",
-   "sentence": "For the coloured lagoons and geysers south of the salt, swap the day tour for Posada Rossy's three-day circuit: BOB 2,000 a person shared with a Spanish-speaking driver or BOB 2,400 with an English-speaking guide, with meals and two nights in basic lodges, plus BOB 210 in cash entrances.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Chofer en español Spanish-speaking driver 2.000 Bs US$ 200",
-   "note": "Guía en inglés 2.400 Bs; 3 días: comidas, 2 noches de alojamiento; home page '2 noches en alojamiento básico', 'Entradas a parques (unos 210 Bs)'; Incahuasi 30 + Avaroa 150 + Polques 30."
-  },
-  {
-   "id": "bolivia-trip-cost:0ba25d0c575a",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[1].paragraphs[3]",
-   "sentence": "That adds two days and about BOB 1,990 a person on a budget or BOB 2,120 at mid-range, and about BOB 11,290 for two in comfort with Rossy's private circuit (USD 620 a person for two, plus USD 110 for a guide).",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "3 días (hostales) 3 days (hostels) 1.150 620 440 340 290 +110",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). 3-day variant: budget pp 1,990, mid pp 2,120, comfort two 11,290."
-  },
-  {
-   "id": "bolivia-trip-cost:fb51f3bcb6de",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].title",
-   "sentence": "Budget: about BOB 13,670 for two",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Budget two 13,666."
-  },
-  {
-   "id": "bolivia-trip-cost:929e5dab8946",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[0]",
-   "sentence": "**Rooms, BOB 2,000.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://hoteltiquina.com/Rooms.php",
-   "evidence": "Desde Bs. 190 Habitación Doble o Matrimonial",
-   "note": "3x190 + 470 + 2x120 + 200 + 2x260 = 2,000."
-  },
-  {
-   "id": "bolivia-trip-cost:dd7a019780f6",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[0]",
-   "sentence": "Three nights at Hotel Tiquina Palace in central La Paz (from BOB 190 for a double with its own bathroom), one at Hotel Gloria Copacabana (BOB 470 with breakfast), two at Posada Rossy in Uyuni (BOB 120 for two, shared bathroom), one at Hostal La Casona in Potosí (BOB 200 for a double with its own bathroom and breakfast) and two at Las Torres Hostal in Sucre (BOB 260 for a twin).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://hoteltiquina.com/Rooms.php",
-   "evidence": "Desde Bs. 190 Habitación Doble o Matrimonial",
-   "note": "Gloria Copacabana 'Habitación Simple o Doble - Incluye desayuno Bs. 470'; Rossy 'Pareja 120 Bs / noche', baño compartido; La Casona 'Double Private Bathroom BOB 200', Desayuno Incluido; Las Torres two beds 'Precio: 260 Bs.'"
-  },
-  {
-   "id": "bolivia-trip-cost:53bc86e09933",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[1]",
-   "sentence": "**Food, about BOB 2,250.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://loscastoresbol.com/LaPaz/menu",
-   "evidence": "Carne Res jugosa en su jigote. 12 Bs",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Budget food 2,254 for two."
-  },
-  {
-   "id": "bolivia-trip-cost:a700eacfbf49",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[1]",
-   "sentence": "In La Paz, two salteñas and a coffee at Los Castores (BOB 29), a market set lunch such as the Mercado Yungas's (about BOB 35) and a llama burger or toast at Café del Mundo (BOB 42-52).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://loscastoresbol.com/LaPaz/menu",
-   "evidence": "Café con agua 5 Bs",
-   "note": "Salteñas 12 Bs (2x12+5=29); Correo del Sur: Mercado Yungas almuerzos Bs 35; Café del Mundo toast 42bs, Llama Burger 52bs."
-  },
-  {
-   "id": "bolivia-trip-cost:1c94a141c704",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[1]",
-   "sentence": "In Copacabana, grilled trout on the waterfront (about BOB 45; Bolivia Hop's guide puts the plates at BOB 35-50), La Cúpula's island sandwich (BOB 47) and its papa a la huancaína (BOB 53).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://bushop.com/bolivia/guides/copacabana-bolivia-guide-lake-titicaca-isla-del-sol-travel-tips/",
-   "evidence": "Most plates come with potatoes, rice, salad, and a slice of lime for around 35 to 50 Bs.",
-   "note": "La Cúpula: SÁNDWICH : ISLA DEL SOL ( 47bs ); PAPA A LA HUANCAYNA ( 53bs )."
-  },
-  {
-   "id": "bolivia-trip-cost:136511d47a7d",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[1]",
-   "sentence": "In Uyuni, a small pizza with water at Minuteman (BOB 80-85) for dinner; breakfast (about BOB 30) and the arrival-day lunch (about BOB 50) are estimated from the same menu's coffee and pizza prices, and the tour lunch is included.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.tonitouyuni.com/menu-1",
-   "evidence": "Tomato sauce & mozzarella. Small 70 Large 130",
-   "note": "Margherita Small 75; Water Small 10; breakfast and lunch stated as estimates in the sentence."
-  },
-  {
-   "id": "bolivia-trip-cost:ac2546f64927",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[1]",
-   "sentence": "In Potosí, sandwiches, cream soups and salads at 4060 (BOB 49-61 a meal).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://4060.ola.click/products",
-   "evidence": "Clasica Lechuga, tomate, cebolla, aceitunas y huevo Bs. 29,00",
-   "note": "Crema de pollo Bs. 32,00 (32+29=61); Lomito Clásico 39 + agua 10 = 49 from the page's embedded __NUXT_DATA__ menu."
-  },
-  {
-   "id": "bolivia-trip-cost:2a9017787d82",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[1]",
-   "sentence": "In Sucre, Cosmo Café's continental breakfast (BOB 35), a burger at lunch and quinoa soup at night.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.soysucre.info/wp-content/uploads/2025/06/menu_cosmo_a4_19-06-2025-final.pdf",
-   "evidence": "Continental: Pan de la casa, mantequilla, mermelada, café o té y zumo de naranja 35 Bs.",
-   "note": "Cosmo Burger 45 Bs; Quinoa: Quinoa soup with vegetables 35 Bs."
-  },
-  {
-   "id": "bolivia-trip-cost:20f70e340d05",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[2]",
-   "sentence": "**Getting around, about BOB 7,170.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Budget transport 7,172."
-  },
-  {
-   "id": "bolivia-trip-cost:774b2e7f3f0b",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[2]",
-   "sentence": "The regulated El Alto airport taxi to central La Paz on days 1 and 5 (BOB 62 a car each way in ATT's 2018 tariff; agree the fare before you get in), Bolivia Hop (USD 59 each), cable cars (BOB 20 each), two seats to Uyuni at BOB 1,445, Oasis Bolivia's Uyuni airport and bus-terminal transfers (USD 19 and 11 each), the coaches to Potosí (USD 9) and Sucre (USD 7), the Tu Lobo minibus to Alcantarí (BOB 15 each) and two seats to La Paz at BOB 788.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.att.gob.bo/sites/default/files/archivos_portada/2021-08/RAR-TARIFAS%20AEROPUERTO%20-%20CIUDAD%20EL%20ALTO.pdf",
-   "evidence": "Área 1 65 Área 2 67 Área 3 62",
-   "note": "Resolution of 26 June 2018; Canada: taxis without meters; HOP2 $59; cable car Bs 3 + Bs 2; ATT 1.445 and 788; Oasis 2 pax daytime terminal 11, airport 19; Mirrorland Diana Tour 9; Tickets Bolivia Emperador $us 7; Chuquisaca Tu Lobo 15 bolivianos por persona."
-  },
-  {
-   "id": "bolivia-trip-cost:ec6dd8aee107",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[3]",
-   "sentence": "**Sights and tours, BOB 1,080.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Con Isla Incahuasi With Incahuasi 400 Bs",
-   "note": "(400 + 20 + 70 + 50) x 2 = 1,080."
-  },
-  {
-   "id": "bolivia-trip-cost:d72f46bece5d",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[3]",
-   "sentence": "Posada Rossy's shared full day with Isla Incahuasi (BOB 400 each, island fee included), the Yumani community ticket on Isla del Sol (BOB 20), the Casa Nacional de Moneda (BOB 70) and the Casa de la Libertad (BOB 50) for each of you.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "El Full Day con isla ya incluye la entrada a Incahuasi.",
-   "note": "Yumani 20Bs (Bolivia Hop); mint extranjeros 70 bolivianos (Radio Hit); Casa de la Libertad Extranjeros Bs. 50."
-  },
-  {
-   "id": "bolivia-trip-cost:675723c55cc3",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[4]",
-   "sentence": "**SIM data, BOB 100.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.entel.bo/MovilPrepago",
-   "evidence": "Bs20,00 Bs50,00 MB 800 1.100 2.200 3.000 6.000 15.000",
-   "note": "2 x BOB 50."
-  },
-  {
-   "id": "bolivia-trip-cost:e0f5fb289635",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[4]",
-   "sentence": "An Entel prepaid bundle of 15,000 MB for 30 days each (BOB 50).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.entel.bo/MovilPrepago",
-   "evidence": "Bs20,00 Bs50,00 MB 800 1.100 2.200 3.000 6.000 15.000",
-   "note": "Vigencia ... 7 días 30 días (MEGAS PRO 50)."
-  },
-  {
-   "id": "bolivia-trip-cost:d33500dc188b",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[2].bullets[5]",
-   "sentence": "**Buffer, about BOB 1,060.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Budget buffer 1,061 (10% of food, transport, sights, SIM)."
-  },
-  {
-   "id": "bolivia-trip-cost:1bb389f2005e",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].title",
-   "sentence": "Mid-range: about BOB 19,750 for two",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Mid two 19,750."
-  },
-  {
-   "id": "bolivia-trip-cost:79f761ea8c9f",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[0]",
-   "sentence": "**Rooms, about BOB 4,500.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://lapaz.hotelgloriatravel.com/",
-   "evidence": "Habitación Doble Bs. 470",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Mid rooms 4,505."
-  },
-  {
-   "id": "bolivia-trip-cost:1397c8dfbe50",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[0]",
-   "sentence": "Three nights at Hotel Gloria La Paz on Calle Potosí (BOB 470), one at Hotel La Cúpula below Cerro Calvario in Copacabana (about USD 64 with breakfast), two at Hostal Terra in Uyuni (BOB 160 for a double with breakfast), one at Hotel Santa Teresa near the mint in Potosí (about USD 54 with breakfast) and two at Hotel Villa Antigua in Sucre (about USD 57).",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.hotelgloria.com.bo/contactos.php",
-   "evidence": "Hotel Gloria La Paz Dirección: c. Potosí Nro. 909",
-   "note": "Gloria La Paz 'Habitación Doble Bs. 470'; KAYAK La Cúpula weeknight $64, free continental breakfast, hotelcupula.com 'ubicado al pie del Calvario'; Terra 'Habitación Doble 160 Bs.' Desayuno; KAYAK Santa Teresa $54, desayuno buffet incluido; TCP: Cerca ... de la Casa Nacional de Moneda; KAYAK Villa Antigua $57."
-  },
-  {
-   "id": "bolivia-trip-cost:47f60e0cb137",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[1]",
-   "sentence": "**Food, about BOB 3,200.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://static1.squarespace.com/static/56cc6476f699bb3574c4e3e0/t/68b723c938fea842c50e0162/1756832713508/MENU%2BCDM%2BINGLES%2B2025%2Bbc.pdf",
-   "evidence": "1.Salida del Sol 49bs.-",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Mid food 3,204 for two."
-  },
-  {
-   "id": "bolivia-trip-cost:47088b601533",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[1]",
-   "sentence": "In La Paz, Café del Mundo's Salida del Sol breakfast (BOB 49), salteñas and a juice at Los Castores for lunch (BOB 34) and a llama burger with a lemonade (BOB 70).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://static1.squarespace.com/static/56cc6476f699bb3574c4e3e0/t/68b723c938fea842c50e0162/1756832713508/MENU%2BCDM%2BINGLES%2B2025%2Bbc.pdf",
-   "evidence": "1.Salida del Sol 49bs.-",
-   "note": "Llama Burger 52bs + Fresh Lemonade 18bs = 70; Los Castores salteñas 12 Bs, jugo 10 Bs con agua (34)."
-  },
-  {
-   "id": "bolivia-trip-cost:0b6cce5c34d0",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[1]",
-   "sentence": "In Copacabana, La Cúpula's grilled trout (BOB 76) and its island box lunch (BOB 66).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.hotelcupula.com/?page_id=170",
-   "evidence": "BOX LUNCH : ISLA DEL SOL ( 66bs )",
-   "note": "TRUCHA A LA PARILLA ( 76bs )."
-  },
-  {
-   "id": "bolivia-trip-cost:c1503a25d44b",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[1]",
-   "sentence": "In Uyuni, a Spicy Llama pizza, a Greek salad and a lemonade at Minuteman (BOB 140).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.tonitouyuni.com/menu-1",
-   "evidence": "Featured Spicy Llama Mozzarella, Spicy llama meat, pesto sauce on top, garlic, Small 80",
-   "note": "Greek Salad 40; Homemade Lemonade 20; 80+40+20 = 140."
-  },
-  {
-   "id": "bolivia-trip-cost:e288ddf15a2b",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[1]",
-   "sentence": "In Potosí, silpancho or pique macho at 4060 (BOB 85).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://4060.ola.click/products",
-   "evidence": "4060 - Restaurante - Pide en línea. Menú, Precios y Teléfonos.",
-   "note": "Silpancho 85 and Pique Macho 85 in the page's embedded __NUXT_DATA__ menu (readpage text shows only the first sections)."
-  },
-  {
-   "id": "bolivia-trip-cost:306a6637fb32",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[1]",
-   "sentence": "In Sucre, Cosmo Café's Bolivian breakfast (BOB 49), grilled lake trout (BOB 90) and the pique for two (BOB 130, shared) with a glass of Aranjuez wine.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.soysucre.info/wp-content/uploads/2025/06/menu_cosmo_a4_19-06-2025-final.pdf",
-   "evidence": "Trucha a la Plancha: Del lago Titicaca",
-   "note": "Boliviano breakfast 49 Bs; trucha a la plancha 90 Bs; Pique para 2 personas para compartir 130 Bs; Copa Aranjuez Terruño Tinto 25 Bs."
-  },
-  {
-   "id": "bolivia-trip-cost:c67e2ee5e808",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[2]",
-   "sentence": "**Getting around, about BOB 8,920.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.tangol.com/en/la-paz/transfers/transfer-from-the-airport-to-the-city-center-of-la-paz/t-2719",
-   "evidence": "2 - 2 per person 01/01/2027 - 31/12/2027 Adult: USD 38",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Mid transport 8,916."
-  },
-  {
-   "id": "bolivia-trip-cost:f9f16ccc0bf7",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[2]",
-   "sentence": "As on the budget level, with Tangol's private El Alto airport transfers instead of the taxi (USD 38 a person each way at its 2027 rate for two) and the authorised taxi to Alcantarí (BOB 80 for the car).",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.tangol.com/en/la-paz/transfers/transfer-from-the-city-center-of-la-paz-to-the-airport/t-2720",
-   "evidence": "2 - 2 per person 01/01/2027 - 31/12/2027 Adult: USD 38",
-   "note": "Chuquisaca: el servicio de taxi tenía un costo de 80 bolivianos desde el centro de la ciudad."
-  },
-  {
-   "id": "bolivia-trip-cost:acd37efaa34e",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[3]",
-   "sentence": "**Sights and tours, BOB 1,640.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Con guía en inglés English guide 650 Bs US$ 65",
-   "note": "(650 + 30 + 20 + 70 + 50) x 2 = 1,640."
-  },
-  {
-   "id": "bolivia-trip-cost:d28fa6577150",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[3]",
-   "sentence": "Rossy's shared full day with an English-speaking guide (BOB 650 each) and BOB 30 each in cash for Incahuasi, the island ticket and the two museums.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Isla Incahuasi Incahuasi Island 30 Bs",
-   "note": "Con guía en inglés 650 Bs; Las entradas a parques e islas se pagan aparte, en efectivo."
-  },
-  {
-   "id": "bolivia-trip-cost:0c3ff3dc5780",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[3].bullets[5]",
-   "sentence": "**Buffer, about BOB 1,390.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Mid buffer 1,386."
-  },
-  {
-   "id": "bolivia-trip-cost:6bbd39192355",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].title",
-   "sentence": "Comfort: about BOB 30,970 for two",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Comfort two 30,969."
-  },
-  {
-   "id": "bolivia-trip-cost:b9f7ae152e90",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].paragraphs[0]",
-   "sentence": "This level means the upper hotels of our where-to-stay guide, longer meals and a private 4×4 with an English-speaking guide on the salt.",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "level description"
-  },
-  {
-   "id": "bolivia-trip-cost:37d024c26c49",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].bullets[0]",
-   "sentence": "**Rooms, about BOB 12,380.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.hotelpresidente.com.bo/habitaciones.html",
-   "evidence": "Habitación Doble Tarífa Bs. 1.187 / noche",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Comfort rooms 12,376."
-  },
-  {
-   "id": "bolivia-trip-cost:d9127a01b4fa",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].bullets[0]",
-   "sentence": "Three nights at Hotel Presidente on Calle Potosí in La Paz (BOB 1,187 for a double), one at Hotel Rosario Lago Titicaca on the Copacabana waterfront (about USD 105 with breakfast), two at Hotel Jardines de Uyuni, with its heated pool (about USD 185 with breakfast), one at Colonial Hostal in Potosí (about USD 100) and two at Parador Santa María La Real, a colonial mansion a block from Sucre's main square (about USD 81).",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.hotelpresidente.com.bo/habitaciones.html",
-   "evidence": "Habitación Doble Tarífa Bs. 1.187 / noche",
-   "note": "C. Potosí Nro. 920; KAYAK Rosario $105, free buffet breakfast; Jardines $185, complimentary breakfast, jardinesdeuyuni.com 'Piscina climatizada'; KAYAK Colonial Hostal $100; Parador $81, 'colonial style building dating back to the 18th Century', '1 block from 25 de Mayo Square'."
-  },
-  {
-   "id": "bolivia-trip-cost:09e1fe31b678",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].bullets[1]",
-   "sentence": "**Food, about BOB 3,950.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://static1.squarespace.com/static/56cc6476f699bb3574c4e3e0/t/68b723c938fea842c50e0162/1756832713508/MENU%2BCDM%2BINGLES%2B2025%2Bbc.pdf",
-   "evidence": "4 . E l R o b u st o 59bs.-",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Comfort food 3,948 for two."
-  },
-  {
-   "id": "bolivia-trip-cost:6bcd5e3e434a",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].bullets[1]",
-   "sentence": "In La Paz, El Robusto at Café del Mundo (BOB 59) and a burger with a quinoa beer in the evening (BOB 86).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://static1.squarespace.com/static/56cc6476f699bb3574c4e3e0/t/68b723c938fea842c50e0162/1756832713508/MENU%2BCDM%2BINGLES%2B2025%2Bbc.pdf",
-   "evidence": "4 . E l R o b u st o 59bs.-",
-   "note": "Mega Burger 59bs + Quinoa Beer 27bs = 86."
-  },
-  {
-   "id": "bolivia-trip-cost:3a76b347e654",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].bullets[1]",
-   "sentence": "In Copacabana, stuffed trout (BOB 85) and trout in caper sauce with a quinoa salad (BOB 128) at La Cúpula.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.hotelcupula.com/?page_id=170",
-   "evidence": "TRUCHA EN SALSA DE ALCAPARRAS ( 84bs )",
-   "note": "TRUCHA A LA RELLENA ( 85bs ); ENSALADA DE QUINUA ( 44bs ); 84+44 = 128."
-  },
-  {
-   "id": "bolivia-trip-cost:164da90cf7a0",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].bullets[1]",
-   "sentence": "In Uyuni, a pizza with garlic bread or a Greek salad and a pint at Minuteman (BOB 135-160).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.tonitouyuni.com/menu-1",
-   "evidence": "House bread baked with garlic butter 15",
-   "note": "Spicy Llama Small 80; Greek Salad 40; Pint ... Blonde Ale or Quinoa Pale Ale 40: 80+15+40 = 135, 80+40+40 = 160."
-  },
-  {
-   "id": "bolivia-trip-cost:4a19ba183032",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].bullets[1]",
-   "sentence": "In Potosí, lomo saltado, and trout with a cream soup and a Huari beer, at 4060 (BOB 100 and 149).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://4060.ola.click/products",
-   "evidence": "Crema de pollo Bs. 32,00",
-   "note": "Lomo saltado 85 + jugo 15 = 100; Trucha 4.060 95 + crema 32 + Huari 22 = 149 (embedded __NUXT_DATA__ menu)."
-  },
-  {
-   "id": "bolivia-trip-cost:b98d741fd813",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].bullets[1]",
-   "sentence": "In Sucre, Cosmo Café's full breakfast (BOB 65) and trout curry or steak with a glass of wine (BOB 120-135).",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.soysucre.info/wp-content/uploads/2025/06/menu_cosmo_a4_19-06-2025-final.pdf",
-   "evidence": "Trucha al Curry: Camote, papa blanca, espinacas, zuchini, arvejas y puerro frito. 110 Bs.",
-   "note": "Inglés full 65 Bs; Lomo con salsa de Albahaca 95 Bs; copa Aranjuez 25 Bs (120-135)."
-  },
-  {
-   "id": "bolivia-trip-cost:d8025580a0a4",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].bullets[3]",
-   "sentence": "**Sights and tours, BOB 3,940.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Full Day 260 140 95 75 60 +80",
-   "note": "(140x2 + 80) x 10 = 3,600 + (30+20+70+50) x 2 = 3,940."
-  },
-  {
-   "id": "bolivia-trip-cost:e77a306c9041",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].bullets[3]",
-   "sentence": "Rossy's private full day for two (USD 140 a person, plus USD 80 for an English-speaking guide for the group, BOB 3,600 at Rossy's own rate of BOB 10 to the dollar) and BOB 30 each in cash for Incahuasi, with the island ticket and the two museums.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Full Day 260 140 95 75 60 +80",
-   "note": "Tipo de cambio fijo: 1 US$ = 10 Bs; Isla Incahuasi 30 Bs, entradas en efectivo."
-  },
-  {
-   "id": "bolivia-trip-cost:42df23509894",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[4].bullets[5]",
-   "sentence": "**Buffer, about BOB 1,690.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Comfort buffer 1,690."
-  },
-  {
-   "id": "bolivia-trip-cost:6204867e946f",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[5].paragraphs[0]",
-   "sentence": "Day 6 is the salt-flat day: a 10:30 hotel pickup, the train cemetery, the salt and Isla Incahuasi, lunch on the tour and dinner in town.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Full Day Salar de Uyuni Salt Flat Cementerio de Trenes Train Cemetery",
-   "note": "10:30 daily; Recojo en tu alojamiento; Almuerzo en el Full Day; Isla Incahuasi."
-  },
-  {
-   "id": "bolivia-trip-cost:1a4de40c9b7f",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[5].bullets[0]",
-   "sentence": "**Budget, about BOB 620.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Con Isla Incahuasi With Incahuasi 400 Bs",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). day6 budget 621."
-  },
-  {
-   "id": "bolivia-trip-cost:cd61de2ff083",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[5].bullets[0]",
-   "sentence": "Breakfast (about BOB 30), the shared tour with the island (BOB 400) and pizza at Minuteman (BOB 80) make BOB 510, about BOB 560 with the 10% buffer; half of the Posada Rossy room (BOB 60) brings it to about BOB 620.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Con Isla Incahuasi With Incahuasi 400 Bs",
-   "note": "30 + 400 + 80 = 510; x1.1 = 561; + Rossy 120/2 = 621. Minuteman small pizza 70-75 + water 10."
-  },
-  {
-   "id": "bolivia-trip-cost:27e2f15fc572",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[5].bullets[1]",
-   "sentence": "**Mid-range, about BOB 980.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Con guía en inglés English guide 650 Bs US$ 65",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). day6 mid 982."
-  },
-  {
-   "id": "bolivia-trip-cost:1a089abfba29",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[5].bullets[1]",
-   "sentence": "The English-guided tour and the island fee (BOB 680) and dinner at Minuteman (BOB 140) make BOB 820, about BOB 900 with the buffer; half of the Hostal Terra room (BOB 80) brings it to about BOB 980.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Con guía en inglés English guide 650 Bs US$ 65",
-   "note": "650+30 = 680; +140 Minuteman = 820; x1.1 = 902; + Terra 160/2 = 982."
-  },
-  {
-   "id": "bolivia-trip-cost:c311a99c058e",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[5].bullets[2]",
-   "sentence": "**Comfort, about BOB 3,300.**",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Full Day 260 140 95 75 60 +80",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). day6 comfort 3,295."
-  },
-  {
-   "id": "bolivia-trip-cost:181f687c6cb7",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[5].bullets[2]",
-   "sentence": "Half of the private tour with its guide and the island fee (BOB 1,830) and dinner (BOB 160) make BOB 1,990, about BOB 2,190 with the buffer; half of the Jardines de Uyuni room (about BOB 1,110) brings it to about BOB 3,300.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Full Day 260 140 95 75 60 +80",
-   "note": "(140x2+80)x10/2 = 1,800 + 30 = 1,830; +160 = 1,990; x1.1 = 2,189; KAYAK Jardines $185 x 11.96 / 2 = 1,106."
-  },
-  {
-   "id": "bolivia-trip-cost:e890897530f5",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[6].paragraphs[0]",
-   "sentence": "Book the BoA flight from La Paz to Uyuni first: the Uyuni rooms, the tour, the coaches and the flight from Sucre all hang on day 5.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "booking advice"
-  },
-  {
-   "id": "bolivia-trip-cost:e2333de33a1c",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[6].paragraphs[1]",
-   "sentence": "KAYAK's London to La Paz page shows connections through Madrid and Bogotá among others and gives GBP 1,030-1,420 as the usual range for a return, so allow about **GBP 1,050-1,400 per person**.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.kayak.co.uk/flight-routes/London-LON/La-Paz-El-Alto-Intl-LPB",
-   "evidence": "Return flights from London to La Paz range from £1,030 to £1,420",
-   "note": "2 stops Madrid Barajas Bogotá El Dorado."
-  },
-  {
-   "id": "bolivia-trip-cost:7d1429857d5d",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[6].paragraphs[2]",
-   "sentence": "| Level | Per person, GBP | For two, GBP |\n|---|---:|---:|\n| Budget | 1,490-1,840 | 2,980-3,680 |\n| Mid-range | 1,680-2,030 | 3,370-4,070 |\n| Comfort | 2,040-2,390 | 4,090-4,790 |",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.kayak.co.uk/flight-routes/London-LON/La-Paz-El-Alto-Intl-LPB",
-   "evidence": "Return flights from London to La Paz range from £1,030 to £1,420",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). +flight pp 1,490-1,840 / 1,680-2,030 / 2,040-2,390."
-  },
-  {
-   "id": "bolivia-trip-cost:9f2238136967",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[6].paragraphs[3]",
-   "sentence": "The flight from Sucre lands at El Alto on day 10, so a return to La Paz fits; leave an afternoon between it and the flight home.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Advice to leave an afternoon is general."
-  },
-  {
-   "id": "bolivia-trip-cost:e9de59bb5c50",
-   "slug": "bolivia-trip-cost",
-   "path": "sections[6].paragraphs[3]",
-   "sentence": "If your fare ends at Viru Viru in Santa Cruz, Bolivia's main intercontinental airport, add the ticket to La Paz before you compare.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.naabol.gob.bo/aeropuerto-viruviru",
-   "evidence": "es el principal centro de conexiones intercontinentales de Bolivia",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:f01ad656a793",
-   "slug": "bolivia-trip-cost",
-   "path": "faqs[0].a",
-   "sentence": "For two people sharing a room, about BOB 6,830 per person on a budget (GBP 440), BOB 9,880 mid-range (GBP 630) or BOB 15,480 in comfort (GBP 990), with nine hotel nights, every meal, two domestic flights, the lake trip and the salt-flat tour.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445)."
-  },
-  {
-   "id": "bolivia-trip-cost:afbcf9e11a80",
-   "slug": "bolivia-trip-cost",
-   "path": "faqs[0].a",
-   "sentence": "A London return adds about GBP 1,050-1,400.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.kayak.co.uk/flight-routes/London-LON/La-Paz-El-Alto-Intl-LPB",
-   "evidence": "Return flights from London to La Paz range from £1,030 to £1,420",
-   "note": "Rounded."
-  },
-  {
-   "id": "bolivia-trip-cost:a8fbabae105c",
-   "slug": "bolivia-trip-cost",
-   "path": "faqs[1].a",
-   "sentence": "The nine nights are priced at named hotels in La Paz, Copacabana, Uyuni, Potosí and Sucre: about BOB 2,000 for two on a budget, BOB 4,500 mid-range and BOB 12,380 in comfort.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://hoteltiquina.com/Rooms.php",
-   "evidence": "Desde Bs. 190 Habitación Doble o Matrimonial",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445). Rooms 2,000 / 4,505 / 12,376."
-  },
-  {
-   "id": "bolivia-trip-cost:1c854b8e49a1",
-   "slug": "bolivia-trip-cost",
-   "path": "faqs[2].a",
-   "sentence": "On this route, about BOB 680 per person a day on a budget, BOB 990 mid-range and BOB 1,550 in comfort with the room, or BOB 580, 760 and 930 without it, averaged over ten days.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "Totals from .work/precheck/bolivia/cost_calc_check.py (sourced unit prices; budget flight LPB-UYU at the ATT cap 1,445)."
-  },
-  {
-   "id": "bolivia-trip-cost:4077e76f90a9",
-   "slug": "bolivia-trip-cost",
-   "path": "faqs[3].a",
-   "sentence": "Posada Rossy's shared full day costs BOB 350 a person without the island, BOB 400 with Isla Incahuasi (fee included) and BOB 650 with an English-speaking guide; lunch and hotel pickup are included.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/tours/",
-   "evidence": "Hotel pickup, 4x4 and lunch are included.",
-   "note": "Sin isla 350; Con Isla Incahuasi 400; English guide 650; El Full Day con isla ya incluye la entrada a Incahuasi."
-  },
-  {
-   "id": "bolivia-trip-cost:97512c0ef606",
-   "slug": "bolivia-trip-cost",
-   "path": "faqs[4].a",
-   "sentence": "Bolivia Hop's two-day trip with a night in Copacabana costs USD 59 a person for the bus, the ferry crossing at Tiquina and the boat to the island.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
-   "evidence": "$59 TODO INCLUIDO. Todo el transporte y el viaje en barco están incluidos.",
-   "note": "Transporte por el estrecho de Tiquina; Transporte en bote ida y vuelta a la Isla del Sol."
-  },
-  {
-   "id": "bolivia-trip-cost:4fe9b930f597",
-   "slug": "bolivia-trip-cost",
-   "path": "faqs[4].a",
-   "sentence": "The room, meals and the BOB 20 Yumani community ticket are extra.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
-   "evidence": "No Incluye Comida Boleto de entrada a la Isla del Sol – comunidad de Yumani (parte sur de la isla) - 20Bs",
-   "note": "Hospedaje puede ser añadido."
-  },
-  {
-   "id": "bolivia-trip-cost:de7684094e04",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[0].note",
-   "sentence": "Nights 1-2 and night 4, after the lake.",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "night numbers of the route"
-  },
-  {
-   "id": "bolivia-trip-cost:4ccbb604a637",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[1].note",
-   "sentence": "Night 3, before the boat to Isla del Sol.",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "night numbers of the route"
-  },
-  {
-   "id": "bolivia-trip-cost:d59e3851c211",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[2].note",
-   "sentence": "Nights 5-6, either side of the salt-flat day.",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "night numbers of the route"
-  },
-  {
-   "id": "bolivia-trip-cost:34558e798ca2",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[3].note",
-   "sentence": "Night 7, near the Casa Nacional de Moneda.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://bicentenariocpe.tcpbolivia.bo/guia-turistica/lugar/hotel-santa-teresa",
-   "evidence": "Cerca del Museo-Convento de Santa Teresa y de la Casa Nacional de Moneda",
-   "note": "Night number from the route."
-  },
-  {
-   "id": "bolivia-trip-cost:d77a39831c75",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[4].note",
-   "sentence": "Nights 8-9, before the flight from Alcantarí.",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "night numbers of the route"
-  },
-  {
-   "id": "bolivia-trip-cost:6223a8b17c17",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[0].hotels[0].rate",
-   "sentence": "From BOB 190 a night for a double on the hotel's own site, 2 December 2026",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://hoteltiquina.com/Rooms.php",
-   "evidence": "Desde Bs. 190 Habitación Doble o Matrimonial",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:3ea52d1aa969",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[0].hotels[1].rate",
-   "sentence": "BOB 470 a night for a double on the hotel's own site, 2 December 2026",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://lapaz.hotelgloriatravel.com/",
-   "evidence": "Habitación Doble Bs. 470",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:4061ae1712c7",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[0].hotels[2].rate",
-   "sentence": "BOB 1,187 a night for a double on the hotel's own site, 2 December 2026",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.hotelpresidente.com.bo/habitaciones.html",
-   "evidence": "Habitación Doble Tarífa Bs. 1.187 / noche",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:a9502c6d9020",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[1].hotels[0].rate",
-   "sentence": "BOB 470 a night for a double with breakfast on the hotel's own site, 2 December 2026",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://copacabana.hotelgloriatravel.com/",
-   "evidence": "Habitación Simple o Doble - Incluye desayuno Bs. 470",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:59cc46f8748d",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[1].hotels[1].rate",
-   "sentence": "About USD 64 a night (KAYAK's average weeknight price), 2 December 2026",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.kayak.com/Copacabana-Hotels-Hotel-La-Cupula.3324902.ksp",
-   "evidence": "Average price (weeknight) Average price (weekend night) February August $64",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:cea120f474ef",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[1].hotels[2].rate",
-   "sentence": "About USD 105 a night (KAYAK's average weeknight price), 2 December 2026",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.kayak.com/Copacabana-Hotels-Hotel-Rosario-Lago-Titicaca.377558.ksp",
-   "evidence": "Average price (weeknight) Average price (weekend night) August March $105",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:1aa64bacd106",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[2].hotels[0].rate",
-   "sentence": "BOB 120 a night for two, shared bathroom, on the hotel's own site, 2 December 2026",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.rossyuyuni.com/",
-   "evidence": "Pareja 120 Bs / noche · 2 personas",
-   "note": "baño compartido on the same page."
-  },
-  {
-   "id": "bolivia-trip-cost:e05bc8f8d9a1",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[2].hotels[1].rate",
-   "sentence": "BOB 160 a night for a double on the hotel's own site, 2 December 2026",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.casadelturista.com/hostal/",
-   "evidence": "Habitación Doble 160 Bs. p/ noche",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:19fdd0de6d04",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[2].hotels[2].rate",
-   "sentence": "About USD 185 a night (KAYAK's average weeknight price), 2 December 2026",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.kayak.com/Uyuni-Hotels-Hotel-Jardines-de-Uyuni.389255.ksp",
-   "evidence": "Average price (weeknight) Average price (weekend night) February April $185",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:362597ddf846",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[3].hotels[0].rate",
-   "sentence": "BOB 200 a night for a double with private bathroom on the hotel's own site, 2 December 2026",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.hotelpotosi.com/Accommodation",
-   "evidence": "Double Private Bathroom BOB 200 /night",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:afe719f0540f",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[3].hotels[1].rate",
-   "sentence": "About USD 54 a night (KAYAK's average weeknight price), 2 December 2026",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.es.kayak.com/Potosi-Hoteles-Hotel-Santa-Teresa.622069.ksp",
-   "evidence": "Precio promedio (entre semana) Precio promedio (fin de semana) abril febrero $54",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:69e235b3c56d",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[3].hotels[2].rate",
-   "sentence": "About USD 100 a night (KAYAK's average weeknight price), 2 December 2026",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.es.kayak.com/Potosi-Hoteles-Colonial-Hostal.116393.ksp",
-   "evidence": "Precio promedio (entre semana) Precio promedio (fin de semana) abril agosto $100",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:9440c78fdf68",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[4].hotels[0].rate",
-   "sentence": "BOB 260 a night for a twin on the hotel's own site, 2 December 2026",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://lastorreshostal.com/",
-   "evidence": "Precio: 260 Bs. (37.4 USD)",
-   "note": "Room with 'dos camas confortables'."
-  },
-  {
-   "id": "bolivia-trip-cost:942904e65bc3",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[4].hotels[1].rate",
-   "sentence": "About USD 57 a night (KAYAK's average weeknight price), 2 December 2026",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.kayak.com/Sucre-Hotels-Villa-Antigua.350565.ksp",
-   "evidence": "Average price (weeknight) August November $57",
-   "note": ""
-  },
-  {
-   "id": "bolivia-trip-cost:ce4b17d5b480",
-   "slug": "bolivia-trip-cost",
-   "path": "hotelBases[4].hotels[2].rate",
-   "sentence": "About USD 81 a night (KAYAK's average weeknight price), 2 December 2026",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.kayak.com/Sucre-Hotels-Parador-Santa-Maria-La-Real.160502.ksp",
-   "evidence": "Average price (weeknight) Average price (weekend night) September November $81",
-   "note": ""
-  },
-  {
    "id": "where-to-stay-bolivia:9175707b08d8",
    "slug": "where-to-stay-bolivia",
    "path": "description",
@@ -6052,48 +5986,48 @@
    "note": "description"
   },
   {
-   "id": "where-to-stay-bolivia:fd0ae8b5a261",
+   "id": "where-to-stay-bolivia:10e0b027eda1",
    "slug": "where-to-stay-bolivia",
    "path": "answer",
-   "sentence": "Book three nights in La Paz, two before Lake Titicaca and one after it, in the historic centre or in Sopocachi; one night in Copacabana; two in Uyuni town on either side of a salt-flat day; one in Potosí’s colonial centre; and the last two in Sucre near Plaza 25 de Mayo.",
+   "sentence": "Book three nights in La Paz, two before Lake Titicaca and one after it, in the historic centre or in Sopocachi; two in Copacabana, so the bus back runs in daylight; two in Uyuni town on either side of a salt-flat day; one in Potosí’s colonial centre; and the last night in Sucre near Plaza 25 de Mayo.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
-   "evidence": "5:45pm - 6:00pm Bus sale rumbo a La Paz",
-   "note": "Night split follows the route; Rossy full day between the Uyuni nights; ALC: Plaza 25 de Mayo."
+   "source": "https://www.ticketsbolivia.com/travel-by-bus/copacabana-la_paz.php",
+   "evidence": "Direct buses from Copacabana to La Paz leave from the main square on Plaza Sucre from 1:30pm",
+   "note": "Night split from the route; NAABOL Alcantarí: Plaza 25 de Mayo."
   },
   {
-   "id": "where-to-stay-bolivia:2f75840fbfd8",
+   "id": "where-to-stay-bolivia:8a859f3c64cb",
    "slug": "where-to-stay-bolivia",
    "path": "answer",
-   "sentence": "Book the Uyuni nights and the La Paz–Uyuni flight first, then the rest in route order.",
+   "sentence": "Book the La Paz–Uyuni flight and the Uyuni nights first, then the rest in route order.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "booking advice"
+   "note": "booking order"
   },
   {
-   "id": "where-to-stay-bolivia:3f52ed44b2a2",
+   "id": "where-to-stay-bolivia:a35e8c14e85c",
    "slug": "where-to-stay-bolivia",
    "path": "answer",
-   "sentence": "Two prices to know: the regulator caps the La Paz–Uyuni flight at **BOB 1,445**, and the official taxi from central Sucre to Alcantarí airport is **BOB 80**.",
-   "kind": "number",
+   "sentence": "Two prices for a room for two, a night: **BOB 120 to BOB 470** at the budget picks priced in bolivianos, and **about USD 48 to USD 75** at most mid-range ones.",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "La Paz (LPB) - Sucre (SRE) 773 15 788",
-   "note": "La Paz (LPB) - Uyuni (UYU) 1.430 15 1.445; Chuquisaca: taxi 80 bolivianos desde el centro."
+   "source": "https://www.rossyuyuni.com/",
+   "evidence": "Pareja 120 Bs / noche · 2 personas",
+   "note": "Gloria Copacabana Bs. 470 (top of the BOB-priced budget picks); KAYAK El Museo $48 and Las Tholas $75 (mid-range range)."
   },
   {
-   "id": "where-to-stay-bolivia:61a91f63f7ea",
+   "id": "where-to-stay-bolivia:b2d0f397e891",
    "slug": "where-to-stay-bolivia",
-   "path": "sections[0].paragraphs[0]",
-   "sentence": "A flight or a ten-hour coach takes you to Uyuni for two nights, with a one-day salt-flat trip between them, and a morning coach carries you on to Potosí for one night, another to Sucre for the last two.",
-   "kind": "time",
+   "path": "season",
+   "sentence": "December to April is the rainy season at Uyuni, when water turns the salt flat into a mirror and can close some routes; May to November is dry.",
+   "kind": "date",
    "verdict": "ok",
-   "source": "https://todoturismo.bo/en/trips-faq-2/",
-   "evidence": "How many hours does the trip take? A.- 10 hours",
-   "note": "Mirrorland Diana Tour Uyuni-Potosí 09:00-13:00; Tickets Bolivia Potosí-Sucre."
+   "source": "https://www.rossyuyuni.com/tours/",
+   "evidence": "Con lluvia · dic–abr Rainy · Dec–Apr Época seca · may–nov Dry · May–Nov",
+   "note": "Efecto espejo; Algunas rutas cambian ... cuando hay mucha agua."
   },
   {
    "id": "where-to-stay-bolivia:5e393914fbc1",
@@ -6107,59 +6041,59 @@
    "note": "Each stop booked separately is advice."
   },
   {
-   "id": "where-to-stay-bolivia:a0bf8d7b06d7",
+   "id": "where-to-stay-bolivia:b6b36ab5bbe0",
    "slug": "where-to-stay-bolivia",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "Book the Uyuni nights and the Boliviana de Aviación flight from El Alto first, because a seat on your date shapes the rest of the route; the regulator ATT caps the fare at BOB 1,445, airport charge included.",
-   "kind": "price",
+   "sentence": "Book the Boliviana de Aviación flight from El Alto to Uyuni and the Uyuni nights first, because a seat on your date shapes the rest of the route.",
+   "kind": "rule",
    "verdict": "ok",
-   "source": "https://tarifas.att.gob.bo/index.php/tarifaspizarra/tarifasRutasDepartamentalesAereo",
-   "evidence": "Valor del Billete TMR+DUA Bs15",
-   "note": "La Paz (LPB) - Uyuni (UYU) 1.430 15 1.445."
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Cheapest one-way $128 Typical prices: $129-$181 BoA",
+   "note": "BoA LPB - UYU Non-stop."
   },
   {
-   "id": "where-to-stay-bolivia:8f94f094eb20",
+   "id": "where-to-stay-bolivia:b31cdfcde32e",
    "slug": "where-to-stay-bolivia",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "Then book La Paz around the lake trip, and Potosí and Sucre last.",
+   "sentence": "Then book La Paz and Copacabana around the lake, and Potosí and Sucre last.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "booking order advice"
+   "note": "booking order"
   },
   {
-   "id": "where-to-stay-bolivia:b30a74ac87f1",
+   "id": "where-to-stay-bolivia:05a2988258ce",
    "slug": "where-to-stay-bolivia",
    "path": "sections[0].paragraphs[3]",
-   "sentence": "| Base | Nights | Where to sleep | Mid-range room for two, a night | Getting there | Best for |\n| --- | --- | --- | --- | --- | --- |\n| La Paz, historic centre | 2 + 1 | Calle Potosí and the old streets around it | Hotel Gloria La Paz, BOB 470 | Airport taxi BOB 62 in the 2018 regulated tariff, 30-45 minutes | Early lake pickups, the markets, the late bus back from the lake |\n| La Paz, Sopocachi | 2 + 1, instead of the centre | Around Plaza Isabel La Católica | El Museo Hotel Boutique, about USD 48 | Airport taxi BOB 65 to BOB 67 in the same tariff, 30-45 minutes | Restaurants, quieter streets, a longer city stay |\n| Copacabana | 1 | Avenida 16 de Julio, the lakeshore or the foot of Cerro Calvario | Hotel La Cúpula, about USD 64 | Bolivia Hop from central La Paz, 06:30 pickup, 11:00 arrival, USD 59 with the island boat | The boat to Isla del Sol and a lake sunset |\n| Uyuni | 2 | The town centre, Avenida Arce to Avenida Potosí | Hostal Terra, BOB 160 | BoA flight from El Alto, capped at BOB 1,445; Todo Turismo coach, 10 hours | Salt-flat jeep departures |\n| Potosí | 1 | The colonial centre near the main square | Hotel Santa Teresa, about USD 54 | Diana Tour coach from Uyuni, 09:00 to 13:00, USD 9 | The mint and the old city |\n| Sucre | 2 | The historic centre near Plaza 25 de Mayo | Hotel Villa Antigua, about USD 57 | Alcantarí airport taxi BOB 80; minibus BOB 15 | The Casa de la Libertad and the flight home |",
+   "sentence": "| Base | Nights | Where to sleep | Mid-range room for two, a night | Getting there | Best for |\n| --- | --- | --- | --- | --- | --- |\n| La Paz, historic centre | 2 + 1 | Calle Potosí and the old streets around it | Hotel Gloria La Paz, BOB 470 | Airport taxi about BOB 62 on the 2018 regulated tariff, 30-45 minutes | The sights, the markets, a first night near everything |\n| La Paz, Sopocachi | 2 + 1, instead of the centre | Around Plaza Isabel La Católica | El Museo Hotel Boutique, about USD 48 | Airport taxi about BOB 65 to BOB 67 on the same tariff, 30-45 minutes | Restaurants, quieter streets, a longer city stay |\n| Copacabana | 2 | Avenida 16 de Julio, the lakeshore or the foot of Cerro Calvario | Hotel La Cúpula, about USD 64 | Direct bus from the La Paz Bus Terminal, 07:00 to 11:00, USD 7, plus BOB 2 at Tiquina | Isla del Sol, a lake sunset, a daylight bus back |\n| Uyuni | 2 | The town centre, Avenida Arce to Avenida Potosí | Las Tholas Hotel, about USD 75 | BoA flight from El Alto; Todo Turismo coach, 10 hours | Salt-flat jeep departures |\n| Potosí | 1 | The colonial centre near the main square | Hotel Santa Teresa, about USD 54 | Diana Tour coach from Uyuni, 09:00 to 13:00, USD 9 | The mint and the old city |\n| Sucre | 1 | The historic centre near Plaza 25 de Mayo | Hotel Villa Antigua, about USD 57 | Trans Emperador coach from Potosí, 14:00 to 18:00, USD 7 | The Casa de la Libertad and the flight home |",
    "kind": "price",
    "verdict": "ok",
    "source": "https://att.gob.bo/sites/default/files/archivos_portada/2021-08/RAR-TARIFAS%20AEROPUERTO%20-%20CIUDAD%20EL%20ALTO.pdf",
    "evidence": "Área 1 65 Área 2 67 Área 3 62",
-   "note": "Área 1 incl. Plaza Isabel La Católica, Área 2 Sopocachi, Área 3 Plaza Murillo; Tangol 30-45 min; Gloria La Paz Bs. 470; KAYAK El Museo $48, La Cúpula $64, Santa Teresa $54, Villa Antigua $57; Terra 160; HOP2 6:30am pickup, 11:00am arrival, $59; ATT 1.445; Todo Turismo 10 hours; Mirrorland Diana Tour 09:00 13:00 9; Chuquisaca taxi 80, minibus 15."
+   "note": "Tangol 30-45 minutes; Gloria La Paz Bs. 470; KAYAK El Museo $48, La Cúpula $64, Las Tholas $75, Santa Teresa $54, Villa Antigua $57; Manco Kapac 07:00-11:00 $us 7 + 2 bolivianos Tiquina; Todo Turismo 10 hours; Diana Tour 09:00 13:00 9; Trans Emperador 14:00-18:00 $us 7."
   },
   {
-   "id": "where-to-stay-bolivia:0c390941b13e",
+   "id": "where-to-stay-bolivia:f4d41852a7c1",
    "slug": "where-to-stay-bolivia",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "It suits the first two nights and the night after the lake: Bolivia Hop collects from central hotels between 06:30 and 07:00 for the Copacabana trip and drops its passengers back at central hotels at about 22:30.",
+   "sentence": "It suits the first two nights and the night after the lake; the direct Copacabana buses leave from the city’s Bus Terminal at 07:00, so ask the hotel to order a radio taxi for the early start.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
-   "evidence": "Recojo a hoteles/hosteles céntricos en La Paz.",
-   "note": "6:30am - 7:00am; 10:30pm Llegada a La Paz, traslado a todos los hoteles/hostales céntricos."
+   "source": "https://www.ticketsbolivia.com/travel-by-bus/la_paz-copacabana.php",
+   "evidence": "Direct buses from La Paz to Copacabana leave from the Bus Terminal in the mornings every day.",
+   "note": "Manco Kapac 07:00; Canada/Germany recommend radio taxis."
   },
   {
-   "id": "where-to-stay-bolivia:031cf16f459b",
+   "id": "where-to-stay-bolivia:48e9da7d70c1",
    "slug": "where-to-stay-bolivia",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "From El Alto airport, the regulator’s taxi tariff to the centre, set in 2018 and valid at any hour, is BOB 62; taxis have no meters, so agree the fare before you get in.",
+   "sentence": "From El Alto airport, a taxi to the centre costs about BOB 62 on the regulator’s 2018 tariff; taxis have no meters, so agree the fare before you get in.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://att.gob.bo/sites/default/files/archivos_portada/2021-08/RAR-TARIFAS%20AEROPUERTO%20-%20CIUDAD%20EL%20ALTO.pdf",
    "evidence": "aplicable las 24 horas del día",
-   "note": "Área 3 (Plaza Murillo) 62; resolution La Paz, 26 de Junio de 2018; Canada: taxis are not equipped with meters."
+   "note": "Área 3 62; La Paz, 26 de Junio de 2018; Canada: taxis are not equipped with meters."
   },
   {
    "id": "where-to-stay-bolivia:4793025dac4f",
@@ -6195,10 +6129,10 @@
    "note": "Hotel 5 estrellas en La Paz; Suite Estandar Bs. 1400; C. Potosí Nro. 920."
   },
   {
-   "id": "where-to-stay-bolivia:79b2b60efde6",
+   "id": "where-to-stay-bolivia:93000f88cca1",
    "slug": "where-to-stay-bolivia",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "The same airport taxi tariff gives BOB 67 to Sopocachi and BOB 65 to Plaza Isabel La Católica, where the airport minibus also ends.",
+   "sentence": "The same airport taxi tariff gives about BOB 67 to Sopocachi and BOB 65 to Plaza Isabel La Católica, where the airport minibus also ends.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://att.gob.bo/sites/default/files/archivos_portada/2021-08/RAR-TARIFAS%20AEROPUERTO%20-%20CIUDAD%20EL%20ALTO.pdf",
@@ -6261,37 +6195,37 @@
    "note": "El Calvario: algunas de las mejores vistas panorámicas ... especialmente al momento del atardecer."
   },
   {
-   "id": "where-to-stay-bolivia:5ca00fd93979",
+   "id": "where-to-stay-bolivia:5f4763965e29",
    "slug": "where-to-stay-bolivia",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "Sleep here rather than on the island if you want your bags and the next bus within reach: on Bolivia Hop’s two-day trip the island boat leaves at 12:30 the next day from Restaurante Taypi Uta, opposite the White Anchor, and the bus back to La Paz leaves Hotel Gloria at 17:45–18:00.",
-   "kind": "time",
+   "sentence": "Two nights give a whole day for the island and a daylight road both ways: the direct bus from the La Paz Bus Terminal leaves at 07:00 and is due at 11:00, and on the third day the 13:30 direct bus from Plaza Sucre is due in La Paz at 17:30, each USD 7, plus BOB 2 for the Tiquina strait on the way out.",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://bushop.com/bolivia/es/passes/2-day-trip-from-la-paz-night-copacabana/",
-   "evidence": "con salida desde el Restaurante Taypi Uta (frente a la Ancla Blanca)",
-   "note": "12:30pm boat; 5:45pm - 6:00pm Bus sale rumbo a La Paz (salida desde Hotel Gloria)."
+   "source": "https://www.ticketsbolivia.com/travel-by-bus/la_paz-copacabana.php",
+   "evidence": "Manco Kapac 07:00 AM 11:00 AM Normal bus $us 7",
+   "note": "Tiquina 2 bolivianos; Copacabana–La Paz 13:30 PM 17:30 PM $us 7."
   },
   {
-   "id": "where-to-stay-bolivia:15166cdbfd92",
+   "id": "where-to-stay-bolivia:d9787205545a",
    "slug": "where-to-stay-bolivia",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "That bus arrives at about 22:30, so most of the road is driven after dark; for a daylight return, book a second night and take the 13:30 direct bus from Plaza Sucre, due in La Paz at 17:30.",
-   "kind": "time",
+   "sentence": "Avoid the evening buses that reach La Paz after dark, since Germany advises against road travel at night.",
+   "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.ticketsbolivia.com/travel-by-bus/copacabana-la_paz.php",
-   "evidence": "Direct buses from Copacabana to La Paz leave from the main square on Plaza Sucre from 1:30pm",
-   "note": "HOP2 10:30pm Llegada a La Paz; 13:30 PM 17:30 PM."
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
+   "evidence": "Vermeiden Sie Nachtfahrten, insbesondere wegen der erhöhten Unfallgefahr.",
+   "note": "Bolivia Hop two-day tour bus 5:45pm, 10:30pm La Paz."
   },
   {
-   "id": "where-to-stay-bolivia:d71766e13d30",
+   "id": "where-to-stay-bolivia:323a7f06bb9e",
    "slug": "where-to-stay-bolivia",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "The budget pick, **Hotel Gloria Copacabana**, on Avenida 16 de Julio, is where the La Paz bus stops; its heated rooms with private bathroom cost BOB 470 for a double or matrimonial room with breakfast on its own site.",
+   "sentence": "The budget pick, **Hotel Gloria Copacabana**, on Avenida 16 de Julio, has heated rooms with private bathroom at BOB 470 for a double or matrimonial room with breakfast on its own site.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://copacabana.hotelgloriatravel.com/",
    "evidence": "Habitación Simple o Doble - Incluye desayuno Bs. 470",
-   "note": "baño privado ... calefacción; HOP2 'te dejamos en el Hotel Gloria'; contactos: Avenida 16 de Julio."
+   "note": "baño privado ... calefacción; contactos: Avenida 16 de Julio."
   },
   {
    "id": "where-to-stay-bolivia:7aa2945329dd",
@@ -6360,15 +6294,15 @@
    "note": "Pareja 120 Bs / noche; baño compartido; Ducha caliente las 24 horas; Uso de la cocina compartida; Tours al Salar."
   },
   {
-   "id": "where-to-stay-bolivia:f16d593f90ee",
+   "id": "where-to-stay-bolivia:745ebf322571",
    "slug": "where-to-stay-bolivia",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "The mid-range pick, **Hostal Terra**, on Avenida Arce between Potosí and Ferroviaria, lists a double with private bathroom and breakfast at BOB 160 and keeps luggage while you are on the salt.",
-   "kind": "number",
+   "sentence": "The mid-range pick, **Las Tholas Hotel**, on Calle Ferroviaria between Loa and Colombia, is a three-star hotel of 15 rooms with a buffet breakfast, at about USD 75 a night on booking sites.",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://www.casadelturista.com/hostal/",
-   "evidence": "Dir. Av. Arce entre Potosí y Ferroviaria",
-   "note": "Habitación Doble 160 Bs.; Desayuno Baño privado ... Guarda equipaje."
+   "source": "https://www.kayak.com/Uyuni-Hotels-Las-Tholas-Hotel.2618061.ksp",
+   "evidence": "Las Tholas Hotel offers 15 accommodations",
+   "note": "3 stars; Ferroviaria Entre Loa Y Colombia; Free buffet breakfast; Average price (weeknight) $75."
   },
   {
    "id": "where-to-stay-bolivia:82babf9df812",
@@ -6382,14 +6316,36 @@
    "note": "Piscina climatizada; piscina bajo techo y sauna; Recepción 24/7; KAYAK $185."
   },
   {
-   "id": "where-to-stay-bolivia:2ca7164a9de7",
+   "id": "where-to-stay-bolivia:0bb5c4534ed1",
    "slug": "where-to-stay-bolivia",
-   "path": "sections[5].paragraphs[0]",
-   "sentence": "It sits high: La Casona gives its own height as 4,100 m.",
+   "path": "sections[4].paragraphs[2]",
+   "sentence": "For a night on the salt itself, swap the second town night for **Hotel Palacio de Sal** in Colchani, on the shore of the Salar 25 km from Uyuni.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.hotelpotosi.com/",
-   "evidence": "Hostal La Casona emplazada sobre 4.100 metros sobre el nivel del mar",
+   "source": "https://palaciodesal.com.bo/en/",
+   "evidence": "Located 25 km from Uyuni, on the shores of the Salar de Uyuni",
+   "note": "Spanish room page footer: A orillas del Salar de Uyuni, Colchani."
+  },
+  {
+   "id": "where-to-stay-bolivia:00721128b931",
+   "slug": "where-to-stay-bolivia",
+   "path": "sections[4].paragraphs[2]",
+   "sentence": "Its standard rooms have ceilings, walls and beds built entirely of salt, with central heating and electric blankets, at about USD 397 a night for two on booking sites.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://palaciodesal.com.bo/es/habitacion/ukhu-standard/",
+   "evidence": "Mantas eléctricas",
+   "note": "'techo, las paredes y las camas están construidas íntegramente de sal'; Calefacción central; KAYAK Average price (weeknight) $397."
+  },
+  {
+   "id": "where-to-stay-bolivia:ba561d60de51",
+   "slug": "where-to-stay-bolivia",
+   "path": "sections[5].paragraphs[0]",
+   "sentence": "It sits at 4,090 m, so take the first afternoon slowly.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://travelhealthpro.org.uk/country/30/bolivia",
+   "evidence": "Potosi city 4,090m, La Paz 3,630m",
    "note": ""
   },
   {
@@ -6448,6 +6404,17 @@
    "note": "Ciudad Blanca; Plaza 25 de Mayo, la Catedral y la Casa de la Libertad."
   },
   {
+   "id": "where-to-stay-bolivia:e7a99144064d",
+   "slug": "where-to-stay-bolivia",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "The Trans Emperador coach from Potosí leaves at 14:00 and is due at 18:00, so one night leaves the next morning for the Casa de la Libertad and the white churches before the flight from Alcantarí; add a night for a full day.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.ticketsbolivia.com/travel-by-bus/potosi-sucre.php",
+   "evidence": "Trans Emperador 14:00 PM 18:00 PM Normal bus $us 7",
+   "note": "Rest is advice."
+  },
+  {
    "id": "where-to-stay-bolivia:ab4d4be8a22f",
    "slug": "where-to-stay-bolivia",
    "path": "sections[6].paragraphs[0]",
@@ -6492,15 +6459,15 @@
    "note": "Bolivar 625; only 1 block from 25 de Mayo Square; Spa facilities; Boasting 4-poster beds; a rooftop bar with great cocktails; Average price (weeknight) $81."
   },
   {
-   "id": "where-to-stay-bolivia:3d43dbc21f7b",
+   "id": "where-to-stay-bolivia:6c6caee484d0",
    "slug": "where-to-stay-bolivia",
    "path": "sections[7].paragraphs[1]",
-   "sentence": "Germany also advises against road travel at night.",
-   "kind": "rule",
+   "sentence": "If your international fare ends at Viru Viru in Santa Cruz, sleep there before the flight to La Paz: the **Hampton by Hilton** in Equipetrol, at Avenida San Martín and Calle E, about 14 km from the airport, includes breakfast, at about USD 102 a night for two on booking sites.",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/bolivien-node/boliviensicherheit-213428",
-   "evidence": "Vermeiden Sie Nachtfahrten, insbesondere wegen der erhöhten Unfallgefahr.",
-   "note": ""
+   "source": "https://www.kayak.com/Santa-Cruz-de-la-Sierra-Hotels-Hampton-by-Hilton-Santa-Cruz-Equipetrol-Bolivia.867708.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) March September $102",
+   "note": "San Martin Avenue Esq Street E; 9 miles from Santa Cruz de la Sierra Viru Viru Intl (about 14 km); Free buffet breakfast; Equipetrol."
   },
   {
    "id": "where-to-stay-bolivia:5720871feea0",
@@ -6547,15 +6514,15 @@
    "note": "Night before and night back in town."
   },
   {
-   "id": "where-to-stay-bolivia:33e22b30c925",
+   "id": "where-to-stay-bolivia:73dea7926490",
    "slug": "where-to-stay-bolivia",
    "path": "faqs[5].a",
-   "sentence": "By the authorised taxi, BOB 80 from the centre, or by the Tu Lobo minibus from Las Plantitas, BOB 15 a person.",
+   "sentence": "Palacio de Sal stands on the shore of the salt flat at Colchani, 25 km from Uyuni, with rooms built of salt.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://chuquisaca.gob.bo/portal/2026/07/31/gobernacion-garantizo-el-servicio-legal-de-transporte-entre-sucre-y-el-aeropuerto-alcantari-con-tarifas-oficiales/",
-   "evidence": "el servicio de taxi tenía un costo de 80 bolivianos desde el centro de la ciudad",
-   "note": "minibús 15 bolivianos por persona, Las Plantitas."
+   "source": "https://palaciodesal.com.bo/en/",
+   "evidence": "Located 25 km from Uyuni, on the shores of the Salar de Uyuni",
+   "note": "Colchani; rooms built of salt (room page)."
   },
   {
    "id": "where-to-stay-bolivia:852e823823de",
@@ -6624,6 +6591,17 @@
    "note": "Deluxe Desde $ 85."
   },
   {
+   "id": "where-to-stay-bolivia:1b0c068efd36",
+   "slug": "where-to-stay-bolivia",
+   "path": "hotelBases[2].hotels[0].note",
+   "sentence": "A hotel on Avenida 16 de Julio, with heated rooms and breakfast included.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://copacabana.hotelgloriatravel.com/",
+   "evidence": "Habitación Matrimonial - Incluye desayuno Bs. 470",
+   "note": "calefacción; Avenida 16 de Julio (contactos)."
+  },
+  {
    "id": "where-to-stay-bolivia:07166ab52ddc",
    "slug": "where-to-stay-bolivia",
    "path": "hotelBases[2].hotels[0].rate",
@@ -6679,14 +6657,25 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-bolivia:d3a05d3400f5",
+   "id": "where-to-stay-bolivia:f827e017e349",
+   "slug": "where-to-stay-bolivia",
+   "path": "hotelBases[3].hotels[1].note",
+   "sentence": "A three-star hotel of 15 rooms with a buffet breakfast.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Uyuni-Hotels-Las-Tholas-Hotel.2618061.ksp",
+   "evidence": "Las Tholas Hotel offers 15 accommodations",
+   "note": "3 stars; Free buffet breakfast."
+  },
+  {
+   "id": "where-to-stay-bolivia:e507ba015533",
    "slug": "where-to-stay-bolivia",
    "path": "hotelBases[3].hotels[1].rate",
-   "sentence": "BOB 160 a night for a double on the hotel’s own site, 2 December 2026",
-   "kind": "date",
+   "sentence": "About USD 75 a night for two on booking sites (KAYAK’s average weeknight price for this hotel), 2 December 2026",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://www.casadelturista.com/hostal/",
-   "evidence": "Habitación Doble 160 Bs. p/ noche",
+   "source": "https://www.kayak.com/Uyuni-Hotels-Las-Tholas-Hotel.2618061.ksp",
+   "evidence": "Average price (weeknight) July November $75",
    "note": ""
   },
   {
