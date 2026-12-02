@@ -4517,7 +4517,7 @@
    "path": "description",
    "sentence": "Who enters Colombia without a visa, how long you can stay, Check-Mig, the Canadian entry charge, extensions, customs, yellow fever and the land and sea borders.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -4528,10 +4528,10 @@
    "path": "intro",
    "sentence": "Most visitors from Europe, North America, Australia and New Zealand reach Colombia with a passport and a ticket home: no visa, no fee and no compulsory form.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "'North America' includes Canada, whose citizens pay COP 270,000 (Resolution 0599); rewritten to the US."
   },
   {
    "id": "entry-colombia:0d6314dbb48d",
@@ -4539,7 +4539,7 @@
    "path": "intro",
    "sentence": "The details that change a trip sit around that, from Canada's entry charge and the yellow-fever rules for parks to the extension and the land borders.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -4550,10 +4550,10 @@
    "path": "answer",
    "sentence": "Passports from the UK, Ireland, every EU state, the US, Canada, Australia, New Zealand, Japan and most of Latin America need no visa for a tourist visit.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5488_2022.htm",
+   "evidence": "Reino Unido de la Gran Bretaña e Irlanda del Norte",
+   "note": "List A of Article 3 includes all 27 EU states, the UK, the US, Canada, Australia, New Zealand, Japan and most Latin American states."
   },
   {
    "id": "entry-colombia:a1a08e07699a",
@@ -4561,9 +4561,9 @@
    "path": "answer",
    "sentence": "The Migración Colombia officer at the airport grants the stay, normally up to 90 days.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "The immigration officer will determine the permitted length of your stay when you enter Colombia. As a tourist, you may be granted a stay up to 90 days.",
    "note": ""
   },
   {
@@ -4572,9 +4572,9 @@
    "path": "answer",
    "sentence": "Bring a passport valid on entry (six months beyond your departure is recommended) and an onward or return ticket.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/entry-requirements",
+   "evidence": "recommend your passport has an ‘expiry date’ at least 6 months after the date you plan to leave",
    "note": ""
   },
   {
@@ -4583,10 +4583,10 @@
    "path": "answer",
    "sentence": "Before you fly, fill in the free Check-Mig form between 72 hours and one hour before departure: Migración calls it optional, Canada tells its citizens they must, and it shortens the interview.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+   "evidence": "de uso no obligatorio que permite a los viajeros precargar la información relacionada con su viaje hasta con 72 horas de anticipación, o hasta una hora antes del mismo",
+   "note": "Canada: \"You must complete a free electronic immigration form (Check-Mig)\"; shortens interview: \"se agiliza sustancialmente la entrevista\"."
   },
   {
    "id": "entry-colombia:87ce9a00294f",
@@ -4594,10 +4594,10 @@
    "path": "answer",
    "sentence": "Two charges to know: Canadians pay **COP 270,000** on arrival in 2026, and an extension beyond the first permit costs **COP 150,000** (free for EU and Ecuadorian citizens).",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_0599_2026.htm",
+   "evidence": "PERMISO TEMPORAL DE PERMANENCIA (PTP) - PRÓRROGA $150.000",
+   "note": "Same resolution: Canadians COP 270,000; exemptions for EU and Ecuador citizens."
   },
   {
    "id": "entry-colombia:83dcd83cdaef",
@@ -4605,10 +4605,10 @@
    "path": "answer",
    "sentence": "Declare cash over USD 10,000, and fly in rather than cross by land.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/colombie/conseils-aux-voyageurs-securite",
+   "evidence": "Il est formellement déconseillé d’entrer en Colombie par voie terrestre",
+   "note": "DIAN: cash over USD 10,000 declared."
   },
   {
    "id": "entry-colombia:0c3ea7011ef8",
@@ -4616,10 +4616,10 @@
    "path": "duration",
    "sentence": "Check-Mig 72 hours to one hour before the flight; extensions five working days before the permit ends",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga",
+   "evidence": "La solicitud debe realizarse 5 días hábiles antes del vencimiento del PIP.",
+   "note": "Check-Mig window from the Check-Mig page."
   },
   {
    "id": "entry-colombia:d5debbe7989a",
@@ -4627,10 +4627,10 @@
    "path": "season",
    "sentence": "All year; the Canadian charge and extension fee are reset each year.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "You must pay an entry fee upon arrival in Colombia. The fee is updated annually.",
+   "note": "Extension fee: Migración publishes a yearly tariff (\"Tarifa 2026\")."
   },
   {
    "id": "entry-colombia:d3a5752ffe24",
@@ -4638,7 +4638,7 @@
    "path": "sections[0].title",
    "sentence": "Who can visit without a visa",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -4649,9 +4649,9 @@
    "path": "sections[0].paragraphs[0]",
    "sentence": "Colombia's foreign ministry (Cancillería) keeps the list of passports that need no visa for a short visit, in Article 3 of Resolution 5488 of 2022, last amended in 2026.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5488_2022.htm",
+   "evidence": "Literal modificado por el artículo 4 de la Resolución 12189 de 2026",
    "note": ""
   },
   {
@@ -4660,10 +4660,10 @@
    "path": "sections[0].paragraphs[0]",
    "sentence": "A short visit is one that earns no payment, salary or fee in Colombia: tourism, visiting friends, a conference or a business meeting.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "softened",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "The page defines short stay as under 90 days without payment; the examples (friends, conference, business meeting) are not on it. Examples dropped."
   },
   {
    "id": "entry-colombia:8a4cf924ff74",
@@ -4671,9 +4671,9 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "A second group may enter without a visa only on a condition.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5488_2022.htm",
+   "evidence": "NACIONALES DE ESTADOS CON EXENCIÓN CONDICIONADA DE VISA PARA ACTIVIDADES DE CORTA ESTANCIA",
    "note": ""
   },
   {
@@ -4682,10 +4682,10 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "Citizens of China, India, Thailand, Vietnam, Cambodia, Myanmar, Taiwan and Nicaragua qualify if they hold a residence permit for a Schengen state or the US, or a Schengen or US visa still valid for at least 180 days on the day they arrive.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5488_2022.htm",
+   "evidence": "si son titulares de permiso de residencia vigente en un Estado miembro del “Espacio Schengen” o en los Estados Unidos de América; o si son titulares de visa Schengen o visa de los Estados Unidos de América con una vigencia mínima de ciento ochenta (180) días al momento de ingreso",
+   "note": "List C: Cambodia, India, Nicaragua, Myanmar, China, Thailand, Taiwan, Vietnam."
   },
   {
    "id": "entry-colombia:853e41bc3410",
@@ -4693,10 +4693,10 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "Foreigners with permanent residence in Chile, Peru or Mexico (the Pacific Alliance) or in an Andean Community state may also be admitted without a visa for a short visit.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/instructivos/requisitos-de-entrada-y-salida-del-pais",
+   "evidence": "titulares de permiso o autorización de residencia permanente en algún Estado Miembro de la Alianza del Pacífico (Chile, Perú y México)",
+   "note": "Andean Community: Resolution 5488 Article 5."
   },
   {
    "id": "entry-colombia:f8f374bc0418",
@@ -4704,10 +4704,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "Everyone else applies online through Cancillería's visa platform before travelling; there is no visa on arrival.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "softened",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "\"No visa on arrival\" is not stated on the cited pages; sentence rewritten to the online application."
   },
   {
    "id": "entry-colombia:388d24ccd1e8",
@@ -4715,10 +4715,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "You pay a study fee within ten calendar days of creating the application, the authority has up to 30 calendar days to decide, and if the visa is approved you pay the issuance fee within another ten days and receive an electronic visa by email.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/abece-de-visas",
+   "evidence": "tendrá hasta treinta (30) días calendario para emitir el pronunciamiento",
+   "note": "Study fee within ten calendar days; issuance fee within ten days; e-visa by email: same page."
   },
   {
    "id": "entry-colombia:f374ad22faa5",
@@ -4726,9 +4726,9 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "Any paid work in Colombia needs a visa whatever your passport.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/instructivos/requisitos-de-entrada-y-salida-del-pais",
+   "evidence": "Toda actividad remunerada requiere visa, independiente de la nacionalidad",
    "note": ""
   },
   {
@@ -4737,7 +4737,7 @@
    "path": "sections[1].title",
    "sentence": "Passport, ticket and how long you can stay",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -4748,9 +4748,9 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "Your passport must be valid when you arrive; Colombian immigration recommends at least six months beyond the day you plan to leave.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/entry-requirements",
+   "evidence": "To enter Colombia, your passport must be valid on entry. However, Colombian immigration authorities recommend",
    "note": ""
   },
   {
@@ -4759,9 +4759,9 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "Migración Colombia asks foreign visitors for an onward or return ticket and, where the officer requests it, proof that you can pay for your stay.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/instructivos/requisitos-de-entrada-y-salida-del-pais",
+   "evidence": "tiquete de viaje de salida y demostrar solvencia económica, según corresponda",
    "note": ""
   },
   {
@@ -4770,9 +4770,9 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "The UK government adds that the onward ticket should fall within 90 days.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/entry-requirements",
+   "evidence": "You must be able to show an onward or return ticket valid within the 90-day period.",
    "note": ""
   },
   {
@@ -4781,10 +4781,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "The officer decides how long you may stay and records it as a Permiso de Ingreso y Permanencia (PIP), the entry and stay permit.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga",
+   "evidence": "habiendo utilizado previamente un Permiso de Ingreso y Permanencia (PIP)",
+   "note": "Officer decides: Canada \"The immigration officer will determine the permitted length of your stay\"."
   },
   {
    "id": "entry-colombia:6196fe38a5d9",
@@ -4792,9 +4792,9 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "For tourism it is normally up to 90 calendar days.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "As a tourist, you may be granted a stay up to 90 days.",
    "note": ""
   },
   {
@@ -4803,9 +4803,9 @@
    "path": "sections[1].paragraphs[2]",
    "sentence": "Dual nationals must enter and leave as Colombians, with a Colombian passport or citizenship card (cédula), under Law 2332 of 2023.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/instructivos/requisitos-de-entrada-y-salida-del-pais",
+   "evidence": "deberá ingresar y salir del territorio nacional identificándose como colombiano. De acuerdo con lo establecido en la Ley 2332 de 2023",
    "note": ""
   },
   {
@@ -4814,9 +4814,9 @@
    "path": "sections[1].paragraphs[2]",
    "sentence": "Officers may let a dual national in on a foreign passport, but Canada notes they then stamp it with a note that you must leave on Colombian documents.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "they will stamp their foreign passport indicating that they must leave using Colombian documents",
    "note": ""
   },
   {
@@ -4825,9 +4825,9 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "Check-Mig is Migración Colombia's free online pre-registration.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+   "evidence": "El servicio de CheckMig es completamente gratuito.",
    "note": ""
   },
   {
@@ -4836,10 +4836,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "You can file it from 72 hours to one hour before your flight, in Spanish, English or French: choose entry or exit, the airport or border post, then give your flight, passport details, contact details, the address where you will stay and a short health declaration.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+   "evidence": "seleccionando su idioma de preferencia (español, inglés o francés), e indicando el medio de transporte y el tipo de registro (ingreso o salida de Colombia)",
+   "note": "Data: flight, biographical, contact, lodging, health status on the same page."
   },
   {
    "id": "entry-colombia:eb424583362f",
@@ -4847,10 +4847,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "It takes two to five minutes and a confirmation arrives by email; keep it on your phone to show at the desk.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+   "evidence": "El registro se completa en pocos minutos y la confirmación del prerregistro llega de forma casi inmediata al correo electrónico",
+   "note": "Confirmation by email 'que puede presentar durante el control'."
   },
   {
    "id": "entry-colombia:140613d09ccc",
@@ -4858,10 +4858,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "Migración describes the form as optional and says it speeds up the interview; Canada tells its citizens it is required, so fill it in either way.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+   "evidence": "se agiliza sustancialmente la entrevista con el oficial de migración",
+   "note": "Canada: \"You must complete a free electronic immigration form (Check-Mig)\"."
   },
   {
    "id": "entry-colombia:c98afbbd2c9b",
@@ -4869,10 +4869,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "At El Dorado in Bogotá and the other international airports you queue for a Migración officer, who checks the passport, interviews you briefly and records the permit.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+   "evidence": "se agiliza sustancialmente la entrevista con el oficial de migración",
+   "note": "Interview by the immigration officer; the officer determines the stay (Canada)."
   },
   {
    "id": "entry-colombia:02670d0a25d1",
@@ -4880,9 +4880,9 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "Then you collect your bags and pass the customs (DIAN) control point before the inspection belts, where you hand over a Form 530 only if one of the cases in the customs section below applies.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
+   "evidence": "todo viajero deberá pasar por el puesto de control que establezca la autoridad aduanera, ubicado antes de las bandas de revisión",
    "note": ""
   },
   {
@@ -4891,10 +4891,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "Searches for drugs are thorough: officers may open your bags, fingerprint you or send you for an X-ray, and most customs staff speak only Spanish.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "Most airport customs inspectors only speak Spanish.",
+   "note": "Same page: search you and your luggage, fingerprint you, X-ray inspection."
   },
   {
    "id": "entry-colombia:da81db87cf87",
@@ -4902,10 +4902,10 @@
    "path": "sections[2].paragraphs[2]",
    "sentence": "Leaving is quicker: foreign adults may use the Biomig iris gates to depart, without registering beforehand, at the airports of Bogotá, Medellín (Rionegro), Cartagena, Cali, Barranquilla and Pereira.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/biomig",
+   "evidence": "Los extranjeros, mayores de edad, pueden usar el servicio únicamente para salir del país sin registrarse previamente.",
+   "note": "Airports: El Dorado, José María Córdova (Rionegro), Rafael Núñez, Alfonso Bonilla Aragón (Cali), Ernesto Cortissoz, Matecaña."
   },
   {
    "id": "entry-colombia:3c8b582dedd9",
@@ -4913,7 +4913,7 @@
    "path": "sections[3].title",
    "sentence": "The Canadian entry charge",
    "kind": "price",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -4924,10 +4924,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "Canadian citizens pay a reciprocity charge for immigration control and verification each time they enter Colombia.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "You must pay an entry fee upon arrival in Colombia.",
+   "note": "Resolution 0599 lists it among the tariffs kept \"de acuerdo a aspectos de reciprocidad\": control y verificación migratoria a ciudadanos canadienses."
   },
   {
    "id": "entry-colombia:55acea25d356",
@@ -4935,10 +4935,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "Migración Colombia's Resolution 0599 of 2026 sets it at COP 270,000 for 2026, and the amount is reset every year.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_0599_2026.htm",
+   "evidence": "CONTROL Y VERIFICACIÓN MIGRATORIA EN EL SISTEMA PLATINUM A CIUDADANOS CANADIENSES $270.000",
+   "note": "Yearly reset: Canada \"The fee is updated annually.\""
   },
   {
    "id": "entry-colombia:de9c5c74fe34",
@@ -4946,10 +4946,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "The resolution exempts Canadians under 14 or over 79, holders of a valid Colombian visa, airport transit passengers who do not enter Colombia, and international crew.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_0599_2026.htm",
+   "evidence": "Canadienses en calidad de pasajeros que se encuentren en tránsito aeroportuario",
+   "note": "Under 14/over 79, valid visa, crew in the same article."
   },
   {
    "id": "entry-colombia:04dfd985e7c2",
@@ -4957,9 +4957,9 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "If the San Andrés, Providencia and Santa Catalina archipelago is your final destination, show the ticket to the islands at immigration and you pay nothing.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_0599_2026.htm",
+   "evidence": "se deberá demostrar en el Puesto de Control Migratorio al ingresar el ciudadano que tiene un tiquete con destino final al citado Archipiélago",
    "note": ""
   },
   {
@@ -4968,9 +4968,9 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "If you have paid and your flight is cancelled or rescheduled, the charge counts once, with no refund.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_0599_2026.htm",
+   "evidence": "su vuelo sea reprogramado o cancelado, teniéndose como un único ingreso, sin que por esta causa se generen reintegros de dinero",
    "note": ""
   },
   {
@@ -4979,10 +4979,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "Nicaraguan citizens pay a separate USD 10 charge; Migración's 2026 tariff lists no entry charge for any other nationality.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_0599_2026.htm",
+   "evidence": "RECIPROCIDAD A CIUDADANOS NICARAGÜENSES USD 10",
+   "note": "The Article 1 tariff table lists no other entry charge."
   },
   {
    "id": "entry-colombia:4d1f594870a6",
@@ -4990,9 +4990,9 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "A visa-exempt visitor who wants more time applies for a Permiso Temporal de Permanencia (PTP), the extension, before the first permit runs out.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga",
+   "evidence": "Acreditar tener un PIP vigente al momento de la solicitud.",
    "note": ""
   },
   {
@@ -5001,10 +5001,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "The 2026 fee is COP 150,000; citizens of EU states and Ecuador pay nothing.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga",
+   "evidence": "UNIÓN EUROPEA - PTP - Prórroga COP 0",
+   "note": "Tarifa 2026: $150.000; Ecuador USD 0."
   },
   {
    "id": "entry-colombia:cca610e52d7a",
@@ -5012,10 +5012,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "A tourist permit can be extended by up to 90 calendar days, and Migración counts all your days in Colombia, continuous or not, toward a ceiling of 180 days in the same calendar year.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga",
+   "evidence": "No puede exceder los 180 días calendario (continuos o discontinuos) dentro del mismo año calendario.",
+   "note": "Permiso de Turismo: hasta 90 días calendario."
   },
   {
    "id": "entry-colombia:1babf6cbf343",
@@ -5023,9 +5023,9 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "The UK government describes the limit as 180 days in any 12 months, so a stay that spans New Year is safest planned within both readings.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/entry-requirements",
+   "evidence": "you cannot remain in Colombia for more than 180 days in any 12-month period",
    "note": ""
   },
   {
@@ -5034,9 +5034,9 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "DIAN's traveller declaration, Form 530, is needed only in set cases.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
+   "evidence": "En algunos casos, debe diligenciar la “Declaración de Equipaje",
    "note": ""
   },
   {
@@ -5045,10 +5045,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "| You carry | Declare on Form 530? |\n| --- | --- |\n| Cash or monetary instruments over USD 10,000 or the equivalent, on arrival or departure | Yes; the limit applies to a family travelling together |\n| Goods other than personal effects worth over USD 2,000 | Yes, and import duty may be due |\n| Ten or more units of the same item | Yes; customs treats them as commercial |\n| Plants, animals, agricultural products or a pet | Yes |\n| Works of art, antiques or other cultural heritage | Yes |\n| Professional equipment you will take home again | Yes, to bring it in duty-free temporarily |\n| Clothes, a laptop, a phone and other personal effects | No |",
    "kind": "price",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "DIAN page: \"hasta 10 unidades de la misma clase\" are commercial (not \"ten or more\"), and it names works of art and cultural heritage but not antiques. Rows rewritten."
   },
   {
    "id": "entry-colombia:be64a8be1e87",
@@ -5056,10 +5056,10 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "Airlines hand out Form 530 on board, and the land and sea posts keep copies.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "softened",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "DIAN says airlines are obliged to provide the form; \"on board\" is not stated."
   },
   {
    "id": "entry-colombia:25d4e2b9ca42",
@@ -5067,9 +5067,9 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "On departure, a traveller carrying more than USD 10,000 fills in the form after passing immigration.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
+   "evidence": "una vez cumpla y concluya los trámites migratorios ante la autoridad competente",
    "note": ""
   },
   {
@@ -5078,10 +5078,10 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "Undeclared dutiable goods are seized, and duty-free purchases count toward the USD 5,000 traveller allowance.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
+   "evidence": "Las mercancías que el viajero compre en los depósitos francos (Duty Free) se constituyen parte del cupo",
+   "note": "USD 5,000 quota and seizure on the same page."
   },
   {
    "id": "entry-colombia:1d7393212c5a",
@@ -5089,9 +5089,9 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "Colombia's health ministry asks for the international yellow-fever certificate only from travellers arriving from Angola, the Democratic Republic of the Congo or Uganda (Circular 012 of 2025, section 2.3.1.4).",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://normograma.supersalud.gov.co/compilacion/docs/circular_minsaludps_0012_2025.htm",
+   "evidence": "Se solicitará a los viajeros que procedan de los países de Angola, República Democrática del Congo y Uganda el Certificado Internacional de Fiebre Amarilla",
    "note": ""
   },
   {
@@ -5100,9 +5100,9 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "The same circular asks foreign visitors to high-risk municipalities, or to one with an outbreak, to have been vaccinated at least ten days before, and accepts the international certificate as proof.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://normograma.supersalud.gov.co/compilacion/docs/circular_minsaludps_0012_2025.htm",
+   "evidence": "Los viajeros extranjeros o migrantes que visiten los municipios de alto riesgo o que presenten brote de fiebre amarilla deben estar previamente vacunados 10 días antes.",
    "note": ""
   },
   {
@@ -5111,10 +5111,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "Resolution 691 of 2025 requires proof of vaccination at least ten days before the visit for natural parks in high- or very-high-risk zones, and the ministry's municipal list of 31 March 2026 classed Santa Marta, the town for Tayrona, as high risk.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://jurinfo.jep.gov.co/Normograma/compilacion/docs/resolucion_minsaludps_0691_2025.htm",
+   "evidence": "Las personas que pretendan entrar a los parques naturales del país en zonas de Muy Alto y Alto Riesgo, deberán presentar antes de su ingreso el certificado",
+   "note": "Municipal list of 31 March 2026: 47001 Santa Marta Alto Riesgo."
   },
   {
    "id": "entry-colombia:ee45140dd6e5",
@@ -5122,10 +5122,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "If Tayrona or the Amazon is on your plan, get vaccinated at least ten days before you go there and carry the yellow card; our Tayrona guide gives the park's entry rules.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.minsalud.gov.co/Comunicaciones/noticias/2026/Paginas/no-ingrese-a-zonas-endemicas-de-fiebre-amarilla-sin-estar-vacunado.aspx",
+   "evidence": "Departamentos como Amazonas, Caquetá, Huila y Putumayo han sido, desde hace décadas, territorios donde el virus circula de manera permanente",
+   "note": "Ten days: Circular 012 2.3.1.4.3 and Resolution 691."
   },
   {
    "id": "entry-colombia:d427dd3f5f07",
@@ -5133,9 +5133,9 @@
    "path": "sections[7].paragraphs[0]",
    "sentence": "France formally advises against entering Colombia by land at all; the UK and Canada draw lines crossing by crossing, as below.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/colombie/conseils-aux-voyageurs-securite",
+   "evidence": "Il est formellement déconseillé d’entrer en Colombie par voie terrestre",
    "note": ""
   },
   {
@@ -5144,10 +5144,10 @@
    "path": "sections[7].paragraphs[0]",
    "sentence": "At any land, river or sea border, make sure the officer records your entry: the UK and Canada warn of a fine on departure if it is missing, and if a post is closed, go to the nearest Migración office.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/entry-requirements",
+   "evidence": "If it is not stamped, you could get a fine when you leave. If the immigration office on the border is closed, go to the nearest office of Migración Colombia",
+   "note": "Canada: \"You may be fined if you fail to obtain an entry stamp\"."
   },
   {
    "id": "entry-colombia:aa632d88537d",
@@ -5155,10 +5155,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "**Ecuador, Rumichaca bridge (Ipiales–Tulcán):** the Pan-American Highway crosses the river at the Rumichaca International Bridge, where Migración's control post in the CENAF building works 24 hours.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/acerca-de-migracion-colombia/directorios/puntos-de-atencion",
+   "evidence": "Puente Internacional Rumichaca - Edificio CENAF, Ipiales",
+   "note": "Same entry: 'Control Migratorio: 24 horas'."
   },
   {
    "id": "entry-colombia:6ad4ef2e93ec",
@@ -5166,10 +5166,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "The UK excepts the bridge and Ipiales from its warning on the Ecuador frontier, but Canada advises against non-essential travel to both, and France formally advises against the road from Cali through Popayán and Pasto to Ipiales and reports passport thefts on the Pasto–Ipiales buses.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/colombie/conseils-aux-voyageurs-securite",
+   "evidence": "Il est formellement déconseillé, d’emprunter l’axe routier reliant Cali, Popayan, Pasto et Ipiales",
+   "note": "UK: except the Rumichaca crossing and the city of Ipiales; Canada: avoid non-essential travel to the city of Ipiales and Ipiales border crossing; France: passport thefts on Pasto-Ipiales buses."
   },
   {
    "id": "entry-colombia:5fa5ba9823c2",
@@ -5177,10 +5177,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "Canada says the other Ecuadorian crossings are closed until further notice; Migración still lists San Miguel in Putumayo (06:00–18:00 daily) and Chiles (08:00–12:00 and 13:00–17:00 daily), both in areas the UK and Canada advise against.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "Most land border crossings with Ecuador are closed until further notice.",
+   "note": "Migración: San Miguel domingo a domingo 6:00-18:00; Chiles 8:00-12:00 y 13:00-17:00."
   },
   {
    "id": "entry-colombia:d379ccead133",
@@ -5188,10 +5188,10 @@
    "path": "sections[7].paragraphs[2]",
    "sentence": "**Venezuela:** the Simón Bolívar bridge at Cúcuta is staffed 24 hours and the Francisco de Paula Santander post from 05:00 to 20:00; Paraguachón in La Guajira is the northern crossing.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/acerca-de-migracion-colombia/directorios/puntos-de-atencion",
+   "evidence": "CENAF La Parada-Villa del Rosario, Puente Internacional Simón Bolívar, Cúcuta",
+   "note": "24 horas; Francisco de Paula Santander lunes a domingo 5:00-20:00; Paraguachón listed."
   },
   {
    "id": "entry-colombia:2464d213c6e6",
@@ -5199,10 +5199,10 @@
    "path": "sections[7].paragraphs[2]",
    "sentence": "The UK says not to use any Colombia–Venezuela land crossing, and advises against all but essential travel to Norte de Santander, Cúcuta included.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia",
+   "evidence": "You should not use any of the Colombia-Venezuela land crossings.",
+   "note": "all of Norte de Santander Department, including Cúcuta."
   },
   {
    "id": "entry-colombia:ab4c481a9e2f",
@@ -5210,10 +5210,10 @@
    "path": "sections[7].paragraphs[3]",
    "sentence": "The sea route runs along the Caribbean coast through Capurganá, whose Migración post opens 08:00–12:00 and 14:00–18:00 every day, and Turbo (08:00–19:00).",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/acerca-de-migracion-colombia/directorios/puntos-de-atencion",
+   "evidence": "8:00 a.m. a 7:00 p.m. domingo a domingo",
+   "note": "Turbo; Capurganá 8:00-12:00 y 2:00-6:00 domingo a domingo."
   },
   {
    "id": "entry-colombia:2273bbd367bc",
@@ -5221,10 +5221,10 @@
    "path": "sections[7].paragraphs[3]",
    "sentence": "France advises reaching Capurganá only by air and avoiding the boats from Necoclí and Turbo; Canada advises against all travel within 100 km of the Panama border except Capurganá itself, where it advises against non-essential travel.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/colombie/conseils-aux-voyageurs-securite",
+   "evidence": "Il est recommandé de rejoindre la localité de Capurgana par voie aérienne uniquement et d’éviter tout déplacement maritime depuis Necocli et Turbo",
+   "note": "Canada: avoid all travel within 100 km of the border with Panama; Capurganá in the avoid non-essential list."
   },
   {
    "id": "entry-colombia:50377afb6070",
@@ -5232,10 +5232,10 @@
    "path": "sections[7].paragraphs[3]",
    "sentence": "Migración also has sea posts at Cartagena, Santa Marta (24 hours) and San Andrés for boats arriving from abroad.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/acerca-de-migracion-colombia/directorios/puntos-de-atencion",
+   "evidence": "Carrera 1 # 10 a - 12 ​Sociedad Portuaria de Santa Marta",
+   "note": "24 horas; maritime posts at Cartagena and San Andrés also listed."
   },
   {
    "id": "entry-colombia:3c0397044335",
@@ -5243,10 +5243,10 @@
    "path": "sections[7].paragraphs[4]",
    "sentence": "**Brazil and Peru at Leticia:** at the Amazon triple frontier, Migración's river post on the Amazon at Leticia opens 08:00–17:00 from December to June and 08:00–16:00 from July to November, when low water moves the floating office; get your exit or entry recorded there before taking a boat to Tabatinga in Brazil or Santa Rosa in Peru.",
    "kind": "time",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Hours supported; 'a boat to Tabatinga' is wrong (Leticia and Tabatinga adjoin) and not on the page. Rewritten without the boat."
   },
   {
    "id": "entry-colombia:9127618b6541",
@@ -5254,9 +5254,9 @@
    "path": "sections[7].paragraphs[4]",
    "sentence": "Canada advises against non-essential travel within 20 km of the Peruvian border west of Puerto Nariño.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "Amazonas, within 20 km of the border with Peru, west of Puerto Narino",
    "note": ""
   },
   {
@@ -5265,10 +5265,10 @@
    "path": "sections[8].paragraphs[0]",
    "sentence": "Check-Mig works for departures too, in the same 72-hour to one-hour window, and you leave on the passport you entered with.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "boarding a flight to or from Colombia",
+   "note": "Migración: leave on the same document (requisitos page)."
   },
   {
    "id": "entry-colombia:1101f5b67264",
@@ -5276,9 +5276,9 @@
    "path": "sections[8].paragraphs[0]",
    "sentence": "Airport departure tax is usually included in the ticket price.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/entry-requirements",
+   "evidence": "Departure tax is usually included in the price of the airline ticket",
    "note": ""
   },
   {
@@ -5287,9 +5287,9 @@
    "path": "sections[8].paragraphs[1]",
    "sentence": "It is sold at the boarding gate on the day you fly, and a stay under 24 hours needs none.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/entry-requirements",
+   "evidence": "you must buy a tourist card from the boarding gate, on the day of the flight. You do not need one if you’re staying less than 24 hours.",
    "note": ""
   },
   {
@@ -5298,7 +5298,7 @@
    "path": "sections[8].paragraphs[1]",
    "sentence": "Our San Andrés guide gives the 2026 amount and how to pay it.",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -5309,7 +5309,7 @@
    "path": "faqs[0].q",
    "sentence": "Do I need a visa for Colombia as a British, American, Canadian or EU citizen?",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -5320,9 +5320,9 @@
    "path": "faqs[0].a",
    "sentence": "The immigration officer grants a stay of normally up to 90 days on arrival.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/colombia",
+   "evidence": "As a tourist, you may be granted a stay up to 90 days.",
    "note": ""
   },
   {
@@ -5331,10 +5331,10 @@
    "path": "faqs[0].a",
    "sentence": "Canadians pay a COP 270,000 entry charge in 2026; the other three pay nothing.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_0599_2026.htm",
+   "evidence": "CONTROL Y VERIFICACIÓN MIGRATORIA EN EL SISTEMA PLATINUM A CIUDADANOS CANADIENSES $270.000",
+   "note": "No other entry charge for UK, US or EU citizens in the tariff."
   },
   {
    "id": "entry-colombia:852bf3582c47",
@@ -5342,10 +5342,10 @@
    "path": "faqs[1].a",
    "sentence": "Migración Colombia calls it optional and free; Canada tells its citizens they must complete it.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+   "evidence": "Servicio gratuito y en línea, de uso no obligatorio",
+   "note": "Canada: you must complete Check-Mig."
   },
   {
    "id": "entry-colombia:1a6a9087561a",
@@ -5353,9 +5353,9 @@
    "path": "faqs[1].a",
    "sentence": "It takes a few minutes between 72 hours and one hour before the flight, so fill it in.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+   "evidence": "hasta con 72 horas de anticipación, o hasta una hora antes del mismo",
    "note": ""
   },
   {
@@ -5364,7 +5364,7 @@
    "path": "faqs[2].q",
    "sentence": "Can I extend my 90 days?",
    "kind": "number",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -5375,9 +5375,9 @@
    "path": "faqs[2].a",
    "sentence": "Apply online for a PTP extension at least five working days before your permit ends.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga",
+   "evidence": "La solicitud debe realizarse 5 días hábiles antes del vencimiento del PIP.",
    "note": ""
   },
   {
@@ -5386,10 +5386,10 @@
    "path": "faqs[2].a",
    "sentence": "It costs COP 150,000 in 2026, nothing for EU and Ecuadorian citizens, and your total in Colombia cannot pass 180 days in the calendar year.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga",
+   "evidence": "No puede exceder los 180 días calendario (continuos o discontinuos) dentro del mismo año calendario.",
+   "note": "Tarifa 2026 $150.000; EU and Ecuador COP 0."
   },
   {
    "id": "entry-colombia:34e007f3fc36",
@@ -5397,9 +5397,9 @@
    "path": "faqs[3].a",
    "sentence": "Migración adds continuous and interrupted stays together toward the 180-day ceiling in the same calendar year.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga",
+   "evidence": "180 días calendario (continuos o discontinuos) dentro del mismo año calendario",
    "note": ""
   },
   {
@@ -5408,9 +5408,9 @@
    "path": "faqs[4].a",
    "sentence": "Only if you arrive from Angola, the Democratic Republic of the Congo or Uganda.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://normograma.supersalud.gov.co/compilacion/docs/circular_minsaludps_0012_2025.htm",
+   "evidence": "Se solicitará a los viajeros que procedan de los países de Angola, República Democrática del Congo y Uganda",
    "note": ""
   },
   {
@@ -5419,10 +5419,10 @@
    "path": "faqs[4].a",
    "sentence": "You do need proof of vaccination at least ten days before a visit to national parks in high-risk zones, which includes Tayrona.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://jurinfo.jep.gov.co/Normograma/compilacion/docs/resolucion_minsaludps_0691_2025.htm",
+   "evidence": "parques naturales del país en zonas de Muy Alto y Alto Riesgo",
+   "note": "Santa Marta Alto Riesgo on the 31 March 2026 list."
   },
   {
    "id": "entry-colombia:645bd0527711",
@@ -5430,10 +5430,10 @@
    "path": "faqs[5].a",
    "sentence": "Any amount, but declare more than USD 10,000 or the equivalent on DIAN's Form 530, on arrival and on departure.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
+   "evidence": "una vez cumpla y concluya los trámites migratorios",
+   "note": "Over USD 10,000 on arrival and departure: same page."
   },
   {
    "id": "entry-colombia:f0fcc66ba2bd",
@@ -5441,9 +5441,9 @@
    "path": "faqs[5].a",
    "sentence": "The limit covers a family travelling together.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Declaracion-de-viajeros-Formulario-530.aspx",
+   "evidence": "The traveler or his/her family unit enters or withdraws from the country cash",
    "note": ""
   },
   {
@@ -6167,7 +6167,7 @@
    "path": "intro",
    "sentence": "This guide gives the area for every stop, how many nights to book there, three named hotels with their typical weeknight rate, and what the ride in from the airport costs.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6178,7 +6178,7 @@
    "path": "answer",
    "sentence": "Book three nights in La Candelaria in Bogotá, three in El Poblado in Medellín and three inside Cartagena's walls, or in Getsemaní next door for less.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6189,10 +6189,10 @@
    "path": "answer",
    "sentence": "Book Cartagena first: it is the dearest base on the route.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Ananda-Hotel-Boutique.366583.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May August $278",
+   "note": "Highest weeknight average of the eighteen hotels."
   },
   {
    "id": "where-to-stay-colombia:8ed711a7df25",
@@ -6200,10 +6200,10 @@
    "path": "answer",
    "sentence": "Two prices to know: Medellín's fixed taxi fare for the run to José María Córdova airport is **COP 132,000** in 2026, and a private car from Cartagena's airport to an old-town hotel costs **COP 50,000** for up to four people.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "softened",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "The COP 50,000 car is one transfer company's own price, written as a general fact; rewritten to name it as a transfer company's price."
   },
   {
    "id": "where-to-stay-colombia:973578c2f0bd",
@@ -6211,7 +6211,7 @@
    "path": "duration",
    "sentence": "3 nights each in Bogotá, Medellín and Cartagena; 2 in Salento or Santa Marta",
    "kind": "number",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6222,7 +6222,7 @@
    "path": "season",
    "sentence": "All year; book Cartagena first.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6233,7 +6233,7 @@
    "path": "stayText",
    "sentence": "Book them in route order, Cartagena first, then compare the rooms for your dates in {places}.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6244,7 +6244,7 @@
    "path": "sections[0].paragraphs[0]",
    "sentence": "Book Cartagena first, then the rest in route order.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6255,10 +6255,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "| Base | Nights | Where to sleep | Room for two, a weeknight | From the airport | Best for |\n| --- | --- | --- | --- | --- | --- |\n| Bogotá | Three | La Candelaria | USD 58–153 | Bus M86 from doors 1 and 8 along Calle 26 and Carrera 7, COP 3,550 a ride, every 7 minutes on weekdays; or a taxi on the meter plus a COP 8,000 airport surcharge | Plaza de Bolívar, the colonial streets and Monserrate |\n| Medellín | Three | El Poblado | USD 59–177 | Taxi at the city's fixed airport fare, COP 132,000; or COMBUSES from COP 20,000 a person, 35 minutes to San Diego, then a short taxi | Restaurants, Parque Lleras and Provenza |\n| Cartagena | Three | The walled city (Centro and San Diego) | USD 120–278 | Private car COP 50,000 for one to four people, 15–30 minutes | Plazas, balconies and the walls at sunset |\n| Cartagena, for less | Three | Getsemaní | USD 52–160 | Private car COP 50,000 for one to four people, 15–30 minutes | Street art and evenings a walk from the walls |\n| Salento | Two | The town around the main square | USD 65–114 | Armenia airport is 15 km south of Armenia, then 25 km (about 25 minutes) to Salento; taxi or hotel transfer | The Cocora Valley and coffee farms |\n| Santa Marta | Two | The historic centre | USD 41–135 | Taxi from the rank, about 15 minutes | Tayrona's gates and the waterfront |",
    "kind": "price",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Cartagena range changes with the new budget pick; Bogotá surcharge is COP 8,000-8,600 (Decree 042 of 2026); Cartagena car named as a transfer company price; Santa Marta \"from the rank\" not on the page."
   },
   {
    "id": "where-to-stay-colombia:2a5d28294e84",
@@ -6266,9 +6266,9 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "The city sits at 2,600 metres and averages about 19°C by day, cooler at night, so pack a warm layer.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://colombia.travel/en/bogota",
+   "evidence": "At 2,600 meters and surrounded by mountains, its daytime climate is mild with an average of 19°C , cooling slightly at night.",
    "note": ""
   },
   {
@@ -6277,10 +6277,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "The budget pick, **Hotel Casa de la Vega**, at Carrera 4 No.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Bogota-Hotels-Hotel-Casa-de-la-Vega.2626491.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May June $58",
+   "note": "Address Carrera 4, No. 12B-49 on the same page."
   },
   {
    "id": "where-to-stay-colombia:8d5dd6e5493b",
@@ -6288,9 +6288,9 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "12B-49, is a small hotel on a side street of the old town, at about USD 58 a weeknight for two.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Bogota-Hotels-Hotel-Casa-de-la-Vega.2626491.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May June $58",
    "note": ""
   },
   {
@@ -6299,10 +6299,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "The mid-range pick, **Hotel Casa Deco**, on Calle 12C No.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Bogota-Hotels-Hotel-Casa-Deco.318971.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) September January $88",
+   "note": "Address Calle 12C No. 2 - 36."
   },
   {
    "id": "where-to-stay-colombia:38bf4175cb5d",
@@ -6310,9 +6310,9 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "2-36, is a small hotel in the same streets, at about USD 88.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Bogota-Hotels-Hotel-Casa-Deco.318971.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) September January $88",
    "note": ""
   },
   {
@@ -6321,10 +6321,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "The upper pick, **Hotel de la Opera**, is a four-star hotel at Calle 10 No.",
    "kind": "number",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "KAYAK lists Hotel de la Opera as 5 stars and the hotel's own page gives no star class; \"four-star\" dropped."
   },
   {
    "id": "where-to-stay-colombia:8f93ec5ca2fb",
@@ -6332,10 +6332,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "5-72 in restored historic buildings with a spa, next to the Teatro Colón and a block from Plaza de Bolívar, at about USD 153.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.hotelopera.com.co/en/",
+   "evidence": "Next to the Teatro Colón, in front of the Palacio de San Carlos and one block from the Plaza de Bolívar",
+   "note": "KAYAK weeknight average $153."
   },
   {
    "id": "where-to-stay-colombia:da19521861dc",
@@ -6343,10 +6343,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "The sights are elsewhere: Plaza Botero and the Museo de Antioquia in the centre, Comuna 13's street art and the Metrocable up to Parque Arví, all reached by metro or taxi.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://colombia.travel/en/medellin",
+   "evidence": "Parque Arví , an ecological park with hiking and biking trails accessible via the Metrocable",
+   "note": "Plaza Botero, Museum of Antioquia and Comuna 13 on the same page."
   },
   {
    "id": "where-to-stay-colombia:4da717c6321d",
@@ -6354,9 +6354,9 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "Three nights give a day in the centre, a day in Comuna 13 or Arví and one for a trip to Guatapé; our Medellín guide has the sights.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://colombia.travel/en/medellin",
+   "evidence": "Day trips to Guatapé and its famous Piedra del Peñol are amazing.",
    "note": ""
   },
   {
@@ -6365,9 +6365,9 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "The city sets a fixed taxi fare of COP 132,000 to it in 2026.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/desde-este-lunes-2-de-febrero-regiran-las-nuevas-tarifas-de-taxi-en-medellin/",
+   "evidence": "tarifa al aeropuerto José María Córdova de $132.000",
    "note": ""
   },
   {
@@ -6376,10 +6376,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "COMBUSES runs buses round the clock every 15 minutes from COP 20,000 a person, 35 minutes to its San Diego terminal, from where a taxi to El Poblado is short.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.combusessa.com/",
+   "evidence": "Solo 35 minutos entre la Terminal San Diego y el aeropuerto",
+   "note": "24 horas, salidas cada 15 minutos, desde $20.000."
   },
   {
    "id": "where-to-stay-colombia:7433101b06d3",
@@ -6387,10 +6387,10 @@
    "path": "sections[2].paragraphs[2]",
    "sentence": "The budget pick, **574 Hotel**, is a three-star hotel at Transversal 6 #45-50 with a 24-hour reception for a late arrival from Rionegro, at about USD 59 a weeknight for two.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Medellin-Hotels-574-Hotel.4221516.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) June July $59",
+   "note": "574hotel.com: Reception Open 24 hours; Transversal 6 # 45–50. KAYAK: 3 stars."
   },
   {
    "id": "where-to-stay-colombia:aeb8ac04aed6",
@@ -6398,10 +6398,10 @@
    "path": "sections[2].paragraphs[2]",
    "sentence": "The mid-range pick, **Hotel Du Parc**, a four-star hotel at Calle 9 No.",
    "kind": "number",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Own site does not give a star class or a rooftop spa, and the hotel is nearest Parque Lleras (KAYAK), not Parque El Poblado. Rewritten."
   },
   {
    "id": "where-to-stay-colombia:a89ba95de6e9",
@@ -6409,10 +6409,10 @@
    "path": "sections[2].paragraphs[2]",
    "sentence": "41-36 near Parque El Poblado, has suites, a restaurant and a rooftop spa, at about USD 133.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "See the previous fragment: \"near Parque El Poblado\" and \"rooftop\" rewritten."
   },
   {
    "id": "where-to-stay-colombia:f1f2f237cf05",
@@ -6420,10 +6420,10 @@
    "path": "sections[2].paragraphs[2]",
    "sentence": "The upper pick, **The Click Clack Hotel Medellín**, at Calle 10B #37-29, is a hotel near Parque Lleras, at about USD 177.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Medellin-Hotels-The-Click-Clack-Hotel-Medellin.4796606.ksp",
+   "evidence": "Parque Lleras is the closest landmark to The Click Clack Hotel Medellín.",
+   "note": "Weeknight average $177."
   },
   {
    "id": "where-to-stay-colombia:bd7b70db1a74",
@@ -6431,10 +6431,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "Cartagena's walled city is the reason most people come to the coast: kilometres of colonial walls around plazas, balconies and narrow stone streets that inspired Gabriel García Márquez, a UNESCO World Heritage Site since 1984.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://colombia.travel/en/cartagena",
+   "evidence": "The beauty and importance of this Cartagena landscape made it declared a UNESCO World Heritage Site in 1984.",
+   "note": "Balconies, narrow stone paths and García Márquez on the same page."
   },
   {
    "id": "where-to-stay-colombia:bb36a0db6fc7",
@@ -6442,10 +6442,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "The airport is close: a private car costs COP 50,000 for one to four people and takes 15–30 minutes.",
    "kind": "time",
-   "verdict": "",
+   "verdict": "softened",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Transfer company's own price; rewritten to say so."
   },
   {
    "id": "where-to-stay-colombia:6a236687e4f0",
@@ -6453,10 +6453,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "The budget pick, **Hotel 3 Banderas**, at Calle Cochera del Hobo 38-66 in San Diego, is a hotel built around patios, at about USD 120 a weeknight for two; its own site quotes its rates before 19% VAT, which foreign tourists do not pay.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Band conflict with colombia-trip-cost (mid there). Resolved: 3 Banderas is the mid-range pick everywhere; a new budget pick inside the walls (Santa Alejandría Hotel, KAYAK USD 66) replaces it, and Hotel Casa La Fe drops out."
   },
   {
    "id": "where-to-stay-colombia:4a5d7dee9926",
@@ -6464,10 +6464,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "The mid-range pick, **Hotel Casa La Fe**, on Calle 2 de Badillo #36-125 in San Diego, is a three-star hotel, at about USD 157.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "removed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Casa La Fe removed when 3 Banderas moved to mid-range."
   },
   {
    "id": "where-to-stay-colombia:c59c0d2876df",
@@ -6475,10 +6475,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "36-77 in Centro, is a restored colonial building with a pool and a rooftop terrace, and arranges airport pickups ahead, at about USD 278.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.anandahotelboutique.com/en",
+   "evidence": "Unwind on our rooftop terrace, soak in the jacuzzi",
+   "note": "Pool (\"Our pool, located on the first floor\"), private airport transfers with advance booking on the same page; KAYAK weeknight $278."
   },
   {
    "id": "where-to-stay-colombia:3e43114e933d",
@@ -6486,7 +6486,7 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "The plazas of Centro are a few minutes' walk away, and the same airport cars serve it.",
    "kind": "time",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6497,10 +6497,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "10-32, is a small hotel, at about USD 52 a weeknight for two.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Hotel-Casa-de-la-Trinidad.777272.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) June January $52",
+   "note": "Calle Pacoa No 10-32."
   },
   {
    "id": "where-to-stay-colombia:11d41d5f9f63",
@@ -6508,10 +6508,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "The mid-range pick, **Casa Villa Colonial**, at Calle de la Media Luna 10-89, is a guesthouse, at about USD 113.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "KAYAK describes Casa Villa Colonial as a hotel of 24 rooms with a 24-hour desk, not a guesthouse. Rewritten."
   },
   {
    "id": "where-to-stay-colombia:85d722a1a9c4",
@@ -6519,10 +6519,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "25-28), is a full-service hotel of the GHL chain, at about USD 160.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "softened",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "\"full-service\" not on a page; kept \"a hotel of the GHL chain\"."
   },
   {
    "id": "where-to-stay-colombia:2959e61259e5",
@@ -6530,10 +6530,10 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "Calle Real (Carrera Sexta) runs from the square to a staircase of 238 steps and the Cerro Alto de la Cruz viewpoint over the Cocora Valley.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://colombia.travel/en/blog/salento-handicrafts-and-wax-palms-full-of-charm",
+   "evidence": "At the end of this little street, there is a staircase with 238 steps that leads to a viewpoint",
+   "note": "Calle Real or Carrera Sexta to Cerro Alto de la Cruz: colombia.travel/en/salento."
   },
   {
    "id": "where-to-stay-colombia:8e0941769760",
@@ -6541,10 +6541,10 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "The days start on the square, where Willys jeeps leave for Cocora; the Bosque de Palmas entrance at kilometre 11 sells its ticket from COP 30,000.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://cocoratours.com.co/tour/entrada-al-parque-natural-bosque-de-palmas-valle-del-cocora/",
+   "evidence": "Desde: $ 30.000",
+   "note": "Km11 Vía Salento; jeeps from the plaza: colombia.travel blog."
   },
   {
    "id": "where-to-stay-colombia:e295b846dc9a",
@@ -6552,9 +6552,9 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "The town averages about 18°C.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://colombia.travel/en/salento",
+   "evidence": "With an average climate of 18oC",
    "note": ""
   },
   {
@@ -6563,10 +6563,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "Armenia's airport is 15 km south of Armenia, and Salento is 25 km, about 25 minutes, beyond the city; Pereira's airport is the other gateway.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://colombia.travel/en/armenia",
+   "evidence": "Armenia’s international airport is 15 km south of the city",
+   "note": "Salento 25 km, about 25 minutes, from Armenia: colombia.travel blog; Pereira: same Armenia page."
   },
   {
    "id": "where-to-stay-colombia:7d6333a8fc84",
@@ -6574,10 +6574,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "The budget pick, **Hotel El Jardín**, at Calle 7 # 5-22 a block from the square, is a three-star hotel at about USD 65 a weeknight for two.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "KAYAK lists Hotel El Jardín as 2 stars, and \"close to the main square\", not \"a block\". Rewritten."
   },
   {
    "id": "where-to-stay-colombia:3d95b47d0afd",
@@ -6585,10 +6585,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "The mid-range pick, **Hotel Salento Real Eje Cafetero**, at Calle 3 #4-31, three blocks from the square, has a 24-hour reception, safes in the rooms and an airport transfer on request, at about USD 102.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.hotelsalentoreal.com/",
+   "evidence": "El Hotel Salento Real está a solo tres cuadras de la plaza principal.",
+   "note": "Recepción 24/7, cajilla de seguridad, transfer aeropuerto on the same page; KAYAK weeknight $102."
   },
   {
    "id": "where-to-stay-colombia:5ead1ed46c80",
@@ -6596,10 +6596,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "The upper pick, **Ecoresort Gran Azul**, is a four-star resort 0.7 km out of town on the road to Toche, at about USD 114.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Salento-Hotels-Ecoresort-Gran-Azul.2762357.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May December $114",
+   "note": "KAYAK: 4 stars; Camino Nacional a Toche, Km. 0,7."
   },
   {
    "id": "where-to-stay-colombia:aabe6f6c02fa",
@@ -6607,10 +6607,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "It is the base for Tayrona National Park, whose Calabazo gate is at kilometre 20 of the Troncal del Caribe towards Riohacha and Zaino 32 km from the city.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-tayrona/",
+   "evidence": "Ubicado en el km 20 de la Troncal del Caribe, en dirección a Riohacha.",
+   "note": "Zaino: 32 km desde Santa Marta."
   },
   {
    "id": "where-to-stay-colombia:a056bee11e29",
@@ -6618,10 +6618,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "The park closes three times a year, from 1 to 15 February, 1 to 15 June and 19 October to 2 November, so check your dates before booking the nights.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-tayrona/",
+   "evidence": "19 de octubre al 2 de noviembre",
+   "note": "1 al 15 de febrero; 1 al 15 de junio."
   },
   {
    "id": "where-to-stay-colombia:386963aa8975",
@@ -6629,7 +6629,7 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "Two nights give one full park day; our Tayrona guide has the gates, tickets and the yellow-fever rule.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6640,9 +6640,9 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "The airport is about 15 minutes away.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://colombia.travel/en/santa-marta",
+   "evidence": "fifteen minutes from the Historic Center",
    "note": ""
   },
   {
@@ -6651,10 +6651,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "The budget pick, **Hotel Boutique Adaz**, at Calle 21 # 3-93 near Parque de los Novios, costs about USD 41 a weeknight for two.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Santa-Marta-Hotels-Hotel-Boutique-Adaz.3592601.ksp",
+   "evidence": "Parque de Los Novios is the closest landmark to Hotel Boutique Adaz.",
+   "note": "Weeknight $41; Calle 21 # 3 - 93."
   },
   {
    "id": "where-to-stay-colombia:c0ac66800f6e",
@@ -6662,10 +6662,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "The mid-range pick, **Casa de Isabella, a Kali Hotel**, a three-star hotel at Carrera 2 No.",
    "kind": "number",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "KAYAK lists Casa de Isabella as 4 stars; \"three-star\" dropped."
   },
   {
    "id": "where-to-stay-colombia:f89592a115a1",
@@ -6673,9 +6673,9 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "19-20, costs about USD 73.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Santa-Marta-Hotels-Casa-de-Isabella-a-Kali-Hotel.629909.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) November December $73",
    "note": ""
   },
   {
@@ -6684,10 +6684,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "The upper pick, **AC Hotel by Marriott Santa Marta**, at Calle 23 No.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Santa-Marta-Hotels-AC-Hotel-by-Marriott-Santa-Marta.3711195.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) March August $135",
+   "note": "Calle 23 No 1C-37; Marina Santa Marta closest landmark."
   },
   {
    "id": "where-to-stay-colombia:aee7a1f16568",
@@ -6695,9 +6695,9 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "1C-37 near the marina, costs about USD 135.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Santa-Marta-Hotels-AC-Hotel-by-Marriott-Santa-Marta.3711195.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) March August $135",
    "note": ""
   },
   {
@@ -6706,10 +6706,10 @@
    "path": "sections[7].paragraphs[0]",
    "sentence": "The UK reports armed robberies of British nationals in La Candelaria and across many cities, warns of express kidnappings by fake taxi drivers, and says to use only pre-booked or app taxis and never to hail one in the street; at El Dorado only authorised yellow taxis may pick up at the terminals.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Bogotá’s El Dorado International Airport only allows authorised taxis to pick up passengers at its terminals. Authorised taxis are yellow",
+   "note": "Candelaria armed robberies, express kidnappings, do not hail taxis on the street: same page."
   },
   {
    "id": "where-to-stay-colombia:cab2327687b0",
@@ -6717,9 +6717,9 @@
    "path": "sections[7].paragraphs[0]",
    "sentence": "Ask your hotel to book the car for a late flight, and give it the street address.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Use licensed telephone or internet-based taxi services whenever possible or book through your hotel.",
    "note": ""
   },
   {
@@ -6728,10 +6728,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "France advises particular vigilance in La Candelaria and around Monserrate, notes that El Poblado and Laureles in Medellín carry risks away from busy streets at night, and advises avoiding the area around the Atanasio Girardot stadium on match days.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/colombie/conseils-aux-voyageurs-securite",
+   "evidence": "les quartiers autour du stade Atanasio Girardot (Metro Estadio) doivent être évités les jours de match de football",
+   "note": "Candelaria, Monserrate; El Poblado and Laureles at night: same page."
   },
   {
    "id": "where-to-stay-colombia:2921b819f9a0",
@@ -6739,7 +6739,7 @@
    "path": "faqs[0].q",
    "sentence": "How many nights should I book in each city?",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6750,7 +6750,7 @@
    "path": "faqs[0].a",
    "sentence": "Three each in Bogotá, Medellín and Cartagena for a ten-day trip, or Bogotá and Medellín only for a week.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6761,7 +6761,7 @@
    "path": "faqs[1].a",
    "sentence": "They are a few minutes' walk apart and the airport cars serve both.",
    "kind": "time",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6772,9 +6772,9 @@
    "path": "faqs[2].a",
    "sentence": "The sights are in the centre and Comuna 13, a metro or taxi ride away.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://colombia.travel/en/medellin",
+   "evidence": "Explore Comuna 13 and discover its incredible street art",
    "note": ""
   },
   {
@@ -6783,10 +6783,10 @@
    "path": "faqs[3].a",
    "sentence": "By taxi: the city sets a fixed fare of COP 132,000 for the airport run in 2026.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "The city fare is for the run to the airport (\"tarifa al aeropuerto\"); the FAQ implied both ways. Rewritten."
   },
   {
    "id": "where-to-stay-colombia:ef321ae86fa9",
@@ -6794,10 +6794,10 @@
    "path": "faqs[3].a",
    "sentence": "Or take COMBUSES, from COP 20,000 a person, 35 minutes to San Diego, then a short taxi.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.combusessa.com/",
+   "evidence": "Solo 35 minutos entre la Terminal San Diego y el aeropuerto",
+   "note": "desde $20.000"
   },
   {
    "id": "where-to-stay-colombia:2755ed730715",
@@ -6805,9 +6805,9 @@
    "path": "faqs[4].a",
    "sentence": "No government advises against it, but the UK reports armed robberies there.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "British nationals have been robbed at gunpoint in the Candelaria area of Bogotá",
    "note": ""
   },
   {
@@ -6816,9 +6816,9 @@
    "path": "faqs[4].a",
    "sentence": "Stay on busy streets, use pre-booked or app taxis after dark and have your hotel book the airport car.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+   "evidence": "Only use pre-booked taxis.",
    "note": ""
   },
   {
@@ -6827,7 +6827,7 @@
    "path": "hotelBases[2].note",
    "sentence": "Three nights inside the walls, in Centro or the quieter San Diego; book these first.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -6838,9 +6838,9 @@
    "path": "hotelBases[0].hotels[0].rate",
    "sentence": "About USD 58 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Bogota-Hotels-Hotel-Casa-de-la-Vega.2626491.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May June $58",
    "note": ""
   },
   {
@@ -6849,9 +6849,9 @@
    "path": "hotelBases[0].hotels[1].rate",
    "sentence": "About USD 88 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Bogota-Hotels-Hotel-Casa-Deco.318971.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) September January $88",
    "note": ""
   },
   {
@@ -6860,9 +6860,9 @@
    "path": "hotelBases[0].hotels[2].rate",
    "sentence": "About USD 153 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Bogota-Hotels-Hotel-de-la-Opera.188808.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May April $153",
    "note": ""
   },
   {
@@ -6871,10 +6871,10 @@
    "path": "hotelBases[1].hotels[0].note",
    "sentence": "A three-star hotel with a 24-hour reception for a late arrival from Rionegro.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://574hotel.com/contact.html",
+   "evidence": "Reception Open 24 hours",
+   "note": "KAYAK: 3 stars."
   },
   {
    "id": "where-to-stay-colombia:f842cb21d788",
@@ -6882,9 +6882,9 @@
    "path": "hotelBases[1].hotels[0].rate",
    "sentence": "About USD 59 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Medellin-Hotels-574-Hotel.4221516.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) June July $59",
    "note": ""
   },
   {
@@ -6893,9 +6893,9 @@
    "path": "hotelBases[1].hotels[1].rate",
    "sentence": "About USD 133 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Medellin-Hotels-Hotel-Du-Parc-Royal.2002090.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) November August $133",
    "note": ""
   },
   {
@@ -6904,9 +6904,9 @@
    "path": "hotelBases[1].hotels[2].rate",
    "sentence": "About USD 177 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Medellin-Hotels-The-Click-Clack-Hotel-Medellin.4796606.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) November August $177",
    "note": ""
   },
   {
@@ -6915,10 +6915,10 @@
    "path": "hotelBases[2].hotels[0].rate",
    "sentence": "About USD 120 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Rate stays (KAYAK $120) but the entry moves to the mid band; see 6a236687e4f0."
   },
   {
    "id": "where-to-stay-colombia:071873a25f7e",
@@ -6926,10 +6926,10 @@
    "path": "hotelBases[2].hotels[1].rate",
    "sentence": "About USD 157 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
+   "verdict": "removed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Casa La Fe removed."
   },
   {
    "id": "where-to-stay-colombia:c2bba79405ee",
@@ -6937,9 +6937,9 @@
    "path": "hotelBases[2].hotels[2].rate",
    "sentence": "About USD 278 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Ananda-Hotel-Boutique.366583.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May August $278",
    "note": ""
   },
   {
@@ -6948,9 +6948,9 @@
    "path": "hotelBases[3].hotels[0].rate",
    "sentence": "About USD 52 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Hotel-Casa-de-la-Trinidad.777272.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) June January $52",
    "note": ""
   },
   {
@@ -6959,10 +6959,10 @@
    "path": "hotelBases[3].hotels[1].note",
    "sentence": "A guesthouse on Calle de la Media Luna, a few minutes' walk from the walls.",
    "kind": "time",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "\"guesthouse\" not supported; KAYAK: hotel with 24 accommodations and a 24-hour front desk."
   },
   {
    "id": "where-to-stay-colombia:72479cf855b1",
@@ -6970,9 +6970,9 @@
    "path": "hotelBases[3].hotels[1].rate",
    "sentence": "About USD 113 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Casa-Villa-Colonial.412651.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) June September $113",
    "note": ""
   },
   {
@@ -6981,9 +6981,9 @@
    "path": "hotelBases[3].hotels[2].rate",
    "sentence": "About USD 160 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Cartagena-Hotels-Ghl-Hotel-Armeria-Real.650865.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) June April $160",
    "note": ""
   },
   {
@@ -6992,9 +6992,9 @@
    "path": "hotelBases[4].hotels[0].rate",
    "sentence": "About USD 65 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Salento-Hotels-Hotel-El-Jardin.2213241.ksp",
+   "evidence": "Average price (weeknight) October May $65",
    "note": ""
   },
   {
@@ -7003,10 +7003,10 @@
    "path": "hotelBases[4].hotels[1].note",
    "sentence": "Three blocks from the square, with a 24-hour reception, room safes and airport transfers on request.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.hotelsalentoreal.com/",
+   "evidence": "Servicio de recepción 24/7",
+   "note": "Tres cuadras de la plaza principal; cajilla de seguridad; transfer aeropuerto."
   },
   {
    "id": "where-to-stay-colombia:09cb38772e2a",
@@ -7014,9 +7014,9 @@
    "path": "hotelBases[4].hotels[1].rate",
    "sentence": "About USD 102 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Salento-Hotels-Hotel-Salento-Real-Eje-Cafetero.515375.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May December $102",
    "note": ""
   },
   {
@@ -7025,9 +7025,9 @@
    "path": "hotelBases[4].hotels[2].rate",
    "sentence": "About USD 114 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Salento-Hotels-Ecoresort-Gran-Azul.2762357.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May December $114",
    "note": ""
   },
   {
@@ -7036,9 +7036,9 @@
    "path": "hotelBases[5].hotels[0].rate",
    "sentence": "About USD 41 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Santa-Marta-Hotels-Hotel-Boutique-Adaz.3592601.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) November June $41",
    "note": ""
   },
   {
@@ -7047,9 +7047,9 @@
    "path": "hotelBases[5].hotels[1].rate",
    "sentence": "About USD 73 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Santa-Marta-Hotels-Casa-de-Isabella-a-Kali-Hotel.629909.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) November December $73",
    "note": ""
   },
   {
@@ -7058,9 +7058,9 @@
    "path": "hotelBases[5].hotels[2].rate",
    "sentence": "About USD 135 a weeknight for two on KAYAK (Sunday–Thursday average over two weeks), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Santa-Marta-Hotels-AC-Hotel-by-Marriott-Santa-Marta.3711195.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) March August $135",
    "note": ""
   }
  ],
