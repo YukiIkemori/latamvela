@@ -135,3 +135,23 @@ Fix counts include name-consistency fixes (tourism board, SJO airport, park and 
 Recurring misreadings (check these in the next country): "US$15 before 13% VAT", "before tax", "before waiting time / contingency / any out-of-zone charge / road delays", "3½ hours, before airport check-in" rendered as a time instead of "excluding"; "robberies by taxis waiting there" read as robberies inside taxis; "Crossing in either direction" / "shared service in either direction starts at US$45 ... or US$50 at 2 pm" read as a round trip, with "from" lost on the second price; "the Tuesday closure also applies when it is a public holiday" widened to every holiday; "two adults sharing" / "Ten shared room nights" read as a dorm; "after dark" as sunset; "night walk" as an evening walk; "the afternoon before the flight" left on the flight day; "UK guidance asks for", "Costa Rica requires", "says to pay by card" softened to recommendations or options; "unless explicitly included" reversed; "The daytime preserve has its own booking" garbled into a "day reserve"; "Its public breakfast service" (also non-guests); "an open day" read as opening day; "if your journey includes Peru" read as transit; Canada's "high degree of caution" merged with the US "increased caution"; "advance-booked hotel transfers" read as transfers between hotels; "noon" as a vague midday; invented bird names in captions (use the scientific name); keywords replaced with unrelated local terms; dropped qualifiers in short fields and noun phrases ("any guided nesting walk", "park permit", "Arenal park admission", "Santa Elena Reserve", "March holiday closures", "London airfare example", "nonresident child tariff", "scheduled shared shuttle").
 
 Open: the English caption `photos.corcovado-and-drake-bay-4.caption` says "Río Aguajitas" (as the Wikimedia file title does) while the body says Agujitas; translations use either spelling. Check the river's name before publication. In the San José FAQ "Can two people share the Jade Museum discount online?", "share" is dropped in some languages' question; the answer is correct everywhere.
+
+
+## 2026-12 English expansion, wave 1 (2 December 2026)
+
+Rewritten and expanded to MenaVela depth under `docs/expansion-2026-12.md`: one writer agent per pair of guides,
+a separate checker (claims ledger `docs/precheck/costa-rica/english-claims.json`, every new claim read against its page),
+a blind editor score, one fix round by the writers, then a re-check of every changed sentence by the checker.
+Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| entry-costa-rica | 997 | 2,389 | 9 | 6 | 28 | 8.0 |
+| first-trip-costa-rica | 1,226 | 2,307 | 9 | 6 | 53 | 8.0 |
+| costa-rica-trip-cost | 1,375 | 2,370 | 7 | 5 | 53 | 8.0 |
+| where-to-stay-costa-rica | 848 | 2,522 | 9 | 6 | 57 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in
+`review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
+are stale until re-translated; the site serves the English text at those URLs, noindex.
+Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).

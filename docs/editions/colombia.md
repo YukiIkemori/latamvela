@@ -207,3 +207,23 @@ Method: mechanical checks (translation_check 0 errors in every language; transla
 Recurring misreadings (check these in the next country): "before taxes / VAT / loading fares / the international flight" rendered as a time instead of "excluding"; "closes on Mondays, including holiday Mondays" widened to every public holiday; "closes on Mondays and on Tuesdays after a public holiday" rendered so both days depend on the holiday; "starting fare" calqued as a flag-fall or initial price; the metro "COP 4,400 for the bearer/occasional profile" read as the card price instead of the fare per ride; Canada "says to / directs ... by air" softened to "recommends"; directions added to neutral items (COMBUSES "San Diego airport service", "Rionegro transfer", "private airport transfer", "Book airport and evening rides"); "shared room" / "for two sharing" / "two-bed room" read as a dorm, a bed type or a price per bed; "the outbound car ... confirm the return fare" read as the ride back; "ride home / journey home" (to the hotel) read as the trip home from Colombia; "in either direction" / "on either system" read as a total for both; "match driver and vehicle to the booking" weakened to "compare"; "stay outside the stadium area" read as lodging outside it; "a restaurant stop around the gate" read as gate hours; Villa Alta's second floor moved onto the entrance; "Ask your carrier how to collect the card before boarding" with "before boarding" on "ask"; "Feria" as a trade fair; "commercial centre" as a shopping mall; "Bocagrande towers" as fortress towers; "exposed fortification" (no shade) as unprotected; "crab rice, made with coconut rice" as two rices; "Christmas services" as church services; "after dark" as dusk; "London return" as the flight back to London; short fields dropping "compare", "right", "dates", "main", "Colombia's", "verifiable entrance", "emergency", "staffed", "safer", "passport eligibility", "entry fees" and "plan an island stay".
 
 English edits made during the review (meaning unchanged): `best-time-colombia` faqs[3].a and sources[5].supports and `colombia-7-days` sections[2].paragraphs[0] and sources[21].supports now say "including holiday Mondays" instead of the ambiguous "including public holidays" (the museums close every Monday, also when it is a holiday), as the Gold Museum lines already did. `cartagena` sections[2].paragraphs[0] "Villa Alta’s Centro entrance is on the second floor" now reads "Villa Alta in Centro is on the second floor", matching where-to-stay (the property occupies the second floor). Open: "second floor" is translated literally; if the property means the Colombian "segundo piso" (one floor above the ground floor), European readers may count one floor too many. Recheck against the property page before publication.
+
+
+## 2026-12 English expansion, wave 1 (2 December 2026)
+
+Rewritten and expanded to MenaVela depth under `docs/expansion-2026-12.md`: one writer agent per pair of guides,
+a separate checker (claims ledger `docs/precheck/colombia/english-claims.json`, every new claim read against its page),
+a blind editor score, one fix round by the writers, then a re-check of every changed sentence by the checker.
+Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| entry-colombia | 731 | 2,525 | 9 | 6 | 23 | 8.5 |
+| first-trip-colombia | 528 | 2,544 | 9 | 6 | 49 | 8.0 |
+| colombia-trip-cost | 1,428 | 2,347 | 7 | 5 | 47 | 8.5 |
+| where-to-stay-colombia | 522 | 2,523 | 8 | 6 | 51 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in
+`review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
+are stale until re-translated; the site serves the English text at those URLs, noindex.
+Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).

@@ -86,3 +86,13 @@ All 11 countries' translations (14 languages) were reviewed in separate threads 
 #52-#56, #59, #61). Every overlay is now `published` and `liveLanguages` lists all 15 languages: 3,766 pages,
 3,646 indexable. Theme copy for the 14 languages was rewritten for Latin America (#60). The festival calendar
 and entry table are still not built (no rows; their copy is still MenaVela's and must be rewritten with the rows).
+
+## 2026-12-02 English expansion (Yuki: 全面加筆修正), wave 1 published
+
+All 219 English guides are being rewritten to MenaVela depth (`docs/expansion-2026-12.md`). Wave 1 (entry, first
+trip, trip cost, where to stay; 44 guides, all 11 countries) went from a median of about 800 to about 2,400 words,
+each written, claims-checked, editor-scored, fixed and re-checked by separate agents (edition logs). Yuki chose to
+publish the expanded English first: the 14 overlays of these guides are stale, so the site serves the English text
+at those URLs, noindex (616 URLs), until they are re-translated; the theme hubs whose every guide is stale stay
+built, noindex. Next: wave 2 (78 destinations), wave 3 (the rest), then re-translation by country.
+Follow-ups for other guides: `docs/expansion-2026-12-followups.md`.

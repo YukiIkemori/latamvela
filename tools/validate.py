@@ -649,6 +649,11 @@ def check_dist(origin, published, live, retired_urls, cal_langs=(), entry_langs=
     entry_pages = [l for l in langs if l in entry_langs]
     # Theme hubs exist per language only where the theme has a published guide there; every live language needs their copy.
     theme_pages = [(lang, t['path']) for t in THEMES['themes'] for lang in langs if (DIST / lang / t['path'] / 'index.html').exists()]
+    def fallback_theme(lang, path):
+        """A theme hub whose every card is a guide served in English while its translation is stale (generate.py
+        theme_fallback_rows): built noindex so the URL does not turn 404, and not required to be indexable."""
+        cards = re.findall(r'<a class="guide-card"[^>]*href="/' + re.escape(lang) + r'/([^"]+)/"', (DIST / lang / path / 'index.html').read_text())
+        return bool(cards) and all(c in fallback.get(lang, ()) for c in cards)
     for lang in langs:
         if not THEMES['label'].get(lang): err(f'themes: no label for {lang}')
         for t in THEMES['themes']:
@@ -813,7 +818,7 @@ def check_dist(origin, published, live, retired_urls, cal_langs=(), entry_langs=
     if set(report.get('articles', {})) != PUBLIC_COUNTRIES: err('build-report article countries differ from public policy')
     common_urls = {origin + '/'} | {f'{origin}/{lang}/' for lang in langs} | {f'{origin}/{lang}/{p}/' for lang in langs for p in ('editorial-policy', 'privacy', 'terms', 'contact', 'contributors')}
     common_urls |= {f'{origin}/{lang}/{CAL["path"]}/' for lang in cal_pages} | {f'{origin}/{lang}/{ENTRY["path"]}/' for lang in entry_pages}
-    common_urls |= {f'{origin}/{lang}/{path}/' for lang, path in theme_pages} | {f'{origin}/{lang}/{ASIA}/' for lang in asia_hubs}
+    common_urls |= {f'{origin}/{lang}/{path}/' for lang, path in theme_pages if not fallback_theme(lang, path)} | {f'{origin}/{lang}/{ASIA}/' for lang in asia_hubs}
     for url in common_urls if PUBLIC_COUNTRIES else ():   # before launch nothing is indexable (no public country)
         if url not in indexable: err(f'{url}: common page not indexable')
     if cal_pages and not (DIST / 'data' / f'{CAL["path"]}-{CAL["year"]}.csv').exists(): err('calendar CSV missing')

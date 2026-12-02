@@ -285,3 +285,23 @@ Method: mechanical checks (translation_check 0 errors in every language, transla
 Recurring misreadings (check these in Brazil and Colombia): a direction added to neutral transfers ("return airport transfer", "hotel transfers", "El Calafate airport transfers", "between Aeroparque and Pellegrini", "airport–central hotel transfer"); short fields dropping qualifiers and names ("Iguazú", "Lake", "glacier", "national", "timed", "one-way", "round trip", "return night", "alone", "city base", "evening return", "hotel address", "tradition"); "before collection of bags / before stops" meaning excluding; "The adult tariff is ARS 22,000" (the transfer's price) read as the boat fare; "national, provincial resident" park rates read as citizens' rates; "one-night visits" read as day visits; "the parade" read as Friday's Vía Blanca; "Its two heightened regional advisories" losing that they are Canada's; "the night-time park warning" made plural; "ride home" read as the journey home from the country; several country.json descriptions over 170 characters.
 
 English edits made during the review (meaning unchanged, all 14 languages updated): first-trip `sources[4].supports` reworded ("ARS 37,000, 50-minute" was parsed by the checker as two ARS amounts and forced garbled translations); el-calafate `sections[2].paragraphs[1]` now states that the 30 April 2027 date covers both the adult and the child price (the date checker read "aged 4–11 through 30 April" as 4 and 11 April); festivals `sections[1].paragraphs[0]` names the Carrusel instead of "the parade".
+
+
+## 2026-12 English expansion, wave 1 (2 December 2026)
+
+Rewritten and expanded to MenaVela depth under `docs/expansion-2026-12.md`: one writer agent per pair of guides,
+a separate checker (claims ledger `docs/precheck/argentina/english-claims.json`, every new claim read against its page),
+a blind editor score, one fix round by the writers, then a re-check of every changed sentence by the checker.
+Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| entry-argentina | 677 | 2,448 | 9 | 6 | 37 | 8.0 |
+| first-trip-argentina | 479 | 2,045 | 8 | 6 | 46 | 7.5 |
+| argentina-trip-cost | 1,056 | 2,350 | 7 | 5 | 36 | 7.5 |
+| where-to-stay-argentina | 463 | 2,482 | 8 | 6 | 53 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in
+`review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
+are stale until re-translated; the site serves the English text at those URLs, noindex.
+Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).
