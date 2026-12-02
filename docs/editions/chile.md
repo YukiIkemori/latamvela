@@ -170,3 +170,26 @@ The editor scores are from the blind read before the writers' fix round; every f
 `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
 are stale until re-translated; the site serves the English text at those URLs, noindex.
 Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).
+
+## 2026-12 English expansion, wave 2: destinations (2 December 2026)
+
+Same procedure as wave 1 (`docs/expansion-2026-12.md`): one writer agent per group of guides, a separate checker
+(every new claim in `docs/precheck/chile/english-claims.json` read against its page), a blind editor score, one fix round
+by the writers, then a re-check of every changed sentence by a checker who did not write it. Gates at handover:
+`claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+Destination guides name no hotel in their text; rooms are in the where-to-stay guide.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| chilean-wine-valleys | 397 | 2,278 | 7 | 6 | 25 | 6.5 |
+| chiloe | 430 | 2,324 | 9 | 6 | 27 | 6.5 |
+| puerto-natales-and-torres-del-paine | 559 | 2,872 | 8 | 6 | 30 | 7.0 |
+| puerto-varas-and-frutillar | 341 | 2,327 | 9 | 6 | 35 | 6.5 |
+| rapa-nui | 562 | 2,245 | 8 | 6 | 33 | 7.0 |
+| san-pedro-de-atacama | 510 | 2,587 | 8 | 6 | 41 | 8.0 |
+| santiago | 525 | 2,352 | 8 | 6 | 42 | 7.5 |
+| valparaiso | 522 | 2,134 | 8 | 6 | 32 | 7.0 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
+
+**Wave-1 guides brought in line with the destination guides** (re-checked the same way): Puerto Natales nights (three or four by bus, or either side of a W trek); new Castro (Chiloé) base; Torres del Paine bus timing; Rapa Nui ticket validity from the first site visit (where-to-stay, first-trip).

@@ -227,3 +227,26 @@ The editor scores are from the blind read before the writers' fix round; every f
 `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
 are stale until re-translated; the site serves the English text at those URLs, noindex.
 Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).
+
+## 2026-12 English expansion, wave 2: destinations (2 December 2026)
+
+Same procedure as wave 1 (`docs/expansion-2026-12.md`): one writer agent per group of guides, a separate checker
+(every new claim in `docs/precheck/colombia/english-claims.json` read against its page), a blind editor score, one fix round
+by the writers, then a re-check of every changed sentence by a checker who did not write it. Gates at handover:
+`claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+Destination guides name no hotel in their text; rooms are in the where-to-stay guide.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| barranquilla | 384 | 2,318 | 8 | 5 | 37 | 6.5 |
+| bogota | 569 | 2,336 | 8 | 6 | 33 | 8.0 |
+| cartagena | 489 | 2,297 | 7 | 6 | 38 | 6.5 |
+| medellin | 564 | 2,332 | 8 | 6 | 31 | 7.2 |
+| salento-and-cocora | 410 | 2,077 | 7 | 6 | 27 | 6.0 |
+| san-andres | 523 | 2,335 | 8 | 5 | 27 | 7.5 |
+| santa-marta | 514 | 2,274 | 7 | 6 | 28 | 6.5 |
+| tayrona | 797 | 2,093 | 7 | 6 | 20 | 6.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
+
+**Wave-1 guides brought in line with the destination guides** (re-checked the same way): Medellín plan and a Laureles base; San Andrés base; Cartagena fourth night for the islands; Arví and Museo de Antioquia replace MAMM in the budget; Santa Marta airport fare; Salento earthquake line; totals recomputed (all four guides).

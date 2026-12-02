@@ -169,3 +169,27 @@ The editor scores are from the blind read before the writers' fix round; every f
 `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
 are stale until re-translated; the site serves the English text at those URLs, noindex.
 Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).
+
+## 2026-12 English expansion, wave 2: destinations (2 December 2026)
+
+Same procedure as wave 1 (`docs/expansion-2026-12.md`): one writer agent per group of guides, a separate checker
+(every new claim in `docs/precheck/brazil/english-claims.json` read against its page), a blind editor score, one fix round
+by the writers, then a re-check of every changed sentence by a checker who did not write it. Gates at handover:
+`claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+Destination guides name no hotel in their text; rooms are in the where-to-stay guide.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| florianopolis | 431 | 2,130 | 8 | 6 | 32 | 6.5 |
+| foz-do-iguacu | 646 | 2,248 | 8 | 6 | 39 | 6.0 |
+| lencois-maranhenses | 534 | 2,305 | 8 | 6 | 24 | 7.5 |
+| manaus | 512 | 2,563 | 8 | 6 | 34 | 7.5 |
+| pantanal | 587 | 1,919 | 8 | 6 | 26 | 7.0 |
+| paraty | 465 | 2,206 | 7 | 6 | 28 | 7.4 |
+| rio-de-janeiro | 552 | 2,331 | 8 | 6 | 47 | 8.2 |
+| salvador | 493 | 2,341 | 8 | 6 | 37 | 7.7 |
+| sao-paulo | 488 | 2,349 | 8 | 6 | 47 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
+
+**Wave-1 guides brought in line with the destination guides** (re-checked the same way): where-to-stay: Paraty luggage line and Manaus airport sentence follow the destination guides; first-trip and trip-cost already matched.
