@@ -2125,37 +2125,37 @@
    "note": "Route = first-trip ten-day route; dry season Jan-Mar per IMN/ICT."
   },
   {
-   "id": "costa-rica-trip-cost:c99427bebeff",
+   "id": "costa-rica-trip-cost:34f96ec579e5",
    "slug": "costa-rica-trip-cost",
    "path": "intro",
-   "sentence": "Every room, meal, shuttle and ticket is in the totals; the London flight and a seven-day version come at the end.",
+   "sentence": "Every room, meal, shuttle and ticket is in the totals.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Scope statement, matches the bullets."
+   "note": "Scope sentence."
   },
   {
-   "id": "costa-rica-trip-cost:cf23c6edd629",
+   "id": "costa-rica-trip-cost:512dc215964e",
    "slug": "costa-rica-trip-cost",
    "path": "answer",
-   "sentence": "Ten days on the Arenal, Monteverde and Manuel Antonio route cost about **US$1,190 per person on a budget**, **US$1,720 mid-range** or **US$2,970 in comfort**, for two people sharing a room, before the flight.",
+   "sentence": "Ten days on the Arenal, Monteverde and Manuel Antonio route cost about **US$1,270 per person on a budget**, **US$1,790 mid-range** or **US$3,010 in comfort**, for two people sharing a room, before the flight.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Checker rerun of .work/expansion/costa-rica/cost_model.py and hand recomputation of the budget level (rooms 91+3x87+2x57+3x80=706; ground 609.8; sights 155.6; SIM 38.0; buffer 151.9; total 2,377.4; pp 1,188.7); mid 3,431.4 / pp 1,715.7; comfort 5,930.2 / pp 2,965.1."
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1."
   },
   {
-   "id": "costa-rica-trip-cost:b5ae1a029656",
+   "id": "costa-rica-trip-cost:5e5c38323b5d",
    "slug": "costa-rica-trip-cost",
    "path": "answer",
-   "sentence": "That covers nine hotel nights, every meal, four shared shuttles, the taxis, the park tickets, two eSIMs and a 10% buffer.",
+   "sentence": "That covers nine hotel nights, every meal, four shared shuttles, the taxis, the park tickets, an evening in hot springs, two eSIMs and a 10% buffer.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Scope of the totals; matches the itemised levels."
+   "note": "Scope of the totals."
   },
   {
    "id": "costa-rica-trip-cost:7b3316a2a511",
@@ -2169,15 +2169,15 @@
    "note": "MA US$18.08: ICT FAQ."
   },
   {
-   "id": "costa-rica-trip-cost:f6d327cbc4a6",
+   "id": "costa-rica-trip-cost:da442bb0493f",
    "slug": "costa-rica-trip-cost",
    "path": "answer",
-   "sentence": "Book the rooms and the Manuel Antonio ticket first, then the shuttles.",
+   "sentence": "Book the rooms and the Manuel Antonio park ticket first, then the shared shuttles.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.visitcostarica.com/faq/html/attractions/manuel-antonio-national-park.html",
    "evidence": "Tickets must be purchased online.",
-   "note": "Booking-order advice."
+   "note": ""
   },
   {
    "id": "costa-rica-trip-cost:cbe56085055f",
@@ -2224,59 +2224,59 @@
    "note": "Box text."
   },
   {
-   "id": "costa-rica-trip-cost:d41e57ef10a8",
+   "id": "costa-rica-trip-cost:933e63756b94",
    "slug": "costa-rica-trip-cost",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n|---|---:|---:|---:|\n| Budget | US$1,190 (£910) | US$2,380 (£1,820) | US$710 |\n| Mid-range | US$1,720 (£1,310) | US$3,430 (£2,630) | US$1,430 |\n| Comfort | US$2,970 (£2,270) | US$5,930 (£4,540) | US$3,180 |",
+   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n|---|---:|---:|---:|\n| Budget | US$1,270 (£970) | US$2,540 (£1,950) | US$710 |\n| Mid-range | US$1,790 (£1,370) | US$3,570 (£2,730) | US$1,430 |\n| Comfort | US$3,010 (£2,300) | US$6,020 (£4,610) | US$3,180 |",
    "kind": "price",
    "verdict": "ok",
    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP.EUR.SP00.A?startPeriod=2026-11-26&endPeriod=2026-12-02&format=csvdata",
    "evidence": "EXR.D.GBP.EUR.SP00.A,D,GBP,EUR,SP00,A,2026-12-01,0.83543",
-   "note": "Checker rerun of .work/expansion/costa-rica/cost_model.py and hand recomputation of the budget level (rooms 91+3x87+2x57+3x80=706; ground 609.8; sights 155.6; SIM 38.0; buffer 151.9; total 2,377.4; pp 1,188.7); mid 3,431.4 / pp 1,715.7; comfort 5,930.2 / pp 2,965.1. GBP/USD 0.83543/1.0907 = 0.766: 910 / 1,314 / 2,271; for two 1,820 / 2,628 / 4,542; rooms 706 / 1,430 / 3,175."
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1. £ at 0.766/US$."
   },
   {
-   "id": "costa-rica-trip-cost:10bddb8d4d71",
+   "id": "costa-rica-trip-cost:f5d1a46af107",
    "slug": "costa-rica-trip-cost",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "The totals cover nine hotel nights; three meals a day, with breakfast bought at a café where the hotel does not include it; four shared shuttles; the airport car, local taxis and the park bus; Arenal Volcano National Park, La Fortuna waterfall, the Santa Elena cloud forest reserve and Manuel Antonio National Park; a guided night walk at the two upper levels; two eSIMs; and a 10% buffer for drinks, snacks and tips.",
+   "sentence": "The totals cover nine hotel nights; three meals a day, with breakfast bought at a café where the hotel does not include it; four shared shuttles; the airport transfer, local taxis and the park bus; Arenal Volcano National Park, La Fortuna waterfall, an evening in hot springs, the Santa Elena cloud forest reserve and Manuel Antonio National Park; a guided night walk at the two upper levels; two eSIMs; and a 10% buffer for drinks, snacks and tips, added to everything except the rooms.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Scope of the totals; matches the bullets."
+   "note": "Scope of the totals."
   },
   {
-   "id": "costa-rica-trip-cost:9f694ad8b3e9",
+   "id": "costa-rica-trip-cost:2cbf00488726",
    "slug": "costa-rica-trip-cost",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "Without the rooms, the trip costs about US$840, US$1,000 or US$1,380 a person.",
+   "sentence": "Without the rooms, the trip costs about US$920, US$1,070 or US$1,420 a person.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "No-room pp 835.7 / 1,000.8 / 1,377.6 in the rerun model."
+   "note": "Without rooms 917.4 / 1,070.1 / 1,420.1 per person."
   },
   {
-   "id": "costa-rica-trip-cost:094dc5dde028",
+   "id": "costa-rica-trip-cost:e6138f06ddb8",
    "slug": "costa-rica-trip-cost",
    "path": "sections[0].paragraphs[3]",
-   "sentence": "Spread over ten days, that is about US$120, US$170 or US$300 a person a day with the room, or US$80, US$100 or US$140 without it.",
+   "sentence": "Spread over ten days, that is about US$130, US$180 or US$300 a person a day with the room, or US$90, US$110 or US$140 without it.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Per day 118.9/171.6/296.5 with rooms; 83.6/100.1/137.8 without."
+   "note": "Per day 127 / 179 / 301; without rooms 92 / 107 / 142."
   },
   {
-   "id": "costa-rica-trip-cost:512b475c450e",
+   "id": "costa-rica-trip-cost:06fcb74de9ab",
    "slug": "costa-rica-trip-cost",
    "path": "sections[0].paragraphs[3]",
-   "sentence": "Colón prices are converted at the Costa Rican central bank's reference rate of ₡439.39 to the US dollar, and sterling at about £0.77 to the dollar, from the European Central Bank's rates; our money guide covers cards, cash and the rate you will actually get.",
+   "sentence": "Colón prices are converted at the Costa Rican central bank's reference rate of ₡439.39 to the US dollar, and sterling at about £0.77 to the dollar, from the European Central Bank's rates; see our money guide for cards and cash.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "ECB 1 Dec: USD 1.0907, GBP 0.83543 per euro -> £0.766 per US$."
+   "note": "ECB 1 Dec: 0.83543 GBP and 1.0907 USD per EUR."
   },
   {
    "id": "costa-rica-trip-cost:4fb917979cf6",
@@ -2290,26 +2290,26 @@
    "note": "Rounding note."
   },
   {
-   "id": "costa-rica-trip-cost:d36c9a7a943e",
+   "id": "costa-rica-trip-cost:b1c6760eb78a",
    "slug": "costa-rica-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Day 1 lands at SJO and takes Easy Ride's private car (US$49 for up to four) to a hotel around Paseo Colón and La Sabana, west of the centre.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.easyridecostarica.com/easyride-costa-rica/sjo-airport-express/",
-   "evidence": "Rate from/to SJO Juan Santamaria Airport to any Hotel in San Jose Downtown is $49 one way for up to 4 people",
-   "note": ""
+   "sentence": "Day 1 lands at SJO, with the night around Paseo Colón and La Sabana, west of the centre.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Route outline."
   },
   {
-   "id": "costa-rica-trip-cost:efc1c070995a",
+   "id": "costa-rica-trip-cost:96643d1a0753",
    "slug": "costa-rica-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Day 2 is Volcano Travel's 08:00 shuttle to La Fortuna, about 2½-3 hours; day 3 the lava trails of Arenal Volcano National Park and day 4 La Fortuna waterfall.",
+   "sentence": "Day 2 is Volcano Travel's 08:00 shuttle to La Fortuna, about 2½-3 hours; day 3 the lava trails of Arenal Volcano National Park and day 4 La Fortuna waterfall, with the evening in hot springs.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://volcanotravelcostarica.com/shuttle-from-san-jose-airport-to-la-fortuna-shared/",
    "evidence": "This trip usually takes about 2.5 hours, but it could take up to 3 hours",
-   "note": "08:00 from San José city."
+   "note": ""
   },
   {
    "id": "costa-rica-trip-cost:018aeaa26fc7",
@@ -2356,10 +2356,10 @@
    "note": ""
   },
   {
-   "id": "costa-rica-trip-cost:cce75e6c168e",
+   "id": "costa-rica-trip-cost:5ff0e7635779",
    "slug": "costa-rica-trip-cost",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The model is a trip on weeknights from January to March 2027, the dry season on the Pacific side.",
+   "sentence": "The model is a trip from January to March 2027, the dry season on the Pacific side.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.imn.ac.cr/documents/10179/31165/clima-regiones-climat.pdf",
@@ -2367,15 +2367,15 @@
    "note": ""
   },
   {
-   "id": "costa-rica-trip-cost:68c25e6c508d",
+   "id": "costa-rica-trip-cost:570dfd04a0bd",
    "slug": "costa-rica-trip-cost",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Rooms are the three bands of our where-to-stay guide at each stop: Arco Iris Lodge and Hotel Costa Verde at their own high-season tariffs, the others at KAYAK's average weeknight price for that hotel over the two weeks to 2 December 2026, so price your own dates.",
+   "sentence": "Rooms are the three bands of our where-to-stay guide at each stop, at typical weeknight prices for those hotels; Arco Iris Lodge and Hotel Costa Verde are at their own high-season tariffs.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.kayak.com/San-Jose-Hotels-Hotel-Cacts.2075869.ksp",
-   "evidence": "Average Sun - Thu price over the last 2 weeks.",
-   "note": "Arco Iris and Costa Verde own tariffs checked on their pages."
+   "source": "https://arcoirislodge.com/rooms/",
+   "evidence": "High season: July 1st – August 31st / November 1st – April 30th",
+   "note": "Costa Verde high season 3 Jan-30 Apr 2027; other rooms KAYAK weeknight averages."
   },
   {
    "id": "costa-rica-trip-cost:a0b0c0dd3c12",
@@ -2389,81 +2389,59 @@
    "note": "Rain Forest Café Desayuno Típico ₡3800, 10% service not included; Mimosítico Típico con huevo ₡4150, taxes not included."
   },
   {
-   "id": "costa-rica-trip-cost:a69a7d950cde",
+   "id": "costa-rica-trip-cost:7dcc910138b1",
    "slug": "costa-rica-trip-cost",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "Restaurant prices come from each place's own menu, with the 13% sales tax and 10% service charge added where the menu leaves them out.",
+   "sentence": "Restaurant prices come from each place's own menu, with the 13% sales tax and 10% service charge added where the menu leaves them out; lunch at the airport on day 10 is estimated at about the price of that level's lunch at Mimosítico.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.ronnysplace.com/ronnys-place-menu/",
    "evidence": "All prices plus 13% and 10% service",
-   "note": "Menus checked: La Casona and Don Rufino include tax and service; Parrillero and the brewpub include tax; Mimosítico, Nuestra Tierra and Ronny's exclude; Franco and Selvaverde state no tax line (ICT: VAT is included in the final price) and are taken as listed."
+   "note": "Airport lunch labelled an estimate at the Mimosítico lunch price (model SJO_LUNCH)."
   },
   {
-   "id": "costa-rica-trip-cost:4fac1f67fc51",
+   "id": "costa-rica-trip-cost:1e3da6fb8c59",
    "slug": "costa-rica-trip-cost",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "The Monteverde Cloud Forest Preserve shows its fee only in its booking window, so the cloud-forest morning is priced at the Santa Elena reserve; if you book the preserve, swap in its fee.",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Method note: the Preserve fee is in a booking widget only; the model uses the Santa Elena reserve."
-  },
-  {
-   "id": "costa-rica-trip-cost:898d6f467f66",
-   "slug": "costa-rica-trip-cost",
-   "path": "sections[1].paragraphs[2]",
-   "sentence": "The Santa Elena reserve and Bajo del Tigre prices are their 2026 tariffs, valid to 31 December 2026.",
+   "sentence": "The Santa Elena reserve, Bajo del Tigre and Paradise Hot Springs prices are their 2026 tariffs.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://reservasantaelena.org/index.php/reservaciones/",
-   "evidence": "Tarifas vigentes del 1 de enero al 31 de Diciembre 2026",
-   "note": "Bajo del Tigre: \"Rates valid from January 1 to December 31, 2026.\""
+   "source": "https://paradisehotsprings.net/day-passes-prices/",
+   "evidence": "Rate 2026 Adult: $47/ Children: $33",
+   "note": "Santa Elena: tarifas vigentes 2026; Bajo del Tigre ACM rates; Paradise rates valid until 15 Dec 2026."
   },
   {
-   "id": "costa-rica-trip-cost:1778121cc34b",
+   "id": "costa-rica-trip-cost:31353191a179",
    "slug": "costa-rica-trip-cost",
    "path": "sections[1].paragraphs[3]",
-   "sentence": "Taxis are priced at ARESEP's regulated rate for red taxis, ₡870 a kilometre, over the 19 km by road from La Fortuna to the Arenal park entrance and the 7 km from Santa Elena to the reserve, and the park bus at its regulated ₡420.",
-   "kind": "rule",
+   "sentence": "Taxis are at ARESEP's regulated rate for red taxis, ₡870 a kilometre (orange airport taxis charge ₡750): 19 km by road from La Fortuna to the Arenal park entrance, or about 12 km from Arenal Manoa, 4.8 km to Paradise Hot Springs and 7 km from Santa Elena to the reserve.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://aresep.go.cr/taxi-tarifas/tarifas-taxi-base-operacion-regular-flota-roja/",
    "evidence": "Tarifa variable (₡/km) 870",
-   "note": "19 km = ICT Route 142 17 km + 2 km; 7 km Santa Elena reserve; park bus ₡420 from earlier check."
+   "note": "Airport ₡750 (ARESEP); 19 km = ICT Route 142 17 + 2 km; 12 km from Manoa = 10 + 2 (Manoa 7 km out towards the volcano, KAYAK); Paradise 4.8 km (own site); Santa Elena reserve 7 km (ICT)."
   },
   {
-   "id": "costa-rica-trip-cost:5df93add708c",
+   "id": "costa-rica-trip-cost:ae1692dde974",
    "slug": "costa-rica-trip-cost",
    "path": "sections[1].paragraphs[3]",
-   "sentence": "A taxi to the waterfall costs close to US$10 each way.",
+   "sentence": "The park bus costs its regulated ₡420, and a taxi from town to the waterfall close to US$10 each way.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.cataratalafortuna.com/faq",
    "evidence": "It can be reached by taxi for a price close to $ 10.",
-   "note": ""
+   "note": "Park bus ₡420 ARESEP register."
   },
   {
-   "id": "costa-rica-trip-cost:2b6fab68f129",
-   "slug": "costa-rica-trip-cost",
-   "path": "sections[1].paragraphs[3]",
-   "sentence": "The 05:00 airport shuttle from Manuel Antonio is left out because Germany advises avoiding night road journeys where possible.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
-   "evidence": "Vermeiden Sie möglichst Nachtfahrten.",
-   "note": "Easy Ride MA-SJO first departure 5.00 am."
-  },
-  {
-   "id": "costa-rica-trip-cost:24b22dd95a95",
+   "id": "costa-rica-trip-cost:8eda54c9eb77",
    "slug": "costa-rica-trip-cost",
    "path": "sections[2].title",
-   "sentence": "Budget: about US$2,380 for two",
+   "sentence": "Budget: about US$2,540 for two",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Budget for two 2,377.4."
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1."
   },
   {
    "id": "costa-rica-trip-cost:ddda093a1e8e",
@@ -2488,15 +2466,15 @@
    "note": "Cacts 91, Pensión 57 (own site: breakfasts included), Tres Banderas 80 on their KAYAK pages."
   },
   {
-   "id": "costa-rica-trip-cost:4b895b21fce9",
+   "id": "costa-rica-trip-cost:8e8f567ee8b5",
    "slug": "costa-rica-trip-cost",
    "path": "sections[2].bullets[1]",
-   "sentence": "**Food, about US$720.**",
+   "sentence": "**Food, about US$750.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Food 716.1 for two in the model."
+   "note": "Food B 751.6 for two."
   },
   {
    "id": "costa-rica-trip-cost:ac533c58fbc1",
@@ -2543,48 +2521,48 @@
    "note": "Mimosítico chicken casado ₡4500 (taxes not included); Ronny's ceviche ₡5600."
   },
   {
-   "id": "costa-rica-trip-cost:1a4f466fffc2",
+   "id": "costa-rica-trip-cost:8b1e614b4d76",
    "slug": "costa-rica-trip-cost",
    "path": "sections[2].bullets[2]",
-   "sentence": "**Getting around, about US$610.**",
+   "sentence": "**Getting around, about US$630.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Ground 609.8 for two, recomputed."
+   "note": "Ground 625.8 for two."
   },
   {
-   "id": "costa-rica-trip-cost:17a703cfc3bb",
+   "id": "costa-rica-trip-cost:fa529ab251c6",
    "slug": "costa-rica-trip-cost",
    "path": "sections[2].bullets[2]",
-   "sentence": "Easy Ride's car from the airport (US$49), Volcano Travel to La Fortuna (US$44 each), two taxis to and from the Arenal park entrance (about ₡33,100), the waterfall taxis (about US$20), Green Road across the lake (US$45 each), the Santa Elena reserve taxis (about ₡12,200), Easy Ride to Manuel Antonio (US$69 each), the park bus (₡420 a ride) and Easy Ride back to SJO (US$59 each).",
+   "sentence": "Easy Ride's car from the airport (US$49), Volcano Travel to La Fortuna (US$44 each), two taxis to and from the Arenal park entrance (about ₡33,100), the waterfall taxis (about US$20), the hot-springs taxis (about ₡8,400), Green Road across the lake (US$45 each), the Santa Elena reserve taxis (about ₡12,200), Easy Ride to Manuel Antonio (US$69 each), the park bus (₡420 a ride) and Easy Ride back to SJO (US$59 each).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://aresep.go.cr/taxi-tarifas/tarifas-taxi-base-operacion-regular-flota-roja/",
    "evidence": "Tarifa variable (₡/km) 870",
-   "note": "19 x 870 x 2 = 33,060; 7 x 870 x 2 = 12,180; shuttle fares on operator pages."
+   "note": "2*19*870=33,060; 2*4.8*870=8,352; 2*7*870=12,180; fares from the operators."
   },
   {
-   "id": "costa-rica-trip-cost:2a4222689d8a",
+   "id": "costa-rica-trip-cost:02f86334ff11",
    "slug": "costa-rica-trip-cost",
    "path": "sections[2].bullets[3]",
-   "sentence": "**Sights, about US$160.**",
+   "sentence": "**Sights, about US$250.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Sights 155.6 for two."
+   "note": "Sights B 249.6."
   },
   {
-   "id": "costa-rica-trip-cost:f24c6ca60e75",
+   "id": "costa-rica-trip-cost:ad9310a67e16",
    "slug": "costa-rica-trip-cost",
    "path": "sections[2].bullets[3]",
-   "sentence": "For each of you: Arenal Volcano National Park (US$16.95 with VAT), La Fortuna waterfall (US$20), the Santa Elena reserve's self-guided entry (₡10,000) and Manuel Antonio National Park (US$18.08).",
+   "sentence": "For each of you: Arenal Volcano National Park (US$16.95 with VAT), La Fortuna waterfall (US$20), Paradise Hot Springs' classic day pass (US$47, towel and locker included), the Santa Elena reserve's self-guided entry (₡10,000) and Manuel Antonio National Park (US$18.08).",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.cataratalafortuna.com/faq",
-   "evidence": "Foreigners: $ 20.00",
-   "note": "Arenal 15 x 1.13; Santa Elena ₡10,000; MA US$18.08."
+   "source": "https://paradisehotsprings.net/day-passes-prices/",
+   "evidence": "Rate 2026 Adult: $47/ Children: $33",
+   "note": "Towel and locker included; no tax stated, \"no hidden fees\". Other tickets as before."
   },
   {
    "id": "costa-rica-trip-cost:d5972605c534",
@@ -2609,26 +2587,26 @@
    "note": ""
   },
   {
-   "id": "costa-rica-trip-cost:a73650c617f4",
+   "id": "costa-rica-trip-cost:af1546f905ed",
    "slug": "costa-rica-trip-cost",
    "path": "sections[2].bullets[5]",
-   "sentence": "**Buffer, about US$150.**",
+   "sentence": "**Buffer, about US$170.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "10% of non-room costs: 151.9."
+   "note": "Buffer B 166.8."
   },
   {
-   "id": "costa-rica-trip-cost:73521cff6a26",
+   "id": "costa-rica-trip-cost:92b2a1ec179f",
    "slug": "costa-rica-trip-cost",
    "path": "sections[3].title",
-   "sentence": "Mid-range: about US$3,430 for two",
+   "sentence": "Mid-range: about US$3,570 for two",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Mid for two 3,431.4."
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1."
   },
   {
    "id": "costa-rica-trip-cost:428a1d55851b",
@@ -2653,15 +2631,15 @@
    "note": "Parque del Lago 143 and Rabfer 115 on KAYAK; Rabfer own site: all rates include breakfast; Arco Iris 176 incl. tax and breakfast."
   },
   {
-   "id": "costa-rica-trip-cost:bd01f1c131f3",
+   "id": "costa-rica-trip-cost:96b6eb20ad14",
    "slug": "costa-rica-trip-cost",
    "path": "sections[3].bullets[1]",
-   "sentence": "**Food, about US$920.**",
+   "sentence": "**Food, about US$910.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Food 916.4 for two."
+   "note": "Food M 910.5."
   },
   {
    "id": "costa-rica-trip-cost:5b363bbb846a",
@@ -2675,15 +2653,15 @@
    "note": ""
   },
   {
-   "id": "costa-rica-trip-cost:f2c1cc088efc",
+   "id": "costa-rica-trip-cost:4f5533bf4dd8",
    "slug": "costa-rica-trip-cost",
    "path": "sections[3].bullets[1]",
-   "sentence": "In La Fortuna, about ₡18,000 a day: La Casona's casado, then sea bass with shrimp (₡9,500) and a mint lemonade at Rain Forest Café.",
+   "sentence": "In La Fortuna, about ₡18,000 a day: La Casona's casado, then sea bass with shrimp (₡9,500) and a mint lemonade at Rain Forest Café, except on day 4, when dinner comes with the hot-springs pass.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://mymenuqr.com/rainforestcafefortuna/menu.html",
    "evidence": "Corvina con Camarones ₡9500",
-   "note": "La Casona casado ₡5,500 incl.; lemonade with mint on the RFC menu."
+   "note": "Day 4 dinner replaced by Paradise Day Pass + Meal."
   },
   {
    "id": "costa-rica-trip-cost:1b2aac634f4e",
@@ -2708,48 +2686,48 @@
    "note": "Mimosítico Arroz con camarón ₡7250; Ronny's grilled tuna ₡10500."
   },
   {
-   "id": "costa-rica-trip-cost:8b1e614b4d76",
+   "id": "costa-rica-trip-cost:dd3ac7b3f43b",
    "slug": "costa-rica-trip-cost",
    "path": "sections[3].bullets[2]",
-   "sentence": "**Getting around, about US$630.**",
+   "sentence": "**Getting around, about US$600.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Ground 625.8 for two."
+   "note": "Ground M 595.8."
   },
   {
-   "id": "costa-rica-trip-cost:5297f61cb983",
+   "id": "costa-rica-trip-cost:517f778be36e",
    "slug": "costa-rica-trip-cost",
    "path": "sections[3].bullets[2]",
-   "sentence": "As on the budget level, plus Bajo del Tigre's hotel transport for the night walk (US$8 each).",
+   "sentence": "As on the budget level, but Parque del Lago's free airport transfer, booked 36 hours ahead, replaces the car; plus Bajo del Tigre's hotel transport for the night walk (US$8 each).",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://acmcr.org/en/rates-and-reservations/",
-   "evidence": "Transportation to Bajo del Tigre from local hotels for night walk available with prior reservation; $8/person.",
-   "note": ""
+   "source": "https://www.parquedellago.com/",
+   "evidence": "Complimentary from 4:00 a.m. to 10:00 p.m., from Juan Santamaría International Airport to the hotel, with prior reservation at least 36 hours before arrival.",
+   "note": "Bajo del Tigre transport $8/person (ACM)."
   },
   {
-   "id": "costa-rica-trip-cost:25470345c719",
+   "id": "costa-rica-trip-cost:cf677fecbdcb",
    "slug": "costa-rica-trip-cost",
    "path": "sections[3].bullets[3]",
-   "sentence": "**Sights, about US$220.**",
+   "sentence": "**Sights, about US$390.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Sights 223.4 for two."
+   "note": "Sights M 385.4."
   },
   {
-   "id": "costa-rica-trip-cost:2f6a83bf2d61",
+   "id": "costa-rica-trip-cost:8469193210b5",
    "slug": "costa-rica-trip-cost",
    "path": "sections[3].bullets[3]",
-   "sentence": "The four budget-level tickets for each of you, plus the guided night walk at Bajo del Tigre (US$30 plus 13% tax).",
+   "sentence": "The budget-level park tickets for each of you, with Paradise's day pass plus lunch or dinner (US$81) instead of the classic pass, and the guided night walk at Bajo del Tigre (US$30 plus 13% tax).",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://acmcr.org/en/rates-and-reservations/",
-   "evidence": "Guided night walk $30.00",
-   "note": "Rates do not include taxes."
+   "source": "https://paradisehotsprings.net/day-passes-prices/",
+   "evidence": "Adult: $81/ Children: $52",
+   "note": "Night walk $30 + 13% (ACM)."
   },
   {
    "id": "costa-rica-trip-cost:9e66952013b4",
@@ -2774,26 +2752,26 @@
    "note": ""
   },
   {
-   "id": "costa-rica-trip-cost:8d29072add43",
+   "id": "costa-rica-trip-cost:3f977d887014",
    "slug": "costa-rica-trip-cost",
    "path": "sections[3].bullets[5]",
-   "sentence": "**Buffer, about US$180.**",
+   "sentence": "**Buffer, about US$190.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Buffer 182.0."
+   "note": "Buffer M 194.6."
   },
   {
-   "id": "costa-rica-trip-cost:0dc07abc3623",
+   "id": "costa-rica-trip-cost:6c06e6f33521",
    "slug": "costa-rica-trip-cost",
    "path": "sections[4].title",
-   "sentence": "Comfort: about US$5,930 for two",
+   "sentence": "Comfort: about US$6,020 for two",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Comfort for two 5,930.2."
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1."
   },
   {
    "id": "costa-rica-trip-cost:c304e1365642",
@@ -2818,15 +2796,15 @@
    "note": "Grano de Oro 212, Poco a Poco 256 (free buffet breakfast), Sí Como No 397 on KAYAK; Manoa breakfast buffet listed."
   },
   {
-   "id": "costa-rica-trip-cost:d1c751776466",
+   "id": "costa-rica-trip-cost:aad92545b108",
    "slug": "costa-rica-trip-cost",
    "path": "sections[4].bullets[1]",
-   "sentence": "**Food, about US$1,450.**",
+   "sentence": "**Food, about US$1,530.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Food 1,452.9 for two."
+   "note": "Food C 1,530.1."
   },
   {
    "id": "costa-rica-trip-cost:5a235e98312c",
@@ -2884,15 +2862,15 @@
    "note": "Ground 708.9."
   },
   {
-   "id": "costa-rica-trip-cost:3b1da4cb6060",
+   "id": "costa-rica-trip-cost:b3b2c9456bde",
    "slug": "costa-rica-trip-cost",
    "path": "sections[4].bullets[2]",
-   "sentence": "As on the mid-range level, plus a red taxi each way between Arenal Manoa and dinner in town on three evenings (about ₡36,500).",
-   "kind": "number",
+   "sentence": "At Arenal Manoa the taxis start 7 km out: about 12 km each way to the park entrance (₡20,900 in all), the waterfall fare plus 7 km each way, and a taxi each way to dinner in town on three evenings (about ₡36,500).",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://aresep.go.cr/taxi-tarifas/tarifas-taxi-base-operacion-regular-flota-roja/",
    "evidence": "Tarifa variable (₡/km) 870",
-   "note": "7 km x 870 x 2 x 3 = 36,540; 7 km from KAYAK Manoa address."
+   "note": "2*12*870=20,880; 6*7*870=36,540."
   },
   {
    "id": "costa-rica-trip-cost:ddd02e1ac96c",
@@ -2906,15 +2884,15 @@
    "note": "Sights 268.9."
   },
   {
-   "id": "costa-rica-trip-cost:0f69f4868fb1",
+   "id": "costa-rica-trip-cost:a9dfb40f8dff",
    "slug": "costa-rica-trip-cost",
    "path": "sections[4].bullets[3]",
-   "sentence": "The mid-range tickets, with the Santa Elena reserve's 2½-hour guided natural-history walk (₡20,000 each) instead of the self-guided entry.",
+   "sentence": "The budget-level park tickets and the night walk, with the Santa Elena reserve's 2½-hour guided natural-history walk (₡20,000 each) instead of the self-guided entry.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://reservasantaelena.org/index.php/reservaciones/",
    "evidence": "Caminata interpretativa por 2.5 horas",
-   "note": "₡20,000 regular adult guided."
+   "note": "₡20,000 adult."
   },
   {
    "id": "costa-rica-trip-cost:2553d6b8850a",
@@ -2939,15 +2917,15 @@
    "note": ""
   },
   {
-   "id": "costa-rica-trip-cost:c38b224a3e0c",
+   "id": "costa-rica-trip-cost:b76e8000c480",
    "slug": "costa-rica-trip-cost",
    "path": "sections[4].bullets[5]",
-   "sentence": "**Buffer, about US$250.**",
+   "sentence": "**Buffer, about US$260.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Buffer 250.5."
+   "note": "Buffer C 258.2."
   },
   {
    "id": "costa-rica-trip-cost:8dc42cfe41d0",
@@ -2961,15 +2939,15 @@
    "note": "Day definition."
   },
   {
-   "id": "costa-rica-trip-cost:42ea2daef5fe",
+   "id": "costa-rica-trip-cost:e1c553269324",
    "slug": "costa-rica-trip-cost",
    "path": "sections[5].bullets[0]",
-   "sentence": "**Budget, about US$120.**",
+   "sentence": "**Budget, about US$125.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Day 8 budget 76.82 + buffer = 84.5 + 40 = 124.5."
+   "note": "Day 8 B 124.5."
   },
   {
    "id": "costa-rica-trip-cost:09d9e8c7c932",
@@ -2983,15 +2961,15 @@
    "note": "4,150 x 1.23 = 5,105; bus 2 x 420; half of US$80 room."
   },
   {
-   "id": "costa-rica-trip-cost:f4ecca45c075",
+   "id": "costa-rica-trip-cost:2ad23ef25557",
    "slug": "costa-rica-trip-cost",
    "path": "sections[5].bullets[1]",
-   "sentence": "**Mid-range, about US$190.**",
+   "sentence": "**Mid-range, about US$195.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Day 8 mid 193.4."
+   "note": "Day 8 M 193.4."
   },
   {
    "id": "costa-rica-trip-cost:607cc610f285",
@@ -3027,15 +3005,15 @@
    "note": "Half of 397 = 198.5."
   },
   {
-   "id": "costa-rica-trip-cost:5793db3cb2dd",
+   "id": "costa-rica-trip-cost:2f69d8c5af15",
    "slug": "costa-rica-trip-cost",
    "path": "sections[6].paragraphs[0]",
-   "sentence": "From London, British Airways flies direct from Heathrow to San José (SJO) in about 11½ hours, and Iberia, KLM, Air France, Air Canada, Avianca and others connect through their hubs.",
+   "sentence": "From London, British Airways flies direct from Heathrow to San José (SJO) in about 11½ hours, and other airlines connect through their hubs.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.kayak.co.uk/flight-routes/London-LON/San-Jose-SJO",
    "evidence": "You can fly direct with British Airways . Average duration is 11h 30m",
-   "note": "Iberia, KLM, Air France, Air Canada, Avianca listed among the airlines on the route page."
+   "note": ""
   },
   {
    "id": "costa-rica-trip-cost:84ca0813b1f8",
@@ -3049,15 +3027,15 @@
    "note": ""
   },
   {
-   "id": "costa-rica-trip-cost:2074e6aa9679",
+   "id": "costa-rica-trip-cost:15318d874e3f",
    "slug": "costa-rica-trip-cost",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "| Level | Per person, £ | For two, £ |\n|---|---:|---:|\n| Budget | 1,560-1,810 | 3,120-3,620 |\n| Mid-range | 1,960-2,210 | 3,930-4,430 |\n| Comfort | 2,920-3,170 | 5,840-6,340 |",
+   "sentence": "| Level | Per person, £ | For two, £ |\n|---|---:|---:|\n| Budget | 1,620-1,870 | 3,250-3,750 |\n| Mid-range | 2,020-2,270 | 4,030-4,530 |\n| Comfort | 2,950-3,200 | 5,910-6,410 |",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.kayak.co.uk/flight-routes/London-LON/San-Jose-SJO",
    "evidence": "Typical prices: £674-£918",
-   "note": "pp 910+650=1,560 ... 2,270+900=3,170; for two doubled."
+   "note": "£973/1,367/2,304 pp + £650-900."
   },
   {
    "id": "costa-rica-trip-cost:adc5eafceda6",
@@ -3093,26 +3071,26 @@
    "note": "08:00, $65."
   },
   {
-   "id": "costa-rica-trip-cost:4f7f12b1a755",
+   "id": "costa-rica-trip-cost:2faf51146f26",
    "slug": "costa-rica-trip-cost",
    "path": "sections[6].paragraphs[3]",
-   "sentence": "Priced the same way, with the same hotels, meals and tickets and without the three Manuel Antonio nights, it costs about **US$790, US$1,110 or US$1,940 a person** for two sharing, before the flight.",
+   "sentence": "Priced the same way, with the same hotels, meals and tickets and without the three Manuel Antonio nights, it costs about **US$870, US$1,180 or US$1,990 a person** for two sharing, before the flight.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Seven-day rerun: pp 789.9 / 1,110.1 / 1,943.4; rooms budget 91+3x87+2x57=466."
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1."
   },
   {
-   "id": "costa-rica-trip-cost:51dafa0963e1",
+   "id": "costa-rica-trip-cost:b9e3a1faed50",
    "slug": "costa-rica-trip-cost",
    "path": "faqs[0].a",
-   "sentence": "On the Arenal, Monteverde and Manuel Antonio route, for two people sharing a room, about US$1,190 per person on a budget (£910), US$1,720 mid-range (£1,310) or US$2,970 in comfort (£2,270), with nine hotel nights, every meal, the shuttles, taxis and park tickets.",
+   "sentence": "On the Arenal, Monteverde and Manuel Antonio route, for two people sharing a room, about US$1,270 per person on a budget (£970), US$1,790 mid-range (£1,370) or US$3,010 in comfort (£2,300), with nine hotel nights, every meal, the shuttles, taxis and park tickets.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Checker rerun of .work/expansion/costa-rica/cost_model.py and hand recomputation of the budget level (rooms 91+3x87+2x57+3x80=706; ground 609.8; sights 155.6; SIM 38.0; buffer 151.9; total 2,377.4; pp 1,188.7); mid 3,431.4 / pp 1,715.7; comfort 5,930.2 / pp 2,965.1."
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1."
   },
   {
    "id": "costa-rica-trip-cost:1b6229810297",
@@ -3126,15 +3104,15 @@
    "note": ""
   },
   {
-   "id": "costa-rica-trip-cost:6d007e6c9fc9",
+   "id": "costa-rica-trip-cost:b9c8ae70d4b9",
    "slug": "costa-rica-trip-cost",
    "path": "faqs[1].a",
-   "sentence": "On this route, about US$120 per person a day on a budget, US$170 mid-range and US$300 in comfort with the room, or US$80, US$100 and US$140 without it, averaged over ten days.",
+   "sentence": "On this route, about US$130 per person a day on a budget, US$180 mid-range and US$300 in comfort with the room, or US$90, US$110 and US$140 without it, averaged over ten days.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Per day 119/172/297 and 84/100/138."
+   "note": "Per day 127 / 179 / 301; without rooms 92 / 107 / 142."
   },
   {
    "id": "costa-rica-trip-cost:548ff8dccc76",
@@ -3181,15 +3159,15 @@
    "note": ""
   },
   {
-   "id": "costa-rica-trip-cost:fe9e3373aeee",
+   "id": "costa-rica-trip-cost:26cc77323f47",
    "slug": "costa-rica-trip-cost",
    "path": "faqs[4].a",
-   "sentence": "Without the three Manuel Antonio nights, and returning from Monteverde to SJO on day 7, it costs about US$790 a person on a budget, US$1,110 mid-range or US$1,940 in comfort, for two sharing.",
+   "sentence": "Without the three Manuel Antonio nights, and returning from Monteverde to SJO on day 7, it costs about US$870 a person on a budget, US$1,180 mid-range or US$1,990 in comfort, for two sharing.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Seven-day rerun 789.9 / 1,110.1 / 1,943.4."
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1."
   },
   {
    "id": "costa-rica-trip-cost:5c34bd49234e",
@@ -3368,15 +3346,15 @@
    "note": ""
   },
   {
-   "id": "costa-rica-trip-cost:bf87a922a58f",
+   "id": "costa-rica-trip-cost:d56a2828addc",
    "slug": "costa-rica-trip-cost",
    "path": "airport.onward",
-   "sentence": "Easy Ride's private car to the San José hotels on day 1; Easy Ride's shared shuttle from Manuel Antonio back to SJO on day 10.",
-   "kind": "number",
+   "sentence": "Easy Ride's private car, or Parque del Lago's free transfer at the mid-range level, to the San José hotels on day 1; Easy Ride's shared shuttle from Manuel Antonio back to SJO on day 10.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://www.easyridecostarica.com/easyride-costa-rica/sjo-airport-express/",
    "evidence": "Rate from/to SJO Juan Santamaria Airport to any Hotel in San Jose Downtown is $49 one way for up to 4 people",
-   "note": ""
+   "note": "Parque del Lago complimentary SJO transfer (own site); Easy Ride Manuel Antonio to SJO."
   },
   {
    "id": "entry-costa-rica:f11ceb16443f",
@@ -3445,15 +3423,15 @@
    "note": "Ten-day rule: decree 39997 art. 5 (al menos 10 días antes); Peru also listed."
   },
   {
-   "id": "entry-costa-rica:89deea91e37a",
+   "id": "entry-costa-rica:dcd6c43d9689",
    "slug": "entry-costa-rica",
    "path": "answer",
-   "sentence": "The US$29 air departure tax is usually in the ticket.",
+   "sentence": "The US$29 air departure tax is included in most airline tickets; leaving by land costs US$8.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.visitcostarica.com/planning-your-trip/tips",
    "evidence": "The departure tax should be included in most of the airline tickets.",
-   "note": ""
+   "note": "Land US$8: BCR via Delfino.cr."
   },
   {
    "id": "entry-costa-rica:67b9744875cf",
@@ -3720,17 +3698,6 @@
    "note": ""
   },
   {
-   "id": "entry-costa-rica:ed036127a6d2",
-   "slug": "entry-costa-rica",
-   "path": "sections[2].paragraphs[0]",
-   "sentence": "The passport rule in the table is Costa Rica’s minimum; the UK tells British travellers their passport must expire at least one day after they leave, and Canada says it must be valid for the whole stay.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/costa-rica/entry-requirements",
-   "evidence": "Your passport must have an ‘expiry date’ at least 1 day after the day you plan to leave Costa Rica.",
-   "note": "Canada: \"Your passport must be valid for the duration of your stay.\""
-  },
-  {
    "id": "entry-costa-rica:22a2670d99fc",
    "slug": "entry-costa-rica",
    "path": "sections[2].paragraphs[1]",
@@ -3863,26 +3830,37 @@
    "note": ""
   },
   {
-   "id": "entry-costa-rica:58ae07773333",
+   "id": "entry-costa-rica:d75cde9f42ea",
    "slug": "entry-costa-rica",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "Overstaying costs US$100 for each month or part of a month, payable at migration offices, at Banco de Costa Rica branches or at the post offices in Paso Canoas, La Cruz, Liberia and Alajuela, Germany says; the UK adds that future entry can be refused.",
+   "sentence": "Under article 33 of Costa Rica’s immigration law, an overstay costs US$100 for each month of irregular stay, charged when you leave.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
-   "evidence": "in Postfilialen von Correos de Costa Rica in Paso Canoas, La Cruz, Liberia und Alajuela",
-   "note": "US$100 per month or part, migration offices and BCR on the same page; UK entry page: future entry can be refused."
+   "source": "https://www.binasss.sa.cr/opac-ms/media/digitales/Decreto%2042319-MGP%20Posposici%c3%b3n%20fecha%20cobro%20multas%20migraci%c3%b3n%20por%20COVID-19.pdf",
+   "evidence": "por cada mes que una persona extranjera permanezca en forma irregular en el país",
+   "note": "Executive decree 42319-MGP quoting art. 33(3) of Ley 8764. Charged on voluntary departure: DGME as reported by El Observador."
   },
   {
-   "id": "entry-costa-rica:78dc580441f3",
+   "id": "entry-costa-rica:1af44603c004",
    "slug": "entry-costa-rica",
    "path": "sections[4].paragraphs[2]",
-   "sentence": "The UK, Canada and Germany each say that their national licence is valid for the stay granted on your entry stamp, up to 180 days or six months; Germany recommends an International Driving Permit alongside it.",
+   "sentence": "Costa Rica’s traffic law (article 91, reformed in December 2024) lets a visitor drive on a foreign licence for as long as the stay stamped in the passport, and police must accept a digital licence where your country issues one.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.imprentanacional.go.cr/pub/2024/12/02/ALCA194_02_12_2024.pdf",
+   "evidence": "No se podrá exigir la presentación de la licencia en formato físico, cuando tal persona la muestre en formato digital",
+   "note": "Ley 10591 (La Gaceta Alcance 194, 2 Dec 2024) reforms art. 91 of Ley 9078: same period as the legal stay."
+  },
+  {
+   "id": "entry-costa-rica:8c45ba4df612",
+   "slug": "entry-costa-rica",
+   "path": "sections[4].paragraphs[2]",
+   "sentence": "An ordinary car licence also covers motorcycles and mopeds up to 125 cc, but only off the primary highways.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security",
-   "evidence": "for up to 180 days, depending on the length of stay you have been granted",
-   "note": "Canada and Germany pages state the same rule; Germany recommends an IDP."
+   "source": "https://www.imprentanacional.go.cr/pub/2024/12/02/ALCA194_02_12_2024.pdf",
+   "evidence": "podrán conducir en carreteras no primarias vehículos tipo bicimoto y motocicleta de combustión interna, cuya cilindrada de motor no supere 125 centímetros cúbicos",
+   "note": "Requires a licence equivalent to B-1 or higher."
   },
   {
    "id": "entry-costa-rica:6bf0bdab8be0",
@@ -3962,15 +3940,15 @@
    "note": ""
   },
   {
-   "id": "entry-costa-rica:6a6d44f317cd",
+   "id": "entry-costa-rica:b2149f197d77",
    "slug": "entry-costa-rica",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "Leaving by land costs an exit tax, usually US$7, which can also be paid in colones, Germany says.",
+   "sentence": "The Banco de Costa Rica, which collects it, puts the land exit tax at US$8 per person: US$5 of tax, US$2 for phytosanitary scanning and US$1 for the SENASA animal-health service.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
-   "evidence": "(in der Regel 7 USD, zahlbar auch in CRC)",
-   "note": ""
+   "source": "https://delfino.cr/2025/03/en-el-bcr-se-paga-el-impuesto-de-salida-terrestre-para-personas-y-se-gestiona-la-tarjeta-digital-de-circulacion-de-salida-de-vehiculos",
+   "evidence": "Su valor es de $8, de ellos $5 corresponden propiamente al impuesto, $2 a un canon de escaneo fitosanitario y $1 por servicio de control de SENASA.",
+   "note": "BCR statement reported by Delfino.cr; bancobcr.com behind a bot wall, hacienda.go.cr held the request."
   },
   {
    "id": "entry-costa-rica:51c7315f5203",
@@ -3995,15 +3973,15 @@
    "note": "Attribution sentence for the ARESEP fare register (ARESEP open-data bus tariff list)."
   },
   {
-   "id": "entry-costa-rica:d8370dccda9f",
+   "id": "entry-costa-rica:e754e0f42f48",
    "slug": "entry-costa-rica",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "Nicaragua and Panama set their own entry rules and fees; check them, and your own government’s advice on Nicaragua, before you go.",
+   "sentence": "Nicaragua and Panama set their own entry rules and fees.",
    "kind": "price",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Advice to check the neighbours' own rules; no fact."
+   "note": "Pointer."
   },
   {
    "id": "entry-costa-rica:879db307de19",
@@ -4083,15 +4061,15 @@
    "note": "08:00 and 12 noon, $49, about 4 hours; SJO-Bocas 06:00, $99 incl. taxi boat, about 8 hours on the SJO page."
   },
   {
-   "id": "entry-costa-rica:82ed10e0897f",
+   "id": "entry-costa-rica:350d6ef4db4e",
    "slug": "entry-costa-rica",
    "path": "sections[8].paragraphs[0]",
-   "sentence": "The air departure tax is US$29 per person, and most airlines include it in the fare; look for it on your ticket receipt.",
+   "sentence": "The air departure tax is US$29 per person, which the Banco de Costa Rica breaks down as US$27 of tax and a US$2 phytosanitary fee; since 2015 the commercial airlines licensed in the country have included it in their fares.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.visitcostarica.com/planning-your-trip/tips",
-   "evidence": "you must pay $29 per person, either in dollars or colones (local currency), or by credit or debit card.",
-   "note": ""
+   "source": "https://delfino.cr/2025/03/en-el-bcr-se-paga-el-impuesto-de-salida-terrestre-para-personas-y-se-gestiona-la-tarjeta-digital-de-circulacion-de-salida-de-vehiculos",
+   "evidence": "desde el 2015 el pago se incluye en el tiquete de vuelo de las aerolíneas comerciales que tienen licencia para operar en el país. El monto que deben cancelar tanto nacionales como extranjeros es de $27, más $2 por canon escaneo Fitosanitario.",
+   "note": "US$29 also on the ICT tips page."
   },
   {
    "id": "entry-costa-rica:3c86ab1937c3",
@@ -4182,15 +4160,15 @@
    "note": ""
   },
   {
-   "id": "entry-costa-rica:2248da0a073d",
+   "id": "entry-costa-rica:7b95cca1a764",
    "slug": "entry-costa-rica",
    "path": "faqs[2].a",
-   "sentence": "Overstaying costs US$100 for each month or part of a month.",
+   "sentence": "Overstaying costs US$100 for each month begun; an unpaid fine bars re-entry for three times as long.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/costa-rica/entry-requirements",
-   "evidence": "the immigration authorities can fine you 100 US dollars for each month",
-   "note": ""
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
+   "evidence": "Bei illegalem Aufenthalt ohne gültige Aufenthaltserlaubnis müssen Strafen in Höhe von 100 USD pro angefangenem Monat bezahlt werden.",
+   "note": "Triple-length entry ban: decree 42319-MGP and the same Germany page."
   },
   {
    "id": "entry-costa-rica:9270ff6f4c2d",
@@ -4226,37 +4204,26 @@
    "note": ""
   },
   {
-   "id": "entry-costa-rica:d71d7371e9a1",
+   "id": "entry-costa-rica:6d17e3335df9",
    "slug": "entry-costa-rica",
    "path": "faqs[4].a",
-   "sentence": "Yes, US$29 per person, usually included in the ticket.",
+   "sentence": "Yes, US$29 per person, included in most airline tickets.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.visitcostarica.com/planning-your-trip/tips",
-   "evidence": "you must pay $29 per person",
+   "evidence": "The departure tax should be included in most of the airline tickets.",
    "note": ""
   },
   {
-   "id": "entry-costa-rica:8004fc8d6c2a",
+   "id": "entry-costa-rica:f407c699d26b",
    "slug": "entry-costa-rica",
    "path": "faqs[4].a",
-   "sentence": "Pay at the airport only if your fare leaves it out.",
+   "sentence": "Leaving by land costs US$8 per person, paid at the Banco de Costa Rica kiosk at the border or online beforehand.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.visitcostarica.com/planning-your-trip/tips",
-   "evidence": "For those flights where it is duly stipulated that they do not include the departure tax, you must pay $29 per person",
-   "note": ""
-  },
-  {
-   "id": "entry-costa-rica:ea0e371a07a2",
-   "slug": "entry-costa-rica",
-   "path": "faqs[4].a",
-   "sentence": "Leaving by land costs an exit tax, usually US$7.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
-   "evidence": "Wird die Grenze auf dem Landweg überquert, ist die Steuer zu entrichten (in der Regel 7 USD, zahlbar auch in CRC).",
-   "note": ""
+   "source": "https://delfino.cr/2025/03/en-el-bcr-se-paga-el-impuesto-de-salida-terrestre-para-personas-y-se-gestiona-la-tarjeta-digital-de-circulacion-de-salida-de-vehiculos",
+   "evidence": "kioscos de autoservicio ubicados en todos los puestos migratorios fronterizos",
+   "note": "BCR statement as reported; online at bancobcr.com."
   },
   {
    "id": "entry-costa-rica:1dc964f6abec",
@@ -4787,15 +4754,15 @@
    "note": "MA US$18.08: ICT FAQ \"USD $18.08 for foreigners\"."
   },
   {
-   "id": "first-trip-costa-rica:6f8025ed6fa0",
+   "id": "first-trip-costa-rica:4674fa6d333f",
    "slug": "first-trip-costa-rica",
    "path": "answer",
-   "sentence": "All in, ten days cost about US$1,190, US$1,720 or US$2,970 per person (budget, mid-range, comfort) for two sharing a room, before the flight.",
+   "sentence": "All in, ten days cost about US$1,270, US$1,790 or US$3,010 per person (budget, mid-range, comfort) for two sharing a room, before the flight.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Totals from costa-rica-trip-cost; checker recomputed the model (cost_model.py rerun, budget rooms 706, ground 609.8, sights 155.6, SIM 38, buffer 151.9; per person 1,188.7 / 1,715.7 / 2,965.1)."
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1."
   },
   {
    "id": "first-trip-costa-rica:252a65f4f055",
@@ -4875,15 +4842,15 @@
    "note": "Location: \"Bajos de la Plaza de la Cultura\"."
   },
   {
-   "id": "first-trip-costa-rica:ab0acb20504b",
+   "id": "first-trip-costa-rica:9c6813d8eb6e",
    "slug": "first-trip-costa-rica",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "La Fortuna is the town at the foot of Arenal, a symmetrical cone rising over 1,600 m above the rainforest.",
+   "sentence": "La Fortuna is the town at the foot of Arenal, a symmetrical cone 1,670 m above sea level.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.visitcostarica.com/things-to-do/volcanoes",
-   "evidence": "a stunningly symmetrical cone rises over 5,300 feet above the rainforest",
-   "note": "5,300 ft = 1,615 m, written as over 1,600 m."
+   "source": "https://www.ict.go.cr/flipbook/guias/flip-en/GUIA_LLANURAS_DEL_NORTE/files/basic-html/page51.html",
+   "evidence": "It has an altitude of 1670 meters above sea level.",
+   "note": ""
   },
   {
    "id": "first-trip-costa-rica:712c2dc3b3f2",
@@ -4897,37 +4864,37 @@
    "note": "Trail lengths: ICT Arenal FAQ \"Las Coladas Trail (1.7 km\" and \"El Ceibo Trail is longer (2.3 km\"."
   },
   {
-   "id": "first-trip-costa-rica:3101650fc4f1",
+   "id": "first-trip-costa-rica:b1a3a0668670",
    "slug": "first-trip-costa-rica",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Nearby, La Fortuna waterfall drops 70 m into a pool reached by about 530 steps, and Místico park strings six hanging bridges along 3.2 km of forest trail.",
-   "kind": "rule",
+   "sentence": "Nearby, La Fortuna waterfall drops 70 m into a pool reached by about 530 steps, Místico park strings six hanging bridges along 3.2 km of forest trail, and Paradise Hot Springs, 4.8 km north-west of town, charges US$47 for a day in its pools, or US$81 with lunch or dinner.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://www.cataratalafortuna.com/es",
    "evidence": "Catarata de 70 metros de altura, el visitante deberá superar un camino de aproximadamente 530 escalones",
-   "note": "Místico: 3.2 km total, six hanging bridges."
+   "note": "Místico: 3.2 km and six bridges; Paradise: 4.8 km NW of La Fortuna park, 2026 rates $47 / $81 (valid to 15 Dec 2026)."
   },
   {
-   "id": "first-trip-costa-rica:4cd3b93e6536",
+   "id": "first-trip-costa-rica:68af60e447bf",
    "slug": "first-trip-costa-rica",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "In the Monteverde Cloud Forest Preserve, the 4.1 km Continental Divide trail climbs through mossy forest to a ridge where wind keeps the trees dwarfed; the Heart of the Forest trail crosses a hanging bridge.",
+   "sentence": "Spend the forest morning in the Santa Elena reserve, about 7 km from town, where no booking is needed for the self-guided trails and an observation tower looks to the Tenorio, Miravalles and Rincón de la Vieja volcanoes on clear days.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.visitcostarica.com/blog/santa-elena-cloud-forest-reserve",
+   "evidence": "This beautiful reserve is situated about 7 km from the town center of Santa Elena de Monteverde.",
+   "note": "Tower and the three volcanoes on the same page; self-guided needs no booking (reserve site)."
+  },
+  {
+   "id": "first-trip-costa-rica:959494bdaf10",
+   "slug": "first-trip-costa-rica",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "The Monteverde Cloud Forest Preserve is the alternative: its 4.1 km Continental Divide trail climbs through mossy forest to a ridge where wind keeps the trees dwarfed.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://cloudforestmonteverde.com/visit-the-preserve/",
    "evidence": "Distance: 4.1 kms",
-   "note": "Dwarf forest shaped by constant winds and the hanging bridge on the same page."
-  },
-  {
-   "id": "first-trip-costa-rica:e6d5c6158754",
-   "slug": "first-trip-costa-rica",
-   "path": "sections[1].paragraphs[2]",
-   "sentence": "The Santa Elena reserve, about 7 km from town, has its own trails and an observation tower with views to the Tenorio, Miravalles and Rincón de la Vieja volcanoes on clear days.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.visitcostarica.com/blog/santa-elena-cloud-forest-reserve",
-   "evidence": "The Observation Tower offers views of three volcanoes: Tenorio, Miravalles and Rincón de la Vieja.",
-   "note": "About 7 km from Santa Elena on the same page."
+   "note": "Dwarf forest shaped by constant winds on the same page."
   },
   {
    "id": "first-trip-costa-rica:4e595b7ca2cf",
@@ -4939,6 +4906,17 @@
    "source": "https://www.visitcostarica.com/where-to-go/protected-areas/manuel-antonio-national-park",
    "evidence": "Manuel Antonio Park has 683 hectares",
    "note": "Beaches Espadilla Sur, Manuel Antonio, Puerto Escondido, lagoon, mangroves and Cathedral point on the same page."
+  },
+  {
+   "id": "first-trip-costa-rica:42f8046eb75d",
+   "slug": "first-trip-costa-rica",
+   "path": "sections[1].paragraphs[3]",
+   "sentence": "Capuchin monkeys, sloths and coatis can be seen along the trails, and the park's squirrel monkey, the subspecies Saimiri oerstedii citrinellus, is found only on this stretch of the Pacific coast.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.visitcostarica.com/where-to-go/protected-areas/manuel-antonio-national-park",
+   "evidence": "endemic to Manuel Antonio, i.e. that is only in that part of the world",
+   "note": "Capuchins, sloths and coatis on the same page."
   },
   {
    "id": "first-trip-costa-rica:d537a2eb2f29",
@@ -4963,15 +4941,15 @@
    "note": "Planning advice."
   },
   {
-   "id": "first-trip-costa-rica:4767e49cfe92",
+   "id": "first-trip-costa-rica:b1fd251fb271",
    "slug": "first-trip-costa-rica",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "| Finish | Where to sleep | What the choice gives you |\n|---|---|---|\n| Central Pacific | The road between Quepos and Manuel Antonio | Rainforest and beaches in one national park; about 3½ hours back to SJO |\n| North Pacific | A Guanacaste beach | Dry-season beaches; fly home from Guanacaste Airport (LIR) near Liberia |\n| Caribbean | Tortuguero for the canals, or Puerto Viejo and Cahuita for the coast road | Turtle beaches, canals and the southern coast road; a separate route through the east |",
+   "sentence": "| Finish | Where to sleep | What the choice gives you |\n|---|---|---|\n| Central Pacific | The road between Quepos and Manuel Antonio | Rainforest and beaches in one national park; about 3½ hours back to SJO |\n| North Pacific | Tamarindo, on the Guanacaste coast | Surf and a Blue Flag beach; fly home from Guanacaste Airport (LIR) near Liberia |\n| Caribbean | Tortuguero for the canals, or Puerto Viejo and Cahuita for the coast road | Turtle beaches, canals and the southern coast road; a separate route through the east |",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://www.easyridecostarica.com/manuel-antonio-shuttle/",
-   "evidence": "drop you off at SJO Airport and San Jose main Hotels. This trip usually takes about 3.5 hours",
-   "note": "LIR near Liberia: guanacasteairport.com."
+   "source": "https://www.visitcostarica.com/where-to-go/guanacaste",
+   "evidence": "It is also one of the most famous surfing beaches.",
+   "note": "Blue Flag on the same page; Manuel Antonio to SJO 3.5 h (Easy Ride)."
   },
   {
    "id": "first-trip-costa-rica:880ccca2d447",
@@ -4985,15 +4963,26 @@
    "note": "No road: Tortuga Lodge page; SANSA \"Vuelos diarios a Tortuguero\"; guided observation with licensed turtle guides: ACTo."
   },
   {
-   "id": "first-trip-costa-rica:bde381d3fc3e",
+   "id": "first-trip-costa-rica:5d5c5389b1e5",
    "slug": "first-trip-costa-rica",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "For a Guanacaste finish, an open-jaw ticket into SJO and home from LIR saves a day on the road.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Routing advice, no fact."
+   "sentence": "For a Guanacaste finish, book an open-jaw ticket into SJO and home from LIR, and give Tamarindo three nights: Easy Ride's shuttle takes about 5 hours from La Fortuna (08:00) or Santa Elena (10:00) for US$69, and about 1½ hours on to LIR for US$39.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.easyridecostarica.com/arenal-shuttle/",
+   "evidence": "drop you at Tamarindo and Langosta main Hotels . This trip usually takes about 5 hours",
+   "note": "08:00 US$69; Monteverde 10:00 US$69; Tamarindo to LIR US$39, about 1.5 h."
+  },
+  {
+   "id": "first-trip-costa-rica:47b6af93e178",
+   "slug": "first-trip-costa-rica",
+   "path": "sections[2].paragraphs[2]",
+   "sentence": "Hotels there run from about US$133 a night at Villas Macondo to US$299 at Tamarindo Diria Beach Resort.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Tamarindo-Hotels-Villas-Macondo.545720.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) July December $133",
+   "note": "Diria US$299 on its KAYAK page."
   },
   {
    "id": "first-trip-costa-rica:bf9dc79930ae",
@@ -5040,17 +5029,6 @@
    "note": "Manuel Antonio ₡6,160 on the same table; local bus ₡420 in the ARESEP register (route 653)."
   },
   {
-   "id": "first-trip-costa-rica:1d4ef5b0ac4b",
-   "slug": "first-trip-costa-rica",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "Keep your day pack on your lap: Germany reports distraction thefts of day packs on long-distance buses, lately on those to La Fortuna, Arenal and Monteverde, and advises never leaving luggage unattended, even on guided tourist buses.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
-   "evidence": "Ablenkungsmanöver zum Diebstahl der Tagesrucksäcke in Überlandbussen sind verbreitet",
-   "note": ""
-  },
-  {
    "id": "first-trip-costa-rica:3164e84860d5",
    "slug": "first-trip-costa-rica",
    "path": "sections[3].paragraphs[2]",
@@ -5073,37 +5051,15 @@
    "note": ""
   },
   {
-   "id": "first-trip-costa-rica:39d18ae580bc",
-   "slug": "first-trip-costa-rica",
-   "path": "sections[3].paragraphs[2]",
-   "sentence": "Germany advises avoiding night journeys where possible, and Canada notes that drivers often drive without lights at night, so plan every road day to end before dark.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
-   "evidence": "Vermeiden Sie möglichst Nachtfahrten.",
-   "note": "Canada: \"Motorists often drive without lights at night.\""
-  },
-  {
-   "id": "first-trip-costa-rica:dc90f54e999f",
-   "slug": "first-trip-costa-rica",
-   "path": "sections[3].paragraphs[2]",
-   "sentence": "For Tortuguero, SANSA flies daily from San José.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.flysansa.com/es/destinos/tortuguero",
-   "evidence": "Vuelos diarios a Tortuguero.",
-   "note": ""
-  },
-  {
-   "id": "first-trip-costa-rica:c05c20f32e46",
+   "id": "first-trip-costa-rica:1e9bee1c1d03",
    "slug": "first-trip-costa-rica",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "Easy Ride's private car to a San José hotel costs US$49 for up to four people; official airport taxis are orange and charge ARESEP's regulated ₡750 a kilometre.",
+   "sentence": "Easy Ride's private car to a San José hotel costs US$49 for up to four people; official airport taxis are orange, at ARESEP's regulated ₡750 a kilometre, and the red taxis in town charge ₡870.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.easyridecostarica.com/easyride-costa-rica/sjo-airport-express/",
-   "evidence": "Rate from/to SJO Juan Santamaria Airport to any Hotel in San Jose Downtown is $49 one way for up to 4 people",
-   "note": "Orange airport taxis: UK safety page; ₡750/km: ARESEP airport-taxi tariff."
+   "source": "https://aresep.go.cr/taxi-tarifas/tarifas-de-taxi-base-operacion-especial-aeropuerto/",
+   "evidence": "Tarifa banderazo (₡/km) 750",
+   "note": "Red taxis ₡870 (ARESEP); Easy Ride private car US$49 up to four."
   },
   {
    "id": "first-trip-costa-rica:81d45e133023",
@@ -5238,15 +5194,15 @@
    "note": "nonresident adult US$15; card only: ICT Arenal FAQ; 15 x 1.13 = 16.95."
   },
   {
-   "id": "first-trip-costa-rica:ca4484c491ed",
+   "id": "first-trip-costa-rica:b9678f296992",
    "slug": "first-trip-costa-rica",
    "path": "sections[6].paragraphs[0]",
-   "sentence": "The Monteverde Cloud Forest Preserve sells timed entries and refunds in full up to 48 hours before; the Santa Elena reserve charges ₡10,000 for self-guided entry, or ₡20,000 with a guide, at its 2026 tariff.",
+   "sentence": "The Santa Elena reserve charges ₡10,000 for self-guided entry, or ₡20,000 with a guide, at its 2026 tariff; the Monteverde Cloud Forest Preserve refunds in full up to 48 hours before.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://cloudforestmonteverde.com/cancellation-rescheduling-policy/",
-   "evidence": "You will receive a 100% refund when you cancel at least 48 hours before your scheduled entry time.",
-   "note": "Santa Elena: ₡10,000 self-guided, ₡20,000 guided, \"Tarifas vigentes del 1 de enero al 31 de Diciembre 2026\"."
+   "source": "https://reservasantaelena.org/index.php/reservaciones/",
+   "evidence": "Tarifas vigentes del 1 de enero al 31 de Diciembre 2026",
+   "note": "₡10,000 self-guided, ₡20,000 guided; Monteverde preserve 100% refund 48 h before."
   },
   {
    "id": "first-trip-costa-rica:ffd1a9c7fc3b",
@@ -5282,26 +5238,26 @@
    "note": "Original passport for bank transactions on the same page."
   },
   {
-   "id": "first-trip-costa-rica:1bf59c8efa36",
+   "id": "first-trip-costa-rica:5a57836d7893",
    "slug": "first-trip-costa-rica",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "All in, ten days on the route cost about US$1,190 per person on a budget, US$1,720 mid-range or US$2,970 in comfort, about US$120, US$170 or US$300 a day, for two people sharing a room.",
+   "sentence": "All in, ten days on the route cost about US$1,270 per person on a budget, US$1,790 mid-range or US$3,010 in comfort, about US$130, US$180 or US$300 a day, for two people sharing a room.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Same totals as costa-rica-trip-cost (checker recomputed); per day 119/172/297."
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1."
   },
   {
-   "id": "first-trip-costa-rica:282016ee75e2",
+   "id": "first-trip-costa-rica:d76f599846c1",
    "slug": "first-trip-costa-rica",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "That covers nine hotel nights, every meal, the shuttles, taxis, park tickets and two eSIMs; seven days cost about US$790, US$1,110 or US$1,940.",
+   "sentence": "That covers nine hotel nights, every meal, the shuttles, taxis, park tickets, an evening in hot springs and two eSIMs; seven days cost about US$870, US$1,180 or US$1,990.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://saily.com/esim-costa-rica/",
-   "evidence": "30 days US$18.99",
-   "note": "Scope matches trip-cost bullets; seven-day totals 789.9 / 1,110.1 / 1,943.4 in the rerun model."
+   "source": "https://www.bgeneral.fi.cr/historico/",
+   "evidence": "01/12/2026 439.39",
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1."
   },
   {
    "id": "first-trip-costa-rica:cbe56085055f",
@@ -5315,59 +5271,37 @@
    "note": "Rounded to £650-900."
   },
   {
-   "id": "first-trip-costa-rica:18f236b92109",
+   "id": "first-trip-costa-rica:ec2b7ccaee3f",
    "slug": "first-trip-costa-rica",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "Costa Rica sorts nationalities into four groups: the first group gets up to 180 days, not extendable, the others up to 30 days, and the officer at the border may grant less.",
+   "sentence": "Passports of every EU and EEA country, Switzerland, the UK, the US, Canada, Australia and New Zealand are in Costa Rica's first entry group: no visa, and the officer grants up to 180 days, not extendable, and may grant less.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.visitcostarica.com/planning-your-trip/entry-requirements",
-   "evidence": "Countries in the first group: up to 180 calendar days, non-extendable",
-   "note": ""
+   "source": "https://www.embajadadecostarica.org/wp-content/uploads/2025/12/Directrices-Generales-de-Visas-Noviembre-2025-Alcance-148-Gaceta-N%C2%B0-216-17-11-2025.pdf",
+   "evidence": "INGRESO SIN VISA. • PERMANENCIA MÁXIMA: HASTA 180 DÍAS NATURALES NO PRORROGABLES",
+   "note": "Group 1 list; officer sets the stay."
   },
   {
-   "id": "first-trip-costa-rica:33cf9d73b63a",
+   "id": "first-trip-costa-rica:ac2ee87db009",
    "slug": "first-trip-costa-rica",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "British visitors can stay up to 180 days without a visa.",
+   "sentence": "The passport must be machine-readable and valid on the day you arrive, and the stay cannot run past its expiry; the UK asks for one day beyond the day you leave.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/costa-rica/entry-requirements",
-   "evidence": "You can visit Costa Rica without a visa for up to 180 days under a tourist visa waiver.",
-   "note": ""
+   "source": "https://www.embajadadecostarica.org/wp-content/uploads/2025/12/Directrices-Generales-de-Visas-Noviembre-2025-Alcance-148-Gaceta-N%C2%B0-216-17-11-2025.pdf",
+   "evidence": "VIGENCIA MÍNIMA DE PASAPORTE: HASTA UN DÍA (el plazo de permanencia",
+   "note": "Machine-readable rule in the same directive; UK: one day after leaving."
   },
   {
-   "id": "first-trip-costa-rica:f5dd38a0512b",
+   "id": "first-trip-costa-rica:a50c31f10b34",
    "slug": "first-trip-costa-rica",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "Your passport must be machine-readable, and you need a return or onward ticket and proof of funds of at least US$100 for each month or part-month of your stay.",
+   "sentence": "You also need a ticket out of Costa Rica and proof of funds of at least US$100 for each month or part-month of the stay.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.visitcostarica.com/planning-your-trip/entry-requirements",
-   "evidence": "Return ticket to the country of origin or plan of onward travel that includes the next destination.",
-   "note": ""
-  },
-  {
-   "id": "first-trip-costa-rica:30be4894db0f",
-   "slug": "first-trip-costa-rica",
-   "path": "sections[7].paragraphs[0]",
-   "sentence": "British passports must be valid for at least one day after the day you leave.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/costa-rica/entry-requirements",
-   "evidence": "Your passport must have an ‘expiry date’ at least 1 day after the day you plan to leave Costa Rica.",
-   "note": ""
-  },
-  {
-   "id": "first-trip-costa-rica:44e3f3bcbafb",
-   "slug": "first-trip-costa-rica",
-   "path": "sections[8].paragraphs[1]",
-   "sentence": "Germany advises avoiding central San José after dark, so take a taxi back to the hotel in the evening.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
-   "evidence": "Meiden Sie das Zentrum von San José bei Dunkelheit sowie Armutsviertel.",
-   "note": ""
+   "source": "https://www.embajadadecostarica.org/wp-content/uploads/2025/12/Directrices-Generales-de-Visas-Noviembre-2025-Alcance-148-Gaceta-N%C2%B0-216-17-11-2025.pdf",
+   "evidence": "Comprobación de solvencia económica, con un mínimo de USD$ 100.00",
+   "note": "Ticket out in the same clause."
   },
   {
    "id": "first-trip-costa-rica:3bb9f647b1af",
@@ -5389,6 +5323,17 @@
    "verdict": "ok",
    "source": "https://www.easyridecostarica.com/manuel-antonio-shuttle/",
    "evidence": "drop you off at SJO Airport and San Jose main Hotels. This trip usually takes about 3.5 hours",
+   "note": ""
+  },
+  {
+   "id": "first-trip-costa-rica:5e91714660a1",
+   "slug": "first-trip-costa-rica",
+   "path": "faqs[2].a",
+   "sentence": "Liberia (LIR) suits a trip ending in Tamarindo, about 1½ hours away by shuttle.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.easyridecostarica.com/tamarindo-shuttle/",
+   "evidence": "This trip usually takes aprox 1.5 hours",
    "note": ""
   },
   {
@@ -5414,15 +5359,15 @@
    "note": "Cheaper: hotels publish lower green-season rates (Costa Verde US$128 vs US$174; Arco Iris low season)."
   },
   {
-   "id": "first-trip-costa-rica:a11700977166",
+   "id": "first-trip-costa-rica:d2456fe5d711",
    "slug": "first-trip-costa-rica",
    "path": "faqs[4].a",
-   "sentence": "About US$1,190 per person on a budget, US$1,720 mid-range or US$2,970 in comfort for ten days, for two sharing a room, with every room, meal, shuttle and park ticket.",
+   "sentence": "About US$1,270 per person on a budget, US$1,790 mid-range or US$3,010 in comfort for ten days, for two sharing a room, with every room, meal, shuttle and park ticket.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.bgeneral.fi.cr/historico/",
    "evidence": "01/12/2026 439.39",
-   "note": "Same totals as costa-rica-trip-cost; recomputed."
+   "note": "Model reproduced from .work/expansion/costa-rica/cost_model.py at BCCR 439.39: per person 1,270.4 / 1,785.1 / 3,007.6; for two 2,540.8 / 3,570.1 / 6,015.2; 7 days 871.6 / 1,179.4 / 1,985.9; day 8 124.5 / 193.4 / 332.1."
   },
   {
    "id": "first-trip-costa-rica:274ce9e023d0",
@@ -8912,10 +8857,10 @@
    "note": "Night plan matches the seven- and ten-day itineraries."
   },
   {
-   "id": "where-to-stay-costa-rica:f97d92914191",
+   "id": "where-to-stay-costa-rica:da442bb0493f",
    "slug": "where-to-stay-costa-rica",
    "path": "answer",
-   "sentence": "Book the Manuel Antonio park slot first, then the rooms in route order.",
+   "sentence": "Book the rooms and the Manuel Antonio park ticket first, then the shared shuttles.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.visitcostarica.com/faq/html/attractions/manuel-antonio-national-park.html",
@@ -8967,10 +8912,10 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-costa-rica:93adc6b59f03",
+   "id": "where-to-stay-costa-rica:13fbc4c61f32",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "Manuel Antonio’s park tickets are sold online for a dated slot, and the park closes every Tuesday, so fix that morning first and build the Pacific nights around it; then book the rooms in route order.",
+   "sentence": "Manuel Antonio’s park tickets are sold online for a dated slot, and the park closes every Tuesday, so book the rooms and the park ticket first, with the Pacific nights around an open morning, then the shared shuttles.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.visitcostarica.com/faq/html/attractions/manuel-antonio-national-park.html",
@@ -8989,26 +8934,26 @@
    "note": "Costa Verde high 3 Jan-30 Apr 2027, peak 25 Dec-2 Jan; Pura Vida high 3 Jan-23 Mar 2027, 4-night minimum at Christmas, New Year and Easter."
   },
   {
-   "id": "where-to-stay-costa-rica:de4df9baf106",
+   "id": "where-to-stay-costa-rica:56594821850b",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "Room rates are for two people a night; shuttle fares are Easy Ride’s shared service from SJO, per person:",
+   "sentence": "Room rates are for two people a night; shuttle fares are shared services from SJO, per person: Volcano Travel to La Fortuna, Easy Ride elsewhere:",
    "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.easyridecostarica.com/san-jose-airport-shuttle/",
-   "evidence": "From San Jose Airport to Puerto Viejo de Talamanca shared shuttle service",
-   "note": "Fares per person on the Easy Ride page."
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Table basis."
   },
   {
-   "id": "where-to-stay-costa-rica:af7f53eb8154",
+   "id": "where-to-stay-costa-rica:30c66739e4a7",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[0].paragraphs[3]",
-   "sentence": "| Base | Nights | Where to sleep | Mid-range pick | From SJO | Best for |\n|---|---|---|---|---|---|\n| San José | One | Paseo Colón and La Sabana | Parque del Lago, about US$143 | 18 km; Easy Ride private car US$49 for up to four | Museums by day and a first night after the flight |\n| Airport | One, first or last | Alajuela | Hampton by Hilton, about US$146 | Up to 9 km; Buena Vista’s shuttle is free | Late landings and early flights |\n| La Fortuna | Three | Town, or the volcano road | Arenal Rabfer, about US$115 | US$65, about 3½ hours | Arenal Volcano National Park, the waterfall and hot springs |\n| Santa Elena | Two | The village centre | Arco Iris Lodge, US$176 with breakfast and tax | US$65, about 4 hours | Cloud-forest mornings and night walks |\n| Manuel Antonio | Three | The road between Quepos and the park | Costa Verde, US$174 plus 13% tax | US$59, about 3½ hours | The national park, its beaches and sunsets over the Pacific |\n| Puerto Viejo | Three | Town, Playa Negra or Playa Cocles | Banana Azul, about US$234 | US$69, about 5 hours | Caribbean beaches, reef and Cahuita National Park |",
+   "sentence": "| Base | Nights | Where to sleep | Mid-range pick | From SJO | Best for |\n|---|---|---|---|---|---|\n| San José | One | Paseo Colón and La Sabana | Parque del Lago, about US$143 | 18 km; Easy Ride private car US$49 for up to four | Museums by day and a first night after the flight |\n| Airport | One, first or last | Alajuela | Hampton by Hilton, about US$146 | Up to 9 km; Buena Vista’s shuttle is free | Late landings and early flights |\n| La Fortuna | Three | Town, or the volcano road | Arenal Rabfer, about US$115 | From US$44, 2½–3 hours | Arenal Volcano National Park, the waterfall and hot springs |\n| Santa Elena | Two | The village centre | Arco Iris Lodge, US$176 with breakfast and tax | US$65, about 4 hours | Cloud-forest mornings and night walks |\n| Manuel Antonio | Three | The road between Quepos and the park | Costa Verde, US$174 plus 13% tax | US$59, about 3½ hours | The national park, its beaches and sunsets over the Pacific |\n| Puerto Viejo | Three | Town, Playa Negra or Playa Cocles | Banana Azul, about US$234 | US$69, about 5 hours | Caribbean beaches, reef and Cahuita National Park |\n| Tamarindo | Three, at the end | The town by the beach | Hotel Pasatiempo, about US$203 | US$69, about 5 hours; from LIR US$39, about 1½ hours | Surf, a Blue Flag beach and the flight home from Liberia |",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.easyridecostarica.com/san-jose-airport-shuttle/",
    "evidence": "drop you off at your hotel in La Fortuna and Arenal Hotels. This trip usually takes about 3.5 hours",
-   "note": "Row by row: Parque del Lago 143, Hampton 146, Rabfer 115 (KAYAK); Arco Iris 176; Costa Verde 174+13%; Banana Azul 234; Easy Ride SJO: Arenal $65 3.5 h, Monteverde $65 ~4 h, MA $59 3.5 h, Puerto Viejo $69 ~5 h; private car $49; Buena Vista free airport shuttle, 9 km north."
+   "note": "Row by row as before; Tamarindo: Pasatiempo US$203 (KAYAK), Arenal/Monteverde to Tamarindo US$69 about 5 h, LIR US$39 about 1.5 h (Easy Ride)."
   },
   {
    "id": "where-to-stay-costa-rica:d603456fd41f",
@@ -9099,15 +9044,15 @@
    "note": "Outdoor pool; Free airport shuttle; US$180."
   },
   {
-   "id": "where-to-stay-costa-rica:70d20e493db0",
+   "id": "where-to-stay-costa-rica:67ebe45fbc75",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "The entrance to Arenal Volcano National Park is 19 km away by road, and inside it the Heliconias, Coladas, Tucanes and Los Miradores trails cross forest and the remains of old lava flows; the waterfall, the hanging bridges and the hot-spring resorts surround the town.",
+   "sentence": "The entrance to Arenal Volcano National Park is 19 km away by road, where trails cross forest and old lava flows; the waterfall, the hanging bridges and the hot-spring resorts surround the town.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.visitcostarica.com/faq/html/attractions/arenal-volcano-la-fortuna.html",
    "evidence": "take Route 142 for 17 km to Tilarán, and once you reach the Tourist Police Station, turn 2 km south to the park entrance",
-   "note": "17 + 2 km; trails and lava flows on the ICT Arenal protected-area page."
+   "note": ""
   },
   {
    "id": "where-to-stay-costa-rica:3d2eb9d1a001",
@@ -9121,10 +9066,10 @@
    "note": "Cross-reference."
   },
   {
-   "id": "where-to-stay-costa-rica:c9c654d0583f",
+   "id": "where-to-stay-costa-rica:4c8651781fc7",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "Sleep in town if you want restaurants on foot and tour pickups at the door; Green Road, which runs the crossing to Monteverde, includes pickups in its standard area and charges extra beyond it.",
+   "sentence": "Sleep in town if you want restaurants on foot and tour pickups at the door; Green Road’s crossing to Monteverde charges extra for pickups outside its standard area.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.greenroadcr.com/services/jeep-boat-jeep",
@@ -9187,26 +9132,15 @@
    "note": "Description of the village."
   },
   {
-   "id": "where-to-stay-costa-rica:8b2fa47f96fe",
+   "id": "where-to-stay-costa-rica:15c1d4a81935",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "The Monteverde Cloud Forest Preserve starts at its visitor centre, 1.5 km below the preserve entrance, where a free shuttle leaves at your booked time for the trailhead; arrive 15 minutes early.",
+   "sentence": "The Monteverde Cloud Forest Preserve’s visitor centre lies 1.5 km below the preserve entrance, with a free shuttle up at your booked time.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://cloudforestmonteverde.com/visit-the-preserve/",
    "evidence": "Your walk begins at the Monteverde Cloud Forest Visitor Center, located 1 mile (1.5 km) below the Preserve entrance.",
-   "note": "Complimentary shuttle at the reserved time; arrive 15 minutes early."
-  },
-  {
-   "id": "where-to-stay-costa-rica:018e71131958",
-   "slug": "where-to-stay-costa-rica",
-   "path": "sections[4].paragraphs[0]",
-   "sentence": "The Santa Elena Reserve sells general entry between 07:00 and 16:00 at ₡10,000 for a regular adult.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://reservasantaelena.org/index.php/reservaciones/",
-   "evidence": "Ingreso General entre las 7:00am a 4:00pm",
-   "note": "₡10,000 Adulto Regular."
+   "note": "Complimentary shuttle at the booked time."
   },
   {
    "id": "where-to-stay-costa-rica:b4c8cc795879",
@@ -9253,26 +9187,26 @@
    "note": "Heated underroof pool, spa, self-guided nature trail; 100 Meters East of The Ranario (KAYAK); US$256."
   },
   {
-   "id": "where-to-stay-costa-rica:ea8549be1502",
+   "id": "where-to-stay-costa-rica:072cb55e0004",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "The public bus covers the 7.02 km from Quepos to the Manuel Antonio beaches for ₡420.",
-   "kind": "time",
+   "sentence": "The public bus covers the 7 km or so from Quepos to the Manuel Antonio beaches for ₡420.",
+   "kind": "number",
    "verdict": "ok",
    "source": "https://datos.aresep.go.cr/ws.datosabiertos/Services/IT/PliegoTarifario.svc/ObtenerPliegoTarifarioAutobus/0",
    "evidence": "\"nombreFraccionamiento\":\"QUEPOS-PLAYAS DE MANUEL ANTONIO\",\"indMedicionARESEP\":null,\"provincia\":null,\"promedioKmViaje\":\"7.02\",\"tarifaRegular\":\"420.00\"",
    "note": ""
   },
   {
-   "id": "where-to-stay-costa-rica:86038a723e9d",
+   "id": "where-to-stay-costa-rica:6c61f3fc9402",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "The national park opens 07:00–16:00 every day except Tuesday; it costs US$18.08 per foreign adult and ₡1,808 for Costa Ricans and residents, tickets are sold online only, and food is not allowed inside.",
+   "sentence": "The national park opens 07:00–16:00 every day except Tuesday; it costs US$18.08 per foreign adult, tickets are sold online only, and food is not allowed inside.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.visitcostarica.com/faq/html/attractions/manuel-antonio-national-park.html",
-   "evidence": "The entrance fee to Manuel Antonio National Park is USD $18.08 for foreigners and ₡1,808 for Costa Ricans and residents.",
-   "note": "7:00 AM to 4:00 PM, closed Tuesdays, online only, food not allowed on the same page."
+   "evidence": "The park operates from 7:00 AM to 4:00 PM, including holidays",
+   "note": "US$18.08, online only, no food: same FAQ page."
   },
   {
    "id": "where-to-stay-costa-rica:05e0b2915f76",
@@ -9297,26 +9231,26 @@
    "note": "Outdoor pool; Road to Manuel Antonio; US$80. Balconies/patios on KAYAK listing."
   },
   {
-   "id": "where-to-stay-costa-rica:e4fabd559d7b",
+   "id": "where-to-stay-costa-rica:a867f55f7896",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "The mid-range pick, **Hotel Costa Verde**, on a cliff 3 miles from Quepos, has three cliffside pools; its Efficiency room, with two double beds and a kitchen, costs US$174 plus 13% tax from 3 January to 30 April 2027, US$128 plus tax until 24 December 2026 and US$261 plus tax over Christmas and New Year.",
+   "sentence": "The mid-range pick, **Hotel Costa Verde**, on a cliff at Km 5, about 5 km from Quepos, has three cliffside pools; its Efficiency room, with two double beds and a kitchen, costs US$174 plus 13% tax from 3 January to 30 April 2027, US$128 plus tax until 24 December 2026 and US$261 plus tax over Christmas and New Year.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://costaverde.com/en/",
-   "evidence": "Just 3 miles from the town of Quepos",
-   "note": "Room page: Efficiency rates US$174/128/261 plus 13%."
+   "source": "https://www.kayak.com/Manuel-Antonio-Hotels-Hotel-Costa-Verde.502433.ksp",
+   "evidence": "Hotel Costa Verde is located at Km 5 Road to Manuel Antonio",
+   "note": "Own site: on a cliff, 3 miles from Quepos, 3 cliffside pools; room page rates."
   },
   {
-   "id": "where-to-stay-costa-rica:09d8c02dd437",
+   "id": "where-to-stay-costa-rica:bcc063d60344",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "The upper pick, **Sí Como No Resort & Wildlife Refuge**, 4 km along the road to the park, has an adults-only area, pools and a spa above its own 10 acres of protected forest, at about US$397.",
+   "sentence": "The upper pick, **Sí Como No Resort & Wildlife Refuge**, 4 km along the road to the park, has an adults-only area, pools and a spa above its own 4 hectares of protected forest, at about US$397.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.sicomono.com/",
    "evidence": "overlooking the 10 protected acres of natural forest terraces",
-   "note": "Adults-only area, pools, spa; KAYAK: 4 km Sobre la Ruta a Manuel Antonio National Park; US$397."
+   "note": "10 acres = 4 ha; KAYAK: 4 km on the road to the park; US$397."
   },
   {
    "id": "where-to-stay-costa-rica:4b6490e97a6d",
@@ -9363,59 +9297,70 @@
    "note": "Rooms, bungalows and villas/suites on the hotel site; US$308."
   },
   {
-   "id": "where-to-stay-costa-rica:73eac4588f48",
+   "id": "where-to-stay-costa-rica:29bdf9db5d71",
    "slug": "where-to-stay-costa-rica",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "Germany advises avoiding the centre of San José after dark and reports pickpocketing around the bus terminals and Calles 14 and 6, Avenida Central and Avenida 7.",
+   "sentence": "Easy Ride’s shared shuttles reach it from La Fortuna at 08:00 or Santa Elena at 10:00, about 5 hours for US$69 per person, and run from Tamarindo to LIR at 06:00, 08:00 and 10:30, about 1½ hours for US$39.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.easyridecostarica.com/tamarindo-shuttle/",
+   "evidence": "This trip usually takes aprox 1.5 hours",
+   "note": "06:00, 08:00, 10:30, US$39; La Fortuna 08:00 and Santa Elena 10:00 to Tamarindo, about 5 h, US$69."
+  },
+  {
+   "id": "where-to-stay-costa-rica:f2aff9f105fc",
+   "slug": "where-to-stay-costa-rica",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "The budget pick, **Villas Macondo**, 100 m east of the Supercompro supermarket, has 17 rooms with a fridge and microwave and a pool, a 10-minute walk from the beach, at about US$133 a night.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Tamarindo-Hotels-Villas-Macondo.545720.ksp",
+   "evidence": "The hotel has 17 rooms, all of which are equipped with a microwave, a hair dryer and a refrigerator.",
+   "note": "100 m east of Supercompro, outdoor pool, 10-minute walk to Playa Tamarindo; US$133."
+  },
+  {
+   "id": "where-to-stay-costa-rica:6826f83e957c",
+   "slug": "where-to-stay-costa-rica",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "The mid-range pick, **Hotel Pasatiempo**, on Avenida Central next to the Banco Nacional, 400 m from the beach, has 22 air-conditioned rooms, a pool and a restaurant, at about US$203.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Tamarindo-Hotels-Hotel-Pasatiempo.636350.ksp",
+   "evidence": "Hotel Pasatiempo offers 22 air-conditioned accommodations",
+   "note": "Pool and restaurant on KAYAK; US$203. Address (Avenida Central, next to Banco Nacional) and 400 m from the beach from the hotel site (JavaScript bundle; page renders no text)."
+  },
+  {
+   "id": "where-to-stay-costa-rica:8a6ae2e2e6f3",
+   "slug": "where-to-stay-costa-rica",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "The upper pick, **Tamarindo Diria Beach Resort**, on Calle Central, faces the beach with more than 240 rooms and several pools, one of them for adults only, at about US$299.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.tamarindodiria.com/",
+   "evidence": "Our more than 240 rooms are all equipped",
+   "note": "Calle Central from the site address data; adults-only pool area and US$299 on KAYAK."
+  },
+  {
+   "id": "where-to-stay-costa-rica:a9ba1572aefd",
+   "slug": "where-to-stay-costa-rica",
+   "path": "sections[8].paragraphs[0]",
+   "sentence": "Germany advises avoiding central San José after dark, which is why our city base lies west of it: walk there by day and take an official taxi back at night.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
    "evidence": "Meiden Sie das Zentrum von San José bei Dunkelheit sowie Armutsviertel.",
-   "note": "Pickpocketing around bus terminals and Calles 14 y 6, Av. Central y 7 on the same page."
-  },
-  {
-   "id": "where-to-stay-costa-rica:cde13e1925fd",
-   "slug": "where-to-stay-costa-rica",
-   "path": "sections[7].paragraphs[0]",
-   "sentence": "Canada lists the inner downtown between the San Juan de Dios Hospital, the National Museum, Avenida 1 and Avenida 14, the Coca-Cola bus terminal area, the Mercado Central and public parks as high-risk areas for theft.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/costa-rica",
-   "evidence": "the inner downtown area, located between the San Juan de Dios Hospital, the National Museum, Avenida 1 and Avenida 14",
    "note": ""
   },
   {
-   "id": "where-to-stay-costa-rica:890b3443934a",
+   "id": "where-to-stay-costa-rica:9502a3acd06c",
    "slug": "where-to-stay-costa-rica",
-   "path": "sections[7].paragraphs[1]",
-   "sentence": "On the coasts, Canada names Manuel Antonio National Park and Quepos for theft, and Cahuita and Puerto Viejo for theft and assaults on travellers; Germany reports thefts and armed robberies in Cahuita and Puerto Viejo and serious sexual assaults on women there in 2021–22.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit-224816",
-   "evidence": "2021/22 kam es besonders in der Region Caribe ( z.B. Puerto Viejo, Cahuita) und in Jacó (K.-o.-Tropfen) zu schweren Sexualdelikten gegen Frauen",
-   "note": "Canada lists Manuel Antonio national park, Quepos, Cahuita and Puerto Viejo."
-  },
-  {
-   "id": "where-to-stay-costa-rica:fd3e52d4b3fb",
-   "slug": "where-to-stay-costa-rica",
-   "path": "sections[7].paragraphs[1]",
-   "sentence": "None of the three advises against staying in these places.",
+   "path": "sections[8].paragraphs[0]",
+   "sentence": "Canada, which asks for a high degree of caution across the whole country, advises against none of these bases.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/costa-rica",
    "evidence": "Exercise a high degree of caution in Costa Rica due to crime.",
-   "note": "None of Canada, Germany or France advises against these places; Canada level is nationwide caution."
-  },
-  {
-   "id": "where-to-stay-costa-rica:0d4479300a53",
-   "slug": "where-to-stay-costa-rica",
-   "path": "sections[7].paragraphs[1]",
-   "sentence": "Other governments may draw their lines differently, so read your own government’s advice too; our health and safety guide covers the beaches and rivers.",
-   "kind": "date",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Advice to read one's own government's advice; cross-reference."
+   "note": "No regional advisory on the page."
   },
   {
    "id": "where-to-stay-costa-rica:aa94b17fdf8a",
@@ -9724,6 +9669,72 @@
    "source": "https://www.kayak.com/Puerto-Viejo-de-Talamanca-Hotels-Cariblue-Beach-And-Jungle-Resort.329096.ksp",
    "evidence": "Average price (weeknight) Average price (weekend night) August December $308",
    "note": ""
+  },
+  {
+   "id": "where-to-stay-costa-rica:05007180a15f",
+   "slug": "where-to-stay-costa-rica",
+   "path": "hotelBases[6].hotels[0].note",
+   "sentence": "Seventeen rooms with a fridge and microwave around a pool, ten minutes’ walk from the beach.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Tamarindo-Hotels-Villas-Macondo.545720.ksp",
+   "evidence": "The hotel has 17 rooms, all of which are equipped with a microwave, a hair dryer and a refrigerator.",
+   "note": ""
+  },
+  {
+   "id": "where-to-stay-costa-rica:9d8f057cf5f3",
+   "slug": "where-to-stay-costa-rica",
+   "path": "hotelBases[6].hotels[0].rate",
+   "sentence": "About US$133 a night on KAYAK (average weeknight price for this hotel), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Tamarindo-Hotels-Villas-Macondo.545720.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) July December $133",
+   "note": ""
+  },
+  {
+   "id": "where-to-stay-costa-rica:791780a86666",
+   "slug": "where-to-stay-costa-rica",
+   "path": "hotelBases[6].hotels[1].note",
+   "sentence": "Twenty-two air-conditioned rooms, a pool and a restaurant, 400 m from the beach.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Tamarindo-Hotels-Hotel-Pasatiempo.636350.ksp",
+   "evidence": "Hotel Pasatiempo offers 22 air-conditioned accommodations",
+   "note": ""
+  },
+  {
+   "id": "where-to-stay-costa-rica:1aee91baf283",
+   "slug": "where-to-stay-costa-rica",
+   "path": "hotelBases[6].hotels[1].rate",
+   "sentence": "About US$203 a night on KAYAK (average weeknight price for this hotel), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Tamarindo-Hotels-Hotel-Pasatiempo.636350.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) October January $203",
+   "note": ""
+  },
+  {
+   "id": "where-to-stay-costa-rica:e16d9dfe3b8e",
+   "slug": "where-to-stay-costa-rica",
+   "path": "hotelBases[6].hotels[2].note",
+   "sentence": "A large beachfront resort with several pools, one for adults only.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Tamarindo-Hotels-Hotel-Tamarindo-Diria-Beach-Resort.308137.ksp",
+   "evidence": "The tranquil adults-only swimming area",
+   "note": ""
+  },
+  {
+   "id": "where-to-stay-costa-rica:17973ffb3740",
+   "slug": "where-to-stay-costa-rica",
+   "path": "hotelBases[6].hotels[2].rate",
+   "sentence": "About US$299 a night on KAYAK (average weeknight price for this hotel), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Tamarindo-Hotels-Hotel-Tamarindo-Diria-Beach-Resort.308137.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) October January $299",
+   "note": ""
   }
  ],
  "resolved": [
@@ -10001,6 +10012,94 @@
    "source": "",
    "evidence": "",
    "note": "15 km is the ICT straight-line figure; trip-cost and la-fortuna-and-arenal use the road distance (Route 142 17 km + 2 km). Aligned to 19 km by road."
+  },
+  {
+   "id": "costa-rica-trip-cost:91e8bf98c009",
+   "slug": "costa-rica-trip-cost",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "Restaurant prices come from each place's own menu, with the 13% sales tax and 10% service charge added where the menu leaves them out; lunch at the airport on day 10 is allowed at that level's Mimosítico lunch.",
+   "kind": "price",
+   "verdict": "softened",
+   "source": "",
+   "evidence": "",
+   "note": "Day-10 airport lunch is an estimate, not a published price; rewritten as an estimate at about the Mimosítico lunch price."
+  },
+  {
+   "id": "costa-rica-trip-cost:9ad252c40c51",
+   "slug": "costa-rica-trip-cost",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "The Santa Elena reserve and Bajo del Tigre prices are their 2026 tariffs.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Paradise Hot Springs passes (Rate 2026, valid to 15 Dec 2026) were left out of the 2026-tariff note."
+  },
+  {
+   "id": "costa-rica-trip-cost:bf87a922a58f",
+   "slug": "costa-rica-trip-cost",
+   "path": "airport.onward",
+   "sentence": "Easy Ride's private car to the San José hotels on day 1; Easy Ride's shared shuttle from Manuel Antonio back to SJO on day 10.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "The mid-range level now uses Parque del Lago's free SJO transfer instead of the car; airport line rewritten to name both."
+  },
+  {
+   "id": "entry-costa-rica:7999232cc7f2",
+   "slug": "entry-costa-rica",
+   "path": "answer",
+   "sentence": "The US$29 air departure tax is included in airline tickets; leaving by land costs US$8.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "ICT and the other guides say the US$29 tax is in most tickets; \"included in airline tickets\" overstated. Rewritten."
+  },
+  {
+   "id": "entry-costa-rica:a77db8ec9a5e",
+   "slug": "entry-costa-rica",
+   "path": "sections[7].paragraphs[0]",
+   "sentence": "Leaving by land costs US$8 per person: US$5 of exit tax, US$2 for phytosanitary scanning and US$1 for the SENASA animal-health service.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "US$8 breakdown rests on BCR statement reported by Delfino.cr (bancobcr.com behind a bot wall); rewritten to attribute it to the bank."
+  },
+  {
+   "id": "entry-costa-rica:c5a7fa6297bf",
+   "slug": "entry-costa-rica",
+   "path": "sections[8].paragraphs[0]",
+   "sentence": "The air departure tax is US$29 per person, US$27 of tax plus a US$2 phytosanitary fee, and since 2015 it has been included in the fares of the commercial airlines licensed to fly from Costa Rica.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "US$27 + US$2 and \"since 2015\" come from the BCR statement via Delfino.cr; rewritten to attribute the breakdown to the bank."
+  },
+  {
+   "id": "entry-costa-rica:d5376c00a884",
+   "slug": "entry-costa-rica",
+   "path": "faqs[4].a",
+   "sentence": "Yes, US$29 per person, included in airline tickets.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Same overstatement as the answer; rewritten to \"most airline tickets\"."
+  },
+  {
+   "id": "where-to-stay-costa-rica:5f6ad2207a23",
+   "slug": "where-to-stay-costa-rica",
+   "path": "faqs[1].a",
+   "sentence": "Germany advises avoiding the centre after dark.",
+   "kind": "rule",
+   "verdict": "softened",
+   "source": "",
+   "evidence": "",
+   "note": "Repeats the Germany caution stated in the safety section; rewritten as a pointer."
   }
  ],
  "updated": "2026-12-02"
