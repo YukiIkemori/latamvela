@@ -6459,15 +6459,15 @@
    "note": "method statement; every line is priced below"
   },
   {
-   "id": "bolivia-trip-cost:ccbaaad8123e",
+   "id": "bolivia-trip-cost:6f4120d105ce",
    "slug": "bolivia-trip-cost",
    "path": "answer",
-   "sentence": "Ten days on our La Paz to Sucre route cost about **BOB 7,130 per person on a budget**, **BOB 12,050 mid-range** or **BOB 17,530 in comfort** (about GBP 460, 770 or 1,130), for two people sharing a room, before the flight from home.",
+   "sentence": "Eleven days on our La Paz to Sucre route cost about **BOB 7,130 per person on a budget**, **BOB 12,050 mid-range** or **BOB 17,530 in comfort** (about GBP 460, 770 or 1,130), for two people sharing a room, before the flight from home.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
    "evidence": "Typical prices: $129-$181",
-   "note": "Recomputed with .work/w1fix-bolivia/cost_calc_v4.py and by hand: rooms 2,400 / 6,533 / 13,850; food 2,268 / 3,456 / 4,470; getting around 7,342 / 10,780 / 10,780; sights 1,080 / 1,640 / 3,940; SIM 100; buffer 10% of non-room 1,079 / 1,598 / 1,929; totals for two 14,270 / 24,110 / 35,070, per person 7,130 / 12,050 / 17,530 (GBP 460 / 770 / 1,130 at BOB 15.56947); without rooms 5,930 / 8,790 / 10,610; a day over ten days 710 / 1,210 / 1,750, without rooms 590 / 880 / 1,060."
+   "note": "Same totals as the guide's own tables (unchanged inputs); only the day count (11 days, 10 nights) and the per-day averages over 11 days changed: per person 7,135/12,053/17,535 and 5,935/8,790/10,610 without rooms, /11 = 650/1,100/1,590 and 540/800/960 (.work/w1fix-bolivia/cost_calc_v5_11days.py). 2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
   },
   {
    "id": "bolivia-trip-cost:4ae9ade9894b",
@@ -6481,15 +6481,15 @@
    "note": "Priced at the midpoint, USD 155; Rossy: Con Isla Incahuasi 400 Bs."
   },
   {
-   "id": "bolivia-trip-cost:620cf64932b7",
+   "id": "bolivia-trip-cost:cc9f179641d5",
    "slug": "bolivia-trip-cost",
    "path": "duration",
-   "sentence": "10 days, 10 nights: 2 in La Paz, 2 in Copacabana, 1 more in La Paz, 2 in Uyuni, 1 in Potosí, 1 in Sucre and a last one in La Paz after the evening flight",
+   "sentence": "11 days, 10 nights: 2 in La Paz, 2 in Copacabana, 1 more in La Paz, 2 in Uyuni, 1 in Potosí, 1 in Sucre and a last one in La Paz after the evening flight",
    "kind": "number",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Night count of the model route: 2+2+1+2+1+1+1 = 10 (matches hotelBases notes, first-trip-bolivia and where-to-stay-bolivia). Note: ten nights means departure on day 11 (rule 7 counts N days = N-1 nights); reported to the orchestrator."
+   "note": "Duration field: 10 nights listed per town = 11 days (rule 7); the three-day circuit adds two nights (trip-cost section 2: \"adds two days\"), so 13 days."
   },
   {
    "id": "bolivia-trip-cost:a890b05b599f",
@@ -6547,15 +6547,15 @@
    "note": "Recomputed with .work/w1fix-bolivia/cost_calc_v4.py and by hand: rooms 2,400 / 6,533 / 13,850; food 2,268 / 3,456 / 4,470; getting around 7,342 / 10,780 / 10,780; sights 1,080 / 1,640 / 3,940; SIM 100; buffer 10% of non-room 1,079 / 1,598 / 1,929; totals for two 14,270 / 24,110 / 35,070, per person 7,130 / 12,050 / 17,530 (GBP 460 / 770 / 1,130 at BOB 15.56947); without rooms 5,930 / 8,790 / 10,610; a day over ten days 710 / 1,210 / 1,750, without rooms 590 / 880 / 1,060."
   },
   {
-   "id": "bolivia-trip-cost:c718797166df",
+   "id": "bolivia-trip-cost:17a39eed8098",
    "slug": "bolivia-trip-cost",
    "path": "sections[0].paragraphs[3]",
-   "sentence": "Spread over ten days, that is about BOB 710, 1,210 or 1,750 a person a day with the room, or BOB 590, 880 or 1,060 without it.",
+   "sentence": "Spread over eleven days, the last of them the flight home, that is about BOB 650, 1,100 or 1,590 a person a day with the room, or BOB 540, 800 or 960 without it.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.bcb.gob.bo/librerias/indicadores/otras/otras_imprimir2.php?qaa=2026&qdd=2&qmm=12",
    "evidence": "TABLA DE COTIZACIONES DEL 2 DE DICIEMBRE DE 2026",
-   "note": "Per person a day: 7,135/10 = 713, 12,053/10 = 1,205, 17,535/10 = 1,753; without rooms 5,935/10, 8,790/10, 10,610/10 (590 / 880 / 1,060). GBP at BOB 15.56947 (same table, LIBRA)."
+   "note": "Same totals as the guide's own tables (unchanged inputs); only the day count (11 days, 10 nights) and the per-day averages over 11 days changed: per person 7,135/12,053/17,535 and 5,935/8,790/10,610 without rooms, /11 = 650/1,100/1,590 and 540/800/960 (.work/w1fix-bolivia/cost_calc_v5_11days.py). 2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
   },
   {
    "id": "bolivia-trip-cost:c02b25fa4c6e",
@@ -7350,15 +7350,15 @@
    "note": "Rooms 2,400 / 6,533 / 13,850 for two."
   },
   {
-   "id": "bolivia-trip-cost:509f5dce160f",
+   "id": "bolivia-trip-cost:234cef06cd84",
    "slug": "bolivia-trip-cost",
    "path": "faqs[2].a",
-   "sentence": "On this route, about BOB 710 per person a day on a budget, BOB 1,210 mid-range and BOB 1,750 in comfort with the room, or BOB 590, 880 and 1,060 without it, averaged over ten days.",
+   "sentence": "On this route, about BOB 650 per person a day on a budget, BOB 1,100 mid-range and BOB 1,590 in comfort with the room, or BOB 540, 800 and 960 without it, averaged over eleven days (ten nights).",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
    "evidence": "Typical prices: $129-$181",
-   "note": "Recomputed with .work/w1fix-bolivia/cost_calc_v4.py and by hand: rooms 2,400 / 6,533 / 13,850; food 2,268 / 3,456 / 4,470; getting around 7,342 / 10,780 / 10,780; sights 1,080 / 1,640 / 3,940; SIM 100; buffer 10% of non-room 1,079 / 1,598 / 1,929; totals for two 14,270 / 24,110 / 35,070, per person 7,130 / 12,050 / 17,530 (GBP 460 / 770 / 1,130 at BOB 15.56947); without rooms 5,930 / 8,790 / 10,610; a day over ten days 710 / 1,210 / 1,750, without rooms 590 / 880 / 1,060."
+   "note": "Same totals as the guide's own tables (unchanged inputs); only the day count (11 days, 10 nights) and the per-day averages over 11 days changed: per person 7,135/12,053/17,535 and 5,935/8,790/10,610 without rooms, /11 = 650/1,100/1,590 and 540/800/960 (.work/w1fix-bolivia/cost_calc_v5_11days.py). 2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
   },
   {
    "id": "bolivia-trip-cost:4077e76f90a9",
@@ -7625,26 +7625,26 @@
    "note": "booking order advice"
   },
   {
-   "id": "first-trip-bolivia:3c37eb157a57",
+   "id": "first-trip-bolivia:16d5e9b59591",
    "slug": "first-trip-bolivia",
    "path": "answer",
-   "sentence": "All in, the ten days cost about BOB 7,130, 12,050 or 17,530 per person (budget, mid-range, comfort) for two sharing a room.",
+   "sentence": "All in, the eleven days cost about BOB 7,130, 12,050 or 17,530 per person (budget, mid-range, comfort) for two sharing a room.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
    "evidence": "Typical prices: $129-$181",
-   "note": "Totals quoted from bolivia-trip-cost v4: Recomputed with .work/w1fix-bolivia/cost_calc_v4.py and by hand: rooms 2,400 / 6,533 / 13,850; food 2,268 / 3,456 / 4,470; getting around 7,342 / 10,780 / 10,780; sights 1,080 / 1,640 / 3,940; SIM 100; buffer 10% of non-room 1,079 / 1,598 / 1,929; totals for two 14,270 / 24,110 / 35,070, per person 7,130 / 12,050 / 17,530 (GBP 460 / 770 / 1,130 at BOB 15.56947); without rooms 5,930 / 8,790 / 10,610; a day over ten days 710 / 1,210 / 1,750, without rooms 590 / 880 / 1,060."
+   "note": "Same totals as the guide's own tables (unchanged inputs); only the day count (11 days, 10 nights) and the per-day averages over 11 days changed: per person 7,135/12,053/17,535 and 5,935/8,790/10,610 without rooms, /11 = 650/1,100/1,590 and 540/800/960 (.work/w1fix-bolivia/cost_calc_v5_11days.py). 2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
   },
   {
-   "id": "first-trip-bolivia:5fccfd935dfc",
+   "id": "first-trip-bolivia:658986691d06",
    "slug": "first-trip-bolivia",
    "path": "duration",
-   "sentence": "10 days / 10 nights (La Paz 2, Copacabana 2, La Paz 1, Uyuni 2, Potosí 1, Sucre 1, La Paz 1), or 12 days with the three-day salt-flat circuit",
+   "sentence": "11 days / 10 nights (La Paz 2, Copacabana 2, La Paz 1, Uyuni 2, Potosí 1, Sucre 1, La Paz 1), or 13 days with the three-day salt-flat circuit",
    "kind": "number",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Night count 2+2+1+2+1+1+1 = 10, matches bolivia-trip-cost; 'ten days' with ten nights departs on day 11 (reported)."
+   "note": "Duration field: 10 nights listed per town = 11 days (rule 7); the three-day circuit adds two nights (trip-cost section 2: \"adds two days\"), so 13 days."
   },
   {
    "id": "first-trip-bolivia:7330c85fdb1e",
@@ -8065,15 +8065,15 @@
    "note": "heading"
   },
   {
-   "id": "first-trip-bolivia:51dd681f90e1",
+   "id": "first-trip-bolivia:e605ed36d9f9",
    "slug": "first-trip-bolivia",
    "path": "sections[6].paragraphs[0]",
-   "sentence": "On the ten-day route, for two people sharing a room, the whole trip costs about BOB 7,130 per person on a budget, BOB 12,050 mid-range or BOB 17,530 in comfort, about BOB 710, 1,210 or 1,750 a day.",
+   "sentence": "On the eleven-day route, for two people sharing a room, the whole trip costs about BOB 7,130 per person on a budget, BOB 12,050 mid-range or BOB 17,530 in comfort, about BOB 650, 1,100 or 1,590 a day averaged over the eleven days.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
    "evidence": "Typical prices: $129-$181",
-   "note": "Totals and per-day figures quoted from bolivia-trip-cost v4: Recomputed with .work/w1fix-bolivia/cost_calc_v4.py and by hand: rooms 2,400 / 6,533 / 13,850; food 2,268 / 3,456 / 4,470; getting around 7,342 / 10,780 / 10,780; sights 1,080 / 1,640 / 3,940; SIM 100; buffer 10% of non-room 1,079 / 1,598 / 1,929; totals for two 14,270 / 24,110 / 35,070, per person 7,130 / 12,050 / 17,530 (GBP 460 / 770 / 1,130 at BOB 15.56947); without rooms 5,930 / 8,790 / 10,610; a day over ten days 710 / 1,210 / 1,750, without rooms 590 / 880 / 1,060."
+   "note": "Same totals as the guide's own tables (unchanged inputs); only the day count (11 days, 10 nights) and the per-day averages over 11 days changed: per person 7,135/12,053/17,535 and 5,935/8,790/10,610 without rooms, /11 = 650/1,100/1,590 and 540/800/960 (.work/w1fix-bolivia/cost_calc_v5_11days.py). 2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
   },
   {
    "id": "first-trip-bolivia:91ee74f2fec7",
@@ -10452,6 +10452,83 @@
    "source": "https://www.kayak.com/flight-routes/Sucre-SRE/La-Paz-El-Alto-Intl-LPB",
    "evidence": "9:05 am - 11:25 am SRE Sucre - LPB La Paz El Alto Intl",
    "note": "'the 09:05' to 'a morning flight'; advice kept."
+  },
+  {
+   "id": "bolivia-trip-cost:ccbaaad8123e",
+   "slug": "bolivia-trip-cost",
+   "path": "answer",
+   "sentence": "Ten days on our La Paz to Sucre route cost about **BOB 7,130 per person on a budget**, **BOB 12,050 mid-range** or **BOB 17,530 in comfort** (about GBP 460, 770 or 1,130), for two people sharing a room, before the flight from home.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Typical prices: $129-$181",
+   "note": "2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
+  },
+  {
+   "id": "bolivia-trip-cost:620cf64932b7",
+   "slug": "bolivia-trip-cost",
+   "path": "duration",
+   "sentence": "10 days, 10 nights: 2 in La Paz, 2 in Copacabana, 1 more in La Paz, 2 in Uyuni, 1 in Potosí, 1 in Sucre and a last one in La Paz after the evening flight",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
+  },
+  {
+   "id": "bolivia-trip-cost:c718797166df",
+   "slug": "bolivia-trip-cost",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "Spread over ten days, that is about BOB 710, 1,210 or 1,750 a person a day with the room, or BOB 590, 880 or 1,060 without it.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://www.bcb.gob.bo/librerias/indicadores/otras/otras_imprimir2.php?qaa=2026&qdd=2&qmm=12",
+   "evidence": "TABLA DE COTIZACIONES DEL 2 DE DICIEMBRE DE 2026",
+   "note": "2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
+  },
+  {
+   "id": "bolivia-trip-cost:509f5dce160f",
+   "slug": "bolivia-trip-cost",
+   "path": "faqs[2].a",
+   "sentence": "On this route, about BOB 710 per person a day on a budget, BOB 1,210 mid-range and BOB 1,750 in comfort with the room, or BOB 590, 880 and 1,060 without it, averaged over ten days.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Typical prices: $129-$181",
+   "note": "2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
+  },
+  {
+   "id": "first-trip-bolivia:3c37eb157a57",
+   "slug": "first-trip-bolivia",
+   "path": "answer",
+   "sentence": "All in, the ten days cost about BOB 7,130, 12,050 or 17,530 per person (budget, mid-range, comfort) for two sharing a room.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Typical prices: $129-$181",
+   "note": "2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
+  },
+  {
+   "id": "first-trip-bolivia:5fccfd935dfc",
+   "slug": "first-trip-bolivia",
+   "path": "duration",
+   "sentence": "10 days / 10 nights (La Paz 2, Copacabana 2, La Paz 1, Uyuni 2, Potosí 1, Sucre 1, La Paz 1), or 12 days with the three-day salt-flat circuit",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
+  },
+  {
+   "id": "first-trip-bolivia:51dd681f90e1",
+   "slug": "first-trip-bolivia",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "On the ten-day route, for two people sharing a room, the whole trip costs about BOB 7,130 per person on a budget, BOB 12,050 mid-range or BOB 17,530 in comfort, about BOB 710, 1,210 or 1,750 a day.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://www.kayak.com/flight-routes/La-Paz-El-Alto-Intl-LPB/Uyuni-UYU",
+   "evidence": "Typical prices: $129-$181",
+   "note": "2026-12-02 route is 10 nights, so 11 days (rule 7: N days = N-1 nights); per-day averages recomputed over 11 days (.work/w1fix-bolivia/cost_calc_v5_11days.py)"
   }
  ],
  "updated": "2026-12-02"
