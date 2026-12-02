@@ -22,7 +22,7 @@
     "name": "Juan Santamaría International Airport",
     "address": "Juan Santamaría International Airport, Alajuela, Costa Rica",
     "mode": "gateway",
-    "onward": "An airport taxi to the San José hotels on day 1; Easy Ride's shared shuttle from Manuel Antonio back to SJO on day 10."
+    "onward": "Easy Ride's private car to the San José hotels on day 1; Easy Ride's shared shuttle from Manuel Antonio back to SJO on day 10."
   },
   "publishedAt": "2026-11-30",
   "modifiedAt": "2026-12-02",
@@ -162,7 +162,7 @@
     {
       "url": "https://www.kayak.co.uk/flight-routes/London-LON/San-Jose-SJO",
       "label": "KAYAK · London to San José flights",
-      "supports": "Typical return price range, direct British Airways flights from Heathrow and their duration, and connecting airlines.",
+      "supports": "Typical return price range (£674-918 when read on 2 December 2026), direct British Airways flights from Heathrow and their duration, and connecting airlines.",
       "checkedOn": "2026-12-02"
     },
     {
@@ -286,12 +286,6 @@
       "checkedOn": "2026-12-02"
     },
     {
-      "url": "https://aresep.go.cr/datos-abiertos/tarifas-autobus/",
-      "label": "ARESEP · national bus tariff register",
-      "supports": "Route 653, Quepos–Playas de Manuel Antonio, ₡420 regular fare.",
-      "checkedOn": "2026-11-30"
-    },
-    {
       "url": "https://www.visitcostarica.com/faq/html/attractions/manuel-antonio-national-park.html",
       "label": "Costa Rican Tourism Board · Manuel Antonio questions",
       "supports": "Foreign adult fee and online-only tickets.",
@@ -308,6 +302,18 @@
       "label": "Pensión Santa Elena",
       "supports": "Location next to Banco Nacional and breakfast included.",
       "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "ARESEP · regulated bus fares (open-data register)",
+      "url": "https://datos.aresep.go.cr/ws.datosabiertos/Services/IT/PliegoTarifario.svc/ObtenerPliegoTarifarioAutobus/0",
+      "supports": "Route 653, Quepos–Playas de Manuel Antonio, ₡420 regular fare, in force from 28 October 2026.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Costa Rica Tourism Board · Arenal Volcano National Park",
+      "url": "https://www.visitcostarica.com/where-to-go/protected-areas/arenal-volcano-national-park",
+      "supports": "Route 142 for 17 km, then 2 km to the park entrance.",
+      "checkedOn": "2026-12-02"
     }
   ],
   "photos": [
@@ -323,9 +329,10 @@
       "Currency conversion uses BCCR reference buy as published by Banco General on 29 November and ECB 27 November USD/GBP per EUR. Round each USD row to cents, sum, add 10%, then divide for per-person presentation. International fare is a 23-night spring comparison, not a matched December quote.",
       "USD subtotals 3,027.16 / 3,506.00 / 4,358.37 for two. Totals with 10%: 3,329.88 / 3,856.60 / 4,794.21 for two, or 1,664.94 / 1,928.30 / 2,397.11 each. The public comparison rounds each line and summary to the nearest US$10; rate quotes in text use the actual published units. No cross-season airfare combined with these totals.",
       "English acceptance by Claude 2026-11-30: 4 fact-check packets + cross-guide sweep (97 string fixes), sample 37/40, offers and photos checked.",
-      "2026-12 expansion (writer, 2026-12-02): from 1,417 to 2,387 words; rebuilt on first-trip-costa-rica's recommended ten-day route (San José 1, La Fortuna 3, Santa Elena 2, Manuel Antonio 3, as costa-rica-10-days), weeknights January-March 2027, three levels with the where-to-stay picks (one band per level, same names, rates and basis as where-to-stay-costa-rica on 2 December 2026); totals US$1,190 / 1,720 / 2,970 per person (for two 2,377 / 3,431 / 5,930), per day 119 / 172 / 297; seven-day model 790 / 1,110 / 1,940; arithmetic in .work/expansion/costa-rica/cost_model.py. Added: totals table, the trip, level bullets with named restaurants in each town (Nuestra Tierra, Franco, Rain Forest Café, La Casona Los Rodríguez, Don Rufino, Monteverde Brewing Company, Parrillero, Selvaverde, Mimosítico, Ronny's Place), regulated taxi rates, day 8 at each level, KAYAK London flight range, departure tax. Estimates with their basis: airport transfer is Easy Ride's US$49 private car, as in where-to-stay; taxis from ARESEP's red-taxi rate over stated distances (19 km Arenal from the ICT Northern Plains guide; 7 km Santa Elena reserve from an ICT blog; 7 km Arenal Manoa from KAYAK), waiting time not priced; restaurants whose menus do not state tax (La Casona says included; Selvaverde and Franco do not say) are taken at the listed price. Gaps: the Monteverde Cloud Forest Preserve fee is only in its booking widget, so the cloud-forest morning is priced at the Santa Elena reserve (2026 tariff); Santa Elena reserve and Bajo del Tigre prices are 2026 tariffs used for a 2027 trip. Pages not opened: sjoairport.com (Cloudflare 403), sanboscoinn.com and hoteltresbanderas.com (proxy could not connect), hotelcacts.com (403). No claims rest on search snippets. The park bus ₡420 is ARESEP's route 653 fare as cited in where-to-stay and manuel-antonio (register not loaded on 2 December). Rabfer's and Pensión Santa Elena's breakfast lines rest on their own sites as cited by where-to-stay; KAYAK listings say the same. The itinerary's San José hotel (Santo Tomás) is no longer a where-to-stay pick; not changed here."
+      "2026-12 expansion (writer, 2026-12-02): from 1,417 to 2,387 words; rebuilt on first-trip-costa-rica's recommended ten-day route (San José 1, La Fortuna 3, Santa Elena 2, Manuel Antonio 3, as costa-rica-10-days), weeknights January-March 2027, three levels with the where-to-stay picks (one band per level, same names, rates and basis as where-to-stay-costa-rica on 2 December 2026); totals US$1,190 / 1,720 / 2,970 per person (for two 2,377 / 3,431 / 5,930), per day 119 / 172 / 297; seven-day model 790 / 1,110 / 1,940; arithmetic in .work/expansion/costa-rica/cost_model.py. Added: totals table, the trip, level bullets with named restaurants in each town (Nuestra Tierra, Franco, Rain Forest Café, La Casona Los Rodríguez, Don Rufino, Monteverde Brewing Company, Parrillero, Selvaverde, Mimosítico, Ronny's Place), regulated taxi rates, day 8 at each level, KAYAK London flight range, departure tax. Estimates with their basis: airport transfer is Easy Ride's US$49 private car, as in where-to-stay; taxis from ARESEP's red-taxi rate over stated distances (19 km Arenal from the ICT Northern Plains guide; 7 km Santa Elena reserve from an ICT blog; 7 km Arenal Manoa from KAYAK), waiting time not priced; restaurants whose menus do not state tax (La Casona says included; Selvaverde and Franco do not say) are taken at the listed price. Gaps: the Monteverde Cloud Forest Preserve fee is only in its booking widget, so the cloud-forest morning is priced at the Santa Elena reserve (2026 tariff); Santa Elena reserve and Bajo del Tigre prices are 2026 tariffs used for a 2027 trip. Pages not opened: sjoairport.com (Cloudflare 403), sanboscoinn.com and hoteltresbanderas.com (proxy could not connect), hotelcacts.com (403). No claims rest on search snippets. The park bus ₡420 is ARESEP's route 653 fare as cited in where-to-stay and manuel-antonio (register not loaded on 2 December). Rabfer's and Pensión Santa Elena's breakfast lines rest on their own sites as cited by where-to-stay; KAYAK listings say the same. The itinerary's San José hotel (Santo Tomás) is no longer a where-to-stay pick; not changed here.",
+      "2026-12 expansion check (checker, 2026-12-02): 117 claims (ok 104, fixed 2, softened 0, removed 0, unverifiable 0, general 11); fixes: KAYAK London range now £674-918 (allowance £650-900 unchanged); airport line names Easy Ride's US$49 private car used in the model; Arenal park distance given as 19 km by road (ICT Route 142, 17 + 2 km), as in where-to-stay. Totals recomputed and unchanged (US$1,189 / 1,716 / 2,965 per person; midPerPerson 1720). Open: the mid level prices the US$49 car although Parque del Lago offers a free arrival transfer booked 36 hours ahead."
     ],
-    "factCheckedOn": "2026-11-30",
+    "factCheckedOn": "2026-12-02",
     "photosApprovedOn": "2026-11-30",
     "offersCheckedOn": "2026-11-30"
   },
@@ -347,7 +354,7 @@
         "The route is the ten-day route of our first-trip guide and our [ten-day itinerary](costa-rica/costa-rica-10-days). Day 1 lands at SJO and takes Easy Ride's private car (US$49 for up to four) to a hotel around Paseo Colón and La Sabana, west of the centre. Day 2 is Volcano Travel's 08:00 shuttle to La Fortuna, about 2½-3 hours; day 3 the lava trails of Arenal Volcano National Park and day 4 La Fortuna waterfall. On day 5 Green Road's 08:00 van, boat and van cross Lake Arenal to Santa Elena in about 3½-4 hours. Day 6 is a morning in the Santa Elena cloud forest reserve, with a guided night walk at Bajo del Tigre at the two upper levels. Day 7 is Easy Ride's 08:00 shuttle to Manuel Antonio, about four hours; day 8 the national park and day 9 the beach. On day 10 Easy Ride's 07:30 departure reaches SJO in about 3½ hours.",
         "The model is a trip on weeknights from January to March 2027, the dry season on the Pacific side. Rooms are the three bands of our [where-to-stay guide](costa-rica/where-to-stay-costa-rica) at each stop: Arco Iris Lodge and Hotel Costa Verde at their own high-season tariffs, the others at KAYAK's average weeknight price for that hotel over the two weeks to 2 December 2026, so price your own dates. Breakfast is in the rate where the hotel's own site or KAYAK listing says so. For Grano de Oro, San Bosco Inn, Las Tres Banderas, Costa Verde and Sí Como No we add the desayuno típico at Franco in San José (₡5,600), Rain Forest Café in La Fortuna (₡3,800 plus 10% service) or Mimosítico in Manuel Antonio (₡4,150 plus tax and service).",
         "Restaurant prices come from each place's own menu, with the 13% sales tax and 10% service charge added where the menu leaves them out. The Monteverde Cloud Forest Preserve shows its fee only in its booking window, so the cloud-forest morning is priced at the Santa Elena reserve; if you book the preserve, swap in its fee. The Santa Elena reserve and Bajo del Tigre prices are their 2026 tariffs, valid to 31 December 2026.",
-        "Taxis are priced at ARESEP's regulated rate for red taxis, ₡870 a kilometre, over the 19 km from La Fortuna to the Arenal park entrance and the 7 km from Santa Elena to the reserve, and the park bus at its regulated ₡420. A taxi to the waterfall costs close to US$10 each way. The 05:00 airport shuttle from Manuel Antonio is left out because Germany advises avoiding night road journeys where possible."
+        "Taxis are priced at ARESEP's regulated rate for red taxis, ₡870 a kilometre, over the 19 km by road from La Fortuna to the Arenal park entrance and the 7 km from Santa Elena to the reserve, and the park bus at its regulated ₡420. A taxi to the waterfall costs close to US$10 each way. The 05:00 airport shuttle from Manuel Antonio is left out because Germany advises avoiding night road journeys where possible."
       ]
     },
     {
@@ -411,7 +418,7 @@
       "title": "Flights, the total with the flight, and the seven-day trip",
       "asOf": "2026-12-02",
       "paragraphs": [
-        "From London, British Airways flies direct from Heathrow to San José (SJO) in about 11½ hours, and Iberia, KLM, Air France, Air Canada, Avianca and others connect through their hubs. KAYAK's London to San José page gives £672-916 as the typical price for a return, so allow about **£650-900 per person**. Added to the totals, the ten-day trip comes to:",
+        "From London, British Airways flies direct from Heathrow to San José (SJO) in about 11½ hours, and Iberia, KLM, Air France, Air Canada, Avianca and others connect through their hubs. KAYAK's London to San José page gives £674-918 as the typical price for a return, so allow about **£650-900 per person**. Added to the totals, the ten-day trip comes to:",
         "| Level | Per person, £ | For two, £ |\n|---|---:|---:|\n| Budget | 1,560-1,810 | 3,120-3,620 |\n| Mid-range | 1,960-2,210 | 3,930-4,430 |\n| Comfort | 2,920-3,170 | 5,840-6,340 |",
         "The US$29 departure tax is included in most airline tickets; if yours says it is not, pay it at the airport by cash or card. Book a flight home in the late afternoon or evening: the 07:30 shuttle from Manuel Antonio arrives around 11:00 before road delays.",
         "Our [seven-day itinerary](costa-rica/costa-rica-7-days) keeps San José, La Fortuna and Santa Elena and returns to SJO from Monteverde on day 7 with Easy Ride's 08:00 shuttle (US$65 a person, about four hours). Priced the same way, with the same hotels, meals and tickets and without the three Manuel Antonio nights, it costs about **US$790, US$1,110 or US$1,940 a person** for two sharing, before the flight."
