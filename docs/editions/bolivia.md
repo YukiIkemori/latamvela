@@ -143,3 +143,23 @@ Method: mechanical checks (translation_check 0 errors in every language; transla
 Recurring misreadings (check these in the next country): "starting fare / tariff / prices" calqued as an initial, departure or flag-fall price (should be the lowest "from" price); "nightly / per night" tariffs as night-time rates; "dated" rate or ticket as "outdated"; "before entry fees" as a time instead of "excluding"; "either filling at BOB 12" as both together; "The lake operator" as an operator based at the lake; "fake taxi drivers and fake police" losing the second "fake"; "Salar de Uyuni and Potosí mine tours" losing "tours" (37 strings in six languages) and "well-established" losing "well"; "highways through it" (Chapare) narrowed to main roads; "full British citizen passports" as ordinary/regular passports; "especially if the flight is your connection home" and "a tight airport connection" as a change of planes; "Leave that road route out of a Santa Cruz connection" as a flight layover; "Give up a sightseeing day before risking a blocked road" as a time order instead of "rather than"; "Canada / the UK says to" softened to "recommends"; "while road access is disrupted" hardened to closed; "If the driver appears impaired" as merely unfit; "after dark" as dusk or sunset; "regular, sometimes fatal, accidents" as scheduled; "especially on overnight services" as "at night"; "rainy season" as "while it rains"; "For a visit later in the fair" as a second visit; "Keep any 2027 hold refundable" as an order to book; "ride the Red Line for BOB 3 on the first line" as "Line 1 costs 3"; "A weekend morning works better than an afternoon arrival" narrowed to weekend times; "The reserve appears on the three-day product" as the fee being included; "Copacabana room extra" as a separate room; "the mint" as "the coin" (da); "twin" and "Twin/double" collapsed into one room type; "The biggest upgrade" as the biggest extra cost; "This is a room subtotal" with an added "only"; the UK Foreign, Commonwealth & Development Office losing "Development".
 
 No English edits were made. Checked and left: the where-to-stay answer's "at the lake, a hotel double with breakfast is listed at BOB 470" is right (Hotel Gloria Copacabana lists BOB 470, as Hotel Gloria La Paz does).
+
+
+## 2026-12 English expansion, wave 1 (2 December 2026)
+
+Rewritten and expanded to MenaVela depth under `docs/expansion-2026-12.md`: one writer agent per pair of guides,
+a separate checker (claims ledger `docs/precheck/bolivia/english-claims.json`, every new claim read against its page),
+a blind editor score, one fix round by the writers, then a re-check of every changed sentence by the checker.
+Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| entry-bolivia | 1,107 | 2,329 | 9 | 6 | 20 | 7.5 |
+| first-trip-bolivia | 1,023 | 2,506 | 8 | 6 | 37 | 7.5 |
+| bolivia-trip-cost | 1,709 | 2,350 | 7 | 6 | 53 | 7.5 |
+| where-to-stay-bolivia | 751 | 2,512 | 8 | 6 | 48 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in
+`review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
+are stale until re-translated; the site serves the English text at those URLs, noindex.
+Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).

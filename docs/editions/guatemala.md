@@ -168,3 +168,23 @@ Codex ran out of quota with 33 overlays missing, so Claude finished the translat
 **Recurring misreadings (check these in the next country):** "before drinks / payment charges / park admission / an airport night / international airfare / delays / taxes" = excluding, rendered as a time (most languages); "airport night", "Guatemala City airport 1 night", "Guatemala City works as an airport stop" rendered as a night inside the airport or as an added overnight; "Give the hotel the check-in deadline" read as the hotel check-in (it is the flight's); "book accommodation at or near the park entrance the afternoon before" with the time put on the booking; directions added to "For a hotel pickup", "For La Aurora, book … airport pickup", "shared airport shuttles", "The lake is a separate road journey from GUA"; "Depart on day ten", "a daylight return", "the return pickup", "The return to Antigua costs USD 40" (a round trip ending in Antigua) read as going home or the return leg only; "drop-off" as a departure or goods delivery; obligations softened or hardened ("Germany says to declare from USD 10,000", "France says to climb only with an official guide", "France calls for life jackets / vigilance", CDC "lists … as required"); "advises against" as "opposes" (hu "ellenzi", 17 times); CDC "reports no transmission" as "does not mention"; "The Antigua menu … serves two" as two pieces; "six waters at GTQ 15" without "each"; the Canada source list with airport pickups and night boating pulled under "avoid"; "The printed tentative date can change" made something the reader does; "Separate the park ticket, supplement and guide" as "book separately"; "Guatemala's travel advisories" as advisories issued by Guatemala; one name per thing (Godínez bypass, garden room, Mundo Maya airport, ministry names); compressed descriptions dropping "Guatemala", "best", "real", "lake", "airport", "park", "Holy Week", "farmer-led", "Match the date", "compare". Country.json descriptions over 170 characters in eight languages (the checker does not test them): all now 170 or less.
 
 Cross-language checks by the reviewer: "Will the mirador definitely be open" (sv, da had "always"), "Germany reports an increase in robberies" (where-to-stay, all 14 now say increase), Portuguese tu-forms (none: Guatemala pt uses você forms throughout). The English was not changed. Open for the English owner (from the translation log): "The Antigua menu at Restaurante del Arco serves two" is ambiguous; it is translated as a portion for two people in every language.
+
+
+## 2026-12 English expansion, wave 1 (2 December 2026)
+
+Rewritten and expanded to MenaVela depth under `docs/expansion-2026-12.md`: one writer agent per pair of guides,
+a separate checker (claims ledger `docs/precheck/guatemala/english-claims.json`, every new claim read against its page),
+a blind editor score, one fix round by the writers, then a re-check of every changed sentence by the checker.
+Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| entry-guatemala | 999 | 2,444 | 9 | 6 | 23 | 8.0 |
+| first-trip-guatemala | 960 | 2,359 | 8 | 6 | 43 | 8.0 |
+| guatemala-trip-cost | 1,946 | 2,342 | 8 | 5 | 44 | 8.5 |
+| where-to-stay-guatemala | 1,176 | 2,532 | 8 | 6 | 52 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in
+`review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
+are stale until re-translated; the site serves the English text at those URLs, noindex.
+Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).

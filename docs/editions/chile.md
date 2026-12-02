@@ -150,3 +150,23 @@ Open English items (not changed; English edits are outside this stage):
 - Earlier list above (punta arenas lowercase, Natales closure wording, Metro "low band").
 
 `liveLanguages` stays `["en"]` (coordinator instruction): the reviewed translations are built noindex until a language is added there.
+
+
+## 2026-12 English expansion, wave 1 (2 December 2026)
+
+Rewritten and expanded to MenaVela depth under `docs/expansion-2026-12.md`: one writer agent per pair of guides,
+a separate checker (claims ledger `docs/precheck/chile/english-claims.json`, every new claim read against its page),
+a blind editor score, one fix round by the writers, then a re-check of every changed sentence by the checker.
+Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| entry-chile | 760 | 2,473 | 9 | 6 | 46 | 8.5 |
+| first-trip-chile | 510 | 2,513 | 8 | 6 | 44 | 8.0 |
+| chile-trip-cost | 1,015 | 2,342 | 7 | 6 | 44 | 8.0 |
+| where-to-stay-chile | 458 | 3,098 | 8 | 5 | 55 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in
+`review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
+are stale until re-translated; the site serves the English text at those URLs, noindex.
+Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).

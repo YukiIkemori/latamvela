@@ -149,3 +149,23 @@ Method: mechanical checks (translation_check 0 errors in every language; transla
 Recurring misreadings (check these in Colombia): "before tax / drinks / extras / international flights / buffer" rendered as a time instead of "excluding"; twin and double rates read as prices per bed; "shared room" (two people sharing) read as a dorm; "starting fare" calqued as a taxi flag-fall or initial price; "the only affordable return" read as a round-trip ticket; "Japan's tourist exemption" / "the Chinese e-visa channel" read as destinations instead of passport holders; "the UK tells families to follow" softened to a recommendation; "compare its map and your insurer's terms" read as comparing one with the other; "check that registration and driver match (the booking)" losing "match"; "after dark" as dusk; "holidays" as weekends; "daytime/daylight visits" as day trips; "return ride" as the journey home from the country; directions added to neutral airport transfers and routes; "confirm its price" (the child ticket) losing "its"; "your chosen town" as your home town; short fields dropping "correct", "right", "full", "timed", "Amazon", "Metropolitan", "river stay", "before paying" and the Recife-vs-Rio contrast; "pepper" in acarajé fillings as black pepper; the Sambadrome "three-night pass" as overnight stays instead of parade evenings.
 
 English edit made during the review (meaning unchanged): `brazil-10-days` description "Use nine nights for Rio's coast …" now reads "Spend five nights on Rio's coast and Praça Mauá, then fly to São Paulo for four nights … from one hotel", matching the itinerary; all 14 translations already said 5 + 4. Danish source labels "Visit Brasil" restored to the English labels. The MASP thresholds stay as each English sentence says ("over 60" in one guide, "60 or older" in another): recheck the museum rule before publication.
+
+
+## 2026-12 English expansion, wave 1 (2 December 2026)
+
+Rewritten and expanded to MenaVela depth under `docs/expansion-2026-12.md`: one writer agent per pair of guides,
+a separate checker (claims ledger `docs/precheck/brazil/english-claims.json`, every new claim read against its page),
+a blind editor score, one fix round by the writers, then a re-check of every changed sentence by the checker.
+Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| entry-brazil | 679 | 2,343 | 8 | 6 | 31 | 8.5 |
+| first-trip-brazil | 626 | 2,033 | 8 | 6 | 29 | 8.0 |
+| brazil-trip-cost | 1,115 | 2,369 | 7 | 5 | 39 | 8.0 |
+| where-to-stay-brazil | 431 | 2,519 | 8 | 6 | 46 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in
+`review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
+are stale until re-translated; the site serves the English text at those URLs, noindex.
+Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).

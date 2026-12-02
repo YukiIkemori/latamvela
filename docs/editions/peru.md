@@ -164,3 +164,23 @@ Sentences misread in several languages (check them first in future languages and
 - descriptions: "timed" entry, "and back", "a full night", "extended" opening, city names
 
 Open: it where-to-stay-lima#hotelBases[1].hotels[2].note keeps "anni 1920" (the patch tool refuses to drop the number). No English errors were found.
+
+
+## 2026-12 English expansion, wave 1 (2 December 2026)
+
+Rewritten and expanded to MenaVela depth under `docs/expansion-2026-12.md`: one writer agent per pair of guides,
+a separate checker (claims ledger `docs/precheck/peru/english-claims.json`, every new claim read against its page),
+a blind editor score, one fix round by the writers, then a re-check of every changed sentence by the checker.
+Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn` 2026-12-02.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| entry-peru | 697 | 2,521 | 9 | 5 | 35 | 8.0 |
+| first-trip-peru | 834 | 2,545 | 8 | 6 | 37 | 7.0 |
+| peru-trip-cost | 1,103 | 2,343 | 7 | 5 | 57 | 7.5 |
+| where-to-stay-lima | 602 | 2,271 | 7 | 6 | 41 | 8.0 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in
+`review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays of these four guides
+are stale until re-translated; the site serves the English text at those URLs, noindex.
+Cross-guide follow-ups for the itineraries and other guides: `docs/expansion-2026-12-followups.md` (waves 2-3).
