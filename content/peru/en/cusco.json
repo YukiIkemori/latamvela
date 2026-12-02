@@ -1,219 +1,314 @@
 {
-  "slug": "cusco",
-  "name": "Cusco",
-  "kind": "destination",
-  "region": "andes",
-  "title": "Cusco in three nights: Inca walls, San Pedro and the hill sites",
-  "description": "Book three nights in Cusco for its Inca and colonial centre, San Pedro Market and the hilltop sites. Compare the one-day and ten-day visitor tickets.",
-  "intro": "Cusco rewards the walker who looks down as well as up. Inca stonework survives beneath and beside later churches and houses; in places the course of an old wall explains the shape of a street. At 3,400 metres, the best way to begin is with a short walk, lunch and time to see how the altitude feels.",
-  "answer": "Give **Cusco three nights**. Spend the first day in the centre, the second between San Pedro and the historic streets, and the third at the archaeological sites above town if you feel well. At the standard non-resident foreign-adult rate, the four-site hill ticket costs **S/70 for one day**; the wider Cusco ticket costs **S/130 for ten days** and also covers listed Sacred Valley sites.",
-  "duration": "3 nights",
-  "base": "Historic centre or San Blas",
-  "season": "Keep the exposed archaeological walks flexible; the centre and market work on separate shorter outings.",
-  "sections": [
-    {
-      "title": "Let the streets show the two cities",
-      "paragraphs": [
-        "Start in the old centre. The Inca capital had distinct religious and administrative spaces; after the sixteenth-century conquest, churches, monasteries and houses were built over parts of that older city. Look at where fitted stone gives way to later masonry. There is more to see at street level than a quick lap of the main square suggests.",
-        "Altitude illness is a serious concern in Cusco. Leave the hills off the arrival-day plan and seek medical advice if symptoms develop. A prepaid excursion is a poor reason to climb when you feel ill."
-      ],
-      "asOf": "2026-11-29"
-    },
-    {
-      "title": "Give San Pedro a morning",
-      "paragraphs": [
-        "In San Pedro Market, compare the potatoes, cheeses, maize and quinoa before settling at a prepared-food counter. A fruit juice and a plate of fried trout make two different stops. Keep space in the afternoon for the streets and courtyards you passed on the first day."
-      ],
-      "asOf": "2026-11-29"
-    },
-    {
-      "title": "A ticket for the four hill sites",
-      "paragraphs": [
-        "Saqsaywaman (spelled Saqsayhuaman on the COSITUC pass), Q’enqo, Puka Pukara and Tambomachay are grouped on COSITUC’s Circuit I. A full-rate, non-resident foreign adult pays S/70 for the partial ticket, valid for one day. Buy it on the day you start visiting. COSITUC counts validity from the day of purchase.",
-        "If you will also visit Pisac, Ollantaytambo, Chinchero or Moray, compare two S/70 partial tickets with the S/130 integral ticket. The integral ticket lasts ten days. Machu Picchu has its own route and entry reservation. Admission covers neither a guide nor transport.",
-        "Buy the named pass in person at the COSITUC counter, Avenida El Sol 103 in the Galerías Turísticas, or at most of the sites it covers, and carry the identity document that matches it. PROMPERÚ puts Saqsaywaman about 2 km northeast of Cusco, with massive walls that turn in a zigzag. Choose it for masonry; Tambomachay, further out, is a limestone sanctuary associated with water rituals. A return vehicle is worth arranging if you want all four sites in one outing.",
-        "Children up to 9 enter free. The integral pass is S/70 for eligible foreign students. Ages 10–17 need an identity document, and students aged 18–25 need a current student card or ISIC. Peruvians and eligible residents pay S/70 for the full pass or S/40 for a hill or valley partial pass. Residents should take proof of status."
-      ],
-      "asOf": "2026-11-29"
-    },
-    {
-      "title": "Inti Raymi changes the hill day",
-      "paragraphs": [
-        "Inti Raymi follows three settings on 24 June: Qorikancha, the Plaza de Armas and Saqsaywaman. A regular archaeological pass and a festival viewing place are different purchases. Decide whether you want the programme or an ordinary site visit before choosing dates."
-      ],
-      "asOf": "2026-11-29"
-    },
-    {
-      "title": "The evening before a railway booking",
-      "paragraphs": [
-        "Stay in the old centre for the market and the main square, or in San Blas if you prefer the streets around the artisan quarter. For Inca Rail’s bimodal journey, board the bus on Avenida El Sol in Cusco and transfer to the train at Ollantaytambo. Inca Rail’s Plaza de Armas office sells tickets but has no boarding point."
-      ],
-      "asOf": "2026-11-29"
-    }
-  ],
-  "faqs": [
-    {
-      "q": "Can I go straight to the hill sites after landing?",
-      "a": "Keep them for later in the stay. At 3,400 metres the arrival day is better spent on a short, easy outing."
-    },
-    {
-      "q": "Which S/70 ticket includes Saqsaywaman?",
-      "a": "Circuit I, valid for one day. The Sacred Valley sites are on Circuit III."
-    },
-    {
-      "q": "Does the integral ticket include Machu Picchu?",
-      "a": "No. Reserve your Machu Picchu circuit and time separately."
-    },
-    {
-      "q": "Where should I board a train booked from Cusco?",
-      "a": "Check the operator on your confirmation. Inca Rail’s Cusco bus boards on Avenida El Sol; for PeruRail, follow the departure station on your ticket. For a direct train from the valley, use Ollantaytambo station."
-    }
-  ],
-  "airport": {
-    "iata": "CUZ",
-    "name": "Alejandro Velasco Astete International Airport",
-    "address": "Alejandro Velasco Astete International Airport, Cusco, Peru",
-    "onward": "Allow time to reach your Cusco or Sacred Valley base before any onward train.",
-    "mode": "gateway"
+ "slug": "cusco",
+ "name": "Cusco",
+ "kind": "destination",
+ "region": "andes",
+ "title": "Cusco in three nights: Inca walls, Qorikancha, San Pedro and Saqsaywaman",
+ "description": "Three nights in Cusco: the Plaza de Armas and cathedral, Qorikancha, San Blas, San Pedro market and Saqsaywaman, with the tourist ticket, day trips, flights and trains.",
+ "intro": "Cusco was the centre of the Inca state, and it still stands on Inca foundations: the cathedral on the palace of Wiracocha, the Dominican convent on the Qorikancha, the temple of the Sun, and whole streets lined with fitted stone that the Spanish built over. At 3,399 m, in a high Andean valley, it has been a UNESCO World Heritage Site since 1983. Three nights cover the old town, its churches and museums, the market and the ruins on the hills above, with a day left for the south valley or a mountain lake. This guide describes each in turn, with the tourist ticket, the season and the flights and trains in and out.",
+ "answer": "Give **Cusco three nights**, ideally after the [Sacred Valley](peru/sacred-valley) and Machu Picchu, when you are used to the altitude, and sleep in the historic centre or San Blas. Spend a day on the Plaza de Armas, the cathedral and the Qorikancha, a morning in San Pedro market, and a day at Saqsaywaman and the three hill sites beyond it. Buy the Cusco tourist ticket at the first site: **S/70** covers the four hill sites for one day, and **S/130** buys the ten-day integral ticket, which adds the museums and the valley ruins. The cathedral and the Qorikancha charge their own admission. Book the flight from Lima once your Machu Picchu date is fixed.",
+ "duration": "3 nights",
+ "base": "Historic centre or San Blas",
+ "season": "May to September are dry and sunny with cold nights; Inti Raymi fills the city around 24 June; December to March are the wettest months.",
+ "sections": [
+  {
+   "title": "Three nights, after the valley",
+   "paragraphs": [
+    "Altitude sets the plan. Cusco lies at 3,399 m, and the UK lists altitude sickness as a serious risk there, so the gentlest order is the one in our [first-trip guide](peru/first-trip-peru): fly in from Lima, drive straight down to the Sacred Valley, some 500 m lower, take the train to Machu Picchu, and come back to Cusco for three nights before flying back to Lima. If Cusco comes first, keep the arrival day to a short walk and lunch, and leave the hills for later.",
+    "Sleep in the historic centre, around the Plaza de Armas and Plaza Regocijo, for flat walks to the churches, museums and San Pedro market. San Blas, three blocks above the Plaza de Armas, is a quarter of narrow, steep streets with artisans' workshops in its colonial houses; the climb home is steep at this height. Rooms along Avenida El Sol suit an early start on Inca Rail's bus-and-train service, which leaves from number 843. Our [trip cost guide](peru/peru-trip-cost) names a hotel in Cusco at each of three price levels, with its rate."
+   ]
   },
-  "sources": [
-    {
-      "label": "UNESCO · City of Cuzco",
-      "url": "https://whc.unesco.org/en/list/273/",
-      "supports": "Altitude, historical development, Inca stone architecture and subsequent colonial buildings.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "COSITUC · Cusco visitor-ticket tariffs",
-      "url": "https://cosituc.gob.pe/tarifario-2/",
-      "supports": "General foreign-adult integral and partial ticket prices, validity and specific sites listed under each circuit. The foreign student integral fare and age-dependent proof are listed.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "UK Foreign, Commonwealth & Development Office · Health in Peru",
-      "url": "https://www.gov.uk/foreign-travel-advice/peru/health",
-      "supports": "Altitude illness risk at Cusco, Puno and Colca Canyon.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "EMUFEC · Inti Raymi",
-      "url": "https://www.emufec.gob.pe/inti-raymi",
-      "supports": "Annual 24 June celebration at Qorikancha, Plaza de Armas and Saqsaywaman.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "PROMPERÚ · Mercado San Pedro",
-      "url": "https://www.peru.travel/es/inspirate/mercado-san-pedro-el-mas-antiguo-y-pintoresco-de-cusco",
-      "supports": "Cusco market food, including local produce, juices, potatoes, grains and prepared dishes.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "PROMPERÚ · Cusco’s regional dishes",
-      "url": "https://www.peru.travel/es/inspirate/para-chuparse-los-dedos-los-mejores-potajes-de-la-gastronomia-cusquena",
-      "supports": "Ingredients and occasions for chiri uchu, trout, chairo, cuy chactado and Cusco chicharrón.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "Inca Rail · Boarding points",
-      "url": "https://incarail.com/es/rutas/puntos-embarque-tren-machu-picchu",
-      "supports": "Cusco bus connections, train boarding in Ollantaytambo and the distinction between ticket offices and boarding points.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "Peru Ministry of Transport · Civil aviation directory",
-      "url": "https://portal.mtc.gob.pe/transportes/aeronautica_civil/empresas_certificadas/Aerodromos.html",
-      "supports": "Official airport names and cities served.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "PROMPERÚ · Cusco practical visitor guide",
-      "url": "https://repositorio.promperu.gob.pe/server/api/core/bitstreams/2058d963-db24-466d-b756-3e863fe9476b/content",
-      "supports": "Site descriptions, local geographical relationships and distances.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "COSITUC · Ticket purchase questions",
-      "url": "https://cosituc.gob.pe/preguntas-frecuentes/",
-      "supports": "In-person sale at the central counter and included sites with listed exceptions, free entry up to age 9, and ID required with a named ticket. Resident and national tariffs, validity from purchase, and admission-only scope.",
-      "checkedOn": "2026-11-29"
-    },
-    {
-      "label": "Ministry of Culture · Machu Picchu admission",
-      "url": "https://www.gob.pe/70649-tuboleto-cultura-pe",
-      "supports": "Separate ticket with circuit, route and entry time.",
-      "checkedOn": "2026-11-29"
-    }
-  ],
-  "related": [
-    "sacred-valley",
-    "machu-picchu",
-    "festivals-and-events-peru"
-  ],
-  "province": "Cusco",
-  "searchIntent": "Book three nights in Cusco for its Inca and colonial centre, San Pedro Market and the hilltop sites. Compare the one-day and ten-day visitor tickets.",
-  "modifiedAt": "2026-11-29",
-  "publishedAt": "2026-11-29",
-  "review": {
-    "status": "published",
-    "notes": [
-      "Viator listing located by public search. Inventory, operating date and participant minimum await an independent check.",
-      "Stage 2 checked by Codex on 2026-11-29: 23 current claims (18 verified, 5 editorial); 5 earlier sentences corrected or clarified, 1 superseded or consolidated, 0 softened, 0 current unverifiable. Reader wording and booking terms revisited. Open: tour availability and party minimum.",
-      "Final English acceptance (Claude, 2026-11-29): 40-claim recheck and 60-quote verify with new seeds, full-text fact check of every guide (booking-critical guides a second time, deeper), advisory wording checked against UK/Canada/Germany (travel.state.gov blocks scripts, read via state.gov mirror), changed sentences given ledger verdicts. Photos rely on the precheck's opening of every Commons page and licence. Viator offers checked by product URL and title only (viator.com blocks scripts); live inventory and minima not checked."
-    ],
-    "factCheckedOn": "2026-11-29",
-    "photosApprovedOn": "2026-11-29",
-    "offersCheckedOn": "2026-11-29"
+  {
+   "title": "The Plaza de Armas, the cathedral and the Inca walls",
+   "paragraphs": [
+    "The Plaza de Armas was the ceremonial square of the Inca city, where the Inti Raymi was held each year and where Francisco Pizarro proclaimed the conquest of Cusco; stone arcades and Spanish buildings now frame it. The **cathedral** was built on the palace of the Inca Wiracocha, and the chapel of El Triunfo beside it on the temple of Suntur Wasi. Inside hang paintings of the Cusco school and pieces of embossed silver; it opens daily from 10:30 to 18:30. Across the square, the **Compañía de Jesús** has a carved stone facade like an altarpiece, an imposing example of the Andean baroque, open daily from 9:00 to 11:45 and from 13:00 to 17:45.",
+    "On Calle Hatunrumiyoc, two blocks from the Plaza de Armas, the Archbishop's Palace stands on the base of the palace of Inca Roca, and one of its outer walls holds the famous **twelve-angled stone**. Inside, more than 200 works of the Cusco school hang in the Museum of Religious Art, among them the Corpus Christi series; it opens daily from 8:00 to 19:00. La Merced, on Calle Mantas, keeps a gold monstrance 1.30 metres high set with precious stones and crowned by a pearl said to be the second largest in the world. The cathedral, the Compañía and the Museum of Religious Art charge their own admission; none of these sights is on the Cusco tourist ticket."
+   ],
+   "asOf": "2026-12-02"
   },
-  "photos": [
-    "cusco-1",
-    "cusco-2",
-    "cusco-3",
-    "cusco-4"
+  {
+   "title": "Qorikancha and the museums",
+   "paragraphs": [
+    "The **Qorikancha** was the empire's great temple of the Sun, built at Pachacútec's order, and its inner walls were once covered in gold. In 1534 the church and convent of Santo Domingo were built on its structure, so Inca stonework and a colonial convent now share the site, with a gallery of seventeenth- and eighteenth-century paintings. It opens from 9:00 to 17:30, Monday to Saturday, and from 14:00 to 17:00 on Sunday, with its own ticket; the Qorikancha site museum is on the tourist ticket.",
+    "For the Inca world before and beyond Cusco, the **Museo Inka** in the Admiral's Palace, on Cuesta del Almirante, shows ceramics, metalwork, textiles and mummies from across the empire (Monday to Friday 9:15 to 16:00, Saturday 9:00 to 14:00). The **Museo de Arte Precolombino** on Plazoleta Nazarenas displays 450 pieces made between 1250 BC and AD 1532 in eleven rooms of an old mansion, and stays open until 22:00. The Casa Concha, on Calle Santa Catalina Ancha, shows the pottery and stone and metal objects Hiram Bingham found at Machu Picchu, returned to Peru by Yale University.",
+    "In the evening, the **Centro Qosqo de Arte Nativo** on Avenida El Sol 604 stages music and dances of the region daily from 18:30 to 20:00, with a small museum of costumes and instruments; entry is on the tourist ticket, subject to seats."
+   ],
+   "asOf": "2026-12-02"
+  },
+  {
+   "title": "San Blas and San Pedro market",
+   "paragraphs": [
+    "**San Blas** is the craftsmen's quarter. Its small church holds a colonial pulpit carved in wood by the indigenous artist Juan Tomás Tuyru Tupac, and the workshops of the city's best-known image makers, the Mendívil, Mérida, Olave and Béjar families among them, open their doors to visitors.",
+    "**San Pedro market**, ten minutes' walk from the Plaza de Armas, is the oldest in the city, opened in 1925, with about 1,150 stalls under its metal roof. Potatoes, maize, quinoa, cheeses, coffee and fruit fill the stalls; at the cooked-food counters, locals breakfast on fruit juice and adobo, and lunch on fried trout, chiri uchu, mushroom kapchi or choclo con queso. Go in the morning, for breakfast at the juice counters."
+   ]
+  },
+  {
+   "title": "Saqsaywaman and the hill sites",
+   "paragraphs": [
+    "**Saqsaywaman** sits on the hill 2 km above the Plaza de Armas, at 3,555 m: 15 minutes by car or about 30 minutes on foot, steeply uphill. Its megalithic walls zigzag along the edge of a wide esplanade, and around them lie the bases of towers, aqueducts, tunnels, ceremonial temples and rodaderos, smooth rock slides. The esplanade is where the Inti Raymi, the festival of the Sun, is staged on 24 June after ceremonies at the Qorikancha and the Plaza de Armas; our [festivals guide](peru/festivals-and-events-peru) covers the day.",
+    "Beyond it along the road, three smaller sites complete Circuit I of the tourist ticket. **Q'enqo**, 3 km from the city, is a limestone outcrop carved with felines, birds and snakes, with a half-circle cave where agrarian rites were held. **Puka Pukara**, at 7 km, is a waystation of rooms, plazas and watchtowers where the Inca rested with his retinue, and **Tambomachay**, just beyond it, is a limestone shrine where rites were held to bring water and renew the land. All four open daily from 7:00 to 17:30. A taxi to Tambomachay and a walk back down past the others makes a half-day; agree the fare before you set off."
+   ]
+  },
+  {
+   "title": "The Cusco tourist ticket",
+   "paragraphs": [
+    "Sixteen sites in and around Cusco share one ticket, sold by COSITUC. For a foreign visitor the options are:",
+    "| Ticket | Price | Valid | Sites |\n|---|---:|---|---|\n| Integral | S/130 | 10 days | All 16 |\n| Partial, Circuit I | S/70 | 1 day | Saqsaywaman, Q'enqo, Puka Pukara, Tambomachay |\n| Partial, Circuit II | S/70 | 2 days | Qorikancha site museum, four city museums and the Centro Qosqo de Arte Nativo, Tipón, Pikillaqta |\n| Partial, Circuit III | S/70 | 2 days | Ollantaytambo, Pisac, Chinchero, Moray |",
+    "If you will see the hill sites and the Sacred Valley ruins, the integral ticket saves S/10 on two partial tickets and covers the museums too. Buy it at the central counter, Avenida El Sol 103 in the Galerías Turísticas, open daily from 7:30 to 18:00, or at most of the sites it covers; it is not sold online. Validity starts on the day you buy it, so buy it on your first visiting day. The ticket carries your name: carry the passport that matches it. Children up to 9 enter free; foreign students pay S/70 for the integral ticket, aged 10 to 17 with an identity document and 18 to 25 with a valid student card or ISIC. Machu Picchu is not included, and the ticket covers neither guides nor transport."
+   ],
+   "asOf": "2026-12-02"
+  },
+  {
+   "title": "Day trips: the south valley, Humantay and the rainbow mountains",
+   "paragraphs": [
+    "The **south valley** makes the easiest day out, on the same ticket. Tipón, 25 km south-east, is a garden of 12 terraces with stone channels and falls of water; Pikillaqta, at 30 km, is a walled pre-Inca city of straight streets that flourished between AD 800 and 1100. Add the church of San Pedro in Andahuaylillas, 41 km out, whose painted walls and ceilings have earned it the name \"Sistine Chapel of the Americas\".",
+    "Three high walks each fill a full day; leave them until you have had a few days at Cusco's altitude. **Humantay lake**, turquoise with the snowmelt of Nevado Humantay, lies 3 km on foot, about 1 hour 30 minutes, from Soraypampa, which is 109 km and about 3 hours 20 minutes by road from Cusco. **Vinicunca**, the mountain of seven colours in the Vilcanota range, owes its stripes to eroded sedimentary rock: from Cusipata, 101 km away, the last 4 km are on foot, and from Pitumarca, 128 km, the last 2 km. Nearby **Palccoyo** shows similar coloured ridges on a 3 km path. Each charges its own entry."
+   ],
+   "asOf": "2026-12-02"
+  },
+  {
+   "title": "Season, flights and trains in and out",
+   "paragraphs": [
+    "Cusco's dry season runs from May to September: its long-term averages give 8.7 mm of rain in May and 1.5 mm in June, against 145.3 mm in January, with days around 19-21°C all year and July nights near freezing, an average minimum of 0.1°C. Inti Raymi on 24 June and Corpus Christi, in May or June, are two of the city's biggest festivals; book rooms for those dates early. Our [best-time guide](peru/best-time-peru) goes month by month.",
+    "LATAM, SKY and JetSMART fly from Lima to Alejandro Velasco Astete airport in about 1 hour 15 minutes, and there are flights from Arequipa in about 1 hour. KAYAK's typical return between Lima and Cusco is USD 89-128; SKY's basic returns for January to June 2027 start at USD 85 with a handbag only. The airport operates from 4:00 to 2:00. By road, Cruz del Sur's coach from Arequipa takes 10 hours to 10 hours 40 minutes, from S/90, leaving between 19:00 and 22:30, and Puno is 389 km away, about 7 hours; see our [Puno guide](peru/puno-and-lake-titicaca).",
+    "For Machu Picchu, PeruRail's Cusco trains leave from San Pedro station, opposite the market, from Poroy, 20 minutes by car, or by bus from Wanchaq station on Avenida Pachacútec; Inca Rail's buses leave from Avenida El Sol 843, and its office on the Plaza de Armas sells tickets but boards no one. PeruRail's guide gives taxi fares from the centre of S/5-8 to San Pedro, S/7-10 to Wanchaq and S/25-30 to Poroy.",
+    "Street crime, including muggings and thefts, is a significant problem in Cusco, the UK warns: take licensed or app taxis rather than hailing one, or ask your hotel to book. Protests in the region can block roads and stop trains at short notice, so keep a spare night before an international flight."
+   ],
+   "asOf": "2026-12-02"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How many days do you need in Cusco?",
+   "a": "Three nights: one day for the Plaza de Armas, the cathedral and the Qorikancha, a morning in San Blas and San Pedro market, and a day at Saqsaywaman and the hill sites. Add a fourth for the south valley, Humantay or Vinicunca."
+  },
+  {
+   "q": "How much is the Cusco tourist ticket?",
+   "a": "For a foreign visitor, S/130 for the ten-day integral ticket covering 16 sites, or S/70 for a partial ticket: Circuit I (the four hill sites) for one day, Circuits II and III for two. Children up to 9 enter free."
+  },
+  {
+   "q": "Does the Cusco tourist ticket include the cathedral or Machu Picchu?",
+   "a": "No. The cathedral, the Qorikancha church and convent, and the Museum of Religious Art charge their own admission, and Machu Picchu has its own timed ticket."
+  },
+  {
+   "q": "Should I stay in Cusco or the Sacred Valley first?",
+   "a": "In the valley. Urubamba lies at 2,871 m, about 500 m below Cusco's 3,399 m; save Cusco for after Machu Picchu, when you are used to the height."
+  },
+  {
+   "q": "Can I walk to Saqsaywaman from the Plaza de Armas?",
+   "a": "Yes: it is 2 km and about 30 minutes uphill, to 3,555 m. Do it after a day or two in Cusco, or take a taxi up, 15 minutes, and walk down."
+  },
+  {
+   "q": "How do I get from Cusco to Machu Picchu?",
+   "a": "By Inca Rail's bus and train from Avenida El Sol 843, from USD 75, or PeruRail's trains from San Pedro, Poroy or Wanchaq; our [Machu Picchu guide](peru/machu-picchu) sets out the trains, the bus up and the night in Machu Picchu Pueblo."
+  }
+ ],
+ "airport": {
+  "iata": "CUZ",
+  "name": "Alejandro Velasco Astete International Airport",
+  "address": "Alejandro Velasco Astete International Airport, Cusco, Peru",
+  "onward": "Allow time to reach your Cusco or Sacred Valley base before any onward train.",
+  "mode": "gateway"
+ },
+ "sources": [
+  {
+   "label": "UNESCO · City of Cuzco",
+   "url": "https://whc.unesco.org/en/list/273/",
+   "supports": "Altitude, historical development, Inca stone architecture and subsequent colonial buildings.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "COSITUC · Cusco visitor-ticket tariffs",
+   "url": "https://cosituc.gob.pe/tarifario-2/",
+   "supports": "Foreign-visitor integral ticket S/130 for ten days; student integral S/70 (ages 10-17 with an identity document, 18-25 with a valid student card or ISIC); partial tickets S/70: Circuit I (Saqsayhuaman, Q'enqo, Puka Pukara, Tambomachay) one day; Circuit II (Qorikancha site museum, Regional History Museum, Contemporary Art Museum, Pachacuteq Monument, Popular Art Museum, Centro Qosqo de Arte Nativo, Tipón, Pikillaqta) two days; Circuit III (Ollantaytambo, Pisaq, Chinchero, Moray) two days.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "UK Foreign, Commonwealth & Development Office · Health in Peru",
+   "url": "https://www.gov.uk/foreign-travel-advice/peru/health",
+   "supports": "Altitude sickness is a serious risk in parts of Peru, including Cusco.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "EMUFEC · Inti Raymi",
+   "url": "https://www.emufec.gob.pe/inti-raymi",
+   "supports": "Inti Raymi on 24 June at the Qorikancha, the Plaza de Armas and Saqsaywaman; Saqsaywaman at 3,555 m; Qorikancha built by order of Pachakuteq as the temple of the Sun.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "PROMPERÚ · Mercado San Pedro",
+   "url": "https://www.peru.travel/es/inspirate/mercado-san-pedro-el-mas-antiguo-y-pintoresco-de-cusco",
+   "supports": "Oldest market in Cusco, ten minutes' walk from the Plaza de Armas, inaugurated 7 June 1925, about 1,150 stalls; fruit juices and adobo in the morning; potatoes, coffee, maize, cheeses and quinoa; fried trout, chiri uchu, mushroom kapchi and choclo con queso; craft section.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "PROMPERÚ · Cusco’s regional dishes",
+   "url": "https://www.peru.travel/es/inspirate/para-chuparse-los-dedos-los-mejores-potajes-de-la-gastronomia-cusquena",
+   "supports": "Ingredients and occasions for chiri uchu, trout, chairo, cuy chactado and Cusco chicharrón.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "Inca Rail · Boarding points",
+   "url": "https://incarail.com/es/rutas/puntos-embarque-tren-machu-picchu",
+   "supports": "Cusco bus connection to the train at Ollantaytambo; ticket offices that are not boarding points.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Peru Ministry of Transport · Civil aviation directory",
+   "url": "https://portal.mtc.gob.pe/transportes/aeronautica_civil/empresas_certificadas/Aerodromos.html",
+   "supports": "Official airport names and cities served.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "PROMPERÚ · Cusco practical visitor guide",
+   "url": "https://repositorio.promperu.gob.pe/server/api/core/bitstreams/2058d963-db24-466d-b756-3e863fe9476b/content",
+   "supports": "Cusco at 3,399 m, World Heritage since 1983; Plaza de Armas (Inti Raymi, Pizarro, arcades); cathedral on Wiracocha's palace and El Triunfo on Suntur Wasi, Cusco-school paintings and silver, daily 10:30-18:30; Compañía de Jesús, altarpiece facade, Andean baroque, 9:00-11:45 and 13:00-17:45; La Merced gold monstrance 1.30 m with the second-largest pearl; Museum of Religious Art on Inca Roca's palace, 200+ Cusco-school works, Corpus Christi series, twelve-angled stone, 8:00-19:00; Museo Inka (Cuesta del Almirante 103, Mon-Fri 9:15-16:00, Sat 9:00-14:00); Museo de Arte Precolombino (Plazoleta Nazarenas 231, 450 pieces 1250 BC-AD 1532, eleven rooms, 8:00-22:00); Casa Concha pieces found by Bingham returned by Yale; Qorikancha walls covered in gold, church and convent built 1534, paintings, Mon-Sat 9:00-17:30, Sun 14:00-17:00; Centro Qosqo de Arte Nativo, Av. El Sol 604, daily 18:30-20:00, tourist ticket within capacity; San Blas three blocks from the plaza, steep streets, workshops; San Blas pulpit by Juan Tomás Tuyru Tupac; workshops of Mendívil, Mérida, Olave and Béjar; Saqsaywaman 2 km, 15 min by car or 30 min on foot, 7:00-17:30, zigzag walls, towers, aqueducts, tunnels, slides, Inti Raymi esplanade; Q'enqo 3 km, carvings, cave; Puka Pukara 7 km, tambo; Tambomachay 7.5 km, limestone, water rituals; Tipón 25 km, 12 terraces with channels and falls; Pikillaqta 30 km, AD 800-1100, walled; Andahuaylillas 41.4 km, 'Sistine Chapel of America'; Humantay from Soraypampa 109 km (3 h 20), 3 km walk (1 h 30); Vinicunca from Cusipata 101 km, last 4 km on foot, from Pitumarca 128 km, last 2 km; Palccoyo 3 km path; road to Arequipa 610 km, Puno 389 km (7 h); flights Lima 1 h 15, Arequipa 1 h; chicherías dishes.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "COSITUC · Ticket purchase questions",
+   "url": "https://cosituc.gob.pe/preguntas-frecuentes/",
+   "supports": "Integral ticket covers 16 sites; sold in person only, at the central counter (Av. El Sol 103, Galerías Turísticas) daily 07:30-18:00 and at the sites except four museums; children free up to 9; validity from the day of purchase; named ticket shown with identity document; admission only, no guide or transport; resident and national tariffs.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Ministry of Culture · Machu Picchu admission",
+   "url": "https://www.gob.pe/70649-tuboleto-cultura-pe",
+   "supports": "Separate ticket with circuit, route and entry time.",
+   "checkedOn": "2026-11-29"
+  },
+  {
+   "label": "Inca Rail · Machu Picchu train questions",
+   "url": "https://incarail.com/en/trains-to-machu-picchu",
+   "supports": "Bimodal service from Av. El Sol 843 in Cusco, from USD 75; offices at Portal de Panes 105 (Plaza de Armas) and Av. El Sol 843; no departures from Poroy.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "PeruRail · Cusco stations",
+   "url": "https://www.perurail.com/es/destinos/cusco/",
+   "supports": "Wanchaq station on Av. Pachacútec, start of the bimodal buses; San Pedro station opposite San Pedro market, ten minutes' walk from the Plaza de Armas; Poroy station 20 minutes by car from the Plaza de Armas.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "PeruRail · Planning Machu Picchu on your own",
+   "url": "https://www.perurail.com/es/como-armar-tu-viaje-a-machu-picchu-por-tu-cuenta/",
+   "supports": "Taxi estimates from central Cusco: San Pedro station S/5-8, Wánchaq S/7-10, Poroy S/25-30.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "UK FCDO · safety and security in Peru",
+   "url": "https://www.gov.uk/foreign-travel-advice/peru/safety-and-security",
+   "supports": "Street crime including muggings and thefts is a significant problem in Lima, Cusco and Arequipa; use licensed phone or app taxis, do not hail taxis, ask the hotel; protests in regions including Cusco can block roads and suspend trains, including those to Machu Picchu.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "WMO · Cusco climate",
+   "url": "https://worldweather.wmo.int/en/json/110_en.json",
+   "supports": "Long-term monthly means for Cuzco: rain May 8.7 mm, June 1.5 mm, January 145.3 mm; maxima 18.8-20.9°C; July mean minimum 0.1°C.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "KAYAK · Lima to Cusco flights",
+   "url": "https://www.kayak.com/flight-routes/Lima-LIM/Cusco-CUZ",
+   "supports": "Typical round-trip prices USD 89-128; Sky Airline, JetSMART and LATAM Airlines among the carriers listed.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "SKY Airline · Lima to Cusco fares",
+   "url": "https://www.skyairline.com/flights/en-pe/flights-from-lima-to-cusco",
+   "supports": "Basic return fares from USD 85 a month for January to June 2027; basic fare includes a handbag only.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "CORPAC · Cusco airport hours (27 November 2025)",
+   "url": "https://www.gob.pe/institucion/corpac/noticias/1299178-aeropuerto-internacional-del-cusco-amplia-horario-de-operaciones-de-4-a-m-a-2-a-m-desde-1-de-diciembre",
+   "supports": "Alejandro Velasco Astete airport operates from 4:00 to 2:00 from 1 December 2025; LATAM operates there.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Cruz del Sur · Arequipa to Cusco",
+   "url": "https://www.cruzdelsur.com.pe/pasajes/arequipa-a-cusco/",
+   "supports": "From S/90, 10 h to 10 h 40 min, departures 19:00-22:30.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "JetSMART · Lima to Cusco fares",
+   "url": "https://jetsmart.com/ofertas/en-us/flights-from-lima-to-cusco",
+   "supports": "JetSMART flies Lima–Cusco.",
+   "checkedOn": "2026-12-02"
+  }
+ ],
+ "related": [
+  "sacred-valley",
+  "machu-picchu",
+  "festivals-and-events-peru"
+ ],
+ "province": "Cusco",
+ "searchIntent": "Book three nights in Cusco for its Inca and colonial centre, San Pedro Market and the hilltop sites. Compare the one-day and ten-day visitor tickets.",
+ "modifiedAt": "2026-12-02",
+ "publishedAt": "2026-11-29",
+ "review": {
+  "status": "published",
+  "notes": [
+   "Viator listing located by public search. Inventory, operating date and participant minimum await an independent check.",
+   "Stage 2 checked by Codex on 2026-11-29: 23 current claims (18 verified, 5 editorial); 5 earlier sentences corrected or clarified, 1 superseded or consolidated, 0 softened, 0 current unverifiable. Reader wording and booking terms revisited. Open: tour availability and party minimum.",
+   "Final English acceptance (Claude, 2026-11-29): 40-claim recheck and 60-quote verify with new seeds, full-text fact check of every guide (booking-critical guides a second time, deeper), advisory wording checked against UK/Canada/Germany (travel.state.gov blocks scripts, read via state.gov mirror), changed sentences given ledger verdicts. Photos rely on the precheck's opening of every Commons page and licence. Viator offers checked by product URL and title only (viator.com blocks scripts); live inventory and minima not checked.",
+   "2026-12 expansion (writer, 2026-12-02): from 733 to about 2,210 words, 5 to 8 sections, 4 to 6 FAQs; altitude now 3,399 m (PROMPERÚ, as in first-trip-peru; follow-up applied). Added: Plaza de Armas, cathedral, Compañía, Hatunrumiyoc and the Museum of Religious Art, La Merced, Qorikancha, Museo Inka, Museo de Arte Precolombino, Casa Concha, Centro Qosqo de Arte Nativo, San Blas, San Pedro market, Saqsaywaman (3,555 m, EMUFEC) and the three hill sites with hours and distances (PROMPERÚ Cusco visitor guide PDF); full COSITUC ticket table and counter hours; south valley, Humantay, Vinicunca and Palccoyo day trips (PROMPERÚ guide); WMO season figures; flights (KAYAK typical USD 89-128 and SKY from USD 85, as in peru-trip-cost/first-trip-peru), airport hours (CORPAC), Arequipa coach (Cruz del Sur), Puno road distance; Cusco stations and taxi fares (PeruRail); street crime and protests (UK). Pages not opened: no official page gives cathedral, Qorikancha or Museum of Religious Art prices (Arzobispado and Dominican sites not found), so the text says each charges its own admission; no official Cusco airport taxi fare. Gaps: San Pedro market hours differ between PROMPERÚ's guide (6:00-17:00) and its web page (6:30-19:00), so no hours are given; PROMPERÚ's claim that Eiffel built the market is left out. Food box and hotelBases unchanged; staySection 4->0, foodSection 4->3."
   ],
-  "hotelBases": [
-    {
-      "name": "Centro Histórico",
-      "address": "Centro Histórico, Cusco, Peru",
-      "note": "For visits to the historic streets and San Pedro Market."
-    },
-    {
-      "name": "San Blas",
-      "address": "San Blas, Cusco, Peru",
-      "note": "For a small hotel and a separate ride to the departure point."
-    }
-  ],
-  "staySection": 4,
-  "stayProfile": "city",
-  "stayText": "Compare stays in {places}.",
-  "food": [
-    {
-      "name": "Chiri uchu",
-      "description": "A cold platter combining roast maize, cheese, meats and other ingredients, traditionally associated with Corpus Christi.",
-      "whereToLook": "San Pedro Market, particularly around Corpus Christi. Ask which preparation is available.",
-      "mealPlan": "Share at lunch when the dish is offered."
-    },
-    {
-      "name": "Chicharrón cusqueño",
-      "description": "Fried pork with the accompaniments of the Cusco region.",
-      "whereToLook": "Ask in the chicherías and picanterías around Cusco’s main plaza.",
-      "mealPlan": "Choose it as a main dish."
-    },
-    {
-      "name": "Trucha frita",
-      "description": "Fried trout appears among the prepared dishes in San Pedro Market.",
-      "whereToLook": "San Pedro Market in Cusco.",
-      "mealPlan": "Lunch after a morning in the historic centre."
-    },
-    {
-      "name": "Kapchi de setas",
-      "description": "A Cusco mushroom dish listed among the market’s prepared foods.",
-      "whereToLook": "The cooked-food section at San Pedro Market.",
-      "mealPlan": "A distinct choice alongside trout or a festival platter."
-    }
-  ],
-  "foodSection": 4,
-  "coordinates": [
-    -71.9785356,
-    -13.5170887
-  ]
+  "factCheckedOn": "2026-11-29",
+  "photosApprovedOn": "2026-11-29",
+  "offersCheckedOn": "2026-11-29"
+ },
+ "photos": [
+  "cusco-1",
+  "cusco-2",
+  "cusco-3",
+  "cusco-4"
+ ],
+ "hotelBases": [
+  {
+   "name": "Centro Histórico",
+   "address": "Centro Histórico, Cusco, Peru",
+   "note": "For visits to the historic streets and San Pedro Market."
+  },
+  {
+   "name": "San Blas",
+   "address": "San Blas, Cusco, Peru",
+   "note": "For a small hotel and a separate ride to the departure point."
+  }
+ ],
+ "staySection": 0,
+ "stayProfile": "city",
+ "stayText": "Compare stays in {places}.",
+ "food": [
+  {
+   "name": "Chiri uchu",
+   "description": "A cold platter combining roast maize, cheese, meats and other ingredients, traditionally associated with Corpus Christi.",
+   "whereToLook": "San Pedro Market, particularly around Corpus Christi. Ask which preparation is available.",
+   "mealPlan": "Share at lunch when the dish is offered."
+  },
+  {
+   "name": "Chicharrón cusqueño",
+   "description": "Fried pork with the accompaniments of the Cusco region.",
+   "whereToLook": "Ask in the chicherías and picanterías around Cusco’s main plaza.",
+   "mealPlan": "Choose it as a main dish."
+  },
+  {
+   "name": "Trucha frita",
+   "description": "Fried trout appears among the prepared dishes in San Pedro Market.",
+   "whereToLook": "San Pedro Market in Cusco.",
+   "mealPlan": "Lunch after a morning in the historic centre."
+  },
+  {
+   "name": "Kapchi de setas",
+   "description": "A Cusco mushroom dish listed among the market’s prepared foods.",
+   "whereToLook": "The cooked-food section at San Pedro Market.",
+   "mealPlan": "A distinct choice alongside trout or a festival platter."
+  }
+ ],
+ "foodSection": 3,
+ "coordinates": [
+  -71.9785356,
+  -13.5170887
+ ]
 }
