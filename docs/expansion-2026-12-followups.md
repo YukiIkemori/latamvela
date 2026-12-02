@@ -31,3 +31,4 @@
 - bolivia: Bolivia Hop Uyuni figures at 6.9 Bs/USD vs edition 11.96; airport taxi USD 8-15 (Bolivia Hop 2026) vs 2018 BOB 62 tariff; Sucre–La Paz KAYAK fares are one-stop via Cochabamba (checker-bolivia 12/2). transport-bolivia FAQ 'Does BOB 1,445 guarantee a seat to Uyuni?' needs rewrite.
 - panama: bocas-del-toro, transport-panama Bocas flight 1 h vs 45 min; panama-city lists 4 of Canada's districts (stay guide now complete) (checker-panama 12/2).
 - panama: Casco Antiguo lies in San Felipe (France advice) — align panama-city, panama-10-days, health-and-safety with wave-1 wording; panama-10-days shuttle 'US$45.85' wording; Guna island count (editor-panama 12/2).
+- argentina: where-to-stay table claim (sections[0].paragraphs[2]) re-marked general after the El Chaltén nights edit; wave-2 checker should give it an ok verdict against the hotel/transfer pages.
