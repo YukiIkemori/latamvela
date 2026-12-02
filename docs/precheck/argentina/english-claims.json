@@ -568,10 +568,10 @@
    "path": "description",
    "sentence": "Ten days in Buenos Aires and Mendoza for two, rooms, meals, flight and wine day included: about ARS 1,270,000 a person budget, 2,150,000 mid or 3,800,000 comfort.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Buenos-Aires-BUE",
+   "evidence": "Typical prices: £929-£1,272",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): per person 1,273,700 / 2,152,198 / 3,802,550; GBP 605 / 1,023 / 1,807"
   },
   {
    "id": "argentina-trip-cost:b39038516e12",
@@ -579,10 +579,10 @@
    "path": "answer",
    "sentence": "Ten days in Argentina on our Buenos Aires and Mendoza route cost about **ARS 1,270,000 per person on a budget**, **ARS 2,150,000 mid-range** or **ARS 3,800,000 in comfort**, for two people sharing a room, before the flight from home.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Buenos-Aires-BUE",
+   "evidence": "Typical prices: £929-£1,272",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): per person 1,273,700 / 2,152,198 / 3,802,550; GBP 605 / 1,023 / 1,807"
   },
   {
    "id": "argentina-trip-cost:1c26c2d55c4b",
@@ -590,10 +590,10 @@
    "path": "answer",
    "sentence": "That covers four nights in San Telmo, four in central Mendoza and a last night back in San Telmo, every meal, the flight to Mendoza and back, local transport, the sights, two SIM cards and a 10% buffer.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/tarifas-en-bodegas/",
+   "evidence": "Precio por persona AR$ 29.000",
+   "note": "structure of the model in cost_calc.py; SIM: personal.com.ar"
   },
   {
    "id": "argentina-trip-cost:d64756fed2af",
@@ -601,10 +601,10 @@
    "path": "answer",
    "sentence": "The Colón tour costs **ARS 37,000** and the half-day Maipú wine bus **ARS 52,000** a person.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/",
+   "evidence": "HALF DAY - MAÑANA o TARDE Camino del vino Vinos y Olivos de Maipú",
+   "note": "ARS 52,000 Enero a Junio 2027 on the same page; Colón ARS 37,000: teatrocolon.org.ar"
   },
   {
    "id": "argentina-trip-cost:1beab965b291",
@@ -612,10 +612,10 @@
    "path": "answer",
    "sentence": "Book the Mendoza flight and rooms first, around a Monday for the wine day.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/",
+   "evidence": "1. Lunes Camino del Vino y Olivos de Maipú",
+   "note": "booking order is editorial"
   },
   {
    "id": "argentina-trip-cost:9509f6fe317b",
@@ -623,10 +623,10 @@
    "path": "answer",
    "sentence": "A London return adds about GBP 950-1,250 a person.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Buenos-Aires-BUE",
+   "evidence": "Typical prices: £929-£1,272",
+   "note": "rounded inside the KAYAK typical range"
   },
   {
    "id": "argentina-trip-cost:989a7bc31d1b",
@@ -634,21 +634,21 @@
    "path": "duration",
    "sentence": "10 days / 9 nights: 4 in Buenos Aires, 4 in Mendoza and 1 back in Buenos Aires",
    "kind": "number",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "duration field"
   },
   {
-   "id": "argentina-trip-cost:235df7a06efe",
+   "id": "argentina-trip-cost:cec665314185",
    "slug": "argentina-trip-cost",
    "path": "season",
-   "sentence": "Priced for weeknights in late January, the southern summer, outside public holidays, with the wine day on a Monday.",
+   "sentence": "Priced for late January 2027, the southern summer, with the wine day on a Monday: Circus and the Mendoza flight at their own late-January prices, the other hotels at KAYAK's recent weeknight averages.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Huentala-Hotel.158785.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "Circus late-January rate and the 30 Jan-3 Feb Aerolíneas fare recorded 29 Nov; 30 January 2027 is a Saturday, so day 7 is Monday 1 February"
   },
   {
    "id": "argentina-trip-cost:99113a6516fe",
@@ -656,10 +656,10 @@
    "path": "cta",
    "sentence": "Pick your level, then book the flight to Mendoza, the Mendoza rooms and a Monday on the Maipú wine bus.",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "call to action"
   },
   {
    "id": "argentina-trip-cost:ad31d0cdfc2f",
@@ -667,10 +667,10 @@
    "path": "stayText",
    "sentence": "Book these rooms in {places} for your own dates; the totals above use their rates.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "hotel box text"
   },
   {
    "id": "argentina-trip-cost:c52b6207ec5d",
@@ -678,10 +678,10 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n|---|---:|---:|---:|\n| Budget | ARS 1,270,000 (GBP 610) | ARS 2,550,000 (GBP 1,210) | ARS 600,000 |\n| Mid-range | ARS 2,150,000 (GBP 1,020) | ARS 4,300,000 (GBP 2,050) | ARS 1,360,000 |\n| Comfort | ARS 3,800,000 (GBP 1,810) | ARS 7,610,000 (GBP 3,610) | ARS 2,690,000 |",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"GBP\",\"descripcion\":\"LIBRA ESTERLINA\",\"tipoPase\":1.30160000,\"tipoCotizacion\":2104.68720000",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): per person 1,273,700 / 2,152,198 / 3,802,550; GBP 605 / 1,023 / 1,807; for two 2,547,399 / 4,304,396 / 7,605,100; rooms 600,592 / 1,359,897 / 2,690,688"
   },
   {
    "id": "argentina-trip-cost:154e18ae5e9f",
@@ -689,10 +689,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "The totals cover nine hotel nights, five in San Telmo and four in central Mendoza; three meals a day with drinks; the return flight to Mendoza; the airport coaches in Buenos Aires and a car at each end in Mendoza; buses and the subte; the wine bus and its winery visits; the Teatro Colón tour; two SIM cards; and a 10% buffer for coffees and tips, added to everything except the rooms.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/",
+   "evidence": "Precios ticket traslado",
+   "note": "structure of the model in cost_calc.py; 10% buffer on everything except rooms"
   },
   {
    "id": "argentina-trip-cost:8db429364350",
@@ -700,10 +700,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "Without the rooms, the trip costs about ARS 970,000, 1,470,000 or 2,460,000 a person.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"USD\",\"descripcion\":\"DOLAR E.E.U.U.\",\"tipoPase\":0.00000000,\"tipoCotizacion\":1617.00000000",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): without rooms per person 973,404 / 1,472,250 / 2,457,206"
   },
   {
    "id": "argentina-trip-cost:160020eb19e4",
@@ -711,10 +711,10 @@
    "path": "sections[0].paragraphs[3]",
    "sentence": "Spread over the ten days, that is about ARS 130,000, 220,000 or 380,000 a person a day with the room, or ARS 100,000, 150,000 or 250,000 without it.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"USD\",\"descripcion\":\"DOLAR E.E.U.U.\",\"tipoPase\":0.00000000,\"tipoCotizacion\":1617.00000000",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): per day 127,370 / 215,220 / 380,255; without room 97,340 / 147,225 / 245,721"
   },
   {
    "id": "argentina-trip-cost:01ba3e26f0ef",
@@ -722,10 +722,10 @@
    "path": "sections[0].paragraphs[3]",
    "sentence": "Dollar rates are converted at the central bank's reference of ARS 1,617 to the US dollar and ARS 2,105 to the pound; our money guide explains the rate your card gets.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"GBP\",\"descripcion\":\"LIBRA ESTERLINA\",\"tipoPase\":1.30160000,\"tipoCotizacion\":2104.68720000",
+   "note": "USD 1,617 on the same response, fecha 2026-12-01"
   },
   {
    "id": "argentina-trip-cost:0419bd617267",
@@ -733,10 +733,10 @@
    "path": "sections[0].paragraphs[3]",
    "sentence": "Totals are rounded to ARS 10,000 and GBP 10.",
    "kind": "number",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "method"
   },
   {
    "id": "argentina-trip-cost:e7f58cf3534d",
@@ -744,10 +744,10 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "Two adults travel for ten days and nine nights on the route of our ten-day itinerary: four nights in San Telmo, four in central Mendoza from day 5 and a last night in San Telmo before the flight home.",
    "kind": "number",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "route summary of argentina-10-days"
   },
   {
    "id": "argentina-trip-cost:6900daba733c",
@@ -755,10 +755,10 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "The Buenos Aires days take in Mercado San Telmo, Caminito in La Boca by daylight, the Teatro Colón and the ESMA Museum and Site of Memory, whose entry is free.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/node/41499",
+   "evidence": "Como servicio ciudadano, el Museo Sitio de Memoria ESMA te ofrece visitas guiadas, totalmente gratuitas.",
+   "note": "La Boca by daylight: travel.gc.ca \"Avoid the area after dark.\""
   },
   {
    "id": "argentina-trip-cost:b7aad165d925",
@@ -766,10 +766,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "Rooms are a double for two at the hotels of our where-to-stay guide: Circus Hostel & Hotel at its own rate for a private double in late January, and the others at KAYAK's average weeknight price for that hotel.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Anselmo-Buenos-Aires-Curio-Collection-by-Hilton.2364806.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "WuBook renders by script; recorded 29 Nov 2026: \"Room only 65.175 AR$\" for 26-30 Jan 2027"
   },
   {
    "id": "argentina-trip-cost:20e332641af8",
@@ -777,10 +777,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "Circus shows its rate before 21% VAT, which Argentina refunds on rooms, and on breakfast included in the rate, to foreign tourists who pay with a card issued abroad or a foreign-currency transfer.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://biblioteca.afip.gob.ar/dcp/REAG01003971_2016_12_28",
+   "evidence": "por los servicios de alojamiento y desayuno, cuando éste se encuentre incluido en el precio del hospedaje",
+   "note": "card issued abroad or foreign transfer: same RG; Circus \"Not included: 21% VAT\" on WuBook"
   },
   {
    "id": "argentina-trip-cost:9a9395f44b9a",
@@ -788,10 +788,10 @@
    "path": "sections[1].paragraphs[2]",
    "sentence": "Meals come from the menus of El Federal, a historic café at Carlos Calvo 599 in San Telmo, and Felisa, a parrilla in Colegiales that adds a cover charge of ARS 3,800 a person at every meal, and of Montecatini on General Paz and Fuente y Fonda on Montevideo in Mendoza, whose dishes are for two to share, with dessert on the house.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://felisaparrilla.com.ar/en/",
+   "evidence": "Cover charge $3,800 per person",
+   "note": "Felisa Zapiola 1353, Colegiales; El Federal Carlos Calvo 599 (buenos-aires ledger: BA city notable-bars book); Montecatini General Paz 370; Fuente y Fonda Montevideo 675 and \"para compartir entre dos personas o más\", \"dos postres de cortesía\""
   },
   {
    "id": "argentina-trip-cost:6fcfd8710e1b",
@@ -799,10 +799,10 @@
    "path": "sections[1].paragraphs[2]",
    "sentence": "The domestic flight is priced at the bottom and top of KAYAK's typical range for budget and comfort, and at an Aerolíneas Argentinas fare for mid-range.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/Buenos-Aires-BUE/Mendoza-MDZ",
+   "evidence": "Typical prices: $87-$181",
+   "note": "mid-range: Aerolíneas fare recorded 29 Nov"
   },
   {
    "id": "argentina-trip-cost:a131e3e67fa0",
@@ -810,10 +810,10 @@
    "path": "sections[1].paragraphs[3]",
    "sentence": "The wine day must fall on a Monday, when the Vinos y Olivos route to the Santa Julia winery and the Zuelo olive mill runs; its visits are priced at the November 2026 tariffs.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/tarifas-en-bodegas/",
+   "evidence": "VIGENCIA TARIFAS NOVIEMBRE 2026",
+   "note": "Monday departures: \"Recorrido Vino y Olivos de Maipú – Salidas Lunes\""
   },
   {
    "id": "argentina-trip-cost:830688b54185",
@@ -821,10 +821,10 @@
    "path": "sections[1].paragraphs[3]",
    "sentence": "No visa fee is counted: our entry guide lists the passports that need none.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "cross-reference"
   },
   {
    "id": "argentina-trip-cost:04a730453874",
@@ -832,10 +832,10 @@
    "path": "sections[2].title",
    "sentence": "Budget: about ARS 2,550,000 for two",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"USD\",\"descripcion\":\"DOLAR E.E.U.U.\",\"tipoPase\":0.00000000,\"tipoCotizacion\":1617.00000000",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): budget for two 2,547,399"
   },
   {
    "id": "argentina-trip-cost:9f350fabc348",
@@ -843,10 +843,10 @@
    "path": "sections[2].bullets[0]",
    "sentence": "**Rooms, about ARS 600,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Laerte-Hotel-Mendoza.458404.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): budget rooms 600,592"
   },
   {
    "id": "argentina-trip-cost:85a5c0dfbca5",
@@ -854,10 +854,10 @@
    "path": "sections[2].bullets[0]",
    "sentence": "Four nights at Circus Hostel & Hotel, Chacabuco 1020 in San Telmo, at ARS 65,175 for a private double, and the last night there at ARS 55,300 (ARS 316,000 for the five nights), and four nights at Hotel Laerte, Aguirre 19, by Plaza Chile in central Mendoza, at about USD 44 a night with breakfast (about USD 176).",
    "kind": "price",
-   "verdict": "",
-   "source": "",
+   "verdict": "unverifiable",
+   "source": "https://wubook.net/wbkd/wbk/?lcode=1726599458&dfrom=03/02/2027&nights=1&lang=en",
    "evidence": "",
-   "note": ""
+   "note": "ARS 55,300 for 3 Feb: WuBook renders its rates by script and no quote was kept from the 29 Nov read. WuBook renders by script; recorded 29 Nov 2026: \"Room only 65.175 AR$\" for 26-30 Jan 2027; Chacabuco 1020: hostelcircus.com; Laerte USD 44, Aguirre 19, breakfast: KAYAK"
   },
   {
    "id": "argentina-trip-cost:1b9ffc7c9098",
@@ -865,10 +865,10 @@
    "path": "sections[2].bullets[1]",
    "sentence": "**Food, about ARS 1,000,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://felisaparrilla.com.ar/en/",
+   "evidence": "Cover charge $3,800 per person",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): budget food 996,944"
   },
   {
    "id": "argentina-trip-cost:56f77eb6e578",
@@ -876,10 +876,10 @@
    "path": "sections[2].bullets[1]",
    "sentence": "About ARS 53,600 a day each in Buenos Aires: coffee with milk and two medialunas at El Federal (ARS 6,500), Felisa's beef and chicken empanadas (ARS 11,500) with a water (ARS 4,000) at lunch, and its smoked leek tart (ARS 20,000) with a water at dinner, plus the cover charge.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://felisaparrilla.com.ar/en/",
+   "evidence": "Empanada duo: hand-cut beef, and chicken $11,500",
+   "note": "leek tart $20,000, water $4,000, cover $3,800 on the same page; El Federal El Federal PDF host unreachable (proxy 502) on 2 Dec; ARS 6,500 recorded 29 Nov 2026"
   },
   {
    "id": "argentina-trip-cost:2edcfa11ff1b",
@@ -887,10 +887,10 @@
    "path": "sections[2].bullets[1]",
    "sentence": "About ARS 45,800 a day in Mendoza, with breakfast at the hotel: two Mendoza-style empanadas at Fuente y Fonda (ARS 7,943) with a water (ARS 4,000) at lunch, and Montecatini's homemade gnocchi (ARS 29,000) with a mineral water (ARS 4,900) at dinner.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://fuenteyfonda.com/carta",
+   "evidence": "Empanadas picudas mendocinas (carne, huevo y aceituna) (2 unidades)... $7943",
+   "note": "water $4000 on same page; Montecatini Ñoquis Caseros con salsa mixta $29.000, Agua Mineral $4.900; Laerte breakfast: KAYAK"
   },
   {
    "id": "argentina-trip-cost:67a43aa5d898",
@@ -898,10 +898,10 @@
    "path": "sections[2].bullets[2]",
    "sentence": "**Getting around, about ARS 600,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://tiendaleon.com/",
+   "evidence": "Aeropuerto Ezeiza » Terminal Pellegrini",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): budget getting around 604,881"
   },
   {
    "id": "argentina-trip-cost:b05c66500e49",
@@ -909,10 +909,10 @@
    "path": "sections[2].bullets[2]",
    "sentence": "Two return seats to Mendoza at about USD 87 each (about ARS 281,000 for two); Tienda León's coaches at the web fares, ARS 16,500 each way between Ezeiza and Terminal Pellegrini and ARS 7,500 between Aeroparque and Pellegrini; a SUBE card each (ARS 1,500) with ten rides at the subte fare for an unregistered card (ARS 2,536.14); the private car between Mendoza airport and the hotel both ways (ARS 34,900 a car each way); and the half-day wine bus (ARS 52,000 each).",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/Buenos-Aires-BUE/Mendoza-MDZ",
+   "evidence": "Typical prices: $87-$181",
+   "note": "Tienda León $16500 and $7500 /Persona; SUBE card $1.500; subte sin registrar $ 2.536,14; Wolcen \"Desde $34.900 por vehículo\"; wine bus $52.000; 2 x 87 x 1617 = 281,358"
   },
   {
    "id": "argentina-trip-cost:3232bab5a2cc",
@@ -920,10 +920,10 @@
    "path": "sections[2].bullets[3]",
    "sentence": "**Sights, ARS 132,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://teatrocolon.org.ar/visitas-guiadas/",
+   "evidence": "General: $37.000",
+   "note": "2 x (37,000 + 29,000)"
   },
   {
    "id": "argentina-trip-cost:a189ee961368",
@@ -931,10 +931,10 @@
    "path": "sections[2].bullets[3]",
    "sentence": "The Teatro Colón guided tour (ARS 37,000) and the Santa Julia visit and tasting on the wine route (ARS 29,000) for each of you.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/tarifas-en-bodegas/",
+   "evidence": "VISITA Y DEGUSTACIÓN Vinos elaborados by Rubén Ruffo",
+   "note": "Precio por persona AR$ 29.000 after the Santa Julia description; Colón General $37.000"
   },
   {
    "id": "argentina-trip-cost:30b7660b616d",
@@ -942,10 +942,10 @@
    "path": "sections[2].bullets[4]",
    "sentence": "**SIM cards, ARS 36,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.personal.com.ar/prepago",
+   "evidence": "Recargá desde $9.000 y disfrutá los beneficios",
+   "note": "2 x 2 x 9,000"
   },
   {
    "id": "argentina-trip-cost:630be46ccf74",
@@ -953,10 +953,10 @@
    "path": "sections[2].bullets[4]",
    "sentence": "A Personal prepaid chip each, which the company gives free, with two ARS 9,000 top-ups; each top-up brings 2 GB of data for 30 days.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.personal.com.ar/prepago",
+   "evidence": "Podés conseguir tu chip prepago sin costo online en puntos de venta físicos",
+   "note": "\"2 GB para navegar, WhatsApp gratis, noches libres y minutos gratis a cualquier compañía por 30 días\""
   },
   {
    "id": "argentina-trip-cost:22ed732ab0b4",
@@ -964,10 +964,10 @@
    "path": "sections[2].bullets[5]",
    "sentence": "**Buffer, about ARS 180,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"USD\",\"descripcion\":\"DOLAR E.E.U.U.\",\"tipoPase\":0.00000000,\"tipoCotizacion\":1617.00000000",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): budget buffer 176,982"
   },
   {
    "id": "argentina-trip-cost:a5749bccaecb",
@@ -975,10 +975,10 @@
    "path": "sections[3].title",
    "sentence": "Mid-range: about ARS 4,300,000 for two",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"USD\",\"descripcion\":\"DOLAR E.E.U.U.\",\"tipoPase\":0.00000000,\"tipoCotizacion\":1617.00000000",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): mid for two 4,304,396"
   },
   {
    "id": "argentina-trip-cost:5ebaec0af302",
@@ -986,10 +986,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "This level means the mid-range hotels of our where-to-stay guide, sit-down lunches and dinners with dessert, an Aerolíneas Argentinas fare with its taxes, a second visit on the wine route, and Colón Fábrica, the 7,500 m² store in La Boca where the Teatro Colón keeps its sets, props and backdrops.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://teatrocolon.org.ar/teatro-colon-fabrica/",
+   "evidence": "abre un espacio de 7500 metros cuadrados para almacenar la producción escenográfica, utilería y telones",
+   "note": "La Boca: \"Av. Pedro de Mendoza 2163, La Boca.\""
   },
   {
    "id": "argentina-trip-cost:fb8bad52d1a0",
@@ -997,10 +997,10 @@
    "path": "sections[3].bullets[0]",
    "sentence": "**Rooms, about ARS 1,360,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Huentala-Hotel.158785.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): mid rooms 1,359,897"
   },
   {
    "id": "argentina-trip-cost:8e47d774a53c",
@@ -1008,10 +1008,10 @@
    "path": "sections[3].bullets[0]",
    "sentence": "Five nights at Hotel Patios de San Telmo, Chacabuco 752, an art deco hotel with an outdoor pool and a roof terrace (about USD 73 a night), and four at Huentala Hotel, Primitivo de la Reta 1007 in central Mendoza, with breakfast and a spa (about USD 119): about USD 841 for the nine nights.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Hotel-Patios-de-San-Telmo.442667.ksp",
+   "evidence": "The hotel offers art deco accommodation with an outdoor pool, a rooftop terrace, and a Jacuzzi.",
+   "note": "Chacabuco 752; weeknight $73; Huentala Primitivo De La Reta 1007, free full breakfast, full-service spa, $119; 5x73+4x119 = 841"
   },
   {
    "id": "argentina-trip-cost:3e6d44554799",
@@ -1019,10 +1019,10 @@
    "path": "sections[3].bullets[1]",
    "sentence": "**Food, about ARS 1,710,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://felisaparrilla.com.ar/en/",
+   "evidence": "Cover charge $3,800 per person",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): mid food 1,712,520"
   },
   {
    "id": "argentina-trip-cost:c3087616f57e",
@@ -1030,10 +1030,10 @@
    "path": "sections[3].bullets[1]",
    "sentence": "About ARS 101,100 a day each in Buenos Aires: the El Federal breakfast, Felisa's leek tart and a water at lunch, and its pasture-raised chicken with cream and scallions (ARS 45,000), a Coca-Cola (ARS 4,500) and egg-yolk flan (ARS 13,500) at dinner, plus the cover charge.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://felisaparrilla.com.ar/en/",
+   "evidence": "Pasture-raised chicken, cream, scallion and demi-glace · $45,000",
+   "note": "Coca-Cola $4,500, flan $13,500 on the same page; El Federal El Federal PDF host unreachable (proxy 502) on 2 Dec; ARS 6,500 recorded 29 Nov 2026"
   },
   {
    "id": "argentina-trip-cost:bd4926dbb636",
@@ -1041,10 +1041,10 @@
    "path": "sections[3].bullets[1]",
    "sentence": "About ARS 64,000 a day in Mendoza: Montecatini's warm squash salad (ARS 21,500) and a soft drink (ARS 4,900) at lunch, and at dinner half of a Fuente y Fonda platter of milanesa a la napolitana with chips and salad (ARS 68,080 for two) and a glass of red wine (ARS 3,600).",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://montecatiniristo.com.ar/restaurante",
+   "evidence": "Ensalada tibia de calabaza Mix de verdes, nueces, roquefort y calabaza asada $21.500",
+   "note": "Gaseosa $4.900; Fuente y Fonda Milanesas de nalga napolitana ...$68080, Copa Tinto $3600"
   },
   {
    "id": "argentina-trip-cost:c39cc4bab275",
@@ -1052,21 +1052,21 @@
    "path": "sections[3].bullets[2]",
    "sentence": "**Getting around, about ARS 730,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://tiendaleon.com/",
+   "evidence": "Aeropuerto Ezeiza » Terminal Pellegrini",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): mid getting around 730,297"
   },
   {
-   "id": "argentina-trip-cost:e494a662741c",
+   "id": "argentina-trip-cost:8a1f9592b5ad",
    "slug": "argentina-trip-cost",
    "path": "sections[3].bullets[2]",
-   "sentence": "The Aerolíneas Argentinas Economy Base return for two, ARS 396,630 with taxes and charges, with a personal item each (a cabin case or a checked bag costs extra); the same coaches and SUBE cards with twelve subte rides each; the Mendoza airport car both ways; and the half-day wine bus.",
+   "sentence": "The Aerolíneas Argentinas Economy Base return for two, ARS 396,630 with taxes and charges, with a personal item each (a cabin case costs extra); the same coaches and SUBE cards with twelve subte rides each; the Mendoza airport car both ways; and the half-day wine bus.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.lanacion.com.ar/economia/aerolineas-argentinas-elimino-el-equipaje-de-mano-gratuito-de-su-tarifa-base-desde-cuando-rige-y-nid04052026/",
+   "evidence": "todas las categorías incluirán en su pasaje un artículo personal de hasta 3 kilos, mientras que las condiciones “promo” y “base” no tendrán un equipaje de mano",
+   "note": "aerolineas.com.ar renders by script; recorded 29 Nov 2026: \"Total ARS 396630.00\", taxes 91,242.40 + charges 71,797.60 = 163,040; checked-bag clause removed (not on the page)"
   },
   {
    "id": "argentina-trip-cost:11f6505fa434",
@@ -1074,10 +1074,10 @@
    "path": "sections[3].bullets[3]",
    "sentence": "**Sights, ARS 198,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://teatrocolon.org.ar/teatro-colon-fabrica/",
+   "evidence": "Entrada con Visita Guiada",
+   "note": "2 x (37,000 + 13,000 + 29,000 + 20,000)"
   },
   {
    "id": "argentina-trip-cost:2de7b8c06770",
@@ -1085,10 +1085,10 @@
    "path": "sections[3].bullets[3]",
    "sentence": "The Colón tour, the self-guided visit to Colón Fábrica in La Boca (ARS 13,000), the Santa Julia visit and tasting, and the Zuelo olive mill's visit and tasting (ARS 20,000) for each of you.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://teatrocolon.org.ar/teatro-colon-fabrica/",
+   "evidence": "General admission (self-guided tour)",
+   "note": "$13.000 on the same page; Zuelo Precio por persona AR$ 20.000 (tarifas-en-bodegas)"
   },
   {
    "id": "argentina-trip-cost:614298c4ae46",
@@ -1096,10 +1096,10 @@
    "path": "sections[3].bullets[5]",
    "sentence": "**Buffer, about ARS 270,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"USD\",\"descripcion\":\"DOLAR E.E.U.U.\",\"tipoPase\":0.00000000,\"tipoCotizacion\":1617.00000000",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): mid buffer 267,682"
   },
   {
    "id": "argentina-trip-cost:353a2f310ed0",
@@ -1107,10 +1107,10 @@
    "path": "sections[4].title",
    "sentence": "Comfort: about ARS 7,610,000 for two",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"USD\",\"descripcion\":\"DOLAR E.E.U.U.\",\"tipoPase\":0.00000000,\"tipoCotizacion\":1617.00000000",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): comfort for two 7,605,100"
   },
   {
    "id": "argentina-trip-cost:9e2b292834e5",
@@ -1118,10 +1118,10 @@
    "path": "sections[4].bullets[0]",
    "sentence": "**Rooms, about ARS 2,690,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Park-Hyatt-Mendoza-Hotel-Casino-Spa.46485.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) September November $206",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): comfort rooms 2,690,688"
   },
   {
    "id": "argentina-trip-cost:1b44911e5dd1",
@@ -1129,10 +1129,10 @@
    "path": "sections[4].bullets[0]",
    "sentence": "Five nights at Anselmo Buenos Aires, Curio Collection by Hilton, Anselmo Aieta 1069, facing Plaza Dorrego (about USD 168 a night), and four at Park Hyatt Mendoza Hotel, Casino & Spa, Chile 1124 by Plaza Independencia (about USD 206): about USD 1,664 for the nine nights.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Anselmo-Buenos-Aires-Curio-Collection-by-Hilton.2364806.ksp",
+   "evidence": "Anselmo Aieta 1069 , C1103AAA Buenos Aires",
+   "note": "Plaza Dorrego and $168 on the same page; Park Hyatt Chile 1124, Plaza Independencia, weeknight $206 (fixed from 229, read 2 Dec 01:47); 5x168+4x206 = 1,664"
   },
   {
    "id": "argentina-trip-cost:f25a2885df6b",
@@ -1140,10 +1140,10 @@
    "path": "sections[4].bullets[1]",
    "sentence": "**Food, about ARS 3,120,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://felisaparrilla.com.ar/en/",
+   "evidence": "Cover charge $3,800 per person",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): comfort food 3,117,626"
   },
   {
    "id": "argentina-trip-cost:9fb03d38736f",
@@ -1151,10 +1151,10 @@
    "path": "sections[4].bullets[1]",
    "sentence": "About ARS 173,600 a day each in Buenos Aires: the El Federal breakfast, Felisa's chicken milanesa (ARS 38,500) with a lemonade (ARS 6,500) at lunch, and its steak frites, a 450 g ribeye with pepper sauce (ARS 85,000), with a glass of Sucus Malbec (ARS 12,000), flan and a water at dinner, plus the cover charge.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://felisaparrilla.com.ar/en/",
+   "evidence": "Milanesa of a whole boned young chicken with ranch sauce $38,500",
+   "note": "Lemonade $6,500, steak frites $85,000, Sucus $12,000, flan $13,500, water $4,000 on the same page"
   },
   {
    "id": "argentina-trip-cost:b0f45cbaa135",
@@ -1162,10 +1162,10 @@
    "path": "sections[4].bullets[1]",
    "sentence": "About ARS 140,000 a day in Mendoza, our estimate with a hotel breakfast: half of Fuente y Fonda's potato-and-beef pie for two (ARS 65,374) with a glass of wine at lunch, and Montecatini's pepper steak with gnocchi (ARS 42,000), a vermouth (ARS 9,500), tiramisu (ARS 18,500) and a water at dinner, come to about ARS 111,200.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://montecatiniristo.com.ar/restaurante",
+   "evidence": "Lomo a la Pimienta con ñoquis caseros de papa $42.000",
+   "note": "Vermut $9.500, Tiramisú $18.500, Agua Mineral $4.900; Fuente y Fonda Pastel de papa y carne $65374, Copa Tinto $3600; 32,687+3,600+74,900 = 111,187; the 140,000 includes an unpriced hotel-breakfast allowance, stated as our estimate"
   },
   {
    "id": "argentina-trip-cost:a616b4d84c0e",
@@ -1173,10 +1173,10 @@
    "path": "sections[4].bullets[2]",
    "sentence": "**Getting around, about ARS 950,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/Buenos-Aires-BUE/Mendoza-MDZ",
+   "evidence": "Typical prices: $87-$181",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): comfort getting around 950,021"
   },
   {
    "id": "argentina-trip-cost:355ecd3abd4a",
@@ -1184,10 +1184,10 @@
    "path": "sections[4].bullets[2]",
    "sentence": "Two return seats to Mendoza at about USD 181 each, the top of KAYAK's typical range (about ARS 585,000 for two); the same coaches, SUBE cards and subte rides as mid-range; the Mendoza airport car; and the full-day wine bus (ARS 67,500 each).",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/",
+   "evidence": "Enero a Junio 2027 $67.500",
+   "note": "KAYAK typical $87-$181; 2 x 181 x 1617 = 585,354"
   },
   {
    "id": "argentina-trip-cost:adf24817a98c",
@@ -1195,10 +1195,10 @@
    "path": "sections[4].bullets[3]",
    "sentence": "**Sights, ARS 364,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://teatrocolon.org.ar/teatro-colon-fabrica/",
+   "evidence": "Entrada con Visita Guiada $18.000",
+   "note": "2 x (37,000 + 18,000 + 107,000 + 20,000)"
   },
   {
    "id": "argentina-trip-cost:2674e2ef3ab6",
@@ -1206,10 +1206,10 @@
    "path": "sections[4].bullets[3]",
    "sentence": "The Colón tour, the guided visit to Colón Fábrica (ARS 18,000), the Zuelo olive mill, and the regional lunch at Casa del Visitante on the wine route (ARS 107,000): clay-oven empanadas and grilled cuts with three Santa Julia wines, the Santa Julia visit included.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/tarifas-en-bodegas/",
+   "evidence": "Pasajeros que almuercen en Casa del Visitante tienen incluido el precio de la visita y degustación en Bodega Santa Julia",
+   "note": "Precio Por Persona AR$ 107.000; empanadas en horno de barro; cortes de carne a las brasas; three Santa Julia wines; Colón Fábrica guided $18.000"
   },
   {
    "id": "argentina-trip-cost:5234385ab82e",
@@ -1217,10 +1217,10 @@
    "path": "sections[4].bullets[5]",
    "sentence": "**Buffer, about ARS 450,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"USD\",\"descripcion\":\"DOLAR E.E.U.U.\",\"tipoPase\":0.00000000,\"tipoCotizacion\":1617.00000000",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): comfort buffer 446,765"
   },
   {
    "id": "argentina-trip-cost:1d5fa495411e",
@@ -1228,10 +1228,10 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "Day 7 is the Monday wine day in Maipú: the bus from town, the Santa Julia winery with its fermentation hall and barrel room, the Zuelo olive mill and dinner back in town.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/tarifas-en-bodegas/",
+   "evidence": "sala de fermentación, bodega Experimental, sala de barricas",
+   "note": "Monday route: \"Salidas Lunes\""
   },
   {
    "id": "argentina-trip-cost:77f6abc119ac",
@@ -1239,10 +1239,10 @@
    "path": "sections[5].bullets[0]",
    "sentence": "**Budget, about ARS 180,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Laerte-Hotel-Mendoza.458404.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): day 7 budget 175,101"
   },
   {
    "id": "argentina-trip-cost:618ba4093827",
@@ -1250,10 +1250,10 @@
    "path": "sections[5].bullets[0]",
    "sentence": "Food (about ARS 45,800), the half-day wine bus (ARS 52,000) and the Santa Julia visit (ARS 29,000) make about ARS 126,800, about ARS 140,000 with the 10% buffer; half of the Hotel Laerte room (about ARS 36,000) brings it to about ARS 180,000.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/tarifas-en-bodegas/",
+   "evidence": "Precio por persona AR$ 29.000",
+   "note": "wine bus $52.000; 126,843 x 1.1 = 139,527; half Laerte 35,574"
   },
   {
    "id": "argentina-trip-cost:2d7ddf00f2fe",
@@ -1261,10 +1261,10 @@
    "path": "sections[5].bullets[1]",
    "sentence": "**Mid-range, about ARS 280,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Huentala-Hotel.158785.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): day 7 mid 277,756"
   },
   {
    "id": "argentina-trip-cost:9ba2c7a7817a",
@@ -1272,10 +1272,10 @@
    "path": "sections[5].bullets[1]",
    "sentence": "Food (about ARS 64,000), the wine bus, Santa Julia and Zuelo (ARS 20,000) make about ARS 165,000, about ARS 182,000 with the buffer; half of the Huentala room (about ARS 96,000) brings it to about ARS 280,000.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/tarifas-en-bodegas/",
+   "evidence": "Precio por persona AR$ 20.000",
+   "note": "165,040 x 1.1 = 181,544; half Huentala 96,212"
   },
   {
    "id": "argentina-trip-cost:7d3ca2fe65ed",
@@ -1283,10 +1283,10 @@
    "path": "sections[5].bullets[2]",
    "sentence": "**Comfort, about ARS 490,000.**",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Park-Hyatt-Mendoza-Hotel-Casino-Spa.46485.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): day 7 comfort 494,585"
   },
   {
    "id": "argentina-trip-cost:ff69db64d34d",
@@ -1294,10 +1294,10 @@
    "path": "sections[5].bullets[2]",
    "sentence": "Breakfast and dinner (about ARS 103,700), the full-day wine bus (ARS 67,500), the Casa del Visitante lunch (ARS 107,000) and Zuelo make about ARS 298,200, about ARS 328,000 with the buffer; half of the Park Hyatt room (about ARS 167,000) brings it to about ARS 490,000.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/tarifas-en-bodegas/",
+   "evidence": "Precio Por Persona AR$ 107.000",
+   "note": "full day $67.500; 298,213 x 1.1 = 328,034; half Park Hyatt (USD 206) 166,551"
   },
   {
    "id": "argentina-trip-cost:0faf63e3b138",
@@ -1305,10 +1305,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "Buenos Aires to Mendoza takes about two hours nonstop on Aerolíneas Argentinas and JetSMART, and KAYAK gives USD 87-181 as the typical round-trip price.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/Buenos-Aires-BUE/Mendoza-MDZ",
+   "evidence": "You can fly direct with Aerolineas Argentinas and JetSMART . Average duration is 1h 59m",
+   "note": "Typical prices: $87-$181 on the same page"
   },
   {
    "id": "argentina-trip-cost:65ee272b55a7",
@@ -1316,10 +1316,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "The mid-range level uses an Aerolíneas Argentinas Economy Base return for two, out on 30 January and back on 3 February 2027: ARS 396,630, of which ARS 163,040 is taxes and charges.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.aerolineas.com.ar/flights-offers?adt=2&inf=0&chd=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=AEP-MDZ-20270130&leg=MDZ-AEP-20270203",
+   "evidence": "Total ARS 396630.00",
+   "note": "aerolineas.com.ar renders by script; recorded 29 Nov 2026: \"Total ARS 396630.00\", taxes 91,242.40 + charges 71,797.60 = 163,040"
   },
   {
    "id": "argentina-trip-cost:9c601175b292",
@@ -1327,10 +1327,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "Book it with the Mendoza rooms: it fixes the dates of the route.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "advice"
   },
   {
    "id": "argentina-trip-cost:b7109b512d74",
@@ -1338,10 +1338,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "From London, KAYAK gives GBP 929-1,272 as the typical return to Buenos Aires, on airlines including British Airways, TAP Air Portugal, Air Europa and LATAM.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Buenos-Aires-BUE",
+   "evidence": "Typical prices: £929-£1,272",
+   "note": "British Airways, TAP, Air Europa and LATAM on the same page"
   },
   {
    "id": "argentina-trip-cost:f1c4cf30ca07",
@@ -1349,10 +1349,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "Allow about **GBP 950-1,250 per person**.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Buenos-Aires-BUE",
+   "evidence": "Typical prices: £929-£1,272",
+   "note": "rounded inside the range"
   },
   {
    "id": "argentina-trip-cost:aa77ec3deb82",
@@ -1360,10 +1360,10 @@
    "path": "sections[6].paragraphs[2]",
    "sentence": "| Level | Per person, GBP | For two, GBP |\n|---|---:|---:|\n| Budget | 1,560-1,860 | 3,110-3,710 |\n| Mid-range | 1,970-2,270 | 3,950-4,550 |\n| Comfort | 2,760-3,060 | 5,510-6,110 |",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Buenos-Aires-BUE",
+   "evidence": "Typical prices: £929-£1,272",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): per person 1,273,700 / 2,152,198 / 3,802,550; GBP 605 / 1,023 / 1,807; plus 950-1,250"
   },
   {
    "id": "argentina-trip-cost:27e13987f5f1",
@@ -1371,10 +1371,10 @@
    "path": "sections[6].paragraphs[3]",
    "sentence": "Tienda León's coach takes about an hour from Ezeiza to Terminal Pellegrini, and its coach between the two airports about 1 hour 20 minutes (ARS 17,000 online).",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://tiendaleon.com/",
+   "evidence": "Aeroparque » Aeropuerto Ezeiza Precio de lista $22000 $17000 /Persona",
+   "note": "\"Tiempo de viaje: 1h\" for Ezeiza-Pellegrini and \"1h 20min\" between the airports"
   },
   {
    "id": "argentina-trip-cost:6c6e9f26ca3f",
@@ -1382,10 +1382,10 @@
    "path": "faqs[0].a",
    "sentence": "For two people sharing a room on our ten-day Buenos Aires and Mendoza route, about ARS 1,270,000 per person on a budget (GBP 610), ARS 2,150,000 mid-range (GBP 1,020) or ARS 3,800,000 in comfort (GBP 1,810), all-in.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"GBP\",\"descripcion\":\"LIBRA ESTERLINA\",\"tipoPase\":1.30160000,\"tipoCotizacion\":2104.68720000",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): per person 1,273,700 / 2,152,198 / 3,802,550; GBP 605 / 1,023 / 1,807"
   },
   {
    "id": "argentina-trip-cost:d569ea2b6303",
@@ -1393,10 +1393,10 @@
    "path": "faqs[0].a",
    "sentence": "A London return adds about GBP 950-1,250 per person.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Buenos-Aires-BUE",
+   "evidence": "Typical prices: £929-£1,272",
+   "note": "rounded inside the range"
   },
   {
    "id": "argentina-trip-cost:313955b9f08e",
@@ -1404,10 +1404,10 @@
    "path": "faqs[1].a",
    "sentence": "The nine nights are priced at named hotels in San Telmo and central Mendoza: about ARS 600,000 for two on a budget, ARS 1,360,000 mid-range and ARS 2,690,000 in comfort.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Park-Hyatt-Mendoza-Hotel-Casino-Spa.46485.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): rooms 600,592 / 1,359,897 / 2,690,688"
   },
   {
    "id": "argentina-trip-cost:c1fcb44b54cc",
@@ -1415,10 +1415,10 @@
    "path": "faqs[2].a",
    "sentence": "On this route, about ARS 130,000 per person a day on a budget, ARS 220,000 mid-range and ARS 380,000 in comfort with the room, or ARS 100,000, 150,000 and 250,000 without it, averaged over ten days.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
+   "evidence": "\"codigoMoneda\":\"USD\",\"descripcion\":\"DOLAR E.E.U.U.\",\"tipoPase\":0.00000000,\"tipoCotizacion\":1617.00000000",
+   "note": "cost_calc.py (.work/expansion/argentina, Park Hyatt USD 206): per day 127,370 / 215,220 / 380,255; 97,340 / 147,225 / 245,721"
   },
   {
    "id": "argentina-trip-cost:c55c76fc2fb3",
@@ -1426,10 +1426,10 @@
    "path": "faqs[3].a",
    "sentence": "Foreign tourists who pay with a card issued abroad or a foreign-currency transfer get the 21% VAT on the room, and on breakfast included in the rate, refunded at VAT-registered hotels, so a rate shown before VAT is their price.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://biblioteca.afip.gob.ar/dcp/REAG01003971_2016_12_28",
+   "evidence": "deberán comprobar que la tarjeta de débito o crédito con la cual se abona el servicio de alojamiento se encuentre emitida en el exterior",
+   "note": "article 2: alojamiento y desayuno incluido, responsables inscriptos"
   },
   {
    "id": "argentina-trip-cost:067f6e8a0a61",
@@ -1437,10 +1437,10 @@
    "path": "faqs[4].a",
    "sentence": "The Maipú wine bus costs ARS 52,000 for a half day or ARS 67,500 for a full day in the first half of 2027.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/",
+   "evidence": "Enero a Junio 2027 $67.500",
+   "note": "half day $52.000 Enero a Junio 2027"
   },
   {
    "id": "argentina-trip-cost:797b8f930b4e",
@@ -1448,10 +1448,10 @@
    "path": "faqs[4].a",
    "sentence": "At the November 2026 tariffs, Santa Julia's visit and tasting costs ARS 29,000, the Zuelo olive mill ARS 20,000 and the Casa del Visitante lunch ARS 107,000, Santa Julia included.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://busvitivinicola.com/tarifas-en-bodegas/",
+   "evidence": "VIGENCIA TARIFAS NOVIEMBRE 2026",
+   "note": "AR$ 29.000 Santa Julia, AR$ 20.000 Zuelo, AR$ 107.000 Casa del Visitante with Santa Julia included"
   },
   {
    "id": "argentina-trip-cost:e09f21ee8e3b",
@@ -1459,9 +1459,9 @@
    "path": "faqs[5].a",
    "sentence": "ARS 37,000 a person for general admission.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://teatrocolon.org.ar/visitas-guiadas/",
+   "evidence": "General: $37.000",
    "note": ""
   },
   {
@@ -1470,10 +1470,10 @@
    "path": "faqs[5].a",
    "sentence": "The guided visit lasts 50 minutes, with tours in English at 11:00, 12:00, 13:00 and 15:00.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://teatrocolon.org.ar/visitas-guiadas/",
+   "evidence": "Inglés (11:00, 12.00, 13.00 y 15.00hs)",
+   "note": "\"50 minutos\""
   },
   {
    "id": "argentina-trip-cost:e85c3e1b891a",
@@ -1481,10 +1481,10 @@
    "path": "hotelBases[0].note",
    "sentence": "Nights 1-4 and night 9.",
    "kind": "number",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "night plan"
   },
   {
    "id": "argentina-trip-cost:2aa8d5309e8d",
@@ -1492,10 +1492,10 @@
    "path": "hotelBases[1].note",
    "sentence": "Nights 5-8, with the Monday wine day.",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "night plan"
   },
   {
    "id": "argentina-trip-cost:60136c523ffe",
@@ -1503,10 +1503,10 @@
    "path": "hotelBases[0].hotels[0].rate",
    "sentence": "ARS 65,175 a night for a private double, room only, before VAT, on the hotel's own booking engine for late January 2027, 29 November 2026",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://wubook.net/wbkd/wbk/?lcode=1726599458&dfrom=26/01/2027&nights=4&lang=en",
+   "evidence": "NOTICE - Not included: 21% VAT",
+   "note": "WuBook renders by script; recorded 29 Nov 2026: \"Room only 65.175 AR$\" for 26-30 Jan 2027"
   },
   {
    "id": "argentina-trip-cost:7b5ef53d04f7",
@@ -1514,10 +1514,10 @@
    "path": "hotelBases[0].hotels[1].rate",
    "sentence": "About USD 73 a night, KAYAK average weeknight price, 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Hotel-Patios-de-San-Telmo.442667.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $73"
   },
   {
    "id": "argentina-trip-cost:1c0a7f8b07b0",
@@ -1525,9 +1525,9 @@
    "path": "hotelBases[0].hotels[2].rate",
    "sentence": "About USD 168 a night, KAYAK average weeknight price, 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Anselmo-Buenos-Aires-Curio-Collection-by-Hilton.2364806.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May November $168",
    "note": ""
   },
   {
@@ -1536,9 +1536,9 @@
    "path": "hotelBases[1].hotels[0].rate",
    "sentence": "About USD 44 a night, KAYAK average weeknight price, 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Laerte-Hotel-Mendoza.458404.ksp",
+   "evidence": "Average price (weeknight) November January $44",
    "note": ""
   },
   {
@@ -1547,9 +1547,9 @@
    "path": "hotelBases[1].hotels[1].rate",
    "sentence": "About USD 119 a night, KAYAK average weeknight price, 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Huentala-Hotel.158785.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) February December $119",
    "note": ""
   },
   {
@@ -1558,10 +1558,10 @@
    "path": "hotelBases[1].hotels[2].rate",
    "sentence": "About USD 206 a night, KAYAK average weeknight price, 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Park-Hyatt-Mendoza-Hotel-Casino-Spa.46485.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) September November $206",
+   "note": "fixed from USD 229"
   },
   {
    "id": "argentina-trip-cost:fa5e83e763b6",
@@ -6002,10 +6002,10 @@
    "path": "answer",
    "sentence": "Book Buenos Aires first: three or four nights in San Telmo for the old city and Mercado San Telmo, or in Palermo for parks, museums and late dinners.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "advice"
   },
   {
    "id": "where-to-stay-argentina:864cde257ce8",
@@ -6013,10 +6013,10 @@
    "path": "answer",
    "sentence": "Two prices to plan with: the Iguazú park's general day ticket for visitors from abroad is **ARS 60,000**, and the Los Glaciares day ticket is **ARS 50,000**.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/node/131189",
+   "evidence": "Iguazú $ 60.000 Los Glaciares $ 50.000",
+   "note": "general day tariff for visitors from abroad"
   },
   {
    "id": "where-to-stay-argentina:d53deead1973",
@@ -6024,10 +6024,10 @@
    "path": "answer",
    "sentence": "VAT-registered hotels refund the 21% VAT on the room to foreign guests who pay with a card issued abroad.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://biblioteca.afip.gob.ar/dcp/REAG01003971_2016_12_28",
+   "evidence": "deberán comprobar que la tarjeta de débito o crédito con la cual se abona el servicio de alojamiento se encuentre emitida en el exterior",
+   "note": "refund for responsables inscriptos (ARCA reintegro page)"
   },
   {
    "id": "where-to-stay-argentina:cd9e9edd903c",
@@ -6035,10 +6035,10 @@
    "path": "season",
    "sentence": "Book Buenos Aires and your second base first; compare rooms for the same dates",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "advice"
   },
   {
    "id": "where-to-stay-argentina:1b55490d2977",
@@ -6046,10 +6046,10 @@
    "path": "sections[0].paragraphs[0]",
    "sentence": "Book each base as a separate stay, and book the Buenos Aires nights and your second base first.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "advice"
   },
   {
    "id": "where-to-stay-argentina:964dcbc45b9b",
@@ -6057,10 +6057,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "| Base | Nights | Where to sleep | Room for two, a night | From the airport | Best for |\n| --- | --- | --- | --- | --- | --- |\n| San Telmo, Buenos Aires | Three or four | Around Plaza Dorrego and Mercado San Telmo | Hotel Patios de San Telmo, about USD 73 | Tienda León coach from Ezeiza to Terminal Pellegrini, about 1 hour, ARS 16,500 online, then a taxi | The market, the old cafés and La Boca by day |\n| Palermo, Buenos Aires | Three or four | Palermo Soho and Palermo Hollywood | Hotel Clasico, about USD 135 | The same coach from Ezeiza, then a taxi; Palo Santo arranges private transfers | Parks, the Japanese Garden, MALBA and late dinners |\n| Mendoza | Three or four | The city centre around Plaza Independencia | Huentala Hotel, about USD 119 | Private car from the airport to a central hotel, from ARS 34,900 for up to three people | A winery day and the Andes road |\n| Bariloche | Three | The town centre near the Centro Cívico | Hotel Cristal, about USD 117 | Mi Bus line 72 between the airport and the centre, paid with a SUBE card | Lake Nahuel Huapi, Isla Victoria and chocolate shops |\n| Puerto Iguazú | Two | The town centre, near the bus terminal | Raíces Esturión, about USD 84 | Taxis, remises and transfer agencies at the airport | An early start at the falls, 18 km away |\n| El Calafate | Two | The town centre | Hotel Kosten Aike, about USD 184 | Flights land at Comandante Armando Tola airport; book the transfer with your hotel or a tour company | The Perito Moreno walkways, 80 km away |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://tiendaleon.com/",
+   "evidence": "Aeropuerto Ezeiza » Terminal Pellegrini Precio de lista $20000 $16500 /Persona",
+   "note": "rates from the KAYAK listings (73, 135, 119, 117, 84, 184); Wolcen \"Desde $34.900 por vehículo\", \"Auto privado ( hasta 3 pasajeros )\"; Mi Bus line 72 and SUBE: barilocheturismo; Iguazú airport taxis, remises, agencias de traslados and 18 km: national park page; Comandante Armando Tola and 80 km: Los Glaciares page; Palo Santo private transfers"
   },
   {
    "id": "where-to-stay-argentina:16801149e50f",
@@ -6068,10 +6068,10 @@
    "path": "sections[0].paragraphs[3]",
    "sentence": "France asks for vigilance in every Buenos Aires district, Palermo included; it warns that pickpockets work San Telmo and Calle Florida, where violent robberies have also been reported, and strongly advises against the surroundings of Constitución and Retiro stations at night.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/argentine/conseils-aux-voyageurs-securite",
+   "evidence": "la rue Florida et le quartier de San Telmo, très fréquentés par les touristes, attirent nombre de voleurs à la tire",
+   "note": "\"la vigilance s’impose dans l’ensemble des quartiers\"; Palermo named; Constitucion and Retiro \"fortement déconseillée\" at night"
   },
   {
    "id": "where-to-stay-argentina:d156ac23500a",
@@ -6079,10 +6079,10 @@
    "path": "sections[0].paragraphs[3]",
    "sentence": "In Mendoza, France reports frequent pickpocketing at the bus terminal and advises against walking at night off the lit paths of Parque General San Martín.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/argentine/conseils-aux-voyageurs-securite",
+   "evidence": "A Mendoza, la gare routière est le théâtre de nombreux vols à la tire.",
+   "note": "\"éviter de se promener de nuit dans le grand parc de la ville en dehors des voies éclairées (Parque General San Martin)\""
   },
   {
    "id": "where-to-stay-argentina:85f0405f6e79",
@@ -6090,21 +6090,21 @@
    "path": "sections[0].paragraphs[3]",
    "sentence": "Plan late arrivals with a taxi or a booked ride rather than a walk from the station.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "advice"
   },
   {
-   "id": "where-to-stay-argentina:0662d5da3e40",
+   "id": "where-to-stay-argentina:c5595c457135",
    "slug": "where-to-stay-argentina",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "The city airport bus from Ezeiza reaches Terminal Pellegrini in about an hour, and a taxi covers the last stretch.",
+   "sentence": "Tienda León's coach from Ezeiza reaches Terminal Pellegrini in about an hour, and a taxi covers the last stretch.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://tiendaleon.com/",
+   "evidence": "Tiempo de viaje: 1h Aeropuerto Ezeiza » Terminal Pellegrini",
+   "note": "fixed: \"the city airport bus\" was Tienda León, a private coach company"
   },
   {
    "id": "where-to-stay-argentina:feecf70f2ec2",
@@ -6112,10 +6112,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "The budget pick, **Circus Hostel & Hotel**, at Chacabuco 1020, three blocks from Plaza Dorrego, has a private bathroom and air conditioning in every room, dorms included; on its own booking page a private double costs ARS 62,410 a night, room only, for four nights from 30 January 2027, before the 21% VAT.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://hostelcircus.com/",
+   "evidence": "Chacabuco 1020 — 3 blocks from Plaza Dorrego",
+   "note": "\"Private bathroom in every room, dorms included\", \"Air conditioning and heating\"; 30 Jan page: \"NOTICE - Not included: 21% VAT\"; WuBook renders rates by script; recorded 29 Nov 2026: \"Room only 62.410 AR$\" for 30 Jan-3 Feb 2027"
   },
   {
    "id": "where-to-stay-argentina:319ff984576c",
@@ -6123,10 +6123,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "The mid-range pick, **Hotel Patios de San Telmo**, is a four-star hotel further up the same street at Chacabuco 752, at about USD 73 a weeknight.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Hotel-Patios-de-San-Telmo.442667.ksp",
+   "evidence": "Chacabuco 752 , 1069 Buenos Aires",
+   "note": "4 stars; weeknight $73; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:5c4f564a0b75",
@@ -6134,10 +6134,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "The upper pick, **Anselmo Buenos Aires, Curio Collection by Hilton**, at Anselmo Aieta 1069, faces Plaza Dorrego and has its own restaurant, at about USD 168.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Anselmo-Buenos-Aires-Curio-Collection-by-Hilton.2364806.ksp",
+   "evidence": "While the hotel has a restaurant and bar",
+   "note": "Anselmo Aieta 1069; \"in front of the famous Plaza Dorrego\" (hotel text on its listing); weeknight $168; Hilton page returned an error page on 2 Dec"
   },
   {
    "id": "where-to-stay-argentina:8f1881591dd5",
@@ -6145,10 +6145,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "The Parque 3 de Febrero holds the Japanese Garden (Avenida Casares 3500, open 10:00–18:45, ARS 24,000 for visitors who are not residents), and MALBA, the museum of Latin American art at Avenida Figueroa Alcorta 3415, opens Thursday to Monday 12:00–20:00 and Wednesday 11:00–20:00.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.jardinjapones.org.ar/",
+   "evidence": "Horario De 10:00 a 18:45 h",
+   "note": "\"$24.000 - NO Residentes\", \"Av. Casares 3500\"; MALBA: \"Jueves a lunes de 12:00 a 20:00.\" \"Miércoles de 11:00 a 20:00.\" \"Av. Figueroa Alcorta 3415\""
   },
   {
    "id": "where-to-stay-argentina:bcc0120eaf27",
@@ -6156,10 +6156,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "The budget pick, **Cristoforo Colombo**, is a four-star hotel at Fray Justo Santa María de Oro 2747, near Plaza Italia and the Rural exhibition grounds, at about USD 64 a weeknight.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Hotel-Cristoforo-Colombo.22479.ksp",
+   "evidence": "La Exposición Rural is the closest landmark to Cristoforo Colombo",
+   "note": "Fray Justo Sm De Oro 2747; 4 stars; weeknight $64; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:747d29135a5f",
@@ -6167,10 +6167,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "The mid-range pick, **Hotel Clasico**, at Costa Rica 5480 in Palermo Hollywood, is a four-star hotel among the restaurants, at about USD 135.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Hotel-Clasico.787800.ksp",
+   "evidence": "Plaza Italia is the closest landmark to Hotel Clasico",
+   "note": "Costa Rica 5480; 4 stars; weeknight $135; Palermo Hollywood: listing; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:0dbcb709ccd3",
@@ -6178,10 +6178,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "The upper pick, **Palo Santo Hotel**, at Bonpland 2275 in Palermo Hollywood, is a green design hotel with a 24-hour front desk that arranges airport transfers, at about USD 231.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.palosantohotel.com/en/hotel",
+   "evidence": "Our Front Desk staff is available 24/7 to assist you with your reservations and transfers",
+   "note": "\"A design and green boutique hotel\", \"Bonpland 2275, Palermo Hollywood\"; weeknight $231 on KAYAK"
   },
   {
    "id": "where-to-stay-argentina:c67e47dfd3c3",
@@ -6189,10 +6189,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "Fly in from Buenos Aires, or take the coach, which Andesmar estimates at about 14 hours.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://shop.andesmar.com/en/bus/buenos-aires/mendoza",
+   "evidence": "takes approximately about 14 hours",
+   "note": "Andesmar returned an empty body (HTTP 202) on 2 Dec; quote recorded 29 Nov 2026 in the argentina ledger"
   },
   {
    "id": "where-to-stay-argentina:86767a11deda",
@@ -6200,10 +6200,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "Book three nights for the city and one wine area, four to add the mountain road; our Mendoza guide plans the days.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "advice; matches the Mendoza guide"
   },
   {
    "id": "where-to-stay-argentina:778f6593361c",
@@ -6211,10 +6211,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "The budget pick, **Hotel Laerte**, is a three-star hotel at Aguirre 19, near Plaza Chile, at about USD 44 a weeknight.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Laerte-Hotel-Mendoza.458404.ksp",
+   "evidence": "Plaza Chile is the closest landmark to Hotel Laerte",
+   "note": "Aguirre 19; 3 stars; weeknight $44; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:6f83752a31ef",
@@ -6222,10 +6222,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "The mid-range pick, **Huentala Hotel**, is a four-star hotel at Primitivo de la Reta 1007, near Plaza España, at about USD 119.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Huentala-Hotel.158785.ksp",
+   "evidence": "Plaza Espana is the closest landmark to Huentala Hotel",
+   "note": "Primitivo De La Reta 1007; 4 stars; weeknight $119; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:07df3334f01a",
@@ -6233,10 +6233,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "The upper pick, **Park Hyatt Mendoza Hotel Casino & Spa**, a five-star hotel at Chile 1124 in the city centre, has a spa and a casino, at about USD 206.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Park-Hyatt-Mendoza-Hotel-Casino-Spa.46485.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) September November $206",
+   "note": "fixed from USD 229 (KAYAK read 2 Dec 01:47); Chile 1124, 5 stars, spa and casino in the name; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:d6930fbf3346",
@@ -6244,10 +6244,10 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "Most visitors sleep in town, because evenings are easier there and the Isla Victoria boats have a transfer from Mitre 150.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.turisur.com.ar/?c=inicio&lang=es&v=tarifas",
+   "evidence": "traslado bus opcional *no incluido* desde Mitre 150",
+   "note": "Isla Victoria departures from Puerto Pañuelo"
   },
   {
    "id": "where-to-stay-argentina:a934172ac5c1",
@@ -6255,10 +6255,10 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "A lakeside lodge suits a slower stay, but Puerto Pañuelo, the pier opposite the Llao Llao Hotel, is about 25 km from the centre, so check which shore a room is on before you book.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.barilocheturismo.gob.ar/es/puerto-panuelo",
+   "evidence": "El puerto que está frente al Hotel Llao Llao se llama Puerto Pañuelo",
+   "note": "25 km: nahuelhuapi.gov.ar \"Puerto Pañuelo ubicado a 25 km del centro\""
   },
   {
    "id": "where-to-stay-argentina:eaaf0ed8dc2b",
@@ -6266,10 +6266,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "The budget pick, **Hotel Tirol**, is a three-star hotel at Libertad 175, next to the Centro Cívico, at about USD 79 a weeknight.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/San-Carlos-de-Bariloche-Hotels-Hotel-Tirol.314574.ksp",
+   "evidence": "Centro Cívico is the closest landmark to Hotel Tirol",
+   "note": "Libertad 175; 3 stars; weeknight $79; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:c108f218a25b",
@@ -6277,10 +6277,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "The mid-range pick, **Hotel Cristal**, is a four-star hotel at Mitre 355, near the cathedral, at about USD 117.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/San-Carlos-de-Bariloche-Hotels-Hotel-Cristal.276155.ksp",
+   "evidence": "Cathedral San Carlos de Bariloche is the closest landmark to Cristal",
+   "note": "Mitre 355; 4 stars; weeknight $117; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:8b49bbad84ea",
@@ -6288,10 +6288,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "The upper pick, **NH Bariloche Edelweiss**, a four-star hotel at Avenida San Martín 202, near the casino, costs about USD 159.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/San-Carlos-de-Bariloche-Hotels-NH-Bariloche-Edelweiss.2625438.ksp",
+   "evidence": "Casino de Bariloche is the closest landmark to NH Bariloche Edelweiss",
+   "note": "San Martin 202; 4 stars; weeknight $159; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:3ce4e0abbbdc",
@@ -6299,10 +6299,10 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "Its job is the falls: the Argentine park entrance is 18 km away by national routes 12 and 101, the park opens 08:00–18:00, and Río Uruguay buses leave the town's bus terminal for the falls every 20 minutes.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/horarios-como-llegar",
+   "evidence": "El Parque se encuentra abierto al público todos los días de 8 a 18 hs .",
+   "note": "\"RN 12 y por RN 101\", \"Puerto Iguazú, a 18 km\"; Río Uruguay \"con servicios cada 20 minutos\" (iguazuargentina.com FAQ)"
   },
   {
    "id": "where-to-stay-argentina:f6239fff2be4",
@@ -6310,10 +6310,10 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "Two nights give one full park day with an early start, three add the Brazilian side; the Puerto Iguazú guide has the tickets and circuits.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "advice; matches the Puerto Iguazú guide"
   },
   {
    "id": "where-to-stay-argentina:a259d7c7c15b",
@@ -6321,10 +6321,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "The budget pick, **Hotel Lilian**, is a simple two-star hotel at Fray Luis Beltrán 183, close to the centre, at about USD 37 a weeknight.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Puerto-Iguazu-Hotels-Hotel-Lilian.2497614.ksp",
+   "evidence": "Fray Luis Beltrán 183 , 3370 Puerto Iguazú",
+   "note": "2 stars; 0.3 miles from the center; weeknight $37; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:1dd5614474ce",
@@ -6332,10 +6332,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "The mid-range pick, **Raíces Esturión Hotel**, is a four-star hotel at Avenida Tres Fronteras 650, about 1.5 km from the centre, at about USD 84.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Puerto-Iguazu-Hotels-Raices-Esturion-Hotel.71887.ksp",
+   "evidence": "Avenida Tres Fronteras 650 , 3370 Puerto Iguazú",
+   "note": "4 stars; 0.9 miles (1.4 km) from the center; weeknight $84; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:d5c383f207ff",
@@ -6343,10 +6343,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "The upper pick, **Hotel Saint George**, a four-star hotel at Avenida Córdoba 148 in the centre, costs about USD 154.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Puerto-Iguazu-Hotels-Hotel-Saint-George.190621.ksp",
+   "evidence": "Avenida Cordoba 148 , 3370 Puerto Iguazú",
+   "note": "4 stars; 0.2 miles from the center; weeknight $154; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:9bc47d55605d",
@@ -6354,10 +6354,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "The one hotel inside the national park, Gran Meliá Iguazú, averages about USD 923 a weeknight.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Puerto-Iguazu-Hotels-Gran-Melia-Iguazu.3415793.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) June December $923",
+   "note": "fixed from USD 883 (KAYAK read 2 Dec 01:47); address Parque Nacional Iguazu"
   },
   {
    "id": "where-to-stay-argentina:cbc7c9331eae",
@@ -6365,10 +6365,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "El Calafate is the gateway town to the southern sector of Los Glaciares National Park, 44 km off Route 40, and a place to sleep, eat and book tours rather than a sight in itself.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0",
+   "evidence": "En Zona Sur, el desvío hacia el oeste por RP 11 lleva hasta El Calafate (44 km)",
+   "note": "gateway to the southern sector"
   },
   {
    "id": "where-to-stay-argentina:0a9d54131556",
@@ -6376,10 +6376,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "The reason to come is the Perito Moreno Glacier, whose walkways are 80 km away along provincial Route 11; the day ticket is ARS 50,000, and Cal-Tur runs buses from the town's coach terminal.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0",
+   "evidence": "desde El Calafate, por RP 11 hasta el Glaciar Perito Moreno (80 km)",
+   "note": "ARS 50,000: APN tariffs; Cal-Tur \"dirigirte primero a la terminal de ómnibus de El Calafate\""
   },
   {
    "id": "where-to-stay-argentina:b18361124939",
@@ -6387,10 +6387,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "Two nights give one full glacier day; add nights in El Chaltén, 220 km north, for the trails.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0",
+   "evidence": "Entre El Calafate (Zona Sur) y El Chaltén (Zona Norte) hay 220 km, todos asfaltados.",
+   "note": "nights are advice"
   },
   {
    "id": "where-to-stay-argentina:349339b6fde8",
@@ -6398,10 +6398,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "The budget pick, **Hotel Kapenke**, is a three-star hotel at 9 de Julio 112, close to the centre, at about USD 79 a weeknight.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/El-Calafate-Hotels-Hotel-Kapenke.3397875.ksp",
+   "evidence": "Hotel Kapenke offers 3-star accommodation with a garden",
+   "note": "9 De Julio 112; 0.6 miles from the center; weeknight $79; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:65457df0b4c8",
@@ -6409,10 +6409,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "The mid-range pick, **Hotel Kosten Aike**, is a four-star hotel at Gobernador Moyano 1243 in the centre, at about USD 184.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/El-Calafate-Hotels-Kosten-Aike.203073.ksp",
+   "evidence": "Gobernador Moyano 1243 , 1 El Calafate",
+   "note": "4 stars; 0.5 miles from the center; weeknight $184; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:1a5515e5509c",
@@ -6420,10 +6420,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "The upper pick, **Xelena Hotel & Suites**, is a five-star hotel on René Favaloro, about 2 km from the centre near Laguna Nimez, at about USD 283.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/El-Calafate-Hotels-Xelena-Hotel-Suites.169871.ksp",
+   "evidence": "Laguna Nimez is the closest landmark to Xelena Hotel & Suites",
+   "note": "René Favaloro; 5 stars; 1.3 miles (2.1 km) from the center; weeknight $283; hotel facts from the hotel's own KAYAK listing (address, stars, closest landmark)"
   },
   {
    "id": "where-to-stay-argentina:13baf1f0d1c4",
@@ -6431,10 +6431,10 @@
    "path": "sections[7].paragraphs[0]",
    "sentence": "Argentine room rates often appear without the 21% VAT.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://wubook.net/wbkd/wbk/?lcode=1726599458&dfrom=30/01/2027&nights=4&lang=en",
+   "evidence": "NOTICE - Not included: 21% VAT",
+   "note": "Circus booking page; RG 3971 refund"
   },
   {
    "id": "where-to-stay-argentina:3a665541b0d7",
@@ -6442,10 +6442,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "The rates in this guide are KAYAK's average weeknight prices over two weeks, or the hotel's own quote where named, so they move with the season and the day of the week.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Huentala-Hotel.158785.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "Circus is the named hotel quote"
   },
   {
    "id": "where-to-stay-argentina:093f38e846d1",
@@ -6453,10 +6453,10 @@
    "path": "faqs[1].q",
    "sentence": "How many nights should I book in each base?",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "FAQ question"
   },
   {
    "id": "where-to-stay-argentina:9dd8b0337410",
@@ -6464,10 +6464,10 @@
    "path": "faqs[2].a",
    "sentence": "A vineyard stay suits a slower trip with a car or booked transfers.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "advice"
   },
   {
    "id": "where-to-stay-argentina:5c1d37a53a80",
@@ -6475,9 +6475,9 @@
    "path": "faqs[3].a",
    "sentence": "In town for restaurants, shops and the tour departures; Puerto Pañuelo and the Llao Llao area are about 25 km away, which suits a quiet lakeside stay.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://nahuelhuapi.gov.ar/paseos-lacustres/",
+   "evidence": "Puerto Pañuelo ubicado a 25 km del centro de San Carlos de Bariloche, en el área conocida como Llao Llao",
    "note": ""
   },
   {
@@ -6486,10 +6486,10 @@
    "path": "faqs[4].a",
    "sentence": "Not as a foreign tourist paying with a card issued abroad or a foreign-currency transfer at a VAT-registered hotel: the 21% VAT on the room and included breakfast is refunded on the invoice.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://biblioteca.afip.gob.ar/dcp/REAG01003971_2016_12_28",
+   "evidence": "por los servicios de alojamiento y desayuno, cuando éste se encuentre incluido en el precio del hospedaje",
+   "note": "card issued abroad or a transfer from a foreign bank on the same page; responsables inscriptos"
   },
   {
    "id": "where-to-stay-argentina:72bb5cb1a5e8",
@@ -6497,10 +6497,10 @@
    "path": "faqs[5].a",
    "sentence": "Both are far from Buenos Aires, and the falls are 18 km and the glacier walkways 80 km from the nearest town.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/horarios-como-llegar",
+   "evidence": "La localidad más cercana es Puerto Iguazú, a 18 km de distancia.",
+   "note": "80 km: Los Glaciares page"
   },
   {
    "id": "where-to-stay-argentina:56d4bc44f36c",
@@ -6508,10 +6508,10 @@
    "path": "faqs[5].a",
    "sentence": "Book two nights in Puerto Iguazú or El Calafate.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "advice"
   },
   {
    "id": "where-to-stay-argentina:3cdf05c150a4",
@@ -6519,10 +6519,10 @@
    "path": "hotelBases[4].note",
    "sentence": "Two nights in the town centre, for the bus to the falls every 20 minutes.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://iguazuargentina.com/planifica-tu-visita/faqs/",
+   "evidence": "con servicios cada 20 minutos",
+   "note": "Río Uruguay from the bus terminal"
   },
   {
    "id": "where-to-stay-argentina:1334882d67d8",
@@ -6530,10 +6530,10 @@
    "path": "hotelBases[0].hotels[0].rate",
    "sentence": "ARS 62,410 a night for a private double, room only, 21% VAT listed apart, for 30 January–3 February 2027 on the hotel's own booking page, read 29 November 2026",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://wubook.net/wbkd/wbk/?lcode=1726599458&dfrom=30/01/2027&nights=4&lang=en",
+   "evidence": "NOTICE - Not included: 21% VAT",
+   "note": "WuBook renders rates by script; recorded 29 Nov 2026: \"Room only 62.410 AR$\" for 30 Jan-3 Feb 2027"
   },
   {
    "id": "where-to-stay-argentina:20935b9b216d",
@@ -6541,10 +6541,10 @@
    "path": "hotelBases[0].hotels[1].rate",
    "sentence": "About USD 73 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Hotel-Patios-de-San-Telmo.442667.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $73"
   },
   {
    "id": "where-to-stay-argentina:d019be56fe9d",
@@ -6552,9 +6552,9 @@
    "path": "hotelBases[0].hotels[2].rate",
    "sentence": "About USD 168 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Anselmo-Buenos-Aires-Curio-Collection-by-Hilton.2364806.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) May November $168",
    "note": ""
   },
   {
@@ -6563,10 +6563,10 @@
    "path": "hotelBases[1].hotels[0].rate",
    "sentence": "About USD 64 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Hotel-Cristoforo-Colombo.22479.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $64"
   },
   {
    "id": "where-to-stay-argentina:04b7cd16469d",
@@ -6574,10 +6574,10 @@
    "path": "hotelBases[1].hotels[1].rate",
    "sentence": "About USD 135 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Hotel-Clasico.787800.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $135"
   },
   {
    "id": "where-to-stay-argentina:e93d6552e566",
@@ -6585,10 +6585,10 @@
    "path": "hotelBases[1].hotels[2].note",
    "sentence": "A green design hotel with a 24-hour front desk that arranges airport transfers.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.palosantohotel.com/en/hotel",
+   "evidence": "A design and green boutique hotel",
+   "note": "Front Desk 24/7; private transfers to and from the Buenos Aires airports"
   },
   {
    "id": "where-to-stay-argentina:d505a6f051ac",
@@ -6596,10 +6596,10 @@
    "path": "hotelBases[1].hotels[2].rate",
    "sentence": "About USD 231 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Buenos-Aires-Hotels-Palo-Santo-Hotel.760924.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $231"
   },
   {
    "id": "where-to-stay-argentina:c37d15ab9367",
@@ -6607,9 +6607,9 @@
    "path": "hotelBases[2].hotels[0].rate",
    "sentence": "About USD 44 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Laerte-Hotel-Mendoza.458404.ksp",
+   "evidence": "Average price (weeknight) November January $44",
    "note": ""
   },
   {
@@ -6618,9 +6618,9 @@
    "path": "hotelBases[2].hotels[1].rate",
    "sentence": "About USD 119 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Huentala-Hotel.158785.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) February December $119",
    "note": ""
   },
   {
@@ -6629,10 +6629,10 @@
    "path": "hotelBases[2].hotels[2].rate",
    "sentence": "About USD 206 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Mendoza-Hotels-Park-Hyatt-Mendoza-Hotel-Casino-Spa.46485.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) September November $206",
+   "note": "fixed from USD 229"
   },
   {
    "id": "where-to-stay-argentina:98b793e1d85a",
@@ -6640,10 +6640,10 @@
    "path": "hotelBases[3].hotels[0].rate",
    "sentence": "About USD 79 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/San-Carlos-de-Bariloche-Hotels-Hotel-Tirol.314574.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $79"
   },
   {
    "id": "where-to-stay-argentina:027596169e81",
@@ -6651,10 +6651,10 @@
    "path": "hotelBases[3].hotels[1].rate",
    "sentence": "About USD 117 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/San-Carlos-de-Bariloche-Hotels-Hotel-Cristal.276155.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $117"
   },
   {
    "id": "where-to-stay-argentina:8f546c1e0371",
@@ -6662,10 +6662,10 @@
    "path": "hotelBases[3].hotels[2].rate",
    "sentence": "About USD 159 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/San-Carlos-de-Bariloche-Hotels-NH-Bariloche-Edelweiss.2625438.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $159"
   },
   {
    "id": "where-to-stay-argentina:3c02ae0ac58d",
@@ -6673,10 +6673,10 @@
    "path": "hotelBases[4].hotels[0].rate",
    "sentence": "About USD 37 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Puerto-Iguazu-Hotels-Hotel-Lilian.2497614.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $37"
   },
   {
    "id": "where-to-stay-argentina:26f1c8099c87",
@@ -6684,10 +6684,10 @@
    "path": "hotelBases[4].hotels[1].note",
    "sentence": "A four-star hotel on Avenida Tres Fronteras, about 1.5 km from the centre.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Puerto-Iguazu-Hotels-Raices-Esturion-Hotel.71887.ksp",
+   "evidence": "Avenida Tres Fronteras 650 , 3370 Puerto Iguazú",
+   "note": "4 stars; 0.9 miles from the center"
   },
   {
    "id": "where-to-stay-argentina:839fd97bd2fd",
@@ -6695,10 +6695,10 @@
    "path": "hotelBases[4].hotels[1].rate",
    "sentence": "About USD 84 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Puerto-Iguazu-Hotels-Raices-Esturion-Hotel.71887.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $84"
   },
   {
    "id": "where-to-stay-argentina:141bdaf35b34",
@@ -6706,10 +6706,10 @@
    "path": "hotelBases[4].hotels[2].rate",
    "sentence": "About USD 154 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Puerto-Iguazu-Hotels-Hotel-Saint-George.190621.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $154"
   },
   {
    "id": "where-to-stay-argentina:96ba172990e6",
@@ -6717,10 +6717,10 @@
    "path": "hotelBases[5].hotels[1].rate",
    "sentence": "About USD 184 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/El-Calafate-Hotels-Kosten-Aike.203073.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $184"
   },
   {
    "id": "where-to-stay-argentina:f4f7099129e1",
@@ -6728,10 +6728,10 @@
    "path": "hotelBases[5].hotels[2].note",
    "sentence": "A five-star hotel about 2 km from the centre, near Laguna Nimez.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/El-Calafate-Hotels-Xelena-Hotel-Suites.169871.ksp",
+   "evidence": "Laguna Nimez is the closest landmark to Xelena Hotel & Suites",
+   "note": "5 stars; 1.3 miles from the center"
   },
   {
    "id": "where-to-stay-argentina:98d488f2886d",
@@ -6739,10 +6739,10 @@
    "path": "hotelBases[5].hotels[2].rate",
    "sentence": "About USD 283 a weeknight on KAYAK (two-week average), 2 December 2026",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/El-Calafate-Hotels-Xelena-Hotel-Suites.169871.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "weeknight $283"
   },
   {
    "id": "where-to-stay-argentina:fa5e83e763b6",
