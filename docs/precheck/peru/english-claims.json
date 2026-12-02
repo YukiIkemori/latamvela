@@ -8846,15 +8846,15 @@
    "note": "Recomputed with .work/expansion/peru/w1fix_cost.py (FX 3.47757 BCRP 26 Nov 2026): 3,170.2 / 4,615.0 / 8,648.2 per person."
   },
   {
-   "id": "first-trip-peru:ed50e3f779ed",
+   "id": "first-trip-peru:64d4128e59d9",
    "slug": "first-trip-peru",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "The Lima and Arequipa route, with the Colca, costs about S/2,400, S/3,330 or S/6,550 a person.",
+   "sentence": "The Lima and Arequipa route, with the Colca, costs about S/2,390, S/3,330 or S/6,550 a person.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Lima-LIM/Arequipa-AQP",
    "evidence": "Round-trip flights from Lima to Arequipa typically range from $104 to $156",
-   "note": "Recomputed with .work/expansion/peru/w1fix_cost.py (FX 3.47757 BCRP 26 Nov 2026): Lima-Arequipa 2,396.8 / 3,331.6 / 6,552.9 -> 2,400, 3,330, 6,550."
+   "note": "Recomputed with .work/precheck/peru/rc/cost_320.py (w1fix_cost.py with Metropolitano rides at S/3.20): matches peru-trip-cost 2,390 / 3,330 / 6,550."
   },
   {
    "id": "first-trip-peru:c595af3d1615",
@@ -9121,15 +9121,15 @@
    "note": "box text template"
   },
   {
-   "id": "peru-trip-cost:602d8f6658ac",
+   "id": "peru-trip-cost:090aa4288453",
    "slug": "peru-trip-cost",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n|---|---:|---:|---:|\n| Budget | S/3,170 (GBP 700) | S/6,340 (GBP 1,390) | S/1,790 |\n| Mid-range | S/4,610 (GBP 1,010) | S/9,230 (GBP 2,030) | S/3,250 |\n| Comfort | S/8,650 (GBP 1,900) | S/17,300 (GBP 3,800) | S/7,310 |",
+   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n|---|---:|---:|---:|\n| Budget | S/3,170 (GBP 700) | S/6,340 (GBP 1,390) | S/1,790 |\n| Mid-range | S/4,610 (GBP 1,010) | S/9,230 (GBP 2,020) | S/3,250 |\n| Comfort | S/8,650 (GBP 1,900) | S/17,290 (GBP 3,800) | S/7,310 |",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP.EUR.SP00.A?startPeriod=2026-11-26&endPeriod=2026-11-26&format=csvdata",
-   "evidence": "EXR.D.GBP.EUR.SP00.A,D,GBP,EUR,SP00,A,2026-11-26,0.83755",
-   "note": "Recomputed with .work/expansion/peru/w1fix_cost.py (FX 3.47757 BCRP 26 Nov 2026): GBP via EUR (USD 1.0975, GBP 0.83755): 700/1,390, 1,010/2,030, 1,900/3,800; rooms for two 1,793 / 3,254 / 7,313; for two 6,340 / 9,230 / 17,300."
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Recomputed with .work/precheck/peru/rc/cost_320.py (w1fix_cost.py with Metropolitano rides at S/3.20): per person 3,168.9 / 4,613.6 / 8,646.8 -> 3,170 / 4,610 / 8,650; for two 6,340 / 9,230 / 17,290; GBP 700/1,390, 1,010/2,020, 1,900/3,800; rooms unchanged."
   },
   {
    "id": "peru-trip-cost:f835c7cfab9c",
@@ -9429,26 +9429,26 @@
    "note": "Full House \"Sopa Andina | S/ 40\"; Águeda \"Pechuga a la Parrilla | S/.29\"; with S/20 lunch: 49 and 60."
   },
   {
-   "id": "peru-trip-cost:9a5a446abf1e",
+   "id": "peru-trip-cost:9c1d7d96ac0c",
    "slug": "peru-trip-cost",
    "path": "sections[2].bullets[2]",
-   "sentence": "**Getting around, about S/2,220.**",
+   "sentence": "**Getting around, about S/2,210.**",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04638PD/json/2026-11-23/2026-11-27",
-   "evidence": "\"name\":\"26.Nov.26\", \"values\":[\"3.47757142857143\"]",
-   "note": "Checker recomputed independently on 2026-12-02 at S/3.47757 per USD (BCRP 26 Nov 2026) and S/4.5569 per GBP: 619.0 + 1,119.8 + 120 + 28 + 300 + 30 = 2,216.8 for two."
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Recomputed with .work/precheck/peru/rc/cost_320.py (w1fix_cost.py with Metropolitano rides at S/3.20): budget getting around for two 2,214.4 -> 2,210."
   },
   {
-   "id": "peru-trip-cost:34e00759690f",
+   "id": "peru-trip-cost:5b5eb8f88701",
    "slug": "peru-trip-cost",
    "path": "sections[2].bullets[2]",
-   "sentence": "The Lima–Cusco return at about USD 89 each (S/620 for two); Inca Rail's Voyager from Ollantaytambo (USD 62), the CONSETTUR bus up and down (USD 24) and the bus and train back to Cusco (from USD 75), S/1,120 for two; the Airport Express four times each (S/15); four Metropolitano rides each (about S/3.50); a car from Cusco airport by way of Pisac to Ollantaytambo and another for Moray and Maras (about S/150 each); and two taxis in Cusco (about S/10 and S/20).",
+   "sentence": "The Lima–Cusco return at about USD 89 each (S/620 for two); Inca Rail's Voyager from Ollantaytambo (USD 62), the CONSETTUR bus up and down (USD 24) and the bus and train back to Cusco (from USD 75), S/1,120 for two; the Airport Express four times each (S/15); four Metropolitano rides each (S/3.20); a car from Cusco airport by way of Pisac to Ollantaytambo and another for Moray and Maras (about S/150 each); and two taxis in Cusco (about S/10 and S/20).",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://incarail.com/en/trains-to-machu-picchu",
-   "evidence": "The Voyager: USD 62",
-   "note": "Bimodal \"starts at USD 75 one way\"; CONSETTUR US$24 return (PeruRail); KAYAK typical return $89-128 (price basis); Airport Express S/15 (LAP); ATU S/3.50; car and taxi estimates per section 1; (62+24+75) x 2 x 3.47757 = 1,119.8."
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Four trunk rides each at S/3.20; other items unchanged (USD 89 x 3.4776 x 2 = 620; (62+24+75) x 3.4776 x 2 = 1,120)."
   },
   {
    "id": "peru-trip-cost:9ca8521b9efe",
@@ -9605,15 +9605,15 @@
    "note": "\"Lomo de Alpaca | S/.47\"; \"Anticucho de Corazón | S/.32\"."
   },
   {
-   "id": "peru-trip-cost:526dbeb4cb13",
+   "id": "peru-trip-cost:4f1763226a95",
    "slug": "peru-trip-cost",
    "path": "sections[3].bullets[2]",
-   "sentence": "**Getting around, about S/2,470.**",
+   "sentence": "**Getting around, about S/2,460.**",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04638PD/json/2026-11-23/2026-11-27",
-   "evidence": "\"name\":\"26.Nov.26\", \"values\":[\"3.47757142857143\"]",
-   "note": "Checker recomputed independently on 2026-12-02 at S/3.47757 per USD (BCRP 26 Nov 2026) and S/4.5569 per GBP: 751.2 + 1,238.0 + 120 + 28 + 300 + 30 = 2,467.2 for two."
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Recomputed with .work/precheck/peru/rc/cost_320.py (w1fix_cost.py with Metropolitano rides at S/3.20): mid getting around for two 2,464.8 -> 2,460."
   },
   {
    "id": "peru-trip-cost:5b706827e4f1",
@@ -9649,15 +9649,15 @@
    "note": "Checker recomputed independently on 2026-12-02 at S/3.47757 per USD (BCRP 26 Nov 2026) and S/4.5569 per GBP: 10% of 5,432.4 = 543.2."
   },
   {
-   "id": "peru-trip-cost:3897dcdb541c",
+   "id": "peru-trip-cost:13abb71f30cf",
    "slug": "peru-trip-cost",
    "path": "sections[4].title",
-   "sentence": "Comfort: about S/17,300 for two",
+   "sentence": "Comfort: about S/17,290 for two",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04638PD/json/2026-11-23/2026-11-27",
-   "evidence": "\"name\":\"26.Nov.26\"",
-   "note": "Recomputed with .work/expansion/peru/w1fix_cost.py (FX 3.47757 BCRP 26 Nov 2026): comfort 8,648.2 x 2 = 17,296 -> 17,300."
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Recomputed with .work/precheck/peru/rc/cost_320.py (w1fix_cost.py with Metropolitano rides at S/3.20): comfort 8,646.8 x 2 = 17,293.6 -> 17,290."
   },
   {
    "id": "peru-trip-cost:6e071c980915",
@@ -9869,15 +9869,15 @@
    "note": "return block (Cheapest return flight)"
   },
   {
-   "id": "peru-trip-cost:e52fd42757a3",
+   "id": "peru-trip-cost:d1e638b3ba13",
    "slug": "peru-trip-cost",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "| Level | Per person, GBP | For two, GBP |\n|---|---:|---:|\n| Budget | 1,400-1,750 | 2,790-3,490 |\n| Mid-range | 1,710-2,060 | 3,430-4,130 |\n| Comfort | 2,600-2,950 | 5,200-5,900 |",
+   "sentence": "| Level | Per person, GBP | For two, GBP |\n|---|---:|---:|\n| Budget | 1,400-1,750 | 2,790-3,490 |\n| Mid-range | 1,710-2,060 | 3,420-4,120 |\n| Comfort | 2,600-2,950 | 5,200-5,900 |",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Lima-LIM",
-   "evidence": "Return flights from London to Lima typically range from £714 to £1,052",
-   "note": "Allowance GBP 700-1,050 added to the rounded GBP totals: 700+700/1,050 = 1,400-1,750; 1,390+1,400/2,100 = 2,790-3,490; 1,010 -> 1,710-2,060, 2,030 -> 3,430-4,130; 1,900 -> 2,600-2,950, 3,800 -> 5,200-5,900."
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Recomputed with .work/precheck/peru/rc/cost_320.py (w1fix_cost.py with Metropolitano rides at S/3.20): GBP 700/1,390, 1,010/2,020, 1,900/3,800 plus 700-1,050 a person: 1,400-1,750 / 2,790-3,490; 1,710-2,060 / 3,420-4,120; 2,600-2,950 / 5,200-5,900."
   },
   {
    "id": "peru-trip-cost:5d9ba048b9ba",
@@ -9891,15 +9891,15 @@
    "note": ""
   },
   {
-   "id": "peru-trip-cost:672841ce00b4",
+   "id": "peru-trip-cost:49ae3cb2d4b9",
    "slug": "peru-trip-cost",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "Priced the same way (four Arequipa nights at Hotel del Sur from S/120, Hotel Santa Marta from S/190 or Casa Andina Premium Arequipa at about USD 156; Lo'kanta and set lunches; the bottom, middle and top of KAYAK's typical USD 104-156 return to Arequipa, where SKY's basic March 2027 returns start at USD 92; Puno Tours' two-day Colca trip at USD 80 a person, with a basic Chivay hotel, two lunches, a dinner and a breakfast; the Colca tourist ticket at S/70, the La Calera hot springs at S/15 and Santa Catalina at S/50), it costs about **S/2,400, S/3,330 or S/6,550 a person**.",
+   "sentence": "Priced the same way (four Arequipa nights at Hotel del Sur from S/120, Hotel Santa Marta from S/190 or Casa Andina Premium Arequipa at about USD 156; Lo'kanta and set lunches; the bottom, middle and top of KAYAK's typical USD 104-156 return to Arequipa, where SKY's basic March 2027 returns start at USD 92; Puno Tours' two-day Colca trip at USD 80 a person, with a basic Chivay hotel, two lunches, a dinner and a breakfast; the Colca tourist ticket at S/70, the La Calera hot springs at S/15 and Santa Catalina at S/50), it costs about **S/2,390, S/3,330 or S/6,550 a person**.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Lima-LIM/Arequipa-AQP",
    "evidence": "Round-trip flights from Lima to Arequipa typically range from $104 to $156",
-   "note": "Hotel del Sur \"Desde S/. 120.00\"; Santa Marta S/190 matrimonial; KAYAK Casa Andina Premium average weeknight $156; SKY Mar 2027 from USD 92; Puno Tours two-day USD 80 with Chivay hotel, two lunches, dinner show, breakfast; Colca S/70, La Calera S/15, Santa Catalina S/50. Recomputed with .work/expansion/peru/w1fix_cost.py (FX 3.47757 BCRP 26 Nov 2026): 2,397 / 3,332 / 6,553."
+   "note": "Recomputed with .work/precheck/peru/rc/cost_320.py (w1fix_cost.py with Metropolitano rides at S/3.20): eight rides at S/3.20: 2,394.2 / 3,328.9 / 6,550.2 -> 2,390 / 3,330 / 6,550; other inputs as checked earlier today."
   },
   {
    "id": "peru-trip-cost:e7d7905700ae",
@@ -9957,15 +9957,15 @@
    "note": "Recomputed with .work/expansion/peru/w1fix_cost.py (FX 3.47757 BCRP 26 Nov 2026): 320 / 460 / 860 with room, 230 / 300 / 500 without."
   },
   {
-   "id": "peru-trip-cost:9cbc09788de6",
+   "id": "peru-trip-cost:eb6047fba492",
    "slug": "peru-trip-cost",
    "path": "faqs[3].a",
-   "sentence": "Without the Machu Picchu train and ticket, ten days in Lima and Arequipa, with two days in the Colca Canyon, cost about S/2,400 a person on a budget, S/3,330 mid-range or S/6,550 in comfort, for two sharing and flying both ways.",
+   "sentence": "Without the Machu Picchu train and ticket, ten days in Lima and Arequipa, with two days in the Colca Canyon, cost about S/2,390 a person on a budget, S/3,330 mid-range or S/6,550 in comfort, for two sharing and flying both ways.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Lima-LIM/Arequipa-AQP",
    "evidence": "Round-trip flights from Lima to Arequipa typically range from $104 to $156",
-   "note": "Recomputed with .work/expansion/peru/w1fix_cost.py (FX 3.47757 BCRP 26 Nov 2026): 2,400 / 3,330 / 6,550 flying both ways."
+   "note": "Recomputed with .work/precheck/peru/rc/cost_320.py (w1fix_cost.py with Metropolitano rides at S/3.20): 2,390 / 3,330 / 6,550."
   },
   {
    "id": "peru-trip-cost:219fa067bd66",
@@ -12927,6 +12927,105 @@
    "source": "https://incarail.com/en/trains-to-machu-picchu",
    "evidence": "The First Class already includes the bus",
    "note": "Arithmetic right (40 + 66 + 120 + 42 + 163 ticket + 261 bus and train + 5 taxi = 697), but the ticket, train and taxi were not named, so the items did not add up to S/697 on the page; now named as 'the same ticket, train back and taxi'."
+  },
+  {
+   "id": "first-trip-peru:ed50e3f779ed",
+   "slug": "first-trip-peru",
+   "path": "sections[6].paragraphs[2]",
+   "sentence": "The Lima and Arequipa route, with the Colca, costs about S/2,400, S/3,330 or S/6,550 a person.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Lima-Arequipa budget total recomputed with Metropolitano rides at S/3.20 (trunk only, as in lima): 2,394.2 -> S/2,390."
+  },
+  {
+   "id": "peru-trip-cost:602d8f6658ac",
+   "slug": "peru-trip-cost",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n|---|---:|---:|---:|\n| Budget | S/3,170 (GBP 700) | S/6,340 (GBP 1,390) | S/1,790 |\n| Mid-range | S/4,610 (GBP 1,010) | S/9,230 (GBP 2,030) | S/3,250 |\n| Comfort | S/8,650 (GBP 1,900) | S/17,300 (GBP 3,800) | S/7,310 |",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Metropolitano at S/3.20: comfort for two 17,293.6 -> S/17,290; mid GBP for two 2,024.9 -> 2,020."
+  },
+  {
+   "id": "peru-trip-cost:9a5a446abf1e",
+   "slug": "peru-trip-cost",
+   "path": "sections[2].bullets[2]",
+   "sentence": "**Getting around, about S/2,220.**",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Budget getting around for two 2,214.4 at S/3.20 a ride -> S/2,210."
+  },
+  {
+   "id": "peru-trip-cost:34e00759690f",
+   "slug": "peru-trip-cost",
+   "path": "sections[2].bullets[2]",
+   "sentence": "The Lima–Cusco return at about USD 89 each (S/620 for two); Inca Rail's Voyager from Ollantaytambo (USD 62), the CONSETTUR bus up and down (USD 24) and the bus and train back to Cusco (from USD 75), S/1,120 for two; the Airport Express four times each (S/15); four Metropolitano rides each (about S/3.50); a car from Cusco airport by way of Pisac to Ollantaytambo and another for Moray and Maras (about S/150 each); and two taxis in Cusco (about S/10 and S/20).",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Metropolitano ride S/3.20 trunk only, not the S/3.50 integrated feeder fare."
+  },
+  {
+   "id": "peru-trip-cost:526dbeb4cb13",
+   "slug": "peru-trip-cost",
+   "path": "sections[3].bullets[2]",
+   "sentence": "**Getting around, about S/2,470.**",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Mid getting around for two 2,464.8 at S/3.20 -> S/2,460."
+  },
+  {
+   "id": "peru-trip-cost:3897dcdb541c",
+   "slug": "peru-trip-cost",
+   "path": "sections[4].title",
+   "sentence": "Comfort: about S/17,300 for two",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Comfort for two 8,646.8 x 2 = 17,293.6 -> S/17,290."
+  },
+  {
+   "id": "peru-trip-cost:e52fd42757a3",
+   "slug": "peru-trip-cost",
+   "path": "sections[6].paragraphs[1]",
+   "sentence": "| Level | Per person, GBP | For two, GBP |\n|---|---:|---:|\n| Budget | 1,400-1,750 | 2,790-3,490 |\n| Mid-range | 1,710-2,060 | 3,430-4,130 |\n| Comfort | 2,600-2,950 | 5,200-5,900 |",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Mid for two GBP 2,020 + 1,400/2,100 = 3,420-4,120."
+  },
+  {
+   "id": "peru-trip-cost:672841ce00b4",
+   "slug": "peru-trip-cost",
+   "path": "sections[6].paragraphs[2]",
+   "sentence": "Priced the same way (four Arequipa nights at Hotel del Sur from S/120, Hotel Santa Marta from S/190 or Casa Andina Premium Arequipa at about USD 156; Lo'kanta and set lunches; the bottom, middle and top of KAYAK's typical USD 104-156 return to Arequipa, where SKY's basic March 2027 returns start at USD 92; Puno Tours' two-day Colca trip at USD 80 a person, with a basic Chivay hotel, two lunches, a dinner and a breakfast; the Colca tourist ticket at S/70, the La Calera hot springs at S/15 and Santa Catalina at S/50), it costs about **S/2,400, S/3,330 or S/6,550 a person**.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Budget Lima-Arequipa 2,394.2 -> S/2,390 with eight rides at S/3.20."
+  },
+  {
+   "id": "peru-trip-cost:9cbc09788de6",
+   "slug": "peru-trip-cost",
+   "path": "faqs[3].a",
+   "sentence": "Without the Machu Picchu train and ticket, ten days in Lima and Arequipa, with two days in the Colca Canyon, cost about S/2,400 a person on a budget, S/3,330 mid-range or S/6,550 in comfort, for two sharing and flying both ways.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+   "evidence": "Solo bus troncal: S/3,20",
+   "note": "Budget Lima-Arequipa -> S/2,390."
   }
  ],
  "updated": "2026-12-02"
