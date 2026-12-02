@@ -3720,76 +3720,65 @@
    "note": "Feijoada e pratos com peixe, Saturday lunch tradition."
   },
   {
-   "id": "brazil-trip-cost:57fbfc91d734",
+   "id": "brazil-trip-cost:4c076af1de8f",
    "slug": "brazil-trip-cost",
    "path": "description",
-   "sentence": "Ten days in Rio and São Paulo for two, nine hotel nights included: about R$3,460 a person on a budget, R$5,670 mid-range or R$8,800 in comfort.",
+   "sentence": "Ten days in Rio and São Paulo for two, nine hotel nights included: about R$3,330 a person on a budget, R$5,710 mid-range or R$9,000 in comfort.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
    "evidence": "R$ 230,00 a diária",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:1bfbed39fb7d",
+   "id": "brazil-trip-cost:83b57704be08",
    "slug": "brazil-trip-cost",
    "path": "answer",
-   "sentence": "Ten days in Rio and São Paulo cost about **R$3,460 per person on a budget**, **R$5,670 mid-range** or **R$8,800 in comfort**, for two people sharing a room, before the international flight.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
-   "evidence": "R$ 230,00 a diária",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
-  },
-  {
-   "id": "brazil-trip-cost:f3d485191dd6",
-   "slug": "brazil-trip-cost",
-   "path": "answer",
-   "sentence": "That is about £480, £780 or £1,210 each.",
+   "sentence": "Ten days in Rio and São Paulo, five nights in Botafogo and four in Paraíso, cost about **R$3,330 per person on a budget**, **R$5,710 mid-range** or **R$9,000 in comfort**, for two people sharing a room, before the international flight: about £460, £790 or £1,240 each.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
    "evidence": "<Cube currency='BRL' rate='6.0606'/>",
-   "note": "GBP 0.83543 same file; BRL per GBP 7.2545. Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106. 5 Botafogo + 4 Paraíso nights."
   },
   {
-   "id": "brazil-trip-cost:701a30478bca",
+   "id": "brazil-trip-cost:ee9e3aa20683",
    "slug": "brazil-trip-cost",
    "path": "answer",
-   "sentence": "It covers nine hotel nights, three meals a day, the Galeão airport taxi, the Rio–São Paulo flight, metro rides in both cities, Corcovado, Sugarloaf, the Museu do Amanhã, an eSIM each and a 10% buffer.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://parquenacionaldatijuca.rio/como-visitar-o-corcovado/",
-   "evidence": "Adultos: R$ 132,00",
-   "note": "List of model items; each priced in the level bullets (Res. 3898 taxi, KAYAK SDU-CGH fare, MetrôRio, Metrô SP, Bondinho, Museu do Amanhã, Claro flex pass, 10% buffer)."
-  },
-  {
-   "id": "brazil-trip-cost:e570d00486ac",
-   "slug": "brazil-trip-cost",
-   "path": "answer",
-   "sentence": "Without the rooms it is about R$2,550, 3,630 or 5,890 a person.",
+   "sentence": "A week, three nights in each city, costs about R$2,590, 4,230 or 6,500.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
    "evidence": "R$ 230,00 a diária",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:e91e936ea962",
+   "id": "brazil-trip-cost:3e0f03392b97",
    "slug": "brazil-trip-cost",
    "path": "answer",
-   "sentence": "Two prices to know: the official van to the Christ statue costs **R$132** an adult from Largo do Machado or Copacabana, and the Sugarloaf cable car **from R$210**.",
+   "sentence": "That covers rooms, meals, local transport, the domestic flight, the sights, an eSIM and a 10% buffer.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.claro.com.br/celular/flex/flex-pass-english",
+   "evidence": "\"price\":\"R$ 44,90\"",
+   "note": "Items of the model, each priced in the level bullets."
+  },
+  {
+   "id": "brazil-trip-cost:5807bedf8079",
+   "slug": "brazil-trip-cost",
+   "path": "answer",
+   "sentence": "Two prices to know: the official van to the Christ statue costs **R$132** an adult and the Sugarloaf cable car **from R$210**.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://parquenacionaldatijuca.rio/como-visitar-o-corcovado/",
-   "evidence": "Adultos: R$ 132,00",
-   "note": "Largo do Machado ou Copacabana van; Bondinho \"from R$ 210\"."
+   "source": "https://bondinho.com.br/en/ingresso-bondinho",
+   "evidence": "A whole day to experience Rio to the fullest, from R$ 210.",
+   "note": "Corcovado van \"Adultos: R$ 132,00\" (Tijuca park page)."
   },
   {
-   "id": "brazil-trip-cost:11c13c9a5b93",
+   "id": "brazil-trip-cost:4760c9b4146b",
    "slug": "brazil-trip-cost",
    "path": "answer",
-   "sentence": "Book the Rio–São Paulo flight and the five Rio nights first.",
+   "sentence": "Book the Rio–São Paulo flight and the Rio nights first.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
@@ -3819,15 +3808,15 @@
    "note": "Model definition; matches brazil-10-days hotelBases (5 + 4)."
   },
   {
-   "id": "brazil-trip-cost:f8b3e3b7d319",
+   "id": "brazil-trip-cost:2e28c766b7be",
    "slug": "brazil-trip-cost",
    "path": "season",
-   "sentence": "Priced for an ordinary week between May and November, outside public holidays, Christmas, New Year and Carnival.",
+   "sentence": "Priced for an ordinary week between May and August, outside public holidays, Christmas, New Year and Carnival.",
    "kind": "date",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Model definition."
+   "note": "Model scope."
   },
   {
    "id": "brazil-trip-cost:4e2dc6b2c7a6",
@@ -3852,48 +3841,59 @@
    "note": "Box text."
   },
   {
-   "id": "brazil-trip-cost:93df89e8105a",
+   "id": "brazil-trip-cost:359ecdbe6432",
    "slug": "brazil-trip-cost",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n| --- | ---: | ---: | ---: |\n| Budget | R$3,460 (£480) | R$6,910 (£950) | R$1,820 |\n| Mid-range | R$5,670 (£780) | R$11,340 (£1,560) | R$4,080 |\n| Comfort | R$8,800 (£1,210) | R$17,610 (£2,430) | R$5,830 |",
+   "sentence": "| Level | Ten days, per person | Ten days, for two | Rooms in it, for two | Seven days, per person |\n| --- | ---: | ---: | ---: | ---: |\n| Budget | R$3,330 (£460) | R$6,660 (£920) | R$1,820 | R$2,590 (£360) |\n| Mid-range | R$5,710 (£790) | R$11,430 (£1,580) | R$4,080 | R$4,230 (£580) |\n| Comfort | R$9,000 (£1,240) | R$18,000 (£2,480) | R$5,830 | R$6,500 (£900) |",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
-   "evidence": "R$ 230,00 a diária",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited. Rooms for two: 5x180+4x230=1,820; 5x520+4x370=4,080; 5x710+4x570=5,830."
+   "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+   "evidence": "<Cube currency='GBP' rate='0.83543'/>",
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106. Rooms 1,820 / 4,080 / 5,830; seven-day pp 2,594 / 4,226 / 6,505 -> £358 / £583 / £897."
   },
   {
-   "id": "brazil-trip-cost:bfaa72dc0a30",
+   "id": "brazil-trip-cost:79120d7fc501",
    "slug": "brazil-trip-cost",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "These totals cover ten days for two sharing a room: nine hotel nights, three meals a day with drinks, the taxi from Galeão airport, the flight from Rio to São Paulo with the taxis at either end, metro rides in both cities and the train to Guarulhos for the flight home, the Corcovado van, the Sugarloaf cable car and the Museu do Amanhã, a Claro eSIM each and a 10% buffer for tips, snacks and small extras.",
+   "sentence": "These totals are for two sharing a room: the hotel nights, three meals a day with drinks, the airport taxis, the Rio–São Paulo flight, metro, bus and tram rides, Corcovado, Sugarloaf, the Museu do Amanhã, a Claro eSIM each and a 10% buffer for tips and extras, added to everything except the rooms.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.claro.com.br/celular/flex/flex-pass-english",
    "evidence": "\"price\":\"R$ 44,90\"",
-   "note": "Items of the model, each priced in the level bullets; buffer 10% on all but rooms per the calc script."
+   "note": "Model items as in the calc script: buffer 10% on all but rooms."
   },
   {
-   "id": "brazil-trip-cost:ec5ee5779ff3",
+   "id": "brazil-trip-cost:804a2f2d7226",
    "slug": "brazil-trip-cost",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "Spread over ten days, that is about R$350, 570 or 880 a day per person with the room, or R$250, 360 or 590 without it.",
+   "sentence": "Ten days come to about R$330, 570 or 900 a day per person with the room, or R$240, 370 or 610 without it.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
    "evidence": "R$ 230,00 a diária",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:02d40faa293a",
+   "id": "brazil-trip-cost:2ac53d884929",
+   "slug": "brazil-trip-cost",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "The seven-day trip uses the same hotels, meals and fares, and flies on day 4, a Friday: MASP is free that evening from 18:00, so its R$85 ticket is not counted.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://masp.org.br/visite",
+   "evidence": "SEXTA GRATUITA B3: Todas as sextas-feiras a partir das 18h até 21h",
+   "note": "\"INTEIRA: R$ 85,00\"; calc script 7d model 3 Rio nights from Tuesday, so the flight is day 4, a Friday. Added by the checker: the seven-day model has no Tuesday in São Paulo."
+  },
+  {
+   "id": "brazil-trip-cost:5e36fc6656cd",
    "slug": "brazil-trip-cost",
    "path": "sections[0].paragraphs[3]",
-   "sentence": "| For two (R$) | Budget | Mid-range | Comfort |\n| --- | ---: | ---: | ---: |\n| Rooms, nine nights | 1,820 | 4,080 | 5,830 |\n| Food and drinks, ten days | 2,790 | 4,390 | 8,120 |\n| Getting around | 990 | 1,350 | 1,730 |\n| Sights | 760 | 760 | 760 |\n| eSIMs | 90 | 90 | 90 |\n| 10% for tips and extras | 460 | 660 | 1,070 |\n| Total | 6,910 | 11,340 | 17,610 |",
+   "sentence": "| For two (R$) | Budget | Mid-range | Comfort |\n| --- | ---: | ---: | ---: |\n| Rooms, nine nights | 1,820 | 4,080 | 5,830 |\n| Food and drinks | 2,510 | 4,430 | 8,440 |\n| Getting around | 1,030 | 1,390 | 1,770 |\n| Sights | 760 | 760 | 760 |\n| eSIMs | 90 | 90 | 90 |\n| 10% for tips and extras | 440 | 670 | 1,110 |\n| Total | 6,660 | 11,430 | 18,000 |",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://riorestaurante.com.br/",
-   "evidence": "Rodízio Pizzas: Com acesso a mesa de Buffet",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited. Food for two 2,786 / 4,395 / 8,119; getting around 992 / 1,352 / 1,732; sights 764; eSIM 89.80; buffer 463 / 660 / 1,070. Rounded parts sum within R$10 of the totals."
+   "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
+   "evidence": "R$ 230,00 a diária",
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106. Rounded parts sum within R$10 of the totals."
   },
   {
    "id": "brazil-trip-cost:a483636d18f9",
@@ -3907,10 +3907,10 @@
    "note": "ECB file of 2026-12-01: BRL 6.0606, GBP 0.83543 per EUR, so about R$7.25 per pound."
   },
   {
-   "id": "brazil-trip-cost:06be80d14c86",
+   "id": "brazil-trip-cost:6c8173e78463",
    "slug": "brazil-trip-cost",
    "path": "sections[0].paragraphs[4]",
-   "sentence": "Figures are rounded to R$10 and £10.",
+   "sentence": "Figures are rounded to R$10 and £10, so a column may differ from its total by R$10.",
    "kind": "price",
    "verdict": "general",
    "source": "",
@@ -3918,10 +3918,10 @@
    "note": "Rounding note."
   },
   {
-   "id": "brazil-trip-cost:4e07ef34e73c",
+   "id": "brazil-trip-cost:67ff12b9bf02",
    "slug": "brazil-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Two adults follow the ten-day route, starting on a Tuesday.",
+   "sentence": "The model is a ten-day route for two adults, starting on a Tuesday.",
    "kind": "date",
    "verdict": "general",
    "source": "",
@@ -3929,142 +3929,98 @@
    "note": "Model; brazil-10-days starts on a Tuesday."
   },
   {
-   "id": "brazil-trip-cost:f39e2d1108c3",
+   "id": "brazil-trip-cost:88b895ac73dc",
    "slug": "brazil-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "They land at Rio's Galeão international airport (GIG) on day 1 and take a prepaid taxi to Botafogo, a neighbourhood on the bay between the centre and Copacabana with its own metro station.",
+   "sentence": "On day 6 they fly from Santos Dumont (SDU), the city airport, to Congonhas (CGH); both sit close to the hotels.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.metrorio.com.br/como-pagar/meios-e-tarifas",
-   "evidence": "Cardeal Arcoverde / Copacabana",
-   "note": "Line 1: Flamengo, Botafogo, Cardeal Arcoverde (Copacabana); Res. 3898 prepaid Galeão-Botafogo row."
+   "source": "https://www.normasbrasil.com.br/norma/resolucao-3898-2026-rio-de-janeiro_489210.html",
+   "evidence": "Convencional - Tom Jobim",
+   "note": "Res. 3898 Santos Dumont table: Botafogo R$47, the shortest fare in the table; Congonhas to Paraíso about R$60 by meter (estimate in text). Model choice; brazil-10-days still flies GIG-GRU."
   },
   {
-   "id": "brazil-trip-cost:108e2ba890b5",
+   "id": "brazil-trip-cost:4f5c02247c02",
    "slug": "brazil-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Canada advises using only authorised taxis, reputable ride services or hotel transfers to and from Galeão, and avoiding buses; the prepaid taxi counter in arrivals fits that advice.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/brazil",
-   "evidence": "only use authorized taxis, reputable ride-sharing services or transfers arranged by hotels or trusted organizations",
-   "note": "\"avoid public transportation, particularly buses\" under the Rio international airport heading; Res. 3898 Art. 3: prepaid table only with a voucher bought at the counter."
-  },
-  {
-   "id": "brazil-trip-cost:cc7fb5ae0ea2",
-   "slug": "brazil-trip-cost",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "On day 6 they fly from Santos Dumont (SDU), the city airport, to Congonhas (CGH) in São Paulo.",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Model choice (SDU-CGH). Note: brazil-10-days still flies GIG-GRU on day 6; reported to the orchestrator."
-  },
-  {
-   "id": "brazil-trip-cost:05004123044a",
-   "slug": "brazil-trip-cost",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "Four nights in Paraíso, close to Avenida Paulista, cover MASP on its free Tuesday, Liberdade, the Mercado Municipal and Ibirapuera.",
+   "sentence": "Four nights in Paraíso, near Avenida Paulista, cover MASP on its free Tuesday, Liberdade, the Mercado Municipal and Ibirapuera, and on day 10 the metro and the CPTM airport train reach Guarulhos (GRU).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://masp.org.br/visite",
    "evidence": "TERÇA GRÁTIS NUBANK: das 10h às 20h",
-   "note": "Day 8 of the ten-day route is a Tuesday."
+   "note": "Day 8 is a Tuesday; GRU station on CPTM Line 13 (GRU page)."
   },
   {
-   "id": "brazil-trip-cost:61477f7f61ca",
-   "slug": "brazil-trip-cost",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "On day 10 the metro and the CPTM airport train take them to Guarulhos (GRU) for the flight home.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.gru.com.br/pt/passageiro/como-chegar-sair/trem",
-   "evidence": "A Estação Aeroporto–Guarulhos faz parte da linha 13-Jade da Companhia Paulista De Trens Metropolitanos – CPTM.",
-   "note": "Metrô SP QR ticket valid on metro and CPTM."
-  },
-  {
-   "id": "brazil-trip-cost:7ac435054898",
+   "id": "brazil-trip-cost:86e150d493e3",
    "slug": "brazil-trip-cost",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The four other hotels are priced from their KAYAK Brazil pages, which show the cheapest and the dearest room booked through KAYAK over the previous two weeks; we take the middle of that range.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-ibis-Rio-de-Janeiro-Botafogo.712221.ksp",
-   "evidence": "O quarto mais barato no ibis Rio de Janeiro Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 455, enquanto que o mais caro, R$ 583.",
-   "note": "Booking-site page used only for this hotel's own rate."
-  },
-  {
-   "id": "brazil-trip-cost:b9a00cc1511f",
-   "slug": "brazil-trip-cost",
-   "path": "sections[1].paragraphs[1]",
-   "sentence": "The model is an ordinary week between May and November, Rio's drier months, outside public holidays, Christmas, New Year and Carnival (the 2027 Rio parades are on 7, 8 and 9 February); for those weeks, price the rooms for your own dates before you rely on these totals.",
+   "sentence": "The model is an ordinary week between May and August, the drier months in both cities; for public holidays, Christmas, New Year and Carnival (the 2027 Rio parades are on 7, 8 and 9 February), price the rooms for your own dates.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://liesa.org.br/noticias/260818-faq-ingressoss.html",
    "evidence": "domingo, segunda e terça de Carnaval: 7, 8 e 9 de fevereiro de 2027",
-   "note": "Model definition and advice otherwise."
+   "note": "INMET 1991-2020: São Paulo May-Aug 66.3/59.7/48.4/32.3 mm; Rio Alto da Boa Vista 180.8/154.1/179.9/150.5 against an annual 2,414.8 (monthly mean 201)."
   },
   {
-   "id": "brazil-trip-cost:782b46ee9b92",
+   "id": "brazil-trip-cost:dd0bc142fc81",
    "slug": "brazil-trip-cost",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "Riô charges drinks separately and lists no drink prices, so Rio drinks are priced from Fogo de Chão's Botafogo menu: bottled water R$16, a soft drink R$18, a fresh juice R$23.",
+   "sentence": "Where a menu lists no drinks, they cost R$13 on a budget (Espetto Carioca's small draught beer) and R$18 for a soft drink or R$23 for a juice above it (Fogo de Chão's prices).",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://media.fogodechao.com.br/wp-content/uploads/2026/03/04135556/CARDAPIO-ENTRADA-Botafogo_DIGITAL.pdf",
-   "evidence": "ÁGUA MINERAL                                               16",
-   "note": "REFRIGERANTE 18; SUCO NATURAL 23. Riô: \"Refill de Refrigerantes,Drinks e Chopp (São cobrados adicionalmente ao rodízio)\", no drink prices on its page."
+   "source": "https://diariodorio.com/onde-comer-bem-e-barato-no-carnaval-do-rio-roteiro-de-pit-stops-rapidos-para-a-folia",
+   "evidence": "chope tulipa a partir de R$ 13",
+   "note": "Fogo de Chão menu: REFRIGERANTE 18, SUCO 23."
   },
   {
-   "id": "brazil-trip-cost:63059b7f5584",
+   "id": "brazil-trip-cost:63cdf56a548d",
    "slug": "brazil-trip-cost",
-   "path": "sections[1].paragraphs[2]",
-   "sentence": "Rio breakfasts are priced at R$30 each, the amount Hotel Americano in Lapa adds to a room for breakfast; the two cheaper São Paulo hotels include breakfast.",
+   "path": "sections[1].paragraphs[3]",
+   "sentence": "HMG Rio serves its guests breakfast every day and lists no charge for it, and the two cheaper São Paulo hotels include it.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://redehmg.com.br/hmg-en/",
+   "evidence": "We offer private suites, a public lounge and a delicious breakfast that is served daily.",
+   "note": "FAQ lists a R$35 shower charge and parking, none for breakfast; Hotel Paraíso \"Café da Manhã : Sim\"; Pousada Valparaíso \"Diária Com Café Da Manhã\"."
+  },
+  {
+   "id": "brazil-trip-cost:fb79347ce3da",
+   "slug": "brazil-trip-cost",
+   "path": "sections[1].paragraphs[3]",
+   "sentence": "The ibis, the Novotel and the Mercure show no breakfast price on their own pages, so mid-range allows R$30 a morning, what Hotel Americano in Lapa charges to add breakfast, and comfort R$82, a tapioca, a café com leite and a juice from the InterContinental São Paulo's breakfast menu.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.hotelamericano.com.br/tarifas",
    "evidence": "Para diárias com café da manhã, acrescentar R$30,00 por pessoa.",
-   "note": "Hotel Paraíso \"Café da Manhã : Sim\"; Pousada Valparaíso \"Diária Com Café Da Manhã\"."
+   "note": "Accor page for the ibis Botafogo lists \"Breakfast\" with no price; InterContinental menu Tapioca R$42, café com leite R$17, suco R$23 = 82."
   },
   {
-   "id": "brazil-trip-cost:dced2497206c",
+   "id": "brazil-trip-cost:a4bd4d684422",
    "slug": "brazil-trip-cost",
-   "path": "sections[1].paragraphs[3]",
-   "sentence": "The totals include no visa fee.",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Model scope."
-  },
-  {
-   "id": "brazil-trip-cost:860cbcd41c3a",
-   "slug": "brazil-trip-cost",
-   "path": "sections[1].paragraphs[3]",
-   "sentence": "British passport holders can visit for up to 90 days as tourists without a visa; since 10 April 2025, US, Canadian and Australian passport holders need an e-visa, US$80.90 each (about R$450), which the entry guide explains, with the rules for EU and other passports.",
+   "path": "sections[1].paragraphs[4]",
+   "sentence": "No visa fee is counted: since 10 April 2025, US, Canadian and Australian passport holders need an e-visa, US$80.90 each (about R$450); British and most EU travellers need none.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.gov.br/mre/pt-br/consulado-sao-francisco/electronic-visitor-visa-e-visa",
    "evidence": "E-visa fee payment (US$ 80.90)",
-   "note": "Since April 10th, 2025 line same page; UK 90 days; 80.90 x PTAX 5.5686 = R$450.5."
+   "note": "80.90 x PTAX 5.5686 = R$450.5; UK visa-free 90 days."
   },
   {
-   "id": "brazil-trip-cost:a5a87e1a6ff4",
+   "id": "brazil-trip-cost:c6fe9edd1fa2",
    "slug": "brazil-trip-cost",
    "path": "sections[2].title",
-   "sentence": "Budget: about R$6,910 for two",
+   "sentence": "Budget: about R$6,660 for two",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
    "evidence": "R$ 230,00 a diária",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:d3bcfa58b63e",
+   "id": "brazil-trip-cost:c10cb8412bee",
    "slug": "brazil-trip-cost",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "This level means a simple guesthouse and a family hotel, weighed lunches and pizza rodízios in Rio, noodles and sandwiches in São Paulo, and the lowest typical fare.",
+   "sentence": "This level means a simple guesthouse, a family hotel, weighed lunches and pizza rodízios, lamen and sandwiches, and the lowest typical fare.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://riorestaurante.com.br/",
@@ -4083,70 +4039,92 @@
    "note": "5 x 180 + 4 x 230 = 1,820."
   },
   {
-   "id": "brazil-trip-cost:6035e3127b98",
+   "id": "brazil-trip-cost:9e1b01e465aa",
    "slug": "brazil-trip-cost",
    "path": "sections[2].bullets[0]",
-   "sentence": "Five nights at HMG Rio on Rua São Clemente, a simple guesthouse by Botafogo beach (about R$180 a night), and four at Hotel Paraíso on Rua Rafael de Barros, R$230 a night for a standard double with breakfast on its own site.",
+   "sentence": "Five nights at HMG Rio on Rua São Clemente, a simple guesthouse a few minutes from the Botafogo beachfront (about R$180 a night), and four at Hotel Paraíso on Rua Rafael de Barros, R$230 a night for a standard double with breakfast on its own site.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Ace-Suites-Inn-Rio.400218.ksp",
    "evidence": "O quarto mais barato no Hmg Suites Inn Budget Rio encontrado no KAYAK nas últimas 2 semanas custava R$ 183",
-   "note": "Address \"Rua São Clemente, 23\"; landmark \"Praia de Botafogo\". Hotel Paraíso own page \"R$ 230,00 a diária\", breakfast yes. Booking-site page used only for this hotel's own rate."
+   "note": "Address \"Rua São Clemente, 23\"; nearest landmark Praia de Botafogo; Hotel Paraíso own page \"R$ 230,00 a diária\", Rua Rafael de Barros 52. Booking-site page used only for this hotel's own rate; KAYAK says 'encontrado no KAYAK' (found), so 'booked' was changed to 'found' throughout."
   },
   {
-   "id": "brazil-trip-cost:cac539330221",
+   "id": "brazil-trip-cost:cbe6ce187a7c",
    "slug": "brazil-trip-cost",
    "path": "sections[2].bullets[1]",
-   "sentence": "**Food, about R$2,790.**",
+   "sentence": "**Food, about R$2,510.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://riorestaurante.com.br/",
    "evidence": "Rodízio Pizzas: Com acesso a mesa de Buffet",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:fbe5cfc4960b",
+   "id": "brazil-trip-cost:5f9ff53de05f",
    "slug": "brazil-trip-cost",
    "path": "sections[2].bullets[1]",
-   "sentence": "In Rio, about R$140 a day each: breakfast (R$30), a 400 g plate from Riô's lunch buffet, sold by weight at R$89.90 a kilo on weekdays and R$109.90 at weekends, its evening rodízio of pizzas with access to the buffet (R$54.90 Tuesday to Thursday, R$64.90 Friday to Sunday) and about R$16 for a drink, Fogo de Chão's price for water.",
+   "sentence": "In Rio, about R$120 a day each.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://riorestaurante.com.br/",
-   "evidence": "Rodízio Pizzas: Com acesso a mesa de Buffet",
-   "note": "Lunch \"SEG — SEX R$ 89,90 / kg\", \"SÁB · DOM · FERIADOS R$ 109,90 / kg\"; rodízio \"Terça a Quinta ... R$ 54 ,90\", \"SEXTA, SÁBADO ... DOMINGO E FERIADOS ... R$ 64 ,90\"; Fogo de Chão \"ÁGUA MINERAL 16\". Day: 30 + 0.4x91.90 + 58.90 + 16 = 142."
+   "source": "https://diariodorio.com/onde-comer-bem-e-barato-no-carnaval-do-rio-roteiro-de-pit-stops-rapidos-para-a-folia",
+   "evidence": "como o espeto de carne (R$ 21) e o de frango com bacon (R$ 21)",
+   "note": "Rio day 120.88 in the calc script."
   },
   {
-   "id": "brazil-trip-cost:89ae05e5be03",
+   "id": "brazil-trip-cost:f6c65c1855db",
    "slug": "brazil-trip-cost",
    "path": "sections[2].bullets[1]",
-   "sentence": "In São Paulo, about R$130 a day: a shoyu lamen at Momo Lamen (R$53) with water (R$8), Ponto Chic's Bauru, the roast beef and melted cheese sandwich born at Ponto Chic (R$49.90), with a soft drink (R$9.90), and a coffee (R$9.38).",
+   "sentence": "Lunch is a 400 g plate from Riô's weighed buffet (R$89.90 a kilo on weekdays) on three days and, on the two beach days, two skewers of beef or chicken at Espetto Carioca, opposite Rua República do Peru (R$21 each in February 2026).",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://2eaf6e11-d0ac-4291-9730-25a50ce25a40.usrfiles.com/ugd/2eaf6e_7fbe97c7fabb464488fc106f94f59f04.pdf",
-   "evidence": "nome de BAURU para o sanduíche inventado por Casimiro Pinto",
-   "note": "\"076 Bauru ao Ponto Chic 49,90\" with rosbife and queijos fundidos; can 9,90; \"329 Tradicional da Fazenda 9,38\" under Café; Momo shoyu R$ 53.00, água R$ 8.00. Day 130.18."
+   "source": "https://diariodorio.com/onde-comer-bem-e-barato-no-carnaval-do-rio-roteiro-de-pit-stops-rapidos-para-a-folia",
+   "evidence": "como o espeto de carne (R$ 21) e o de frango com bacon (R$ 21)",
+   "note": "\"em frente à Rua República do Peru\"; article dated 12 Feb 2026 (Carnival 13-17 Feb); Riô \"SEG — SEX R$ 89,90 / kg\"."
   },
   {
-   "id": "brazil-trip-cost:5f187943438b",
+   "id": "brazil-trip-cost:90bcdb02c65d",
+   "slug": "brazil-trip-cost",
+   "path": "sections[2].bullets[1]",
+   "sentence": "Dinner is Riô's pizza rodízio with the buffet (R$54.90 Tuesday to Thursday) three times and twice the Tap Burger with fries at Rio Tap Beer House on Travessa dos Tamoios (R$58.90), with two R$13 drinks a day.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://diariodorio.com/copa-do-mundo-2026-os-melhores-lugares-para-assistir-aos-jogos-em-teloes-no-rio-de-janeiro/",
+   "evidence": "Tap Búrguer 4.0 (R$ 58,90)",
+   "note": "Fries included in the dish; Riô rodízio Terça a Quinta R$54,90; chope R$13 (Espetto)."
+  },
+  {
+   "id": "brazil-trip-cost:2d94ca76977b",
+   "slug": "brazil-trip-cost",
+   "path": "sections[2].bullets[1]",
+   "sentence": "In São Paulo, about R$130 a day: one meal at Momo Lamen on Rua dos Estudantes, a shoyu lamen (R$53) with water (R$8), one at Ponto Chic on Praça Oswaldo Cruz, the Bauru, the roast beef and melted cheese sandwich born at Ponto Chic (R$49.90), with a soft drink (R$9.90), and a coffee (R$9.38).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://momolamen.com.br/cardapio",
+   "evidence": "Servido apenas no almoço de Segunda à Sexta.",
+   "note": "Momo shoyu R$53, água R$8; Ponto Chic Bauru 49,90, lata 9,90, café 9,38, Praça Oswaldo Cruz 26. Day 130.18."
+  },
+  {
+   "id": "brazil-trip-cost:837a4d9061fd",
    "slug": "brazil-trip-cost",
    "path": "sections[2].bullets[2]",
-   "sentence": "**Getting around, about R$990.**",
+   "sentence": "**Getting around, about R$1,030.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.normasbrasil.com.br/norma/resolucao-3898-2026-rio-de-janeiro_489210.html",
    "evidence": "Convencional - Tom Jobim",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited. Per person: 50.50 + 63.20 + 23.50 + 280 + 30 + 48.60 = 495.80."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:7d11287c97c4",
+   "id": "brazil-trip-cost:9f21a1eb9722",
    "slug": "brazil-trip-cost",
    "path": "sections[2].bullets[2]",
-   "sentence": "The prepaid Galeão taxi to Botafogo (R$101 for the car), eight Rio metro rides each at R$7.90, about R$47 for the taxi to Santos Dumont (the prepaid fare for the same ride the other way), about R$280 each for the flight to Congonhas, about R$60 for the metered taxi to Paraíso (our estimate at São Paulo's R$6.55 flag fall and R$4.80 a kilometre), and nine São Paulo metro or train journeys each at R$5.40, the last of them to Guarulhos.",
+   "sentence": "The prepaid Galeão taxi to Botafogo (R$101 for the car), eight Rio metro rides each at R$7.90, the 513 bus from Botafogo metro to Sugarloaf and back and two rides on the VLT tram in the centre, at R$5 each, about R$47 for the taxi to Santos Dumont (the prepaid fare the other way), about R$280 each for the flight, about R$60 for the metered taxi to Paraíso (our estimate at R$6.55 flag fall and R$4.80 a kilometre), and nine São Paulo metro or train rides at R$5.40.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.normasbrasil.com.br/norma/resolucao-3898-2026-rio-de-janeiro_489210.html",
-   "evidence": "Convencional - Tom Jobim",
-   "note": "Botafogo row R$101 (tarifa 1); Santos Dumont table Botafogo R$47; SP taxi \"R$ 6,55\" flag fall and R$4,80/km (prefeitura); MetrôRio R$7,90; Metrô SP R$5,40; KAYAK typical R$274-654."
+   "source": "https://rioonibus.com/tarifa/",
+   "evidence": "Tarifa Atual R$ 5,00",
+   "note": "Bus fare now on the operators' own page (Diário do Rio kept for the decree date); VLT \"R$ 5,00 - valor unitário\"; 513 Urca - Metrô Botafogo (Bondinho page); Res. 3898 Botafogo R$101 and Santos Dumont-Botafogo R$47; MetrôRio R$7,90; SP taxi R$6,55 + R$4,80/km; Metrô SP R$5,40."
   },
   {
    "id": "brazil-trip-cost:eb96a0113478",
@@ -4193,37 +4171,48 @@
    "note": "20GB plan, \"15 days\" in the plan data; page text \"Available data allowances: 20GB, 30GB, or 40GB\"."
   },
   {
-   "id": "brazil-trip-cost:ef239517272f",
+   "id": "brazil-trip-cost:dd7cf06756ff",
    "slug": "brazil-trip-cost",
    "path": "sections[2].bullets[4]",
-   "sentence": "**Buffer, about R$460.**",
+   "sentence": "**Buffer, about R$440.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
    "evidence": "R$ 230,00 a diária",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:5405dc0a9b46",
+   "id": "brazil-trip-cost:16d8b58b4422",
+   "slug": "brazil-trip-cost",
+   "path": "sections[2].bullets[5]",
+   "sentence": "**Seven days, about R$5,190 for two**, with three nights at each hotel (R$1,230).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
+   "evidence": "R$ 230,00 a diária",
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106. Rooms 3x180 + 3x230 = 1,230."
+  },
+  {
+   "id": "brazil-trip-cost:a03d0ae9bbeb",
    "slug": "brazil-trip-cost",
    "path": "sections[3].title",
-   "sentence": "Mid-range: about R$11,340 for two",
+   "sentence": "Mid-range: about R$11,430 for two",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.pousadavalparaiso.com.br/tarifas/",
    "evidence": "Diária Com Café Da Manhã",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:c4318e0eaeaa",
+   "id": "brazil-trip-cost:ef096e2c1160",
    "slug": "brazil-trip-cost",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "This level means a chain hotel in Botafogo and a guesthouse with breakfast in Paraíso, two set lunches in Ipanema and two steakhouse dinners in Rio, a set lunch and a sit-down dinner each day in São Paulo, and a middle fare on the flight.",
+   "sentence": "This level means a chain hotel and a guesthouse, set lunches, two steakhouse dinners in Rio and a middle fare.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://diariodorio.com/gastronomia/2026/10/20/menu-executivo-no-rio-restaurantes-para-almocar-bem-durante-a-semana-a-partir-de-rs-62-na-zona-sul.html",
-   "evidence": "Servido de terça a sexta-feira, das 12h às 16h, o cardápio tem opções a partir de R$ 69.",
-   "note": "Level summary; Fogo de Chão menu; Momo teishoku weekday lunch; Ponto Chic."
+   "source": "https://media.fogodechao.com.br/wp-content/uploads/2026/03/04135556/CARDAPIO-ENTRADA-Botafogo_DIGITAL.pdf",
+   "evidence": "MESA DE SALADAS + FRALDINHA                                                  149",
+   "note": "Level summary."
   },
   {
    "id": "brazil-trip-cost:6b6507062540",
@@ -4248,48 +4237,48 @@
    "note": "Midpoint 519; Pousada Valparaíso \"Duplo Casal 1 Cama Casal R$ 370,00\", \"Diária Com Café Da Manhã\"; address Rua Apeninos 1102 per the source line. Booking-site page used only for this hotel's own rate."
   },
   {
-   "id": "brazil-trip-cost:c235c7e65662",
+   "id": "brazil-trip-cost:8331f1e337c3",
    "slug": "brazil-trip-cost",
    "path": "sections[3].bullets[1]",
-   "sentence": "**Food, about R$4,390.**",
+   "sentence": "**Food, about R$4,430.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://media.fogodechao.com.br/wp-content/uploads/2026/03/04135556/CARDAPIO-ENTRADA-Botafogo_DIGITAL.pdf",
    "evidence": "MESA DE SALADAS + FRALDINHA                                                  149",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:0a9183a7dbea",
+   "id": "brazil-trip-cost:a9d06d92bf06",
    "slug": "brazil-trip-cost",
    "path": "sections[3].bullets[1]",
-   "sentence": "In Rio, about R$230 a day each: breakfast; on three days a 500 g plate at Riô and on two weekdays the set lunch at Casa Magnólia on Rua Garcia d'Ávila in Ipanema, three courses for R$89, with a drink; three rodízio evenings at Riô and two dinners at Fogo de Chão in Botafogo, where the salad bar with a cut of fraldinha costs R$149, a soft drink R$18 and the optional service charge is 13%.",
+   "sentence": "In Rio, about R$240 a day each: breakfast (R$30); lunch twice at Casa Magnólia on Rua Garcia d'Ávila in Ipanema, three courses for R$89, once at Sobrado da Cidade on Rua do Rosário, near the CCBB, whose weekday set menu is R$86, and twice a 500 g plate at Riô; dinner three times at Riô's rodízio and twice at Fogo de Chão in Botafogo, where the salad bar with a cut of fraldinha costs R$149, a soft drink R$18 and the optional service charge is 13%.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://media.fogodechao.com.br/wp-content/uploads/2026/03/04135556/CARDAPIO-ENTRADA-Botafogo_DIGITAL.pdf",
-   "evidence": "MESA DE SALADAS + FRALDINHA                                                  149",
-   "note": "REFRIGERANTE 18; \"TAXA DE SERVIÇO 13% OPCIONAL NÃO INCLUSA\"; Casa Magnólia (Diário do Rio): \"Rua Garcia d’Ávila, 151\", entrada, prato principal e sobremesa, mains R$ 89. Day 231."
+   "source": "https://www.diariodorio.com/gastronomia/2026/09/04/sobrado-da-cidade-transforma-almoco-no-centro-em-um-mergulho-na-historia-do-rio.html",
+   "evidence": "com entrada, prato principal e sobremesa por R$ 86",
+   "note": "Rua do Rosário 34, \"a poucos passos do CCBB\"; Casa Magnólia Rua Garcia d’Ávila 151, three courses, mains R$89 (Diário do Rio 20 Oct); Fogo 149, soft drink 18, 13% optional; Hotel Americano R$30. Day 242."
   },
   {
-   "id": "brazil-trip-cost:8f568424a290",
+   "id": "brazil-trip-cost:92c6ee6fffce",
    "slug": "brazil-trip-cost",
    "path": "sections[3].bullets[1]",
-   "sentence": "In São Paulo, about R$200 a day: Momo Lamen's weekday teishoku set (R$68, with rice, miso soup, salad and fruit) or a R$63 black tonkotsu lamen on Sunday, with a juice (R$18), and dinner at Ponto Chic, a filet mignon Beirute sandwich (R$88.18) with a draught beer (R$19.90).",
+   "sentence": "In São Paulo, about R$200 a day: lunch on weekdays at Momo Lamen, its teishoku set (R$68, with rice, miso soup, salad and fruit) with a juice (R$18), and a black tonkotsu lamen (R$63) on its other evenings, and Ponto Chic's filet mignon Beirute sandwich (R$88.18) with a draught beer (R$19.90).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://momolamen.com.br/cardapio",
    "evidence": "Servido apenas no almoço de Segunda à Sexta.",
-   "note": "Teishoku R$ 68.00 with arroz, misoshiru, salada, frutas; Black Tonkotsu R$ 63.00; Sucos R$ 18.00; Ponto Chic \"341 Beirute de Filé Mignon 88,18\", chopp 19,90. Day 202."
+   "note": "Teishoku R$68 with arroz, misoshiru, salada, frutas; Black Tonkotsu 63; suco 18; Ponto Chic Beirute de Filé Mignon 88,18, chopp 19,90. Day 201."
   },
   {
-   "id": "brazil-trip-cost:112403f5d9d3",
+   "id": "brazil-trip-cost:964220f64e77",
    "slug": "brazil-trip-cost",
    "path": "sections[3].bullets[2]",
-   "sentence": "**Getting around, about R$1,350.**",
+   "sentence": "**Getting around, about R$1,390.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/voos/Rio-de-Janeiro-SDU/Sao-Paulo-CGH",
    "evidence": "Preços típicos: R$ 274-R$ 654",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited. Per person 675.80 with a R$460 fare."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
    "id": "brazil-trip-cost:7806f7ba06cd",
@@ -4314,37 +4303,48 @@
    "note": "Sights 764, eSIMs 89.80 for two."
   },
   {
-   "id": "brazil-trip-cost:fd6baf38badc",
+   "id": "brazil-trip-cost:c6ee82406494",
    "slug": "brazil-trip-cost",
    "path": "sections[3].bullets[2]",
-   "sentence": "Buffer, about R$660.**",
+   "sentence": "Buffer, about R$670.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
    "evidence": "R$ 230,00 a diária",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:3d21e9095601",
+   "id": "brazil-trip-cost:17f96309512f",
+   "slug": "brazil-trip-cost",
+   "path": "sections[3].bullets[3]",
+   "sentence": "**Seven days, about R$8,450 for two**, with three nights at each hotel (R$2,670).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.pousadavalparaiso.com.br/tarifas/",
+   "evidence": "Diária Com Café Da Manhã",
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106. Rooms 3x520 + 3x370 = 2,670."
+  },
+  {
+   "id": "brazil-trip-cost:d076d1033ada",
    "slug": "brazil-trip-cost",
    "path": "sections[4].title",
-   "sentence": "Comfort: about R$17,610 for two",
+   "sentence": "Comfort: about R$18,000 for two",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Sao-Paulo-Hoteis-Mercure-Sao-Paulo-Grand-Plaza-Paulista-Hotel.183910.ksp",
    "evidence": "O quarto mais barato no Mercure São Paulo Grand Plaza Paulista encontrado no KAYAK nas últimas 2 semanas custava R$ 568",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:f5b4882a1231",
+   "id": "brazil-trip-cost:e52862fd327c",
    "slug": "brazil-trip-cost",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "This level means the upper hotels of our where-to-stay guide, a chef's set lunch and the full churrasco at Fogo de Chão on most Rio evenings, an à la carte hotel breakfast in São Paulo and a flexible fare.",
+   "sentence": "This level means the upper hotels of our where-to-stay guide, Le Cordon Bleu's restaurant and Fogo de Chão's full churrasco in Rio, and a flexible fare.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://media.fogodechao.com.br/wp-content/uploads/2026/03/04135556/CARDAPIO-ENTRADA-Botafogo_DIGITAL.pdf",
-   "evidence": "RODÍZIO COMPLETO                                                             249",
-   "note": "Level summary; Signatures executive menu (Diário do Rio); InterContinental breakfast menu. Rooms 5,830 of 17,605 = 33%."
+   "source": "https://www.cordonbleu.edu/signaturesrio/cardapio/pt-br",
+   "evidence": "Sopa de Cebola Gratinada com Queijo Gruyère",
+   "note": "Level summary; Fogo de Chão RODÍZIO COMPLETO 249."
   },
   {
    "id": "brazil-trip-cost:5fbba59ec23f",
@@ -4369,48 +4369,48 @@
    "note": "Midpoint 714; Mercure KAYAK R$568, address \"R. Leôncio De Carvalho, 201\". Booking-site page used only for this hotel's own rate."
   },
   {
-   "id": "brazil-trip-cost:388fee38df63",
+   "id": "brazil-trip-cost:e91e89678c77",
    "slug": "brazil-trip-cost",
    "path": "sections[4].bullets[1]",
-   "sentence": "**Food, about R$8,120.**",
+   "sentence": "**Food, about R$8,440.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://media.fogodechao.com.br/wp-content/uploads/2026/03/04135556/CARDAPIO-ENTRADA-Botafogo_DIGITAL.pdf",
    "evidence": "RODÍZIO COMPLETO                                                             249",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:e5f08eb9bf6c",
+   "id": "brazil-trip-cost:6b9323171d44",
    "slug": "brazil-trip-cost",
    "path": "sections[4].bullets[1]",
-   "sentence": "In Rio, about R$440 a day each: breakfast; lunch three weekdays at Signatures, the Le Cordon Bleu school restaurant on Rua da Passagem in Botafogo, whose weekly-changing executive menu costs R$120, and on the other two a 600 g plate at Riô, with a fresh juice (R$23); and dinner at Fogo de Chão, three evenings of the full rodízio (R$249) and two of the salad bar with filet mignon (R$169), each with a juice and a draught beer (R$16) and the 13% service charge.",
+   "sentence": "In Rio, about R$480 a day each: breakfast (R$82); lunch once at Signatures, the Le Cordon Bleu school restaurant on Rua da Passagem in Botafogo, whose weekday executive menu costs R$120, once at Casa Magnólia, once at Sobrado da Cidade, its arroz de pato (R$89) with a passion-fruit gin cocktail (R$35), and twice a 600 g plate at Riô, with a juice (R$23); dinner three times the full rodízio at Fogo de Chão (R$249), each with a juice and a draught beer (R$16) and the 13% service charge, and twice at Signatures, an onion soup gratinée (R$76) and roast cherne (R$125).",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://diariodorio.com/gastronomia/2026/10/20/menu-executivo-no-rio-restaurantes-para-almocar-bem-durante-a-semana-a-partir-de-rs-62-na-zona-sul.html",
-   "evidence": "o Menu Executivo, por R$ 120",
-   "note": "Signatures \"restaurante-escola do Le Cordon Bleu\", \"Rua da Passagem, 179, Botafogo\", \"o cardápio muda semanalmente\", Tue-Fri lunch; Fogo de Chão 249, salad bar + filé mignon 169, juice 23, chopp Heineken 16, 13% service; Riô weekday and weekend kilo prices. Day 438."
+   "source": "https://www.cordonbleu.edu/signaturesrio/cardapio/pt-br",
+   "evidence": "Filé de cherne assado na manteiga de ervas",
+   "note": "Onion soup R$76, cherne R$125, Rua da Passagem 179; executive menu R$120 (Diário do Rio); Sobrado \"Arroz de Pato, por R$ 89\", \"Maracugin, por R$ 35\"; Fogo 249, juice 23, Heineken draught 16, 13%; IC breakfast 82. Day 475.84."
   },
   {
-   "id": "brazil-trip-cost:b0bda096adf6",
+   "id": "brazil-trip-cost:e13dd10e8480",
    "slug": "brazil-trip-cost",
    "path": "sections[4].bullets[1]",
-   "sentence": "In São Paulo, about R$300 a day plus breakfast: a tapioca (R$42), a café com leite (R$17) and a juice (R$23) from the InterContinental's breakfast menu, Momo Lamen's black tonkotsu (R$63) with half a plate of gyoza and a beer, and dinner at Ponto Chic, its filet mignon stroganoff (R$177.60) and a caipirinha (R$29.49).",
+   "sentence": "In São Paulo, about R$300 a day plus breakfast: Momo Lamen's black tonkotsu (R$63) with half a plate of gyoza and a beer, and Ponto Chic's filet mignon stroganoff (R$177.60) with a caipirinha (R$29.49).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://icsaopaulo.com.br/menu-cafedamanha-portugues/",
    "evidence": "Menu Café da Manhã (Português)",
-   "note": "Tapioca R$ 42, café com leite R$ 17, suco natural R$ 23 (InterContinental breakfast menu); Momo Black Tonkotsu 63, gyoza R$ 28 (half 14), long neck R$ 18; Ponto Chic strogonoff de filé mignon 177,60, caipirinha de pinga 29,49. SP day 302 + breakfast 82."
+   "note": "Momo Black Tonkotsu 63, gyoza R$28 (half 14), long neck 18; Ponto Chic strogonoff de filé mignon 177,60, caipirinha 29,49. Day 302."
   },
   {
-   "id": "brazil-trip-cost:6cfd8b234022",
+   "id": "brazil-trip-cost:e45d124f7f3b",
    "slug": "brazil-trip-cost",
    "path": "sections[4].bullets[2]",
-   "sentence": "**Getting around, about R$1,730.**",
+   "sentence": "**Getting around, about R$1,770.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/voos/Rio-de-Janeiro-SDU/Sao-Paulo-CGH",
    "evidence": "Preços típicos: R$ 274-R$ 654",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited. Per person 865.80 with a R$650 fare."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
    "id": "brazil-trip-cost:04fc1c77f06d",
@@ -4424,37 +4424,48 @@
    "note": "R$650 is near the top of KAYAK's typical range (R$654)."
   },
   {
-   "id": "brazil-trip-cost:8ab66c7151e9",
+   "id": "brazil-trip-cost:5af8c82ae117",
    "slug": "brazil-trip-cost",
    "path": "sections[4].bullets[2]",
-   "sentence": "Buffer, about R$1,070.**",
+   "sentence": "Buffer, about R$1,110.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
    "evidence": "R$ 230,00 a diária",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:f2f29eea70dd",
+   "id": "brazil-trip-cost:cf636a6c0c07",
+   "slug": "brazil-trip-cost",
+   "path": "sections[4].bullets[3]",
+   "sentence": "**Seven days, about R$13,010 for two**, with three nights at each hotel (R$3,840).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Novotel-RJ-Praia-de-Botafogo.2577163.ksp",
+   "evidence": "O quarto mais barato no Novotel RJ Praia de Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 639, enquanto que o mais caro, R$ 789.",
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106. Rooms 3x710 + 3x570 = 3,840."
+  },
+  {
+   "id": "brazil-trip-cost:f00b6d114beb",
    "slug": "brazil-trip-cost",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "Day 2 is the mountain day in Rio: the official van from Largo do Machado up to the Christ statue in the morning, the beach at Copacabana in the afternoon and the Sugarloaf cable car from Praia Vermelha for the late light, with two metro rides.",
+   "sentence": "Day 2 is the mountain day: the van from Largo do Machado to the Christ statue in the morning, Copacabana beach in the afternoon and the 513 bus to Sugarloaf for the late light.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://bondinho.com.br/en/ingresso-bondinho",
-   "evidence": "both cable car legs: from Red Beach to Urca Hill and from Urca Hill to Sugarloaf Mountain",
-   "note": "Last boarding 7:30 pm; Corcovado van from Largo do Machado (park page)."
+   "evidence": "513 - Urca - Metrô Botafogo",
+   "note": "Corcovado van from Largo do Machado (park page); last cable car 19:30."
   },
   {
-   "id": "brazil-trip-cost:f950546e06c5",
+   "id": "brazil-trip-cost:d026e5bf9fb9",
    "slug": "brazil-trip-cost",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "Costs are per person: a typical Rio food day, both tickets, the metro, the buffer and half the night's room.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Model definition."
+   "sentence": "Per person: an average Rio food day, both tickets, three metro and two bus rides (R$33.70), the buffer and half the night's room.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.metrorio.com.br/como-pagar/meios-e-tarifas",
+   "evidence": "permanecerá inalterada e será cobrada dos usuários o valor de R$ 7,90",
+   "note": "3 x 7.90 + 2 x 5 = 33.70."
   },
   {
    "id": "brazil-trip-cost:642472034be2",
@@ -4468,59 +4479,59 @@
    "note": "Day: 142.46 + 132 + 210 + 15.80 = 500.26; x1.1 = 550.3; + 90 = 640."
   },
   {
-   "id": "brazil-trip-cost:da2bde32baa4",
+   "id": "brazil-trip-cost:7d522486f4d3",
    "slug": "brazil-trip-cost",
    "path": "sections[5].bullets[0]",
-   "sentence": "Food (about R$140), Corcovado (R$132), Sugarloaf (R$210) and two metro rides (R$15.80) make about R$500, about R$550 with the buffer; half a room at HMG Rio (about R$90) brings it to about R$640.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.metrorio.com.br/como-pagar/meios-e-tarifas",
-   "evidence": "permanecerá inalterada e será cobrada dos usuários o valor de R$ 7,90",
-   "note": "Same arithmetic: 500 / 550 / 640; Corcovado R$132, Sugarloaf from R$210; half of about R$180."
-  },
-  {
-   "id": "brazil-trip-cost:d2bedaf5c43e",
-   "slug": "brazil-trip-cost",
-   "path": "sections[5].bullets[1]",
-   "sentence": "**Mid-range, about R$910.**",
+   "sentence": "Food (about R$120), Corcovado (R$132), Sugarloaf (R$210) and the rides make about R$500, about R$550 with the buffer; half a room at HMG Rio (about R$90) brings it to about R$640.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://bondinho.com.br/en/ingresso-bondinho",
    "evidence": "A whole day to experience Rio to the fullest, from R$ 210.",
-   "note": "230.99 + 357.80 = 588.8; x1.1 = 647.7; + 260 = 907.7."
+   "note": "calc: 496.6, x1.1 546.2, + 91.5 = 636.2."
   },
   {
-   "id": "brazil-trip-cost:af3c2db14eb2",
+   "id": "brazil-trip-cost:189809664340",
    "slug": "brazil-trip-cost",
    "path": "sections[5].bullets[1]",
-   "sentence": "Food (about R$230) and the same tickets and rides make about R$590, about R$650 with the buffer; half a room at the ibis (about R$260) brings it to about R$910.",
+   "sentence": "**Mid-range, about R$940.**",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.metrorio.com.br/como-pagar/meios-e-tarifas",
-   "evidence": "permanecerá inalterada e será cobrada dos usuários o valor de R$ 7,90",
-   "note": "589 -> 590, 648 -> 650, 908 -> 910."
+   "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-ibis-Rio-de-Janeiro-Botafogo.712221.ksp",
+   "evidence": "O quarto mais barato no ibis Rio de Janeiro Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 455, enquanto que o mais caro, R$ 583.",
+   "note": "calc 939.5."
   },
   {
-   "id": "brazil-trip-cost:690f2ec1a0d6",
+   "id": "brazil-trip-cost:defb3e90eec7",
    "slug": "brazil-trip-cost",
-   "path": "sections[5].bullets[2]",
-   "sentence": "**Comfort, about R$1,230.**",
+   "path": "sections[5].bullets[1]",
+   "sentence": "Food (about R$240) and the same tickets and rides make about R$620, about R$680 with the buffer; half a room at the ibis (about R$260) brings it to about R$940.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://bondinho.com.br/en/ingresso-bondinho",
-   "evidence": "A whole day to experience Rio to the fullest, from R$ 210.",
-   "note": "438.26 + 357.80 = 796; x1.1 = 875.7; + 355 = 1,230.7."
+   "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-ibis-Rio-de-Janeiro-Botafogo.712221.ksp",
+   "evidence": "O quarto mais barato no ibis Rio de Janeiro Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 455, enquanto que o mais caro, R$ 583.",
+   "note": "calc: 617.7, 679.5, + 260 = 939.5."
   },
   {
-   "id": "brazil-trip-cost:512fe25a9d56",
+   "id": "brazil-trip-cost:a78fb5415426",
    "slug": "brazil-trip-cost",
    "path": "sections[5].bullets[2]",
-   "sentence": "Food (about R$440) and the same tickets and rides make about R$800, about R$880 with the buffer; half a room at the Novotel (about R$355) brings it to about R$1,230.",
+   "sentence": "**Comfort, about R$1,290.**",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.metrorio.com.br/como-pagar/meios-e-tarifas",
-   "evidence": "permanecerá inalterada e será cobrada dos usuários o valor de R$ 7,90",
-   "note": "796 -> 800, 876 -> 880, 1,231 -> 1,230."
+   "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Novotel-RJ-Praia-de-Botafogo.2577163.ksp",
+   "evidence": "O quarto mais barato no Novotel RJ Praia de Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 639, enquanto que o mais caro, R$ 789.",
+   "note": "calc 1,291.7."
+  },
+  {
+   "id": "brazil-trip-cost:772a416cc55e",
+   "slug": "brazil-trip-cost",
+   "path": "sections[5].bullets[2]",
+   "sentence": "Food (about R$480) and the same tickets and rides make about R$850, about R$940 with the buffer; half a room at the Novotel (about R$355) brings it to about R$1,290.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Novotel-RJ-Praia-de-Botafogo.2577163.ksp",
+   "evidence": "O quarto mais barato no Novotel RJ Praia de Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 639, enquanto que o mais caro, R$ 789.",
+   "note": "calc: 851.5, 936.7, + 355 = 1,291.7."
   },
   {
    "id": "brazil-trip-cost:a513722ca30c",
@@ -4534,10 +4545,10 @@
    "note": "\"Typical prices: £813-£1,193\". KAYAK's own prices and route listing, attributed in the sentence."
   },
   {
-   "id": "brazil-trip-cost:0d9c1486d71c",
+   "id": "brazil-trip-cost:8bded7608b58",
    "slug": "brazil-trip-cost",
    "path": "sections[6].paragraphs[0]",
-   "sentence": "The route flies into Rio and home from São Paulo, so price it as one multi-city ticket rather than two returns.",
+   "sentence": "Price it as one multi-city ticket, into Rio and home from São Paulo.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
@@ -4556,32 +4567,21 @@
    "note": "Rounded to £800-1,200."
   },
   {
-   "id": "brazil-trip-cost:8cd0cd1e1adb",
+   "id": "brazil-trip-cost:c7dfad6fd46c",
    "slug": "brazil-trip-cost",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "| Level | Per person, £ | For two, £ |\n| --- | ---: | ---: |\n| Budget | 1,280–1,680 | 2,550–3,350 |\n| Mid-range | 1,580–1,980 | 3,160–3,960 |\n| Comfort | 2,010–2,410 | 4,030–4,830 |",
+   "sentence": "| Level | Per person, £ | For two, £ |\n| --- | ---: | ---: |\n| Budget | 1,270–1,650 | 2,540–3,300 |\n| Mid-range | 1,600–1,980 | 3,200–3,960 |\n| Comfort | 2,050–2,430 | 4,110–4,870 |",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.kayak.co.uk/flight-routes/London-LON/Rio-de-Janeiro-RIO",
    "evidence": "Typical prices: £813-£1,193",
-   "note": "Rounded pp totals £480 / £780 / £1,210 plus £800-1,200; for two plus £1,600-2,400."
+   "note": "calc: pp 1,272-1,652 / 1,601-1,981 / 2,053-2,433; two 2,543-3,303 / 3,201-3,961 / 4,107-4,867."
   },
   {
-   "id": "brazil-trip-cost:0d5df2e95317",
+   "id": "brazil-trip-cost:de7e371c4e2d",
    "slug": "brazil-trip-cost",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "The Rio–São Paulo flight is the one booking that moves the totals most.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Editorial: the fare is the item varying most between levels (R$280 to R$650 each)."
-  },
-  {
-   "id": "brazil-trip-cost:ba9e68e40028",
-   "slug": "brazil-trip-cost",
-   "path": "sections[6].paragraphs[2]",
-   "sentence": "KAYAK Brazil's page for Santos Dumont to Congonhas gives R$274–654 as the typical one-way range; GOL, LATAM and Azul fly it direct in about 1 hour 10 minutes.",
+   "sentence": "The Rio–São Paulo flight is the one booking that moves the totals most: KAYAK Brazil gives R$274–654 as the typical one-way fare from Santos Dumont to Congonhas, about 1 hour 10 minutes direct on GOL, LATAM or Azul.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/voos/Rio-de-Janeiro-SDU/Sao-Paulo-CGH",
@@ -4600,26 +4600,15 @@
    "note": "Booking advice."
   },
   {
-   "id": "brazil-trip-cost:51410ad6ad08",
-   "slug": "brazil-trip-cost",
-   "path": "sections[6].paragraphs[2]",
-   "sentence": "For the flight home, the CPTM Line 13-Jade station at Guarulhos runs from 04:00 to midnight (to 01:00 on Saturdays), and free shuttles link it with all three terminals.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.gru.com.br/pt/passageiro/como-chegar-sair/trem",
-   "evidence": "De domingo à sex​ta​-feira, das 4h à 0h;",
-   "note": "\"Aos sábados, das 4h à 1h\"; \"transfer gratuito para chegarem aos demais terminais\"."
-  },
-  {
-   "id": "brazil-trip-cost:64fb908a6bf5",
+   "id": "brazil-trip-cost:58a18383527e",
    "slug": "brazil-trip-cost",
    "path": "faqs[0].a",
-   "sentence": "For two people sharing a room, about R$3,460 per person on a budget (£480), R$5,670 mid-range (£780) or R$8,800 in comfort (£1,210), with nine hotel nights in Rio and São Paulo, every meal, the domestic flight, Corcovado, Sugarloaf and an eSIM.",
+   "sentence": "For two people sharing a room, about R$3,330 per person on a budget (£460), R$5,710 mid-range (£790) or R$9,000 in comfort (£1,240), with nine hotel nights in Rio and São Paulo, every meal, the domestic flight, Corcovado, Sugarloaf and an eSIM.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
-   "evidence": "R$ 230,00 a diária",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+   "evidence": "<Cube currency='GBP' rate='0.83543'/>",
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
    "id": "brazil-trip-cost:e5dd89343c73",
@@ -4633,31 +4622,42 @@
    "note": ""
   },
   {
-   "id": "brazil-trip-cost:e7b5c8b1f881",
+   "id": "brazil-trip-cost:492b7c2adba9",
    "slug": "brazil-trip-cost",
    "path": "faqs[1].a",
-   "sentence": "The nine nights are priced at named hotels: about R$1,820 for two on a budget, R$4,080 mid-range and R$5,830 in comfort, for five nights in Botafogo and four in Paraíso.",
+   "sentence": "With three nights in each city, about R$2,590 per person on a budget, R$4,230 mid-range or R$6,500 in comfort, for two sharing a room, with the same hotels, meals and fares as the ten-day trip.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
    "evidence": "R$ 230,00 a diária",
-   "note": "Rooms for two 1,820 / 4,080 / 5,830."
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
-   "id": "brazil-trip-cost:1595ad239edc",
+   "id": "brazil-trip-cost:d6c1f94c02cd",
    "slug": "brazil-trip-cost",
    "path": "faqs[2].a",
-   "sentence": "On this route, about R$350 per person a day on a budget, R$570 mid-range and R$880 in comfort with the room, or R$250, 360 and 590 without it, for two sharing.",
+   "sentence": "Yes: about R$1,820 for two on a budget, R$4,080 mid-range and R$5,830 in comfort, for five nights at a named hotel in Botafogo and four in Paraíso.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
    "evidence": "R$ 230,00 a diária",
-   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b.py (checker rerun 2 Dec): for two 6,914.98 / 11,339.93 / 17,605.35; pp 3,457 / 5,670 / 8,803; pp without rooms 2,547 / 3,630 / 5,888; per day 346 / 567 / 880 (255 / 363 / 589 without rooms); GBP at 6.0606/0.83543 = 7.2545: pp 477 / 782 / 1,213, two 953 / 1,563 / 2,427. Inputs: room rates (hotel pages / KAYAK), menus, fares and tickets as cited."
+   "note": "5x180+4x230 = 1,820; 5x520+4x370 = 4,080; 5x710+4x570 = 5,830."
+  },
+  {
+   "id": "brazil-trip-cost:578fb53f73c1",
+   "slug": "brazil-trip-cost",
+   "path": "faqs[3].a",
+   "sentence": "On this route, about R$330 per person a day on a budget, R$570 mid-range and R$900 in comfort with the room, or R$240, 370 and 610 without it, for two sharing.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
+   "evidence": "R$ 230,00 a diária",
+   "note": "Arithmetic recomputed with .work/expansion/brazil/cost_calc_b2.py (checker rerun 2 Dec): for two 6,655.6 / 11,428.0 / 17,996.8; pp 3,328 / 5,714 / 8,998; pp without rooms 2,418 / 3,674 / 6,083; per day 333 / 571 / 900 (242 / 367 / 608 without rooms); seven days for two 5,188.8 / 8,451.5 / 13,009.6 (pp 2,594 / 4,226 / 6,505); GBP 7.2545: pp 459 / 788 / 1,240. Breakdown for two: food 2,511 / 4,435 / 8,435, transport 1,032 / 1,392 / 1,772, sights 764, eSIM 89.80, buffer 440 / 668 / 1,106."
   },
   {
    "id": "brazil-trip-cost:e028f9f3f239",
    "slug": "brazil-trip-cost",
-   "path": "faqs[3].a",
+   "path": "faqs[4].a",
    "sentence": "The official van to the Christ statue costs R$132 an adult from Largo do Machado or Copacabana, return ride and monument included; the train from Cosme Velho costs R$134.",
    "kind": "price",
    "verdict": "ok",
@@ -4668,24 +4668,13 @@
   {
    "id": "brazil-trip-cost:8b9becddb1a2",
    "slug": "brazil-trip-cost",
-   "path": "faqs[3].a",
+   "path": "faqs[4].a",
    "sentence": "The Sugarloaf cable car starts at R$210 for a standard ticket, with both legs from Praia Vermelha.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://bondinho.com.br/en/ingresso-bondinho",
    "evidence": "A whole day to experience Rio to the fullest, from R$ 210.",
    "note": "Both legs from Red Beach (Praia Vermelha)."
-  },
-  {
-   "id": "brazil-trip-cost:53feddfec896",
-   "slug": "brazil-trip-cost",
-   "path": "faqs[4].a",
-   "sentence": "Yes, mainly on the rooms and the flight: a cheaper Rio–São Paulo fare on a quiet day or a hostel dormitory cuts the total most.",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Advice; the rooms and the fare are the largest items that vary."
   },
   {
    "id": "brazil-trip-cost:9ed423d39d93",
@@ -4721,37 +4710,37 @@
    "note": "Booking-site page used only for this hotel's own rate."
   },
   {
-   "id": "brazil-trip-cost:ed3c8a26674f",
+   "id": "brazil-trip-cost:34843cd0ae92",
    "slug": "brazil-trip-cost",
    "path": "hotelBases[0].hotels[0].rate",
-   "sentence": "About R$180 a night, KAYAK Brazil's two-week booked-room price (R$183), 2 December 2026",
+   "sentence": "About R$180 a night, KAYAK Brazil's two-week room price (R$183), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Ace-Suites-Inn-Rio.400218.ksp",
    "evidence": "O quarto mais barato no Hmg Suites Inn Budget Rio encontrado no KAYAK nas últimas 2 semanas custava R$ 183",
-   "note": "Booking-site page used only for this hotel's own rate."
+   "note": "Booking-site page used only for this hotel's own rate; KAYAK says 'encontrado no KAYAK' (found), so 'booked' was changed to 'found' throughout."
   },
   {
-   "id": "brazil-trip-cost:6bf1465e8832",
+   "id": "brazil-trip-cost:f180307e4bb2",
    "slug": "brazil-trip-cost",
    "path": "hotelBases[0].hotels[1].rate",
-   "sentence": "About R$520 a night, middle of KAYAK Brazil's two-week booked range (R$455–583), 2 December 2026",
+   "sentence": "About R$520 a night, middle of KAYAK Brazil's two-week price range (R$455–583), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-ibis-Rio-de-Janeiro-Botafogo.712221.ksp",
    "evidence": "O quarto mais barato no ibis Rio de Janeiro Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 455, enquanto que o mais caro, R$ 583.",
-   "note": "Booking-site page used only for this hotel's own rate."
+   "note": "Booking-site page used only for this hotel's own rate; KAYAK says 'encontrado no KAYAK' (found), so 'booked' was changed to 'found' throughout."
   },
   {
-   "id": "brazil-trip-cost:27d247fac09d",
+   "id": "brazil-trip-cost:3382cd333956",
    "slug": "brazil-trip-cost",
    "path": "hotelBases[0].hotels[2].rate",
-   "sentence": "About R$710 a night, middle of KAYAK Brazil's two-week booked range (R$639–789), 2 December 2026",
+   "sentence": "About R$710 a night, middle of KAYAK Brazil's two-week price range (R$639–789), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Novotel-RJ-Praia-de-Botafogo.2577163.ksp",
    "evidence": "O quarto mais barato no Novotel RJ Praia de Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 639, enquanto que o mais caro, R$ 789.",
-   "note": "Booking-site page used only for this hotel's own rate."
+   "note": "Booking-site page used only for this hotel's own rate; KAYAK says 'encontrado no KAYAK' (found), so 'booked' was changed to 'found' throughout."
   },
   {
    "id": "brazil-trip-cost:2c2f7a9616b6",
@@ -4776,15 +4765,15 @@
    "note": "Duplo Casal R$ 370,00; Duplo Standard 2 Camas Solteiro R$ 340,00; \"Diária Com Café Da Manhã\"."
   },
   {
-   "id": "brazil-trip-cost:636a7fa732d8",
+   "id": "brazil-trip-cost:976c052002d5",
    "slug": "brazil-trip-cost",
    "path": "hotelBases[1].hotels[2].rate",
-   "sentence": "About R$570 a night, KAYAK Brazil's two-week booked-room price (R$568), 2 December 2026",
+   "sentence": "About R$570 a night, KAYAK Brazil's two-week room price (R$568), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Sao-Paulo-Hoteis-Mercure-Sao-Paulo-Grand-Plaza-Paulista-Hotel.183910.ksp",
    "evidence": "O quarto mais barato no Mercure São Paulo Grand Plaza Paulista encontrado no KAYAK nas últimas 2 semanas custava R$ 568",
-   "note": "Booking-site page used only for this hotel's own rate."
+   "note": "Booking-site page used only for this hotel's own rate; KAYAK says 'encontrado no KAYAK' (found), so 'booked' was changed to 'found' throughout."
   },
   {
    "id": "entry-brazil:04c609a162fe",
@@ -4820,15 +4809,15 @@
    "note": "Table of contents sentence."
   },
   {
-   "id": "entry-brazil:bd29ed1e49e6",
+   "id": "entry-brazil:fdd8290cd100",
    "slug": "entry-brazil",
    "path": "answer",
-   "sentence": "British, Irish, EU, Swiss, Norwegian, Icelandic and New Zealand passports need no visa for a tourist stay of up to 90 days; for EU and Swiss citizens that is 90 days in any 180.",
+   "sentence": "British, Irish, EU, Swiss, Norwegian, Icelandic and New Zealand passports need no visa for a tourist stay of up to 90 days.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.br/mre/pt-br/embaixada-abu-dhabi/abu-dhabi-arquivos/english/consular-services/visa/visa-requirements-by-country/visa-requirements-by-country-list-of-countries",
-   "evidence": "Holders of New Zealander passports can enter Brazil, for tourism, short business trips or transit, without a visa for a stay of up to 90 days",
-   "note": "Same page: Norway, Iceland 90 days; Switzerland 90 days for each period of 180 days; UK 90 days. Ireland: Irish DFA. EU 90 in 180: Decreto Legislativo 194 memorandum para. 3."
+   "evidence": "Holders of Norwegian passports can enter Brazil, for tourism, short business trips or transit, without a visa for a stay of up to 90 days.",
+   "note": "UK \"without a visa for up to 90 days for tourism\"; Ireland \"do not require a visa ... up to 90 days\"; EU 90 in 180 (agreement); Swiss 90 per 180, Iceland and New Zealand 90 days (same Abu Dhabi list)."
   },
   {
    "id": "entry-brazil:a206e295594b",
@@ -4919,15 +4908,15 @@
    "note": "Rows: UK/NZ/Norway/Iceland same page; Ireland Irish DFA; EU Decreto Legislativo 194 memo; US/CA/AU fee Ministry of Tourism and 90 days a year VFS tourist page (29 Nov); Japan exchange of notes (90 consecutive days to 29 Sep 2029); China Concórdia note + Zurich consulate (30 days per year, not extendable)."
   },
   {
-   "id": "entry-brazil:578c06ff70eb",
+   "id": "entry-brazil:122956c109e3",
    "slug": "entry-brazil",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "The EU rule comes from the Brazil–EU short-stay agreement, amended so that the stay counts over a rolling window: an amendment in force since 1 March 2026 sets 90 days in any 180-day period.",
+   "sentence": "The EU row comes from the Brazil–EU short-stay agreement; an amendment in force since 1 March 2026 moved it to the rolling window shown in the table.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12864-2-marco-2026-798769-publicacaooriginal-178286-pe.html",
    "evidence": "Considerando que o Acordo entrou em vigor para a República Federativa do Brasil, no plano jurídico externo, em 1o de março de 2026",
-   "note": "90 in 180 from the Decreto Legislativo 194 memorandum: \"por um período máximo de 90 dias num período de 180 dias\"."
+   "note": "Exposição de motivos: \"um período máximo de 90 dias num período de 180 dias\"."
   },
   {
    "id": "entry-brazil:bfb7ddb11bfa",
@@ -4939,17 +4928,6 @@
    "source": "https://www2.camara.leg.br/legin/fed/decret/2012/decreto-7821-5-outubro-2012-774312-publicacaooriginal-137774-pe.html",
    "evidence": "confirmando que as disposições do presente Acordo não se aplicam ao Reino Unido nem à Irlanda",
    "note": "Irish 90 days: Irish DFA \"Irish citizens do not require a visa to visit Brazil as a tourist for periods of up to 90 days\"."
-  },
-  {
-   "id": "entry-brazil:ce852138c631",
-   "slug": "entry-brazil",
-   "path": "sections[0].paragraphs[2]",
-   "sentence": "The agreement makes 90 days the maximum in any 180-day period, so plan any long trip around that window rather than an extension.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www2.camara.leg.br/legin/fed/decleg/2025/decretolegislativo-194-2-setembro-2025-797920-exposicaodemotivos-176301-pl.html",
-   "evidence": "os cidadãos da União poderão permanecer no território do Brasil por um período máximo de 90 dias num período de 180 dias",
-   "note": ""
   },
   {
    "id": "entry-brazil:2c805760d1c6",
@@ -5128,26 +5106,59 @@
    "note": "Then \"a return or onward ticket\" and \"proof of sufficient funds to cover your stay\". France: \"Tout voyageur doit être muni d’un billet de retour ou de sortie du territoire brésilien.\""
   },
   {
-   "id": "entry-brazil:45a6c722517f",
+   "id": "entry-brazil:02d496d44127",
    "slug": "entry-brazil",
-   "path": "sections[3].paragraphs[0]",
-   "sentence": "For most visa-free passports it is up to 90 days; EU and Swiss citizens count 90 days in any 180, so earlier days in Brazil within that window count too.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www2.camara.leg.br/legin/fed/decleg/2025/decretolegislativo-194-2-setembro-2025-797920-exposicaodemotivos-176301-pl.html",
-   "evidence": "os cidadãos da União poderão permanecer no território do Brasil por um período máximo de 90 dias num período de 180 dias",
-   "note": "Swiss 90/180: Abu Dhabi embassy list."
-  },
-  {
-   "id": "entry-brazil:f644531429f1",
-   "slug": "entry-brazil",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "Only nationalities whose rules allow an extension can apply.",
+   "path": "sections[2].paragraphs[2]",
+   "sentence": "Brazil has no arrival card to fill in: a paper entry and exit card is handed out on arrival only when the Federal Police computer system is down, so keep that card until you leave if you are given one.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.br/pt-br/servicos/prorrogar-estada-no-brasil",
-   "evidence": "desde que o país de origem permita essa prorrogação, conforme o Quadro Geral de Regime de Vistos",
+   "evidence": "Cartão de entrada e saída, recebido e preenchido na chegada ao país, nos casos do sistema se apresentar indisponível",
+   "note": "Earlier wording added that the Federal Police \"record your entry electronically\", which the page does not say. Rewritten from the page: the paper card is handed out on arrival only when the computer system is down."
+  },
+  {
+   "id": "entry-brazil:5a831e1f7aaa",
+   "slug": "entry-brazil",
+   "path": "sections[2].paragraphs[2]",
+   "sentence": "Customs asks for a form, the e-DBV, only if you have something to declare.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/viagens-internacionais/guia-do-viajante/travellers-guide/arriving-in-brazill/goods-to-declare-tax-calculation-and-payment",
+   "evidence": "The traveler who has goods to declare must fill the Electronic Declaration of Travelers Goods (e-DBV).",
+   "note": "Green \"Nothing to Declare\" channel otherwise."
+  },
+  {
+   "id": "entry-brazil:2385cb12a627",
+   "slug": "entry-brazil",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Most 90-day visits can be extended by up to another 90 days, as long as the total stays within 180 days in a migration year: Brazil's migration decree gives the Federal Police that power for visa-free visitors as well as visa holders, and the UK and Canada both send their citizens to the Federal Police for it.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9199.htm",
+   "evidence": "prorrogáveis pela Polícia Federal por até noventa dias, desde que o prazo de estada máxima no País não ultrapasse cento e oitenta dias a cada ano migratório",
+   "note": "Art. 23: \"O disposto no art. 20 poderá ser aplicado aos nacionais de países isentos de vistos\". UK \"contact the Federal Police\"; Canada \"obtain an extension from the Federal Police\". \"once\" dropped: the decree gives a limit of up to 90 more days, not a count of extensions."
+  },
+  {
+   "id": "entry-brazil:869fa4fb665b",
+   "slug": "entry-brazil",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "They count 90 days in any 180, earlier days in Brazil within that window included, and Brazil's consulate in Zurich says they cannot extend.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.gov.br/mre/pt-br/consulado-zurique/deutsch/visa-english-1/vivis_en",
+   "evidence": "Swiss and EU citizens are exempt from a VIVIS but in most cases may stay 90 days every 180 days instead, with no possibility of extension",
    "note": ""
+  },
+  {
+   "id": "entry-brazil:d5922cacbae1",
+   "slug": "entry-brazil",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Chinese visitors' 30 days cannot be extended either.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://concordia.itamaraty.gov.br/ApiConcordia/Acordo/integra-acordo-html/13219",
+   "evidence": "para estadas de até 30 dias, não prorrogáveis",
+   "note": "Diplomatic note of 1 May 2026, valid 11 May to 31 December 2026."
   },
   {
    "id": "entry-brazil:83219f09b23f",
@@ -5348,15 +5359,15 @@
    "note": "Under \"PROHIBITED GOODS\": replica firearms, counterfeit and/or pirated goods, pesticides."
   },
   {
-   "id": "entry-brazil:3f319b0c8cf8",
+   "id": "entry-brazil:e60e416b9aed",
    "slug": "entry-brazil",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "The yellow fever vaccine is recommended for anyone going to the areas Brazil lists for it, at least 10 days before travel, the time it takes to protect.",
-   "kind": "rule",
+   "sentence": "Since 2020 Brazil has extended yellow fever vaccination to the whole country, and its Ministry of Health now recommends the vaccine for everyone from 9 months old, at least 10 days before travel, the time it takes to protect; one dose lasts for life.",
+   "kind": "date",
    "verdict": "ok",
-   "source": "https://www.gov.br/saude/pt-br/vacinacao/viajantes",
-   "evidence": "com pelo menos 10 dias de antecedência da data da viagem, tempo necessário para que a vacina confira proteção",
-   "note": ""
+   "source": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/f/febre-amarela/prevencao",
+   "evidence": "desde de 2020 o Ministério da Saúde ampliou de forma gradativa, a vacinação contra febre amarela para todo o território nacional",
+   "note": "Travellers page: \"para toda a população a partir dos 9 meses de idade\", \"no mínimo 10 dias antes da viagem\", \"Uma dose confere proteção por toda vida\"."
   },
   {
    "id": "entry-brazil:880f7ba4d50a",
@@ -5370,15 +5381,15 @@
    "note": "FAQ question."
   },
   {
-   "id": "entry-brazil:68509c7b5293",
+   "id": "entry-brazil:1df8e70886c3",
    "slug": "entry-brazil",
    "path": "faqs[0].a",
-   "sentence": "British and Irish passports allow a tourist stay of up to 90 days without a visa, and EU passports up to 90 days in any 180-day period.",
+   "sentence": "British, Irish and EU passports all allow a tourist stay of up to 90 days without a visa.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/brazil/entry-requirements",
-   "evidence": "You can visit Brazil without a visa for up to 90 days for tourism.",
-   "note": "Irish DFA 90 days; EU 90 in 180 Decreto Legislativo 194 memo."
+   "source": "https://api.ireland.ie/en/dfa/overseas-travel/advice/brazil/",
+   "evidence": "Irish citizens do not require a visa to visit Brazil as a tourist for periods of up to 90 days.",
+   "note": "UK \"You can visit Brazil without a visa for up to 90 days for tourism.\"; EU agreement 90 days in 180."
   },
   {
    "id": "entry-brazil:cca5b05d65b4",
@@ -5425,36 +5436,36 @@
    "note": "FAQ question."
   },
   {
-   "id": "entry-brazil:a2809ffdf9c7",
+   "id": "entry-brazil:84b11b60e3ce",
    "slug": "entry-brazil",
    "path": "faqs[3].a",
-   "sentence": "Only if the rules for your nationality allow it.",
-   "kind": "rule",
+   "sentence": "Usually by up to 90 days, as long as your total stays within 180 days in a migration year.",
+   "kind": "number",
    "verdict": "ok",
-   "source": "https://www.gov.br/pt-br/servicos/prorrogar-estada-no-brasil",
-   "evidence": "desde que o país de origem permita essa prorrogação",
+   "source": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9199.htm",
+   "evidence": "prorrogáveis pela Polícia Federal por até noventa dias, desde que o prazo de estada máxima no País não ultrapasse cento e oitenta dias a cada ano migratório",
    "note": ""
   },
   {
-   "id": "entry-brazil:52415c42f112",
+   "id": "entry-brazil:ceb5acb0e3ce",
    "slug": "entry-brazil",
    "path": "faqs[3].a",
-   "sentence": "Request the extension from the Federal Police before your stay runs out, pay the R$110.44 fee and attend an interview.",
+   "sentence": "Request it from the Federal Police before your stay runs out, pay the R$110.44 fee and attend an interview.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.gov.br/pt-br/servicos/prorrogar-estada-no-brasil",
-   "evidence": "Obter e imprimir a Guia de Recolhimento da União - GRU",
-   "note": "Fee 110,44 on the same page. Interview: \"Realizar entrevista\"; Federal Police service. Canada: extension \"from the Federal Police before your authorized stay expires\"."
+   "evidence": "Cartão de entrada e saída, recebido e preenchido na chegada ao país",
+   "note": "Same service page: fee \"110,44\", step \"Realizar entrevista\"; UK \"before your visa expires\", Canada \"before your authorized stay expires\"."
   },
   {
-   "id": "entry-brazil:8a4565122bf5",
+   "id": "entry-brazil:10af77f0abdd",
    "slug": "entry-brazil",
    "path": "faqs[3].a",
-   "sentence": "For EU citizens, the Brazil–EU agreement caps the stay at 90 days in any 180.",
-   "kind": "number",
+   "sentence": "EU and Swiss citizens cannot extend: they may stay 90 days in any 180.",
+   "kind": "date",
    "verdict": "ok",
-   "source": "https://www2.camara.leg.br/legin/fed/decleg/2025/decretolegislativo-194-2-setembro-2025-797920-exposicaodemotivos-176301-pl.html",
-   "evidence": "por um período máximo de 90 dias num período de 180 dias",
+   "source": "https://www.gov.br/mre/pt-br/consulado-zurique/deutsch/visa-english-1/vivis_en",
+   "evidence": "Swiss and EU citizens are exempt from a VIVIS but in most cases may stay 90 days every 180 days instead, with no possibility of extension",
    "note": ""
   },
   {
@@ -5491,15 +5502,15 @@
    "note": ""
   },
   {
-   "id": "entry-brazil:7cf869298156",
+   "id": "entry-brazil:b78b13242e1c",
    "slug": "entry-brazil",
    "path": "faqs[5].a",
-   "sentence": "Brazil recommends the vaccine for the areas it lists, at least 10 days before you travel there.",
+   "sentence": "Brazil recommends the vaccine for everyone from 9 months old, anywhere in the country, at least 10 days before you travel.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gov.br/saude/pt-br/vacinacao/viajantes",
-   "evidence": "A vacina febre amarela é indicada para residentes e/ou viajantes que se destinam às Áreas com Recomendação de Vacinação (ACRV), com pelo menos 10 dias de antecedência",
-   "note": ""
+   "source": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/f/febre-amarela/viajantes",
+   "evidence": "Recomenda-se a vacina contra febre amarela (atenuada) para toda a população a partir dos 9 meses de idade",
+   "note": "\"deve ser realizada no mínimo 10 dias antes da viagem\"; whole national territory since 2020 (prevention page)."
   },
   {
    "id": "first-trip-brazil:7fa35dad3714",
@@ -5579,15 +5590,15 @@
    "note": "UK: \"You can visit Brazil without a visa for up to 90 days for tourism\"; EU agreement 90 days in 180 (Decreto Legislativo 194 memo)."
   },
   {
-   "id": "first-trip-brazil:0c16810f4ff6",
+   "id": "first-trip-brazil:7e237efb6606",
    "slug": "first-trip-brazil",
    "path": "answer",
-   "sentence": "All in, the ten-day trip costs about R$3,460, 5,670 or 8,800 per person (budget, mid-range, comfort) for two sharing a room, about R$350, 570 or 880 a day; a London return adds about £800–1,200.",
+   "sentence": "All in, the ten-day trip costs about R$3,330, 5,710 or 9,000 per person (budget, mid-range, comfort) for two sharing a room, about R$330, 570 or 900 a day, and the week about R$2,590, 4,230 or 6,500; a London return adds about £800–1,200.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.co.uk/flight-routes/London-LON/Rio-de-Janeiro-RIO",
    "evidence": "Typical prices: £813-£1,193",
-   "note": "Matches brazil-trip-cost totals (R$3,460/5,670/8,800 pp; R$350/570/880 a day) and its London range £800-1,200, recomputed in .work/expansion/brazil/cost_calc_b.py (pp 3,457 / 5,670 / 8,803; day 346 / 567 / 880); KAYAK UK typical return \"£813-£1,193\"."
+   "note": "Quoted from brazil-trip-cost as checked 2 Dec (cost_calc_b2.py rerun: pp 3,328 / 5,714 / 8,998; seven days 2,594 / 4,226 / 6,505; per day 333 / 571 / 900)."
   },
   {
    "id": "first-trip-brazil:b63329d161e1",
@@ -5601,15 +5612,15 @@
    "note": "Route lengths; match brazil-10-days (5+4) and brazil-7-days (3+3)."
   },
   {
-   "id": "first-trip-brazil:9ff52bbae2fe",
+   "id": "first-trip-brazil:5ab1767447d1",
    "slug": "first-trip-brazil",
    "path": "season",
-   "sentence": "Year-round; June to August is the drier season in Rio, and rooms for Christmas, New Year and Carnival are the ones to book first.",
+   "sentence": "Year-round; May to August is the drier season in both cities, and rooms for Christmas, New Year and Carnival are the ones to book first.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://worldweather.wmo.int/en/json/1080_en.json",
-   "evidence": "\"rainfall\":\"50.5\"",
-   "note": "June-August 80.4, 56.4, 50.5 mm, the lowest of the year; booking advice otherwise."
+   "source": "https://portal.inmet.gov.br/normais",
+   "evidence": "83781 SAO PAULO(MIR.de SANTANA) SP 292.1 257.7 229.1 87 66.3 59.7 48.4 32.3",
+   "note": "Rio Alto da Boa Vista May-Aug 180.8/154.1/179.9/150.5 against an annual 2,414.8 (mean 201 a month); \"drier\" holds for both. Book-first advice general."
   },
   {
    "id": "first-trip-brazil:4edd66e6c2ff",
@@ -5854,15 +5865,15 @@
    "note": "Under \"When travelling to and from Rio de Janeiro’s international airport\"; \"avoid public transportation, particularly buses\"."
   },
   {
-   "id": "first-trip-brazil:a2f3bb2d0eab",
+   "id": "first-trip-brazil:51619a130ca6",
    "slug": "first-trip-brazil",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "The prepaid taxi counters sell a voucher at a fixed price: R$101 to Botafogo under the city's 2026 table, or R$120 when the higher tariff 2 applies.",
+   "sentence": "The prepaid taxi counters sell a voucher at a fixed price: R$101 to Botafogo under the city's 2026 table, or R$120 at tariff 2, which applies from 21:00 to 06:00 Monday to Saturday and all day on Sundays and holidays.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.normasbrasil.com.br/norma/resolucao-3898-2026-rio-de-janeiro_489210.html",
-   "evidence": "Convencional - Tom Jobim",
-   "note": "Botafogo row: 101,00 (TARIFA 1) and 120,00 (TARIFA 2); Art. 3: voucher bought at the counter; Art. 8: in force from 11 January 2026."
+   "source": "https://www.normasbrasil.com.br/norma/resolucao-3893-2025-rio-de-janeiro_488787.html",
+   "evidence": "no período noturno de segunda-feira a sábado, das 21h às 06h, bem como nos domingos, feriados",
+   "note": "Res. 3898 prepaid table: Tom Jobim to Botafogo R$101 (tarifa 1), R$120 (tarifa 2)."
   },
   {
    "id": "first-trip-brazil:4ecff4fc9cee",
@@ -5898,26 +5909,26 @@
    "note": "Heading."
   },
   {
-   "id": "first-trip-brazil:dee312092f94",
+   "id": "first-trip-brazil:eb77119fdd23",
    "slug": "first-trip-brazil",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "Rio is warm all year, and the drier months are in the southern winter: its station recorded about 50 mm of rain in August against 169 mm in December in the 1961–1990 normals.",
+   "sentence": "In INMET's 1991–2020 climate normals, São Paulo averaged 32.3 mm of rain in August against 231.3 mm in December and 292.1 mm in January, with mean highs of about 28–29°C from December to March.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://worldweather.wmo.int/en/json/1080_en.json",
-   "evidence": "\"rainfall\":\"50.5\"",
-   "note": "WMO/INMET Rio station climatology (1961-1990 per the accepted best-time ledger); December \"169\"; August is the minimum."
+   "source": "https://portal.inmet.gov.br/normais",
+   "evidence": "83781 SAO PAULO(MIR.de SANTANA) SP 292.1 257.7 229.1 87 66.3 59.7 48.4 32.3 83.3 127.2 143.9 231.3 1658.3",
+   "note": "TMAX row: 28.6 29 28 ... 28.3 (Dec-Mar 28.0-29.0)."
   },
   {
-   "id": "first-trip-brazil:26b965bb96b8",
+   "id": "first-trip-brazil:086780ae56d3",
    "slug": "first-trip-brazil",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "From December to April every month averaged more than 100 mm, with mean highs of 28–30°C from December to March.",
+   "sentence": "INMET publishes no 1991–2020 normal for central Rio; its one station in the city, at Alto da Boa Vista in the Tijuca hills, follows a similar pattern: its driest months are June (154.1 mm) and August (150.5 mm), against more than 228 mm a month from November to January.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://worldweather.wmo.int/en/json/1080_en.json",
-   "evidence": "\"rainfall\":\"137.4\"",
-   "note": "Dec 169, Jan 114.1, Feb 105.3, Mar 103.3, Apr 137.4 mm; maxTemp Dec-Mar 28.6, 29.4, 30.2, 29.4."
+   "source": "https://portal.inmet.gov.br/normais",
+   "evidence": "83007 ALTO DA BOA VISTA RJ 228.6 177.8 252 201.1 180.8 154.1 179.9 150.5 219.5 194.7 239 236.8 2414.8",
+   "note": "Draft said \"least rain from May to August\", but February (177.8) is drier than May (180.8) and July (179.9). Rewritten: driest months June (154.1) and August (150.5); Nov-Jan over 228 holds. Only RJ station in Rio city in the 1991-2020 sheet."
   },
   {
    "id": "first-trip-brazil:1d94e7d5400b",
@@ -5931,15 +5942,15 @@
    "note": "\"e o Sábado das Campeãs (13 de fevereiro)\"; booking advice otherwise."
   },
   {
-   "id": "first-trip-brazil:c6fefbaecc03",
+   "id": "first-trip-brazil:f4459af67e18",
    "slug": "first-trip-brazil",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "For a first trip, May to November is drier, and every month in it averaged under 100 mm.",
+   "sentence": "For a first trip, May to August is the drier choice.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://worldweather.wmo.int/en/json/1080_en.json",
-   "evidence": "\"rainfall\":\"95.6\"",
-   "note": "May-Nov 85.6, 80.4, 56.4, 50.5, 87.1, 88.2, 95.6 mm."
+   "source": "https://portal.inmet.gov.br/normais",
+   "evidence": "83781 SAO PAULO(MIR.de SANTANA) SP 292.1 257.7 229.1 87 66.3 59.7 48.4 32.3",
+   "note": "Comparative \"drier\" holds for São Paulo (four driest months) and Rio (all below the 201 mm monthly mean)."
   },
   {
    "id": "first-trip-brazil:a1ffa4dc1f91",
@@ -6030,15 +6041,26 @@
    "note": "20GB plan \"price\":\"R$ 44,90\" with \"15 days\" and \"Credit card only\" in the page's embedded plan data (not in readpage text)."
   },
   {
-   "id": "first-trip-brazil:43d5d6fe75b6",
+   "id": "first-trip-brazil:fa95a3627403",
    "slug": "first-trip-brazil",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "All in, ten days in Rio and São Paulo cost about R$3,460 per person on a budget, R$5,670 mid-range or R$8,800 in comfort, for two people sharing a room: about R$350, 570 or 880 a day.",
+   "sentence": "All in, ten days in Rio and São Paulo cost about R$3,330 per person on a budget, R$5,710 mid-range or R$9,000 in comfort, for two people sharing a room: about R$330, 570 or 900 a day.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
    "evidence": "R$ 230,00 a diária",
-   "note": "Totals of brazil-trip-cost (named-hotel rates, e.g. Hotel Paraíso), recomputed with .work/expansion/brazil/cost_calc_b.py: pp 3,457 / 5,670 / 8,803; per day 346 / 567 / 880."
+   "note": "Quoted from brazil-trip-cost as checked 2 Dec (cost_calc_b2.py rerun: pp 3,328 / 5,714 / 8,998; seven days 2,594 / 4,226 / 6,505; per day 333 / 571 / 900)."
+  },
+  {
+   "id": "first-trip-brazil:263b420bcad6",
+   "slug": "first-trip-brazil",
+   "path": "sections[6].paragraphs[2]",
+   "sentence": "The week, three nights in each city, costs about R$2,590, 4,230 or 6,500; the trip cost guide itemises both.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
+   "evidence": "R$ 230,00 a diária",
+   "note": "Quoted from brazil-trip-cost as checked 2 Dec (cost_calc_b2.py rerun: pp 3,328 / 5,714 / 8,998; seven days 2,594 / 4,226 / 6,505; per day 333 / 571 / 900)."
   },
   {
    "id": "first-trip-brazil:154e228bf671",
@@ -6129,32 +6151,32 @@
    "note": "Airport distances 2 km (SDU) and 10 km (CGH): Embratur tables (29 Nov). Booking-site page: the fare range is KAYAK's own typical price, attributed in the sentence; the carriers and duration are the route listing on that page (airline route pages are script-only)."
   },
   {
-   "id": "first-trip-brazil:04a3153d8319",
+   "id": "first-trip-brazil:97a4d9aab57f",
    "slug": "first-trip-brazil",
    "path": "faqs[4].a",
-   "sentence": "On the ten-day Rio and São Paulo route, about R$350 per person a day on a budget, R$570 mid-range or R$880 in comfort, for two sharing a room, rooms and meals included.",
+   "sentence": "On the ten-day Rio and São Paulo route, about R$330 per person a day on a budget, R$570 mid-range or R$900 in comfort, for two sharing a room, rooms and meals included.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
    "evidence": "R$ 230,00 a diária",
-   "note": "Totals of brazil-trip-cost (named-hotel rates, e.g. Hotel Paraíso), recomputed with .work/expansion/brazil/cost_calc_b.py: pp 3,457 / 5,670 / 8,803; per day 346 / 567 / 880."
+   "note": "Quoted from brazil-trip-cost as checked 2 Dec (cost_calc_b2.py rerun: pp 3,328 / 5,714 / 8,998; seven days 2,594 / 4,226 / 6,505; per day 333 / 571 / 900)."
   },
   {
-   "id": "first-trip-brazil:5c67232d7b33",
+   "id": "first-trip-brazil:cab10c125d86",
    "slug": "first-trip-brazil",
    "path": "faqs[5].a",
-   "sentence": "May to November, outside the Carnival, Christmas and New Year peaks: every month in that window averaged under 100 mm of rain in Rio, and August is the driest.",
+   "sentence": "May to August, outside the Carnival, Christmas and New Year peaks: in INMET's 1991–2020 normals these are São Paulo's four driest months, Rio's city station has its two driest in June and August, and August is the driest of all in each.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://worldweather.wmo.int/en/json/1080_en.json",
-   "evidence": "\"rainfall\":\"95.6\"",
-   "note": "May-Nov all under 100 mm; August 50.5 is the minimum."
+   "source": "https://portal.inmet.gov.br/normais",
+   "evidence": "83007 ALTO DA BOA VISTA RJ 228.6 177.8 252 201.1 180.8 154.1 179.9 150.5",
+   "note": "Draft said May-August are \"the driest months in both\"; true for São Paulo (66.3/59.7/48.4/32.3) but not Rio (February 177.8 below May and July). Rewritten: São Paulo four driest, Rio two driest June and August, August driest in each."
   },
   {
-   "id": "where-to-stay-brazil:341f9c55b4ee",
+   "id": "where-to-stay-brazil:4fa13def36a5",
    "slug": "where-to-stay-brazil",
    "path": "intro",
-   "sentence": "The distances between them are long, so each stop is a separate booking, and the neighbourhood matters more than the hotel: in Rio it decides whether you wake by the bay or on the beach, in São Paulo whether a metro interchange is at your door.",
+   "sentence": "Each stop is a separate booking, and the neighbourhood matters more than the hotel: in Rio it decides whether you wake by the bay or on the beach, in São Paulo whether a metro interchange is at your door.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
@@ -6184,15 +6206,15 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-brazil:8dce5916cb9a",
+   "id": "where-to-stay-brazil:24714aab6a18",
    "slug": "where-to-stay-brazil",
    "path": "answer",
-   "sentence": "Two prices to know: a single Rio metro ride costs **R$7.90**, and a São Paulo metro or CPTM ride with a QR ticket **R$5.40**.",
+   "sentence": "A mid-range double costs about **R$520** a night in Botafogo, **R$1,040** on the Copacabana beachfront, **R$370** in Paraíso, **R$1,340** in Paraty, **R$890** in Barra and **R$500** in central Manaus, on ordinary dates.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.metro.sp.gov.br/pt_BR/sua-viagem/bilhetes-cartoes/",
-   "evidence": "O valor da tarifa é de R$ 5,40 e o bilhete é válido para uma viagem.",
-   "note": "MetrôRio R$ 7,90 (Decree 50.208)."
+   "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-ibis-Rio-de-Janeiro-Botafogo.712221.ksp",
+   "evidence": "O quarto mais barato no ibis Rio de Janeiro Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 455, enquanto que o mais caro, R$ 583.",
+   "note": "Midpoints: ibis Botafogo 519, Pestana (955-1,117) 1,036, Valparaíso own site R$370, Corsário (1,065-1,620) 1,342, Grande Hotel da Barra 886, Seringal 504; all rounded to R$10."
   },
   {
    "id": "where-to-stay-brazil:ea8395adf53a",
@@ -6206,15 +6228,15 @@
    "note": "Booking advice."
   },
   {
-   "id": "where-to-stay-brazil:9c0dad7c83b5",
+   "id": "where-to-stay-brazil:378f0e4666b1",
    "slug": "where-to-stay-brazil",
    "path": "duration",
-   "sentence": "Six bases: Rio 3–5 nights, São Paulo 3–4, Paraty 2, Salvador 3 and Manaus 2",
+   "sentence": "Five cities: Rio 3–5 nights (Botafogo or Copacabana), São Paulo 3–4, Paraty 2–3, Salvador 3 and Manaus 2",
    "kind": "number",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Editorial night counts."
+   "note": "Nights per base, matching the table and the sections (Paraty 2-3 aligned with the table and section 4)."
   },
   {
    "id": "where-to-stay-brazil:ccd9a1eefa33",
@@ -6239,26 +6261,37 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-brazil:95217dfc29df",
+   "id": "where-to-stay-brazil:c3890f3733a9",
    "slug": "where-to-stay-brazil",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "| Base | Nights | Where to sleep | Rooms from, a night | Best for |\n| --- | --- | --- | ---: | --- |\n| Rio de Janeiro | 3–5 | Botafogo | R$249 (HMG Rio) | The bay, Sugarloaf views and the metro |\n| Rio de Janeiro | 3–5 | Copacabana | R$394 (ibis Copacabana Posto 5) | A swim before breakfast |\n| São Paulo | 3–4 | Paraíso | R$230 (Hotel Paraíso) | Avenida Paulista, MASP and Liberdade by metro |\n| Paraty | 2–3 | The historic centre and its edge | R$166 (Pousada do Tesouro) | Stone streets after the day visitors leave |\n| Salvador | 3 | Barra | R$252 (Hotel Porto Salvador) | Porto da Barra beach and the lighthouse |\n| Manaus | 2 | Centro, near Largo de São Sebastião | R$217 (Hotel Saint Paul) | The Teatro Amazonas and a start for river trips |",
+   "sentence": "| City | Nights | Where to sleep | Our three picks, a night | Best for |\n| --- | --- | --- | ---: | --- |\n| Rio de Janeiro | 3–5 | Botafogo | about R$180–710 | The bay, Sugarloaf views and the metro |\n| Rio de Janeiro | 3–5 | Copacabana | about R$720–6,080 | A swim before breakfast |\n| São Paulo | 3–4 | Paraíso | about R$230–570 | Avenida Paulista, MASP and Liberdade by metro |\n| Paraty | 2–3 | The historic centre and its edge | about R$400–2,310 | Stone streets after the day visitors leave |\n| Salvador | 3 | Barra | about R$460–1,230 | Porto da Barra beach and the lighthouse |\n| Manaus | 2 | Centro, near Largo de São Sebastião | about R$210–2,130 | The Teatro Amazonas and a start for river trips |",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Ibis-Copacabana-Posto-5.2437924.ksp",
-   "evidence": "Ofertas a partir de R$ 394",
-   "note": "Other floors as read 2 Dec: HMG 249, Hotel Paraíso 230 (own site), Tesouro 166, Porto Salvador 252, Saint Paul 217; nights editorial."
+   "source": "https://www.kayak.com.br/Hoteis-Belmond-Copacabana-Palace-Rio-de-Janeiro.18912.ksp",
+   "evidence": "O quarto mais barato no Copacabana Palace encontrado no KAYAK nas últimas 2 semanas custava R$ 6.082, enquanto que o mais caro, R$ 6.082.",
+   "note": "Ranges from the per-hotel figures: Botafogo 183-714, Copacabana 718-6,082, Paraíso 230-568, Paraty 399-2,311, Barra 464-1,234, Manaus 211-2,134."
   },
   {
-   "id": "where-to-stay-brazil:ec7cca93eaa5",
+   "id": "where-to-stay-brazil:2661c3b5c102",
    "slug": "where-to-stay-brazil",
    "path": "sections[0].paragraphs[3]",
-   "sentence": "The lowest listed rate is the floor, not the typical night: rooms booked through KAYAK over the previous two weeks often cost more, and the hotel boxes below give that figure for each hotel.",
-   "kind": "rule",
+   "sentence": "Otherwise it is the middle of what rooms at that hotel cost on KAYAK's Brazilian site over the two weeks to 2 December 2026, rounded to R$10, for ordinary dates rather than New Year or Carnival.",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-ibis-Rio-de-Janeiro-Botafogo.712221.ksp",
-   "evidence": "O quarto mais barato no ibis Rio de Janeiro Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 455, enquanto que o mais caro, R$ 583.",
-   "note": "Against \"Ofertas a partir de R$ 366\": booked rooms cost more for most picks (HMG is the exception, R$183 against R$249). Booking-site page used only for this hotel's own rate and location line."
+   "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Ace-Suites-Inn-Rio.400218.ksp",
+   "evidence": "O quarto mais barato no Hmg Suites Inn Budget Rio encontrado no KAYAK nas últimas 2 semanas custava R$ 183, enquanto que o mais caro, R$ 183.",
+   "note": "Method line; KAYAK figure is what rooms were found for, not booked."
+  },
+  {
+   "id": "where-to-stay-brazil:f4b4c925a7dc",
+   "slug": "where-to-stay-brazil",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "Enter your dates in the booking box for the total.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Instruction."
   },
   {
    "id": "where-to-stay-brazil:f35c76200516",
@@ -6294,37 +6327,37 @@
    "note": "Botafogo row 101,00 / 120,00; voucher at the counter (Art. 3)."
   },
   {
-   "id": "where-to-stay-brazil:cb4e80b333e7",
+   "id": "where-to-stay-brazil:6622a36caf6f",
    "slug": "where-to-stay-brazil",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The budget pick, **HMG Rio**, at Rua São Clemente 23, has plain private rooms for up to two people, with a double bed and a private bathroom, from R$249 a night.",
+   "sentence": "The budget pick, **HMG Rio**, at Rua São Clemente 23, has plain private rooms for up to two people, with a double bed and a private bathroom, about R$180 a night.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://redehmg.com.br/hmg-en/",
    "evidence": "Private room for up to 2 people, with a double bed, private bathroom",
-   "note": "KAYAK \"Ofertas a partir de R$ 249\", address Rua São Clemente, 23."
+   "note": "KAYAK R$183; address Rua São Clemente, 23."
   },
   {
-   "id": "where-to-stay-brazil:f905597ac055",
+   "id": "where-to-stay-brazil:237fc41a19a7",
    "slug": "where-to-stay-brazil",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The mid-range pick, **ibis Rio de Janeiro Botafogo**, stands on Rua Paulino Fernandes 39, a side street five minutes' walk from Botafogo metro station, from R$366.",
+   "sentence": "The mid-range pick, **ibis Rio de Janeiro Botafogo**, stands on Rua Paulino Fernandes 39, a side street five minutes' walk from Botafogo metro station, about R$520.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://all.accor.com/hotel/7547/index.en.shtml",
    "evidence": "A quick 5-minute walk takes you to Botafogo metro station",
-   "note": "Address \"Rua Paulino Fernandes 39, Botafogo\"; KAYAK \"Ofertas a partir de R$ 366\"."
+   "note": "Address Rua Paulino Fernandes 39; KAYAK 455-583."
   },
   {
-   "id": "where-to-stay-brazil:09a63a557b97",
+   "id": "where-to-stay-brazil:e26ca30331e1",
    "slug": "where-to-stay-brazil",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The upper pick, **Novotel RJ Praia de Botafogo**, at Praia de Botafogo 330 on the waterfront road, has rooms overlooking Botafogo Bay and Sugarloaf, from R$495.",
+   "sentence": "The upper pick, **Novotel RJ Praia de Botafogo**, at Praia de Botafogo 330 on the waterfront road, has rooms overlooking Botafogo Bay and Sugarloaf, about R$710.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://all.accor.com/hotel/9631/index.en.shtml",
    "evidence": "staying in rooms overlooking Botafogo Bay and Sugarloaf Mountain",
-   "note": "KAYAK \"Ofertas a partir de R$ 495\", address Praia de Botafogo 330."
+   "note": "Address Praia de Botafogo 330; KAYAK 639-789."
   },
   {
    "id": "where-to-stay-brazil:a1ce676531d6",
@@ -6338,37 +6371,48 @@
    "note": "Tom Jobim table: \"COPACABANA ( até a Rua Rep. do Peru)\" 124,00 / 148,00; \"COPACABANA ( Após a Rua Rep. do Peru)\" 122,00 / 145,00."
   },
   {
-   "id": "where-to-stay-brazil:2a03dd56cf0a",
+   "id": "where-to-stay-brazil:118b25637d1e",
    "slug": "where-to-stay-brazil",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The budget pick, **ibis Copacabana Posto 5**, at Rua Xavier da Silveira 82, is about 350 m back from the beach, from R$394 a night.",
+   "sentence": "The budget pick, **ibis Copacabana Posto 5**, at Rua Xavier da Silveira 82, is about 350 m back from the beach, about R$720 a night.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Ibis-Copacabana-Posto-5.2437924.ksp",
-   "evidence": "Ofertas a partir de R$ 394",
-   "note": "\"a apenas 350 metros da famosa Praia de Copacabana\"; address Rua Xavier Da Silveira 82. Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "a apenas 350 metros da famosa Praia de Copacabana",
+   "note": "O quarto mais barato no Ibis Copacabana Posto 5 encontrado no KAYAK nas últimas 2 semanas custava R$ 682, enquanto que o mais caro, R$ 753. Address Rua Xavier Da Silveira 82."
   },
   {
-   "id": "where-to-stay-brazil:481be2d2d198",
+   "id": "where-to-stay-brazil:a243d9f07a6c",
    "slug": "where-to-stay-brazil",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The mid-range pick, **Pestana Rio Atlântica**, at Avenida Atlântica 2964, faces the beach and has a pool and a rooftop terrace, from R$699.",
+   "sentence": "The mid-range pick, **Pestana Rio Atlântica**, at Avenida Atlântica 2964, faces the beach and has a pool and a rooftop terrace, about R$1,040.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.pestana.com/en/hotel/pestana-rio-atlantica",
    "evidence": "On the Copacabana beachfront with a rooftop for exceptional views",
-   "note": "Pool and rooftop operating-hours notice on the same page; KAYAK \"Ofertas a partir de R$ 699\", address Avenida Atlantica 2964."
+   "note": "Pool on the same page; address Avenida Atlantica 2964; KAYAK 955-1,117."
   },
   {
-   "id": "where-to-stay-brazil:275c28458393",
+   "id": "where-to-stay-brazil:4758b4527e21",
    "slug": "where-to-stay-brazil",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The upper pick, **Copacabana Palace**, at Avenida Atlântica 1702, has stood on the beach for more than 100 years and has 205 rooms and suites, a pool and a private area on the sand, from R$2,481.",
+   "sentence": "The upper pick, **Copacabana Palace**, at Avenida Atlântica 1702, has stood on the beach for more than 100 years and has 205 rooms and suites, a pool and a private area on the sand, about R$6,080.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.belmond.com/hotels/south-america/brazil/rio-de-janeiro/belmond-copacabana-palace/",
    "evidence": "Copacabana Palace has been Rio de Janeiro’s joyful icon for over 100 years",
-   "note": "\"205 rooms and suites\", \"Swimming pool\", \"Private area on Copacabana Beach\"; KAYAK \"Ofertas a partir de R$ 2.481\", address Avenida Atlantica 1702."
+   "note": "\"205 rooms and suites\", \"Swimming pool\", \"Private area on Copacabana Beach\"; KAYAK R$6,082."
+  },
+  {
+   "id": "where-to-stay-brazil:5835af7f1a70",
+   "slug": "where-to-stay-brazil",
+   "path": "sections[2].paragraphs[2]",
+   "sentence": "Line 1/4 trains run on from General Osório to Nossa Senhora da Paz in Ipanema and Jardim de Alah and Antero de Quental in Leblon, a few stops from the Copacabana hotels above.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.metrorio.com.br/FaleConosco/DuvidasFrequentes",
+   "evidence": "Nossa Senhora da Paz / Ipanema",
+   "note": "\"Jardim de Alah / Leblon\", \"Antero de Quental / Leblon\", Line 1/4 to Jardim Oceânico."
   },
   {
    "id": "where-to-stay-brazil:f53ecf3f8397",
@@ -6404,31 +6448,42 @@
    "note": "QR ticket valid on Metrô and CPTM."
   },
   {
-   "id": "where-to-stay-brazil:2ec307af7654",
+   "id": "where-to-stay-brazil:a6190dc03c4d",
    "slug": "where-to-stay-brazil",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "From Guarulhos airport, a free shuttle links the terminals with the airport railway station.",
+   "sentence": "If you fly in from Rio to Congonhas, the city airport, a tunnel links the terminal to Aeroporto de Congonhas station on monorail Line 17-Ouro, open Monday to Saturday from 06:00 to 22:00; ride it to Campo Belo, change to Line 5-Lilás for Santa Cruz, and take Line 1 north to Paraíso, three stops on.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.metro.sp.gov.br/sua-viagem/linhas-estacoes/linha-17-ouro/estacao-aeroporto-de-congonhas",
+   "evidence": "integrada ao aeroporto por túnel de interligação",
+   "note": "\"6h00 às 22h00 DE SEGUNDA-FEIRA A SÁBADO\"; Campo Belo \"integração à Linha 5‐Lilás por túnel\"; Santa Cruz \"integração gratuita com a Linha 5-Lilás\"; Line 1 order Santa Cruz, Vila Mariana, Ana Rosa, Paraíso (three stops)."
+  },
+  {
+   "id": "where-to-stay-brazil:80c64f542902",
+   "slug": "where-to-stay-brazil",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "From Guarulhos, the international airport, a free shuttle runs to the airport railway station, and CPTM's Airport Express runs to Luz, where Line 1 takes you south to Paraíso.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.gru.com.br/pt/passageiro/como-chegar-sair/trem",
    "evidence": "transfer gratuito para chegarem aos demais terminais de passageiros do aeroporto",
-   "note": ""
+   "note": "\"(airport express) Luz\"; Paraíso is on Line 1 south of Luz."
   },
   {
-   "id": "where-to-stay-brazil:a15358a9fca9",
+   "id": "where-to-stay-brazil:108123c35cd3",
    "slug": "where-to-stay-brazil",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "CPTM Line 13-Jade runs from there to Engenheiro Goulart, for Line 12 to Tatuapé and Brás, and the Airport Express runs through to Luz; from Luz, Line 1 takes you south to Paraíso.",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Line 4-Yellow serves both, from Paulista station, where it connects with Line 2, through Oscar Freire and Fradique Coutinho to Faria Lima and Pinheiros.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://www.gru.com.br/pt/passageiro/como-chegar-sair/trem",
-   "evidence": "A linha liga o GRU Airport a estação Engenheiro Goulart, de onde se tem acesso a Linha 12 – Safira, que segue até as estações (connect) Tatuapé, Brás e (airport express) Luz.",
-   "note": "Paraíso is on Line 1 south of Luz (Metrô station page)."
+   "source": "https://www.viaquatro.com.br/linha-4-amarela/",
+   "evidence": "Faria Lima - PagBank Fradique Coutinho Oscar Freire Paulista",
+   "note": "Paulista integration with \"Linha 2 - Verde\"."
   },
   {
    "id": "where-to-stay-brazil:3a7c8a28021a",
    "slug": "where-to-stay-brazil",
-   "path": "sections[3].paragraphs[2]",
+   "path": "sections[3].paragraphs[3]",
    "sentence": "The budget pick, **Hotel Paraíso**, at Rua Rafael de Barros 52, charges R$230 a night for a standard double with breakfast; online booking requests need at least 48 hours' notice, or you can phone.",
    "kind": "price",
    "verdict": "ok",
@@ -6439,7 +6494,7 @@
   {
    "id": "where-to-stay-brazil:ada0f211313c",
    "slug": "where-to-stay-brazil",
-   "path": "sections[3].paragraphs[2]",
+   "path": "sections[3].paragraphs[3]",
    "sentence": "The mid-range pick, **Pousada Valparaíso**, at Rua Apeninos 1102, publishes nine room rates, among them a twin with two single beds at R$340 and a double at R$370, both with breakfast; the rates change with the dates.",
    "kind": "price",
    "verdict": "ok",
@@ -6448,15 +6503,15 @@
    "note": "Nine rows from Individual Standard to Quádruplo; Duplo Standard 2 Camas Solteiro R$ 340,00; Duplo Casal R$ 370,00; dynamic-rate note."
   },
   {
-   "id": "where-to-stay-brazil:e594cf8b301b",
+   "id": "where-to-stay-brazil:5657bda40528",
    "slug": "where-to-stay-brazil",
-   "path": "sections[3].paragraphs[2]",
-   "sentence": "The upper pick, **Mercure São Paulo Grand Plaza Paulista**, at Rua Leôncio de Carvalho 201, is one block from Avenida Paulista, from R$458.",
+   "path": "sections[3].paragraphs[3]",
+   "sentence": "The upper pick, **Mercure São Paulo Grand Plaza Paulista**, at Rua Leôncio de Carvalho 201, is one block from Avenida Paulista, about R$570.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://all.accor.com/hotel/B2J4/index.en.shtml",
    "evidence": "Starting with being one block from Avenida Paulista",
-   "note": "Address \"Rua Leoncio De Carvalho, 201\"; KAYAK \"Ofertas a partir de R$ 458\"."
+   "note": "Address Rua Leoncio De Carvalho, 201; KAYAK R$568."
   },
   {
    "id": "where-to-stay-brazil:3a0b9d9a5ced",
@@ -6470,81 +6525,125 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-brazil:a69813a035e7",
+   "id": "where-to-stay-brazil:682c5fc03f35",
+   "slug": "where-to-stay-brazil",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Costa Verde runs coaches from Rio's Novo Rio bus terminal to the Paraty coach terminal at 04:00, 05:15, 07:00, 08:00, 09:00, 11:00, 12:00, 14:00, 16:00, 18:00, 20:00 and 21:00, and twelve a day back, from 02:20 to 21:30.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.costaverdetransportes.com.br/linhas-horarios",
+   "evidence": "RIO – PARATY Partida Volta 04:00h 02:20h 05:15h 03:20h 07:00h 05:20h 08:00h 07:20h 09:00h 09:20h 11:00h 10:20h 12:00h 12:20h 14:00h 13:20h 16:00h 15:20h 18:00h 17:50h 20:00h 19:00h 21:00h 21:30h",
+   "note": "Twelve each way; the page points arrivals to Rodoviária Novo Rio."
+  },
+  {
+   "id": "where-to-stay-brazil:ab20baaf8bd2",
    "slug": "where-to-stay-brazil",
    "path": "sections[4].paragraphs[2]",
-   "sentence": "The budget pick, **Pousada do Tesouro**, at Rua Benina de Toledo Prado 712, is about half a kilometre from the centre, from R$166 a night.",
+   "sentence": "The budget pick, **Pousada do Tesouro**, at Rua Benina de Toledo Prado 712, is about half a kilometre from the centre, about R$400 a night.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Paraty-Hoteis-Pousada-do-Tesouro.341331.ksp",
-   "evidence": "Ofertas a partir de R$ 166",
-   "note": "\"Rua Benina de Toledo Prado, 712 em Centro Histórico, a 0,5 km do centro de Paraty\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "a 0,5 km do centro de Paraty",
+   "note": "O quarto mais barato no Pousada do Tesouro encontrado no KAYAK nas últimas 2 semanas custava R$ 326, enquanto que o mais caro, R$ 471. Address Rua Benina de Toledo Prado, 712."
   },
   {
-   "id": "where-to-stay-brazil:035cd5e03873",
+   "id": "where-to-stay-brazil:95351356f57a",
    "slug": "where-to-stay-brazil",
    "path": "sections[4].paragraphs[2]",
-   "sentence": "The mid-range pick, **Pousada Corsário**, at Rua João do Prado 26, sits on the bank of the Perequê-Açu river beside the historic centre, from R$629.",
+   "sentence": "The mid-range pick, **Pousada Corsário**, at Rua João do Prado 26, sits on the bank of the Perequê-Açu river beside the historic centre, about R$1,340.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.pousadacorsario.com.br/",
    "evidence": "o destino conta com a Pousada Corsário, às margens do Rio Perequê-Açú e próxima do Centro Histórico",
-   "note": "KAYAK \"Ofertas a partir de R$ 629\", address Rua Joao do Prado, 26."
+   "note": "KAYAK 1,065-1,620; address Rua Joao do Prado, 26."
   },
   {
-   "id": "where-to-stay-brazil:8d4fba362ad7",
+   "id": "where-to-stay-brazil:df906389c42d",
    "slug": "where-to-stay-brazil",
    "path": "sections[4].paragraphs[2]",
-   "sentence": "The upper pick, **Pousada do Sandi**, at Largo do Rosário 1, is inside the historic centre and has more than 30 years in the town, from R$1,100.",
+   "sentence": "The upper pick, **Pousada do Sandi**, at Largo do Rosário 1, is inside the historic centre and has more than 30 years in the town, about R$2,310.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.pousadadosandi.com.br/",
    "evidence": "Mais de 30 anos de história de amor por Paraty",
-   "note": "Address \"Largo do Rosário, 1 Centro Histórico\"; KAYAK \"Ofertas a partir de R$ 1.100\"."
+   "note": "Address \"Largo do Rosário, 1 Centro Histórico\"; KAYAK R$2,311."
   },
   {
-   "id": "where-to-stay-brazil:5507a8863fa7",
+   "id": "where-to-stay-brazil:4f7103ba2515",
    "slug": "where-to-stay-brazil",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "It has the Farol da Barra lighthouse, the São Diogo fort and the calm water of Porto da Barra, where the city has marked off a swimming area with yellow buoys about 90 m from the sand to keep boats away from bathers.",
+   "sentence": "It has the Farol da Barra lighthouse, the São Diogo fort and the calm water of Porto da Barra, where the city has marked off a swimming area with yellow buoys about 90 m from the sand.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.salvadordabahia.com/salvador-hoje/salvador-instala-boias-para-delimitar-area-exclusiva-de-banho-no-porto-da-barra/",
    "evidence": "As estruturas foram instaladas a aproximadamente 90 metros da faixa de areia",
-   "note": "\"boias amarelas\"; \"aumentar a segurança dos banhistas e organizar a circulação de embarcações\". Lighthouse and fort: KAYAK landmarks (Forte de São Diogo) and the hotel addresses."
+   "note": "\"boias amarelas\"; lighthouse and fort as KAYAK landmarks in Barra."
   },
   {
-   "id": "where-to-stay-brazil:d352f6052f1b",
+   "id": "where-to-stay-brazil:c16762b30e0d",
    "slug": "where-to-stay-brazil",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "The budget pick, **Hotel Porto Salvador**, at Rua Barão de Itapoan 60, is close to Porto da Barra beach, from R$252 a night.",
+   "sentence": "For British visitors in north-east Brazil, the UK says the most common incidents are thefts from hotel rooms and muggings, and it advises taxis rather than walking after sunset, wherever you sleep: use the room safe and keep to busy streets.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/brazil/regional-risks",
+   "evidence": "The most common incidents affecting British nationals in north-east Brazil are theft from hotel and motel rooms and muggings.",
+   "note": "\"using taxis after sunset instead of walking\"."
+  },
+  {
+   "id": "where-to-stay-brazil:3d0725554607",
+   "slug": "where-to-stay-brazil",
+   "path": "sections[5].paragraphs[2]",
+   "sentence": "From the airport, a free shuttle bus runs every 10 to 15 minutes to Aeroporto metro station, four minutes away, and a metro ride costs R$4.10.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://trilhos.motiva.com.br/metrobahia/linha-2---azul/aeroporto/",
+   "evidence": "Intervalo de 10 min entre viagens nos horários de Pico",
+   "note": "\"Demais horários intervalo de 15 min\"; \"Percurso Aeroporto - Estação Aeroporto 4 minutos\"; \"o valor da tarifa do metrô (R$ 4,10)\"."
+  },
+  {
+   "id": "where-to-stay-brazil:c83f7265e7f0",
+   "slug": "where-to-stay-brazil",
+   "path": "sections[5].paragraphs[2]",
+   "sentence": "Line 2 meets Line 1 at Acesso Norte, but Barra has no station, so finish by taxi or app ride, or take one from the airport.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://trilhos.motiva.com.br/metrobahia/",
+   "evidence": "Linha 2 - Azul - Acesso Norte - Aeroporto Internacional de Salvador",
+   "note": "Line 1 Lapa-Águas Claras; no station in Barra on either line."
+  },
+  {
+   "id": "where-to-stay-brazil:3b084ad99fa6",
+   "slug": "where-to-stay-brazil",
+   "path": "sections[5].paragraphs[3]",
+   "sentence": "The budget pick, **Hotel Porto Salvador**, at Rua Barão de Itapoan 60, is close to Porto da Barra beach, about R$460 a night.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Salvador-Hoteis-Porto-Salvador-Hotel.363154.ksp",
-   "evidence": "Ofertas a partir de R$ 252",
-   "note": "\"Rua Barão De Itapoan, 60 em Barra\"; closest landmark \"Praia do Porto da Barra\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Hotel Porto Salvador encontrado no KAYAK nas últimas 2 semanas custava R$ 464, enquanto que o mais caro, R$ 464.",
+   "note": "\"Rua Barão De Itapoan, 60 em Barra\"; closest landmark Praia do Porto da Barra. Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:8f0e69a78c5f",
+   "id": "where-to-stay-brazil:bf8a17c06e87",
    "slug": "where-to-stay-brazil",
-   "path": "sections[5].paragraphs[1]",
-   "sentence": "The mid-range pick, **Grande Hotel da Barra**, at Rua Forte São Diogo 2, stands next to the São Diogo fort, from R$387.",
+   "path": "sections[5].paragraphs[3]",
+   "sentence": "The mid-range pick, **Grande Hotel da Barra**, at Rua Forte São Diogo 2, stands next to the São Diogo fort, about R$890.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Salvador-Hoteis-Grande-Hotel-da-Barra.19559.ksp",
-   "evidence": "Ofertas a partir de R$ 387",
-   "note": "\"Rua Forte Sao Diogo, n2 em Barra\"; closest landmark \"Forte de São Diogo\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Grande Hotel da Barra encontrado no KAYAK nas últimas 2 semanas custava R$ 886, enquanto que o mais caro, R$ 886.",
+   "note": "\"Rua Forte Sao Diogo, n2 em Barra\"; closest landmark Forte de São Diogo. Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:489e663344d2",
+   "id": "where-to-stay-brazil:99144dd593b4",
    "slug": "where-to-stay-brazil",
-   "path": "sections[5].paragraphs[1]",
-   "sentence": "The upper pick, **Monte Pascoal Praia Hotel**, stands on the ocean road at Avenida Oceânica 591, from R$716.",
+   "path": "sections[5].paragraphs[3]",
+   "sentence": "The upper pick, **Monte Pascoal Praia Hotel**, stands on the ocean road at Avenida Oceânica 591, about R$1,230.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Salvador-Hoteis-Monte-Pascoal-Praia-Hotel.325768.ksp",
-   "evidence": "Ofertas a partir de R$ 716",
-   "note": "\"Av. Oceânica, 591 em Barra\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Monte Pascoal Praia Hotel encontrado no KAYAK nas últimas 2 semanas custava R$ 1.234, enquanto que o mais caro, R$ 1.234.",
+   "note": "Av. Oceânica, 591 em Barra. Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
    "id": "where-to-stay-brazil:4692caffefbb",
@@ -6569,48 +6668,48 @@
    "note": "\"Domingos e Feriados: das 09h às 13h\"; \"A visita é guiada.\"; \"Inteira – R$ 20,00\", \"Meia – R$ 10,00\"."
   },
   {
-   "id": "where-to-stay-brazil:1e0ff28e95e3",
+   "id": "where-to-stay-brazil:422b22766abb",
    "slug": "where-to-stay-brazil",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "Before you book a lodge, compare its river with the UK's advice, which is against all but essential travel along the Amazon and its tributaries west of the town of Codajás and east of Belém do Solimões, along the Japurá and Itaquaí rivers, and along the Rio Negro north or west of Barcelos.",
+   "sentence": "Before you book a lodge, compare its river with the UK's advice against all but essential travel on parts of the Amazonas river system, among them the Amazon west of Codajás and the Rio Negro north or west of Barcelos.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/brazil/regional-risks",
    "evidence": "along the Amazonas (Amazon) River and its tributaries west of the town of Codajás and east of the town of Belém do Solimões in Amazonas State",
-   "note": "Itaquaí, Japurá, Rio Negro north or west of Barcelos on the same list under \"FCDO advises against all but essential travel\"."
+   "note": "Rio Negro north or west of Barcelos on the same list."
   },
   {
-   "id": "where-to-stay-brazil:0b484b1c6aa9",
+   "id": "where-to-stay-brazil:fb81e67160c8",
    "slug": "where-to-stay-brazil",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "The budget pick, **Hotel Saint Paul**, stands at Rua Ramos Ferreira 1115, from R$217 a night.",
+   "sentence": "The budget pick, **Hotel do Largo**, stands at Rua Monsenhor Coutinho 790, at about R$210 a night.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com.br/Manaus-Hoteis-Hotel-Saint-Paul.201029.ksp",
-   "evidence": "Ofertas a partir de R$ 217",
-   "note": "\"St. Ramos Ferreira, 1115 em Centro\". Booking-site page used only for this hotel's own rate and location line."
+   "source": "https://www.kayak.com.br/Manaus-Hoteis-Hotel-do-Largo.362306.ksp",
+   "evidence": "O quarto mais barato no Hotel do Largo Manaus encontrado no KAYAK nas últimas 2 semanas custava R$ 211, enquanto que o mais caro, R$ 211.",
+   "note": "Address \"Rua Monsenhor Coutinho, 790\". Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:bec784c2a454",
+   "id": "where-to-stay-brazil:4d44744449b0",
    "slug": "where-to-stay-brazil",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "The mid-range pick, **Seringal Hotel**, is at Rua Monsenhor Coutinho 758, from R$397, and the upper pick, **Juma Ópera**, at Rua 10 de Julho 481, from R$1,112.",
+   "sentence": "The mid-range pick, **Seringal Hotel**, is a few doors along at Rua Monsenhor Coutinho 758, at about R$500, and the upper pick, **Juma Ópera**, at Rua 10 de Julho 481, at about R$2,130.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Manaus-Hoteis-Seringal-Hotel.2170747.ksp",
-   "evidence": "Ofertas a partir de R$ 397",
-   "note": "\"Rua Monsenhor Coutinho, 758 em Centro\"; Juma Opera \"Ofertas a partir de R$ 1.112\", \"Rua 10 de Julho, 481\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Seringal Hotel encontrado no KAYAK nas últimas 2 semanas custava R$ 504, enquanto que o mais caro, R$ 504.",
+   "note": "\"Rua Monsenhor Coutinho, 758\"; Juma Ópera \"Rua 10 de Julho, 481\" and R$2,134. Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:33b5af5f232f",
+   "id": "where-to-stay-brazil:d719e9fde8dc",
    "slug": "where-to-stay-brazil",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "The UK advises against hailing taxis in the street, because of express kidnappings and robberies in unlicensed cars, including cars using fraudulent ride-hailing accounts, and points to the authorised taxi booths at most airports.",
+   "sentence": "The UK advises against hailing taxis in the street, because of express kidnappings and robberies in unlicensed cars and points to the authorised taxi booths at most airports.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security",
-   "evidence": "There have been reports of express kidnappings, assaults and robberies from unlicensed taxis, including in cars using fraudulent ride-hailing accounts, such as Uber. Do not hail taxis on the street. There are authorised taxi booths at most airports in Brazil.",
-   "note": ""
+   "evidence": "Do not hail taxis on the street. There are authorised taxi booths at most airports in Brazil.",
+   "note": "Express kidnappings and robberies from unlicensed taxis, same paragraph."
   },
   {
    "id": "where-to-stay-brazil:99caceedf53e",
@@ -6624,15 +6723,15 @@
    "note": "\"avoid public transportation, particularly buses\"."
   },
   {
-   "id": "where-to-stay-brazil:61e45494de5f",
+   "id": "where-to-stay-brazil:b73010a6531a",
    "slug": "where-to-stay-brazil",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "The UK also advises avoiding all favelas, including accommodation, restaurants and bars advertised as being in one, and checking that a GPS route does not lead into one.",
+   "sentence": "The UK also advises avoiding all favelas, including accommodation, restaurants and bars advertised as being in one.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security",
    "evidence": "avoid all favelas, including favela tours marketed to tourists and any accommodation, restaurants or bars advertised as being within a favela",
-   "note": "GPS line same page."
+   "note": ""
   },
   {
    "id": "where-to-stay-brazil:8275130182c6",
@@ -6657,37 +6756,26 @@
    "note": "Trianon-Masp on Line 2, Japão-Liberdade and Sé on Line 1."
   },
   {
-   "id": "where-to-stay-brazil:0871fdeffe48",
+   "id": "where-to-stay-brazil:36a0c2c3d866",
    "slug": "where-to-stay-brazil",
    "path": "faqs[4].a",
-   "sentence": "The lowest nightly rates listed for our picks run from R$249 in Botafogo and R$394 in Copacabana to R$2,481 at the Copacabana Palace.",
+   "sentence": "On ordinary dates, our Botafogo picks run from about R$180 to R$710 a night and our Copacabana picks from about R$720 to R$6,080 at the Copacabana Palace.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Ibis-Copacabana-Posto-5.2437924.ksp",
-   "evidence": "Ofertas a partir de R$ 394",
-   "note": "HMG \"Ofertas a partir de R$ 249\"; Copacabana Palace \"Ofertas a partir de R$ 2.481\"."
-  },
-  {
-   "id": "where-to-stay-brazil:f4ca82b7510d",
-   "slug": "where-to-stay-brazil",
-   "path": "faqs[4].a",
-   "sentence": "Rooms booked on ordinary dates usually cost more than these floors, so enter your dates for the total.",
-   "kind": "rule",
-   "verdict": "ok",
    "source": "https://www.kayak.com.br/Hoteis-Belmond-Copacabana-Palace-Rio-de-Janeiro.18912.ksp",
-   "evidence": "O quarto mais barato no Copacabana Palace encontrado no KAYAK nas últimas 2 semanas custava R$ 6.082",
-   "note": "Booked figures exceed the floors for the Rio picks except HMG."
+   "evidence": "O quarto mais barato no Copacabana Palace encontrado no KAYAK nas últimas 2 semanas custava R$ 6.082, enquanto que o mais caro, R$ 6.082.",
+   "note": "HMG 183 to Novotel 714; ibis Copacabana 718 to Copacabana Palace 6,082."
   },
   {
-   "id": "where-to-stay-brazil:27d746a097ff",
+   "id": "where-to-stay-brazil:e46a49362135",
    "slug": "where-to-stay-brazil",
    "path": "faqs[5].a",
-   "sentence": "Canada advises against non-essential travel within 20 km of the border with Paraguay, and Foz do Iguaçu lies on the river facing Paraguay, inside that band.",
+   "sentence": "Canada advises against non-essential travel within 20 km of the Paraguay border, and Foz do Iguaçu lies inside that band.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travel.gc.ca/destinations/brazil",
    "evidence": "within 20 km of the border with Paraguay",
-   "note": "Foz do Iguaçu faces Ciudad del Este across the Paraná (geography)."
+   "note": "Foz do Iguaçu faces Ciudad del Este across the Paraná."
   },
   {
    "id": "where-to-stay-brazil:742c12d6713b",
@@ -6701,15 +6789,15 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-brazil:1c4b4603c1e0",
+   "id": "where-to-stay-brazil:aca4a01551fa",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[0].hotels[0].rate",
-   "sentence": "From R$249 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; a room booked there in the previous two weeks cost R$183",
+   "sentence": "About R$180 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$183)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Ace-Suites-Inn-Rio.400218.ksp",
-   "evidence": "O quarto mais barato no Hmg Suites Inn Budget Rio encontrado no KAYAK nas últimas 2 semanas custava R$ 183",
-   "note": "\"Ofertas a partir de R$ 249\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Hmg Suites Inn Budget Rio encontrado no KAYAK nas últimas 2 semanas custava R$ 183, enquanto que o mais caro, R$ 183.",
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
    "id": "where-to-stay-brazil:ede3cbf11496",
@@ -6723,26 +6811,26 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-brazil:5ce59f961d8c",
+   "id": "where-to-stay-brazil:a7ab0bd1ede6",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[0].hotels[1].rate",
-   "sentence": "From R$366 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; rooms booked there in the previous two weeks cost R$455–583",
+   "sentence": "About R$520 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$455–583)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-ibis-Rio-de-Janeiro-Botafogo.712221.ksp",
    "evidence": "O quarto mais barato no ibis Rio de Janeiro Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 455, enquanto que o mais caro, R$ 583.",
-   "note": "\"Ofertas a partir de R$ 366\". Booking-site page used only for this hotel's own rate and location line."
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:0af84b0aee22",
+   "id": "where-to-stay-brazil:d2c8b63650db",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[0].hotels[2].rate",
-   "sentence": "From R$495 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; rooms booked there in the previous two weeks cost R$639–789",
+   "sentence": "About R$710 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$639–789)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Novotel-RJ-Praia-de-Botafogo.2577163.ksp",
    "evidence": "O quarto mais barato no Novotel RJ Praia de Botafogo encontrado no KAYAK nas últimas 2 semanas custava R$ 639, enquanto que o mais caro, R$ 789.",
-   "note": "\"Ofertas a partir de R$ 495\". Booking-site page used only for this hotel's own rate and location line."
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
    "id": "where-to-stay-brazil:e35e265f4ba5",
@@ -6756,26 +6844,26 @@
    "note": "Booking-site page used only for this hotel's own rate and location line."
   },
   {
-   "id": "where-to-stay-brazil:25e2b7aa076c",
+   "id": "where-to-stay-brazil:8843d55e1e5a",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[1].hotels[0].rate",
-   "sentence": "From R$394 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; rooms booked there in the previous two weeks cost R$682–753",
+   "sentence": "About R$720 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$682–753)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Ibis-Copacabana-Posto-5.2437924.ksp",
    "evidence": "O quarto mais barato no Ibis Copacabana Posto 5 encontrado no KAYAK nas últimas 2 semanas custava R$ 682, enquanto que o mais caro, R$ 753.",
-   "note": "\"Ofertas a partir de R$ 394\". Booking-site page used only for this hotel's own rate and location line."
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:1dc514ed15aa",
+   "id": "where-to-stay-brazil:33ba163d37af",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[1].hotels[1].rate",
-   "sentence": "From R$699 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; rooms booked there in the previous two weeks cost R$955–1,117",
+   "sentence": "About R$1,040 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$955–1,117)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Rio-de-Janeiro-Hoteis-Pestana-Rio-Atlantica.22631.ksp",
    "evidence": "O quarto mais barato no Pestana Rio Atlântica encontrado no KAYAK nas últimas 2 semanas custava R$ 955, enquanto que o mais caro, R$ 1.117.",
-   "note": "\"Ofertas a partir de R$ 699\". Booking-site page used only for this hotel's own rate and location line."
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
    "id": "where-to-stay-brazil:5e4e91ee6eca",
@@ -6789,15 +6877,15 @@
    "note": "\"Swimming pool\"; \"Private area on Copacabana Beach\"."
   },
   {
-   "id": "where-to-stay-brazil:a69f5d8f98f6",
+   "id": "where-to-stay-brazil:1239ad73ec0f",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[1].hotels[2].rate",
-   "sentence": "From R$2,481 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; a room booked there in the previous two weeks cost R$6,082",
+   "sentence": "About R$6,080 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$6,082)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Hoteis-Belmond-Copacabana-Palace-Rio-de-Janeiro.18912.ksp",
-   "evidence": "O quarto mais barato no Copacabana Palace encontrado no KAYAK nas últimas 2 semanas custava R$ 6.082",
-   "note": "\"Ofertas a partir de R$ 2.481\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Copacabana Palace encontrado no KAYAK nas últimas 2 semanas custava R$ 6.082, enquanto que o mais caro, R$ 6.082.",
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
    "id": "where-to-stay-brazil:762890f19583",
@@ -6811,10 +6899,10 @@
    "note": "\"Café da Manhã : Sim\"."
   },
   {
-   "id": "where-to-stay-brazil:2c2f7a9616b6",
+   "id": "where-to-stay-brazil:510bcd737789",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[2].hotels[0].rate",
-   "sentence": "R$230 a night for a standard double with breakfast on the hotel's own site, 2 December 2026",
+   "sentence": "About R$230 a night for a standard double with breakfast on the hotel's own site, 2 December 2026",
    "kind": "price",
    "verdict": "ok",
    "source": "https://sphotelparaiso.com.br/room/quarto-duplo-standard/",
@@ -6822,48 +6910,48 @@
    "note": "Café da Manhã : Sim."
   },
   {
-   "id": "where-to-stay-brazil:3225c1b5cdbf",
+   "id": "where-to-stay-brazil:e7f4a135de3b",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[2].hotels[1].rate",
-   "sentence": "Twin R$340 or double R$370 a night with breakfast on the pousada's own site, 2 December 2026; rates change with the dates",
+   "sentence": "About R$370 a night for a double (R$340 for a twin) with breakfast on the pousada's own site, 2 December 2026; rates change with the dates",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.pousadavalparaiso.com.br/tarifas/",
    "evidence": "Diária Com Café Da Manhã",
-   "note": "Duplo Standard R$ 340,00; Duplo Casal R$ 370,00."
+   "note": "Duplo Standard 2 Camas Solteiro R$ 340,00; Duplo Casal R$ 370,00; dynamic-rate note."
   },
   {
-   "id": "where-to-stay-brazil:67ad020965de",
+   "id": "where-to-stay-brazil:21c16c6da28e",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[2].hotels[2].rate",
-   "sentence": "From R$458 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; a room booked there in the previous two weeks cost R$568",
+   "sentence": "About R$570 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$568)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Sao-Paulo-Hoteis-Mercure-Sao-Paulo-Grand-Plaza-Paulista-Hotel.183910.ksp",
-   "evidence": "O quarto mais barato no Mercure São Paulo Grand Plaza Paulista encontrado no KAYAK nas últimas 2 semanas custava R$ 568",
-   "note": "\"Ofertas a partir de R$ 458\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Mercure São Paulo Grand Plaza Paulista encontrado no KAYAK nas últimas 2 semanas custava R$ 568, enquanto que o mais caro, R$ 568.",
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:23d95fae7708",
+   "id": "where-to-stay-brazil:c8e7a7aa3397",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[3].hotels[0].rate",
-   "sentence": "From R$166 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; rooms booked there in the previous two weeks cost R$326–471",
+   "sentence": "About R$400 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$326–471)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Paraty-Hoteis-Pousada-do-Tesouro.341331.ksp",
    "evidence": "O quarto mais barato no Pousada do Tesouro encontrado no KAYAK nas últimas 2 semanas custava R$ 326, enquanto que o mais caro, R$ 471.",
-   "note": "\"Ofertas a partir de R$ 166\". Booking-site page used only for this hotel's own rate and location line."
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:4b6a0330d5e8",
+   "id": "where-to-stay-brazil:6e6c1234a5d2",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[3].hotels[1].rate",
-   "sentence": "From R$629 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; rooms booked there in the previous two weeks cost R$1,065–1,620",
+   "sentence": "About R$1,340 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$1,065–1,620)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Paraty-Hoteis-Pousada-Corsario-Paraty.139914.ksp",
    "evidence": "O quarto mais barato no Pousada Corsário Paraty encontrado no KAYAK nas últimas 2 semanas custava R$ 1.065, enquanto que o mais caro, R$ 1.620.",
-   "note": "\"Ofertas a partir de R$ 629\". Booking-site page used only for this hotel's own rate and location line."
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
    "id": "where-to-stay-brazil:f7b1e2c454cf",
@@ -6877,81 +6965,81 @@
    "note": "Address \"Largo do Rosário, 1 Centro Histórico\"."
   },
   {
-   "id": "where-to-stay-brazil:ed9d48db8794",
+   "id": "where-to-stay-brazil:98554baa34a7",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[3].hotels[2].rate",
-   "sentence": "From R$1,100 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; a room booked there in the previous two weeks cost R$2,311",
+   "sentence": "About R$2,310 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$2,311)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Paraty-Hoteis-Pousada-Do-Sandi.116417.ksp",
-   "evidence": "O quarto mais barato no Sandi Hotel encontrado no KAYAK nas últimas 2 semanas custava R$ 2.311",
-   "note": "\"Ofertas a partir de R$ 1.100\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Sandi Hotel encontrado no KAYAK nas últimas 2 semanas custava R$ 2.311, enquanto que o mais caro, R$ 2.311.",
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:94424f7d84bf",
+   "id": "where-to-stay-brazil:80a8e5449e9e",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[4].hotels[0].rate",
-   "sentence": "From R$252 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; a room booked there in the previous two weeks cost R$464",
+   "sentence": "About R$460 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$464)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Salvador-Hoteis-Porto-Salvador-Hotel.363154.ksp",
-   "evidence": "O quarto mais barato no Hotel Porto Salvador encontrado no KAYAK nas últimas 2 semanas custava R$ 464",
-   "note": "\"Ofertas a partir de R$ 252\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Hotel Porto Salvador encontrado no KAYAK nas últimas 2 semanas custava R$ 464, enquanto que o mais caro, R$ 464.",
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:e15a725c14a9",
+   "id": "where-to-stay-brazil:0e2014182aa1",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[4].hotels[1].rate",
-   "sentence": "From R$387 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; a room booked there in the previous two weeks cost R$886",
+   "sentence": "About R$890 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$886)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Salvador-Hoteis-Grande-Hotel-da-Barra.19559.ksp",
-   "evidence": "O quarto mais barato no Grande Hotel da Barra encontrado no KAYAK nas últimas 2 semanas custava R$ 886",
-   "note": "\"Ofertas a partir de R$ 387\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Grande Hotel da Barra encontrado no KAYAK nas últimas 2 semanas custava R$ 886, enquanto que o mais caro, R$ 886.",
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:ddcf9739839f",
+   "id": "where-to-stay-brazil:4a6069004743",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[4].hotels[2].rate",
-   "sentence": "From R$716 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; a room booked there in the previous two weeks cost R$1,234",
+   "sentence": "About R$1,230 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$1,234)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Salvador-Hoteis-Monte-Pascoal-Praia-Hotel.325768.ksp",
-   "evidence": "O quarto mais barato no Monte Pascoal Praia Hotel encontrado no KAYAK nas últimas 2 semanas custava R$ 1.234",
-   "note": "\"Ofertas a partir de R$ 716\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Monte Pascoal Praia Hotel encontrado no KAYAK nas últimas 2 semanas custava R$ 1.234, enquanto que o mais caro, R$ 1.234.",
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:b47c1c2adff8",
+   "id": "where-to-stay-brazil:0db5c9a13037",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[5].hotels[0].rate",
-   "sentence": "From R$217 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; a room booked there in the previous two weeks cost R$1,295",
+   "sentence": "About R$210 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$211)",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com.br/Manaus-Hoteis-Hotel-Saint-Paul.201029.ksp",
-   "evidence": "O quarto mais barato no Hotel Saint Paul encontrado no KAYAK nas últimas 2 semanas custava R$ 1.295",
-   "note": "\"Ofertas a partir de R$ 217\". Booking-site page used only for this hotel's own rate and location line."
+   "source": "https://www.kayak.com.br/Manaus-Hoteis-Hotel-do-Largo.362306.ksp",
+   "evidence": "O quarto mais barato no Hotel do Largo Manaus encontrado no KAYAK nas últimas 2 semanas custava R$ 211, enquanto que o mais caro, R$ 211.",
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:d018cbf8c5bf",
+   "id": "where-to-stay-brazil:264aaa15bdbd",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[5].hotels[1].rate",
-   "sentence": "From R$397 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; a room booked there in the previous two weeks cost R$504",
+   "sentence": "About R$500 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$504)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Manaus-Hoteis-Seringal-Hotel.2170747.ksp",
-   "evidence": "O quarto mais barato no Seringal Hotel encontrado no KAYAK nas últimas 2 semanas custava R$ 504",
-   "note": "\"Ofertas a partir de R$ 397\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Seringal Hotel encontrado no KAYAK nas últimas 2 semanas custava R$ 504, enquanto que o mais caro, R$ 504.",
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   },
   {
-   "id": "where-to-stay-brazil:b82a748e1599",
+   "id": "where-to-stay-brazil:225a96fedf97",
    "slug": "where-to-stay-brazil",
    "path": "hotelBases[5].hotels[2].rate",
-   "sentence": "From R$1,112 a night (lowest listed rate) on KAYAK Brazil, 2 December 2026; a room booked there in the previous two weeks cost R$2,134",
+   "sentence": "About R$2,130 a night: the middle of what rooms found on KAYAK Brazil cost over the two weeks to 2 December 2026 (R$2,134)",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com.br/Manaus-Hoteis-Juma-Opera-Boutique-Hotel-Spa.6075235.ksp",
-   "evidence": "O quarto mais barato no Hotel Juma Opera encontrado no KAYAK nas últimas 2 semanas custava R$ 2.134",
-   "note": "\"Ofertas a partir de R$ 1.112\". Booking-site page used only for this hotel's own rate and location line."
+   "evidence": "O quarto mais barato no Hotel Juma Opera encontrado no KAYAK nas últimas 2 semanas custava R$ 2.134, enquanto que o mais caro, R$ 2.134.",
+   "note": "Booking-site page used only for this hotel's own rate and location line; KAYAK says 'encontrado' (found), so 'booked' was changed to 'found'."
   }
  ],
  "resolved": [
