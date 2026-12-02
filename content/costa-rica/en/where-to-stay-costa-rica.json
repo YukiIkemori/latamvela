@@ -7,8 +7,8 @@
   "description": "Western San José or an airport night, then three named hotels each in La Fortuna, Santa Elena (Monteverde), the Manuel Antonio road and Puerto Viejo.",
   "intro": "Costa Rica’s classic first trip changes beds three or four times in a week: a night by the capital, three below Arenal Volcano, two in the cloud forest of Monteverde and, on a longer trip, three on the Pacific above Manuel Antonio or on the Guanacaste beach at Tamarindo. The town matters less than which side of it you sleep on: a hotel in La Fortuna town means dinner on foot, while one on the volcano road means a view and a taxi. Below: each base, its nights, the shuttle there and three named hotels.",
   "answer": "For seven days, book one night in western San José, by Paseo Colón and La Sabana park, three in La Fortuna town and two in Santa Elena for Monteverde; ten days add three nights on the road between Quepos and Manuel Antonio. Flying home from Liberia (LIR)? Swap Manuel Antonio for three nights in Tamarindo. Book the rooms and the Manuel Antonio park ticket first, then the shared shuttles. Two prices to know: the park costs **US$18.08** per foreign adult, sold online only, and the van–boat–van crossing from La Fortuna to Monteverde is **US$45** per person at 08:00.",
-  "duration": "One night by the capital or the airport; three in La Fortuna, two in Santa Elena, three on the Pacific or the Caribbean",
-  "base": "Western San José, Alajuela, La Fortuna, Santa Elena, the Manuel Antonio road or Puerto Viejo",
+  "duration": "One night by the capital or the airport; three in La Fortuna, two in Santa Elena, three on the Pacific or the Caribbean; two in Tortuguero or three in Drake Bay as trips of their own",
+  "base": "Western San José, Alajuela, La Fortuna, Santa Elena, the Manuel Antonio road, Puerto Viejo, Tortuguero or Drake Bay",
   "season": "Hotels charge high-season rates in the dry months, from November or January into April, and peak rates over Christmas, New Year and Easter.",
   "searchIntent": "Western San José or an airport night, then three named hotels each in La Fortuna, Santa Elena (Monteverde), the Manuel Antonio road and Puerto Viejo.",
   "keywords": [
@@ -30,13 +30,13 @@
     {
       "label": "Easy Ride Costa Rica · shared shuttles from SJO",
       "url": "https://www.easyridecostarica.com/san-jose-airport-shuttle/",
-      "supports": "Per person, one way: SJO to La Fortuna US$65, about 3.5 hours, 08:00 and 14:00 from Denny’s, Alajuela; to Monteverde and Santa Elena US$65, about 4 hours, 08:00 and 14:00 from Restaurant Malinche at the airport; to Quepos and Manuel Antonio US$59, about 3.5 hours; to Puerto Viejo, Cocles, Playa Chiquita and Manzanillo US$69, about 5 hours, 06:00 and 13:00. SJO to Tamarindo US$69, 08:00 and 14:00 from Denny’s, about 5 hours.",
+      "supports": "Per person, one way: SJO to La Fortuna US$65, about 3.5 hours, 08:00 and 14:00 from Denny’s, Alajuela; to Monteverde and Santa Elena US$65, about 4 hours, 08:00 and 14:00 from Restaurant Malinche at the airport; to Quepos and Manuel Antonio US$59, about 3.5 hours; to Puerto Viejo, Cocles, Playa Chiquita and Manzanillo US$69, about 5 hours, 06:00 and 13:00. SJO to Tamarindo US$69, 08:00 and 14:00 from Denny’s, about 5 hours. SJO (Denny's) to the main Tortuguero dock at 06:00, about 5 hours, US$79; SJO to the Sierpe dock, US$89, about 6 hours.",
       "checkedOn": "2026-12-02"
     },
     {
       "label": "Easy Ride Costa Rica · Manuel Antonio shuttles",
       "url": "https://www.easyridecostarica.com/manuel-antonio-shuttle/",
-      "supports": "Manuel Antonio area to SJO and San José hotels: about 3.5 hours, departures from 05:00, US$59.",
+      "supports": "Manuel Antonio area to SJO and San José hotels: about 3.5 hours, departures from 05:00, US$59. Manuel Antonio and Quepos hotels to the Sierpe dock at 07:15, about 2 hours, US$45.",
       "checkedOn": "2026-12-02"
     },
     {
@@ -294,7 +294,7 @@
     {
       "label": "ARESEP · regulated bus fares (open-data register)",
       "url": "https://datos.aresep.go.cr/ws.datosabiertos/Services/IT/PliegoTarifario.svc/ObtenerPliegoTarifarioAutobus/0",
-      "supports": "Route 653, Quepos–Playas de Manuel Antonio, ₡420 regular fare, 7.02 km, in force from 28 October 2026.",
+      "supports": "Route 653, Quepos–Playas de Manuel Antonio, ₡420 regular fare, 7.02 km, in force from 28 October 2026. Route 735 San José–Colonia Cariari (Empresarios Guapileños), ₡2,270 regular fare, in force from 28 October 2026.",
       "checkedOn": "2026-12-02"
     },
     {
@@ -368,6 +368,150 @@
       "url": "https://www.tamarindodiria.com/",
       "supports": "Beachfront on Playa Tamarindo in the heart of town; Calle Central (site address data); more than 240 rooms.",
       "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://aresep.go.cr/cabotaje/tarifas-lanchas/",
+      "label": "ARESEP · regulated boat fares",
+      "supports": "ASOTORTUTRANS public boat La Pavona–Tortuguero: maximum ₡3,970 per passenger each way (RE-0075-IT-2026).",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.visitcostarica.com/where-to-go/protected-areas/tortuguero-national-park",
+      "label": "Costa Rica Tourism Board · Tortuguero National Park",
+      "supports": "No road; access by small boat from La Pavona, reached through Guápiles and Cariari; largest green-turtle nesting beach in the Western Hemisphere.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://ict.go.cr/flipbook/guias/flip-en/MINIGUIA_TORTUGUERO/files/basic-html/page6.html",
+      "label": "ICT · Tortuguero mini-guide",
+      "supports": "Be at La Pavona around 16:00 for the last boat; no accommodation at La Pavona.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.acto.go.cr/wp-content/uploads/2023/01/BrochPNTEng.pdf",
+      "label": "ACTo · Tortuguero National Park brochure",
+      "supports": "Leatherbacks nest March–May and green turtles July–October.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.kayak.com/Tortuguero-Hotels-Cabinas-Tortuguero.568199.ksp",
+      "label": "KAYAK · Cabinas Jacana Tortuguero",
+      "supports": "Average weeknight price US$43 (read 2026-12-02); six rooms, 0.2 miles from the centre of Tortuguero.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.kayak.com/Tortuguero-Hotels-Hotel-Tortuguero-Beachfront.2499869.ksp",
+      "label": "KAYAK · Hotel Tortuguero Beachfront",
+      "supports": "Average weeknight price US$160 (read 2026-12-02); beachfront in the village, steps from Tortuguero National Park, outdoor pool, restaurant.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.kayak.com/Tortuguero-Hotels-Tortuga-Lodge-and-Gardens.323287.ksp",
+      "label": "KAYAK · Tortuga Lodge",
+      "supports": "Average weeknight price US$591 (read 2026-12-02).",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.tortugalodge.com/",
+      "label": "Tortuga Lodge",
+      "supports": "On the Tortuguero River between the river and plantation-style gardens; 29 rooms with views of the river; its own private nature reserve.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.tortugalodge.com/how-to-get-there/",
+      "label": "Tortuga Lodge · how to get there",
+      "supports": "On the bank of the Tortuguero River, 1 mile from its mouth, about a ten-minute boat ride from the town; reached only by boat or plane.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://picolinatours.com/en/tours/sierpe-drake-bay-transfer/",
+      "label": "Picolina Tours · Sierpe–Drake Bay boat",
+      "supports": "From US$20 one way; from Sierpe at 11:30 and 16:00; about one hour down the Sierpe river and along the Pacific; no dock at Drake Bay, boats land on the main beach.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.flysansa.com/es/destinos/bahia-drake",
+      "label": "SANSA · Bahía Drake",
+      "supports": "Direct San José–Bahía Drake flights of about 50 minutes.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.minae.go.cr/noticias/2026/DECI%20169%20PARQUE%20NACIONAL%20CORCOVADO%20RESTAURA%20AFORO%20EN%20LA%20ESTACION%20BIOLOGICA%20SIRENA.aspx",
+      "label": "MINAE · Sirena visitor limit",
+      "supports": "Daily visitor limit at Sirena station: 366 a day, 230 of them day visitors.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.kayak.com/Agujitas-de-Drake-Hotels-Cabinas-Murillo.2515178.ksp",
+      "label": "KAYAK · Cabinas Murillo",
+      "supports": "Average weeknight price US$105 (read 2026-12-02); 300 m north of Playa Agujitas; air-conditioned rooms with sea views and balconies.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.kayak.com/Agujitas-de-Drake-Hotels-Hotel-Jinetes-de-Osa.343908.ksp",
+      "label": "KAYAK · Hotel Jinetes de Osa",
+      "supports": "Average weeknight price US$159 (read 2026-12-02); 100 m north of the Río Agujitas; beachside, restaurant.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.kayak.com/Agujitas-de-Drake-Hotels-Aguila-De-Osa-Inn.372863.ksp",
+      "label": "KAYAK · Aguila de Osa",
+      "supports": "Average weeknight price US$427 (read 2026-12-02); Agujitas de Drake; 13 rooms, restaurant, spa services.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://aguiladeosa.com/learn/how-to-get-here/",
+      "label": "Aguila de Osa · how to get here",
+      "supports": "No roads lead to the lodge; its boat collects guests from the Drake Bay beach or from its dock on the Sierpe River.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://misticopark.com/tours/self-guided-hanging-bridges/",
+      "label": "Místico Park · self-guided walk",
+      "supports": "Six hanging bridges on a 3.2 km trail; time slots from 06:00 to 15:50.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.cataratalafortuna.com/es",
+      "label": "ADIFORT · La Fortuna waterfall",
+      "supports": "About 530 steps down to the 70 m waterfall and its pool.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.visitcostarica.com/blog/santa-elena-cloud-forest-reserve",
+      "label": "Costa Rica Tourism Board · Santa Elena reserve",
+      "supports": "About 7 km from the centre of Santa Elena.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://reservasantaelena.org/index.php/reservaciones/",
+      "label": "Santa Elena reserve · rates",
+      "supports": "Self-guided trails without prior reservation.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://acmcr.org/en/rates-and-reservations/",
+      "label": "Monteverde Conservation League · rates",
+      "supports": "Bajo del Tigre night-walk transport from local hotels US$8 a person with prior reservation (rates valid 2026).",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://acmcr.org/en/bajo-del-tigre/",
+      "label": "Monteverde Conservation League · Bajo del Tigre",
+      "supports": "Night walk daily at 17:30 by reservation.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://www.visitcostarica.com/where-to-go/protected-areas/cahuita-national-park",
+      "label": "Costa Rica Tourism Board · Cahuita National Park",
+      "supports": "Playa Blanca sector at the village.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://mepe.co.cr/HorarioL_M.html",
+      "label": "MEPE · Limón–Manzanillo timetable",
+      "supports": "Limón–Manzanillo buses through Cahuita and Puerto Viejo.",
+      "checkedOn": "2026-12-02"
     }
   ],
   "photos": [
@@ -385,7 +529,8 @@
       "English acceptance by Claude 2026-11-30: 4 fact-check packets + cross-guide sweep (97 string fixes), sample 37/40, offers and photos checked.",
       "2026-12 expansion (writer, 2026-12-02): from 890 to 2576 words, 5 to 8 sections, 4 to 6 FAQs; added: comparison table with Easy Ride SJO shuttle fares and times for every base, an Alajuela airport base, the Manuel Antonio road base, a safety section scoped by government, 18 named hotels with street address and one rate basis each (KAYAK average weeknight price read 2026-12-02, or the hotel's own tariff for Arco Iris, Costa Verde and Hotel Pura Vida); the San José base moved from Avenida Central to Paseo Colón and La Sabana because Germany advises avoiding central San José after dark (the itineraries' Hotel Santo Tomás and the san-jose guide's Avenida Central base now differ; flagged for the orchestrator). Pages not opened: sjoairport.com transport page (Cloudflare 403; the AERIS report PDF opened), hilton.com (403; Hampton facts from KAYAK), hotelcacts.com and buenavistacr.com (empty pages; facts from KAYAK). Claims resting on search snippets: none. Gaps: KAYAK averages differ between requests (Arenal Manoa read US$420 here; the trip-cost writer saw US$534 once); the ARESEP Quepos bus fare is reused from manuel-antonio (checked 2026-11-30); Grano de Oro and Parque del Lago lie in Hospital district, where France asks for vigilance only in named barrios; whether Germany's 'Zentrum' reaches Paseo Colón's west end is a judgement. Editor round (writer, 2026-12-02): added Tamarindo as the Guanacaste beach base for a LIR finish (three nights; Easy Ride LIR US$39, about 1½ hours; from La Fortuna or Santa Elena US$69, about 5 hours; Villas Macondo US$133, Hotel Pasatiempo US$203, Tamarindo Diria US$299, KAYAK weeknight averages read 2 December 2026; Pasatiempo's address from its own site's script, Diria's from its site's address data); safety cut to one paragraph (Germany's after-dark advice for central San José, Canada's country-wide caution; France and the barrio lists dropped); La Fortuna table cell now Volcano Travel (from US$44, 2½–3 hours) as in the route guides; metric units for Costa Verde and Sí Como No; booking order worded as in first-trip and trip-cost; staySection 7 so the hotel box follows the bases; Tortuguero and Osa pointer moved to the Puerto Viejo section.",
       "2026-12 expansion check (checker, 2026-12-02): 81 claims (ok 67, fixed 4, softened 2, removed 0, unverifiable 0, general 8); fixes: season line rewritten to the hotels' published seasons (high season from November or January into April, peak at Christmas, New Year and Easter); Costa Verde's unsourced '300 m above the beach' replaced by the hotel's own 'on a cliff, 3 miles from Quepos'; France's list of districts completed (Barrio Colón and Don Bosco, in the base's own Hospital district) and the base kept with the precaution stated once; Germany's after-dark caution no longer repeated outside the safety section; taxi description follows the UK page; Arenal park distance aligned to 19 km by road. Open: KAYAK lists Banana Azul with 14 rooms, the hotel's own site 25 (the guide follows the hotel).",
-      "2026-12 editor-round recheck (checker, 2026-12-02): 24 new or changed claims (ok 22, softened 1, general 1); Tamarindo base read against Easy Ride (from La Fortuna 08:00 and Santa Elena 10:00, US$69 about 5 hours; to LIR 06:00/08:00/10:30, US$39 about 1½ hours), KAYAK (Villas Macondo US$133, Pasatiempo US$203, Diria US$299 weeknight averages) and the hotels' own sites (Pasatiempo's address and 400 m from its JavaScript site bundle; Diria's 240+ rooms and Calle Central); Costa Verde Km 5 (KAYAK). Fix: the FAQ no longer repeats Germany's after-dark caution (stated once in the safety section)."
+      "2026-12 editor-round recheck (checker, 2026-12-02): 24 new or changed claims (ok 22, softened 1, general 1); Tamarindo base read against Easy Ride (from La Fortuna 08:00 and Santa Elena 10:00, US$69 about 5 hours; to LIR 06:00/08:00/10:30, US$39 about 1½ hours), KAYAK (Villas Macondo US$133, Pasatiempo US$203, Diria US$299 weeknight averages) and the hotels' own sites (Pasatiempo's address and 400 m from its JavaScript site bundle; Diria's 240+ rooms and Calle Central); Costa Verde Km 5 (KAYAK). Fix: the FAQ no longer repeats Germany's after-dark caution (stated once in the safety section).",
+      "2026-12 wave-1 fix pass (writer, 2026-12-02): changed: added a Tortuguero base (Cabinas Jacana Tortuguero US$43, Hotel Tortuguero Beachfront US$160, Tortuga Lodge US$591, KAYAK weeknight averages read 2 December 2026; Easy Ride US$79, route 735 Empresarios Guapileños ₡2,270, ASOTORTUTRANS boat at most ₡3,970) and a Drake Bay base (Cabinas Murillo US$105, Hotel Jinetes de Osa US$159, Aguila de Osa US$427, KAYAK; Easy Ride 07:15 Sierpe US$45, Picolina boat US$20, SANSA about 50 minutes), as corcovado-and-drake-bay recommends Agujitas; table rows and hotelBases for both; staySection 7 to 9; Puerto Viejo section retitled southern Caribbean with Cahuita as the park base; La Fortuna plan as in la-fortuna-and-arenal (Místico on arrival, park, waterfall about 530 steps and hot springs); Santa Elena reserve leads, Bajo del Tigre night walk 17:30 with US$8 hotel transport (monteverde). Not done (why): no Cahuita hotels (the item asks for three southern-Caribbean hotels, kept in Puerto Viejo, as puerto-viejo-and-cahuita says); Manatus and Laguna Lodge not used (Manatus's own site is overrun by spam; Laguna Lodge has no weekend average); description left as is (still accurate, keyword kept); sources now above 40."
     ],
     "factCheckedOn": "2026-12-02",
     "photosApprovedOn": "2026-11-30",
@@ -393,13 +538,13 @@
   },
   "sections": [
     {
-      "title": "Seven bases on the classic route",
+      "title": "Nine bases, from the classic route to the far coasts",
       "asOf": "2026-12-02",
       "paragraphs": [
-        "The [seven-day route](costa-rica/costa-rica-7-days) sleeps one night by the capital, three in La Fortuna and two in Santa Elena, the village that serves the Monteverde cloud forests; the [ten-day route](costa-rica/costa-rica-10-days) adds three nights on the Pacific near Manuel Antonio National Park. Both start and end at Juan Santamaría airport (SJO), which lies in Alajuela, 18 km from central San José. Swap the city night for Alajuela when you land after dark or fly out early. Two bases make different finishes: Tamarindo, on the Guanacaste coast, for a flight home from Liberia (LIR), and Puerto Viejo on the Caribbean.",
+        "The [seven-day route](costa-rica/costa-rica-7-days) sleeps one night by the capital, three in La Fortuna and two in Santa Elena, the village that serves the Monteverde cloud forests; the [ten-day route](costa-rica/costa-rica-10-days) adds three nights on the Pacific near Manuel Antonio National Park. Both start and end at Juan Santamaría airport (SJO), which lies in Alajuela, 18 km from central San José. Swap the city night for Alajuela when you land after dark or fly out early. Two bases make different finishes: Tamarindo, on the Guanacaste coast, for a flight home from Liberia (LIR), and Puerto Viejo on the Caribbean. Two more are trips of their own: Tortuguero, for the canals and the turtle beach on the north Caribbean, and Drake Bay, the boat base for Corcovado National Park on the Osa Peninsula.",
         "Manuel Antonio’s park tickets are sold online for a dated slot, and the park closes every Tuesday, so book the rooms and the park ticket first, with the Pacific nights around an open morning, then the shared shuttles. The hotels below that publish seasons charge high-season rates from November or January into March or April, and peak rates or minimum stays over Christmas and New Year.",
-        "The seven bases compare like this. Room rates are for two people a night; shuttle fares are shared services from SJO, per person: Volcano Travel to La Fortuna, Easy Ride elsewhere:",
-        "| Base | Nights | Where to sleep | Mid-range pick | From SJO | Best for |\n|---|---|---|---|---|---|\n| San José | One | Paseo Colón and La Sabana | Parque del Lago, about US$143 | 18 km; Easy Ride private car US$49 for up to four | Museums by day and a first night after the flight |\n| Airport | One, first or last | Alajuela | Hampton by Hilton, about US$146 | Up to 9 km; Buena Vista’s shuttle is free | Late landings and early flights |\n| La Fortuna | Three | Town, or the volcano road | Arenal Rabfer, about US$115 | From US$44, 2½–3 hours | Arenal Volcano National Park, the waterfall and hot springs |\n| Santa Elena | Two | The village centre | Arco Iris Lodge, US$176 with breakfast and tax | US$65, about 4 hours | Cloud-forest mornings and night walks |\n| Manuel Antonio | Three | The road between Quepos and the park | Costa Verde, US$174 plus 13% tax | US$59, about 3½ hours | The national park, its beaches and sunsets over the Pacific |\n| Puerto Viejo | Three | Town, Playa Negra or Playa Cocles | Banana Azul, about US$234 | US$69, about 5 hours | Caribbean beaches, reef and Cahuita National Park |\n| Tamarindo | Three, at the end | The town by the beach | Hotel Pasatiempo, about US$203 | US$69, about 5 hours; from LIR US$39, about 1½ hours | Surf, a Blue Flag beach and the flight home from Liberia |"
+        "The nine bases compare like this. Room rates are for two people a night; shuttle fares are shared services from SJO, per person: Volcano Travel to La Fortuna, Easy Ride elsewhere, with the boat on to Drake Bay:",
+        "| Base | Nights | Where to sleep | Mid-range pick | From SJO | Best for |\n|---|---|---|---|---|---|\n| San José | One | Paseo Colón and La Sabana | Parque del Lago, about US$143 | 18 km; Easy Ride private car US$49 for up to four | Museums by day and a first night after the flight |\n| Airport | One, first or last | Alajuela | Hampton by Hilton, about US$146 | Up to 9 km; Buena Vista’s shuttle is free | Late landings and early flights |\n| La Fortuna | Three | Town, or the volcano road | Arenal Rabfer, about US$115 | From US$44, 2½–3 hours | Arenal Volcano National Park, the waterfall and hot springs |\n| Santa Elena | Two | The village centre | Arco Iris Lodge, US$176 with breakfast and tax | US$65, about 4 hours | Cloud-forest mornings and night walks |\n| Manuel Antonio | Three | The road between Quepos and the park | Costa Verde, US$174 plus 13% tax | US$59, about 3½ hours | The national park, its beaches and sunsets over the Pacific |\n| Puerto Viejo | Three | Town, Playa Negra or Playa Cocles | Banana Azul, about US$234 | US$69, about 5 hours | Caribbean beaches, reef and Cahuita National Park |\n| Tortuguero | Two | The village, or a lodge on the canals | Hotel Tortuguero Beachfront, about US$160 | US$79 to the Tortuguero dock, about 5 hours | Dawn canoe trips in the national park and nesting turtles |\n| Tamarindo | Three, at the end | The town by the beach | Hotel Pasatiempo, about US$203 | US$69, about 5 hours; from LIR US$39, about 1½ hours | Surf, a Blue Flag beach and the flight home from Liberia |\n| Drake Bay | Three | Agujitas, by the beach | Hotel Jinetes de Osa, about US$159 | US$89 to the Sierpe dock, about 6 hours, then the boat (US$20) | Boat days to Corcovado's Sirena station and Caño Island |"
       ]
     },
     {
@@ -423,7 +568,7 @@
       "title": "La Fortuna: town or the volcano road",
       "asOf": "2026-12-02",
       "paragraphs": [
-        "La Fortuna is the town on the San Carlos plains below Arenal Volcano. The entrance to Arenal Volcano National Park is 19 km away by road, where trails cross forest and old lava flows; the waterfall, the hanging bridges and the hot-spring resorts surround the town. Give it three nights: one full day for the park and one for a second outing, or for a wet morning. Our [La Fortuna and Arenal guide](costa-rica/la-fortuna-and-arenal) sets out the sights and tickets.",
+        "La Fortuna is the town on the San Carlos plains below Arenal Volcano. The entrance to Arenal Volcano National Park is 19 km away by road, where trails cross forest and old lava flows; the waterfall, the hanging bridges and the hot-spring resorts surround the town. Give it three nights: the arrival afternoon for Místico's hanging bridges, one full day for the park and one for La Fortuna waterfall, about 530 steps down to its pool, with an evening in the hot springs; swap the two full days if cloud hides the volcano. Our [La Fortuna and Arenal guide](costa-rica/la-fortuna-and-arenal) sets out the sights and tickets.",
         "Sleep in town if you want restaurants on foot and tour pickups at the door; Green Road’s crossing to Monteverde charges extra for pickups outside its standard area. Hotels on the road west towards the volcano trade that for views, gardens and thermal pools, and every outing then starts with a ride.",
         "The budget pick, **San Bosco Inn**, 100 m north of the Banco Nacional in the centre, has 31 rooms, a pool and a Jacuzzi, at about US$87 a night. The mid-range pick, **Hotel Arenal Rabfer**, on Calle 468 in town, includes breakfast and has a pool, at about US$115. The upper pick, **Arenal Manoa Resort & Hot Springs**, 7 km from the centre towards the volcano, has thermal pools and ponds and rooms facing Arenal, at about US$420.",
         "For the next stop, Green Road’s shared van–boat–van crossing to Monteverde leaves La Fortuna at 08:00 for US$45 or 14:00 for US$50 per person, and takes about 3½–4 hours door to door."
@@ -433,8 +578,8 @@
       "title": "Santa Elena: the village for Monteverde",
       "asOf": "2026-12-02",
       "paragraphs": [
-        "Santa Elena is the village at the top of the climb, with the restaurants, banks and tour desks; the reserves lie in the forest beyond it. The Monteverde Cloud Forest Preserve’s visitor centre lies 1.5 km below the preserve entrance, with a free shuttle up at your booked time. Two nights give one forest morning and a guided night walk; our [Monteverde guide](costa-rica/monteverde) compares the reserves.",
-        "Stay in the village centre: the night walks collect from hotels there, and dinner is a short walk on a cool, often misty evening. The budget pick, **Pensión Santa Elena**, next to the Banco Nacional, has only private rooms, some with a shared bathroom, a garden and breakfast included, at about US$57 a night. The mid-range pick, **Arco Iris Lodge**, a block off the main road, keeps a patch of old forest with some of the tallest trees near the village; its Standard Room for two costs US$176 in high season (November to April, July and August) and US$166 in low season, with breakfast and 13% tax. The upper pick, **Hotel & Spa Poco a Poco**, 100 m east of the Ranario frog garden, has a heated pool with a swim-up bar, a spa and a nature trail, at about US$256."
+        "Santa Elena is the village at the top of the climb, with the restaurants, banks and tour desks; the reserves lie in the forest beyond it. The Santa Elena Cloud Forest Reserve, about 7 km from the village, needs no booking for its self-guided trails; the Monteverde Cloud Forest Preserve sells timed slots, with a free shuttle up from its visitor centre 1.5 km below the entrance. Two nights give one forest morning and Bajo del Tigre's guided night walk at 17:30; our [Monteverde guide](costa-rica/monteverde) compares the reserves.",
+        "Stay in the village centre: Bajo del Tigre's night-walk transport collects from hotels there for US$8 a person, booked with the walk, and dinner is a short walk on a cool, often misty evening. The budget pick, **Pensión Santa Elena**, next to the Banco Nacional, has only private rooms, some with a shared bathroom, a garden and breakfast included, at about US$57 a night. The mid-range pick, **Arco Iris Lodge**, a block off the main road, keeps a patch of old forest with some of the tallest trees near the village; its Standard Room for two costs US$176 in high season (November to April, July and August) and US$166 in low season, with breakfast and 13% tax. The upper pick, **Hotel & Spa Poco a Poco**, 100 m east of the Ranario frog garden, has a heated pool with a swim-up bar, a spa and a nature trail, at about US$256."
       ]
     },
     {
@@ -446,12 +591,21 @@
       ]
     },
     {
-      "title": "Puerto Viejo: town, Playa Negra or Playa Cocles",
+      "title": "Southern Caribbean: Puerto Viejo, or Cahuita for the park",
       "asOf": "2026-12-02",
       "paragraphs": [
-        "Puerto Viejo de Talamanca is a beach village on the southern Caribbean, with Playa Negra, the black-sand beach at the edge of town, and a string of beaches to the south: Cocles, then Punta Uva, whose coral reef suits snorkelling, and Manzanillo. Cahuita National Park is a short bus ride north. It is a separate trip from the Pacific route, three nights or more; our [Puerto Viejo and Cahuita guide](costa-rica/puerto-viejo-and-cahuita) helps choose between the two villages.",
-        "The town suits a stay without a car; Playa Negra and Cocles have beach hotels, quieter nights and a bicycle or taxi ride to dinner. MEPE buses from San José take about 4½ hours; Easy Ride’s shared shuttle leaves SJO at 06:00 and 13:00 and drops at hotels in Puerto Viejo, Cocles, Playa Chiquita and Manzanillo. Tortuguero and the Osa Peninsula are separate trips: see our [Tortuguero guide](costa-rica/tortuguero) and [Corcovado and Drake Bay guide](costa-rica/corcovado-and-drake-bay).",
+        "Puerto Viejo de Talamanca is a beach village on the southern Caribbean, with Playa Negra, the black-sand beach at the edge of town, and a string of beaches to the south: Cocles, then Punta Uva, whose coral reef suits snorkelling, and Manzanillo. Cahuita, a short ride north on MEPE's Limón–Manzanillo bus, is the quieter village beside the national park's Playa Blanca gate: choose it for the park and the reef, and Puerto Viejo for the beaches south of town and evenings on foot. It is a separate trip from the Pacific route, three nights or more; our [Puerto Viejo and Cahuita guide](costa-rica/puerto-viejo-and-cahuita) helps choose between the two villages.",
+        "The town suits a stay without a car; Playa Negra and Cocles have beach hotels, quieter nights and a bicycle or taxi ride to dinner. MEPE buses from San José take about 4½ hours; Easy Ride’s shared shuttle leaves SJO at 06:00 and 13:00 and drops at hotels in Puerto Viejo, Cocles, Playa Chiquita and Manzanillo.",
         "The budget pick, **Hotel Pura Vida**, in the heart of town opposite the football field, charges US$90 cash for a double with a private bathroom from 3 January to 23 March 2027 and US$75 in low season; breakfast is US$12 per person, and Christmas, New Year and Easter stays have a four-night minimum. The mid-range pick, **Hotel Banana Azul**, an adults-only beachfront hotel of 25 hardwood rooms at Playa Negra, costs about US$234 a night. The upper pick, **Cariblue Beach & Jungle Resort**, faces Playa Cocles 1.5 km south of town, with rooms, bungalows and suites, at about US$308."
+      ]
+    },
+    {
+      "title": "Tortuguero: the village or a canal lodge",
+      "asOf": "2026-12-02",
+      "paragraphs": [
+        "[Tortuguero](costa-rica/tortuguero) has no road: the village sits on a strip of land between the canals and a black-sand beach, inside a national park where green turtles nest from July to October and leatherbacks from March to May. Give it two nights, as a trip of its own from San José or joined to the southern Caribbean: one dawn canoe trip through the park and, in season, a guided turtle walk at night. In the green-turtle months, book the room before anything else.",
+        "Easy Ride's shared shuttle leaves Denny's restaurant near SJO at 06:00 and reaches the main Tortuguero dock in about 5 hours, for US$79 a person. By public transport, Empresarios Guapileños' route 735 bus runs from San José to Cariari for ₡2,270, a local bus continues to the river landing at La Pavona, and the ASOTORTUTRANS public boat charges at most ₡3,970 for the hour to the village. Be at La Pavona by about 16:00 for the last boat: there is nowhere to sleep at the landing.",
+        "Sleep in the village to choose your own guides, walk to dinner and be at the dock for a dawn canoe; the lodges stand on the canal banks with their own docks, so every trip to the village starts with a boat. The budget pick, **Cabinas Jacana Tortuguero**, has six rooms in the village, at about US$43 a night. The mid-range pick, **Hotel Tortuguero Beachfront**, faces the beach in the village, steps from the national park, with an outdoor pool and a restaurant, at about US$160. The upper pick, **Tortuga Lodge**, stands in gardens on the Tortuguero River, about ten minutes by boat from the village, with 29 rooms looking over the river and its own private nature reserve, at about US$591."
       ]
     },
     {
@@ -460,6 +614,15 @@
       "paragraphs": [
         "Tamarindo is the beach town on Tamarindo Bay in Guanacaste, with one of the country’s best-known surfing beaches, a Blue Flag award, a mangrove estuary and restaurants for every budget. It suits a trip that ends on the beach and flies home from Guanacaste Airport (LIR) near Liberia, as our [first-trip guide](costa-rica/first-trip-costa-rica) suggests: give it three nights after La Fortuna or Monteverde. Easy Ride’s shared shuttles reach it from La Fortuna at 08:00 or Santa Elena at 10:00, about 5 hours for US$69 per person, and run from Tamarindo to LIR at 06:00, 08:00 and 10:30, about 1½ hours for US$39.",
         "The budget pick, **Villas Macondo**, 100 m east of the Supercompro supermarket, has 17 rooms with a fridge and microwave and a pool, a 10-minute walk from the beach, at about US$133 a night. The mid-range pick, **Hotel Pasatiempo**, on Avenida Central next to the Banco Nacional, 400 m from the beach, has 22 air-conditioned rooms, a pool and a restaurant, at about US$203. The upper pick, **Tamarindo Diria Beach Resort**, on Calle Central, faces the beach with more than 240 rooms and several pools, one of them for adults only, at about US$299."
+      ]
+    },
+    {
+      "title": "Drake Bay: Agujitas, the boat base for Corcovado",
+      "asOf": "2026-12-02",
+      "paragraphs": [
+        "Agujitas, the village on Drake Bay on the Pacific side of the Osa Peninsula, is where the guided boats leave each morning for Corcovado National Park's Sirena and San Pedrillo stations and for Caño Island. Give it three nights: one full day at Sirena, one at Caño Island or San Pedrillo, and the boats on the days in and out. Sirena admits a fixed number of visitors a day, so book the Sirena day first, then the room; our [Corcovado and Drake Bay guide](costa-rica/corcovado-and-drake-bay) plans the days.",
+        "The bay is hard to reach by land in the rainy season, and it has no dock: boats from Sierpe land on the beach. Easy Ride's 07:15 shuttle from Manuel Antonio reaches the Sierpe dock in about 2 hours for US$45, and Picolina's boats leave Sierpe at 11:30 and 16:00 for US$20 a person, about an hour down the river and along the coast. SANSA flies from SJO to the Drake Bay airstrip in about 50 minutes.",
+        "Stay in or near Agujitas to walk to dinner and to the morning boats. The budget pick, **Cabinas Murillo**, 300 m north of Playa Agujitas, has air-conditioned rooms with balconies and sea views, at about US$105 a night. The mid-range pick, **Hotel Jinetes de Osa**, 100 m north of the Río Agujitas, is a beachside hotel with a restaurant, at about US$159. The upper pick, **Aguila de Osa**, a lodge of 13 rooms with a restaurant and spa services, has no road to it: its own boat collects guests from the beach or from Sierpe, at about US$427."
       ]
     },
     {
@@ -640,6 +803,34 @@
       ]
     },
     {
+      "name": "Tortuguero",
+      "address": "Tortuguero, Pococí, Limón, Costa Rica",
+      "note": "Two nights in the village or at a canal lodge, for a dawn canoe trip and a turtle walk in season.",
+      "hotels": [
+        {
+          "name": "Cabinas Jacana Tortuguero",
+          "address": "Tortuguero village, Pococí, Limón, Costa Rica",
+          "band": "budget",
+          "note": "Six rooms in the village, a walk from the dock and the restaurants.",
+          "rate": "About US$43 a night on KAYAK (average weeknight price for this hotel), 2 December 2026"
+        },
+        {
+          "name": "Hotel Tortuguero Beachfront",
+          "address": "Beachfront, Tortuguero village, Pococí, Limón, Costa Rica",
+          "band": "mid",
+          "note": "On the beach in the village, with a pool and a restaurant, steps from the national park.",
+          "rate": "About US$160 a night on KAYAK (average weeknight price for this hotel), 2 December 2026"
+        },
+        {
+          "name": "Tortuga Lodge",
+          "address": "Tortuguero River, near the river mouth, Tortuguero, Pococí, Limón, Costa Rica",
+          "band": "upper",
+          "note": "A river lodge of 29 rooms with its own nature reserve, about ten minutes by boat from the village.",
+          "rate": "About US$591 a night on KAYAK (average weeknight price for this hotel), 2 December 2026"
+        }
+      ]
+    },
+    {
       "name": "Tamarindo",
       "address": "Tamarindo, Santa Cruz, Guanacaste, Costa Rica",
       "note": "Three nights on the beach at the end of a trip that flies home from Liberia (LIR).",
@@ -666,9 +857,37 @@
           "rate": "About US$299 a night on KAYAK (average weeknight price for this hotel), 2 December 2026"
         }
       ]
+    },
+    {
+      "name": "Drake Bay (Agujitas)",
+      "address": "Agujitas, Bahía Drake, Osa, Puntarenas, Costa Rica",
+      "note": "Three nights by the beach where the boats leave for Corcovado and Caño Island.",
+      "hotels": [
+        {
+          "name": "Cabinas Murillo",
+          "address": "300 m north of Playa Agujitas, Bahía Drake, Puntarenas, Costa Rica",
+          "band": "budget",
+          "note": "Air-conditioned rooms with balconies over the bay, a walk from the beach.",
+          "rate": "About US$105 a night on KAYAK (average weeknight price for this hotel), 2 December 2026"
+        },
+        {
+          "name": "Hotel Jinetes de Osa",
+          "address": "100 m north of the Río Agujitas, Bahía Drake, Puntarenas, Costa Rica",
+          "band": "mid",
+          "note": "A beachside hotel with a restaurant in Agujitas.",
+          "rate": "About US$159 a night on KAYAK (average weeknight price for this hotel), 2 December 2026"
+        },
+        {
+          "name": "Aguila de Osa",
+          "address": "Agujitas, Bahía Drake, Osa, Puntarenas, Costa Rica",
+          "band": "upper",
+          "note": "A 13-room lodge with a restaurant and spa services, reached by its own boat.",
+          "rate": "About US$427 a night on KAYAK (average weeknight price for this hotel), 2 December 2026"
+        }
+      ]
     }
   ],
-  "staySection": 7,
+  "staySection": 9,
   "stayProfile": "route",
   "stayText": "Three hotels for each base, from budget to upper. Book them in route order, then compare the rooms for your dates in {places}.",
   "related": [
