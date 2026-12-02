@@ -2348,6 +2348,20 @@ def theme_rows(t, lang):
     return out
 
 
+def theme_fallback_rows(t, lang):
+    """Like theme_rows, from the guides served in English at this language's URLs (stale overlays, noindex).
+    A theme whose every guide is waiting for re-translation keeps its URL (noindex) instead of turning 404."""
+    if lang not in UI_LANGS or lang not in t['langs']:
+        return []
+    out = []
+    for slug in PUBLIC_SLUGS:
+        data = COUNTRIES.get(slug)
+        rows = [a for a in (data['fallback'].get(lang, {}).values() if data else ()) if theme_match(t, a)]
+        if rows:
+            out.append((slug, data, rows))
+    return out
+
+
 def itinerary_filter(lang, blocks):
     """Trip-length select above the itinerary cards; assets/site.js shows it and hides cards and empty countries."""
     c = COMPARE['itineraryFilter'][lang]
@@ -2379,9 +2393,9 @@ def budget_compare(lang, groups):
             f'<thead><tr>{head}</tr></thead><tbody>{trs}</tbody></table></div><p class="small">{e(c["note"])}</p></section>')
 
 
-def theme_page(lang, t):
+def theme_page(lang, t, fallback=False):
     c, d, u = t['langs'][lang], LANGS[lang], UI[lang]
-    groups = theme_rows(t, lang)
+    groups = theme_fallback_rows(t, lang) if fallback else theme_rows(t, lang)
     path = f'/{lang}/{t["path"]}/'
     cname = lambda s: d['countries'][SLUGS.index(s)]
     if max(len(rows) for _, _, rows in groups) == 1:   # one guide per country: a single grid, the country on each card
@@ -2404,8 +2418,9 @@ def theme_page(lang, t):
     crumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': 'LatamVela', 'item': f'{ORIGIN}/{lang}/'},
         {'@type': 'ListItem', 'position': 2, 'name': c['label'], 'item': ORIGIN + path}]}
-    shell(lang, path, page_title(c['title']), c['description'], body, indexable=True, lastmod=max(shown_modified(a) for _, _, rows in groups for a in rows),
-          og_image=front_og(HOME_HERO, lang), jsonld=[crumbs, collection_ld(lang, path, c['title'], c['description'], blocks)], alternates=[l for l in UI_LANGS if theme_rows(t, l)])
+    shell(lang, path, page_title(c['title']), c['description'], body, indexable=not fallback, lastmod=max(shown_modified(a) for _, _, rows in groups for a in rows),
+          og_image=front_og(HOME_HERO, lang), jsonld=[crumbs, collection_ld(lang, path, c['title'], c['description'], blocks)],
+          alternates=[l for l in UI_LANGS if theme_rows(t, l)] + ([lang] if fallback else []))
 
 
 def entry_langs():
@@ -2693,6 +2708,8 @@ def generate(origin):
             for lang in UI_LANGS:
                 if theme_rows(t, lang):
                     theme_page(lang, t)
+                elif theme_fallback_rows(t, lang):   # every guide of the theme awaits re-translation: keep the URL, noindex
+                    theme_page(lang, t, fallback=True)
         EXTRA_FILES[f'data/{CAL["path"]}-{CAL["year"]}.csv'] = calendar_csv()
     if OUT.exists():
         shutil.rmtree(OUT)
