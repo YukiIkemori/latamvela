@@ -4622,21 +4622,21 @@
    "note": "Editorial advice on what to tell the operator while arranging pickup."
   },
   {
-   "id": "ecuador-trip-cost:b0d95fef0519",
+   "id": "ecuador-trip-cost:7e08ad6f9c18",
    "slug": "ecuador-trip-cost",
    "path": "description",
-   "sentence": "Quito, Santa Cruz and San Cristóbal in ten days, rooms, island flights and park fees included: about USD 1,410 a person budget, USD 2,130 mid-range or USD 3,450 comfort.",
+   "sentence": "Quito, Santa Cruz and San Cristóbal in ten days, rooms, island flights and park fees included: about USD 1,390 a person budget, USD 2,120 mid-range or USD 3,460 comfort.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: pp 1,408.73 / 2,126.34 / 3,449.11; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 1,388.97 / 2,115.65 / 3,455.71 a person; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
   },
   {
-   "id": "ecuador-trip-cost:33da4a39c5f2",
+   "id": "ecuador-trip-cost:701a8106c2f9",
    "slug": "ecuador-trip-cost",
    "path": "intro",
-   "sentence": "This guide prices that route, our ten-day itinerary, at three levels for two people sharing a room, with every night, meal, island flight, park fee, ferry and boat day in the totals; only the flight from home is added at the end.",
+   "sentence": "This guide prices it at three levels for two people sharing a room, following the nights of our ten-day itinerary, with every meal, island flight, park fee, ferry and boat day in the totals, and then prices the mainland week; only the flight from home is added at the end.",
    "kind": "price",
    "verdict": "general",
    "source": "",
@@ -4644,15 +4644,15 @@
    "note": "Scope of the guide."
   },
   {
-   "id": "ecuador-trip-cost:fd441e8fd0de",
+   "id": "ecuador-trip-cost:73508b2fc13e",
    "slug": "ecuador-trip-cost",
    "path": "answer",
-   "sentence": "Ten days in Ecuador on our Quito and Galápagos route cost about **USD 1,410 per person on a budget**, **USD 2,130 mid-range** or **USD 3,450 in comfort**, for two people sharing a room, before the flight from home.",
+   "sentence": "Ten days in Ecuador on our Quito and Galápagos route cost about **USD 1,390 per person on a budget**, **USD 2,120 mid-range** or **USD 3,460 in comfort**, for two people sharing a room, before the flight from home.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: pp 1,408.73 / 2,126.34 / 3,449.11; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 1,388.97 / 2,115.65 / 3,455.71 a person; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
   },
   {
    "id": "ecuador-trip-cost:79fc0f34055b",
@@ -4688,6 +4688,17 @@
    "note": "Booking advice."
   },
   {
+   "id": "ecuador-trip-cost:807155901c74",
+   "slug": "ecuador-trip-cost",
+   "path": "answer",
+   "sentence": "A week on the mainland instead, Quito, Cotopaxi and Baños, costs about USD 560, 840 or 1,270 a person.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://rutashuttle.com/quito/quito-to-cotopaxi/",
+   "evidence": "From, per vehicle $110",
+   "note": "Arithmetic of .work/precheck/ecuador/cost_seven_chk.py (writer model cost_seven.py with Baños dinners re-based): 557.54 / 840.89 / 1,271.43 a person."
+  },
+  {
    "id": "ecuador-trip-cost:8dbaf6eb7648",
    "slug": "ecuador-trip-cost",
    "path": "answer",
@@ -4721,98 +4732,65 @@
    "note": "Template line."
   },
   {
-   "id": "ecuador-trip-cost:db69cde9910c",
+   "id": "ecuador-trip-cost:2386013d20ad",
    "slug": "ecuador-trip-cost",
    "path": "sections[0].paragraphs[1]",
-   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n| --- | ---: | ---: | ---: |\n| Budget | USD 1,410 (GBP 1,080) | USD 2,820 (GBP 2,160) | USD 440 |\n| Mid-range | USD 2,130 (GBP 1,630) | USD 4,250 (GBP 3,260) | USD 1,480 |\n| Comfort | USD 3,450 (GBP 2,640) | USD 6,900 (GBP 5,280) | USD 3,220 |",
+   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n| --- | ---: | ---: | ---: |\n| Budget | USD 1,390 (GBP 1,060) | USD 2,780 (GBP 2,130) | USD 440 |\n| Mid-range | USD 2,120 (GBP 1,620) | USD 4,230 (GBP 3,240) | USD 1,480 |\n| Comfort | USD 3,460 (GBP 2,650) | USD 6,910 (GBP 5,290) | USD 3,220 |",
    "kind": "price",
    "verdict": "ok",
    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.GBP.EUR.SP00.A?lastNObservations=1&format=jsondata",
    "evidence": "\"observations\":{\"0\":[0.83543,0,0,null,null]}",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: two 2,817.45 / 4,252.68 / 6,898.21; GBP at 1.0907/0.83543; rooms 444 / 1,483.96 / 3,225."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: two 2,777.94 / 4,231.29 / 6,911.41; GBP at 1.0907/0.83543 (pp 1,064 / 1,620 / 2,647; two 2,128 / 3,241 / 5,294); rooms 444 / 1,483.96 / 3,225."
   },
   {
-   "id": "ecuador-trip-cost:fad552540253",
+   "id": "ecuador-trip-cost:2fa26366058f",
    "slug": "ecuador-trip-cost",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "The totals cover nine hotel nights, three meals a day with drinks, both island flights, the park entrance and transit card, every transfer and ferry, the tours, one eSIM each and a 10% buffer for snacks, tips and small entries.",
-   "kind": "number",
+   "sentence": "They cover nine hotel nights, all meals, both island flights, the park fees, every transfer and ferry, the tours, an eSIM each and a 10% buffer on everything but rooms, flights and fees.",
+   "kind": "price",
    "verdict": "general",
    "source": "",
    "evidence": "",
    "note": "Scope of the totals."
   },
   {
-   "id": "ecuador-trip-cost:1977215603aa",
+   "id": "ecuador-trip-cost:cd61569cf782",
    "slug": "ecuador-trip-cost",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "The buffer is added to food, getting around, tours and SIMs, not to rooms, flights or the park fees.",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Method."
-  },
-  {
-   "id": "ecuador-trip-cost:c43a0e85160f",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[0].paragraphs[2]",
-   "sentence": "Without the rooms, the trip costs about USD 1,190, 1,380 or 1,840 a person.",
+   "sentence": "That is about USD 140, 210 or 350 a person a day; without the rooms, about USD 1,170, 1,370 or 1,840 a person.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 1,187 / 1,384 / 1,837; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 138.9 / 211.6 / 345.6 a day; without rooms 1,167 / 1,374 / 1,843 a person."
   },
   {
-   "id": "ecuador-trip-cost:d711698fa183",
+   "id": "ecuador-trip-cost:e3cfd6b846d2",
    "slug": "ecuador-trip-cost",
-   "path": "sections[0].paragraphs[3]",
-   "sentence": "Spread over the ten days, that is about USD 140, 210 or 340 a person a day with the room, or USD 120, 140 or 180 without it.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
-   "evidence": "Typical prices: $309-$439",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 140.9 / 212.6 / 344.9; 118.7 / 138.4 / 183.7; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
-  },
-  {
-   "id": "ecuador-trip-cost:754dabe59247",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[0].paragraphs[3]",
-   "sentence": "Sterling is converted at about USD 1.31 to the pound, the European Central Bank cross rate.",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "Sterling is at the European Central Bank cross rate, about USD 1.31 to the pound.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.GBP.EUR.SP00.A?lastNObservations=1&format=jsondata",
    "evidence": "\"observations\":{\"0\":[0.83543,0,0,null,null]}",
-   "note": "USD 1.0907 per euro (D.USD.EUR) / GBP 0.83543 = USD 1.3056 per pound."
+   "note": "USD 1.0907 per euro / GBP 0.83543 = USD 1.3056."
   },
   {
-   "id": "ecuador-trip-cost:4e82779e253b",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[0].paragraphs[3]",
-   "sentence": "Totals are rounded to USD 10 and GBP 10.",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Method."
-  },
-  {
-   "id": "ecuador-trip-cost:6a1a083b230b",
+   "id": "ecuador-trip-cost:fa41eece7d8c",
    "slug": "ecuador-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Two adults follow our Ecuador in 10 days route: three nights in Quito's old town, a flight to Baltra on day 4, four nights in Puerto Ayora with North Seymour and the highlands, the ferry to San Cristóbal on day 8, two nights in Puerto Baquerizo Moreno and the flight back to Quito on day 10.",
+   "sentence": "Two adults follow the nights of our Ecuador in 10 days route: three in Quito's old town, a flight to Baltra on day 4, four in Puerto Ayora with North Seymour and the highlands, the ferry to San Cristóbal on day 8, two in Puerto Baquerizo Moreno and the flight back to Quito on day 10.",
    "kind": "number",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Itinerary of ecuador-10-days, checked against that guide."
+   "note": "Nights of ecuador-10-days, checked against that guide."
   },
   {
-   "id": "ecuador-trip-cost:dfb7d24ff369",
+   "id": "ecuador-trip-cost:89e3bfff8a0c",
    "slug": "ecuador-trip-cost",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Prices are for ordinary weeknights in late November 2026, outside Christmas, Carnival and Easter week, which can cost more.",
+   "sentence": "Prices are for ordinary weeknights in late November 2026, outside Christmas, Carnival and Easter week.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.kayak.com/Quito-Hotels-Hotel-Viena-Internacional.423049.ksp",
@@ -4820,43 +4798,32 @@
    "note": "KAYAK averages read 2 December 2026 cover the two weeks before; Costa del Sol and Mainao own-site rates read the same day."
   },
   {
-   "id": "ecuador-trip-cost:8abb9ffe684a",
+   "id": "ecuador-trip-cost:22211389beb1",
    "slug": "ecuador-trip-cost",
-   "path": "sections[1].paragraphs[1]",
-   "sentence": "Costa del Sol charges USD 12 more for two, counted in the rooms; Casa de Jeimy serves none, so the budget food adds it; at Plaza Grande Hotel and Golden Bay Galápagos, ask whether your rate includes it.",
-   "kind": "price",
+   "path": "sections[1].bullets[0]",
+   "sentence": "Breakfast is included or counted, except at Plaza Grande Hotel, Golden Bay Galápagos and, on the mainland week, all but Los Mortiños near Cotopaxi: ask about breakfast when you book.",
+   "kind": "rule",
    "verdict": "ok",
-   "source": "https://costadelsolguesthousegalapagos.com/servicios/",
-   "evidence": "Si deseas añadir el desayuno más un cargo de $12 (2 pax)",
-   "note": "Casa de Jeimy and Golden Bay KAYAK pages list no included breakfast; Plaza Grande KAYAK shows only guest ratings of breakfast."
+   "source": "https://www.kayak.com/Machachi-Hotels-Hacienda-Los-Mortinos.517044.ksp",
+   "evidence": "Free full breakfast, free WiFi in public areas, and free self parking are also provided.",
+   "note": "Viena (KAYAK), Casona (own site), Mainao (own site), Opuntia (own site), Angermeyer (KAYAK) include it; Costa del Sol and Casa de Jeimy breakfasts are counted in the model; Plaza Grande, Golden Bay, Chuquiragua, El Porvenir and the Baños hotels are not counted."
   },
   {
-   "id": "ecuador-trip-cost:0552d07f3941",
+   "id": "ecuador-trip-cost:da652f3500ad",
    "slug": "ecuador-trip-cost",
-   "path": "sections[1].paragraphs[1]",
-   "sentence": "Meals come from the menus of Hasta la Vuelta, Señor and La Capilla in Quito's old town and 1835 Restaurant & Coffee on Avenida Charles Darwin in Puerto Ayora.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://hastalavuelta.com/menu",
-   "evidence": "Locro Quiteño $ 6 99",
-   "note": "La Capilla hornado Cantuña USD 16.09 (site); 1835 menus (PDFs)."
-  },
-  {
-   "id": "ecuador-trip-cost:8e8f8f84b37d",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[1].paragraphs[1]",
-   "sentence": "The other island meals are estimates at the middle of the 2026 price ranges that Galápagos Land Tours, a local operator, gives for Puerto Ayora and Puerto Baquerizo Moreno: about USD 6.50 for a set lunch of soup, main and juice, USD 10 for a grilled fish plate at a local place and USD 23 at a tourist restaurant, and USD 3.25 for a local beer.",
+   "path": "sections[1].bullets[1]",
+   "sentence": "Quito prices are from two restaurants' menus; island meals are about the middle of a local operator's 2026 ranges: USD 6.50 for a set lunch, USD 10 for fish or ceviche at a local place, USD 23 at a tourist restaurant, USD 3.25 for a local beer (USD 6 at a tourist restaurant).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://galapagoslandtours.com/galapagos-food/",
-   "evidence": "Typical 2026 ranges across Puerto Ayora, Puerto Villamil and Puerto Baquerizo Moreno.",
-   "note": "Set lunch 5-8 (mid 6.50), grilled fish 8-12 local (10) and 18-28 tourist (23), local beer 2.50-4 (3.25), same table. A tour operator's blog, used as a stated local basis for \"about\" estimates; replaces a 2024 traveller blog."
+   "evidence": "Almuerzo (set lunch: soup + main + juice) $5 – $8",
+   "note": "Midpoints of the same table: ceviche 8-12 and grilled fish 8-12 local (10), 18-28 tourist (23), local beer 2.50-4 (3.25), 5-7 tourist (6); Quito: Hasta la Vuelta and La Capilla menus."
   },
   {
-   "id": "ecuador-trip-cost:01059ec8e5c0",
+   "id": "ecuador-trip-cost:1bded5f003ae",
    "slug": "ecuador-trip-cost",
-   "path": "sections[1].paragraphs[2]",
-   "sentence": "The two island flights are priced from KAYAK's typical round-trip prices on each route, halved: USD 309-439 from Quito to Baltra and USD 325-391 between San Cristóbal and Quito.",
+   "path": "sections[1].bullets[2]",
+   "sentence": "**Island flights:** KAYAK's typical round-trip fares halved (USD 309-439 Quito-Baltra, USD 325-391 San Cristóbal-Quito), bottom, middle and top by level.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
@@ -4864,21 +4831,10 @@
    "note": "SCY-UIO USD 325-391 on its own KAYAK page."
   },
   {
-   "id": "ecuador-trip-cost:931411a9ff9c",
+   "id": "ecuador-trip-cost:2bfe68449738",
    "slug": "ecuador-trip-cost",
-   "path": "sections[1].paragraphs[2]",
-   "sentence": "The budget level uses the bottom of each range, mid-range the middle and comfort the top, about USD 320, 370 or 420 a person for the pair of flights.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.kayak.com/flight-routes/San-Cristobal-Island-SCY/Quito-Mariscal-Sucr-UIO",
-   "evidence": "typically range from $325 to $391",
-   "note": "(309+325)/2=317, (374+358)/2=366, (439+391)/2=415."
-  },
-  {
-   "id": "ecuador-trip-cost:4ee80f48bdba",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[1].paragraphs[3]",
-   "sentence": "No visa fee is counted: British passport holders, among others, visit Ecuador visa-free for up to 90 days in any 12-month period (entry guide).",
+   "path": "sections[1].bullets[3]",
+   "sentence": "**Fees, transfers and tours:** official fees and operators' own fares; no visa fee, since British passport holders, among others, need none (entry guide).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
@@ -4886,37 +4842,15 @@
    "note": ""
   },
   {
-   "id": "ecuador-trip-cost:edde2822c227",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[1].paragraphs[3]",
-   "sentence": "The Galápagos also require travel health insurance, proof of your hotel and a flight back to the mainland.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
-   "evidence": "travel health insurance, which is mandatory for foreign tourists",
-   "note": "Same page lists proof of accommodation and a return ticket for the Galápagos."
-  },
-  {
-   "id": "ecuador-trip-cost:8624b8f6b736",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[1].paragraphs[3]",
-   "sentence": "After flooding on Santa Cruz, the Galápagos government declared an emergency on 31 October 2026, and the UK reported road closures and disruption to travel to Baltra airport.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance",
-   "evidence": "prompting Gobierno Galapagos to declare an emergency on 31 October",
-   "note": ""
-  },
-  {
-   "id": "ecuador-trip-cost:e21749d2ecf4",
+   "id": "ecuador-trip-cost:0ff7bc0d2944",
    "slug": "ecuador-trip-cost",
    "path": "sections[2].title",
-   "sentence": "Budget: about USD 2,820 for two",
+   "sentence": "Budget: about USD 2,780 for two",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 2,817.45; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 2,777.94 for two; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
   },
   {
    "id": "ecuador-trip-cost:48e4b8e7df50",
@@ -4930,15 +4864,15 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 42x3 + 62x4 + 35x2 = 444."
   },
   {
-   "id": "ecuador-trip-cost:fba8e7426c49",
+   "id": "ecuador-trip-cost:0943f7424880",
    "slug": "ecuador-trip-cost",
    "path": "sections[2].bullets[0]",
-   "sentence": "Three nights at Hostal Viena Internacional, a three-star hotel at Flores 600 near Santo Domingo church (about USD 42 a night with breakfast), four at Costa del Sol Guest House in Puerto Ayora (USD 50 for the matrimonial room, plus USD 12 for breakfast for two) and two at Casa de Jeimy, a guesthouse at Colón and Avenida 12 de Febrero in Puerto Baquerizo Moreno (about USD 35).",
+   "sentence": "Hostal Viena Internacional, Flores 600 in Quito (about USD 42 with breakfast), Costa del Sol Guest House in Puerto Ayora (USD 50, plus USD 12 for breakfast for two) and Casa de Jeimy, Colón and Avenida 12 de Febrero, Puerto Baquerizo Moreno (about USD 35).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Quito-Hotels-Hotel-Viena-Internacional.423049.ksp",
-   "evidence": "A 24-hour front desk, free breakfast, and free WiFi in public areas are available at this hotel.",
-   "note": "USD 42 average weeknight, 3 stars, Flores 600 Esq. Chile, Santo Domingo Church (same page); Costa del Sol 50 + 12 (own site); Casa de Jeimy USD 35, Colón y Av. 12 de Febrero (KAYAK)."
+   "evidence": "Average price (weeknight) March November $42",
+   "note": "Free breakfast, Flores 600 Esq. Chile (same page); Costa del Sol 50 + 12 (own site); Casa de Jeimy USD 35, Colón y Av. 12 de Febrero (KAYAK)."
   },
   {
    "id": "ecuador-trip-cost:9b8e18275872",
@@ -4952,81 +4886,81 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 2 x 317 = 634 (with SCY-UIO USD 325-391)."
   },
   {
-   "id": "ecuador-trip-cost:bf95d4bc0571",
+   "id": "ecuador-trip-cost:3fbe7e3ba431",
    "slug": "ecuador-trip-cost",
    "path": "sections[2].bullets[1]",
-   "sentence": "Quito to Baltra and San Cristóbal to Quito at the low end of the typical fares, about USD 317 a person for the pair.",
+   "sentence": "About USD 317 a person for the pair.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "(309+325)/2 = 317."
+   "note": "(309 + 325) / 2 = 317; SCY-UIO 325-391 on its own KAYAK page."
   },
   {
-   "id": "ecuador-trip-cost:371e09d2102f",
+   "id": "ecuador-trip-cost:9d3156601e0e",
    "slug": "ecuador-trip-cost",
    "path": "sections[2].bullets[2]",
-   "sentence": "**Galápagos park entrance and transit card, USD 440.**",
+   "sentence": "**Park entrance and transit card, USD 440.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://galapagos.gob.ec/tributo-de-ingreso/",
-   "evidence": "Turistas extranjeros mayores de 12 años US $200",
-   "note": "+ TCT USD 20, for two = 440."
+   "evidence": "Turistas extranjeros mayores de 12 años",
+   "note": "USD 200 + TCT USD 20, for two = 440."
   },
   {
-   "id": "ecuador-trip-cost:ac87d1f5628f",
+   "id": "ecuador-trip-cost:7487fda78811",
    "slug": "ecuador-trip-cost",
    "path": "sections[2].bullets[2]",
-   "sentence": "USD 200 and USD 20 for each of you.",
+   "sentence": "USD 200 and USD 20 each.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.gobiernogalapagos.gob.ec/nos-modernizamos-con-la-nueva-tarjeta-de-control-de-transito-tct-digital-para-galapagos/",
    "evidence": "cancelar con tarjeta de crédito el valor de la TCT (USD 20,00)",
-   "note": ""
+   "note": "Park USD 200 for foreign tourists over 12 (tributo page)."
   },
   {
-   "id": "ecuador-trip-cost:157b60afd2e9",
+   "id": "ecuador-trip-cost:38eb9e3cfacb",
    "slug": "ecuador-trip-cost",
    "path": "sections[2].bullets[3]",
-   "sentence": "**Food, about USD 410.**",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://galapagoslandtours.com/galapagos-food/",
-   "evidence": "Typical 2026 ranges across Puerto Ayora, Puerto Villamil and Puerto Baquerizo Moreno.",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 405.72 for two (Quito Hasta la Vuelta menu, 1835 menus, GLT estimates)."
-  },
-  {
-   "id": "ecuador-trip-cost:d003305fed08",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[2].bullets[3]",
-   "sentence": "In Quito, about USD 23 a day each at Hasta la Vuelta, Señor: a humita and a tamal de gallina with a juice for lunch, and locro quiteño, the potato and cheese soup (USD 6.99), with empanadas de verde (USD 5.99) and water for dinner.",
+   "sentence": "**Food, about USD 370.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://hastalavuelta.com/menu",
    "evidence": "Locro Quiteño $ 6 99",
-   "note": "Empanadas de verde 5.99, humita 3.99, tamal 4.99 on the same menu; drinks on the 2026 carta PDF."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: food 369.80 for two (Quito menus; island meals at GLT 2026 midpoints)."
   },
   {
-   "id": "ecuador-trip-cost:b3b0d8fcd8df",
+   "id": "ecuador-trip-cost:1367172dea27",
    "slug": "ecuador-trip-cost",
    "path": "sections[2].bullets[3]",
-   "sentence": "In Puerto Ayora, about USD 23 on a full day: a set lunch of soup, main and juice at the Mercado Municipal (about USD 6.50), and for dinner the veggie parmigiana, an eggplant lasagna (USD 12.99), with water (USD 3.50) at 1835 Restaurant & Coffee.",
+   "sentence": "In Quito, about USD 23 a day each at Hasta la Vuelta, Señor: a humita and a tamal de gallina with a juice for lunch, and locro quiteño, the potato and cheese soup (USD 6.99), with empanadas de verde (USD 5.99) for dinner.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://hastalavuelta.com/menu",
+   "evidence": "Locro Quiteño $ 6 99",
+   "note": "Empanadas de verde 5.99, humita 3.99, tamal 4.99 on the same menu; juice 3.50 on the 2026 carta PDF; 68.90 / 3 days = 23.0."
+  },
+  {
+   "id": "ecuador-trip-cost:dd736f8cd7e7",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[2].bullets[3]",
+   "sentence": "In Puerto Ayora, about USD 18 a day: a set lunch at the Mercado Municipal by the fish dock (about USD 6.50) and the day's grilled fish with water at the Calle Charles Binford kiosks, which take over the street in the evening (about USD 11.50).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://galapagoslandtours.com/galapagos-food/",
-   "evidence": "the Mercado Municipal in the morning, where the fish market spills onto the dock",
-   "note": "\"Order an almuerzo\" there; set lunch 5-8 (about 6.50, estimate). 1835 dinner menu (image PDF): \"VEGGIE PARMIGIANA $12,99 Eggplant lasagna\"; water 3.50 on the drinks menu."
+   "evidence": "Municipal in the morning, where the fish market spills onto the dock",
+   "note": "Set lunch 5-8 (6.50), local grilled fish 8-12 (10), bottled water 1-2 (1.50): about 11.50; Binford kiosks close the street in the evening, same page."
   },
   {
-   "id": "ecuador-trip-cost:c1439eb66c10",
+   "id": "ecuador-trip-cost:6bc5c011ae1a",
    "slug": "ecuador-trip-cost",
    "path": "sections[2].bullets[3]",
-   "sentence": "On San Cristóbal, about USD 24 a day: a set lunch, a plate of grilled fish with rice and beans at El Sabor Costeño (about USD 10) and a breakfast of bolón or eggs with coffee (about USD 4.50), since Casa de Jeimy serves none.",
+   "sentence": "On San Cristóbal, about USD 25 a day: encebollado, the tuna and yuca soup (about USD 3.50), or a bolón de verde for breakfast, a set lunch, and grilled fish with rice and beans at El Sabor Costeño (about USD 10).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://galapagoslandtours.com/galapagos-food/",
    "evidence": "El Sabor Costeño is the cheap local pick for a plate of grilled fish with rice and beans",
-   "note": "Grilled fish 8-12 local (about 10), breakfast of bolón or eggs with coffee 3-6 (about 4.50), set lunch 5-8; estimates."
+   "note": "Local breakfast of bolón or eggs 3-6 (encebollado taken at 3.50, bolón 4.50), set lunch 6.50, local fish 10 + water 1.50; 50.50 / 2 days = 25.25."
   },
   {
    "id": "ecuador-trip-cost:a86d998a6346",
@@ -5040,15 +4974,15 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 237.60 for two (Ruta 2x35, park bus/barge/bus or taxi, ferry, Taxi Express 84)."
   },
   {
-   "id": "ecuador-trip-cost:56d200fff72b",
+   "id": "ecuador-trip-cost:c52b2723c6df",
    "slug": "ecuador-trip-cost",
    "path": "sections[2].bullets[4]",
-   "sentence": "Ruta Shuttle's car between Quito airport and the old town twice (USD 35 a car each way); the Lobito bus (USD 5), Itabaca barge (USD 1) and bus to Puerto Ayora (about USD 5) each; the boat to San Cristóbal at the park's fare of USD 30 plus a USD 0.80 water taxi to board; and Taxi Express's three-hour highlands trip to El Chato and Los Gemelos (USD 84 a car).",
+   "sentence": "Ruta Shuttle's airport car twice (USD 35 a car); the Lobito bus (USD 5), Itabaca barge (USD 1) and bus to Puerto Ayora (about USD 5) each; the park-rate boat to San Cristóbal (USD 30, plus a USD 0.80 water taxi); and Taxi Express's three-hour highlands trip (USD 84 a car).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://rutashuttle.com/quito/quito-airport-transfer/",
    "evidence": "From, per vehicle $35 Sedan or SUV for up to 3 passengers",
-   "note": "Park arrival page: Lobito bus 5, barge 1, bus about 5; boat USD 30 (park inter-island page); water taxi 0.80 (GPS FAQ); Taxi Express USD 84 for 1-4."
+   "note": "Park arrival page: Lobito bus 5, barge 1, bus about 5; boat USD 30 (park inter-island page); water taxi 0.80 (GPS FAQ); Taxi Express USD 84 for 1-4, about 3 hours."
   },
   {
    "id": "ecuador-trip-cost:024662d42371",
@@ -5084,10 +5018,10 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 2 x 23 = 46."
   },
   {
-   "id": "ecuador-trip-cost:b23e3a150898",
+   "id": "ecuador-trip-cost:3e52f729a3cb",
    "slug": "ecuador-trip-cost",
    "path": "sections[2].bullets[6]",
-   "sentence": "Two 15-day, 5 GB Ecuador eSIMs from Airalo at USD 23 each.",
+   "sentence": "A 15-day Airalo eSIM each (USD 23).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.airalo.com/ecuador-esim/bacanet-30days-5gb",
@@ -5095,26 +5029,26 @@
    "note": ""
   },
   {
-   "id": "ecuador-trip-cost:333943d27006",
+   "id": "ecuador-trip-cost:b35349a4cad7",
    "slug": "ecuador-trip-cost",
    "path": "sections[2].bullets[7]",
-   "sentence": "**Buffer, about USD 120.**",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Arithmetic of sourced items (cost_calc2.py): 118."
-  },
-  {
-   "id": "ecuador-trip-cost:48602c36bd2d",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[3].title",
-   "sentence": "Mid-range: about USD 4,250 for two",
+   "sentence": "**Buffer, about USD 110.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 4,252.68; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: buffer 114.54 = 10% of food, getting around, tours and SIMs."
+  },
+  {
+   "id": "ecuador-trip-cost:27122855b1be",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[3].title",
+   "sentence": "Mid-range: about USD 4,230 for two",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
+   "evidence": "Typical prices: $309-$439",
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 4,231.29 for two; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
   },
   {
    "id": "ecuador-trip-cost:2b75dc474296",
@@ -5128,15 +5062,15 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 132x3 + 159.99x4 + 224x2 = 1,483.96."
   },
   {
-   "id": "ecuador-trip-cost:4948241237bf",
+   "id": "ecuador-trip-cost:1dcc9d57713f",
    "slug": "ecuador-trip-cost",
    "path": "sections[3].bullets[0]",
-   "sentence": "Three nights at La Casona de la Ronda on Calle Morales, the old cobbled street of La Ronda (about USD 132 a night, buffet breakfast included), four at Hotel Mainao in Puerto Ayora (USD 159.99 for a double with breakfast and taxes) and two at Casa Opuntia, next to Playa de Oro on Avenida Charles Darwin in Puerto Baquerizo Moreno (about USD 224 with breakfast).",
+   "sentence": "La Casona de la Ronda on Calle Morales (about USD 132), Hotel Mainao in Puerto Ayora (USD 159.99 with taxes) and Casa Opuntia by Playa de Oro (about USD 224), all with breakfast.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://opuntiahotels.com/opuntia-house-galapagos/",
    "evidence": "Located on the seafront of San Cristobal next to Playa de Oro",
-   "note": "Casona 132 with buffet breakfast; Mainao 159.99 with taxes and breakfast; Opuntia USD 224 KAYAK, breakfast included (hotel)."
+   "note": "Casona USD 132 (KAYAK), buffet breakfast (own site); Mainao 159.99 with taxes and breakfast (own site); Opuntia USD 224 (KAYAK), breakfast included (own site)."
   },
   {
    "id": "ecuador-trip-cost:179b2dcfb80f",
@@ -5150,59 +5084,70 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 2 x 366 = 732 (with SCY-UIO USD 325-391)."
   },
   {
-   "id": "ecuador-trip-cost:672890640228",
+   "id": "ecuador-trip-cost:faab5f21a0ac",
    "slug": "ecuador-trip-cost",
    "path": "sections[3].bullets[1]",
-   "sentence": "The middle of the typical fares, about USD 366 a person for the pair.",
+   "sentence": "About USD 366 a person.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com/flight-routes/San-Cristobal-Island-SCY/Quito-Mariscal-Sucr-UIO",
-   "evidence": "with an average of $365 over the past 12 months",
-   "note": "Midpoints (374+358)/2 = 366."
+   "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
+   "evidence": "Typical prices: $309-$439",
+   "note": "Midpoints (309+439)/2 = 374 and (325+391)/2 = 358; (374 + 358) / 2 = 366."
   },
   {
-   "id": "ecuador-trip-cost:78e7ac01a3a3",
+   "id": "ecuador-trip-cost:6230ecc71589",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[3].bullets[2]",
+   "sentence": "**Park fees, USD 440.**",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://galapagos.gob.ec/tributo-de-ingreso/",
+   "evidence": "Turistas extranjeros mayores de 12 años",
+   "note": "USD 200 + TCT USD 20, for two = 440."
+  },
+  {
+   "id": "ecuador-trip-cost:416213df85b9",
    "slug": "ecuador-trip-cost",
    "path": "sections[3].bullets[3]",
-   "sentence": "**Food, about USD 510.**",
+   "sentence": "**Food, about USD 490.**",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://galapagoslandtours.com/galapagos-food/",
+   "evidence": "Grilled fish plate $8 – $12 $18 – $28",
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: food 490.52 for two."
+  },
+  {
+   "id": "ecuador-trip-cost:8e3b2322fbcf",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[3].bullets[3]",
+   "sentence": "In Quito, about USD 27 a day each: llapingachos, the cheese-filled potato patties (USD 7.99), for lunch and seco de pollo (USD 11.99) or fritada with a chicha in the evening at Hasta la Vuelta, Señor, with one dinner of hornado Cantuña, roast pork (USD 16.09), at La Capilla.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://hastalavuelta.com/menu",
    "evidence": "Llapingachos con huevo y chorizo $ 7 99",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 509.96 for two."
+   "note": "Seco de pollo 11.99 and fritada 14.99 on the same menu; chicha 2.99 (carta PDF); La Capilla hornado Cantuña 16.09; 81.01 / 3 = 27.0."
   },
   {
-   "id": "ecuador-trip-cost:51fefe0cde7b",
+   "id": "ecuador-trip-cost:0e39f7d53095",
    "slug": "ecuador-trip-cost",
    "path": "sections[3].bullets[3]",
-   "sentence": "In Quito, about USD 27 a day each: llapingachos, the cheese-filled potato patties (USD 7.99), for lunch and seco de pollo (USD 11.99) or fritada with a chicha in the evening at Hasta la Vuelta, Señor, with one dinner of hornado Cantuña, roast pork with potato patties and mote (USD 16.09), at La Capilla.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://hastalavuelta.com/menu",
-   "evidence": "Llapingachos con huevo y chorizo $ 7 99",
-   "note": "Seco de pollo 11.99 on the same menu; La Capilla hornado Cantuña 16.09."
-  },
-  {
-   "id": "ecuador-trip-cost:eb971168c45e",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[3].bullets[3]",
-   "sentence": "In Puerto Ayora, about USD 34 on a full day: the Bahía Gardner burger (USD 15.99) with a juice of the day (USD 4.50) for lunch at 1835, and for dinner the grilled catch of the day with a local beer at the kiosks of Calle Charles Binford, which close the street to traffic in the evening (about USD 13).",
+   "sentence": "In Puerto Ayora, about USD 27 a day: ceviche with a local beer at a local place for lunch and the catch of the day with a beer at the Charles Binford kiosks (about USD 13 each).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://galapagoslandtours.com/galapagos-food/",
    "evidence": "In the evening the street closes to traffic, tables come out, and a row of kiosks grills whatever came in that day",
-   "note": "Calle Charles Binford; grilled fish 8-12 + local beer 2.50-4, about 13 (estimate); Bahía Gardner 15.99 (1835 lunch menu), juice of the day 4.50 (drinks menu)."
+   "note": "Local ceviche or fish 8-12 (10) + local beer 2.50-4 (3.25) = 13.25 each; 26.50 a day."
   },
   {
-   "id": "ecuador-trip-cost:9822b31c7476",
+   "id": "ecuador-trip-cost:1d2042a21e3d",
    "slug": "ecuador-trip-cost",
    "path": "sections[3].bullets[3]",
-   "sentence": "On San Cristóbal, about USD 30 a day: a set lunch, and dinner at El Descanso Marinero, which cooks the catch of the day and Ecuadorian plates (mains about USD 15-25).",
+   "sentence": "On San Cristóbal, about USD 36 a day: a set lunch, and the catch of the day with a beer at El Descanso Marinero (mains about USD 15-25).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://galapagoslandtours.com/galapagos-food/",
    "evidence": "El Descanso Marinero cooks the catch of the day and Ecuadorian plates, with mains around $15 to $25.",
-   "note": ""
+   "note": "Model: set lunch 6.50 x 3 + (20 + beer 6) x 2 = 71.50 over two days, 35.75 a day."
   },
   {
    "id": "ecuador-trip-cost:da815e111be4",
@@ -5216,10 +5161,10 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 287.60 for two (Ruta 2x35, park bus/barge/bus or taxi, ferry, Taxi Express 84)."
   },
   {
-   "id": "ecuador-trip-cost:af7d1cd6b0b2",
+   "id": "ecuador-trip-cost:ad3910415cdd",
    "slug": "ecuador-trip-cost",
    "path": "sections[3].bullets[4]",
-   "sentence": "As on the budget level, with GPS Ferry Transfers' boat to San Cristóbal (USD 55 a person, collected from your hotel an hour before sailing) instead of the park-rate boat.",
+   "sentence": "As on the budget level, with GPS Ferry's boat (USD 55, hotel pickup).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.ferry-galapagos.com/es/schedules_rates.php",
@@ -5238,48 +5183,37 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 608 for two."
   },
   {
-   "id": "ecuador-trip-cost:b15e98edbae3",
+   "id": "ecuador-trip-cost:54a977617921",
    "slug": "ecuador-trip-cost",
    "path": "sections[3].bullets[5]",
-   "sentence": "La Compañía, the Museo de la Ciudad (USD 8 for visitors from outside Latin America), the North Seymour day and Feeling Galápagos's three-and-a-half-hour bay tour (USD 50) to Playa de los Perros, the Tintoreras viewpoint and the snorkel pool of Las Grietas, for each of you; Las Grietas needs a booking by a registered agency, which the tour makes.",
+   "sentence": "La Compañía, the Museo de la Ciudad (USD 8), North Seymour and Feeling Galápagos's bay tour (USD 50) to Playa de los Perros, the Tintoreras viewpoint and the Las Grietas snorkel pool.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://museosquito.gob.ec/espacios/museo-de-la-ciudad/",
    "evidence": "Extranjeros (resto del mundo): $8,00",
-   "note": "Bay tour USD 50, 3 h 30, Playa de los Perros, Tintoreras, Grietas (Feeling Galápagos); Las Grietas booking by a registered agency (RO art. 6)."
+   "note": "Bay tour USD 50, Playa de los Perros, Tintoreras, Las Grietas (Feeling Galápagos)."
   },
   {
-   "id": "ecuador-trip-cost:968a89a371e6",
+   "id": "ecuador-trip-cost:ac32f3f8bbc8",
    "slug": "ecuador-trip-cost",
    "path": "sections[3].bullets[7]",
-   "sentence": "**Buffer, about USD 150.**",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Arithmetic of sourced items (cost_calc2.py): 145."
-  },
-  {
-   "id": "ecuador-trip-cost:a7f6d4aa7e7a",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[4].title",
-   "sentence": "Comfort: about USD 6,900 for two",
+   "sentence": "**Buffer, about USD 140.**",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 6,898.21; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: buffer 143.21."
   },
   {
-   "id": "ecuador-trip-cost:973a07b29f27",
+   "id": "ecuador-trip-cost:b9911d028c3c",
    "slug": "ecuador-trip-cost",
-   "path": "sections[4].paragraphs[0]",
-   "sentence": "The rooms are more than 40% of the bill.",
-   "kind": "number",
+   "path": "sections[4].title",
+   "sentence": "Comfort: about USD 6,910 for two",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://www.kayak.com/Quito-Hotels-Hotel-Plaza-Grande.319967.ksp",
-   "evidence": "Average price (weeknight) Average price (weekend night) August February $329",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: rooms 3,225 of 6,898 = 47%."
+   "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
+   "evidence": "Typical prices: $309-$439",
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 6,911.41 for two; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
   },
   {
    "id": "ecuador-trip-cost:006023183128",
@@ -5293,15 +5227,15 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 329x3 + 364x4 + 391x2 = 3,225."
   },
   {
-   "id": "ecuador-trip-cost:bed0d88384bf",
+   "id": "ecuador-trip-cost:e538b8a95103",
    "slug": "ecuador-trip-cost",
    "path": "sections[4].bullets[0]",
-   "sentence": "Three nights at Plaza Grande Hotel on García Moreno, facing the Plaza de la Independencia (about USD 329 a night; ask whether breakfast is included), four at the Angermeyer Waterfront Inn at Punta Estrada, reached only by water taxi (about USD 364 with breakfast) and two at Golden Bay Galápagos, a four-star hotel on Calle Charles Darwin in Puerto Baquerizo Moreno (about USD 391; ask whether breakfast is included).",
+   "sentence": "Plaza Grande Hotel on the Plaza de la Independencia (about USD 329), the Angermeyer Waterfront Inn at Punta Estrada, reached by water taxi (about USD 364 with breakfast), and Golden Bay Galápagos on Calle Charles Darwin (about USD 391).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Puerto-Baquerizo-Moreno-Hotels-Golden-Bay-Hotel-Spa.840713.ksp",
    "evidence": "Golden Bay Galapagos is located at Calle Charles Darwin, Lote 3",
-   "note": "USD 391 average weeknight, 4 stars (same page); Plaza Grande USD 329 (KAYAK), García Moreno N5-16 y Chile; Angermeyer USD 364, free cooked-to-order breakfast, only reachable by water taxi (KAYAK)."
+   "note": "Golden Bay USD 391 (KAYAK); Plaza Grande USD 329 (KAYAK), on the Plaza de la Independencia; Angermeyer USD 364 with free breakfast, Punta Estrada, water taxi (KAYAK, own FAQ)."
   },
   {
    "id": "ecuador-trip-cost:28f35a446717",
@@ -5315,26 +5249,26 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 2 x 415 = 830 (with SCY-UIO USD 325-391)."
   },
   {
-   "id": "ecuador-trip-cost:945a9f9526e5",
+   "id": "ecuador-trip-cost:6a11f5439793",
    "slug": "ecuador-trip-cost",
    "path": "sections[4].bullets[1]",
-   "sentence": "The top of the typical fares, about USD 415 a person for the pair.",
+   "sentence": "About USD 415 a person.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "(439+391)/2 = 415."
+   "note": "(439 + 391) / 2 = 415."
   },
   {
-   "id": "ecuador-trip-cost:f797b57e0b84",
+   "id": "ecuador-trip-cost:2c8276d40659",
    "slug": "ecuador-trip-cost",
    "path": "sections[4].bullets[3]",
-   "sentence": "**Food, about USD 790.**",
+   "sentence": "**Food, about USD 810.**",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://hastalavuelta.com/menu",
-   "evidence": "Ceviche Jipijapa $ 13 99",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 794.34 for two."
+   "source": "https://galapagoslandtours.com/galapagos-food/",
+   "evidence": "Grilled fish plate $8 – $12 $18 – $28",
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: food 806.34 for two."
   },
   {
    "id": "ecuador-trip-cost:38ea8cfb73bf",
@@ -5348,26 +5282,26 @@
    "note": "Seco de chivo 16.99 on the same menu."
   },
   {
-   "id": "ecuador-trip-cost:40e6f4692275",
+   "id": "ecuador-trip-cost:1fd1f7a48f0a",
    "slug": "ecuador-trip-cost",
    "path": "sections[4].bullets[3]",
-   "sentence": "In Puerto Ayora, about USD 51 on a full day: Ceviche Lab of fish, octopus and shrimp (USD 17.99) with a juice (USD 4.50) for lunch at 1835, and a grilled fish plate (about USD 23) with a beer (about USD 6) at a restaurant on the Avenida Charles Darwin waterfront for dinner.",
+   "sentence": "In Puerto Ayora, about USD 51 a day: Ceviche Lab of fish, octopus and shrimp (USD 17.99) with a juice at 1835 Restaurant & Coffee for lunch, and grilled fish with a beer at a restaurant on the Avenida Charles Darwin waterfront (about USD 29).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://galapagoslandtours.com/galapagos-food/",
    "evidence": "Grilled fish plate $8 – $12 $18 – $28",
-   "note": "Tourist restaurant 18-28 (about 23), beer 5-7 (about 6); Ceviche Lab 17.99 (1835 lunch menu), juice 4.50."
+   "note": "Tourist fish 18-28 (23) + beer 5-7 (6) = 29; Ceviche Lab 17.99 (1835 menu) + juice 4.50 (drinks menu); 51.49 a day."
   },
   {
-   "id": "ecuador-trip-cost:a05d7c00a473",
+   "id": "ecuador-trip-cost:0b1f3dd20670",
    "slug": "ecuador-trip-cost",
    "path": "sections[4].bullets[3]",
-   "sentence": "On San Cristóbal, about USD 45 a day: a ceviche lunch at The Pier Restaurant & Cevichería by the Jesús de los Mares pier (about USD 18.50) and dinner with a beer at El Descanso Marinero; the Kicker Rock lunch is on the boat.",
+   "sentence": "On San Cristóbal, a ceviche lunch at The Pier by the Jesús de los Mares pier (about USD 18.50) and grilled fish with a beer on the malecón (about USD 29).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://galapagoslandtours.com/galapagos-food/",
    "evidence": "The Pier Restaurant & Cevicheria sits at the Jesús de los Mares pier and is the easy ceviche lunch after a boat.",
-   "note": "Tourist ceviche 15-22 (about 18.50); El Descanso mains 15-25; Kicker Rock lunch included (WeTravel)."
+   "note": "Tourist ceviche 15-22 (18.50); fish 23 + beer 6 = 29."
   },
   {
    "id": "ecuador-trip-cost:d0b6875d1b9f",
@@ -5381,10 +5315,10 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 320.40 for two (Ruta 2x35, park bus/barge/bus or taxi, ferry, Taxi Express 84)."
   },
   {
-   "id": "ecuador-trip-cost:f0eddcaaf9a2",
+   "id": "ecuador-trip-cost:745cc43152e7",
    "slug": "ecuador-trip-cost",
    "path": "sections[4].bullets[4]",
-   "sentence": "As on the mid-range level, with a white pickup taxi from the Itabaca Channel to Puerto Ayora (about USD 30 for the car) instead of the bus, and water taxis between the Angermeyer and the town pier (USD 0.80 a crossing).",
+   "sentence": "As on mid-range, with a taxi from the Itabaca Channel (USD 30 a car) and water taxis to the Angermeyer (USD 0.80 a crossing).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://galapagos.gob.ec/informacion-de-interes-para-la-llegada-a-las-islas/",
@@ -5403,10 +5337,10 @@
    "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 1,024 for two."
   },
   {
-   "id": "ecuador-trip-cost:2f5ba57827ff",
+   "id": "ecuador-trip-cost:cd764267cb3b",
    "slug": "ecuador-trip-cost",
    "path": "sections[4].bullets[5]",
-   "sentence": "Everything on the mid-range level, plus Perfect Destiny's seven-hour Kicker Rock (León Dormido) snorkelling trip from San Cristóbal at USD 208 each, with lunch and snorkel gear; wetsuits are rented separately.",
+   "sentence": "As on mid-range, plus Perfect Destiny's seven-hour Kicker Rock snorkelling day at USD 208 each, with lunch and gear (wetsuit extra).",
    "kind": "price",
    "verdict": "ok",
    "source": "https://wetravel.com/trips/full-day-leon-dormido-kicker-rock-from-san-cristobal-perfect-destiny-salvatravel-s-a-s-puerto-baquerizo-moreno-59065645",
@@ -5425,86 +5359,141 @@
    "note": "Arithmetic of sourced items (cost_calc2.py): 218."
   },
   {
-   "id": "ecuador-trip-cost:a99f937fb007",
+   "id": "ecuador-trip-cost:33621e55c76e",
    "slug": "ecuador-trip-cost",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "Day 7 is the highlands day: a morning taxi to the giant tortoises of El Chato and the Scalesia forest of Los Gemelos, then the free Charles Darwin Research Station (open daily 08:00-18:00).",
+   "sentence": "Day 7 is the highlands day: a morning taxi to the tortoises of El Chato and the Scalesia forest of Los Gemelos, then the free Charles Darwin Research Station.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.darwinfoundation.org/es/visita-galapagos/",
-   "evidence": "La entrada a la Estación es gratuita. Estamos abiertos de lunes a domingo, de 08:00 a 18:00",
-   "note": ""
+   "evidence": "La entrada a la Estación es gratuita.",
+   "note": "El Chato tortoises and Los Gemelos Scalesia on the same page."
   },
   {
-   "id": "ecuador-trip-cost:b30513ba4c53",
+   "id": "ecuador-trip-cost:d6e9f04c4cb8",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[5].paragraphs[0]",
+   "sentence": "Per person, with half the taxi (USD 42) and half the room, buffer included:",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.taxigalapagos.com/en/taxi-galapagos/",
+   "evidence": "1 to 4 persons $84",
+   "note": "Halved = 42; buffer 10%."
+  },
+  {
+   "id": "ecuador-trip-cost:498a92fcf4b8",
    "slug": "ecuador-trip-cost",
    "path": "sections[5].bullets[0]",
-   "sentence": "**Budget, about USD 100.**",
+   "sentence": "**Budget, about USD 100:** market lunch and kiosk dinner (about USD 18), Costa del Sol (USD 31).",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.taxigalapagos.com/en/taxi-galapagos/",
-   "evidence": "1 to 4 persons $84",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 102.49."
+   "source": "https://galapagoslandtours.com/galapagos-food/",
+   "evidence": "Almuerzo (set lunch: soup + main + juice) $5 – $8",
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: day 7 budget 97.00: (6.50 + 11.50 + 42) x 1.1 + 31 (Costa del Sol (50+12)/2)."
   },
   {
-   "id": "ecuador-trip-cost:bbe5882958ee",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[5].bullets[0]",
-   "sentence": "Food (about USD 23: the market set lunch and dinner at 1835) and half of the taxi (USD 42) make USD 65, about USD 71 with the 10% buffer; half of the Costa del Sol room with breakfast (USD 31) brings it to about USD 100.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.taxigalapagos.com/en/taxi-galapagos/",
-   "evidence": "1 to 4 persons $84",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 22.99 + 42 = 64.99; x1.1 = 71.49; + 31 = 102.49."
-  },
-  {
-   "id": "ecuador-trip-cost:014d3610f1ad",
+   "id": "ecuador-trip-cost:858b708d73d8",
    "slug": "ecuador-trip-cost",
    "path": "sections[5].bullets[1]",
-   "sentence": "**Mid-range, about USD 160.**",
+   "sentence": "**Mid-range, about USD 160:** ceviche lunch and kiosk dinner (about USD 27), Hotel Mainao (USD 80).",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.taxigalapagos.com/en/taxi-galapagos/",
-   "evidence": "1 to 4 persons $84",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 163.31."
+   "source": "https://galapagoslandtours.com/galapagos-food/",
+   "evidence": "Grilled fish plate $8 – $12 $18 – $28",
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: day 7 mid 155.35: (26.50 + 42) x 1.1 + 80 (Mainao 159.99/2)."
   },
   {
-   "id": "ecuador-trip-cost:b1d12f650963",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[5].bullets[1]",
-   "sentence": "Food (about USD 34) and the taxi share (USD 42) make USD 76, about USD 83 with the buffer; half of the Hotel Mainao room (USD 80) brings it to about USD 160.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.taxigalapagos.com/en/taxi-galapagos/",
-   "evidence": "1 to 4 persons $84",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 33.74 + 42 = 75.74; x1.1 = 83.31; + 80 = 163.31."
-  },
-  {
-   "id": "ecuador-trip-cost:4b238efb11d4",
+   "id": "ecuador-trip-cost:4e404554aa15",
    "slug": "ecuador-trip-cost",
    "path": "sections[5].bullets[2]",
-   "sentence": "**Comfort, about USD 290.**",
+   "sentence": "**Comfort, about USD 290:** lunch at 1835 and dinner on the waterfront (about USD 51), two water taxis, the Angermeyer (about USD 182).",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.taxigalapagos.com/en/taxi-galapagos/",
-   "evidence": "1 to 4 persons $84",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 286.60."
+   "source": "https://galapagoslandtours.com/galapagos-food/",
+   "evidence": "Grilled fish plate $8 – $12 $18 – $28",
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: day 7 comfort 286.60: (51.49 + 42 + 1.60) x 1.1 + 182 (Angermeyer 364/2)."
   },
   {
-   "id": "ecuador-trip-cost:05e35232e85e",
+   "id": "ecuador-trip-cost:571cd3c26f8e",
    "slug": "ecuador-trip-cost",
-   "path": "sections[5].bullets[2]",
-   "sentence": "Food (about USD 51), the taxi share and two water-taxi crossings (USD 44) make USD 95, about USD 105 with the buffer; half of the Angermeyer Waterfront Inn room (about USD 182) brings it to about USD 290.",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "Our seven-day route skips the islands: three nights in Quito with a day at Otavalo, one at a lodge near Cotopaxi and two in Baños, with a booked car on each leg.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Route of ecuador-7-days (Quito 3, Cotopaxi 1, Baños 2), checked against that guide."
+  },
+  {
+   "id": "ecuador-trip-cost:af3fd8346611",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[6].paragraphs[1]",
+   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n| --- | ---: | ---: | ---: |\n| Budget | USD 560 (GBP 430) | USD 1,120 | USD 280 |\n| Mid-range | USD 840 (GBP 640) | USD 1,680 | USD 740 |\n| Comfort | USD 1,270 (GBP 970) | USD 2,540 | USD 1,450 |",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.taxigalapagos.com/en/taxi-galapagos/",
-   "evidence": "1 to 4 persons $84",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 51.49 + 43.60 = 95.09; x1.1 = 104.60; + 182 = 286.60."
+   "source": "https://rutashuttle.com/quito/quito-to-cotopaxi/",
+   "evidence": "From, per vehicle $110",
+   "note": "Sum in .work/precheck/ecuador/cost_seven_chk.py: two 1,117.24 / 1,681.78 / 2,542.85; pp 558.62 / 840.89 / 1,271.43; GBP pp at 1.3056: 428 / 644 / 974; rooms 276 / 738 / 1,448; lodge dinner excluded (stated in the lead-in)."
+  },
+  {
+   "id": "ecuador-trip-cost:2b7ffca83a78",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[6].paragraphs[2]",
+   "sentence": "Near Cotopaxi: Chuquiragua Lodge (about USD 102), Hacienda Los Mortiños (about USD 152 with breakfast) or Hacienda El Porvenir (about USD 175); in Baños, Hostal Timara (about USD 24), La Floresta Hotel (about USD 95) or Sangay Spa Hotel (about USD 143), at KAYAK's average weeknight price.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Del-Salitre-Hotels-Hacienda-El-Porvenir.505567.ksp",
+   "evidence": "Average price (weeknight) December May $175",
+   "note": "Chuquiragua USD 102, Los Mortiños USD 152 with free full breakfast, Timara USD 24, La Floresta USD 95, Sangay USD 143 (each KAYAK page, Sun-Thu average over two weeks)."
+  },
+  {
+   "id": "ecuador-trip-cost:5d3647da76ec",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[6].paragraphs[2]",
+   "sentence": "The four cars cost USD 35, 110, 140 and 110 a vehicle: airport to Quito, on to the lodge, to Baños and back to the airport.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://rutashuttle.com/quito/quito-to-cotopaxi/",
+   "evidence": "From, per vehicle $110",
+   "note": "Ruta airport 35 per vehicle; Discover Baños Cotopaxi (Lodging Area) sedan 140, Quito (City or Airport) sedan 110."
+  },
+  {
+   "id": "ecuador-trip-cost:0f80c389ebe2",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[6].paragraphs[3]",
+   "sentence": "Each level adds Day Tours Ecuador's Otavalo day (USD 55 each with lunch), La Compañía, the Termas de la Virgen (USD 4), the Pailón del Diablo (USD 3), an eSIM and the 10% buffer, which covers the ride to Río Verde.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://daytoursecuador.com/otavalo-day-tour/",
+   "evidence": "Every Tuesday and Saturday",
+   "note": "\"$55 per person\", lunch included (same page); La Compañía 6; Termas USD 4 adults (Discover Baños); Pailón $3.00 para Adultos."
+  },
+  {
+   "id": "ecuador-trip-cost:c03412f46282",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[6].paragraphs[3]",
+   "sentence": "Baños lunches are market plates of hornado or llapingachos (about USD 3), or at Llanganates in Río Verde on the waterfall day (set menu USD 17.50, trout USD 18.50, juice USD 4).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://miramelindo.com/restaurante/",
+   "evidence": "Menú del día 17,50",
+   "note": "\"Trucha a la plancha 18,50\", juice \"Vaso 4,00\", \"Precios en dólares, con IVA incluido\" (Carta 2026, same page); market plates: Quito Trips (local operator, updated 27 October 2026) \"llapingachos (potato patties) or a plate of hornado for two or three dollars\"."
+  },
+  {
+   "id": "ecuador-trip-cost:894881d15d36",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[6].paragraphs[3]",
+   "sentence": "Dinners, and the comfort level's other lunches, cost about USD 8, 12 or 15, priced like the llapingachos, seco de pollo or fritada at Hasta la Vuelta, Señor in Quito.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://hastalavuelta.com/menu",
+   "evidence": "Seco de pollo $ 11 99",
+   "note": "\"Llapingachos con huevo y chorizo $ 7 99\" and \"Fritada $ 14 99\" on the same menu; an \"about\" estimate for Baños, where no 2026 town menu with prices was found."
   },
   {
    "id": "ecuador-trip-cost:fff4604e5eea",
    "slug": "ecuador-trip-cost",
-   "path": "sections[6].paragraphs[0]",
+   "path": "sections[7].paragraphs[0]",
    "sentence": "Book the island flights first, because they fix the dates of the whole route.",
    "kind": "rule",
    "verdict": "general",
@@ -5513,10 +5502,10 @@
    "note": "Booking advice."
   },
   {
-   "id": "ecuador-trip-cost:7272e9a8c952",
+   "id": "ecuador-trip-cost:b1f4e8902f01",
    "slug": "ecuador-trip-cost",
-   "path": "sections[6].paragraphs[0]",
-   "sentence": "Avianca and LATAM fly direct from Quito to Baltra in about 2 hours 15 minutes.",
+   "path": "sections[7].paragraphs[0]",
+   "sentence": "Avianca and LATAM fly direct from Quito to Baltra in about 2 hours 15 minutes; connect through Quito, not Guayaquil (Galápagos guide).",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
@@ -5524,31 +5513,42 @@
    "note": ""
   },
   {
-   "id": "ecuador-trip-cost:0960ffc39eb7",
+   "id": "ecuador-trip-cost:f13b4eafd109",
    "slug": "ecuador-trip-cost",
-   "path": "sections[6].paragraphs[1]",
-   "sentence": "Its London to Quito page gives GBP 902-1,333 as the range for a return over the past 12 months, so allow about **GBP 900-1,330 per person**.",
-   "kind": "number",
+   "path": "sections[7].paragraphs[0]",
+   "sentence": "After flooding on Santa Cruz, an emergency was declared on 31 October 2026, and the UK reported road closures and disruption to travel to Baltra airport, so check that the Itabaca-Puerto Ayora road is open before you fly.",
+   "kind": "date",
    "verdict": "ok",
-   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Quito-UIO",
-   "evidence": "Return flights from London to Quito range from £902 to £1,333, with an average of £1,101 over the past 12 months.",
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance",
+   "evidence": "prompting Gobierno Galapagos to declare an emergency on 31 October",
    "note": ""
   },
   {
-   "id": "ecuador-trip-cost:84766694d82a",
+   "id": "ecuador-trip-cost:bc29fe84894d",
    "slug": "ecuador-trip-cost",
-   "path": "sections[6].paragraphs[2]",
-   "sentence": "| Level | Per person, GBP | For two, GBP |\n| --- | ---: | ---: |\n| Budget | 1,980-2,410 | 3,960-4,820 |\n| Mid-range | 2,530-2,960 | 5,060-5,920 |\n| Comfort | 3,540-3,970 | 7,090-7,950 |",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "From London, KAYAK shows one-stop connections through Bogotá, Madrid or Amsterdam at GBP 902-1,333 return over the past year, so allow about **GBP 900-1,330 per person**.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.kayak.co.uk/flight-routes/London-LON/Quito-UIO",
    "evidence": "Return flights from London to Quito range from £902 to £1,333",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: GBP per person + 902 / + 1,333."
+   "note": "One-stop itineraries via Bogotá El Dorado, Amsterdam Schiphol and Madrid Barajas on the same page."
+  },
+  {
+   "id": "ecuador-trip-cost:2129203976e2",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[7].paragraphs[2]",
+   "sentence": "| Level | Per person, GBP | For two, GBP |\n| --- | ---: | ---: |\n| Budget | 1,970-2,400 | 3,930-4,790 |\n| Mid-range | 2,520-2,950 | 5,040-5,910 |\n| Comfort | 3,550-3,980 | 7,100-7,960 |",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Quito-UIO",
+   "evidence": "Return flights from London to Quito range from £902 to £1,333",
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: GBP per person 1,064 / 1,620 / 2,647 + 902 / + 1,333."
   },
   {
    "id": "ecuador-trip-cost:99036591d83a",
    "slug": "ecuador-trip-cost",
-   "path": "sections[6].paragraphs[3]",
+   "path": "sections[7].paragraphs[3]",
    "sentence": "On day 10 the San Cristóbal flight lands at Quito airport, where the flight home leaves.",
    "kind": "number",
    "verdict": "general",
@@ -5559,7 +5559,7 @@
   {
    "id": "ecuador-trip-cost:fd81538db742",
    "slug": "ecuador-trip-cost",
-   "path": "sections[6].paragraphs[3]",
+   "path": "sections[7].paragraphs[3]",
    "sentence": "Book both on one ticket if you can; on separate tickets, add a Quito night and fly home the next day.",
    "kind": "rule",
    "verdict": "general",
@@ -5568,26 +5568,15 @@
    "note": "Route structure or booking advice."
   },
   {
-   "id": "ecuador-trip-cost:6e53ba5fb13a",
-   "slug": "ecuador-trip-cost",
-   "path": "sections[6].paragraphs[3]",
-   "sentence": "The seven-day mainland route avoids the island flights and park fees.",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Route structure or booking advice."
-  },
-  {
-   "id": "ecuador-trip-cost:831a85d6d644",
+   "id": "ecuador-trip-cost:1d87f7d77429",
    "slug": "ecuador-trip-cost",
    "path": "faqs[0].a",
-   "sentence": "On our Quito and Galápagos route, about USD 1,410 per person on a budget, USD 2,130 mid-range or USD 3,450 in comfort for two sharing a room, with every night, meal, island flight and park fee.",
+   "sentence": "On our Quito and Galápagos route, about USD 1,390 per person on a budget, USD 2,120 mid-range or USD 3,460 in comfort for two sharing a room, with every night, meal, island flight and park fee.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: pp 1,408.73 / 2,126.34 / 3,449.11; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 1,388.97 / 2,115.65 / 3,455.71 a person; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
   },
   {
    "id": "ecuador-trip-cost:5f5e303a76d7",
@@ -5601,15 +5590,26 @@
    "note": ""
   },
   {
-   "id": "ecuador-trip-cost:124fd4f15eaa",
+   "id": "ecuador-trip-cost:d8826957c1e1",
    "slug": "ecuador-trip-cost",
    "path": "faqs[1].a",
-   "sentence": "About USD 140 per person a day on a budget, USD 210 mid-range and USD 340 in comfort with the room, or USD 120, 140 and 180 without it, averaged over ten days that include six on the Galápagos.",
+   "sentence": "About USD 140 per person a day on a budget, USD 210 mid-range and USD 350 in comfort, room included, averaged over ten days that include six on the Galápagos.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "Sum in .work/precheck/ecuador/cost_calc3.py: 140.9 / 212.6 / 344.9; 118.7 / 138.4 / 183.7; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 138.9 / 211.6 / 345.6 a day; the largest shared items are the island flights (KAYAK) and the park fee (USD 200 + 20)."
+  },
+  {
+   "id": "ecuador-trip-cost:b13466d69164",
+   "slug": "ecuador-trip-cost",
+   "path": "faqs[1].a",
+   "sentence": "The mainland week works out at about USD 80, 120 or 180 a day.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://rutashuttle.com/quito/quito-to-cotopaxi/",
+   "evidence": "From, per vehicle $110",
+   "note": "Arithmetic of .work/precheck/ecuador/cost_seven_chk.py (writer model cost_seven.py with Baños dinners re-based): two 1,117.24 / 1,681.78 / 2,542.85 over 14 person-days: 79.8 / 120.1 / 181.6."
   },
   {
    "id": "ecuador-trip-cost:8332335ca96d",
@@ -5865,15 +5865,15 @@
    "note": "Intro list of the topics covered in the sections below; each fact is checked where it is stated."
   },
   {
-   "id": "entry-ecuador:22ba9edd0ded",
+   "id": "entry-ecuador:202c93ba3061",
    "slug": "entry-ecuador",
    "path": "answer",
-   "sentence": "British, US, Canadian, German, Japanese and Australian ordinary passports need no visa: you get up to 90 days in a 12-month period counted from your first entry, and one extension of up to 90 more days costs a third of the basic monthly wage.",
-   "kind": "rule",
+   "sentence": "British, US, Canadian, German, Japanese and Australian ordinary passports need no visa: you get up to 90 days in a 12-month period counted from your first entry, and one extension of up to 90 more days costs **USD 160.67** in 2026.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://www.gob.ec/mdi/tramites/emision-prorroga-autorizacion-permanencia-territorio-extranjeros",
-   "evidence": "El plazo de permanencia como turista será de hasta 90 días en el período de un año contado a partir de su primer ingreso, prorrogable por una sola vez hasta por 90 días continuos adicionales",
-   "note": "\"El costo es el equivalente a una tercera parte del Salario Básico Unificado\" on the same page; UK, US, Canada, Germany, Japan and Australia are not in the 45-country visa list."
+   "evidence": "El costo es el equivalente a una tercera parte del Salario Básico Unificado en el Ecuador.",
+   "note": "2026 wage USD 482 (MDT-2025-195), one third 160.67; 90 days in a year from first entry, one extension of up to 90 days on the same page; the six passports are not on the visa list."
   },
   {
    "id": "entry-ecuador:3b1e4ac9d8a5",
@@ -5887,15 +5887,15 @@
    "note": "Return or onward ticket: UK entry page, \"show proof of a return or onward journey\"."
   },
   {
-   "id": "entry-ecuador:4ff1b961aca5",
+   "id": "entry-ecuador:d83f73d5a1ba",
    "slug": "entry-ecuador",
    "path": "answer",
-   "sentence": "Book the return ticket first, then, for the islands, the Galápagos transit control card online: it costs **USD 20**, and the national park charges foreign adults **USD 200** in cash on arrival.",
+   "sentence": "Book the return ticket first, then, for the islands, the Galápagos transit control card online: it costs **USD 20**, and the national park charges foreign tourists aged 12 and over **USD 200** in cash on arrival.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://ecuador.travel/galapagos/",
-   "evidence": "deberás pagar en efectivo el Tributo de Ingreso al Parque Nacional Galápagos",
-   "note": "USD 20 card online: CGREG digital TCT page; USD 200 foreign adults: park fee page."
+   "source": "https://galapagos.gob.ec/tributo-de-ingreso/",
+   "evidence": "Turistas extranjeros mayores de 12 años",
+   "note": "USD 200 for that category on the same page (under 12: USD 100); cash: ecuador.travel; TCT USD 20 online: Governing Council digital TCT page."
   },
   {
    "id": "entry-ecuador:e7027199c436",
@@ -6030,15 +6030,15 @@
    "note": ""
   },
   {
-   "id": "entry-ecuador:13fee9463274",
+   "id": "entry-ecuador:0a16b2355ad8",
    "slug": "entry-ecuador",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "If your Galápagos flight connects through Guayaquil, the UK advises against all but essential travel in Guayas province except for airside transit at the airport; choose a connection that keeps you and your bags airside, or fly to the islands from Quito.",
+   "sentence": "If your Galápagos flight connects through Guayaquil, the UK advises against all but essential travel in Guayas province except for airside transit at the airport, and an international arrival continuing to Baltra or San Cristóbal must collect its checked bags, clear customs and check in again on the terminal's second floor.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
-   "evidence": "FCDO advises against all but essential travel to Guayaquil, except for airside transit through the airport.",
-   "note": ""
+   "source": "https://www.tagsa.aero/preguntas-frecuentes.html",
+   "evidence": "realizar nuevamente el proceso de check-in en el segundo piso de la terminal",
+   "note": "UK: \"FCDO advises against all but essential travel to Guayaquil, except for airside transit through the airport\" (entry page); Guayas in the coastal list (warnings page)."
   },
   {
    "id": "entry-ecuador:14947621a5cb",
@@ -6096,15 +6096,15 @@
    "note": ""
   },
   {
-   "id": "entry-ecuador:66071c915974",
+   "id": "entry-ecuador:143abca43f8a",
    "slug": "entry-ecuador",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "Ecuador charges a currency outflow tax (impuesto a la salida de divisas, ISD) of 5% on cash carried out above three basic monthly wages, USD 1,446 per adult in 2026, plus one more wage for each child travelling with an adult.",
+   "sentence": "Ecuador charges a currency outflow tax (impuesto a la salida de divisas, ISD) of 5% on cash carried out above three basic monthly wages, USD 1,446 per adult in 2026 and USD 1,500 from 1 January 2027 under the USD 500 wage, plus one more wage for each child travelling with an adult.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.sri.gob.ec/impuesto-a-la-salida-de-divisas-isd",
    "evidence": "abandonen el país llevando consigo más de tres salarios básicos unificados (Año 2026 = USD 1.446,00)",
-   "note": "Tarifa general 5%; one SBU added per accompanying minor (same page)."
+   "note": "5% general rate and one wage per accompanying minor on the same page; USD 1,500 for 2027 is three times the USD 500 wage of Decree 538, Article 1."
   },
   {
    "id": "entry-ecuador:b48c14d9c404",
@@ -6162,15 +6162,15 @@
    "note": "SBU 2026 USD 482 (MDT-2025-195); 482/3 = 160.67."
   },
   {
-   "id": "entry-ecuador:43388ebe59b2",
+   "id": "entry-ecuador:c0f6e7821d54",
    "slug": "entry-ecuador",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "Executive Decree 538 directs the labour ministry to set a USD 500 wage from 1 January 2027, and one third of that is about USD 166.67.",
+   "sentence": "Executive Decree 538 orders a USD 500 wage from 1 January 2027, which puts the fee at USD 166.67.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.trabajo.gob.ec/wp-content/uploads/2026/11/Decreto_Ejecutivo_No._538_20261023221211.pdf",
    "evidence": "en quinientos dólares de los Estados Unidos de América (USD 500,00) mensuales, a partir del 1 de enero de 2027",
-   "note": "Image PDF (page 5, Article 1), read as an image on 2026-12-02; quote transcribed."
+   "note": "Image PDF, page 5, Article 1 (the minister sets it by ministerial agreement), dated Guayaquil 23 November 2026; quote transcribed from the page image. One third = 166.67."
   },
   {
    "id": "entry-ecuador:5197a24fb365",
@@ -6228,21 +6228,10 @@
    "note": "Canada: overstayers may be fined, denied entry for one year, or required to request a visa before re-entering."
   },
   {
-   "id": "entry-ecuador:a4b57b522550",
+   "id": "entry-ecuador:024c8670c614",
    "slug": "entry-ecuador",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "Ecuador's land-border posts and their hours are below.",
-   "kind": "time",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Lead-in to the table."
-  },
-  {
-   "id": "entry-ecuador:4ffac3b6c56c",
-   "slug": "entry-ecuador",
-   "path": "sections[5].paragraphs[0]",
-   "sentence": "Not all are open to international travellers: the UK lists Rumichaca on the Colombian border and Huaquillas, Macará, Zapotillo and Lalamor on the Peruvian border, and the other crossings as closed until further notice.",
+   "sentence": "Not every land-border post is open to international travellers: the UK lists Rumichaca on the Colombian border and Huaquillas, Macará, Zapotillo and Lalamor on the Peruvian border, and the other crossings as closed until further notice.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
@@ -6258,7 +6247,7 @@
    "verdict": "ok",
    "source": "https://www.gob.ec/mdi/tramites/registro-ingreso-al-pais-personas-extranjeras-turistas",
    "evidence": "Paso Fronterizo Lalamor - (Sector Lalamor, Puente Internacional). 24 Horas",
-   "note": "Rumichaca, Huaquillas, Macará 24 Horas on the same page; Ipiales post: Migración Colombia (\"Puente Internacional Rumichaca - Edificio CENAF, Ipiales\"); Aguas Verdes 27 km / 30 min north of Tumbes, joined to Huaquillas by the international bridge: Peru Tumbes guide (gob.pe PDF); status: UK entry page and El Peruano."
+   "note": "Rumichaca, Huaquillas, Macará 24 Horas on the same page; Ipiales post: Migración Colombia; Aguas Verdes 27 km / 30 min north of Tumbes: Peru Tumbes guide; status: UK entry page (Lalamor open) and El Peruano (Macará-La Tina reopened 8 July 2026); the other four posts closed per the UK."
   },
   {
    "id": "entry-ecuador:b5c7435c9599",
@@ -6272,15 +6261,15 @@
    "note": ""
   },
   {
-   "id": "entry-ecuador:8b3992e74b36",
+   "id": "entry-ecuador:2dbbfc78e885",
    "slug": "entry-ecuador",
    "path": "sections[5].paragraphs[2]",
-   "sentence": "Crossings can close at short notice: from December 2025 to July 2026 Ecuador kept only Rumichaca and Huaquillas open, and in September 2026 it restricted movement in El Oro province from 00:00 to 05:00 for two weeks.",
+   "sentence": "Crossings can close at short notice: from December 2025 Ecuador kept only Rumichaca and Huaquillas open, until it reopened the southern border in Loja in July 2026, and in September 2026 it restricted movement in El Oro province from 00:00 to 05:00 for two weeks.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://elperuano.pe/noticia/299791-ecuador-abre-paso-fronterizo-con-peru-que-cerro-hace-seis-meses-por-seguridad",
-   "evidence": "el paso autorizado para transitar hacia Colombia era el de Rumichaca y hacia Perú el ubicado en Huaquillas",
-   "note": "El Oro restriction 00:00-05:00, 17-30 September: El Peruano 16 September 2026."
+   "evidence": "Cerramos temporalmente la frontera sur en Loja para contener el tráfico de armas y reforzar el control del Estado. Hoy, tras evaluar los resultados de esa medida, el presidente Daniel Noboa ha dispuesto su reapertura",
+   "note": "Published 08/07/2026; \"anunció el pasado 24 de diciembre que solo iba a mantener abierto un paso fronterizo con Colombia y Perú\" (Rumichaca, Huaquillas) on the same page; El Oro 00:00-05:00, 17-30 September: El Peruano 304884."
   },
   {
    "id": "entry-ecuador:9028dc61fbd1",
@@ -6316,15 +6305,15 @@
    "note": ""
   },
   {
-   "id": "entry-ecuador:f7ba3149a95f",
+   "id": "entry-ecuador:18f4fc139f9b",
    "slug": "entry-ecuador",
    "path": "sections[5].paragraphs[5]",
-   "sentence": "It advises against all but essential travel to El Oro province, which includes Huaquillas, and Canada advises against non-essential travel near the Huaquillas crossing.",
+   "sentence": "It advises against all but essential travel to El Oro province, which includes Huaquillas.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/ecuador",
-   "evidence": "Criminal activity has been reported near the border crossing at Huaquillas, where we advise against non-essential travel.",
-   "note": "UK: El Oro in the seven coastal provinces."
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/warnings-and-insurance",
+   "evidence": "FCDO advises against all but essential travel to the Coastal Region provinces of: Esmeraldas Manabí Santa Elena Guayas El Oro",
+   "note": "Huaquillas is in El Oro (MDI crossing list)."
   },
   {
    "id": "entry-ecuador:ee3f829e6e94",
@@ -6435,17 +6424,6 @@
    "source": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
    "evidence": "resident in Ecuador or have been in Ecuador for over 90 days, even if they are travelling on a British passport",
    "note": ""
-  },
-  {
-   "id": "entry-ecuador:6cba5b9ea3eb",
-   "slug": "entry-ecuador",
-   "path": "sections[8].paragraphs[0]",
-   "sentence": "Canada notes that children born in Ecuador to a Canadian parent must leave on an Ecuadorian passport.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travel.gc.ca/destinations/ecuador",
-   "evidence": "To leave the country, children born in Ecuador to a Canadian parent must:",
-   "note": "Followed by \"obtain an Ecuadorian passport\"."
   },
   {
    "id": "entry-ecuador:9c81dd168373",
@@ -6646,15 +6624,15 @@
    "note": "Cash: ecuador.travel; Ruta Shuttle \"From, per vehicle $35 Sedan or SUV for up to 3 passengers\"."
   },
   {
-   "id": "first-trip-ecuador:30523b088111",
+   "id": "first-trip-ecuador:4cf17ebe4083",
    "slug": "first-trip-ecuador",
    "path": "answer",
-   "sentence": "All in, the ten days cost about USD 1,410, 2,130 or 3,450 per person (budget, mid-range, comfort) for two sharing a room; a London return adds about GBP 900-1,330 a person.",
+   "sentence": "All in, the ten days cost about USD 1,390, 2,120 or 3,460 per person (budget, mid-range, comfort) for two sharing a room; a London return adds about GBP 900-1,330 a person.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.co.uk/flight-routes/London-LON/Quito-UIO",
    "evidence": "Return flights from London to Quito range from £902 to £1,333",
-   "note": "Arithmetic of ecuador-trip-cost (cost_calc3.py), checked against that guide as revised by the checker on 2026-12-02."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 1,388.97 / 2,115.65 / 3,455.71 a person; equals ecuador-trip-cost."
   },
   {
    "id": "first-trip-ecuador:8a816a7fd0cb",
@@ -6679,15 +6657,15 @@
    "note": "Night counts of the two itineraries."
   },
   {
-   "id": "first-trip-ecuador:51b4bd474c16",
+   "id": "first-trip-ecuador:280af526c586",
    "slug": "first-trip-ecuador",
    "path": "season",
-   "sentence": "Quito is driest in July and August; Galápagos seas are calmest and warmest from December to May; the island high season is June to August and December to January",
+   "sentence": "Quito is driest in July and August; Galápagos water is warmest from December to May and the seas calmest from January to June; the island high season is June to August and December to January",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.darwinfoundation.org/en/visit-galapagos/travel-tips-for-galapagos/",
-   "evidence": "The high season is from June to August and December to January",
-   "note": "Quito July 21.5 mm and August 27.7 mm are the lowest monthly normals (WMO); warm season December-May calm seas (CDF)."
+   "source": "https://galapagos.gob.ec/transporte-entre-islas-pobladas/",
+   "evidence": "En la primera mitad del año, de enero a junio, las condiciones del mar son más estables",
+   "note": "CDF: \"Warm Season (December to May) : Expect calm seas, warmer water\" and \"The high season is from June to August and December to January\"; Quito July 21.5 mm and August 27.7 mm, the lowest monthly normals (WMO)."
   },
   {
    "id": "first-trip-ecuador:785e135293d5",
@@ -6723,6 +6701,17 @@
    "note": "Itinerary days, checked against ecuador-10-days."
   },
   {
+   "id": "first-trip-ecuador:3c26b283b3b5",
+   "slug": "first-trip-ecuador",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "San Cristóbal adds Cerro Tijeretas and Kicker Rock, a 148-metre islet of volcanic tuff split by a channel, where a seven-hour snorkelling day (USD 208 a person) looks for sea turtles, rays and Galápagos sharks.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://historicomintur.produccion.gob.ec/san-cristobal-te-sorprendera-con-su-historia-gastronomia-y-atractivos-naturales/",
+   "evidence": "es una formación rocosa de toba volcánica en medio del mar, tiene 148 metros de altura. En medio de las rocas se forma un canal marino",
+   "note": "WeTravel (Perfect Destiny): \"Tour Duration: 7 Hours\", USD 208, sea turtles, rays, Galapagos sharks."
+  },
+  {
    "id": "first-trip-ecuador:189ea40d4866",
    "slug": "first-trip-ecuador",
    "path": "sections[0].paragraphs[2]",
@@ -6734,15 +6723,15 @@
    "note": "Itinerary of ecuador-7-days."
   },
   {
-   "id": "first-trip-ecuador:2a05f98e616a",
+   "id": "first-trip-ecuador:3fb8ebaf9585",
    "slug": "first-trip-ecuador",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "It is our seven-day route, and it costs much less, because it has no island flights or park fees.",
+   "sentence": "It is our seven-day route, and with no island flights or park fees it costs about USD 560, 840 or 1,270 a person (budget, mid-range, comfort), priced the same way.",
    "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Comparison; no figure."
+   "verdict": "ok",
+   "source": "https://rutashuttle.com/quito/quito-to-cotopaxi/",
+   "evidence": "From, per vehicle $110",
+   "note": "Arithmetic of .work/precheck/ecuador/cost_seven_chk.py (writer model cost_seven.py with Baños dinners re-based): 557.54 / 840.89 / 1,271.43 a person; no flights or park fees in it."
   },
   {
    "id": "first-trip-ecuador:152cda7331a1",
@@ -6776,6 +6765,17 @@
    "source": "https://ecuador.travel/la-identidad-se-teje-de-colores-en-otavalo/",
    "evidence": "En la actualidad, en este espacio se agrupan alrededor de 3000 comerciantes.",
    "note": "Same page: open every day, busiest Wednesdays and Saturdays, origin 1870."
+  },
+  {
+   "id": "first-trip-ecuador:8c8bc6037b12",
+   "slug": "first-trip-ecuador",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "The easy way there is Day Tours Ecuador's 12-hour group day on Tuesdays and Saturdays (USD 55 a person, with lunch and the Cuicocha crater lake); a private driver covers the 110 km in about 2½ hours each way.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://daytoursecuador.com/otavalo-day-tour/",
+   "evidence": "Every Tuesday and Saturday",
+   "note": "\"$55 per person\", \"A 12-hour full day group tour\", lunch and Cuicocha on the same page; Dacartours: \"Distancia 110 km\", \"traslado simple de 2 h 30 min\"."
   },
   {
    "id": "first-trip-ecuador:43ce72c75e91",
@@ -6822,17 +6822,6 @@
    "note": "3,160 m, 90 km from Cuenca, 08:30-16:30 on the same page."
   },
   {
-   "id": "first-trip-ecuador:e095388a6b17",
-   "slug": "first-trip-ecuador",
-   "path": "sections[1].paragraphs[4]",
-   "sentence": "La Toreadora refuge in Cajas National Park is 32 km from the city.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.etapa.net.ec/gestion-ambiental/parque-nacional-cajas/visitar-el-pnc/rutas/",
-   "evidence": "hasta el refugio de La Toreadora en el Parque Nacional Cajas (punto central para el inicio de actividades en el área) hay 32 km.",
-   "note": ""
-  },
-  {
    "id": "first-trip-ecuador:3962469bba0a",
    "slug": "first-trip-ecuador",
    "path": "sections[1].paragraphs[5]",
@@ -6864,17 +6853,6 @@
    "source": "https://galapagos.gob.ec/informacion-de-interes-para-la-llegada-a-las-islas/",
    "evidence": "el aeropuerto está situado a 10 min de Puerto Baquerizo Moreno",
    "note": ""
-  },
-  {
-   "id": "first-trip-ecuador:3ec996affa2a",
-   "slug": "first-trip-ecuador",
-   "path": "sections[1].paragraphs[6]",
-   "sentence": "Walk out to Cerro Tijeretas, or take a seven-hour boat day to Kicker Rock (León Dormido) to snorkel.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://wetravel.com/trips/full-day-leon-dormido-kicker-rock-from-san-cristobal-perfect-destiny-salvatravel-s-a-s-puerto-baquerizo-moreno-59065645",
-   "evidence": "Tour Duration: 7 Hours",
-   "note": "Cerro Tijeretas on San Cristóbal: CDF."
   },
   {
    "id": "first-trip-ecuador:a309b453a0b7",
@@ -6932,15 +6910,15 @@
    "note": "Day plan of ecuador-10-days days 2 and 3."
   },
   {
-   "id": "first-trip-ecuador:4c935ba3e917",
+   "id": "first-trip-ecuador:e46a71e0a84e",
    "slug": "first-trip-ecuador",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "On the mainland week, put the Otavalo day on a Wednesday or Saturday.",
+   "sentence": "On the mainland week, make the Otavalo day a Saturday, the biggest market day.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://ecuador.travel/la-identidad-se-teje-de-colores-en-otavalo/",
-   "evidence": "los miércoles y sábados acoge a un nutrido grupo de comerciantes",
-   "note": ""
+   "source": "https://daytoursecuador.com/otavalo-day-tour/",
+   "evidence": "Saturdays are the biggest market days",
+   "note": "ecuador.travel: busiest on Wednesdays and Saturdays."
   },
   {
    "id": "first-trip-ecuador:7272e9a8c952",
@@ -7130,15 +7108,15 @@
    "note": "Advice drawn from the WMO normals above."
   },
   {
-   "id": "first-trip-ecuador:09976fbdea2f",
+   "id": "first-trip-ecuador:27353a90cfd7",
    "slug": "first-trip-ecuador",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "The warm season, December to May, brings calm seas and warmer water, the best for snorkelling; the cool season, June to November, brings richer marine life and the best diving.",
+   "sentence": "The warm season, December to May, brings warmer water, the best for snorkelling, and the seas are calmest from January to June; the cool season, June to November, brings richer marine life and the best diving.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.darwinfoundation.org/en/visit-galapagos/travel-tips-for-galapagos/",
-   "evidence": "Warm Season (December to May) : Expect calm seas, warmer water",
-   "note": ""
+   "evidence": "Cool Season (June to November) : Experience rich marine life, cooler temperatures",
+   "note": "\"Warm Season (December to May) : Expect calm seas, warmer water\" ... \"ideal for snorkeling\" on the same page; calmest January-June: national park inter-island page."
   },
   {
    "id": "first-trip-ecuador:ab65ad6dd33c",
@@ -7152,15 +7130,15 @@
    "note": ""
   },
   {
-   "id": "first-trip-ecuador:90a3bef1e187",
+   "id": "first-trip-ecuador:7f9db84e949f",
    "slug": "first-trip-ecuador",
    "path": "sections[5].paragraphs[2]",
-   "sentence": "Combining both, July and August give a dry Quito and cooler, livelier seas; January to May give warm water and a wetter capital.",
+   "sentence": "Combining both, July and August give a dry Quito and cooler water with richer marine life; January to May give warm water and a wetter capital.",
    "kind": "date",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Summary of the two sentences above."
+   "verdict": "ok",
+   "source": "https://www.darwinfoundation.org/en/visit-galapagos/travel-tips-for-galapagos/",
+   "evidence": "Cool Season (June to November) : Experience rich marine life, cooler temperatures",
+   "note": "Quito wettest months April (171.2 mm) and driest July-August (WMO); warm water December-May (CDF)."
   },
   {
    "id": "first-trip-ecuador:deb9e83dbcba",
@@ -7218,26 +7196,26 @@
    "note": "Cash for the park fee: ecuador.travel."
   },
   {
-   "id": "first-trip-ecuador:da0c2379ba08",
+   "id": "first-trip-ecuador:af36c99fcce3",
    "slug": "first-trip-ecuador",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "It comes to about USD 1,410 a person on a budget, USD 2,130 mid-range and USD 3,450 in comfort, with every hotel night, meal, both island flights, the park fee, the ferry and the North Seymour day included.",
+   "sentence": "It comes to about USD 1,390 a person on a budget, USD 2,120 mid-range and USD 3,460 in comfort, with every hotel night, meal, both island flights, the park fee, the ferry and the North Seymour day included.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "Totals of ecuador-trip-cost (Sum in .work/precheck/ecuador/cost_calc3.py: 1,408.73 / 2,126.34 / 3,449.11 a person; 140.9 / 212.6 / 344.9 a day)."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 1,388.97 / 2,115.65 / 3,455.71 a person, with every item named; equals ecuador-trip-cost."
   },
   {
-   "id": "first-trip-ecuador:23ea4a74b437",
+   "id": "first-trip-ecuador:e2499543ac78",
    "slug": "first-trip-ecuador",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "That is about USD 140, 210 or 340 a person a day, or USD 120, 140 or 180 without the room.",
+   "sentence": "That is about USD 140, 210 or 350 a person a day.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "Totals of ecuador-trip-cost (Sum in .work/precheck/ecuador/cost_calc3.py: 1,408.73 / 2,126.34 / 3,449.11 a person; 140.9 / 212.6 / 344.9 a day)."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 138.9 / 211.6 / 345.6 a person a day; equals ecuador-trip-cost."
   },
   {
    "id": "first-trip-ecuador:8dbaf6eb7648",
@@ -7262,15 +7240,15 @@
    "note": ""
   },
   {
-   "id": "first-trip-ecuador:adcf5a34b509",
+   "id": "first-trip-ecuador:22e6ab65c71a",
    "slug": "first-trip-ecuador",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "Ecuador renewed its state of emergency for 30 days from 11 November 2026 in eight provinces, including Pichincha, where Quito is; expect more police and military on the streets and follow local instructions.",
+   "sentence": "In November 2026 Ecuador renewed its state of emergency for 30 more days in Pichincha, including Quito, and seven other provinces: follow instructions at checkpoints.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/ecuador",
-   "evidence": "The ecuadorean government has extended the state of emergency for a further 30 days, effective from 11 November",
-   "note": "Registro Oficial 408, Decree 532: eight provinces incl. Pichincha."
+   "source": "https://www.registroficial.gob.ec/quinto-suplemento-no-408/",
+   "evidence": "Se renova por treinta (30) días adicionales la declaratoria del estado de excepción por grave conmoción interna en las provincias de El Oro, Esmeraldas, Guayas, Los Ríos, Manabí, Pichincha, Santa Elena y Santo Domingo",
+   "note": "UK: effective from 11 November 2026, 8 provinces."
   },
   {
    "id": "first-trip-ecuador:4c5bbb463e7f",
@@ -7317,15 +7295,26 @@
    "note": ""
   },
   {
-   "id": "first-trip-ecuador:7d616cf3ae8c",
+   "id": "first-trip-ecuador:beec31d589df",
+   "slug": "first-trip-ecuador",
+   "path": "faqs[1].a",
+   "sentence": "A week fits the mainland: three nights in Quito with a day at Otavalo, one near Cotopaxi and two in Baños, for about USD 560-1,270 a person.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://rutashuttle.com/quito/quito-to-cotopaxi/",
+   "evidence": "From, per vehicle $110",
+   "note": "Arithmetic of .work/precheck/ecuador/cost_seven_chk.py (writer model cost_seven.py with Baños dinners re-based): 557.54-1,271.43 a person; nights as ecuador-7-days."
+  },
+  {
+   "id": "first-trip-ecuador:9c27fae039ee",
    "slug": "first-trip-ecuador",
    "path": "faqs[2].a",
-   "sentence": "Ten days with the Galápagos cost about USD 1,410 a person on a budget, USD 2,130 mid-range or USD 3,450 in comfort for two sharing a room, island flights and park fees included.",
+   "sentence": "Ten days with the Galápagos cost about USD 1,390 a person on a budget, USD 2,120 mid-range or USD 3,460 in comfort for two sharing a room, island flights and park fees included.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/flight-routes/Quito-Mariscal-Sucr-UIO/Baltra-GPS",
    "evidence": "Typical prices: $309-$439",
-   "note": "Totals of ecuador-trip-cost (Sum in .work/precheck/ecuador/cost_calc3.py: 1,408.73 / 2,126.34 / 3,449.11 a person; 140.9 / 212.6 / 344.9 a day)."
+   "note": "Arithmetic of .work/expansion/ecuador/cost_calc4.py, reproduced by the checker: 1,388.97 / 2,115.65 / 3,455.71 a person; equals ecuador-trip-cost."
   },
   {
    "id": "first-trip-ecuador:8e2476f710ad",
@@ -7361,15 +7350,26 @@
    "note": ""
   },
   {
-   "id": "first-trip-ecuador:1b87ea8bc425",
+   "id": "first-trip-ecuador:1b9dab6444c0",
    "slug": "first-trip-ecuador",
    "path": "faqs[5].a",
-   "sentence": "July and August are Quito's driest months; December to May brings the calmest, warmest Galápagos seas.",
+   "sentence": "July and August are Quito's driest months.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.darwinfoundation.org/en/visit-galapagos/travel-tips-for-galapagos/",
-   "evidence": "Warm Season (December to May) : Expect calm seas, warmer water",
-   "note": ""
+   "source": "https://worldweather.wmo.int/en/json/291_en.json",
+   "evidence": "\"raindays\":\"7\",\"rainfall\":\"21.5\"",
+   "note": "August 27.7 mm; every other month wetter (WMO normals)."
+  },
+  {
+   "id": "first-trip-ecuador:6775c2cacfaf",
+   "slug": "first-trip-ecuador",
+   "path": "faqs[5].a",
+   "sentence": "In the Galápagos the water is warmest from December to May and the seas calmest from January to June.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://galapagos.gob.ec/transporte-entre-islas-pobladas/",
+   "evidence": "En la primera mitad del año, de enero a junio, las condiciones del mar son más estables",
+   "note": "CDF: \"Warm Season (December to May) : Expect calm seas, warmer water\"."
   },
   {
    "id": "first-trip-ecuador:6a641631c9e7",
@@ -7394,26 +7394,37 @@
    "note": "Booking advice for the itinerary bases."
   },
   {
-   "id": "where-to-stay-ecuador:9e1cee0177ff",
+   "id": "where-to-stay-ecuador:d814ffbf016d",
    "slug": "where-to-stay-ecuador",
    "path": "answer",
-   "sentence": "For the Galápagos route, book the island rooms first: entry to the islands requires a hotel booking or a resident's invitation.",
+   "sentence": "On the Andes route add one lodge night near Cotopaxi and two in central Baños (Quito 3, Cotopaxi 1, Baños 2); on the Galápagos route, four nights in Puerto Ayora and two in Puerto Baquerizo Moreno.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Nights of ecuador-7-days and ecuador-10-days."
+  },
+  {
+   "id": "where-to-stay-ecuador:0a8feaea269c",
+   "slug": "where-to-stay-ecuador",
+   "path": "answer",
+   "sentence": "For the islands, book the flights first, then the Puerto Ayora rooms: the entry checks ask for a hotel booking.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
    "evidence": "To enter Galapagos, you must have: evidence of a hotel booking or an invitation letter from your host",
-   "note": "Galápagos Governing Council: booking in authorised accommodation or a resident's invitation, presented at its migration control; transit control card bought before check-in (UK)."
+   "note": ""
   },
   {
-   "id": "where-to-stay-ecuador:209b1041fcdf",
+   "id": "where-to-stay-ecuador:01db10c7f1c7",
    "slug": "where-to-stay-ecuador",
    "path": "answer",
-   "sentence": "Two prices to plan with: a private car from Quito airport to your hotel starts at **USD 35** per vehicle, and the Galápagos park charges foreign adults **USD 200** on arrival.",
+   "sentence": "Prices to plan with: a private car from Quito airport starts at **USD 35** per vehicle, the Cotopaxi–Baños car costs **USD 140** per car, and the Galápagos park charges foreign visitors aged 12 and over **USD 200**.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://rutashuttle.com/quito/quito-airport-transfer/",
-   "evidence": "From, per vehicle $35 Sedan or SUV for up to 3 passengers",
-   "note": "USD 200 foreign adults over 12: park tributo page."
+   "source": "https://discoverbanos.com/plan-and-book/shuttle-service",
+   "evidence": "Cotopaxi (Lodging Area) Price: Sedan: $140",
+   "note": "Ruta \"From, per vehicle $35\"; park USD 200 for foreign tourists over 12 (tributo page)."
   },
   {
    "id": "where-to-stay-ecuador:aae95c5d9f5c",
@@ -7438,32 +7449,21 @@
    "note": "Template line."
   },
   {
-   "id": "where-to-stay-ecuador:a3f6f5f922c1",
+   "id": "where-to-stay-ecuador:671a142cfd7a",
    "slug": "where-to-stay-ecuador",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "| Base | Nights | From the airport | Room a night (budget / mid / upper) | Best for |\n|---|---|---|---|---|\n| Quito, historic centre | Three | Quito airport, private car from USD 35 per vehicle, 35–50 minutes in moderate traffic | USD 42 / 132 / 329 | Plaza Grande, the churches and La Ronda on foot |\n| Quito, La Carolina | Three (instead of the centre) | Quito airport, private car from USD 35 per vehicle, 35–50 minutes in moderate traffic | USD 61 / 89 / 147 | Parks, restaurants and the Metro to the old town |\n| Baños | Two | Quito airport, private sedan USD 110 per vehicle, about 3½ hours | USD 24 / 95 / 143 | The thermal baths and the waterfall road |\n| Cuenca | Three | Cuenca's Mariscal Lamar airport, 3 km away, private car from USD 20, 10–15 minutes | USD 55 / 83 / 128 | The old town, El Barranco and day trips to Cajas |\n| Puerto Ayora, Santa Cruz | Four | Baltra airport: bus USD 5, barge USD 1, then bus about USD 5 or taxi USD 30 for up to four; about 50–65 minutes plus waits | USD 50 / 159.99 / 364 | Day boats, Tortuga Bay and the tortoise highlands |\n| Puerto Baquerizo Moreno, San Cristóbal | Two | San Cristóbal airport, bus or taxi USD 2–3, about 10 minutes | USD 35 / 224 / 391 | The interpretation centre, Cerro Tijeretas and León Dormido |",
+   "sentence": "| Base | Nights | From the airport | Room a night (budget / mid / upper) | Best for |\n|---|---|---|---|---|\n| Quito, historic centre | Three | Quito airport, private car from USD 35 per vehicle, 35–50 minutes in moderate traffic | USD 42 / 132 / 329 | Plaza Grande, the churches and La Ronda on foot |\n| Quito, La Carolina | Three (instead of the centre) | Quito airport, private car from USD 35 per vehicle, 35–50 minutes in moderate traffic | USD 61 / 89 / 147 | Parks, restaurants and the Metro to the old town |\n| Near Cotopaxi | One | Quito airport, private car from USD 110 per vehicle, 1½–2 hours | USD 102 / 152 / 175 | The volcano's northern entrance and the páramo |\n| Baños | Two | Quito airport, private sedan USD 110 per vehicle, about 3½ hours | USD 24 / 95 / 143 | The thermal baths and the waterfall road |\n| Cuenca | Three | Cuenca's Mariscal Lamar airport, 3 km away, private car from USD 20, 10–15 minutes | USD 55 / 83 / 128 | The old town, El Barranco and day trips to Cajas |\n| Puerto Ayora, Santa Cruz | Four | Baltra airport: bus USD 5, barge USD 1, then bus about USD 5 or taxi USD 30 for up to four; about 50–65 minutes plus waits | USD 50 / 159.99 / 364 | Day boats, Tortuga Bay and the tortoise highlands |\n| Puerto Baquerizo Moreno, San Cristóbal | Two | San Cristóbal airport, bus or taxi USD 2–3, about 10 minutes | USD 35 / 224 / 391 | The interpretation centre, Cerro Tijeretas and León Dormido |",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://galapagos.gob.ec/informacion-de-interes-para-la-llegada-a-las-islas/",
-   "evidence": "que le cobrará un total de $30 por todos los ocupantes y tarda un poco menos",
-   "note": "Quito 35-50 min in moderate traffic (Visit Quito); Ruta from USD 35; Discover Baños 110, 3.5 h; Ruta Cuenca from 20, 3 km, 10-15 min; Baltra bus 5 / barge 1 / bus about 5, 10+10+30-45 min; San Cristóbal 2-3, 10 min; rates KAYAK and own sites."
+   "source": "https://rutashuttle.com/quito/quito-to-cotopaxi/",
+   "evidence": "Drive time 1.5 to 2 h, approx.",
+   "note": "Cotopaxi row: Ruta \"From, per vehicle $110\", pickup at the airport; KAYAK 102 / 152 / 175. Other rows as before: Visit Quito 35-50 min; Ruta 35; Discover Baños 110, 3.5 h; Ruta Cuenca from 20, 3 km, 10-15 min; park arrival page for Baltra and San Cristóbal."
   },
   {
-   "id": "where-to-stay-ecuador:c133a9579e3e",
+   "id": "where-to-stay-ecuador:cbc1e34cb330",
    "slug": "where-to-stay-ecuador",
    "path": "sections[0].paragraphs[3]",
-   "sentence": "Book in route order: the island rooms first on the Galápagos route, because you need the booking to enter the islands, then Quito.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
-   "evidence": "To enter Galapagos, you must have: evidence of a hotel booking or an invitation letter from your host",
-   "note": "Galápagos Governing Council: booking in authorised accommodation or a resident's invitation, presented at its migration control; transit control card bought before check-in (UK)."
-  },
-  {
-   "id": "where-to-stay-ecuador:0241033bf5c8",
-   "slug": "where-to-stay-ecuador",
-   "path": "sections[0].paragraphs[3]",
-   "sentence": "On the Baños route, book the Quito rooms and the private transfer south together.",
+   "sentence": "Book in route order.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
@@ -7471,43 +7471,65 @@
    "note": "Booking advice."
   },
   {
-   "id": "where-to-stay-ecuador:7daf48e3264e",
+   "id": "where-to-stay-ecuador:51e11f45089c",
+   "slug": "where-to-stay-ecuador",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "On the Galápagos route, book the island flights first, then the Puerto Ayora rooms, which the entry checks ask for, then Quito.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
+   "evidence": "To enter Galapagos, you must have: evidence of a hotel booking or an invitation letter from your host",
+   "note": ""
+  },
+  {
+   "id": "where-to-stay-ecuador:0e86bed44755",
+   "slug": "where-to-stay-ecuador",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "On the Andes route, book the Quito rooms, the Cotopaxi lodge and the private cars south together.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Booking advice."
+  },
+  {
+   "id": "where-to-stay-ecuador:3c9d9dec0b0d",
    "slug": "where-to-stay-ecuador",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The budget pick, **Hostal Viena Internacional**, is a three-star hotel at Flores 600 on the corner of Chile, near Santo Domingo church, at about USD 42 a night.",
+   "sentence": "The budget pick, **Hostal Viena Internacional**, at Flores 600 on the corner of Chile, about USD 42 a night, is the cheapest way to sleep in the old town, a few streets from Santo Domingo church.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Quito-Hotels-Hotel-Viena-Internacional.423049.ksp",
    "evidence": "Average price (weeknight) March November $42",
-   "note": "3 stars, Flores 600 Esq. Chile, Santo Domingo Church closest landmark, same page."
+   "note": "Flores 600 Esq. Chile; Santo Domingo Church the closest landmark; cheapest of the three old-town picks (132, 329)."
   },
   {
-   "id": "where-to-stay-ecuador:c81abce8297d",
+   "id": "where-to-stay-ecuador:2b822a039ddb",
    "slug": "where-to-stay-ecuador",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The mid-range pick, **La Casona de la Ronda**, is a four-star boutique hotel with its door on La Ronda itself, at Calle Morales OE1-160, at about USD 132.",
+   "sentence": "The mid-range pick, **La Casona de la Ronda**, at Calle Morales OE1-160, about USD 132, has its door on La Ronda itself.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Quito-Hotels-La-Casona-de-la-Ronda-Boutique-Hotel.444830.ksp",
    "evidence": "Average price (weeknight) Average price (weekend night) September April $132",
-   "note": "4 stars, La Ronda Calle Morales OE1-160, same page."
+   "note": "La Ronda Calle Morales OE1-160 (same page)."
   },
   {
-   "id": "where-to-stay-ecuador:c21020656df3",
+   "id": "where-to-stay-ecuador:d73359c3bd0a",
    "slug": "where-to-stay-ecuador",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "The upper pick, **Plaza Grande Hotel**, is a five-star hotel at García Moreno N5-16 and Chile, directly on the square, at about USD 329; both our itineraries use it.",
+   "sentence": "The upper pick, **Plaza Grande Hotel**, at García Moreno N5-16 and Chile, about USD 329, stands directly on the square; both our itineraries use it.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Quito-Hotels-Hotel-Plaza-Grande.319967.ksp",
    "evidence": "Average price (weeknight) Average price (weekend night) August February $329",
-   "note": "5 stars, Garcia Moreno N5-16 Y Chile, same page; ecuador-7-days and ecuador-10-days both sleep there."
+   "note": "García Moreno N5-16 y Chile (same page); both itineraries sleep there."
   },
   {
-   "id": "where-to-stay-ecuador:1593c497cf35",
+   "id": "where-to-stay-ecuador:3f0316233d5b",
    "slug": "where-to-stay-ecuador",
    "path": "sections[1].paragraphs[2]",
-   "sentence": "Otavalo's crafts market and Mitad del Mundo are day trips from here: keep the Quito room and book a driver or a day tour, so you do not move luggage for one night.",
+   "sentence": "Otavalo's crafts market and Mitad del Mundo are day trips: keep the Quito room and book a driver or a day tour.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
@@ -7526,42 +7548,108 @@
    "note": "USD 0.45 standard fare; La Carolina and Iñaquito stations, same page."
   },
   {
-   "id": "where-to-stay-ecuador:5fa7ff4d68b1",
+   "id": "where-to-stay-ecuador:23bb946f5b9d",
    "slug": "where-to-stay-ecuador",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The budget pick, **La Carolina Inn**, is a three-star hotel at Italia N31-26 and Vancouver, close to the park, at about USD 61 a night.",
+   "sentence": "The budget pick, **La Carolina Inn**, at Italia N31-26 and Vancouver, about USD 61 a night, is the lowest price of the three, close to the park.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Quito-Hotels-La-Carolina-Inn.677716.ksp",
    "evidence": "Average price (weeknight) November October $61",
-   "note": "3 stars; Italia N31-26 y Vancuver; La Carolina Park closest landmark."
+   "note": "Italia N31-26 y Vancuver; La Carolina Park closest landmark."
   },
   {
-   "id": "where-to-stay-ecuador:c6b9b40ac068",
+   "id": "where-to-stay-ecuador:2cac4669d941",
    "slug": "where-to-stay-ecuador",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The mid-range pick, **La Quinta by Wyndham Quito**, is a four-star hotel at Avenida de los Shyris N37-53, near the park, at about USD 89.",
+   "sentence": "The mid-range pick, **La Quinta by Wyndham Quito**, at Avenida de los Shyris N37-53, about USD 89, gives four stars for under USD 90.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Quito-Hotels-La-Quinta-by-Wyndham-Quito.1070709217.ksp",
    "evidence": "Average price (weeknight) Average price (weekend night) August October $89",
-   "note": "4 stars; De Los Shyris Ave. N37-53; Carolina Park closest landmark."
+   "note": "4 stars; De Los Shyris Ave. N37-53 (same page)."
   },
   {
-   "id": "where-to-stay-ecuador:157e9e77bdb1",
+   "id": "where-to-stay-ecuador:f416b8d326a6",
    "slug": "where-to-stay-ecuador",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "The upper pick, **Le Parc Hotel**, is a five-star hotel at República de El Salvador N34-349 and Irlanda, also near the park, at about USD 147.",
+   "sentence": "The upper pick, **Le Parc Hotel**, at República de El Salvador N34-349 and Irlanda, about USD 147, is five-star at less than half the old town's top price.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Quito-Hotels-Le-Parc-Hotel-Beyond-Stars.171076.ksp",
    "evidence": "Average price (weeknight) Average price (weekend night) April January $147",
-   "note": "5 stars; República de El Salvador 34-349 e Irlanda."
+   "note": "5 stars (same page); Plaza Grande USD 329, half is 164.50."
+  },
+  {
+   "id": "where-to-stay-ecuador:72d0fcdf9f3e",
+   "slug": "where-to-stay-ecuador",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Cotopaxi is a symmetrical, glacier-capped volcano 45 km southeast of Quito, surrounded by páramo grassland at around 3,000 metres.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.igepn.edu.ec/cotopaxi",
+   "evidence": "45 km al Sureste de Quito y 70 km al Noroeste de Tena. Su edificio forma un cono simétrico",
+   "note": "\"El Cotopaxi está rodeado por páramos que bordean los 3000 msnm\" and its glacier cover on the same page."
+  },
+  {
+   "id": "where-to-stay-ecuador:0349ad2fc944",
+   "slug": "where-to-stay-ecuador",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "The budget pick, **Chuquiragua Lodge & Spa**, on Calle Principal Vía al Pucará outside Machachi, about USD 102 a night, is the least expensive of the three.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Machachi-Hotels-Chuquiragua-Lodge-Spa.2159783.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) July November $102",
+   "note": "Calle Principal Via al Pucara, Machachi (same page); lowest of the three (152, 175)."
+  },
+  {
+   "id": "where-to-stay-ecuador:0d9941eca117",
+   "slug": "where-to-stay-ecuador",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "The mid-range pick, **Hacienda Los Mortiños**, at Santa Ana del Pedregal, about USD 152, is a 13-room hacienda with breakfast included.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Machachi-Hotels-Hacienda-Los-Mortinos.517044.ksp",
+   "evidence": "Hacienda Los Mortiños offers 13 accommodations.",
+   "note": "USD 152 average weeknight, free full breakfast, Santa Ana Del Pedregal (same page)."
+  },
+  {
+   "id": "where-to-stay-ecuador:d9baadb28f8b",
+   "slug": "where-to-stay-ecuador",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "The upper pick, **Hacienda El Porvenir**, 4 km from the park's northern entrance, about USD 175, is the lodge our seven-day itinerary uses.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Del-Salitre-Hotels-Hacienda-El-Porvenir.505567.ksp",
+   "evidence": "a 4KM Del Ingreso Norte al Parque Nacional Cotopaxi",
+   "note": "USD 175 average weeknight (same page); ecuador-7-days sleeps there."
+  },
+  {
+   "id": "where-to-stay-ecuador:49e5b45208f0",
+   "slug": "where-to-stay-ecuador",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Ruta Shuttle quotes from USD 110 per vehicle for a private car from Quito or its airport to Cotopaxi, 1½–2 hours.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://rutashuttle.com/quito/quito-to-cotopaxi/",
+   "evidence": "Your driver picks you up at your hotel, Airbnb or the airport and takes you straight to your door in Cotopaxi.",
+   "note": "\"From, per vehicle $110\", \"Drive time 1.5 to 2 h\" on the same page."
+  },
+  {
+   "id": "where-to-stay-ecuador:cad458bad1e6",
+   "slug": "where-to-stay-ecuador",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Discover Baños charges USD 140 per sedan from the Cotopaxi lodging area to Baños, about three hours.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://discoverbanos.com/plan-and-book/shuttle-service",
+   "evidence": "Cotopaxi (Lodging Area) Price: Sedan: $140 / Suv: $160 / Van: From $190 Duration: 3 hours",
+   "note": ""
   },
   {
    "id": "where-to-stay-ecuador:af7c35db5006",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[3].paragraphs[0]",
+   "path": "sections[4].paragraphs[0]",
    "sentence": "Baños de Agua Santa is a small spa town at the foot of the Tungurahua volcano, a 5,020-metre peak 8 km away.",
    "kind": "number",
    "verdict": "ok",
@@ -7572,7 +7660,7 @@
   {
    "id": "where-to-stay-ecuador:1ccbb57e6c77",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[3].paragraphs[0]",
+   "path": "sections[4].paragraphs[0]",
    "sentence": "Everything in the centre is within a walk: the Cascada de la Virgen waterfall stands a few steps from the thermal pools, and the town's original municipal baths, Termas de la Virgen Antigua, open daily from 05:00 to 21:30.",
    "kind": "time",
    "verdict": "ok",
@@ -7583,7 +7671,7 @@
   {
    "id": "where-to-stay-ecuador:308be6543c00",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[3].paragraphs[0]",
+   "path": "sections[4].paragraphs[0]",
    "sentence": "Two nights in the centre give one full day on the road to the Pailón del Diablo waterfall and an early or late soak; the Baños guide has the falls and the bath fees.",
    "kind": "price",
    "verdict": "general",
@@ -7592,86 +7680,97 @@
    "note": "Itinerary advice; fees are in the Baños guide."
   },
   {
-   "id": "where-to-stay-ecuador:849ee4e3a076",
+   "id": "where-to-stay-ecuador:89587984ce6b",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "Martínez, near the central park, at about USD 24 a night.",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "Martínez, about USD 24 a night, is the lowest price of the three, by the central park.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Banos-Tungurahua--Hotels-Hostal-Timara.2332832.ksp",
    "evidence": "Average price (weeknight) Average price (weekend night) September December $24",
-   "note": "2 stars; Pedro Vicente Maldonado Luis A. Martinez; Banos Park closest landmark. KAYAK does not say whether the average includes shared rooms."
+   "note": "Pedro Vicente Maldonado y Luis A. Martínez; Baños park nearest landmark; lowest of the three (95, 143)."
   },
   {
-   "id": "where-to-stay-ecuador:ff782fa151f4",
+   "id": "where-to-stay-ecuador:1e02b1466f77",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "The mid-range pick, **La Floresta Hotel**, is a three-star hotel at Juan Montalvo and Thomás Halflants, at about USD 95; the seven-day itinerary uses it.",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "The mid-range pick, **La Floresta Hotel**, at Juan Montalvo and Thomás Halflants, about USD 95, is the hotel our seven-day itinerary uses.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Banos-Tungurahua--Hotels-La-Floresta-Hotel.693102.ksp",
    "evidence": "Average price (weeknight) Average price (weekend night) January April $95",
-   "note": "3 stars; Montalvo y Thomas Halflants; ecuador-7-days sleeps there."
+   "note": "Montalvo y Thomas Halflants; ecuador-7-days sleeps there."
   },
   {
-   "id": "where-to-stay-ecuador:382198143bed",
+   "id": "where-to-stay-ecuador:f64bca63cd7a",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "The upper pick, **Sangay Spa Hotel**, at Plaza Isidro Ayora 100, has 66 rooms, some with balconies facing the waterfall, and stands a few steps from the thermal pools, at about USD 143.",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "The upper pick, **Sangay Spa Hotel**, at Plaza Isidro Ayora 100, about USD 143, stands a few steps from the thermal pools, and some of its 66 rooms have balconies facing the waterfall.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.banostravel.com/socios/hotel/sangay",
    "evidence": "El hotel cuenta con 66 habitaciones",
-   "note": "Jacarandá rooms with balcony facing the Cascada de la Virgen; a few steps from the thermal pools; USD 143 KAYAK average weeknight; Plaza Isidro Ayora 100 on KAYAK."
+   "note": "Balconies facing the Cascada de la Virgen, a few steps from the thermal pools (same page); USD 143 and Plaza Isidro Ayora 100 on KAYAK."
   },
   {
-   "id": "where-to-stay-ecuador:69085d41a19e",
+   "id": "where-to-stay-ecuador:62e862cd60a9",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[3].paragraphs[2]",
-   "sentence": "Discover Baños runs private cars between Baños and Quito city or airport for USD 110 per sedan, about 3½ hours.",
+   "path": "sections[4].paragraphs[2]",
+   "sentence": "Discover Baños charges USD 110 per sedan from Baños back to Quito city or airport, about 3½ hours.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://discoverbanos.com/plan-and-book/shuttle-service",
-   "evidence": "Price: Sedan: $110 / Suv: $130 / Van: From $160 Duration: 3.5 hours",
+   "evidence": "Quito (City or Airport) Price: Sedan: $110 / Suv: $130 / Van: From $160 Duration: 3.5 hours",
    "note": ""
   },
   {
-   "id": "where-to-stay-ecuador:83d0dda6f922",
+   "id": "where-to-stay-ecuador:8643724d7e29",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[4].paragraphs[1]",
-   "sentence": "The budget pick, **Hotel Victoria**, sits on Calle Larga at 6-93 and Presidente Borrero, on the edge of El Barranco with the Tomebamba below, at about USD 55 a night.",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "The budget pick, **Hotel Victoria**, at Calle Larga 6-93 and Presidente Borrero, about USD 55 a night, sits on the edge of El Barranco with the Tomebamba below.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Cuenca-Hotels-Hotel-Victoria.681218.ksp",
    "evidence": "Average price (weeknight) Average price (weekend night) October February $55",
-   "note": "Calle Larga 6-93 y Presidente Antonio Borrero (KAYAK); \"en plena Calle Larga y también en pleno Barranco\" with the Tomebamba below (hotel site)."
+   "note": "Calle Larga 6-93 y Presidente Antonio Borrero (KAYAK); El Barranco above the Tomebamba (hotel site)."
   },
   {
-   "id": "where-to-stay-ecuador:b2b47d882462",
+   "id": "where-to-stay-ecuador:3591f86584f3",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[4].paragraphs[1]",
-   "sentence": "The mid-range pick, **Posada del Ángel**, a three-star hotel at Simón Bolívar 14-11 and Estévez de Toral, serves breakfast and keeps a 24-hour reception, at about USD 83.",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "The mid-range pick, **Posada del Ángel**, at Simón Bolívar 14-11 and Estévez de Toral, about USD 83, includes breakfast and keeps a 24-hour reception.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://posadadelangelcuenca.com/",
    "evidence": "Desayuno americano incluido · Recepción 24 horas",
-   "note": "3 stars, Bolivar 14-11 y Estevez de Toral, USD 83 average weeknight: KAYAK."
+   "note": "USD 83 and Bolivar 14-11 y Estevez de Toral on KAYAK."
   },
   {
-   "id": "where-to-stay-ecuador:ef2f7a648101",
+   "id": "where-to-stay-ecuador:9185bbab3f95",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[4].paragraphs[1]",
-   "sentence": "The upper pick, **Mansión Alcázar**, is a four-star boutique hotel in a mansion at Simón Bolívar 12-55 and Tarqui, near the cathedrals, at about USD 128.",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "The upper pick, **Mansión Alcázar**, at Simón Bolívar 12-55 and Tarqui, about USD 128, is a boutique hotel in a mansion near the cathedrals.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Cuenca-Hotels-Mansion-Alcazar-Boutique-Hotel.160847.ksp",
    "evidence": "Average price (weeknight) Average price (weekend night) June October $128",
-   "note": "4 stars; Calle Bolivar 12-55 y Tarqui; Cuenca Cathedral closest landmark."
+   "note": "Calle Bolivar 12-55 y Tarqui; Cuenca Cathedral closest landmark."
+  },
+  {
+   "id": "where-to-stay-ecuador:392ec8c45fc6",
+   "slug": "where-to-stay-ecuador",
+   "path": "sections[5].paragraphs[2]",
+   "sentence": "Cuenca lies far south of the other bases: Discover Baños charges USD 230 per sedan for the drive from Baños, about seven hours.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://discoverbanos.com/plan-and-book/shuttle-service",
+   "evidence": "Cuenca Price: Sedan: $230 / Suv: $250 / Van: From $270 Duration: 7 hours",
+   "note": ""
   },
   {
    "id": "where-to-stay-ecuador:c3c6447db226",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[4].paragraphs[2]",
+   "path": "sections[5].paragraphs[2]",
    "sentence": "Mariscal Lamar airport is inside the city, 3 km from the historic centre; Ruta Shuttle quotes from USD 20 for a private car, 10–15 minutes.",
    "kind": "price",
    "verdict": "ok",
@@ -7682,7 +7781,7 @@
   {
    "id": "where-to-stay-ecuador:db0c88a55f58",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[5].paragraphs[0]",
+   "path": "sections[6].paragraphs[0]",
    "sentence": "From town you walk to the Charles Darwin Research Station, free and open daily from 08:00 to 18:00, or follow the signed trail to Tortuga Bay; in the highlands, giant tortoises roam the farms of El Chato and Rancho Manzanillo and the Scalesia forest grows at Los Gemelos.",
    "kind": "price",
    "verdict": "ok",
@@ -7691,21 +7790,21 @@
    "note": "El Chato, Rancho Manzanillo and Los Gemelos on the same page."
   },
   {
-   "id": "where-to-stay-ecuador:eaf40be2c77f",
+   "id": "where-to-stay-ecuador:148726263034",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[5].paragraphs[1]",
-   "sentence": "The budget pick, **Costa del Sol Guest House**, at Islas Plaza in town, lists a double or matrimonial room at USD 50 a night without breakfast, plus USD 12 for breakfast for two.",
+   "path": "sections[6].paragraphs[1]",
+   "sentence": "The budget pick, **Costa del Sol Guest House**, at Islas Plaza in town, lists a double or matrimonial room at USD 50 a night without breakfast, plus USD 12 for breakfast for two, the lowest price of the three.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://costadelsolguesthousegalapagos.com/servicios/",
    "evidence": "Solo $50 por noche (sin desayuno)",
-   "note": "Breakfast USD 12 for two; Islas Plaza."
+   "note": "Breakfast USD 12 for two; Islas Plaza; lowest of the three (159.99, 364)."
   },
   {
-   "id": "where-to-stay-ecuador:4773069dd3cd",
+   "id": "where-to-stay-ecuador:9daa76d8cb67",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[5].paragraphs[1]",
-   "sentence": "The mid-range pick, **Hotel Mainao**, at Matazarnos and Indefatigable, lists a double at USD 159.99 with breakfast and taxes.",
+   "path": "sections[6].paragraphs[1]",
+   "sentence": "The mid-range pick, **Hotel Mainao**, at Matazarnos and Indefatigable, lists a double at USD 159.99 with breakfast and taxes already included.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.hotelmainao.com/es/tarifas/",
@@ -7713,20 +7812,20 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-ecuador:e6390ca78c24",
+   "id": "where-to-stay-ecuador:588ba5691c56",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[5].paragraphs[1]",
-   "sentence": "The upper pick, **Angermeyer Waterfront Inn**, sits on the bay at Punta Estrada, at about USD 364 a night; sea lions, marine iguanas and pelicans are often seen from its terrace and private dock, and you reach it by a short water taxi from the town pier.",
+   "path": "sections[6].paragraphs[1]",
+   "sentence": "The upper pick, **Angermeyer Waterfront Inn**, at Punta Estrada, about USD 364 a night, is for the bay itself: sea lions, marine iguanas and pelicans are often seen from its terrace and private dock.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://angermeyerwaterfrontinn.com/faqs/",
    "evidence": "Sea lions, marine iguanas, pelicans, and frigatebirds are frequently spotted from our waterfront terrace and private dock.",
-   "note": "USD 364 average weeknight on KAYAK; water taxi from the Puerto Ayora passenger dock on the same FAQ."
+   "note": "USD 364 and Punta Estrada on KAYAK."
   },
   {
    "id": "where-to-stay-ecuador:44078c8e52b6",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[5].paragraphs[2]",
+   "path": "sections[6].paragraphs[2]",
    "sentence": "From Baltra airport there are three legs: the Lobito bus to the Itabaca Channel (USD 5, about ten minutes), the barge across (USD 1, about ten minutes) and a bus (about USD 5) or a white pickup taxi (USD 30 for up to four) south to town, 30 to 45 minutes.",
    "kind": "price",
    "verdict": "ok",
@@ -7737,7 +7836,7 @@
   {
    "id": "where-to-stay-ecuador:ea6e2c06a67f",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[5].paragraphs[2]",
+   "path": "sections[6].paragraphs[2]",
    "sentence": "After the flood emergency of 31 October 2026, the UK reported road closures and disruption to travel to Baltra airport; ask your hotel or day-boat operator about the road before you fly, and tell the operator where you sleep, because a Punta Estrada room adds a water taxi before an early pier meeting.",
    "kind": "date",
    "verdict": "ok",
@@ -7748,7 +7847,7 @@
   {
    "id": "where-to-stay-ecuador:495884a6c627",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[6].paragraphs[0]",
+   "path": "sections[7].paragraphs[0]",
    "sentence": "Offshore, León Dormido is a 148-metre rock of volcanic tuff split by a channel you can snorkel through on a day boat.",
    "kind": "number",
    "verdict": "ok",
@@ -7759,7 +7858,7 @@
   {
    "id": "where-to-stay-ecuador:32a6fcb8e3aa",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[6].paragraphs[0]",
+   "path": "sections[7].paragraphs[0]",
    "sentence": "The airport is about ten minutes from town, so two nights here end the trip with a short ride to the plane.",
    "kind": "time",
    "verdict": "ok",
@@ -7768,43 +7867,43 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-ecuador:8e304dca3dea",
+   "id": "where-to-stay-ecuador:31a23fd233c2",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[6].paragraphs[1]",
-   "sentence": "The budget pick, **Casa de Jeimy**, is a three-star guesthouse at Colón and Avenida 12 de Febrero, at about USD 35 a night.",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "The budget pick, **Casa de Jeimy**, at Colón and Avenida 12 de Febrero, about USD 35 a night, is the lowest price of the three.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Puerto-Baquerizo-Moreno-Hotels-Casa-de-Jeimy.805351.ksp",
    "evidence": "Average price (weeknight) Average price (weekend night) August February $35",
-   "note": "3 stars; Colón y Av. 12 de Febrero."
+   "note": "Colón y Av. 12 de Febrero; lowest of the three (224, 391)."
   },
   {
-   "id": "where-to-stay-ecuador:44bba2836bb8",
+   "id": "where-to-stay-ecuador:0cc8514ebd2b",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[6].paragraphs[1]",
-   "sentence": "The mid-range pick, **Casa Opuntia**, is a three-star hotel on Avenida Charles Darwin next to Playa de Oro, at about USD 224; the ten-day itinerary uses it.",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "The mid-range pick, **Casa Opuntia**, on Avenida Charles Darwin next to Playa de Oro, about USD 224, includes breakfast; the ten-day itinerary uses it.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://opuntiahotels.com/opuntia-house-galapagos/",
    "evidence": "Located on the seafront of San Cristobal next to Playa de Oro",
-   "note": "3 stars and USD 224 average weeknight on KAYAK; ecuador-10-days walks the seafront near Casa Opuntia."
+   "note": "Breakfast included (same site); USD 224 KAYAK; ecuador-10-days uses it."
   },
   {
-   "id": "where-to-stay-ecuador:afc454b84b9a",
+   "id": "where-to-stay-ecuador:9245a83f4f82",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[6].paragraphs[1]",
-   "sentence": "The upper pick, **Golden Bay Galápagos**, is a four-star hotel on the same road, at Calle Charles Darwin, Lote 3, at about USD 391.",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "The upper pick, **Golden Bay Galápagos**, at Calle Charles Darwin, Lote 3, about USD 391, is the only four-star pick on the island.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Puerto-Baquerizo-Moreno-Hotels-Golden-Bay-Hotel-Spa.840713.ksp",
    "evidence": "Average price (weeknight) Average price (weekend night) May November $391",
-   "note": "4 stars; Calle Charles Darwin, Lote 3."
+   "note": "4 stars, Calle Charles Darwin, Lote 3 (same page); Casa de Jeimy and Casa Opuntia 3 stars on KAYAK."
   },
   {
-   "id": "where-to-stay-ecuador:2b5380a88d30",
+   "id": "where-to-stay-ecuador:2cd6578cccea",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[6].paragraphs[2]",
-   "sentence": "A bus or taxi from the airport to the centre costs USD 2–3, depending on where you get off.",
+   "path": "sections[7].paragraphs[2]",
+   "sentence": "A bus or taxi from the airport to the centre costs USD 2–3.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://galapagos.gob.ec/informacion-de-interes-para-la-llegada-a-las-islas/",
@@ -7814,7 +7913,7 @@
   {
    "id": "where-to-stay-ecuador:ca455913f628",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[7].title",
+   "path": "sections[8].title",
    "sentence": "Safety and booking: where not to base yourself",
    "kind": "rule",
    "verdict": "general",
@@ -7825,7 +7924,7 @@
   {
    "id": "where-to-stay-ecuador:ced6af549cce",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[7].paragraphs[0]",
+   "path": "sections[8].paragraphs[0]",
    "sentence": "The UK advises against all but essential travel to seven coastal provinces, among them Guayas with Guayaquil, Manabí, Santa Elena, El Oro and Esmeraldas, and within 20 km of the Colombian border, apart from the Rumichaca crossing, the town of Tulcán, the Pan-American Highway and the El Ángel Ecological Reserve.",
    "kind": "rule",
    "verdict": "ok",
@@ -7834,20 +7933,20 @@
    "note": "Seven coastal provinces listed on the same page."
   },
   {
-   "id": "where-to-stay-ecuador:5b21dbc21643",
+   "id": "where-to-stay-ecuador:d8a8c3bdf7ea",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[7].paragraphs[0]",
-   "sentence": "None of the bases in this guide is in those areas; for a Galápagos flight through Guayaquil, the UK's exception covers only airside transit.",
+   "path": "sections[8].paragraphs[0]",
+   "sentence": "An international arrival connecting in Guayaquil for the islands must collect its checked bags, clear customs and check in again on the terminal's second floor; flying to the islands from Quito avoids that.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.gov.uk/foreign-travel-advice/ecuador",
-   "evidence": "This does not apply to airside transit within Guayaquil Airport in Guayas province.",
+   "source": "https://www.tagsa.aero/preguntas-frecuentes.html",
+   "evidence": "realizar nuevamente el proceso de check-in en el segundo piso de la terminal",
    "note": ""
   },
   {
    "id": "where-to-stay-ecuador:66a286aee0fa",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[7].paragraphs[0]",
+   "path": "sections[8].paragraphs[0]",
    "sentence": "Ecuador extended a state of emergency in eight provinces, Pichincha with Quito among them, for 30 days from 11 November 2026, which means more police and soldiers on the streets.",
    "kind": "date",
    "verdict": "ok",
@@ -7858,7 +7957,7 @@
   {
    "id": "where-to-stay-ecuador:75e229f3c9a9",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[7].paragraphs[1]",
+   "path": "sections[8].paragraphs[1]",
    "sentence": "In Quito, France advises care in La Mariscal and on the immediate edges of the historic centre, especially at night, and advises against walking around El Panecillo at any time.",
    "kind": "rule",
    "verdict": "ok",
@@ -7869,7 +7968,7 @@
   {
    "id": "where-to-stay-ecuador:dbaf27d34002",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[7].paragraphs[1]",
+   "path": "sections[8].paragraphs[1]",
    "sentence": "Canada advises avoiding local and intercity public buses, which is why this guide gives private transfers between the bases.",
    "kind": "rule",
    "verdict": "ok",
@@ -7880,7 +7979,7 @@
   {
    "id": "where-to-stay-ecuador:582ef01b5832",
    "slug": "where-to-stay-ecuador",
-   "path": "sections[7].paragraphs[2]",
+   "path": "sections[8].paragraphs[2]",
    "sentence": "On the islands, keep the booking confirmation with your passport: the entry checks on arrival ask for it.",
    "kind": "rule",
    "verdict": "ok",
@@ -7900,17 +7999,6 @@
    "note": "FAQ question."
   },
   {
-   "id": "where-to-stay-ecuador:c79e437e15e4",
-   "slug": "where-to-stay-ecuador",
-   "path": "faqs[1].a",
-   "sentence": "Both are 35–50 minutes from the airport in moderate traffic.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://visitquito.ec/es/como-llegar-a-quito-guia-completa-para-tu-proximo-viaje/",
-   "evidence": "El traslado suele tomar entre 35 y 50 minutos con tráfico moderado.",
-   "note": ""
-  },
-  {
    "id": "where-to-stay-ecuador:70a12d04f4b6",
    "slug": "where-to-stay-ecuador",
    "path": "faqs[3].q",
@@ -7922,15 +8010,26 @@
    "note": "FAQ question."
   },
   {
-   "id": "where-to-stay-ecuador:50988f71197b",
+   "id": "where-to-stay-ecuador:af51bcd4364a",
    "slug": "where-to-stay-ecuador",
    "path": "faqs[3].a",
-   "sentence": "Entry to the Galápagos requires a hotel booking or an invitation from a resident, as well as the transit control card you buy before the flight, so book the island rooms before anything else on that route.",
+   "sentence": "Entry to the Galápagos requires a hotel booking or an invitation from a resident, as well as the transit control card you buy before the flight.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
    "evidence": "To enter Galapagos, you must have: evidence of a hotel booking or an invitation letter from your host",
-   "note": "Galápagos Governing Council: booking in authorised accommodation or a resident's invitation, presented at its migration control; transit control card bought before check-in (UK)."
+   "note": "Transit control card bought before check-in (UK, same page)."
+  },
+  {
+   "id": "where-to-stay-ecuador:c9fa7c4cbf9e",
+   "slug": "where-to-stay-ecuador",
+   "path": "faqs[3].a",
+   "sentence": "Book the island flights first, then the Puerto Ayora rooms for those dates.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Booking advice."
   },
   {
    "id": "where-to-stay-ecuador:0228682dce23",
@@ -7944,9 +8043,31 @@
    "note": "Seven provinces listed: Esmeraldas, Manabí, Santa Elena, Guayas, El Oro, Los Ríos, Santo Domingo de los Tsáchilas."
   },
   {
+   "id": "where-to-stay-ecuador:38ea67c612e5",
+   "slug": "where-to-stay-ecuador",
+   "path": "faqs[4].a",
+   "sentence": "Fly to the islands from Quito: an international arrival connecting in Guayaquil must collect its checked bags, clear customs and check in again on the terminal's second floor.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.tagsa.aero/preguntas-frecuentes.html",
+   "evidence": "realizar nuevamente el proceso de check-in en el segundo piso de la terminal",
+   "note": ""
+  },
+  {
+   "id": "where-to-stay-ecuador:09737dee7683",
+   "slug": "where-to-stay-ecuador",
+   "path": "faqs[5].a",
+   "sentence": "Most are the hotel's average weeknight (Sunday to Thursday) price on KAYAK over the last two weeks, read on 2 December 2026, not a quote for your dates, which can be higher or lower.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Quito-Hotels-Hotel-Viena-Internacional.423049.ksp",
+   "evidence": "Average Sun - Thu price over the last 2 weeks.",
+   "note": "Every KAYAK hotel page read 2 December 2026 carries the same note; Costa del Sol and Mainao are own-site rates."
+  },
+  {
    "id": "where-to-stay-ecuador:2e753115b2cd",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[5].note",
+   "path": "hotelBases[6].note",
    "sentence": "Two nights before the flight home, ten minutes from the airport.",
    "kind": "time",
    "verdict": "ok",
@@ -7999,6 +8120,17 @@
    "note": "KAYAK: \"Average Sun - Thu price over the last 2 weeks.\""
   },
   {
+   "id": "where-to-stay-ecuador:72ae3d5ecb6e",
+   "slug": "where-to-stay-ecuador",
+   "path": "hotelBases[1].hotels[1].note",
+   "sentence": "Four stars for under USD 90, by Parque La Carolina.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Quito-Hotels-La-Quinta-by-Wyndham-Quito.1070709217.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) August October $89",
+   "note": "4 stars (same page); closest landmark Carolina Park."
+  },
+  {
    "id": "where-to-stay-ecuador:e2a42fa6c4c6",
    "slug": "where-to-stay-ecuador",
    "path": "hotelBases[1].hotels[1].rate",
@@ -8021,9 +8153,64 @@
    "note": "KAYAK: \"Average Sun - Thu price over the last 2 weeks.\""
   },
   {
-   "id": "where-to-stay-ecuador:3ba1de13bfb6",
+   "id": "where-to-stay-ecuador:cc29cbd57855",
    "slug": "where-to-stay-ecuador",
    "path": "hotelBases[2].hotels[0].rate",
+   "sentence": "About USD 102 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Machachi-Hotels-Chuquiragua-Lodge-Spa.2159783.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) July November $102",
+   "note": "Average Sun - Thu price over the last 2 weeks."
+  },
+  {
+   "id": "where-to-stay-ecuador:fb9f9b6728d2",
+   "slug": "where-to-stay-ecuador",
+   "path": "hotelBases[2].hotels[1].note",
+   "sentence": "A 13-room hacienda with breakfast included.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Machachi-Hotels-Hacienda-Los-Mortinos.517044.ksp",
+   "evidence": "Hacienda Los Mortiños offers 13 accommodations.",
+   "note": "Free full breakfast (same page)."
+  },
+  {
+   "id": "where-to-stay-ecuador:d0436f7c625b",
+   "slug": "where-to-stay-ecuador",
+   "path": "hotelBases[2].hotels[1].rate",
+   "sentence": "About USD 152 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Machachi-Hotels-Hacienda-Los-Mortinos.517044.ksp",
+   "evidence": "Average price (weeknight) Average price (weekend night) October June $152",
+   "note": "Average Sun - Thu price over the last 2 weeks."
+  },
+  {
+   "id": "where-to-stay-ecuador:4bff9eabb10f",
+   "slug": "where-to-stay-ecuador",
+   "path": "hotelBases[2].hotels[2].note",
+   "sentence": "Only 4 km from the park's northern entrance; our seven-day itinerary uses it.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Del-Salitre-Hotels-Hacienda-El-Porvenir.505567.ksp",
+   "evidence": "a 4KM Del Ingreso Norte al Parque Nacional Cotopaxi",
+   "note": "ecuador-7-days sleeps there."
+  },
+  {
+   "id": "where-to-stay-ecuador:84285aebff10",
+   "slug": "where-to-stay-ecuador",
+   "path": "hotelBases[2].hotels[2].rate",
+   "sentence": "About USD 175 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Del-Salitre-Hotels-Hacienda-El-Porvenir.505567.ksp",
+   "evidence": "Average price (weeknight) December May $175",
+   "note": "Average Sun - Thu price over the last 2 weeks."
+  },
+  {
+   "id": "where-to-stay-ecuador:3ba1de13bfb6",
+   "slug": "where-to-stay-ecuador",
+   "path": "hotelBases[3].hotels[0].rate",
    "sentence": "About USD 24 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8034,7 +8221,7 @@
   {
    "id": "where-to-stay-ecuador:bc35b11733ba",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[2].hotels[1].rate",
+   "path": "hotelBases[3].hotels[1].rate",
    "sentence": "About USD 95 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8045,7 +8232,7 @@
   {
    "id": "where-to-stay-ecuador:7c92d3e63b66",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[2].hotels[2].rate",
+   "path": "hotelBases[3].hotels[2].rate",
    "sentence": "About USD 143 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8056,7 +8243,7 @@
   {
    "id": "where-to-stay-ecuador:3fb9ac6d9b49",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[3].hotels[0].rate",
+   "path": "hotelBases[4].hotels[0].rate",
    "sentence": "About USD 55 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8065,20 +8252,20 @@
    "note": "KAYAK: \"Average Sun - Thu price over the last 2 weeks.\""
   },
   {
-   "id": "where-to-stay-ecuador:a6f7131df64f",
+   "id": "where-to-stay-ecuador:d67512f712d5",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[3].hotels[1].note",
-   "sentence": "A three-star hotel in the old town with breakfast and a 24-hour reception.",
+   "path": "hotelBases[4].hotels[1].note",
+   "sentence": "Breakfast included and a 24-hour reception at a mid-range price.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://posadadelangelcuenca.com/",
    "evidence": "Desayuno americano incluido · Recepción 24 horas",
-   "note": ""
+   "note": "USD 83, the middle of the three Cuenca picks."
   },
   {
    "id": "where-to-stay-ecuador:eab30c4501bb",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[3].hotels[1].rate",
+   "path": "hotelBases[4].hotels[1].rate",
    "sentence": "About USD 83 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8089,7 +8276,7 @@
   {
    "id": "where-to-stay-ecuador:e98ba4ee75c3",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[3].hotels[2].rate",
+   "path": "hotelBases[4].hotels[2].rate",
    "sentence": "About USD 128 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8098,9 +8285,20 @@
    "note": "KAYAK: \"Average Sun - Thu price over the last 2 weeks.\""
   },
   {
+   "id": "where-to-stay-ecuador:f1018800b594",
+   "slug": "where-to-stay-ecuador",
+   "path": "hotelBases[5].hotels[0].note",
+   "sentence": "The lowest price of the three, with breakfast only if you want it.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://costadelsolguesthousegalapagos.com/servicios/",
+   "evidence": "Solo $50 por noche (sin desayuno)",
+   "note": "Breakfast USD 12 for two, optional."
+  },
+  {
    "id": "where-to-stay-ecuador:1e03ce37376b",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[4].hotels[0].rate",
+   "path": "hotelBases[5].hotels[0].rate",
    "sentence": "USD 50 a night for a double or matrimonial room without breakfast, plus USD 12 for breakfast for two, on the hotel's own site, 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8111,7 +8309,7 @@
   {
    "id": "where-to-stay-ecuador:e0d2bee67407",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[4].hotels[1].rate",
+   "path": "hotelBases[5].hotels[1].rate",
    "sentence": "USD 159.99 a night for a double with breakfast and taxes, on the hotel's own site, 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8122,7 +8320,7 @@
   {
    "id": "where-to-stay-ecuador:36b4be89cf3a",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[4].hotels[2].rate",
+   "path": "hotelBases[5].hotels[2].rate",
    "sentence": "About USD 364 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8133,7 +8331,7 @@
   {
    "id": "where-to-stay-ecuador:a6e31becf8d9",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[5].hotels[0].rate",
+   "path": "hotelBases[6].hotels[0].rate",
    "sentence": "About USD 35 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8144,7 +8342,7 @@
   {
    "id": "where-to-stay-ecuador:ee7fbb3b3a9b",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[5].hotels[1].rate",
+   "path": "hotelBases[6].hotels[1].rate",
    "sentence": "About USD 224 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8153,9 +8351,20 @@
    "note": "KAYAK: \"Average Sun - Thu price over the last 2 weeks.\""
   },
   {
+   "id": "where-to-stay-ecuador:382af111a2b6",
+   "slug": "where-to-stay-ecuador",
+   "path": "hotelBases[6].hotels[2].note",
+   "sentence": "The only four-star pick on San Cristóbal.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.kayak.com/Puerto-Baquerizo-Moreno-Hotels-Golden-Bay-Hotel-Spa.840713.ksp",
+   "evidence": "Golden Bay Galapagos is located at Calle Charles Darwin, Lote 3",
+   "note": "4 stars on the same page; Casa de Jeimy and Casa Opuntia are 3 stars on KAYAK."
+  },
+  {
    "id": "where-to-stay-ecuador:70a2a385bb03",
    "slug": "where-to-stay-ecuador",
-   "path": "hotelBases[5].hotels[2].rate",
+   "path": "hotelBases[6].hotels[2].rate",
    "sentence": "About USD 391 a night on KAYAK (average weeknight price over two weeks), 2 December 2026",
    "kind": "price",
    "verdict": "ok",
@@ -8923,6 +9132,72 @@
    "source": "",
    "evidence": "",
    "note": "As 878c01e935cf."
+  },
+  {
+   "id": "ecuador-trip-cost:495858b838a3",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[6].paragraphs[1]",
+   "sentence": "| Level | Per person, about | For two, about | Rooms in it, for two |\n| --- | ---: | ---: | ---: |\n| Budget | USD 560 (GBP 430) | USD 1,120 | USD 280 |\n| Mid-range | USD 840 (GBP 640) | USD 1,680 | USD 740 |\n| Comfort | USD 1,270 (GBP 970) | USD 2,550 | USD 1,450 |",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Checker re-based the Baños dinners on Hasta la Vuelta 2026 dishes (cost_seven_chk.py): comfort for two 2,542.85, about USD 2,540; lodge dinner exclusion now stated in the lead-in."
+  },
+  {
+   "id": "ecuador-trip-cost:33afdd9628bc",
+   "slug": "ecuador-trip-cost",
+   "path": "sections[6].paragraphs[3]",
+   "sentence": "Baños lunches are market plates of hornado or llapingachos (about USD 3), or at Llanganates in Río Verde on the waterfall day (set menu USD 17.50, trout USD 18.50, juice USD 4); dinners are about USD 7.50, 12.50 or 15, from a local agency's price ranges.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Dinners rested on a Baños agency blog of December 2024, too old for a price. Rewritten to an \"about\" estimate on Hasta la Vuelta, Señor 2026 menu prices (llapingachos 7.99, seco de pollo 11.99, fritada 14.99)."
+  },
+  {
+   "id": "entry-ecuador:89a42253f15b",
+   "slug": "entry-ecuador",
+   "path": "sections[5].paragraphs[0]",
+   "sentence": "Not every land-border post is open to international travellers: the UK lists Rumichaca on the Colombian border and Huaquillas, Macará and Zapotillo (Lalamor bridge) on the Peruvian border, and the other crossings as closed until further notice.",
+   "kind": "rule",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "The UK lists the Huaquillas, Macará, Zapotillo and Lalamor checkpoints as four separate open checkpoints; \"Zapotillo (Lalamor bridge)\" merged two of them. Restored the UK list."
+  },
+  {
+   "id": "entry-ecuador:c013f9815f82",
+   "slug": "entry-ecuador",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "| Crossing | Where | Ecuadorian post's hours | Status |\n|---|---|---|---|\n| Rumichaca | Rumichaca international bridge on the Pan-American Highway at Tulcán (Carchi), to Colombia's post at Ipiales | 24 hours | Open |\n| Huaquillas | Binational border centre (CEBAF) at Huaquillas (El Oro); the international bridge leads to Aguas Verdes, 27 km (about 30 minutes by car) north of Tumbes | 24 hours | Open |\n| Macará | International bridge on the southern Pan-American Highway (Loja), to La Tina in Piura | 24 hours | Open again since July 2026 |\n| Zapotillo (Lalamor bridge) | International bridge at Lalamor (Loja), to Peru | 24 hours | Open again since July 2026 |\n| Tufiño, San Miguel, Jimbura, La Balsa | Carchi, Sucumbíos, Loja and Zamora Chinchipe | 08:00–17:00, 06:00–18:00, 24 hours, 24 hours | Closed to international travellers |",
+   "kind": "time",
+   "verdict": "softened",
+   "source": "",
+   "evidence": "",
+   "note": "Row reverted to \"Lalamor\", the post the migration ministry lists (24 hours), with status \"Open\" as the UK gives it; \"open again since July 2026\" for Lalamor rested only on a news report of a customs statement."
+  },
+  {
+   "id": "entry-ecuador:f48298cdef14",
+   "slug": "entry-ecuador",
+   "path": "sections[5].paragraphs[2]",
+   "sentence": "Crossings can close at short notice: from 24 December 2025 Ecuador kept only Rumichaca and Huaquillas open, until customs reopened Macará, Zapotillo and Lalamor on 8 July 2026, and in September 2026 it restricted movement in El Oro province from 00:00 to 05:00 for two weeks.",
+   "kind": "time",
+   "verdict": "softened",
+   "source": "",
+   "evidence": "",
+   "note": "No SENAE or MREMH page found for the 8 July customs reopening of Macará, Zapotillo and Lalamor (El Diario report only). Rewritten to the El Peruano report of the government minister: the southern border in Loja reopened in July 2026 after the December closure."
+  },
+  {
+   "id": "first-trip-ecuador:9a6f99eed687",
+   "slug": "first-trip-ecuador",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "San Cristóbal adds Cerro Tijeretas and Kicker Rock, a tuff cone rising about 153 metres from the sea, where a seven-hour snorkelling day (USD 208 a person) looks for sea turtles, rays and Galápagos sharks.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "",
+   "evidence": "",
+   "note": "Mintur gives León Dormido as a 148-metre tuff islet split by a marine channel; the 153 m came from a tour listing (\"almost 153 meters\"). USD 208, seven hours and the wildlife stay (WeTravel)."
   }
  ],
  "updated": "2026-12-02"
