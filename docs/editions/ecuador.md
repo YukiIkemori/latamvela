@@ -217,3 +217,28 @@ Destination guides name no hotel in their text; rooms are in the where-to-stay g
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
 
 **Wave-1 guides brought in line with the destination guides** (re-checked the same way): Cuenca with more time, flying from Quito; new Otavalo and Quilotoa Loop bases; Galápagos and seven-day totals recomputed (where-to-stay, first-trip, trip-cost).
+
+## 2026-12 English expansion, wave 3: planning and practical guides (5 December 2026)
+
+Same procedure as waves 1 and 2 (`docs/expansion-2026-12.md`): four writer groups (itineraries; transport, money and
+health; best time and festivals; food and solo female travel), a separate checker (every new claim in
+`docs/precheck/ecuador/english-claims.json` read against its page), a blind editor score, one fix round by the writers, then
+a re-check of every changed sentence by a checker who did not write it, with an alignment pass on the wave-1 and wave-2
+guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn`
+2026-12-05. Practical guides name no hotel; the itineraries take theirs from the where-to-stay picks.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| best-time-ecuador | 674 | 2,007 | 8 | 6 | 26 | 8.3 |
+| ecuador-10-days | 1,104 | 3,671 | 12 | 6 | 66 | 8.5 |
+| ecuador-7-days | 794 | 3,295 | 10 | 6 | 53 | 8.0 |
+| festivals-and-events-ecuador | 587 | 2,220 | 7 | 6 | 32 | 7.6 |
+| food-ecuador | 613 | 2,204 | 8 | 5 | 24 | 8.0 |
+| health-and-safety-ecuador | 1,004 | 2,523 | 9 | 6 | 25 | 7.5 |
+| money-ecuador | 535 | 2,005 | 8 | 6 | 32 | 7.0 |
+| solo-female-travel-ecuador | 726 | 2,219 | 8 | 6 | 23 | 7.7 |
+| transport-ecuador | 903 | 2,509 | 9 | 6 | 31 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
+
+**Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): trip-cost and first-trip say what the itineraries add (the TelefériQo; the full-day car through Cotopaxi, about USD 1,730 for two for the mid-range week); island flights USD 317-415, out to Baltra and home from San Cristóbal (galapagos, first-trip); Mama Negra in September and November (cotopaxi-and-quilotoa); La Casona de la Ronda and Hacienda Los Mortiños as the itineraries' hotels, Llullu Llama's VAT line and the state of emergency by its start date (where-to-stay).

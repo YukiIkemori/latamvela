@@ -139,3 +139,28 @@ Destination guides name no hotel in their text; rooms are in the where-to-stay g
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
 
 **Wave-1 guides brought in line with the destination guides** (re-checked the same way): Mexico City base moved from the Centro to Roma Norte and Condesa (France advises against colonia Centro); new Bacalar base; Ekab minivan to Chichén Itzá at every level; Oaxaca airport taxi MXN 200-300; totals recomputed (where-to-stay, first-trip, trip-cost).
+
+## 2026-12 English expansion, wave 3: planning and practical guides (5 December 2026)
+
+Same procedure as waves 1 and 2 (`docs/expansion-2026-12.md`): four writer groups (itineraries; transport, money and
+health; best time and festivals; food and solo female travel), a separate checker (every new claim in
+`docs/precheck/mexico/english-claims.json` read against its page), a blind editor score, one fix round by the writers, then
+a re-check of every changed sentence by a checker who did not write it, with an alignment pass on the wave-1 and wave-2
+guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn`
+2026-12-05. Practical guides name no hotel; the itineraries take theirs from the where-to-stay picks.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| best-time-mexico | 764 | 2,166 | 8 | 6 | 26 | 8.0 |
+| festivals-and-events-mexico | 726 | 2,225 | 8 | 5 | 32 | 7.5 |
+| food-mexico | 722 | 2,167 | 8 | 5 | 41 | 8.5 |
+| health-and-safety-mexico | 1,070 | 2,171 | 8 | 6 | 12 | 7.5 |
+| mexico-10-days | 1,721 | 3,488 | 12 | 6 | 71 | 8.0 |
+| mexico-7-days | 1,124 | 3,452 | 10 | 6 | 70 | 8.5 |
+| money-mexico | 697 | 2,057 | 8 | 6 | 39 | 7.5 |
+| solo-female-travel-mexico | 1,025 | 2,216 | 8 | 5 | 23 | 7.5 |
+| transport-mexico | 1,165 | 2,512 | 7 | 6 | 53 | 8.0 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
+
+**Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): France's advice on Mexico City's Centro in one shared wording (first-trip, mexico-city, where-to-stay); peninsula season December to March and Mérida's rain rising from May (first-trip, merida, chichen-itza-and-valladolid); visitor fee MXN 1,158 from 1 January 2027 (entry); INAH's MXN 105 rate is for national visitors (oaxaca, teotihuacan); Valladolid-Tulum from MXN 238 (chichen-itza-and-valladolid, tulum); Ultramar child fare MXN 340 / 680 (playa-del-carmen); Volaris fares stated as the 2 December search and the budget for two MXN 36,870 (trip-cost).

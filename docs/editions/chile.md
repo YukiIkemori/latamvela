@@ -193,3 +193,28 @@ Destination guides name no hotel in their text; rooms are in the where-to-stay g
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
 
 **Wave-1 guides brought in line with the destination guides** (re-checked the same way): Puerto Natales nights (three or four by bus, or either side of a W trek); new Castro (Chiloé) base; Torres del Paine bus timing; Rapa Nui ticket validity from the first site visit (where-to-stay, first-trip).
+
+## 2026-12 English expansion, wave 3: planning and practical guides (5 December 2026)
+
+Same procedure as waves 1 and 2 (`docs/expansion-2026-12.md`): four writer groups (itineraries; transport, money and
+health; best time and festivals; food and solo female travel), a separate checker (every new claim in
+`docs/precheck/chile/english-claims.json` read against its page), a blind editor score, one fix round by the writers, then
+a re-check of every changed sentence by a checker who did not write it, with an alignment pass on the wave-1 and wave-2
+guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn`
+2026-12-05. Practical guides name no hotel; the itineraries take theirs from the where-to-stay picks.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| best-time-chile | 488 | 2,237 | 8 | 5 | 40 | 8.0 |
+| chile-10-days | 637 | 3,461 | 12 | 5 | 60 | 8.3 |
+| chile-7-days | 560 | 3,139 | 10 | 6 | 60 | 8.0 |
+| festivals-and-events-chile | 425 | 2,227 | 8 | 5 | 34 | 7.8 |
+| food-chile | 375 | 2,191 | 8 | 5 | 39 | 7.9 |
+| health-and-safety-chile | 557 | 2,431 | 8 | 6 | 21 | 7.5 |
+| money-chile | 360 | 1,880 | 8 | 6 | 34 | 7.0 |
+| solo-female-travel-chile | 430 | 2,213 | 8 | 5 | 24 | 7.0 |
+| transport-chile | 590 | 2,502 | 8 | 6 | 50 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
+
+**Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): seven-day totals CLP 360,000 / 570,000 / 1,300,000 a person (trip-cost, first-trip); SKY's dated Basic return of 16-20 December at CLP 83,980 in place of 'from' fares no longer on SKY's page (first-trip, san-pedro-de-atacama); FlixBus Santiago-Valparaíso CLP 3,999 (valparaiso, where-to-stay, first-trip, trip-cost); Bus-Sur's last Punta Arenas-Natales bus 21:00 from October to April, 19:00 from May to September (puerto-natales-and-torres-del-paine, where-to-stay); Puñihuil 25 km from Ancud (chiloe); Pargua kept at 60 km from Puerto Montt, sourced to Chile Travel (first-trip).

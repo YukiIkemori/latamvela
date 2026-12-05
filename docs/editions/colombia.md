@@ -250,3 +250,28 @@ Destination guides name no hotel in their text; rooms are in the where-to-stay g
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
 
 **Wave-1 guides brought in line with the destination guides** (re-checked the same way): Medellín plan and a Laureles base; San Andrés base; Cartagena fourth night for the islands; Arví and Museo de Antioquia replace MAMM in the budget; Santa Marta airport fare; Salento earthquake line; totals recomputed (all four guides).
+
+## 2026-12 English expansion, wave 3: planning and practical guides (5 December 2026)
+
+Same procedure as waves 1 and 2 (`docs/expansion-2026-12.md`): four writer groups (itineraries; transport, money and
+health; best time and festivals; food and solo female travel), a separate checker (every new claim in
+`docs/precheck/colombia/english-claims.json` read against its page), a blind editor score, one fix round by the writers, then
+a re-check of every changed sentence by a checker who did not write it, with an alignment pass on the wave-1 and wave-2
+guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn`
+2026-12-05. Practical guides name no hotel; the itineraries take theirs from the where-to-stay picks.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| best-time-colombia | 401 | 1,997 | 7 | 6 | 27 | 8.0 |
+| colombia-10-days | 722 | 3,573 | 11 | 6 | 83 | 8.5 |
+| colombia-7-days | 716 | 3,288 | 11 | 6 | 65 | 8.5 |
+| festivals-and-events-colombia | 483 | 2,120 | 7 | 6 | 39 | 7.5 |
+| food-colombia | 377 | 2,233 | 7 | 6 | 44 | 8.5 |
+| health-and-safety-colombia | 861 | 2,462 | 9 | 6 | 20 | 8.5 |
+| money-colombia | 397 | 1,881 | 9 | 6 | 33 | 7.5 |
+| solo-female-travel-colombia | 414 | 2,251 | 8 | 5 | 34 | 7.0 |
+| transport-colombia | 624 | 2,534 | 8 | 6 | 45 | 8.0 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
+
+**Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): first-trip and trip-cost give the itineraries' totals (ten days COP 2,780,000 / 4,480,000 / 6,250,000 a person, seven days 1,860,000 / 2,870,000 / 3,580,000); COMBUSES airport bus 35 to 45 minutes (first-trip, medellin, where-to-stay); Monserrate not on the first day at altitude (first-trip); Bogotá-Cartagena about 1 hour 30 minutes and FICCI 6-11 April 2027 (cartagena); El Ocaso tour COP 70,000 (salento-and-cocora); yellow-fever line as in health-and-safety (san-andres); Teyuna closure 1-15 October (santa-marta); Casa Deco's room named (where-to-stay).

@@ -183,3 +183,27 @@ Destination guides name no hotel in their text; rooms are in the where-to-stay g
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
 
 **Wave-1 guides brought in line with the destination guides** (re-checked the same way): La Paz night after the evening Sucre flight: the route is now eleven days, ten nights; flight text without aggregator names; Uyuni transfers; totals and per-day averages recomputed (first-trip, trip-cost, where-to-stay).
+
+## 2026-12 English expansion, wave 3: planning and practical guides (5 December 2026)
+
+Same procedure as waves 1 and 2 (`docs/expansion-2026-12.md`): four writer groups (itineraries; transport, money and
+health; best time and festivals; food and solo female travel), a separate checker (every new claim in
+`docs/precheck/bolivia/english-claims.json` read against its page), a blind editor score, one fix round by the writers, then
+a re-check of every changed sentence by a checker who did not write it, with an alignment pass on the wave-1 and wave-2
+guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn`
+2026-12-05. Practical guides name no hotel; the itineraries take theirs from the where-to-stay picks.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| best-time-bolivia | 636 | 2,095 | 7 | 6 | 28 | 8.0 |
+| bolivia-10-days | 1,515 | 3,712 | 11 | 6 | 68 | 8.0 |
+| festivals-and-events-bolivia | 841 | 2,226 | 8 | 5 | 41 | 7.5 |
+| food-bolivia | 605 | 2,002 | 8 | 6 | 29 | 7.5 |
+| health-and-safety-bolivia | 1,207 | 2,486 | 9 | 6 | 17 | 7.5 |
+| money-bolivia | 754 | 1,986 | 9 | 6 | 19 | 7.0 |
+| solo-female-travel-bolivia | 1,005 | 2,143 | 8 | 6 | 19 | 7.0 |
+| transport-bolivia | 990 | 2,515 | 9 | 6 | 33 | 8.0 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
+
+**Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): the ten-day route night for night, with a last La Paz night when the flight home leaves the next day (trip-cost, first-trip, where-to-stay); Sucre-La Paz typical one-way USD 82-146, with USD 55-94 labelled as recent deals (trip-cost, first-trip, sucre); El Alto airport 4,070 m and the yellow-fever certificate for arrivals from Peru, Brazil or Argentina (entry, first-trip); the mint takes payment by QR, the only method it lists (potosi); Todo Turismo at 21:00, USD 34-49 (salar-de-uyuni); Dinobus times from the park's timetable page (sucre).

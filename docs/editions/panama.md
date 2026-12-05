@@ -128,3 +128,28 @@ Destination guides name no hotel in their text; rooms are in the where-to-stay g
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
 
 **Wave-1 guides brought in line with the destination guides** (re-checked the same way): Casco Antiguo and France's advice as in panama-city; Copa fare about US$80 one way; Old Bank boat; Bocas arrivals by water taxi; US$ instead of B/. in entry (all four guides).
+
+## 2026-12 English expansion, wave 3: planning and practical guides (5 December 2026)
+
+Same procedure as waves 1 and 2 (`docs/expansion-2026-12.md`): four writer groups (itineraries; transport, money and
+health; best time and festivals; food and solo female travel), a separate checker (every new claim in
+`docs/precheck/panama/english-claims.json` read against its page), a blind editor score, one fix round by the writers, then
+a re-check of every changed sentence by a checker who did not write it, with an alignment pass on the wave-1 and wave-2
+guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn`
+2026-12-05. Practical guides name no hotel; the itineraries take theirs from the where-to-stay picks.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| best-time-panama | 695 | 2,208 | 7 | 6 | 35 | 8.3 |
+| festivals-and-events-panama | 620 | 2,246 | 8 | 6 | 37 | 7.6 |
+| food-panama | 566 | 2,240 | 8 | 5 | 35 | 8.2 |
+| health-and-safety-panama | 960 | 2,441 | 9 | 6 | 18 | 8.2 |
+| money-panama | 650 | 1,946 | 8 | 6 | 40 | 7.5 |
+| panama-10-days | 859 | 3,380 | 12 | 5 | 79 | 8.0 |
+| panama-7-days | 854 | 3,064 | 11 | 5 | 48 | 7.4 |
+| solo-female-travel-panama | 663 | 2,016 | 8 | 6 | 28 | 7.4 |
+| transport-panama | 783 | 2,512 | 8 | 6 | 41 | 8.0 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
+
+**Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): France's advice on Casco Antiguo in one shared wording (San Felipe and Santa Ana, by day; panama-city, first-trip, where-to-stay); operator fares of 5 December: Boquete-Bocas van US$40.95, Old Bank boat US$9, Bocas airport taxi US$6, David van US$25.95, Playa Estrella and Zapatilla boats (bocas-del-toro, boquete, first-trip, where-to-stay, trip-cost); Bocas flight 50 minutes with Copa, 45 with Air Panamá; trip-cost totals re-run (US$2,330 / 3,300 / 5,240 for two).

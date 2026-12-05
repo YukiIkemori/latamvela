@@ -209,3 +209,28 @@ Destination guides name no hotel in their text; rooms are in the where-to-stay g
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
 
 **Wave-1 guides brought in line with the destination guides** (re-checked the same way): Tikal gate about 20 km; new Chichicastenango and Lanquín bases; ATITRANS zones; Pacaya trail; market hours; no hotel names in first-trip (where-to-stay, first-trip).
+
+## 2026-12 English expansion, wave 3: planning and practical guides (5 December 2026)
+
+Same procedure as waves 1 and 2 (`docs/expansion-2026-12.md`): four writer groups (itineraries; transport, money and
+health; best time and festivals; food and solo female travel), a separate checker (every new claim in
+`docs/precheck/guatemala/english-claims.json` read against its page), a blind editor score, one fix round by the writers, then
+a re-check of every changed sentence by a checker who did not write it, with an alignment pass on the wave-1 and wave-2
+guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn`
+2026-12-05. Practical guides name no hotel; the itineraries take theirs from the where-to-stay picks.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| best-time-guatemala | 703 | 2,226 | 8 | 6 | 33 | 8.0 |
+| festivals-and-events-guatemala | 706 | 2,076 | 7 | 6 | 31 | 7.5 |
+| food-guatemala | 685 | 2,009 | 8 | 6 | 23 | 7.8 |
+| guatemala-10-days | 2,068 | 3,580 | 12 | 6 | 56 | 8.3 |
+| guatemala-7-days | 1,453 | 3,162 | 12 | 6 | 47 | 8.0 |
+| health-and-safety-guatemala | 1,281 | 2,525 | 9 | 6 | 23 | 7.5 |
+| money-guatemala | 779 | 2,108 | 8 | 6 | 27 | 7.2 |
+| solo-female-travel-guatemala | 967 | 2,224 | 8 | 6 | 27 | 7.0 |
+| transport-guatemala | 969 | 2,438 | 8 | 6 | 26 | 7.7 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
+
+**Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): trip-cost all-in for the Tuesday start, with the Chichicastenango market lunch out of the totals (no local price): ten days GTQ 6,530 / 9,470 / 15,350 a person, seven days 3,950 / 6,460 / 11,000 (trip-cost, first-trip); the week ends with an evening flight, night 6 by the airport for an earlier one (first-trip, where-to-stay); malaria only in Petén (first-trip); Antigua menu prices re-read (antigua-guatemala, volcano-hikes-near-antigua); airport-Panajachel by ATITRANS shuttle via Antigua from USD 35 (lake-atitlan, where-to-stay).

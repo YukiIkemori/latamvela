@@ -205,3 +205,27 @@ Destination guides name no hotel in their text; rooms are in the where-to-stay g
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
 
 **Wave-1 guides brought in line with the destination guides** (re-checked the same way): Machu Picchu ticket sale points and route closures; First Class fare includes the bus up (about S/1,480); Arequipa lower route five nights flying both ways; Metropolitano S/3.20; totals recomputed (first-trip, trip-cost).
+
+## 2026-12 English expansion, wave 3: planning and practical guides (5 December 2026)
+
+Same procedure as waves 1 and 2 (`docs/expansion-2026-12.md`): four writer groups (itineraries; transport, money and
+health; best time and festivals; food and solo female travel), a separate checker (every new claim in
+`docs/precheck/peru/english-claims.json` read against its page), a blind editor score, one fix round by the writers, then
+a re-check of every changed sentence by a checker who did not write it, with an alignment pass on the wave-1 and wave-2
+guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn`
+2026-12-05. Practical guides name no hotel; the itineraries take theirs from the where-to-stay picks.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| best-time-peru | 684 | 2,233 | 7 | 6 | 28 | 8.5 |
+| festivals-and-events-peru | 685 | 2,224 | 8 | 5 | 35 | 8.0 |
+| food-peru | 625 | 2,063 | 7 | 5 | 38 | 7.5 |
+| health-and-safety-peru | 869 | 2,529 | 9 | 5 | 18 | 7.5 |
+| money-peru | 583 | 2,071 | 9 | 6 | 31 | 7.0 |
+| peru-10-days | 929 | 3,630 | 12 | 6 | 62 | 8.0 |
+| solo-female-travel-peru | 692 | 2,166 | 8 | 5 | 25 | 7.0 |
+| transport-peru | 733 | 2,526 | 9 | 6 | 63 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
+
+**Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): Arequipa's plan as in the itinerary (three nights in the centre, Puno Tours' two-day Colca trip with a night in Chivay, a last night in the centre; Colca ticket S/70, S/40 for South Americans, also in first-trip); Lima-Arequipa mid-range total S/3,330 -> S/3,210, since Hotel Santa Marta's rate includes breakfast (trip-cost, first-trip); La Red's causa at its menu price and El Chinito's unconfirmed address cut (lima); Candelaria 2027 from 30 January to 9 February (puno-and-lake-titicaca).
