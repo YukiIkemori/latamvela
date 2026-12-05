@@ -1,170 +1,341 @@
 {
  "lang": "ro",
  "source": "transport-chile",
- "sourceModifiedAt": "2026-11-29",
- "name": "Transportul în Chile",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Transport în Chile",
  "province": "Chile",
- "title": "Transportul în Chile: aeroportul din Santiago, Calama și Patagonia",
- "description": "Alegeți o stație a autobuzului de aeroport din Santiago, calculați o legătură cu metroul și drumul după zborul spre Calama, Puerto Natales sau Punta Arenas.",
- "searchIntent": "Alegeți o stație a autobuzului de aeroport din Santiago, calculați o legătură cu metroul și drumul după zborul spre Calama, Puerto Natales sau Punta Arenas.",
- "intro": "Cel mai apropiat aeroport de pe hartă poate aparține altui oraș decât cel din confirmarea hotelului. Calama deservește oaza San Pedro. Punta Arenas poate deservi o călătorie care începe în Puerto Natales. Calculați prețul drumului pe șosea, nu doar al zborului.",
- "answer": "De la aeroportul din Santiago, Centropuerto afișează CLP 2.500 dus sau CLP 4.300 dus-întors. Alegeți Pajaritos pentru un tronson mai scurt de la aeroport sau República pentru o oprire mai adânc în oraș. Pentru a ajunge la San Pedro, zburați la Calama și prevedeți un transfer rutier de 100 km. Pentru a ajunge la Torres del Paine, potriviți datele parcului cu zilele de deschidere ale aerodromului.",
- "duration": "De la un transfer urban la o zi întreagă de călătorie interurbană",
- "base": "Santiago, Calama și Puerto Natales",
- "season": "Verificați calendarul pistei pentru o călătorie prin Puerto Natales.",
+ "title": "Transport în Chile: aeroportul Santiago, autobuze, zboruri și condus",
+ "description": "Deplasarea prin Chile: autobuzul din aeroportul Santiago, metroul, autocare spre Valparaíso, zboruri spre Calama și sud, cu tarife și bagaje, plus condusul.",
+ "searchIntent": "Deplasarea prin Chile: autobuzul de la aeroportul Santiago și metroul, autocarele spre Valparaíso, zborurile spre Calama, Puerto Montt și Punta Arenas cu tarifele și bagajele lor, plus regulile pentru condus.",
+ "intro": "Chile este lung și îngust: pe șosea, Santiago se află la aproximativ 1.039 km de Puerto Montt și la aproximativ 1.560 km de Calama. În capitală și pe drumul spre coastă, metroul și autocarele fac treaba ieftin; pentru deșert, lacuri, Patagonia și Rapa Nui luați avionul, apoi terminați drumul cu un microbuz, un autobuz sau o mașină închiriată.",
+ "answer": "De la aeroportul din Santiago luați autobuzul Centropuerto până la o stație de pe Linia 1 a metroului, cu **CLP 2.500** dus, sau plătiți în avans un taxi oficial la ghișeele de după ridicarea bagajelor. Spre Valparaíso mergeți cu autocarul, aproximativ două ore, iar tot ce este mai departe se face cu avionul: la Calama pentru San Pedro de Atacama, apoi cu microbuzul comun al companiei Transfer Pampa, cu **CLP 17.900** dus; la Puerto Montt pentru lacuri și Chiloé; la Punta Arenas, sau la Puerto Natales în zilele în care pista este deschisă, pentru Torres del Paine. Rezervați mai întâi zborurile, apoi transferurile care depind de orele lor.",
+ "duration": "De la un transfer în oraș până la o zi întreagă de drum",
+ "base": "Santiago, Calama, Puerto Montt și Punta Arenas",
+ "season": "Tot anul; pista din Puerto Natales se deschide doar în anumite zile, din ianuarie până în martie 2027.",
  "keywords": [
-  "Transportul în Chile",
-  "Călătorii în Chile",
-  "Santiago, Calama și Puerto Natales"
+  "transport în Chile",
+  "autobuz aeroport Santiago",
+  "zboruri interne Chile",
+  "de la Calama la San Pedro de Atacama",
+  "autobuz Punta Arenas Puerto Natales"
  ],
  "sections": [
   {
-   "title": "Alegeți stația de la aeroport în funcție de direcție",
+   "title": "Zburați pe distanțele lungi, luați autocarul pe cele scurte",
    "paragraphs": [
-    "De la terminalul internațional T2, Centropuerto estimează 16 minute până la Pajaritos și 48 de minute până la República. Spre aeroport, indică aproximativ 26 de minute de la Pajaritos sau 45 de la República până la T2. Plecarea din oraș este de la Echaurren 16, lângă República, în locul stației Los Héroes."
+    "Distanța hotărăște mijlocul de transport. Cele mai rapide autocare FlixBus fac 13 ore și 20 de minute de la Santiago la Puerto Montt și 21 de ore și 40 de minute până la Calama; zborurile durează cam 1 oră și 45 de minute, respectiv 2 ore. Așadar, luați autocarul pentru Valparaíso, avionul pentru deșert și pentru sud, iar pentru ultimul tronson un microbuz, un autobuz local sau o mașină închiriată.",
+    "Principalele tronsoane ale unei prime călătorii, cu cel mai scurt timp din orar și un tarif de pe pagina proprie a operatorului:",
+    "| Tronson | Cum | Durată | Tarif |\n| --- | --- | --- | --- |\n| De la aeroportul din Santiago în oraș | Autobuzul Centropuerto | 16 până la 48 de minute | CLP 2.500 dus |\n| Santiago–Valparaíso | Autocar de la Pajaritos sau Alameda | 1 oră și 29 de minute până la aproximativ 2 ore | CLP 3.999 dus (FlixBus) |\n| Santiago–Calama | Zbor cu LATAM, SKY sau JetSMART | Aproximativ 2 ore | CLP 83.980 dus-întors (SKY Basic, 16–20 decembrie 2026) |\n| De la aeroportul Calama la San Pedro de Atacama | Microbuzul comun Transfer Pampa | Aproximativ 1 oră și 15 minute | CLP 17.900 dus |\n| De la aeroportul Punta Arenas la Puerto Natales | Autocarul Bus-Sur | 3 ore și 15 minute | CLP 11.000 dus |"
    ]
   },
   {
-   "title": "Transferuri cu metroul în Santiago",
+   "title": "Sosirea pe aeroportul din Santiago: autobuzul, taxiurile oficiale și microbuzele comune",
    "paragraphs": [
-    "Tariful de adult pentru Metro și Tren Nos este de CLP 735 în intervalul de tarif redus, CLP 815 în afara orelor de vârf și CLP 895 la orele de vârf. Tariful obișnuit de adult pentru autobuzul urban este de CLP 795. Folosiți un card bip! sau un cod QR acceptat. Red permite până la două transferuri în două ore de la prima călătorie, în aceeași direcție, fără a repeta o linie de autobuz. Autocarul de aeroport are un tarif separat."
+    "Aeroportul Arturo Merino Benítez se află la 17 km de centrul orașului Santiago. Zborurile internaționale folosesc Terminalul 2 (T2), iar cele interne Terminalul 1 (T1). După ridicarea bagajelor, ghișeele autorizate de transport se găsesc la ieșirea din T2: autobuzele, microbuzele comune și taxiurile vândute acolo sunt reglementate și supravegheate de aeroport.",
+    "Cel mai ieftin mod de a ajunge în oraș este Centropuerto, autobuzul oficial al aeroportului. În timpul zilei pleacă din ambele terminale la fiecare 7–8 minute spre Pajaritos, aproximativ 16 minute de la T2, și la fiecare 10 minute spre USACH, lângă Terminal Alameda (aproximativ 34 de minute), Estación Central (aproximativ 40) și Metro República (aproximativ 48). Fiecare stație se află lângă Linia 1 a metroului, iar autobuzele circulă și noaptea, mai rar. Biletul deschis rămâne valabil 90 de zile: CLP 2.500 dus sau CLP 4.300 dus-întors. Spre aeroport urcați din Echaurren 16, lângă Metro República, aproximativ 45 de minute până la T2, sau de la Pajaritos. TurBus Aeropuerto operează celălalt autobuz oficial, din Terminal Alameda.",
+    "Pentru taxi folosiți cele două categorii oficiale ale aeroportului, Taxi Básico Oficial și Taxi Turismo Oficial: plătiți la un ghișeu din interiorul terminalului înainte de cursă, în mașină nu se mai percepe nimic în plus, iar urcați într-o zonă rezervată vehiculelor acreditate. Transvip, Cabify și WeTransport vând microbuzele oficiale, comune sau private. În sala de sosiri lucrează persoane îmbrăcate ca șoferi autorizați, cu ecusoane de aspect oficial și liste de prețuri, iar șoferi fără licență au încasat CLP 5.000.000 în loc de CLP 50.000 pe aparate de card ale căror ecrane nu puteau fi citite: nu urcați niciodată într-o mașină pe care nu ați plătit-o în interiorul clădirii."
    ]
   },
   {
-   "title": "De la Santiago la portul Valparaíso",
+   "title": "Deplasarea prin Santiago: metroul, autobuzele și taxiurile",
    "paragraphs": [
-    "FlixBus deservește stația Pajaritos din Santiago și Terminal Rodoviario din Valparaíso. Tarifele pe ruta Santiago–Valparaíso încep de la CLP 4.199. Cea mai scurtă călătorie anunțată este de 1 oră și 29 de minute, iar cel mai scurt traseu are 113 km. Transantin indică aproximativ două ore ca durată medie a călătoriei. Folosiți stația de pe biletul dumneavoastră."
+    "Metroul este cel mai rapid mod de a vă deplasa prin capitală. Funcționează de la 06:00 la 23:00 în zilele lucrătoare, de la 06:30 sâmbăta și de la 07:30 duminica și în sărbători, iar tariful depinde de oră: CLP 895 la orele de vârf din zilele lucrătoare (de la 07:00 la 08:59 și de la 18:00 la 19:59), CLP 815 în mijlocul zilei (de la 09:00 la 17:59 și de la 20:00 la 20:44) și toată ziua în weekend, și CLP 735 dimineața devreme și seara târziu în zilele lucrătoare (de la 06:00 la 06:59 și de la 20:45 la 23:00). Un autobuz roșu costă CLP 795 la orice oră. Un singur tarif acoperă până la două schimbări în 120 de minute de la prima urcare, în aceeași direcție și fără a repeta o linie de autobuz.",
+    "La porțile metroului puteți apropia un card Visa sau Mastercard contactless, inclusiv carduri emise în străinătate, cea mai simplă metodă de plată pentru o ședere scurtă. Autobuzele acceptă cardul bip! sau un cod QR din aplicația Red. Cardul bip! se cumpără și se încarcă la ghișeele metroului, de la CLP 1.000 până la CLP 25.500 o dată.",
+    "Hoții de buzunare lucrează în metrou și în stațiile de autobuz, adesea în perechi, unul dintre ei distrăgând atenția. După lăsarea întunericului, o mașină comandată este mai bună decât un taxi oprit pe stradă: Canada recomandă companii de taxi de încredere sau aplicații de transport, iar aplicația Cabify din Santiago include o categorie Cabify Taxi, taxată la tarifele de bază reglementate de Ministerul Transporturilor."
    ]
   },
   {
-   "title": "De la aeroportul din Calama la San Pedro",
+   "title": "Autocare între orașe, spre Mendoza și singurul tren spre sud",
    "paragraphs": [
-    "LATAM vinde Santiago–Calama și Calama–Santiago. Verificați separat cele două zboruri și potriviți preluarea din Calama cu ora reală de sosire. De la aeroportul El Loa, Ruta 23 duce la San Pedro. La întoarcere, plecați din oază suficient de devreme pentru drumul pe șosea și pentru formalitățile de la aeroport.",
-    "Transfer Pampa percepe CLP 17.900 pe persoană pentru o călătorie dus sau CLP 34.000 dus-întors pentru transferul său la comun între aeroportul din Calama și San Pedro. Pentru zborurile care sosesc de la 21:15 până chiar înainte de 06:25, operatorul oferă doar transferuri private, în funcție de disponibilitate. Trimiteți detaliile zborului odată cu cererea și așteptați ca operatorul să confirme un loc."
+    "Terminalele de autocare din Santiago se înșiră de-a lungul Alamedei (Avenida Libertador Bernardo O'Higgins): Terminal Alameda, la numărul 3570, pentru cea mai mare parte a țării, terminalul Santiago (fost Terminal Sur) pentru sud și coastă, San Borja (fost Terminal Norte) și Los Héroes pentru nord. Cruz del Sur, care leagă Santiago de Chiloé din 1958, operează autocare cu două etaje de la propria platformă din Los Héroes spre Puerto Montt, Ancud și Castro și vinde bilete la terminalele proprii de pe insulă. FlixBus oprește și la Pajaritos, Avenida Los Pajaritos 3820, lângă stația de metrou și o stație Centropuerto, un punct de plecare simplu pentru Valparaíso, direct de la aeroport.",
+    "Autobuzele spre Valparaíso pleacă din Pajaritos și Alameda toată ziua. FlixBus circulă de la Pajaritos până la Terminal Rodoviario din Valparaíso de la CLP 3.999, în cel mai bun caz 1 oră și 29 de minute; socotiți aproape două ore. Cumpărați biletul de pe site-ul sau din aplicația operatorului ori de la ghișeul din terminal. [Ghidul Valparaíso](chile/valparaiso) descrie ascensoarele și dealurile de la celălalt capăt.",
+    "Autocarele de noapte costă o noapte și cea mai mare parte a unei zile: cel mai rapid serviciu FlixBus Santiago–Puerto Varas durează 12 ore și 50 de minute, de la CLP 26.299, iar Santiago–Calama cel puțin 21 de ore și 40 de minute, de la CLP 37.099. Pasagerii sunt jefuiți în timp ce dorm în autobuzele interurbane, mai ales pe rutele de la Calama, așa că nu lăsați bagajul de mână în portbagajul de deasupra, după cum recomandă Germania.",
+    "Autocarele trec Anzii și spre Mendoza, în Argentina, peste pasul Los Libertadores, la 3.220 de metri altitudine, pe Ruta 60. Andesmar și Buses Ahumada operează ruta; scaunele semi-cama ale companiei Andesmar se înclină până la 140°, iar cele ejecutivo până la 160°, iar Buses Ahumada permite două bagaje de 23 kg în cală și rambursează un bilet până cu 4 ore înainte de plecare, cu o taxă de 10%. Iarna, zăpada poate închide pasul fără o dată stabilită de redeschidere; [ghidul de intrare](chile/entry-chile) descrie frontiera.",
+    "Singurul tren de lung parcurs din Chile pleacă din Estación Central, de pe Linia 1 a metroului, spre Chillán, la aproximativ 400 km spre sud, în aproximativ 4 ore și 40 de minute, cu opriri la Rancagua, Talca și Linares: util pentru văile din centru, nu pentru rutele din ghidurile noastre. În jurul orașului Valparaíso, trenul Limache–Puerto leagă portul de Viña del Mar. EFE, căile ferate de stat, vinde biletele."
    ]
   },
   {
-   "title": "Aeroporturile de acces din sud",
+   "title": "Zboruri interne: tarife, bagaje și Rapa Nui",
    "paragraphs": [
-    "Aeroportul Puerto Montt deservește Puerto Varas și Frutillar pe șosea. SKY afișează tarife Santiago–Puerto Natales pentru fiecare lună, din noiembrie 2026 până în iulie 2027. Altfel, zburați la Punta Arenas și luați Ruta 9 spre Natales. Pentru Chiloé, deosebiți zborul spre Castro de aterizarea la Puerto Montt și drumul pe șosea și feribotul.",
-    "Lucrările de întreținere și modernizare restricționează zborurile către Puerto Natales din 1 ianuarie până în 31 martie 2027. Aerodromul funcționează zilnic de la 1 până la 10 ianuarie, apoi doar în anumite date de vineri până duminică sau de sâmbătă până duminică. De exemplu, se închide de la 29 până la 31 martie. Într-o zi de închidere, zburați prin Punta Arenas. Pagina de rezervări a unei companii aeriene poate afișa în continuare zboruri într-o zi de închidere, așa că potriviți orice zbor spre Natales cu zilele de deschidere publicate."
+    "LATAM, SKY și JetSMART operează principalele rute din Santiago, toate trei spre Calama. SKY publică un calendar de tarife pentru fiecare rută și stabilește separat prețul fiecărei perechi de date: [ghidul nostru despre costul călătoriei](chile/chile-trip-cost) calculează un dus-întors Basic spre Calama, cu plecarea pe 16 și întoarcerea pe 20 decembrie 2026, la CLP 83.980. Ghidurile destinațiilor dau tarifele pentru Puerto Montt, Castro și Punta Arenas.",
+    "Tariful Basic include doar o geantă personală mică. La zborurile interne, un bagaj de cabină de cel mult 25 x 35 x 55 cm costă de la USD 16 dacă este adăugat la rezervare, iar primul bagaj de cală de 23 kg de la USD 22 la rezervare sau USD 39 la aeroport. Între decembrie și februarie rezervați zborurile înaintea camerelor și a transferurilor care depind de orele lor.",
+    "Pista din Puerto Natales, la 15 minute de oraș și cea mai apropiată de Torres del Paine, funcționează doar parțial de la 1 ianuarie până la 31 martie 2027. Funcționează normal între 1 și 10 ianuarie, apoi mai ales în weekend, iar în celelalte zile este închisă zborurilor comerciale; [ghidul Torres del Paine](chile/puerto-natales-and-torres-del-paine) publică calendarul. Pagina de rezervare a unei companii aeriene poate afișa totuși un zbor într-o zi închisă, așa că verificați ambele zboruri în calendar sau zburați la Punta Arenas, care funcționează normal tot anul.",
+    "Rapa Nui se poate atinge doar cu un zbor direct de la Santiago la aeroportul Mataveri, la 5 ore și 30 de minute distanță. Completați formularul de intrare pe insulă (FUI) în cele 48 de ore dinaintea zborului și aveți la dumneavoastră un bilet de întoarcere în termen de 30 de zile și o rezervare de cameră înregistrată; [ghidul de intrare](chile/entry-chile) enumeră actele. Pe insulă vă deplasați cu un tur sau cu o mașină închiriată: un Suzuki Jimny 4x4 de la Mahinatur costă CLP 80.000 pe 24 de ore, iar pe Rapa Nui nu există asigurare auto, așa că orice stricăciune o plătiți dumneavoastră."
+   ]
+  },
+  {
+   "title": "San Pedro de Atacama: drumul de la Calama și o mașină pentru deșert",
+   "paragraphs": [
+    "San Pedro nu are aeroport propriu. Zburați la aeroportul El Loa din Calama, la 100 km distanță pe Ruta 23. Microbuzele comune Transfer Pampa îi așteaptă pe cei sosiți după ridicarea bagajelor, unde arătați rezervarea la ghișeul companiei, și vă lasă la cazare în aproximativ 1 oră și 15 minute, pentru CLP 17.900 dus sau CLP 34.000 dus-întors de persoană, cu un obiect de mână și un alt bagaj fiecare. Pentru sosirile de la 21:15 până înainte de 06:25 serviciul comun nu circulă, doar transport privat la cerere, așa că alegeți un zbor care aterizează în interval. La întoarcere, microbuzul pleacă din San Pedro cu 3 ore și 30 de minute înainte de un zbor intern și cu 5 ore înainte de unul internațional.",
+    "Furturile de la aeroportul și din autogara din Calama au crescut puternic: țineți bagajele în mână până când sunt în microbuz.",
+    "O mașină vă lasă să organizați deșertul după propriul program: Valle de la Luna se află la 15 km de sat, iar gheizerele El Tatio la 80 km, pe drumul de pietriș Ruta B-245, aproximativ 1 oră și 30 de minute. Pe KAYAK, mașinile mici de la aeroportul Calama costă în medie aproximativ USD 31 pe zi, iar SUV-urile aproximativ USD 46. Răul acut de munte poate face un șofer să piardă brusc controlul, așa că petreceți una-două zile în San Pedro înainte de a urca cu mașina la gheizere. [Ghidul San Pedro](chile/san-pedro-de-atacama) enumeră biletele de parc de cumpărat din timp."
+   ]
+  },
+  {
+   "title": "Lacurile, Chiloé și Patagonia",
+   "paragraphs": [
+    "Aeroportul El Tepual din Puerto Montt (PMC) este poarta de intrare în Regiunea Lacurilor și în Chiloé. Puerto Varas se află la 22 km, aproximativ 30 de minute cu autobuzul sau cu mașina, iar Frutillar la 40 km; [ghidul lacurilor](chile/puerto-varas-and-frutillar) descrie bacurile și traversarea spre Bariloche.",
+    "Pentru Chiloé, zburați direct la aeroportul Mocopulli din Castro, aproximativ 2 ore de la Santiago, sau aterizați la Puerto Montt și continuați pe șosea până la Pargua, de unde bacurile traversează Canalul Chacao spre insulă non-stop, în fiecare zi a anului; o mașină costă CLP 16.000 pe traversare. O mașină închiriată face mult mai ușoară vizitarea bisericilor de lemn și a parcului național; [ghidul Chiloé](chile/chiloe) prezintă autobuzele și turele de pe insulă. Dincolo de insulă, bacurile companiei Naviera Austral pleacă din Puerto Montt, Castro și Quellón spre Chaitén, începutul drumului Carretera Austral.",
+    "Pentru Torres del Paine, aeroportul Punta Arenas (PUQ), la 20 km de oraș, are zboruri directe de la Santiago. Autocarele Bus-Sur spre Puerto Natales opresc la aeroport la fiecare plecare: 3 ore și 15 minute, de la CLP 11.000. Din septembrie până în aprilie pleacă din Punta Arenas de la 07:00 până la 21:00 (cel de la 21:00 din octombrie), iar din mai până în august până la 19:00; dacă aterizați după ultimul, aveți nevoie de o noapte în Punta Arenas, pentru care [ghidul nostru de cazare](chile/where-to-stay-chile) numește trei hoteluri.",
+    "De la Puerto Natales, autobuzele de parc Bus-Sur circulă din septembrie până în aprilie: cel de la 07:00 ajunge la Laguna Amarga, poarta principală, în jur de 09:00 și la debarcaderul cu catamaran Pudeto în jur de 10:00, iar ultima întoarcere pleacă din Laguna Amarga la 20:15. Un tronson costă CLP 18.000, sau CLP 30.000 spre sau dinspre sectorul Grey."
+   ]
+  },
+  {
+   "title": "Condusul în Chile: permise, reguli și riscurile de pe drum",
+   "paragraphs": [
+    "O mașină închiriată se potrivește deșertului, lacurilor și Chiloé cu mult mai bine decât orașului Santiago, unde mașinile mici de la aeroport costă în medie aproximativ USD 25 pe zi pe KAYAK. Un permis britanic cu fotografie este valabil 3 luni, iar un permis canadian până la 90 de zile, deși Canada recomandă și un permis internațional de conducere. Șoferul trebuie să aibă la el pașaportul și cartea de turist sau ștampila de intrare.",
+    "Chile are toleranță zero pentru băut și condus, pedepsită cu suspendarea permisului, amenzi și arest, iar virajul la dreapta pe roșu este interzis, cu excepția cazului în care un semn îl permite. Viteza și șoferii obosiți provoacă accidente grave de mașini și autobuze, mai ales pe drumurile lungi din nord.",
+    "Mașinile închiriate sunt ținta infractorilor în Santiago și Valparaíso: hoții înțeapă o anvelopă, adesea la semafor, și jefuiesc ocupanții care coboară să verifice, iar mașinile parcate la punctele de belvedere și în benzinării sunt sparte. După o pană, Franța recomandă să rămâneți în mașină, să sunați la firma de închirieri și să refuzați ajutorul străinilor.",
+    "Lângă frontierele cu Peru, Bolivia și Argentina rămâneți pe drumurile marcate: majoritatea câmpurilor minate sunt împrejmuite și semnalizate, dar unele indicatoare sunt vechi. Trecerile din Anzi spre Argentina se închid pe vreme rea de iarnă, din iunie până în septembrie, iar o mașină închiriată are nevoie de permisiunea scrisă a firmei de închirieri pentru a trece frontiera, pe care Canada recomandă să o cereți cu trei până la cinci zile înainte; [ghidul nostru de intrare](chile/entry-chile) enumeră trecerile."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Oprește același autobuz de aeroport la ambele terminale din Santiago?",
-   "a": "Da. Centropuerto deservește atât terminalul intern (T1), cât și terminalul internațional (T2). Duratele de mai sus se referă la T2."
+   "q": "Cum ajung de la aeroportul din Santiago în centrul orașului?",
+   "a": "Luați autobuzul Centropuerto, CLP 2.500 dus: aproximativ 16 minute până la Pajaritos sau 48 până la Metro República, ambele pe Linia 1. Pentru taxi, plătiți la un ghișeu oficial din interiorul terminalului."
   },
   {
-   "q": "Pot lua metroul din Santiago direct de la terminal?",
-   "a": "Aceste drumuri de la aeroport folosesc un autobuz separat, înainte de a intra în Linia 1 la o stație din oraș."
+   "q": "Pot plăti metroul din Santiago cu un card bancar?",
+   "a": "Da. Porțile metroului acceptă carduri Visa și Mastercard contactless, inclusiv carduri emise în străinătate. Autobuzele cer un card bip! sau un cod QR din aplicația Red."
   },
   {
-   "q": "Este Calama baza pentru excursiile în deșert?",
-   "a": "Rezervați un transfer rutier spre San Pedro dacă excursia dumneavoastră pleacă din oază."
+   "q": "Să merg cu autobuzul sau să zbor la San Pedro de Atacama?",
+   "a": "Zburați. Santiago–Calama durează aproximativ 2 ore, apoi microbuzul Transfer Pampa aproximativ 1 oră și 15 minute; cel mai rapid autocar durează 21 de ore și 40 de minute."
   },
   {
-   "q": "Am nevoie de o mașină pentru a ajunge la Natales din Punta Arenas?",
-   "a": "Autobuzele interurbane leagă, de asemenea, cele două orașe. Potriviți orarul real cu ora sosirii dumneavoastră înainte de a rezerva."
+   "q": "Cum ajung la Torres del Paine între ianuarie și martie 2027?",
+   "a": "Zburați la Puerto Natales doar în zilele în care pista este deschisă, între 1 și 10 ianuarie, apoi mai ales în weekend. Altfel zburați la Punta Arenas și luați Bus-Sur de la aeroport, 3 ore și 15 minute, apoi autobuzul de parc de la 07:00."
+  },
+  {
+   "q": "Există tren de la Santiago spre sudul Chile?",
+   "a": "Doar până la Chillán, aproximativ 4 ore și 40 de minute de la Estación Central. Pentru lacuri, Chiloé și Patagonia, zburați."
+  },
+  {
+   "q": "Am nevoie de permis internațional de conducere în Chile?",
+   "a": "Pentru o ședere scurtă este acceptat permisul din țara dumneavoastră: 3 luni pentru un permis britanic cu fotografie și 90 de zile pentru unul canadian. Canada recomandă totuși să aveți la dumneavoastră un permis internațional de conducere."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Centropuerto · Stațiile autobuzului de aeroport",
-   "supports": "Stațiile autobuzului de aeroport, frecvență, estimări ale duratei călătoriei pe sensuri și prețuri pentru biletul deschis."
+   "label": "FlixBus Chile · Santiago–Puerto Montt",
+   "supports": "Aproximativ 1.039 km, minimum 13 ore și 20 de minute, de la CLP 22.599; plecări din Terminal San Borja și Terminal Sur."
   },
   {
-   "label": "Centropuerto · Înlocuirea punctului de plecare Los Héroes cu República",
-   "supports": "Înlocuirea punctului de plecare Los Héroes cu República."
+   "label": "FlixBus Chile · Santiago–Puerto Varas",
+   "supports": "Aproximativ 1.021 km, minimum 12 ore și 50 de minute, de la CLP 26.299, prima plecare de obicei în jur de 18:20."
   },
   {
-   "label": "Red Movilidad · Prețuri pentru autobuzul de adulți și pentru Metro/Tren Nos în funcție de oră și regulile pentru transferuri",
-   "supports": "Prețuri pentru autobuzul de adulți și pentru Metro/Tren Nos în funcție de oră și regulile pentru transferuri."
+   "label": "FlixBus Chile · Santiago–Calama",
+   "supports": "Aproximativ 1.560 km, minimum 21 de ore și 40 de minute, de la CLP 37.099."
   },
   {
-   "label": "LATAM Chile · Tarif de pornire Santiago–Calama în pesos chilieni",
-   "supports": "Tarif de pornire Santiago–Calama în pesos chilieni."
+   "label": "FlixBus Chile · Santiago–Valparaíso",
+   "supports": "Santiago (Pajaritos, Av. Los Pajaritos 3820, Maipú, lângă stația de metrou) până la Terminal Rodoviario Valparaíso; minimum 1 oră și 29 de minute; de la CLP 3.999 (5 decembrie 2026); bilete pe site, în aplicație sau la punctele de vânzare autorizate."
   },
   {
-   "label": "LATAM Chile · Tarif de pornire Calama–Santiago în pesos chilieni",
-   "supports": "Tarif de pornire Calama–Santiago în pesos chilieni."
+   "label": "Chile Travel · Valparaíso",
+   "supports": "Autobuze de la terminalele Alameda și Pajaritos, cu o durată de aproape 2 ore."
   },
   {
-   "label": "Chile Travel · Dealuri",
-   "supports": "Dealuri, cartiere, Mercado Central și aeroportul din Santiago."
+   "label": "Centropuerto · Orar și tarife ale autobuzului din aeroport",
+   "supports": "Bilet deschis valabil 90 de zile, CLP 2.500 dus și CLP 4.300 dus-întors; opriri la Pajaritos, USACH · Terminal Alameda, Estación Central și Metro República, lângă Linia 1; ziua, la fiecare 7–8 minute spre Pajaritos (aproximativ 16 minute de la T2) și la fiecare 10 minute spre USACH (34), Estación Central (40) și República (48); de la República la T2 aproximativ 45 de minute, de la Pajaritos la T2 aproximativ 26; adăugați aproximativ 5 minute de la T1 (zboruri interne); mai puține autobuze noaptea."
   },
   {
-   "label": "Chile Travel · Puncte de belvedere din port",
-   "supports": "Puncte de belvedere din port, funiculare (ascensores), cartiere de pe dealuri și accesul din Santiago."
+   "label": "Centropuerto · República înlocuiește Los Héroes",
+   "supports": "Plecarea din oraș a fost mutată de la Los Héroes la Metro República, Echaurren 16."
   },
   {
-   "label": "Chile Travel · San Pedro",
-   "supports": "San Pedro, saline, gheizere și legătura rutieră cu Calama."
+   "label": "Nuevo Pudahuel (operatorul aeroportului) · Taxiuri oficiale",
+   "supports": "Taxi Básico Oficial și Taxi Turismo Oficial, reglementate, 24 de ore din 24; plata la ghișeele din interiorul aeroportului înainte de cursă, fără taxe suplimentare în vehicul; îmbarcare într-o zonă restricționată pentru vehiculele acreditate."
   },
   {
-   "label": "Chile Travel · Faleza din Puerto Natales",
-   "supports": "Faleza din Puerto Natales, Peștera Mylodon, aeroportul sezonier și accesul rutier."
+   "label": "Nuevo Pudahuel (operatorul aeroportului) · Autobuze oficiale",
+   "supports": "Autobuzele oficiale Centropuerto și TurBus Aeropuerto, acesta din urmă spre și dinspre Terminal Alameda."
   },
   {
-   "label": "Chile Travel · Ghețarul Grey",
-   "supports": "Ghețarul Grey, traseele W și O și accesul din Natales și Punta Arenas."
+   "label": "Nuevo Pudahuel (operatorul aeroportului) · Microbuze oficiale",
+   "supports": "Operatori oficiali de microbuze: Cabify (microbuze comune sau exclusive, ghișee în aeroport), Transvip și WeTransport."
   },
   {
-   "label": "Chile Travel · Orașele de la Llanquihue",
-   "supports": "Orașele de la Llanquihue, Teatro del Lago și accesul de la aeroportul Puerto Montt."
+   "label": "Chile Travel · Cum te deplasezi prin Chile",
+   "supports": "Ghișee autorizate de transport la ieșirea din T2, după ridicarea bagajelor; terminalele din Santiago Alameda (Av. Libertador Bernardo O'Higgins 3570), Los Héroes, San Borja (fost Terminal Norte) și Santiago (fost Terminal Sur), cu destinațiile lor; Estación Central, la Av. Libertador Bernardo O'Higgins 3170, pe Linia 1; trenul Chillán–Estación Central, aproximativ 400 km, aproximativ 4 ore și 40 de minute, opriri la Rancagua, Talca și Linares; trenul Limache–Puerto; cardul bip! sau codul QR din aplicația Red."
   },
   {
-   "label": "Chile Travel · Casele pe piloni din Chiloé",
-   "supports": "Casele pe piloni din Chiloé, biserici, parcuri și accesul cu feribotul sau pe calea aerului."
+   "label": "Chile Travel · Santiago",
+   "supports": "Aeroport la 17 km de centru."
   },
   {
-   "label": "Transfer Pampa · Prețuri pe persoană pentru transferul la comun Calama–San Pedro, dus și dus-întors",
-   "supports": "Prețuri pe persoană pentru transferul la comun Calama–San Pedro, dus și dus-întors."
+   "label": "FCDO din Regatul Unit · Siguranță și securitate",
+   "supports": "Impostori în sala de sosiri, cu ecusoane, jachete și liste de prețuri; șoferi fără licență care cer CLP 5.000.000 în loc de 50.000 pe aparate de card ilizibile; plătiți la unul dintre cele două ghișee oficiale după vamă; rezervați taxiurile în avans; companii de taxi care se pot rezerva prin aplicații de transport; nu păstrați obiecte de valoare în compartimentele de bagaje ale autobuzelor; anvelope înțepate la mașinile închiriate și furturi la belvedere și în benzinării; permis britanic cu fotografie valabil 3 luni; pașaportul și cartea de turist în vehicul; drumuri principale asfaltate; drumuri cu taxă din ce în ce mai frecvente; câmpuri minate lângă frontierele cu Peru, Bolivia și Argentina, unele până la marginea șoselelor; închideri de frontieră în iarnă, din iunie până în septembrie; fără asigurare auto pe Rapa Nui."
   },
   {
-   "label": "CONAF · Bilet Valle de la Luna cumpărat în avans",
-   "supports": "Bilet Valle de la Luna cumpărat în avans, tarif general și sectoarele rezervației Los Flamencos."
+   "label": "Guvernul Canadei · Recomandări de călătorie pentru Chile",
+   "supports": "Hoți de buzunare în metroul din Santiago și în stațiile de autobuz, care distrag atenția; companii de taxi de încredere sau aplicații de transport; jefuirea pasagerilor adormiți în autobuzele interurbane, mai ales de la Calama la Antofagasta, San Pedro de Atacama sau Santiago; furturi după înțeparea anvelopelor la mașinile închiriate în Valparaíso și Santiago; permis canadian până la 90 de zile, cu recomandarea unui permis internațional de conducere; toleranță zero pentru băut și condus; fără viraj la dreapta pe roșu, dacă nu este indicat; autorizație scrisă pentru o mașină închiriată în străinătate cu 3 până la 5 zile înainte; fără asigurare auto pe Insula Paștelui; pericole pe drumurile secundare și de munte; punctele de frontieră cu Argentina închise iarna, din iunie până în septembrie."
   },
   {
-   "label": "FlixBus Chile · Durata minimă indicată de operator pentru Santiago–Valparaíso",
-   "supports": "Durata minimă indicată de operator pentru Santiago–Valparaíso, distanța, prețul de pornire și adresele terminalelor."
+   "label": "Ministerul Federal de Externe al Germaniei · Recomandări de călătorie și siguranță pentru Chile",
+   "supports": "Nu puneți niciodată bagajul de mână în portbagajul de deasupra din autobuzele de lung parcurs; după o (presupusă) pană, mergeți mai departe până la o benzinărie; trenuri din Santiago doar spre sud, până la Chillán; accidente grave de mașini și autobuze, mai ales în nord; permisul german este recunoscut până la 90 de zile, recomandată o traducere în spaniolă sau un permis internațional. Accidente grave de mașini și autobuze, mai ales în nord, provocate de viteză și oboseala șoferilor."
   },
   {
-   "label": "Buses Transantin · Durata medie publicată Santiago–Valparaíso",
-   "supports": "Durata medie publicată Santiago–Valparaíso."
+   "label": "France Diplomatie · Conseils aux voyageurs, Chili",
+   "supports": "Creștere puternică a furturilor la aeroportul și în autogara din Calama, vigilență extremă acolo și în autobuze; anvelope înțepate la mașinile închiriate: rămâneți în vehicul, sunați la firma de închirieri, refuzați ajutorul străinilor; răul acut de munte poate provoca pierderea bruscă a controlului asupra vehiculului."
   },
   {
-   "label": "Chile Travel · Disponibilitatea pistei din Puerto Natales și perioadele de restricții, pe date, din ianuarie până în martie 2027",
-   "supports": "Disponibilitatea pistei din Puerto Natales și perioadele de restricții, pe date, din ianuarie până în martie 2027."
+   "label": "Metro de Santiago · Program și tarife",
+   "supports": "Luni–vineri 06:00–23:00, sâmbătă 06:30–23:00, duminica și în sărbători 07:30–23:00; tarife CLP 895, 815 și 735, în funcție de intervalul orar."
   },
   {
-   "label": "SKY Airline · De la Santiago la Puerto Natales",
-   "supports": "Calendar lunar al tarifelor, inclusiv iunie și iulie 2027. Tarifele provin din căutări recente, iar disponibilitatea depinde de data zborului."
+   "label": "Red Movilidad · Tarife",
+   "supports": "Metro și Tren Nos CLP 735 (06:00–06:59, 20:45–23:00), CLP 815 (zile lucrătoare 09:00–17:59 și 20:00–20:44, weekenduri și sărbători), CLP 895 (07:00–08:59, 18:00–19:59); autobuz CLP 795; card bip! sau QR din aplicația Red sau din aplicația BancoEstado; până la două schimbări în 120 de minute, în aceeași direcție, fără a repeta liniile de autobuz."
   },
   {
-   "label": "LATAM · De la Santiago la Puerto Natales",
-   "supports": "Zboruri directe anunțate Santiago–Puerto Natales, inclusiv date care cad în perioada publicată de închidere a aerodromului."
+   "label": "Red Movilidad · Cardul bip!",
+   "supports": "Încărcări de la CLP 1.000 până la CLP 25.500; vândut și încărcat la ghișeele Metro și Tren Nos, Centro bip! și Puntos bip!; realimentări la distanță validate la un totem."
+  },
+  {
+   "label": "Red Movilidad · Carduri contactless în metrou",
+   "supports": "Plată contactless cu Visa și Mastercard la porțile Metro și Tren Nos, inclusiv cu carduri emise în străinătate."
+  },
+  {
+   "label": "Chile Travel · Centrul istoric",
+   "supports": "Stațiile Plaza de Armas (Liniile 3 și 5) și Bellas Artes (Linia 5)."
+  },
+  {
+   "label": "Chile Travel · Lastarria și Bellas Artes",
+   "supports": "Stațiile Universidad Católica (Linia 1) și Bellas Artes (Linia 5)."
+  },
+  {
+   "label": "Chile Travel · Sky Costanera",
+   "supports": "Stația Tobalaba, pe Liniile 1 și 4."
+  },
+  {
+   "label": "Geysers del Tatio · Cum se ajunge",
+   "supports": "Zbor Santiago–Calama de aproximativ 2 ore cu LATAM, Sky Airline și JetSMART."
+  },
+  {
+   "label": "SKY Airline · Tarife Santiago–Calama",
+   "supports": "Dus-întors la tariful Basic CLP 83.980 pentru 16–20 decembrie 2026 (consultat la 2 decembrie 2026, comun cu ghidul costului călătoriei); fiecare pereche de date are preț separat; tariful Basic include doar geanta de mână."
+  },
+  {
+   "label": "SKY Airline · Lista de prețuri a produselor",
+   "supports": "Zboruri interne: bagaj de cabină de până la 25x35x55 cm de la USD 16 (USD 32 în cealaltă coloană); primul bagaj de cală de 23 kg de la USD 22 la rezervare și USD 39."
+  },
+  {
+   "label": "Chile Travel · Pista Natales în ianuarie–martie 2027",
+   "supports": "Operare parțială între 1 ianuarie și 31 martie 2027, operare normală între 1 și 10 ianuarie, apoi mai ales vineri–duminică sau sâmbătă–duminică; zilele deschise și închise sunt listate, închis între 29 și 31 martie; aeroportul Punta Arenas funcționează normal tot anul, cu zboruri zilnice de la Santiago."
+  },
+  {
+   "label": "Chile Travel · Puerto Natales",
+   "supports": "Pistă la 15 minute de centru, cu zboruri sezoniere de la Santiago."
+  },
+  {
+   "label": "Chile Travel · Rapa Nui",
+   "supports": "Acces doar prin aeroportul Mataveri, cu un zbor direct exclusiv de la Santiago, 5 ore și 30 de minute, 3.700 km."
+  },
+  {
+   "label": "Chile Travel · Condiții de intrare și viză",
+   "supports": "FUI pentru Rapa Nui în cele 48 de ore dinaintea zborului și bilet de întoarcere în termen de 30 de zile."
+  },
+  {
+   "label": "Mahinatur · Închirieri auto pe Rapa Nui",
+   "supports": "CLP 80.000 pe 24 de ore pentru un Suzuki Jimny 4x4, livrat cu rezervorul plin."
+  },
+  {
+   "label": "Chile Travel · San Pedro de Atacama",
+   "supports": "Aeroportul Calama la 100 km pe Ruta 23; aeroportul Antofagasta la 315 km, 4 ore."
+  },
+  {
+   "label": "Transfer Pampa · Transferuri Calama–San Pedro",
+   "supports": "CLP 17.900 dus și CLP 34.000 dus-întors de persoană; un obiect de mână și un bagaj suplimentar; întâlnire după ridicarea bagajelor, cu rezervarea validată la ghișeu; aproximativ 1 oră și 15 minute; fără serviciu regulat pentru sosirile de la 21:15 până înainte de 06:25, doar privat; la întoarcere pleacă din San Pedro cu 3 h 30 înainte de un zbor intern și cu 5 h înainte de unul internațional."
+  },
+  {
+   "label": "Chile Travel · Valle de la Luna",
+   "supports": "La 15 km de San Pedro, pe Ruta 23."
+  },
+  {
+   "label": "Chile Travel · Gheizerele Tatio",
+   "supports": "80 km și 1 oră și 30 de minute pe Ruta B-245, un drum de pietriș."
+  },
+  {
+   "label": "KAYAK · Închirieri auto la aeroportul El Loa din Calama",
+   "supports": "Mașini mici de obicei în jur de USD 31 pe zi; SUV-urile, cea mai populară clasă, la USD 46 pe zi în medie."
+  },
+  {
+   "label": "KAYAK · Închirieri auto la aeroportul din Santiago",
+   "supports": "Mașini mici de obicei în jur de USD 25 pe zi."
+  },
+  {
+   "label": "Chile Travel · Puerto Varas și Frutillar",
+   "supports": "Zboruri de la Santiago la El Tepual 1 oră și 45 de minute; Puerto Varas la 22 km și 30 de minute, Frutillar la 40 km și 50 de minute."
+  },
+  {
+   "label": "Chile Travel · Chiloé",
+   "supports": "Zboruri de la Santiago la Mocopulli, în Castro, 2 ore; alternativă prin El Tepual și bacul de la Pargua; cu autobuzul până la Castro aproximativ 14 ore, inclusiv traversarea."
+  },
+  {
+   "label": "Naviera Cruz del Sur · Traversarea Pargua–Chacao",
+   "supports": "Bacurile Pargua–Chacao 24 de ore din 24, 365 de zile pe an; mașină, SUV sau break CLP 16.000."
+  },
+  {
+   "label": "Chile Travel · Punta Arenas",
+   "supports": "Aeroportul Presidente Carlos Ibáñez del Campo, cu zboruri directe de la Santiago, la 20 km de centru."
+  },
+  {
+   "label": "Bus-Sur · Rute și orare",
+   "supports": "Punta Arenas–Puerto Natales zilnic, 3 h 15 m, de la CLP 11.000, legătură cu aeroportul Punta Arenas la toate plecările; sezon înalt (septembrie–aprilie) plecări de la 07:00 la 21:00 (21:00 din octombrie), sezon scăzut (mai–august) de la 07:00 la 19:00; Natales–Torres del Paine septembrie–aprilie, CLP 18.000 un tronson, CLP 30.000 spre sau dinspre Grey, transferuri interne CLP 5.000 sau 10.000 vândute la birouri, nu online; întoarceri din Laguna Amarga la 11:00 (din noiembrie), 15:00 și 20:15, sosire în Natales în jur de 17:05 sau 21:30; Natales–El Calafate tot anul, aproximativ 6 ore, de la CLP 40.000, sosirea poate varia în funcție de formalitățile de frontieră."
+  },
+  {
+   "label": "Chile Travel · Torres del Paine",
+   "supports": "Ghețarul Grey, traseele W și O și accesul dinspre Natales și Punta Arenas."
+  },
+  {
+   "label": "Unitatea pentru Pasaje de Frontieră a Ministerului de Interne · Trecerea Los Libertadores",
+   "supports": "Complexul Los Libertadores: toate vehiculele, 3.220 m deasupra nivelului mării, Ruta 60 CH, cel mai apropiat oraș Los Andes."
+  },
+  {
+   "label": "Cabify · Tarife Santiago",
+   "supports": "Categoriile disponibile în Santiago includ Cabify Taxi; tarifele de bază sunt cele reglementate de Ministerul Transporturilor și Telecomunicațiilor."
+  },
+  {
+   "label": "Buses Cruz del Sur · Pagina principală",
+   "supports": "Plecări din Santiago de la propria platformă din Terminal Los Héroes; rute spre Temuco, Valdivia, Osorno, Puerto Montt, Ancud și Castro; terminale și birouri de bilete proprii în Ancud, Castro și Quellón; autobuze cu două etaje. Leagă Santiago de Chiloé din 1958."
+  },
+  {
+   "label": "Andesmar · Autocare",
+   "supports": "Mendoza–Santiago și alte rute spre Santiago de Chile; scaune semi-cama care se înclină până la 140° și scaune ejecutivo până la 160°."
+  },
+  {
+   "label": "Buses Ahumada · Serviciul internațional",
+   "supports": "Serviciul internațional Santiago–Mendoza; pașaport valabil obligatoriu; până la 2 bagaje de 23 kg în cală și 1 geantă de mână; rambursări până cu 4 ore înainte de plecare, cu o taxă de 10%."
+  },
+  {
+   "label": "Unitatea pentru Pasaje de Frontieră a Ministerului de Interne · Închiderea Los Libertadores",
+   "supports": "Sistemul Cristo Redentor închis din cauza zăpezii acumulate la Los Libertadores, fără dată stabilită de redeschidere; Jama, Pino Hachado și Cardenal Antonio Samoré funcționează."
+  },
+  {
+   "label": "Naviera Austral · Rute",
+   "supports": "Rutele Puerto Montt–Chaitén, Castro–Chaitén și Quellón–Chaitén, dintre șapte rute și 18 porturi din sudul Chile."
   }
  ],
  "airport": {
   "name": "Aeroportul Internațional Arturo Merino Benítez",
-  "onward": "Centropuerto leagă aeroportul de Pajaritos și República."
+  "onward": "Centropuerto leagă ambele terminale de Linia 1 a metroului la Pajaritos, USACH, Estación Central și República."
  },
  "photos": {
   "transport-chile-1": {
-   "alt": "Un tren de călători lângă stația Puerto din Valparaíso",
-   "caption": "Un tren de călători lângă stația Puerto din Valparaíso."
+   "alt": "Un tren de pasageri lângă stația Puerto din Valparaíso",
+   "caption": "Un tren de pasageri lângă stația Puerto din Valparaíso."
   },
   "transport-chile-2": {
-   "alt": "Peroanele de autobuz de la Lo Ovalle din Santiago",
-   "caption": "Peroanele de autobuz de la Lo Ovalle din Santiago."
+   "alt": "Peroanele de autobuz de la Lo Ovalle, în Santiago",
+   "caption": "Peroanele de autobuz de la Lo Ovalle, în Santiago."
   },
   "transport-chile-3": {
-   "alt": "Sala pentru pasageri a aeroportului din Santiago",
-   "caption": "Sala pentru pasageri a aeroportului din Santiago."
+   "alt": "Sala pasagerilor de la aeroportul din Santiago",
+   "caption": "Sala pasagerilor de la aeroportul din Santiago."
   },
   "transport-chile-4": {
    "alt": "Exteriorul gării Puerto din Valparaíso",
@@ -172,10 +343,8 @@
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }
