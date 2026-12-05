@@ -1,163 +1,402 @@
 {
  "lang": "hu",
  "source": "transport-peru",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Közlekedés Peruban",
  "province": "Lima",
  "title": "Perui közlekedés: Lima repülőtere, éjszakai buszok és a cuscói vonat",
- "description": "Vesse össze a Limát és Arequipát összekötő repülést és buszozást, és keresse meg a megfelelő buszos vagy vasúti felszállóhelyet a Cuscóból a Machu Picchuhoz vezető útra.",
- "searchIntent": "Vesse össze a Limát és Arequipát összekötő repülést és buszozást, és keresse meg a megfelelő buszos vagy vasúti felszállóhelyet a Cuscóból a Machu Picchuhoz vezető útra.",
- "intro": "Mielőtt beárazná a Lima–Arequipa utat, válassza ki a busz menetirányát. A Machu Picchu esetében a belépési időből kiindulva tervezzen visszafelé a felfelé tartó buszon, a vonaton és az esetleges cuscói közúti csatlakozáson át.",
- "answer": "A Cruz del Sur Limából Arequipába 17 óra 15 perc és 20 óra közötti menetidőt közöl, 142 PEN-től. Arequipából Limába 16 óra 35 perc és 18 óra 50 perc közötti menetidőt ad meg 132 PEN-től. A Machu Picchu felé a cuscói indulás a vonathoz tartó busszal kezdődhet.",
- "duration": "A déli buszra számoljon egy teljes éjszakai utat és mindkét végponton elegendő időt",
- "base": "Déli útvonalra Lima és Arequipa, a vasúthoz Cusco vagy Ollantaytambo",
- "season": "A PeruRail januártól áprilisig másként kapcsolja be Cuscót a járataiba.",
+ "description": "Közlekedés Peruban: belföldi járatok, a limai repülőtéri busz és taxik, nappali távolsági buszok, a Machu Picchu-vonatok, a Szent-völgy és Puno, árakkal és menetidőkkel.",
+ "searchIntent": "Hogyan közlekedjen Peruban: belföldi járatok, a limai repülőtéri busz és taxik, nappali Cruz del Sur-buszok, a Machu Picchu-vonatok, a Szent-völgy és a Punóba vezető út, árakkal és menetidőkkel.",
+ "intro": "Peru hosszú ország, mintha a végére állították volna. Lima a Csendes-óceán partján fekszik, Cusco 3399 méteren, Puno pedig 3800 méter felett, és a köztük futó utak 4300 méternél magasabb hágókon kapaszkodnak át. A legtöbb látogató a hosszú szakaszokat repülőgéppel teszi meg, vonattal megy a Machu Picchuhoz, a távolsági buszokat pedig rövid, nappali utakra tartogatja.",
+ "answer": "Lima, Cusco és Arequipa között repüljön: a LATAM, a SKY és a JetSMART körülbelül 1 óra 15 perc alatt ér oda, míg a távolsági busszal éjszakán át 17-24 órát tart az út. A limai repülőtérről az Airport Express óránként indul 07:00 és 22:00 között, négy mirafloresi megállóba, kettő vagy több utasnak **S/15** fejenként; a többi órában az érkezési csarnokban lévő hivatalos pultoknál vegyen taxit. A Machu Picchuhoz előbb a belépőjegyet vegye meg, csak utána a vonatjegyet: az Inca Rail Ollantaytambóból egy útra **USD 62**-től indul. A távolsági buszokat nagy társaságokkal, nappali rövid utakra használja, és nemzetközi repülőút előtt hagyjon egy tartalék éjszakát.",
+ "duration": "Hosszú szakaszokra repüljön; a nappali távolsági buszra vagy a Cusco–Puno útra számoljon egy egész napot",
+ "base": "Lima a repülőjáratokhoz és a déli tengerparti buszokhoz; Cusco vagy Ollantaytambo a Machu Picchu-vonatokhoz",
+ "season": "Januártól áprilisig a PeruRail minden Cuscóba induló vagy onnan érkező járata busszal kezdődik vagy végződik; az Egyesült Királyság az esős évszakot novembertől májusig tartja.",
  "keywords": [
   "Közlekedés Peruban",
-  "perui utazás",
-  "közlekedés Peruban"
+  "utazás Peruban",
+  "peru közlekedés"
  ],
  "sections": [
   {
-   "title": "Találkozzon a fuvarjával a limai repülőtéren",
+   "title": "Hosszú szakaszok repülővel",
    "paragraphs": [
-    "Az Airport Express Lima négy mirafloresi megállót szolgál ki, köztük a Larcomarral szembeni Marriottot és a Kennedy parkot. A Lima Airport Partners egy utasnak 20 PEN-es jegyet, legalább két főtől fejenként 15 PEN-es csoportos ajánlatot közöl. Menetirányának megfelelően a repülőtér Airport Express hivatkozásán foglaljon. Az AeroDirecto külön közforgalmú buszjárat. Ha a szállás a megállókon túl van, a busz és a taxi összevetésénél az utolsó szakaszt is számolja hozzá.",
-    "Késői érkezéshez a poggyászcsarnok előtti pultnál vegyen igénybe engedéllyel működő taxit, vagy szállodájával egyeztessen fuvart. Az Egyesült Királyság a Jorge Chávez repülőtéren és a buszpályaudvarokon magukat taxisofőrnek kiadó bűnözőkre figyelmeztet. A qp Hotels Lima saját mirafloresi szállására mintegy 45 PEN-re becsüli a repülőtéri taxiutat."
+    "A LATAM, a SKY és a JetSMART repül Lima–Cusco és Lima–Arequipa útvonalon, mindkettő körülbelül 1 óra 15 perc a levegőben; a Lima–Juliaca járat, amely Puno és a Titicaca-tó repülőtere, körülbelül 1 óra 40 percig tart.",
+    "Ez a két fő útvonal jellemző KAYAK-jegyára amerikai dollárban:",
+    "| Útvonal | A levegőben | Jellemző jegyár | Légitársaságok |\n|---|---|---|---|\n| Lima–Cusco | kb. 1 óra 15 perc | USD 89–128 oda-vissza | LATAM, SKY, JetSMART |\n| Lima–Arequipa | kb. 1 óra 15 perc | USD 104–156 oda-vissza, USD 63–114 egy útra | LATAM, SKY, JetSMART |",
+    "A SKY alapjegye csak egy kézitáskát tartalmaz, ezért a légitársaságok összehasonlítása előtt adja hozzá a feladott poggyászt. A Cuscóba szóló járatot akkor foglalja le, amikor a Machu Picchu-i időpontja már biztos, és vigye magával az útlevelét: a belföldi járatokra és a távolsági buszokra csak az az utas szállhat fel, aki fel tudja mutatni, az elveszett útlevélről szóló rendőrségi jegyzőkönyv nem számít, a Cruz del Sur pedig külföldi utast csak az eredeti útlevéllel szállít fel, másolattal vagy telefonos fényképpel nem. A limai repülőtér termináljába csak jeggyel rendelkező utas léphet be. Az arequipai repülőtéren, amely 8 km-re van a központtól, több mint 80 sofőr vár a főcsarnokban három engedélyezett egyesületben. A Juliacába tartó járatokról a [Puno-útmutatónk](peru/puno-and-lake-titicaca) szól."
    ]
   },
   {
-   "title": "Válasszon menetirányt a déli buszhoz",
+   "title": "A limai repülőtér: a busz, a taxipultok és a késői leszállás",
    "paragraphs": [
-    "A Cruz del Sur útvonaloldalain az alábbi árak és menetidők szerepelnek, a végleges ár a dátumtól és az elérhetőségtől függ. A Lima–Arequipa busz három köztes megállót érint, ára 142 PEN-től indul. Visszafelé két megálló van, az ár 132 PEN-től indul. Mindkét irányban Evolution és Suite ülőhelyek választhatók. Limában a Terminal Javier Pradót keresse, címe Avenida Javier Prado Este 1109, La Victoria. Arequipában a Terrapuerto az Avenida Arturo Ibáñezen van, B pavilon, 23–27. egység. Az online értékesítés egy órával indulás előtt lezárul. A pályaudvarra indulás előtt 30 perccel érkezzen meg.",
-    "A LATAM Limából Arequipába 69,24 USD-től hirdet jegyet. A busszal való összevetés előtt adja hozzá a poggyászt és mindkét végponton a transzfert. Ha oda repül, az első napból több marad Arequipára, a visszaúti busz pedig kivált egy szállodai éjszakát. Az útvonal minden indulása érinti az éjszakát. Kanada az éjszakai buszozás kerülését javasolja, a brit tanácsok szerint lehetőleg kerülni kell az éjszakai utazást, Németország pedig Ica és Arequipa körül távolsági buszok elleni alkalmi éjszakai rablásokat jelez. Ha követi e tanácsokat, repüljön."
+    "A Jorge Chávez repülőtér Callaóban van, Mirafloresből közúton 50-70 percre. Az Airport Express Lima, a repülőtér hivatalos busza, óránként indul 07:00 és 22:00 között, és megáll a Larcomarral szemben a Malecón de la Reserván, az Avenida José Larco és a San Martín sarkán lévő turisztikai információs központnál, a Parque Kennedynél (Diagonal és Berlín) és az Avenida José Pardón a Jorge Chávez utcánál. Egy ülés egyedül S/20, kettő vagy több utasnak fejenként S/15, a poggyásszal együtt, a 2-es és 3-as kijárat melletti pultoknál vagy online. Visszaúton a társaság belföldi járat előtt négy órával, nemzetközi járat előtt hat órával javasolja a felszállást.",
+    "A többi órában az érkezési csarnokokban lévő hivatalos pultoknál vegyen taxit, amelyeket a Taxi Green, a Taxi Directo és a Taxi 365 működtet: a munkatársak egy zárt parkolóban kísérik el az autókhoz, és a Taxi Green körülbelül S/60-t kér Mirafloresig. Az Egyesült Királyság figyelmeztet, hogy bűnözők taxisofőrnek és túraszervezőnek adják ki magukat a repülőtéren és a buszpályaudvarokon, és azt tanácsolja, hogy ne állítson meg taxit az utcán: itt és minden városban kizárólag hivatalos pultoknál, egy fuvarmegosztó alkalmazáson keresztül vagy a szállodája által rendelt autóval utazzon. A poggyászkiadó melletti iPerú-pult megmondja, mely cégek biztonságosak, és mennyibe kerülhet az út.",
+    "Ha 22:00 után száll le, vagy hajnalban indul a gépe, a terminál közelében töltött éjszaka megspórol két átkelést a városon; a [limai szálláshely-útmutatónk](peru/where-to-stay-lima) megnevezi az ottani szállodákat."
    ]
   },
   {
-   "title": "Cuscóból indulva olvassa el a vonatjegy buszos részét",
+   "title": "Közlekedés Limában: a Metropolitano, az alkalmazások és a taxik",
    "paragraphs": [
-    "A PeruRail Expedition, Vistadome és Vistadome Observatory kombinált járatain busz indul a cuscói Wanchaqból az ollantaytambói vagy pachari vonathoz. Januártól áprilisig a PeruRail valamennyi Cuscóból induló vagy oda érkező Machu Picchu-járata buszt és vonatot is használ. Egyes indulások egész évben így közlekednek.",
-    "Az Inca Rail cuscói busza az Avenida El Sol 843 alól indul Ollantaytambóba. A Plaza de Armason lévő másik cuscói értékesítőhely jegyet árul, de onnan nem indul járat."
+    "A Metropolitano, Lima gyorsbuszvonala, saját sávban halad Barranco Bulevar megállójától és Miraflores Ricardo Palma megállójától a történelmi központ szélén lévő Jirón de la Unión felé. Fizessen újratölthető Metropolitano-kártyával vagy Lima Passszal; egy törzsvonali út S/3,20. A [limai útmutatónk](peru/lima) bemutatja a látnivalókat mindkét végén.",
+    "A taxikban nincs taxióra: az árat szálljon be előtt egyeztesse, legyen Önnél apró, mert a sofőröknek gyakran nincs visszaadni valójuk, és az úti célnál fizessen. Egy szabályos taxi rendszáma elöl, hátul és mindkét oldalán fel van festve, belül pedig a sofőr fényképes akkreditációja látható."
    ]
   },
   {
-   "title": "Hagyjon rá időt Machu Picchu Pueblo és a bejárat között",
+   "title": "Távolsági buszok: nappali utak a nagy társaságokkal",
    "paragraphs": [
-    "A vonatok Machu Picchu Pueblóig járnak. A PeruRail a CONSETTUR jegypultját az Avenida Hermanos Ayaron, a Puente Ruinas előtt jelzi. Útmutatója szerint a CONSETTUR külföldi felnőttjegye egy útra 12 USD, oda-vissza 24 USD. Irányonként körülbelül 30 percet számoljon a buszozásra. A PROMPERÚ szerint a CONSETTUR vagy a San Antonio de Torontoy buszához érdemes a lelőhelyi belépés előtt egy órával már a buszállomáson lennie. Gyalogos feljutáshoz a belépés előtt két órával javasolja az indulást.",
-    "A PeruRail a vasúti utazást értékesíti. Az Expedition és Vistadome jegyek sem a felfelé tartó buszt, sem a régészeti belépőt nem tartalmazzák. Vigye a külön visszaigazolásokat, és a belépési időtől visszafelé tervezzen."
+    "Németország azt tanácsolja, hogy ahol lehet, nappal utazzon busszal, és csak a nagyobb országos társaságokkal, például a Cruz del Sur, a Peru Hop, az Oltursa és az Excluciva járataival. A Cruz del Sur limai terminálja az Avenida Javier Prado Este 1109 alatt van La Victoriában, napi 24 órában nyitva; Arequipában a Terrapuertót használja az Avenida Arturo Ibáñezen, Cuscóban pedig a Terminal Terrestrét. Az online jegyértékesítés egy órával az indulás előtt lezárul, a társaság pedig azt kéri, hogy 30 perccel korábban érkezzen.",
+    "A Cruz del Sur látogatók számára fő útvonalai, soles-ben megadott kezdő árakkal:",
+    "| Útvonal | Menetidő | Ár (-tól) | Indulások |\n|---|---|---:|---|\n| Lima–Paracas | 3 órától 4 óra 45 percig | S/60 | 04:00-tól 13:30-ig |\n| Lima–Ica | 3 óra 40 perctől 6 óra 5 percig | S/60 | 02:00-tól 23:30-ig |\n| Lima–Arequipa | 17 óra 15 perctől 20 óráig | S/142 | 06:55-től 19:30-ig, mind éjszakai |\n| Arequipa–Lima | 16 óra 35 perctől 18 óra 50 percig | S/132 | 11:00-tól 22:45-ig, mind éjszakai |\n| Arequipa–Cusco | 10 órától 10 óra 40 percig | S/90 | 19:00-tól 22:30-ig, mind éjszakai |\n| Lima–Cusco | 21 óra 30 perctől 23 óra 45 percig | S/190 | 12:45-től 16:45-ig, mind éjszakai |",
+    "Csak a déli tengerparti, Paracasba és Icába vezető utak alkalmasak nappali útnak. A hosszú útvonalakon az Egyesült Királyság szerint gyakoriak a buszbalesetek, különösen éjszaka, és azt tanácsolja, hogy ha lehet, kerülje az éjszakai utazást; Németország pedig éjszakai rablásokról számol be az Ica, Arequipa és Puno környékén az országúti buszokon. Ezért Lima–Arequipa, Lima–Cusco és Arequipa–Cusco útvonalon repüljön, Punóba pedig nappal érkezzen, ahogyan az alábbi szakasz leírja."
    ]
   },
   {
-   "title": "Hagyjon tartalékot az utolsó csatlakozásra",
+   "title": "Cuscótól a Machu Picchuig: vonatok, felszállóhelyek és a busz felfelé",
    "paragraphs": [
-    "Útlezárások és tüntetések zavarhatják a közlekedést. Hosszú buszútnál az utolsó limai éjszakát az út utánra tegye. Fennakadás után erősítse meg a járatot a szolgáltatóval, és a továbbrepülést ne egy optimista, aznapi érkezésre alapozza."
+    "A Machu Picchu Pueblóba, a fellegvár alatti vasúti városkába nem vezet közút. Az Inca Rail naponta legfeljebb hat vonatot indít Ollantaytambóból, a Szent-völgyből, az elsőt 06:40-kor; az út 1 óra 20 perctől 1 óra 45 percig tart, egy útra a The Voyager osztályon USD 62-től, a The 360° vagy a The Prime osztályon USD 79, a First Classon USD 292, ez az egyetlen osztály, amelynek ára a felfelé tartó buszt is tartalmazza. A Cuscóból induló busz-vonat szolgáltatása az Avenida El Sol 843-ból indul, 3 óra 50 perctől 5 óra 25 percig tart, és USD 75-től kapható. A PeruRail a 2026. májustól decemberig érvényes menetrendje szerint naponta 15 vonatot indít Ollantaytambóból 05:05 és 21:00 között, Expedition, Vistadome és Vistadome Observatory osztályon, a dátumtól és a megmaradt helyektől függően változó árakon. Cuscói járatai a piaccal szemben lévő San Pedro állomásról, a gépkocsival 20 percre lévő Poroyból, vagy az Avenida Pachacútecen lévő Wanchaq állomásról induló busszal érhetők el; januártól áprilisig a PeruRail minden Cuscóba induló vagy onnan érkező járata ezzel a busszal kezdődik vagy végződik.",
+    "Machu Picchu Pueblo az Urubamba folyó mellett fekszik, ahol a magas Andok az amazóniai erdőbe megy át, és a vasút a Szent-völgyön halad lefelé, hogy odaérjen: az Inca Rail The Voyagerje és a PeruRail Vistadome kocsija panorámaablakos, az Inca Rail The 360°-a pedig nyitott, kilátókocsival egészül ki. Mindkét társaság egy, legfeljebb 8 kg-os poggyászt enged a fedélzetre, a PeruRail ezt 55 x 35 x 25 cm-re korlátozza; az Inca Rail a bőröndöket az ollantaytambói állomáson, a PeruRail a saját állomásain őrzi, díjmentesen. A jegy tartalmazza az útlevele számát, és felszálláskor be kell mutatnia az útlevelet; a PeruRail áprilistól novemberig egy hónappal korábbi vásárlást javasol. Cusco központjából a PeruRail taxiárakat ad meg: S/5-8 a San Pedróig, S/7-10 a Wanchaqig és S/25-30 a Poroyig, jelzi, hogy az InDriver és az Uber működik Cuscóban, és azt kéri, hogy indulás előtt 30 perccel legyen az állomáson.",
+    "A hagyományos vonatjegyek sem a felfelé tartó buszt, sem a belépőt nem tartalmazzák. A CONSETTUR pultja az Avenida Hermanos Ayaron van, az állomástól két perc sétára, és egy külföldi felnőtt a 25-30 perces útért egy útra USD 12-t, oda-vissza USD 24-t fizet. A buszmegállóban a belépési ideje előtt egy órával legyen ott, vagy két órával előtte induljon gyalog. Kerülje a Santa Teresa-i vízerőművön át vezető utat: Németország gyakori buszbalesetekről számol be burkolatlan hegyi útjain, és a vonatot nevezi biztonságosabb módnak. A [Machu Picchu-útmutatónk](peru/machu-picchu) a belépőjegyet és a körútvonalakat írja le."
+   ]
+  },
+  {
+   "title": "A Szent-völgy: autó, vonat vagy colectivo",
+   "paragraphs": [
+    "Pisac 32 km-re van Cuscótól, Urubamba a Chinchero felé vezető úton 62 km, körülbelül egy óra, Ollantaytambo 82 km, körülbelül 1 óra 45 perc. A taxi vagy a szállodán át rendelt sofőr körülbelül S/50-ba kerül Pisacig, S/50-65-be Urubambáig és S/70-85-be Ollantaytambóig.",
+    "A PeruRail Cuscóból Ollantaytambóba is indít vonatokat, amelyek ott megállnak, és nem mennek tovább a Machu Picchuhoz: 05:40-kor busz indul Wanchaqból a Poroyból 06:40-kor induló vonathoz, amely 08:22-kor érkezik; a San Pedro állomásról 07:30-kor indul vonat, amely 10:22-kor ér oda; az esti vonat 19:08-kor indul Ollantaytambóból, és 21:52-kor ér a San Pedro állomásra.",
+    "A Pisacba menő colectivók, buszok és kisbuszok a Calle Puputiról indulnak, Cusco központjától 15 percre, S/4-7-ért, az Urubambába, Pacharba és Ollantaytambóba tartó közös furgonok pedig az Avenida Grauról. Franciaország lebeszél a nem hivatalos közlekedésről, megnevezve a közös taxikat és a rossz állapotú, túlzsúfolt kisbuszokat, ezért válassza a taxit vagy a vonatot. A [Szent-völgy útmutatónk](peru/sacred-valley) megtervezi a napokat és az odautat."
+   ]
+  },
+  {
+   "title": "Puno, a tó és Bolívia nappal",
+   "paragraphs": [
+    "A juliacai repülőtér közúton körülbelül egy órára van Punótól. Engedéllyel rendelkező taxik várnak kint, a Puno Tours privát transzfere Puno központjába autónként USD 37, legfeljebb három utasnak, vagy USD 45 egy furgonra, legfeljebb hat utasnak.",
+    "Cuscótól, amely 389 km-re van, két nappali járat teszi az utat látnivalókkal teli nappá. A Turismo Mer Ruta del Sol buszja naponta közlekedik mindkét irányban 07:00-tól 17:30-ig, USD 49-től, kétnyelvű vezetővel, megállókkal a pukarai múzeumnál, a 4335 méteres La Raya-hágónál, Raqchinál és Andahuaylillasnál, valamint svédasztalos ebéddel. A PeruRail Titicaca-vonata körülbelül 10 óra 30 perc alatt teszi meg az utat, étkezéssel a fedélzeten, és legfeljebb 23 kg-os bőröndöt vihet; a 2026. májustól decemberig érvényes menetrend szerint a cuscói Wanchaq állomásról szerdán, pénteken és vasárnap, Punóból pedig hétfőn, csütörtökön és szombaton indul, 07:50-kor, és 18:20-kor érkezik. Arequipából, amely 325 km-re van, a Colca-kanyon felé menjen: Chivay Arequipától közúton 151 km, körülbelül 3 óra. A Puno Tours kétnapos Colca-túrája (USD 80-tól) Arequipa helyett Punóban is véget érhet, fejenként USD 30 felárral, a második napon ebéd után indulva Chivayból, és körülbelül 19:00-kor érkezve Puno buszpályaudvarára; vagy bármely colcai látogatás után a 4M Express turistabusza 13:00-kor indul Chivayból, és 19:00 és 19:45 között ér Puno központjába, USD 54-ért.",
+    "Bolívia egy órával előrébb jár Perunál, és a Puno Tours reggeli buszai nappal lépik át a határt: Copacabanába a Kasani határállomáson át, 07:00-kor indulva és bolíviai idő szerint 12:00-kor érkezve, USD 15-ért, La Pazba pedig Desaguaderón át, 06:00-kor indulva és 13:00-kor érkezve, USD 40-ért. Németország szerint egy bolíviai közlekedési sztrájk részben megszüntette a Cuscóból és Punóból Bolíviába induló buszokat. A [beutazási útmutatónk](peru/entry-peru) a kilépési bélyegzőről, a [Puno-útmutatónk](peru/puno-and-lake-titicaca) pedig a határállomásokról szól."
+   ]
+  },
+  {
+   "title": "Az Amazonas levegőből",
+   "paragraphs": [
+    "Peru amazóniai kapui a repülőjáratok, nem az utak. Puerto Maldonado, a Tambopata-rezervátum kiindulópontja Limától repülővel körülbelül 1 óra 40 perc, közúton viszont körülbelül 36 óra, és a SKY Limából és Cuscóból is repül oda. Iquitos, az Amazonas folyó melletti Loreto városa Limától szintén körülbelül 1 óra 40 perc repüléssel érhető el, a Tarapotóból és Pucallpából induló járatok pedig körülbelül 50 percesek; a SKY repül Lima–Iquitos útvonalon. Mindkét vidék megváltoztatja az egészségügyi tanácsokat, a sárgalázról a malária felé: foglalás előtt olvassa el az [egészségügyi és biztonsági útmutatónkat](peru/health-and-safety-peru)."
+   ]
+  },
+  {
+   "title": "Autóvezetés, és amikor tüntetés, sztrájk vagy földcsuszamlás zárja el az utat",
+   "paragraphs": [
+    "Érvényes külföldi jogosítványával a beutazástól számított legfeljebb hat hónapig vezethet, útlevelével együtt, és bérelt autónál a bérleti szerződés másolatával; Németország spanyol fordítást javasol, a nemzetközi vezetői engedély pedig csak a nemzeti jogosítvánnyal együtt számít. A közlekedési bírság írásos értesítésként érkezik, amelyet a SAT adóhivatalnál vagy a Banco de la Nación fiókjában kell befizetni, soha nem készpénzben a rendőrnek. Őrizze meg az útdíjjegyeket: ezek díjmentes útmenti segítségre jogosítanak lerobbanás vagy baleset után. Minden úti szakaszt úgy tervezzen, hogy nappal fejeződjön be: Németország lebeszél az éjszakai vezetésről.",
+    "A tüntetések gyorsan kezdődhetnek, útlezárásokat okozhatnak, vonatokat, köztük a Machu Picchuhoz menőket is leállíthatnak, és felfüggeszthetik a határátlépést a szárazföldi határokon, gyakran anélkül, hogy bejelentenék, mikor érnek véget. Németország megjegyzi, hogy a közlekedési sztrájkokat rövid határidővel hirdetik meg.",
+    "Az Egyesült Királyság az esős évszakot novembertől májusig tartja, amikor a sziklaomlások elvághatják az utakat, a gyalogutakat és a vasutakat a Cusco-vidéken, köztük a Santa Teresa-i utat és a Salkantay-útvonalat, és arra számít, hogy az El Niño 2027 áprilisáig heves esőt és földcsuszamlásokat hoz, főként az északi és középső tengerparton. A SUTRAN, az úti közlekedés szabályozó hatósága, térképen jelzi az útlezárásokat és a figyelmeztetéseket, az iPerú, a hivatalos turisztikai információs szolgálat pedig WhatsAppon válaszol a kérdésekre a +51 944 492 314 számon. Hosszú szárazföldi út és nemzetközi repülőút között hagyjon egy tartalék éjszakát."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "A visszaúti busz ára megegyezik az odaútéval?",
-   "a": "A társaság irányonként eltérő indulóárakat hirdet. A pontos összeg a konkrét ülőhelytől és indulástól függ."
+   "q": "Hogyan jutok el a limai repülőtérről Mirafloresbe?",
+   "a": "Vegye igénybe az Airport Express Limát, amely óránként indul 07:00 és 22:00 között, négy mirafloresi megállóba, 50-70 perces úton, kettő vagy több utasnak fejenként S/15, egyedül S/20. A többi órában az érkezési csarnokban lévő hivatalos pultoknál vegyen taxit; a Taxi Green körülbelül S/60-t kér."
   },
   {
-   "q": "Hová menjek Cuscóban a buszos-vasúti induláshoz?",
-   "a": "Az Inca Railnél az Avenida El Sol felszállóhelyét használja. A PeruRailnél az adott járat indulási állomását kövesse. A városban hagyjon időt az út utolsó szakaszára, a régészeti lelőhelyhez tartó buszra."
+   "q": "Repüljek vagy busszal menjek Lima, Arequipa és Cusco között?",
+   "a": "Repüljön. A járatok körülbelül 1 óra 15 percesek, míg a Cruz del Sur buszai Arequipáig 17-20 órát, Cuscóig akár 23 óra 45 percet mennek, mind éjszaka. Egy jellemző Lima–Arequipa oda-vissza jegy a KAYAK szerint USD 104-156, míg a busz egy útra S/142."
   },
   {
-   "q": "A vonat egyenesen a Machu Picchu romjaihoz visz?",
-   "a": "Machu Picchu Pueblóig viszi. A további feljutást és a lelőhelyre szóló belépőt külön intézze."
+   "q": "Hogyan jutok el Cuscóból a Machu Picchuhoz?",
+   "a": "Az Inca Rail buszával és vonatával az Avenida El Sol 843-ból, USD 75-től; a PeruRail járataival a San Pedro, a Poroy vagy a Wanchaq állomásról; vagy közúton Ollantaytambóba, és onnan az Inca Rail vonatával, USD 62-től. A CONSETTUR busza Machu Picchu Pueblóból a fellegvárig egy külföldi felnőttnek egy útra USD 12."
   },
   {
-   "q": "Hol a legbiztonságosabb sofőrt keresni?",
-   "a": "Hivatalos pultot használjon, vagy az érkezés előtt egyeztetett fuvart vegye igénybe. Az érkezési csarnok nyilvános részén Önhöz lépő személy fuvarajánlatát ne fogadja el."
+   "q": "Hogyan jutok el nappal Cuscóból Punóba?",
+   "a": "A Turismo Mer Ruta del Sol buszával, 07:00-tól 17:30-ig, vezetett megállókkal és ebéddel, USD 49-től, vagy a PeruRail Titicaca-vonatával, amely szerdán, pénteken és vasárnap 07:50-kor indul Cuscóból, és 18:20-kor érkezik."
+  },
+  {
+   "q": "Vezethetek Peruban a saját jogosítványommal?",
+   "a": "Igen, a beutazástól számított legfeljebb hat hónapig, az útlevelével együtt. A nemzetközi vezetői engedély csak a nemzeti jogosítvánnyal együtt számít."
+  },
+  {
+   "q": "Eljuthatok a Colca-kanyonból Punóba anélkül, hogy visszamennék Arequipába?",
+   "a": "Igen. A Puno Tours kétnapos Colca-túrája fejenként USD 30 felárral Punóban is véget érhet, körülbelül 19:00-kor érkezve, a 4M Express turistabusza pedig 13:00-kor indul Chivayból, és 19:00 és 19:45 között ér Puno központjába, USD 54-ért."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Cruz del Sur · Limából Arequipába",
-   "supports": "Déli irányú indulóár, megállók, pályaudvarok, menetidő és foglalási határidő 2026. november 20-i dátummal."
+   "label": "Cruz del Sur · Limától Arequipáig",
+   "supports": "S/142-től; 17 óra 15 perctől 20 óráig; indulások 06:55-től 19:30-ig; három közbenső megálló; a Javier Prado terminál napi 24 órában nyitva; az arequipai Terrapuerto az Av. Arturo Ibáñezen, B pavilon, 23-27. egység; az online értékesítés egy órával indulás előtt lezárul; a terminálon 30 perccel korábban legyen ott; sofőrcsere négyóránként."
   },
   {
-   "label": "Cruz del Sur · Arequipából Limába",
-   "supports": "Északi irányú indulóár, megállók, pályaudvarok, menetidő és foglalási határidő 2026. november 20-i dátummal."
+   "label": "Cruz del Sur · Arequipától Limáig",
+   "supports": "S/132-től; 16 óra 35 perctől 18 óra 50 percig; indulások 11:00-tól 22:45-ig; két megálló."
   },
   {
-   "label": "LATAM · Limából Arequipába",
-   "supports": "A légitársaság Lima–Arequipa oldalának címében hirdetett indulóár. Nem szerepel mellette adott napra ellenőrzött elérhetőség vagy poggyászfeltétel."
+   "label": "Cruz del Sur · Arequipától Cuscóig",
+   "supports": "S/90-től; 10 órától 10 óra 40 percig; indulások 19:00-tól 22:30-ig; érkezés a cuscói Terminal Terrestrére."
   },
   {
-   "label": "PeruRail · Buszos és vasúti szolgáltatás",
-   "supports": "Kombinált átszállás cuscói induláskor, szezonális közlekedés és vasúti felszállóhelyek."
+   "label": "Cruz del Sur · Limától Cuscóig",
+   "supports": "S/190-től; 21 óra 30 perctől 23 óra 45 percig; indulások 12:45-től 16:45-ig; három megálló."
   },
   {
-   "label": "Inca Rail · Felszállóhelyek",
-   "supports": "A kombinált utak indulási helye és az értékesítőhely, illetve felszállóhely közötti különbség."
+   "label": "Cruz del Sur · Limától Paracasig",
+   "supports": "S/60-tól; 3 órától 4 óra 45 percig; indulások 04:00-tól 13:30-ig a Javier Prado terminálról."
   },
   {
-   "label": "Machu Picchu · Hivatalos bejárási körök és útvonalak",
-   "supports": "Három bejárási kör, tíz útvonal és az egyes főszezoni útvonalakra vonatkozó korlátozások."
+   "label": "Cruz del Sur · Limától Icáig",
+   "supports": "S/60-tól; 3 óra 40 perctől 6 óra 5 percig; indulások 02:00-tól 23:30-ig."
   },
   {
-   "label": "Brit külügyminisztérium · Közbiztonság",
-   "supports": "Utcai lopás, hamis pénz, taxis és bankautomata-kockázatok, szexuális erőszak és fennakadások. Az éjszakai buszozás lehetőség szerinti kerülésére vonatkozó tanács."
+   "label": "Cruz del Sur · Okmányok a buszos utazáshoz",
+   "supports": "A külföldi utasok a jeggyel és az eredeti, fizikai útlevéllel, vízummal, külföldi tartózkodási kártyával vagy személyi igazolvánnyal szállhatnak fel; másolatot, fényképet és rendőrségi jegyzőkönyvet nem fogadnak el."
   },
   {
-   "label": "qp Hotels Lima · Transzferek",
-   "supports": "A szálloda saját reptéri taxiútjára adott becslés."
+   "label": "Cruz del Sur · Szolgáltatások és központi iroda",
+   "supports": "Av. Javier Prado 1109, La Victoria, Lima; Suite, Evolution, Confort, Confort Suite és Ica Express szolgáltatások."
+  },
+  {
+   "label": "KAYAK · Lima–Cusco járatok",
+   "supports": "Jellemző oda-vissza árak: USD 89-128."
+  },
+  {
+   "label": "KAYAK · Lima–Arequipa járatok",
+   "supports": "Jellemző oda-vissza árak: USD 104-156; jellemző egyirányú ár: USD 63-114."
+  },
+  {
+   "label": "SKY Airline · Lima–Cusco",
+   "supports": "A SKY repül Lima–Cusco útvonalon; a feltüntetett árak az Alap (Basic) jegyárak, amelyek csak egy kézitáskát tartalmaznak."
+  },
+  {
+   "label": "SKY Airline · Lima–Arequipa",
+   "supports": "A SKY repül Lima–Arequipa útvonalon."
+  },
+  {
+   "label": "JetSMART · Lima–Cusco",
+   "supports": "A JetSMART repül Lima–Cusco útvonalon."
+  },
+  {
+   "label": "JetSMART · Lima–Arequipa",
+   "supports": "A JetSMART repül Lima–Arequipa útvonalon."
+  },
+  {
+   "label": "LATAM · Lima–Arequipa",
+   "supports": "A LATAM Lima–Arequipa járatokat értékesít."
+  },
+  {
+   "label": "CORPAC · A cuscói repülőtér nyitvatartása (2025. november 27.)",
+   "supports": "A LATAM Airlines Perú járatokat üzemeltet a cuscói repülőtérre és onnan."
+  },
+  {
+   "label": "PROMPERÚ · Cusco látogatói útmutató",
+   "supports": "A Lima–Cusco járat körülbelül 1 óra 15 perc; Pisac 32 km-re van Cuscótól; Urubamba 62,3 km Chinchero felé (1 óra); Ollantaytambo 82,2 km Chinchero felé (1 óra 45 perc)."
+  },
+  {
+   "label": "PROMPERÚ · Arequipa látogatói útmutató",
+   "supports": "A Lima–Arequipa járat 1 óra 15 perc."
+  },
+  {
+   "label": "PROMPERÚ · Puno látogatói útmutató",
+   "supports": "Puno 3827 m magasan; Cusco–Juliaca–Puno 389 km; Arequipa–Puno 325 km; Lima–Juliaca járat 1 óra 40 perc."
   },
   {
    "label": "Lima Airport Partners · Repülőtéri buszok",
-   "supports": "Mirafloresi megállók, az Airport Express Lima rendes és csoportos árai, valamint a külön közforgalmú repülőtéri buszjárat."
+   "supports": "Az Airport Express Lima a repülőtér hivatalos busza; megállói: a Larcomarral szemben a Malecón de la Reserván, a turisztikai információs központ az Av. José Larco és a San Martín sarkán, a Kennedy park a Diagonal és a Berlín sarkán, valamint az Av. José Pardo a Jorge Chávez utcánál; egy utasnak S/20, kettő vagy több utasnak fejenként S/15."
   },
   {
-   "label": "PeruRail · Gyakori kérdések a vonatról és a romvárosi buszról",
-   "supports": "CONSETTUR-buszjegy vásárlása a városban, a felút hozzávetőleges időtartama, gyalogos lehetőség és az Expedition/Vistadome jegyekből kizárt szolgáltatások."
+   "label": "Airport Express Lima · Menetrendek",
+   "supports": "Óránkénti indulások a repülőtérről 07:00 és 22:00 között; a poggyász benne van az árban; belföldi járat előtt legalább négy órával, nemzetközi járat előtt hat órával kell felszállni."
   },
   {
-   "label": "PeruRail · CONSETTUR buszkalauz",
-   "supports": "Városi jegypénztár és a vasúttársaság által közölt külföldi felnőtt buszdíj menetirány szerint."
+   "label": "Airport Express Lima · Gyakran ismételt kérdések",
+   "supports": "50-70 perc Mirafloresig; a jegypultok a 2-es és 3-as kijárat közelében vannak; online jegyek."
   },
   {
-   "label": "PROMPERÚ · A Machu Picchu bejáratának megközelítése",
-   "supports": "A két busztársaság neve és a buszozáshoz, illetve gyalogláshoz ajánlott indulási időelőny."
+   "label": "Lima Airport Partners · Taxik",
+   "supports": "Hivatalos taxipultok a belföldi és a nemzetközi érkezési csarnokban; a munkatársak a repülőtéren belüli zárt parkolóban kísérik az utasokat a sofőrhöz; Taxi Green, Taxi Directo és Taxi 365."
   },
   {
-   "label": "Kanada kormánya · Közlekedési tanácsok Peruban",
-   "supports": "Az éjszakai buszjáratok kerülésére vonatkozó tanács és a fegyveres rablás kockázata a távolsági buszokon."
+   "label": "PUCP · Közlekedési feljegyzés a Kongresszusról (2026. május)",
+   "supports": "A Taxi Green körülbelül S/60-t kér a repülőtértől Mirafloresig."
   },
   {
-   "label": "Német szövetségi külügyminisztérium · Peru",
-   "supports": "Alkalmankénti éjszakai rablások távolsági buszokon, különösen Ica, Arequipa és Puno körül."
+   "label": "ATU · A Metropolitano viteldíjai és éjszakai járata",
+   "supports": "A Metropolitano viteldíja Metropolitano-kártyával vagy Lima Passszal fizetve."
+  },
+  {
+   "label": "Líbero · A Metropolitano viteldíjai (2026. május)",
+   "supports": "Az ATU viteldíjai 2026. május 30-tól: csak a törzsvonali busz S/3,20."
+  },
+  {
+   "label": "Miraflores önkormányzata · Látogasson el Mirafloresbe",
+   "supports": "A mirafloresi Metropolitano-megállók, amelyek a belvárossal kötnek össze."
+  },
+  {
+   "label": "PROMPERÚ · Közlekedés Peruban",
+   "supports": "Peruban a taxikban nincs taxióra; biztonságos, telefonon vagy alkalmazáson át rendelt taxitársaságot használjon; a külföldi jogosítvány a beutazástól számított legfeljebb hat hónapig érvényes a vezetéshez, az útlevéllel együtt, bérelt autónál a bérleti szerződés másolatával; turistavonatok Ollantaytambo–Machu Picchu (PeruRail és Inca Rail) és Puno–Cusco (PeruRail) útvonalon."
+  },
+  {
+   "label": "Inca Rail · Vonatok a Machu Picchuhoz",
+   "supports": "Ollantaytambóból USD 62 (The Voyager), USD 79 (The 360°, The Prime), USD 292 (First Class, amely a buszt is tartalmazza); kombinált (bimodal) szolgáltatás Cuscóból USD 75-től, az Av. El Sol 843-ból, 3 óra 50 perctől 5 óra 25 percig; nincs indulás Poroyból vagy San Pedróból; a 06:40-es vonat 08:01-kor érkezik; busz 25-30 perc, gyalog 1-1,5 óra; CONSETTUR körülbelül USD 24 oda-vissza külföldieknek. A The Voyager panorámaablakos; a The 360° nyitott kilátókocsival és extra széles panorámaablakokkal rendelkezik."
+  },
+  {
+   "label": "Inca Rail · Felszállóhelyek",
+   "supports": "A cuscói busz csatlakozása a vonathoz Ollantaytambóban; a Plaza de Armas-i értékesítőiroda nem felszállóhely."
+  },
+  {
+   "label": "PeruRail · Menetrend, 2026. május–2026. december",
+   "supports": "Ollantaytambo–Machu Picchu Pueblo vonatok 05:05-től; a Titicaca-vonat Cusco (Wanchaq) és Puno között szerdán, pénteken és vasárnap, Puno és Cusco között hétfőn, csütörtökön és szombaton, 07:50-től 18:20-ig."
+  },
+  {
+   "label": "PeruRail · Busz- és vonatszolgáltatás",
+   "supports": "Magánbusz a Wanchaq állomásról Ollantaytambóba vagy Pacharba, majd vonat; néhány járat egész évben, januártól áprilisig pedig minden Cuscóba érkező és onnan induló járat."
+  },
+  {
+   "label": "PeruRail · Cuscói állomások",
+   "supports": "A Wanchaq állomás az Av. Pachacútecen; a San Pedro állomás a San Pedro piaccal szemben; a Poroy állomás autóval 20 percre a Plaza de Armastól."
+  },
+  {
+   "label": "PeruRail · Gyakran ismételt kérdések",
+   "supports": "A jegy az útlevélhez vagy a DNI-hez kötött; áprilistól novemberig legalább egy hónappal korábban kell megvenni; a Machu Picchu-vonatokon egy legfeljebb 8 kg-os és 115 lineáris cm-es (55 x 35 x 25 cm) poggyász; a PeruRail Titicacán egy legfeljebb 23 kg-os poggyász; díjmentes poggyászmegőrzés az állomásokon; az Expedition és a Vistadome jegyek nem tartalmazzák a felfelé tartó buszt és a belépőt."
+  },
+  {
+   "label": "PeruRail · A Machu Picchu önálló megtervezése",
+   "supports": "Taxi Cusco központjából: San Pedro S/5-8, Wanchaq S/7-10, Poroy S/25-30, Urubamba S/50-65, Ollantaytambo S/70-85; alkalmazások, például az InDriver vagy az Uber; indulás előtt 30 perccel legyen az állomáson; a CONSETTUR-pult az Av. Hermanos Ayaron van, az állomástól két perc sétára; külföldi felnőtt egy útra USD 12, oda-vissza USD 24."
+  },
+  {
+   "label": "PeruRail · Ollantaytambo",
+   "supports": "Cusco–Ollantaytambo vonatok: busz Wanchaqból 05:40-kor, vonat Poroyból 06:40-kor, érkezés 08:22; San Pedro 07:30, érkezés 10:22; Ollantaytambo 19:08, San Pedro 21:52."
+  },
+  {
+   "label": "PeruRail · Szent-völgy",
+   "supports": "Közös furgonok és buszok az Av. Grauról Cuscóban Pisacba, Urubambába, Pacharba és Ollantaytambóba."
+  },
+  {
+   "label": "PROMPERÚ · A pisaci piac",
+   "supports": "Colectivók, buszok és kisbuszok Pisacba a Calle Puputiról, Cusco központjától 15 percre, S/4-7; taxi körülbelül S/50."
+  },
+  {
+   "label": "PROMPERÚ · Közeledés a Machu Picchu bejáratához",
+   "supports": "A belépés előtt egy órával legyen a CONSETTUR vagy a San Antonio de Torontoy buszállomásnál, vagy két órával előtte induljon gyalog."
+  },
+  {
+   "label": "Puno Tours · Juliaca repülőtéri transzfer",
+   "supports": "Körülbelül 1 óra Puno központjáig; USD 37 legfeljebb három főnek, USD 45 legfeljebb hat főnek."
+  },
+  {
+   "label": "Aeropuertos Andinos del Perú · Juliaca repülőtér",
+   "supports": "Juliaca egy órára van Punótól; engedéllyel rendelkező taxik a repülőtéren; Rossy Tours furgonok Juliaca és Puno között."
+  },
+  {
+   "label": "Turismo Mer · Ruta del Sol, Punótól Cuscóig",
+   "supports": "US$49-től; 07:00-tól 17:30-ig, nappal; vezetett látogatások a pukarai múzeumnál, La Rayán, Raqchinál és Andahuaylillasnál; svédasztalos ebéd."
+  },
+  {
+   "label": "PeruRail · PeruRail Titicaca",
+   "supports": "Körülbelül 10 óra 30 perc Cusco és Puno között; étkezés a fedélzeten; La Raya 4335 m magasan."
+  },
+  {
+   "label": "4M Express · Colca és Puno buszok",
+   "supports": "Turistabusz Chivayból 13:00-kor, érkezés Puno központjába 19:00-19:45 között, USD 54."
+  },
+  {
+   "label": "Puno Tours · Busz Copacabanába",
+   "supports": "USD 15; indulás 07:00; Kasaniig körülbelül 2 óra 45 perc; érkezés bolíviai idő szerint 12:00."
+  },
+  {
+   "label": "Puno Tours · Közvetlen busz La Pazba",
+   "supports": "USD 40; indulás 06:00, Desaguaderón át; érkezés La Pazba bolíviai idő szerint 13:00; Bolívia egy órával előrébb jár."
+  },
+  {
+   "label": "Aeropuertos Andinos del Perú · Arequipa repülőtér",
+   "supports": "A Rodríguez Ballón repülőtér 8 km-re van a városközponttól; több mint 80 taxisofőr három egyesületben a főcsarnokban."
+  },
+  {
+   "label": "UK FCDO · Peru biztonsága",
+   "supports": "Hamis taxisofőrök és túraszervezők a Jorge Chávez repülőtéren és a buszpályaudvarokon; ne állítson meg taxit az utcán; a buszbalesetek gyakoriak, különösen éjszaka, kerülje az éjszakai utazást, ha lehet, különösen hegyvidéki és távoli területeken; a tüntetések leállítják a vonatokat, köztük a Machu Picchuhoz menőket is, és felfüggesztik a bevándorlási ellenőrzést a szárazföldi határokon; friss tüntetések Arequipában, Cuscóban, Punóban, Madre de Diosban és Lima történelmi központjában; esős évszak novembertől májusig, sziklaomlásokkal a Santa Teresa-i és a Salkantay-útvonalon; az El Niño heves esőt hoz 2027 áprilisáig, különösen az északi és középső tengerparton."
+  },
+  {
+   "label": "Kanada kormánya · Peru utazási tanácsok",
+   "supports": "Kerülje a buszokat és távolsági buszokat éjszaka; a taxikban nincs taxióra, és a sofőröknek néha nincs visszaadni valójuk, ezért az árat előre egyeztesse, és az úti célnál fizessen; az írásos közlekedési bírságot a SAT-nál vagy a Banco de la Naciónnál kell befizetni, nem a rendőrnek."
+  },
+  {
+   "label": "Német Szövetségi Külügyminisztérium · Peru",
+   "supports": "Szárazföldi buszutazás nappal, ha lehet, a nagyobb országos busztársaságokkal (Cruz del Sur, Peru Hop, Oltursa, Excluciva); éjszakai rablások az országúti buszokon Ica, Arequipa, Puno környékén és Puerto Maldonado és Cusco között; gyakori buszbalesetek a Santa Teresa–Hidroeléctrica úton, a vonat biztonságosabb; belföldi járatokhoz útlevél szükséges; a limai repülőtér termináljába csak jeggyel lehet belépni; őrizze meg az útdíjjegyeket a díjmentes segítségnyújtáshoz; éjszaka ne vezessen; a jogosítvány spanyol fordítása ajánlott, a nemzetközi vezetői engedély csak a nemzeti jogosítvánnyal együtt; közlekedési sztrájkok rövid határidővel; a bolíviai közlekedési sztrájk részben korlátozza a Cuscóból és Punóból Bolíviába induló buszokat."
+  },
+  {
+   "label": "France Diplomatie · Peru biztonsági tanácsai",
+   "supports": "Ne sétáljon a repülőtér körül, és ne hagyja el a területét biztonságos közlekedés nélkül; a poggyászkiadónál lévő iPerú-iroda tanácsot ad a biztonságos cégekről és az árakról; csak hivatalos taxitársaságot vagy alkalmazást használjon, a rendszám elöl, hátul és oldalt, a sofőr fényképes akkreditációja belül; ne állítson meg taxit az utcán; kerülje a nem hivatalos közlekedést, például a közös taxikat és a túlzsúfolt kisbuszokat."
+  },
+  {
+   "label": "SUTRAN · Úti figyelmeztetések térképe",
+   "supports": "Interaktív térkép az úti figyelmeztetésekről."
+  },
+  {
+   "label": "PROMPERÚ · iPerú turisztikai információ",
+   "supports": "Az iPerú a PROMPERÚ ingyenes, hivatalos turisztikai információs és segítségnyújtó szolgálata; WhatsApp 944 492 314."
+  },
+  {
+   "label": "Puno Tours · Colca-kanyon, két nap",
+   "supports": "Fejenként USD 80-tól; a 2. napon a chivayi ebéd után a túra Arequipa helyett Punóban folytatódhat, körülbelül 19:00-kor érkezve a punói buszpályaudvarra, fejenként USD 30 felárral."
+  },
+  {
+   "label": "MINCETUR · Turisztikai leltár, Sangalle (Colca)",
+   "supports": "Arequipa és Chivay között 151 km, 3 óra."
+  },
+  {
+   "label": "Puno Tours · Colca-kanyon, egy nap",
+   "supports": "Arequipától Chivayig 3 óra az út."
+  },
+  {
+   "label": "PROMPERÚ · Machu Picchu",
+   "supports": "A Machu Picchu a magas Andok és az Amazonas közötti átmeneti zónában fekszik, az Urubamba folyó mellett."
+  },
+  {
+   "label": "PeruRail · Vistadome",
+   "supports": "Vistadome: teljesen panorámás kilátás."
+  },
+  {
+   "label": "PROMPERÚ · Madre de Dios",
+   "supports": "Lima–Madre de Dios repülővel körülbelül 1 óra 40 perc, busszal vagy autóval körülbelül 36 óra; Puerto Maldonado a regionális főváros; Tambopata Nemzeti Rezervátum."
+  },
+  {
+   "label": "PROMPERÚ · Loreto",
+   "supports": "Lima–Iquitos repülővel körülbelül 1 óra 40 perc; Tarapoto–Iquitos és Pucallpa–Iquitos repülővel körülbelül 50 perc; Amazonas folyó."
+  },
+  {
+   "label": "SKY Airline · Lima–Iquitos",
+   "supports": "A SKY repül Lima–Iquitos útvonalon."
+  },
+  {
+   "label": "SKY Airline · Lima–Puerto Maldonado",
+   "supports": "A SKY repül Lima–Puerto Maldonado útvonalon."
+  },
+  {
+   "label": "SKY Airline · Cusco–Puerto Maldonado",
+   "supports": "A SKY repül Cusco–Puerto Maldonado útvonalon."
   }
  ],
  "airport": {
   "name": "Jorge Chávez nemzetközi repülőtér",
-  "onward": "Még a terminál elhagyása előtt intézzen hivatalos taxit, vagy egyeztessen transzfert a szállásával."
+  "onward": "Az Airport Express Limával menjen Mirafloresbe (kettő vagy több utasnak fejenként S/15), vagy vegyen taxit az érkezési csarnokban lévő hivatalos pultoknál."
  },
  "photos": {
   "transport-peru-1": {
-   "alt": "Kék vasúti kocsik az ollantaytambói peron mellett",
-   "caption": "Hegylejtők emelkednek az ollantaytambói peronok mögött."
+   "alt": "Kék vasúti kocsik a peron mellett Ollantaytambóban",
+   "caption": "Hegyoldalak emelkednek az ollantaytambói peronok mögött."
   },
   "transport-peru-2": {
-   "alt": "Metropolitano busz fedett limai állomáson",
-   "caption": "Metropolitano busz érkezik egy limai állomásra."
+   "alt": "Metropolitano-busz egy fedett limai megállóban",
+   "caption": "Egy Metropolitano-busz begördül egy limai megállóba."
   },
   "transport-peru-3": {
-   "alt": "Az arequipai vasútállomás hosszú árkádos homlokzata",
-   "caption": "Árkádok húzódnak végig Arequipa vasútállomásán."
+   "alt": "Az arequipai vasútállomás hosszú, árkádos homlokzata",
+   "caption": "Boltívek futnak végig az arequipai vasútállomás hosszán."
   },
   "transport-peru-4": {
-   "alt": "Mennyezeti kapaszkodók és rudak egy limai Metropolitano busz belsejében",
-   "caption": "Egy limai Metropolitano busz utasterének folyosója."
+   "alt": "Korlátok és fogódzórudak egy limai Metropolitano-busz belsejében",
+   "caption": "A folyosó egy limai Metropolitano-buszon belül."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }

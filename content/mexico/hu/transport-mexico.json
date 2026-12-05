@@ -1,185 +1,329 @@
 {
  "lang": "hu",
  "source": "transport-mexico",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Közlekedés Mexikóban",
  "province": "Mexikó",
  "title": "Közlekedés Mexikóban repülővel, első osztályú busszal és a Tren Mayával",
- "description": "Válassza ki a megfelelő mexikóvárosi repteret, vesse össze az ADO-t a Tren Mayával Yucatánban, és a jó terminálra szóló jeggyel utazzon Méridába, Oaxacába vagy Cancúnba.",
+ "description": "Válassza ki a megfelelő mexikóvárosi repteret, vesse össze az ADO-t a Tren Mayával, és a jó terminálra szóló jeggyel érjen Méridába, Oaxacába vagy Cancúnba.",
  "searchIntent": "Válassza ki a megfelelő mexikóvárosi repteret, vesse össze az ADO-t a Tren Mayával Yucatánban, és a megfelelő terminálra szóló jeggyel érjen Méridába, Oaxacába vagy Cancúnba.",
- "intro": "Kétféleképpen is elveszhet egy délelőtt: ha Mexikóvárosban rossz repülőtérre érkezik, vagy a vasútállomáson vár egy városból induló buszra. Mielőtt árakat hasonlít össze, olvassa el a reptérkódot és az állomás címét.",
- "answer": "Mexikóvárosból Oaxacába vagy Méridába a Benito Juárezről (MEX) induló repülést a teljes szárazföldi úttal vesse össze. A félszigeten az első osztályú busz jól illik egy valladolidi belvárosi szálláshoz. A vonat akkor praktikus, ha mindkét végen illenek a transzferek a terveihez.",
- "duration": "Egy belföldi repülés és regionális csatlakozások",
+ "intro": "Mexikót repülővel szelik át, és távolsági busszal fedezik fel. A klasszikus első utak Mexikóvárosból Oaxacába vagy Méridába repülnek, az ADO első osztályú buszain járják be a Yucatán-félszigetet, és egy cancúni repülőtérre tartó busszal érnek véget. Ez az útikalauz sorban végigveszi az egyes szakaszokat, a jegyen szereplő repülőtéri kódtól a Cozumelre induló kompig, azokkal a viteldíjakkal, pénztárakkal és szabályokkal, amelyek az egyes foglalásokat eldöntik.",
+ "answer": "Régiók között repüljön, régiókon belül pedig első osztályú busszal utazzon. A mexikóvárosi Benito Juárez repülőtérről (MEX, nem a Felipe Ángeles, NLU) a Volaris és a Viva Aerobus Oaxacába körülbelül 1 óra 10 perc, Méridába körülbelül 2 óra alatt repül: ezeket a járatokat foglalja le először, utána a buszokat. A félszigeten az ADO Méridából Valladolidba körülbelül 2 óra 25 perc alatt, MXN 358-tól közlekedik, Playa del Carmenből a cancúni repülőtérre pedig MXN 258-ért. Közúton nappal és fizetős autópályán utazzon, a Tren Mayára pedig csak ott üljön fel, ahol az állomásai megfelelnek a szállásainak.",
+ "duration": "Egy belföldi repülőút, plusz regionális átszállások",
  "base": "MEX, OAX, MID és CUN",
- "season": "Minden induláshoz ellenőrizze a közlekedési napot.",
+ "season": "A viteldíjak 2026 december eleji és közepi utazásra érvényesek; a napi indulások száma dátumtól függően változik.",
  "keywords": [
   "Közlekedés Mexikóban",
   "ADO és Tren Maya",
-  "Mexikói utazás"
+  "Utazás Mexikóban"
  ],
  "sections": [
   {
-   "title": "MEX vagy NLU? A jegyen szereplő kóddal kezdje",
+   "title": "Mexikóváros két repülőtere és az út a városba",
    "paragraphs": [
-    "Benito Juárez (MEX) és Felipe Ángeles (NLU) más-más helyen van. A kettő közötti váltást külön útként kezelje. MEX-en akkor is számít a terminál száma, ha a járatok ugyanazt a repülőteret használják. Poggyászfeladás előtt ellenőrizze újra a beszállókártyán és a reptéri kijelzőkön.",
-    "MEX-en a Metrobús az 1-es terminál 7-es ajtaja és a 2-es terminál 4-es ajtaja között jár. 2026. november 16. óta a terminálok közötti út irányonként 6 MXN, üzemidő 04:30–00:00. Fizessen Movilidad Integrada kártyával, érintésmentes bankkártyával vagy kompatibilis NFC-eszközzel. A város felé a 4-es vonal a terminálok és a Paseo de la Reformán lévő Amajac között irányonként 30 MXN. A Terminal Aérea metróállomás az 1-es terminálnál van."
+    "Mexikóvárosnak két nemzetközi repülőtere van, ezért minden jegyen nézze meg a kódot. A Venustiano Carranza kerületben fekvő Benito Juárez (MEX) a városon belül van, és a mi útvonalaink járatait ez fogadja. A Felipe Ángeles (NLU) Santa Luciában, Mexikó államban van, a központtól körülbelül 45 km-re északra. Ha valamelyik szakasz az NLU-ra szól, az ADO Conecta közvetlen buszokat indít a MEX 1-es termináljától körülbelül 55 perc alatt, naponta 27 alkalommal: az átszállásra szánjon annyi tartalékot, mint egy különálló utazásra.",
+    "A MEX-en az 1-es és a 2-es terminál külön épület. A Metrobús ingajárata minden nap 04:30-tól éjfélig köti össze az 1-es terminált, a 7-es ajtó előtt, a 2-es terminált pedig a 4-es ajtónál, 2026. november 16. óta MXN 6-ért; a fizetés Movilidad Integrada (MI) kártyával, érintés nélküli bankkártyával, telefonnal vagy órával történik, a kártya érintésével.",
+    "Csomaggal vegyen engedélyezett taxit a terminálon belüli pultnál. A pultnál fizessen, mert ott biztonságos a kártyás fizetés, és mutassa meg a sofőrnek a címet. A Roma Norte negyedbe a pultnál 2026 márciusában körülbelül MXN 370–440 volt egy autó. Az alkalmazásos autók kevesebbet ajánlanak, de a Nemzeti Gárda akciókat tartott, hogy megakadályozza, hogy a terminálokon belül szedjenek fel utasokat.",
+    "Ha keveset cipel, használja a Metrobús 4-es vonalát: a repülőtéri járata mindkét terminálról MXN 30-ért indul, és a TAPO buszpályaudvaron és a Centro Históricón át az Amajac megállóig megy a Paseo de la Reformán, 04:30-tól (vasárnap 05:00-tól) éjfélig. A [Pueblába](mexico/puebla) induló buszok mindkét terminálról indulnak, naponta legfeljebb 30."
    ]
   },
   {
-   "title": "Érkezés bőröndökkel vagy sötétedés után",
+   "title": "Közlekedés Mexikóvárosban: metró, Metrobús, taxik és Teotihuacán",
    "paragraphs": [
-    "Késői géphez vagy ismeretlen címhez a terminálon vegyen jegyet engedélyezett reptéri taxira, vagy szervezzen felvételt a szállodával. A sofőrnek az utcacímet mutassa meg, ne csak a negyed nevét. MEX-en a repülőtér engedélyezett szolgáltatói között szerepel a Sitio 300 és a Nueva Imagen. Fizetés előtt a pontos címre kérjen árat.",
-    "Mexikóvárosban Franciaország csak feltétlenül szükséges utazást javasol a Zócalótól északra és északkeletre megnevezett Centro, Morelos, Tepito, Nicolás Bravo, Lagunilla és Popular Rastro negyedekbe. Kanada szerint a zsúfolt metró gyakori zseblopási helyszín, ezért tartsa maga előtt a táskáját. Utcán leintett taxi helyett megbízható taxitársaságot vagy fuvarrendelő alkalmazást javasol. Csak egy viteldíj megspórolásáért ne válasszon ismeretlen átszállást ezen a területen. [Teotihuacánhoz](mexico/teotihuacan) Németország turistabuszt javasol. A Turitour első Express indulása 850 MXN-be kerül 13 éves vagy idősebb felnőttdíjas utasnak, körülbelül hétórás, és oda-vissza közlekedést, büféreggelit és belépőt tartalmaz. Foglalja le előre a felvételt."
+    "A metró a leggyorsabb módja a városon való átkelésnek: egy út MXN 5, bármilyen távolságra, az átszállásokkal együtt. A feltölthető MI kártyát (MXN 15) a metró jegypénztáránál vegye meg, vagy a forgókapunál érintsen érintés nélküli bankkártyát vagy telefont; a Metrobús-utak ugyanazon a kártyán MXN 6-ba kerülnek. A szerelvények hétköznap 05:00-tól 24:00-ig járnak, szombaton 06:00-tól, vasárnap és ünnepnapokon 07:00-tól. Ha tudja, kerülje a 07:00 és 10:00, valamint a 17:00 és 21:00 közötti időszakot, amikor a zsúfolt kocsikban zsebtolvajok dolgoznak. A legtöbb szerelvényen az első három kocsi a nők és a 12 év alatti gyerekek számára van fenntartva.",
+    "A hivatalos utcai taxik rózsaszín-fehérek, A vagy B betűvel kezdődő rendszámmal, amely megegyezik a karosszériára festett számmal és a kitett sofőrigazolvánnyal. Ahelyett, hogy leinti, rendelje a Mi Taxit a város CDMX alkalmazásán keresztül, hívjon rádiótaxit (sitio), vagy használja az Ubert, amely a városban széles körben működik. A taxióra 23:00 és 06:00 között 20%-kal többet számol. Kanada az utcai taxikban előforduló kártyacsalásra figyelmeztet, ezért legyen Önnél apró pénz, vagy az alkalmazásban fizessen.",
+    "Teotihuacánhoz Németország turistabuszt javasol a menetrend szerinti buszok helyett, Franciaország pedig megjegyzi, hogy a megállós buszok olyan városokon haladnak át, amelyeket veszélyesnek tart, bár maga a lelőhely nem az. A Turibus Teotihuacán Express 07:40-kor a Reforma 222-nél, 08:00-kor a Zócalón szedi fel az utasokat, a nap körülbelül hét órás: MXN 850 felnőttnek, MXN 800 gyereknek (4–12 éves), a reggeli és a belépő benne van. A [mexikóvárosi útikalauz](mexico/mexico-city) megadja a főbb látnivalókhoz szükséges metróállomásokat."
    ]
   },
   {
-   "title": "Repülés Oaxacába vagy Méridába",
+   "title": "Repülés a régiók között: viteldíjak, a repülőtéri díj és a poggyász",
    "paragraphs": [
-    "A Volaris körülbelül 1 óra 10 percet közöl a levegőben MEX-ről Oaxacába (OAX), és 1 óra 50 perctől 2 óráig tartó időt MEX-ről Méridába (MID). A közúti utakat, az utasfelvételt és a poggyászfelvételt külön számolja. Jegyválasztás előtt hasonlítsa össze a poggyásszal és minden reptéri díjjal együtt fizetendő összeget.",
-    "Összehasonlításként az ADO Mexikóváros–Oaxaca oldala első osztályú buszt ír le 966 MXN-től, jellemzően körülbelül 7 órás úttal, a leggyorsabb körülbelül 6 óra 5 perc. Sok járat a TAPO-ról indul. A leírás szerint a busz Puebla völgyén átmegy, majd Cuacnopalannál elhagyja a 150D utat. Franciaország a 150D Puebla–Orizaba szakaszán csak feltétlenül szükséges utat javasol. Ehhez az útitervhez válassza a repülést.",
-    "A Volaris útvonaloldalai az egyirányú induló árak napi naptárát mutatják, 12 óránként frissítve, az elérhetőség függvényében. December vége mindkét útvonalon többször annyiba kerül, mint a legolcsóbb december eleji napok. A foglalási képernyőn ellenőrizze a végösszeget és az indulási repülőteret.",
-    "Oaxacában foglaljon engedélyezett reptéri taxit a címre vagy egyeztessen szállodai felvételt. Méridában az R907 reptéri busz a Plaza Grandét, Santa Anát és a 68-as és 69-es utcai ADO-terminálokat érinti. Az általános díj 45 MXN felszállásonként, megfelelő Va-y-Ven kártyával, bankkártyával vagy egyszeri e-jeggyel fizethető. A közlekedési hatóság az első és utolsó indulásoknál 50 percet ad meg a La Plancha és a repülőtér közötti útra. A város felé más megállóig külön menetidő érvényes."
+    "A Volaris a MEX-ről Oaxacába (OAX) körülbelül 1 óra 10 perc alatt, Méridába (MID) 1 óra 50 perc és 2 óra között repül. A Viva Aerobus mindkét útvonalon szintén közlekedik, és a Felipe Ángeles (NLU) repülőtérről is, ezért fizetés előtt nézze meg a repülőtéri kódot. A viteldíjak a dátum közeledtével emelkednek: a Volaris december 2-i viteldíj-keresése szerint a december 1. és 16. közötti utakra a legalacsonyabb egyirányú viteldíj Oaxacába MXN 305-tól, Méridába MXN 1222-től indult. Az [utazási költségekről szóló útikalauz](mexico/mexico-trip-cost) mindkét járatot beárazza egy teljes útba.",
+    "A viteldíj nem tartalmazza a repülőtéri használati díjat (TUA), vagyis magának a repülőtérnek az indulónként fizetendő díját, amelyet a foglalásnál vagy később, de a becsekkolás előtt kell kifizetni. A MEX-en 2026 decemberében a belföldi indulás díja MXN 578,62 plusz áfa, vagyis körülbelül MXN 671. 2027. január 1-jén 3,7%-kal emelkedik, és a dollárhoz igazodva még havonta változik.",
+    "A Volaris legolcsóbb viteldíja, a Zero, csak egy legfeljebb 35 × 45 × 20 cm-es személyes táskát tartalmaz. A kabinbőrönd (55 × 40 × 25 cm, 10 kg) és a 15 vagy 25 kg-os feladott poggyász a magasabb viteldíjcsomagokkal jár, vagy külön fizetendő, és a foglaláskor hozzáadva a legolcsóbb.",
+    "Az oaxacai repülőtér körülbelül 20 percre van a központtól. Az érkezési oldalon csak az engedélyezett repülőtéri taxik vehetnek fel utasokat, a központig körülbelül MXN 200–300 autónként; a megosztott colectivót az érkezési csarnokban lévő pultnál árusítják, személyenként körülbelül MXN 135. Az alkalmazásos autók nem vehetnek fel utast a repülőtér területén, az Ubert pedig az állam nem engedélyezte. Monte Albánhoz a központban a Calle Francisco Javier Minától körülbelül óránként indul egy ingajárat, oda-vissza körülbelül MXN 120–150, egy irányban 20–30 perc; az R37-es és R54-es városi járat körülbelül MXN 8–10, de a bejárat alatt mintegy 3 km-rel áll meg, utána emelkedőn kell felmenni. Az [oaxacai útikalauz](mexico/oaxaca) a völgy többi lelőhelyét is bemutatja.",
+    "A méridai repülőtér körülbelül 15 percre van a központtól. Az R907-es busz 04:00-tól 22:50-ig közlekedik MXN 45-ért az ADO-terminálokig, a Plaza Grandéig, Santa Anáig és a Paseo 60-ig; a terminálon álló taxi személyenként legfeljebb MXN 300, az alkalmazásos autók pedig csak kint, az Avenida Aviación mentén vehetnek fel utasokat.",
+    "Miért nem busszal megy Oaxacába? A TAPO-tól körülbelül 7 óra, MXN 966-tól, és a 150D autópálya Puebla–Orizaba szakaszának egy részén vezet, amelyet Franciaország nyomós ok nélkül nem javasol."
    ]
   },
   {
-   "title": "Yucatánon át csomagokkal",
+   "title": "ADO-busz foglalása és felszállás",
    "paragraphs": [
-    "Az ADO a Calle 69-en lévő Mérida Únicáról és a Paseo 60-ról hirdet indulásokat. Mindkettőről érkezhet busz a főtér melletti Calle 46-on lévő Valladolid C.46-hoz. Mérida és Valladolid között a leggyorsabb járatok körülbelül 2 óra 25 perc alatt érnek célba, egy útra 358 MXN-től. Az indulást a szobájához legközelebbi állomásról foglalja. Az ADO első osztályú szolgáltatás fizetős utakon. Kanada VIP- vagy prémiumosztályt kínáló társaságot, csak nappali utazást és a pályaudvarokon óvatosságot javasol. A brit tájékoztatás szerint gyakori a buszos lopás, ezért tartsa szemmel a táskáját.",
-    "Valladolidból az ADO körülbelül 2 óra 55 percet közöl Playa Alternáig és körülbelül 3 óra 5 percet Playa központi ADO-állomásáig, 374 MXN-től. Az e-jegy legyen kéznél. A felvétel egyeztetése előtt ellenőrizze a helyi időt a tagállamhatár mindkét oldalán. Nappali járatokat használjon, a [biztonsági útmutató](mexico/health-and-safety-mexico) tagállamonként közli az útfigyelmeztetéseket."
+    "Az ADO és a testvércégei azok a buszok, amelyeket délen és a félszigeten használni fog. Minden osztályon van légkondicionálás, dönthető ülés és mosdó: az ADO a hagyományos első osztály, az ADO GL több lábteret ad, az ADO Platino pedig széles, majdnem teljesen dönthető üléseket, konnektort és Wi-Fit kínál. Kanada, Németország és az Egyesült Királyság egyaránt a fizetős autópályákon közlekedő első osztályú buszokat ajánlja az utazóknak, az Egyesült Királyság pedig a buszokon előforduló lopásra figyelmeztet, ezért tartsa szem előtt a táskáját.",
+    "Mexikóvárosban négy ADO-terminál van: a TAPO (keleten, Puebla, Oaxaca és Yucatán felé), a Norte, a Sur és a Poniente, valamint a repülőtér. Az e-jegyen szerepel az Öné: az indulás előtt 30 perccel érkezzen, 45 perccel, ha feladandó poggyásza van.",
+    "Vásároljon az ADO weboldalán vagy alkalmazásában, kártyával pesóban vagy hét másik pénznemben; az e-jegy e-mailben érkezik, és nem kell kinyomtatni. A jegypénztárak pesót, mexikói és külföldi kártyákat fogadnak, amerikai dollárt pedig csak az engedélyezett terminálokon. A nagy turistaterminálokon kívül legyen Önnél peso, és hozzon az utas nevére szóló személyi igazolványt.",
+    "A feladott poggyász az ADO-n 25 kg, a GL-en 35 kg, a Platinón 50 kg, efölött kilónként körülbelül MXN 5; a kabinban két kis, kerék nélküli darab vihető. Az 5 év alatti gyerekek ölben ingyen utaznak.",
+    "A dátumot vagy az időpontot a jegypénztárnál az indulás előtt legfeljebb 30 perccel módosíthatja, a lemondás az indulás előtt legfeljebb 60 perccel lehetséges Saldo Max jóváírásért, kivéve az akciós viteldíjakat. Ha legfeljebb egy órával lekési a buszt, a pénztár a következőt fele áron adja el Önnek; az ADO repülőtéri jegye késett repülőjárat után aznap a következő buszra érvényes."
    ]
   },
   {
-   "title": "Mikor éri meg a vonat a plusz transzfert?",
+   "title": "A Yucatán-félsziget busszal és kompon",
    "paragraphs": [
-    "A Tren Maya Mérida Teyát használja, a Mérida központjából szóló ADO-jeggyel nem ott kell felszállni. Valladolidban a vasútállomás a központtól mintegy 6 kilométerre északra, az ADO-terminál viszont körülbelül 400 méterre van a főtértől. Csomagokkal utazó családként minden vasúti ülőhely mellett az állomásokig vezető fuvarokat is árazza be.",
-    "A közölt táblázat a felsorolt Mérida Teya–Estación Cancún járatokra 3 óra 14 perctől 3 óra 36 percig tartó időt ad meg. Ez a cancúni állomásig tartó vasúti szakasz. Nyissa meg a Tren Maya hivatalos menetrendjén a „Compra tus boletos” pontot, majd a vonatjegy árához válassza ki a pontos állomásokat, dátumot és utaskategóriát. Foglalás előtt vesse össze a szállodába érkezés idejét a buszos változattal."
+    "Ezek egy első félszigetkörút buszos szakaszai, egy átlagos nap indulásaival, a leggyorsabb idővel és a legalacsonyabb egyirányú viteldíjjal:",
+    "| Szakasz | Naponta | Leggyorsabb | Ár innen |\n|---|---|---|---|\n| Cancúni repülőtér – Playa del Carmen | körülbelül 18 | körülbelül 1 óra | MXN 270 |\n| Mérida – Valladolid | körülbelül 18 | 2 óra 25 perc | MXN 358 |\n| Valladolid – Chichén Itzá | 1 hétfőn, kedden, pénteken; 2 szombaton | körülbelül 50 perc | MXN 118 |\n| Valladolid – Playa del Carmen | körülbelül 7 | 2 óra 55 perc | MXN 374 |\n| Valladolid – Tulum | 5–6 | körülbelül 1 óra 45 perc | MXN 238 |\n| Playa del Carmen – Tulum | körülbelül 42 | körülbelül 45 perc | MXN 76 |\n| Tulum – Bacalar | körülbelül 12 | körülbelül 2 óra 50 perc | MXN 370 |\n| Playa del Carmen – cancúni repülőtér | körülbelül 70 | körülbelül 1 óra | MXN 258 |",
+    "Méridában az ADO a Calle 69-en lévő Mérida Únicától és a Paseo 60-ról indul; azt az állomást foglalja, amelyik közelebb van a szobájához. Valladolid terminálja a Calle 46-on van, a főtértől körülbelül 400 méterre. Playa és Tulum között a 307-es főúton fehér colectivo kisbuszok is közlekednek, amelyek Tulumban az Avenida Tulumról indulnak néhány percenként; készpénzzel fizessen. Megállnak azoknál a cenote-lehajtóknál, amelyeket az ADO elhagy, például a Dos Ojosnál, Tulumból körülbelül MXN 40-ért. A Chichén Itzába tartó 10:30-as busz a csoportos túrákkal együtt érkezik, ezért a 08:00-s nyitásra az Ekab legfeljebb nyolc fős magán-kisbusza oda-vissza MXN 3798; a [Chichén Itzá és Valladolid útikalauz](mexico/chichen-itza-and-valladolid) beosztja a délelőttöt.",
+    "A cancúni repülőtéren az ADO a 2-es, 3-as és 4-es terminálról indul, mindegyik érkezési csarnokban van pult; az 1-es terminálon nincs, ezért a terminálok közötti ingajárattal menjen a 2-es terminálra. A cancúni belváros körülbelül 45 percre van, naponta körülbelül 26 busz közlekedik MXN 145-től; a Hotel Zone 9. kilométere körüli Punta Cancún megálló szintén körülbelül 45 perc, naponta legfeljebb kilenc busz, körülbelül MXN 170-től; a végén menjen taxival, vagy az R1-es vagy R2-es busszal. Belföldi leszállás után körülbelül egy órával, nemzetközi leszállás után két órával későbbi buszt foglaljon. Playáról hazafelé az ADO Aeropuerto busz előbb a 4-es, majd a 2-es, majd a 3-as terminálnál áll meg, a 4-esig körülbelül egy óra, a 3-asig legfeljebb 1 óra 20 perc. Quintana Roo, Cancúnnal, Playával, Tulummal és Bacalarral, egy órával előrébb jár, mint Yucatán, Méridával és Valladoliddal, ezért az érkezéseket helyi idő szerint időzítse.",
+    "Cozumelre az Ultramar gyorskompja Playáról felnőttnek egy irányban MXN 420, oda-vissza MXN 840 Premium Plus osztályon; a Winjet ugyanezt az útvonalat hajózza, és a [Playa del Carmen útikalauz](mexico/playa-del-carmen) mindkettő menetrendjét megadja. Átkelés közben a kompvállalat beszedi Cozumel higiéniai díját, amely a napi UMA-index 20%-a, 2026-ban MXN 23,46. Isla Mujeresre az Ultramar Cancúnból egy irányban MXN 399-et számol."
    ]
   },
   {
-   "title": "Playából a cancúni repülőtérre",
+   "title": "Tren Maya: mikor éri meg az átszállást a vonat",
    "paragraphs": [
-    "Az ADO Aeropuerto Playa központi és Alterna állomásáról a cancúni repülőtér 4-es, 2-es és 3-as termináljára közöl járatokat. Jellemző menetideje 55–80 perc, fejenként és irányonként 258 MXN. Vesse össze a terminált a repülőjeggyel, hagyjon tartalékot forgalomra, majd adja hozzá a légitársaság utasfelvételi időkeretét. A Cancún belvárosába szóló jegy a városban ér véget.",
-    "Cozumelhez a cancúni reptéri busz helyett a playai személykompot használja. Az Ultramar felnőtt Premium Plus jegye egy útra 420 MXN, oda-vissza 840 MXN. Az olcsóbb lakossági árakhoz jogosultság kell. A szárazföld elhagyása előtt ellenőrizze a visszajáratot és az időjárást.",
-    "A Cozumelre tengeren érkező normál felnőtt látogatótól a komptársaság az átkelés napján érvényes napi indexált egység (UMA) 20%-át szedi be. Ez a 2026-os értéken 23,46 MXN. A sziget felé tartó átkelésre vonatkozik. Cozumel lakói, az ott dolgozók és a szolgálatban lévő személyzet mentesek. Kérdezze meg, hogy a díj már benne van-e a jegyben."
+    "A Tren Maya új vasútvonal a Yucatán-félsziget körül, legfeljebb 160 km/órás sebességre építve, rendes Xiinbal vonatokkal, étkezőkocsis Janal vonatokkal és hálófülkés P'atal távolsági vonatokkal. Kiadott menetrendje egy első úthoz ezeket a járatokat adja:",
+    "| Útvonal | Vonat naponta | Idő |\n|---|---|---|\n| Mérida Teya – Cancún Aeropuerto | 6 mindkét irányban | 3 óra 9 perc – 3 óra 39 perc |\n| Cancún Aeropuerto – Tulum Aeropuerto | 1 mindkét irányban | körülbelül 2 óra |\n| Cancún Aeropuerto – Chetumal Aeropuerto | 2 mindkét irányban | 5 óra 15 perc – 5 óra 21 perc |",
+    "Mérida és Cancún között a vonatok Izamalban, Chichén Itzában és Valladolidban is megállnak. A bökkenő az állomások helye. Méridáé Teyában van, a városon kívül, az IE-TRAM busszal érhető el a La Plancha parkból vagy a Paseo 60, MXN 45 látogatóknak; Valladolidé a központtól körülbelül 6 km-re északra van. Rövid ugrásokra egyszerűbb a busz; a vonat a hosszú úton hozza meg az átszállások árát, Méridától a cancúni repülőtérig, vagy délre Chetumalba, Bacalar felé.",
+    "Vásároljon a hivatalos foglalási oldalon, a Tren Maya alkalmazásban, telefonon a +52 55 5707 1424 számon vagy az állomásokon. 2026 márciusában egy turistaosztályú ülés Méridától Cancúnig egy külföldi felnőttnek MXN 963,50 volt; a mexikóiak kevesebbet fizetnek. A jegy csak a lefoglalt szakaszra érvényes, és a dátumot egyszer módosíthatja, legalább 48 órával előtte, e-mailben. Minden utas legfeljebb három, összesen 50 kg-os darabot vihet magával, valamint egy 10 kg-os kabinbőröndöt."
+   ]
+  },
+  {
+   "title": "Autóvezetés Mexikóban: fizetős utak, nappali fény és az okmányok",
+   "paragraphs": [
+    "A bérelt autó a Yucatán-félszigeten térül meg, Uxmalhoz, a cenotékhoz és a kisebb maja lelőhelyekhez, Mexikóvárosban pedig a legkevésbé van értelme. Használja a fizetős autópályákat (cuota, D betűvel jelölve), és csak nappal vezessen: Kanada és Franciaország sötétedés után nem javasolja a vezetést. Lassítson a topéknál, a falvak szélén lévő fekvőrendőröknél, és álljon meg a katonai és rendőrségi ellenőrzőpontoknál.",
+    "Kanada azt javasolja, hogy a jogosítvány mellett legyen Önnél nemzetközi vezetői engedély; az egyesült királyságbeli kártya formátumú jogosítvány önmagában is elfogadott. Kanada azt is megjegyzi, hogy a mexikói felelősségbiztosítás kötelező, az Egyesült Királyság pedig azt, hogy sok mexikói sofőrnek nincs, ezért a bérléssel együtt vegyen teljes körű biztosítást.",
+    "Mexikóvárosban a Hoy No Circula program a mexikóvárosi vagy mexikói állami rendszám nélküli autókat hétfőtől péntekig 05:00-tól 11:00-ig, szombaton 05:00-tól 22:00-ig kitiltja. Ha a rendőrség megállítja, ne adjon át készpénzt vagy okmányokat: kérje el a rendőr nevét, jelvényszámát és egy írásos bírságot, és hívja a 911-et. A főbb fizetős autópályákon az Ángeles Verdes autómentő szolgálat 08:00-tól 18:00-ig ingyen segít: tárcsázza a 078-at. Az [egészségügyi és biztonsági útikalauz](mexico/health-and-safety-mexico) államonként megadja az úti figyelmeztetéseket."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Ha a jegyen Mexikóváros szerepel, az mindig MEX-et jelent?",
-   "a": "Olvassa el a kódot. MEX a Benito Juárez, NLU a Felipe Ángeles. Minden járathoz ellenőrizze a repülőteret és a terminált."
+   "q": "A mexikóvárosi járat mindig a Benito Juárez repülőtérre érkezik?",
+   "a": "Nem. A MEX a Benito Juárez, a városon belül; az NLU a Felipe Ángeles, körülbelül 45 km-re északra. Az ADO Conecta körülbelül 55 perc alatt köti össze a MEX 1-es terminálját és az NLU-t."
   },
   {
-   "q": "Melyik reptéri busz ára 6 MXN?",
-   "a": "A két MEX-terminál közötti úté. Az Amajac felé tartó városi járat ára irányonként 30 MXN maradt."
+   "q": "Hogyan jutok el a mexikóvárosi repülőtérről Romába vagy a Centróba?",
+   "a": "Vegyen engedélyezett taxit a terminálon belüli pultnál, Roma Norte-ba körülbelül MXN 370–440 autónként, vagy használja a Metrobús 4-es vonalát MXN 30-ért."
   },
   {
-   "q": "Melyik valladolidi állomás van legközelebb a főtérhez?",
-   "a": "Az ADO C.46 körülbelül 400 méterre van. A Tren Maya állomása a várostól mintegy 6 kilométerre északra fekszik."
+   "q": "Jobb repülni vagy busszal menni Mexikóvárosból Oaxacába?",
+   "a": "Repüljön: a Volarisszal körülbelül 1 óra 10 perc, szemben a TAPO-tól induló busz körülbelül 7 órájával."
   },
   {
-   "q": "Elérhetem a playai busszal a cancúni repülőjáratomat?",
-   "a": "A saját CUN-termináljához tartó ADO Aeropuerto járatot válassza. A jellemző 55–80 perces útra, forgalomra és utasfelvételre is hagyjon időt."
+   "q": "Mennyi csomagot vihetek egy ADO-buszon?",
+   "a": "A csomagtérben 25 kg az ADO-n, 35 kg a GL-en és 50 kg a Platinón; a kabinban két kis, kerék nélküli darab."
+  },
+  {
+   "q": "Gyorsabb a Tren Maya, mint az ADO Méridától Cancúnig?",
+   "a": "A vonat 3 óra 9 perctől 3 óra 39 percig tart, de Mérida Teya állomása a városon kívül van. A cancúni repülőtérre tartó utakhoz jó; Valladolidba az ADO-t válassza."
+  },
+  {
+   "q": "Melyik ADO-busz megy Playa del Carmenből a cancúni repülőtérre?",
+   "a": "Az ADO Aeropuerto, MXN 258, a 4-es, 2-es és 3-as terminálon megállva. A cancúni belvárosba szóló jegy nem jut el a repülőtérig."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Mexikóváros repülőtere, novemberi Metrobús-díjak",
-   "supports": "Terminálajtók, terminálok közti üzemidő, fizetés és legújabb tarifák a terminálok közötti járatra és Amajacig."
+   "label": "Mexikóvárosi repülőtér, novemberi Metrobús-viteldíjak",
+   "supports": "Terminálok közötti Metrobús MXN 6 2026. november 16-tól, hétfőtől vasárnapig 04:30–00:00; megállók az 1-es terminálnál a 7-es ajtó előtt és a 2-es terminálnál a 4-es ajtónál, a távolsági buszpályaudvar mellett; fizetés MI kártyával, hazai és nemzetközi bankkártyákkal, NFC-s telefonokkal és órákkal; az Amajac járat továbbra is MXN 30."
   },
   {
-   "label": "Mexikóváros repülőtere, Quetzalcóatl-járat",
-   "supports": "Amajac és Reforma kapcsolata mindkét terminállal."
+   "label": "Mexikóvárosi repülőtér, Quetzalcóatl járat",
+   "supports": "A 4-es vonal Quetzalcóatl repülőtéri járata az Amajac (Reforma) és az 1-es és 2-es terminál között a TAPO-n és a Centro Históricón át; hétfőtől szombatig 04:30–00:00, vasárnap 05:00–00:00."
   },
   {
-   "label": "Mexikóváros repülőtere, metró",
-   "supports": "A Terminal Aérea helye az 1-es terminálnál."
+   "label": "Mexikóvárosi repülőtér, metró",
+   "supports": "A Terminal Aérea metróállomás az 1-es terminálnál, a Boulevard Puerto Aéreo az Avenida Capitán Carlos León Gonzálezen."
   },
   {
-   "label": "Mexikóváros repülőtere, engedélyezett taxik",
-   "supports": "Név szerint felsorolt reptéri engedélyes szolgáltatók."
+   "label": "Mexikóvárosi repülőtér, engedélyezett taxik",
+   "supports": "Tizenegy engedélyezett taxiszolgáltató, köztük a Sitio 300, a Yellow Cab, a Nueva Imagen, a Porto Taxi és a Confort Unlimited."
   },
   {
    "label": "Volaris, Felipe Ángeles repülőtér",
-   "supports": "NLU jelölés és külön indulási repülőtér."
+   "supports": "A Felipe Ángeles (NLU) Mexikóváros különálló repülőtere."
   },
   {
-   "label": "Német külügyminisztérium, Mexikó",
-   "supports": "Turistabuszra vonatkozó tanács Teotihuacánhoz."
+   "label": "Német Szövetségi Külügyminisztérium, mexikói utazási és biztonsági tanácsok",
+   "supports": "Teotihuacánhoz turistabuszok a menetrend szerinti buszok helyett; első osztályú és luxusbuszok, kerülje a másod- és harmadosztályú buszokat; topék; nemzetközi vezetői engedély ajánlott; Guest Assist alkalmazás autóbérlőknek Quintana Roóban."
   },
   {
-   "label": "Francia külügyminisztérium, biztonság Mexikóban",
-   "supports": "Csak feltétlenül szükséges utazás a Zócalótól északra és északkeletre megnevezett területekre. Franciaország szintén csak feltétlenül szükséges utat javasol a Puebla–Orizaba 150D úton. A megnevezett negyedek Centro, Morelos, Tepito, Nicolás Bravo, Lagunilla és Popular Rastro."
+   "label": "France Diplomatie, mexikói biztonság",
+   "supports": "A 150D autópálya Puebla–Orizaba szakaszán és más megnevezett utakon nyomós ok nélküli utazás elleni figyelmeztetés; a Teotihuacánba közlekedő megállós buszok veszélyes városokon haladnak át, maga a lelőhely nem érintett; kerülje az éjszakai vezetést."
   },
   {
    "label": "Volaris, MEX–Mérida",
-   "supports": "Repülési idő és az egyirányú induló árak napokra bontott, 12 óránként frissülő naptára."
+   "supports": "Közvetlen járat 1 óra 50 perctől 2 óráig; a méridai repülőtér körülbelül 15 percre van a központtól; a legalacsonyabb napi egyirányú viteldíjak, 2026. december 2-án leolvasva a 2026. december 1–16. közötti utakra: MXN 1222-től."
   },
   {
    "label": "Volaris, MEX–Oaxaca",
-   "supports": "Repülési idő és az egyirányú induló árak napokra bontott, 12 óránként frissülő naptára."
+   "supports": "Közvetlen járat körülbelül 1 óra 10 perc; az oaxacai repülőtér körülbelül 20 percre van a központtól; a legalacsonyabb napi egyirányú viteldíjak, 2026. december 2-án leolvasva a 2026. december 1–16. közötti utakra: MXN 305-től."
   },
   {
-   "label": "Volaris, repülőtér-használati díj",
-   "supports": "Reptérhasználati díj, a fizetés ideje és változó összeg."
+   "label": "Volaris, repülőtéri használati díj",
+   "supports": "A TUA repülőtéri díj, nem a Volarisé; a vásárláskor vagy később fizetendő, a becsekkolás előtt kötelező; összege repülőtértől és hónaptól függően változik."
   },
   {
-   "label": "Yucatán közlekedési hatósága, Ruta Aeropuerto R907",
-   "supports": "Reptéri és központi megállók, elfogadott fizetési módok, alapdíj és az első, illetve utolsó La Plancha-időpont."
+   "label": "Yucatán közlekedési hivatal, R907 repülőtéri járat",
+   "supports": "Az R907 04:00-tól 22:50-ig közlekedik; általános viteldíj MXN 45; Va-y-Ven kártyák, bankkártyák és jegypénztárak; megáll az ADO-terminálokon a Calle 68-on és a Calle 69-en, Santa Anánál, a Plaza Grandénál és a Paseo 60-nál."
   },
   {
    "label": "ADO, Mérida–Valladolid",
-   "supports": "Felszállási állomások, szolgáltatási osztályok, induló ár és legrövidebb menetidő."
+   "supports": "Naponta körülbelül 18 indulás, leggyorsabb körülbelül 2 óra 25 perc, MXN 358-tól; Mérida Única (TAME, Calle 69 No. 554) naponta körülbelül 14, Paseo 60 (Calle 60 az Avenida Cupulesnél) körülbelül négy; a Calle 32-ről induló colectivók lassabbak, kevés csomaggal; a Teya állomás az IE-TRAM busszal érhető el a Paseo 60-ról."
   },
   {
    "label": "ADO, valladolidi buszállomás",
-   "supports": "Központi állomás helye, távolság a pályaudvartól, viteldíjak és menetidők Playába és Chichén Itzába."
+   "supports": "C.46, Calle 46 No. 197, a főtértől körülbelül 400 m-re; a Tren Maya állomása körülbelül 6 km-re északra; Playába körülbelül 2 óra 55 perc (Alterna), MXN 374-től, naponta körülbelül hét; Cancúnba körülbelül 2 óra 30 perc, naponta körülbelül hat, MXN 402-től; Tulumba körülbelül 1 óra 45 perc, naponta 5–6 járat, MXN 238-tól; Chichén Itzába körülbelül 50 perc, általában naponta egy, MXN 118-tól."
   },
   {
-   "label": "Tren Maya, közzétett menetidők",
-   "supports": "Megnevezett Mérida Teya–Cancún járatok és menetidőtartomány."
+   "label": "Tren Maya, közzétett vonatidők",
+   "supports": "Mérida Teya–Estación Cancún naponta hat vonat mindkét irányban, 3 óra 9 perctől 3 óra 39 percig; Cancún–Tulum Aeropuerto naponta egy, 2 óra 4 perc; Cancún–Chetumal naponta kettő mindkét irányban, 5 óra 15 perctől 5 óra 21 percig."
   },
   {
    "label": "Tren Maya, utaskérdések",
-   "supports": "Hivatalos vasúti foglalási csatornák és a jegyválasztás menete."
+   "supports": "Foglalás a reservas.ventaboletostrenmaya.com.mx oldalon, az alkalmazásban, telefonon a +52 55 5707 1424 számon, jegypénztáraknál és automatáknál; a jegy a lefoglalt szakaszra érvényes; egy dátummódosítás legalább 48 órával előtte e-mailben; visszatérítés csak lemondás, négy órát meghaladó késés vagy szolgáltatáskiesés esetén; poggyász három darab összesen 50 kg, plusz egy 10 kg-os kabinbőrönd és egy személyes táska; a 3 év alattiak ölben ingyen utaznak; Xiinbal, Janal és P'atal vonatok; legfeljebb 160 km/óra."
   },
   {
    "label": "ADO Aeropuerto, Playa del Carmen–cancúni repülőtér",
-   "supports": "Indulási és érkezési terminálok, jellemző menetidő és viteldíj."
+   "supports": "Megáll a 4-es, 2-es és 3-as terminálnál; a 4-es terminálig körülbelül 1 óra, a 3-asig legfeljebb körülbelül 1 óra 20 perc; naponta körülbelül 70 indulás; MXN 258."
   },
   {
-   "label": "Ultramar, utasviteldíjak",
-   "supports": "Felnőtt Premium Plus egyirányú és retúrdíj Cozumelre, külön lakossági árak."
+   "label": "Ultramar, utasdíjak",
+   "supports": "Playa–Cozumel felnőtt Premium Plus egy irányban MXN 420, oda-vissza MXN 840; First osztály MXN 450 és MXN 900; Cancún–Isla Mujeres felnőtt MXN 399 és MXN 798; külön helyi lakosi viteldíjak."
   },
   {
    "label": "ADO, utazás a Chichén Itzá megállóhoz",
-   "supports": "Chichén Itzá–Valladolid visszaúti példa, utazási dátum, menetidő, ár és egyórás időeltérés a tagállamok között."
+   "supports": "Egyórás időeltolódás Quintana Roo és Yucatán között."
   },
   {
-   "label": "Turibus, első Teotihuacán Express",
-   "supports": "Felnőttár, időtartam, beszállási szabályok, Reforma 222 felvételi pont és a csomag tartalma."
+   "label": "Turibus, az első Teotihuacán Express",
+   "supports": "Felnőtt (13 évtől) MXN 850, 4–12 éves gyerek MXN 800; körülbelül hét óra; felvétel 07:30-tól, köztük a Reforma 222-nél 07:40-kor és a Zócalón 08:00-kor; a reggeli és a lelőhely belépője benne van."
   },
   {
-   "label": "Brit külügyminisztérium, mexikói közbiztonság",
-   "supports": "Közlekedési, taxi-, úszási és utazásbiztonsági tanácsok. Első osztályú buszok fizetős utakon, gyakori buszos lopások."
+   "label": "Egyesült Királyság FCDO, mexikói biztonság",
+   "supports": "Első osztályú buszok fizetős utakon; a buszokon gyakori a lopás; kerülje a sötétedés utáni vezetést; az egyesült királyságbeli kártya formátumú jogosítvány elfogadott, a papír jogosítvány birtokosainak az 1926-os IDP kell; Hoy No Circula: a mexikóvárosi vagy mexikói állami rendszám nélküli autók hétfőtől péntekig 05:00–11:00 és szombaton 05:00–22:00 között tiltottak, szigorú ellenőrzéssel; sok sofőrnek nincs biztosítása."
   },
   {
    "label": "Kanada kormánya, mexikói utazási tanácsok",
-   "supports": "Közúti óvintézkedések és tengerparti veszélyek, zseblopás a metrón, megbízható taxitársaságok vagy fuvarrendelő alkalmazások. VIP- vagy prémiumosztály, csak nappal és óvatosan a pályaudvarokon."
+   "supports": "Zsúfolt metrón zsebtolvajlás; kártyacsalás az utcai taxikban, a repülőtéri taxiért a terminálon belül fizessen; VIP vagy executive busz-osztályok fizetős utakon, csak nappal; fizetős utak, kerülje a sötétedés utáni vezetést; legyen Önnél nemzetközi vezetői engedély; a mexikói felelősségbiztosítás kötelező; álljon meg az ellenőrzőpontoknál; rendőrség: ne adjon át pénzt vagy okmányokat, kérje el a nevet és a jelvényszámot és egy írásos bírságot, hívja a 911-et; az Ángeles Verdes ingyenes a főbb fizetős autópályákon 08:00–18:00, tárcsázza a 078-at."
   },
   {
    "label": "ADO, Mexikóváros–Oaxaca",
-   "supports": "Közzétett buszár, menetidők, állomások és útvonal Puebla völgyén és Cuacnopalanon át."
+   "supports": "Közzétett buszdíj, idők, állomások, útvonal a pueblai völgyön és Cuacnopalanon át."
   },
   {
-   "label": "Cozumel önkormányzata, környezeti köztisztasági díj",
-   "supports": "Díj a turisták tengeri érkezésekor, törvényi mentességek, az átkeléskori számítás és a szolgáltató általi beszedés."
+   "label": "Cozumel község, környezeti higiéniai díj",
+   "supports": "Díj a turisták tengeri érkezésére, törvényes mentességek, az átkelésnél történő számítás és az üzemeltető általi beszedés."
   },
   {
-   "label": "INEGI, a 2026-os napi UMA",
-   "supports": "A napi indexált egység 117,31 MXN, 2026. február 1-jétől hatályos."
+   "label": "INEGI, 2026-os napi UMA",
+   "supports": "Napi indexált egység: MXN 117,31, 2026. február 1-jétől érvényes."
+  },
+  {
+   "label": "Mexikóvárosi repülőtér, 2027-es repülőtéri használati díj",
+   "supports": "A mexikóvárosi repülőtér TUA-ja 2027. január 1-jétől december 31-ig 3,7%-kal emelkedik; amerikai dollárban van megállapítva, és havonta váltják pesóra."
+  },
+  {
+   "label": "Mexikóvárosi repülőtér, repülőtéri díjszabások",
+   "supports": "A mexikóvárosi TUA 2026 decemberében: MXN 578,619 belföldi és MXN 1,098.789 nemzetközi, plusz áfa."
+  },
+  {
+   "label": "Uno TV, mexikóvárosi repülőtéri taxik és alkalmazásos autók (2026. március 13.)",
+   "supports": "A Roma Norte negyedbe a pultnál fizetendő díjak: Yellow Cab szedán MXN 370 és Nueva Imagen MXN 440; a Nemzeti Gárda akciója az alkalmazásos felvételek ellen a repülőtéren belül, az engedélyezett taxisofőrök tiltakozása után; 11 engedélyezett taxis csoport."
+  },
+  {
+   "label": "ADO, mexikóvárosi repülőtér (AICM)–Felipe Ángeles (AIFA)",
+   "supports": "ADO Conecta az AICM 1-es termináljától az AIFA-ig, körülbelül 55 perc, naponta 27 indulás; az AIFA (NLU) Santa Luciában, Mexikó államban van, Mexikóváros központjától körülbelül 45 km-re északra, a Mexikó–Pachuca autópálya 42,5. kilométerénél; az AICM Mexikóvárosban, Venustiano Carranza kerületben."
+  },
+  {
+   "label": "ADO, mexikóvárosi repülőtér–Puebla",
+   "supports": "Naponta legfeljebb 30 indulás az 1-es vagy a 2-es terminálról; az 1-es terminál buszterülete a 7-es és 8-as kapu között, az első szinten; a 2-es terminál buszterülete az épület mellett, a 4-es kapun át."
+  },
+  {
+   "label": "Mexikóváros turizmus, a metró használata",
+   "supports": "Viteldíj MXN 5 bármilyen távolságra, átszállásokkal; MI kártya MXN 15 a metró jegypénztáránál vagy a Metrobús-, Cablebús- és könnyűvasúti állomásokon lévő automatáknál, legnagyobb egyenleg MXN 500; érintés nélküli kártyák és digitális pénztárcák a forgókapuknál; nyitvatartás hétfőtől péntekig 05:00–24:00, szombaton 06:00–24:00, vasárnap és ünnepnapokon 07:00–24:00; legzsúfoltabb 07:00–10:00 és 17:00–21:00; a legtöbb szerelvényen az első három kocsi nőknek és 12 év alatti gyerekeknek."
+  },
+  {
+   "label": "Mexikóváros turizmus, Metrobús",
+   "supports": "Általános viteldíj MXN 6 az MI kártyával; a 4-es vonal repülőtéri járata MXN 30; a kártya a város közlekedési hálózatain érvényes."
+  },
+  {
+   "label": "Mexikóváros turizmus, taxik és taxialkalmazások",
+   "supports": "Rózsaszín-fehér hivatalos taxik; A vagy B betűvel kezdődő rendszámok, amelyek megegyeznek a ráfestett számmal; kitett sofőrigazolvány, a fénykép megegyezik a sofőrrel; Mi Taxi a CDMX alkalmazásban; rádiótaxik; a taxióra 20%-os felára 23:00-tól 06:00-ig; az Ubert széles körben használják, kevés panasszal."
+  },
+  {
+   "label": "Volaris, poggyászszabályzat",
+   "supports": "Személyes táska 35 × 45 × 20 cm; kabinbőrönd 55 × 40 × 25 cm, 10 kg, a személyes táskával együtt legfeljebb 20 kg; a viteldíjtól függően 15 vagy 25 kg-os feladott poggyász; a Zero viteldíjhoz kabinbőrönd adható; a pótlólagos szolgáltatások olcsóbbak, ha a foglaláskor adják hozzá."
+  },
+  {
+   "label": "Qué Onda Oaxaca, oaxacai közlekedési útmutató (2026. október 18.)",
+   "supports": "Engedélyezett repülőtéri taxik a központig MXN 200–300, az érkezésnél csak ezek vesznek fel utast; colectivo körülbelül MXN 135 az érkezési csarnokban lévő pultnál; a DiDi a bevett alkalmazás, a repülőtéren belül nem; az Uber 2026 októberében indult, az állami közlekedési hatóság nem engedélyezte; a városi buszok MXN 8, pontos aprópénzzel."
+  },
+  {
+   "label": "Por Esto, a méridai repülőtértől a központig (2026. március 11.)",
+   "supports": "A terminálon álló taxik személyenként legfeljebb MXN 300 a történelmi központig; az alkalmazásos autók nem vehetnek fel utast a repülőtéren, az Avenida Aviación mentén veszik fel őket."
+  },
+  {
+   "label": "ADO, buszjáratok összehasonlítása",
+   "supports": "Minden osztály légkondicionált, dönthető üléssel; az ADO első osztálya 44 ülés; a GL szélesebb ülésekkel, az új buszokon 36; a Platino az új flottán 23 ülés, majdnem teljesen dönthető, műholdas Wi-Fi; AU és ADO Aeropuerto vonalak."
+  },
+  {
+   "label": "ADO, busz GYIK",
+   "supports": "Feladott poggyász 25 kg az ADO-n és az AU-n, 35 kg a GL-en, 50 kg a Platinón; túlsúly körülbelül MXN 5 kilónként; a becsekkolás az indulás előtt 45 perccel kezdődik; két kabinpoggyász darab legfeljebb 23 × 43 × 22 cm, kerék nélkül; mosdó minden buszon; az 5 év alattiak ölben ingyen utaznak, 5–12 éves gyerekdíj; módosítás az indulás előtt legfeljebb 30 perccel, személyi igazolvánnyal; lemondás az indulás előtt legfeljebb 60 perccel Saldo Max jóváírásként, az akciós viteldíjak kivételével; a következő busz 50%-on, ha legfeljebb 60 percet késik; a repülőtéri jegyek késett repülőjárat után aznap a következő buszra érvényesek; mexikóvárosi terminálok: TAPO, Norte, Sur és Poniente; 30 perccel korábban érkezzen, csomaggal 45 perccel."
+  },
+  {
+   "label": "ADO, hogyan fizessen a jegyekért",
+   "supports": "Online kártyás fizetés nyolc pénznemben, köztük USD, EUR és GBP; e-jegy e-mailben, nyomtatás nélkül; a jegypénztárak készpénz pesót, mexikói és külföldi kártyákat és Saldo Maxot fogadnak; amerikai dollár csak az engedélyezett terminálokon a Banco de México árfolyamán; a nagy turistaterminálokon kívül legyen Önnél peso; a nyitott jegy 90 napig érvényes ugyanazon az útvonalon; a jegyek az utas nevére szólnak."
+  },
+  {
+   "label": "ADO, buszállomás-útmutató",
+   "supports": "Mexikóvárosi terminálok: a TAPO keleten Puebla, Veracruz, Oaxaca, Chiapas és Yucatán felé; a Norte; a Sur Taxqueñánál; a repülőtér."
+  },
+  {
+   "label": "ADO, Playa del Carmen–Tulum",
+   "supports": "Naponta körülbelül 42 indulás, leggyorsabb körülbelül 45 perc, MXN 76-tól."
+  },
+  {
+   "label": "ADO, Tulum–Bacalar",
+   "supports": "Naponta körülbelül 12 indulás, körülbelül 2 óra 50 perc, MXN 370-től."
+  },
+  {
+   "label": "ADO, cancúni repülőtéri buszútmutató",
+   "supports": "Az 1-es terminálról nincs ADO-indulás, ingajárat a 2-es terminálra; Cancún belvárosa körülbelül 45 perc, naponta körülbelül 26 járat, MXN 145-től; belföldi leszállás után körülbelül 1 órával, nemzetközi leszállás után 2 órával később foglaljon; az ADO a 2-es, 3-as és 4-es terminálról indul, az érkezési csarnokban pulttal; az 1-es terminálról nincs indulás, ingajárat a 2-es terminálra; a belváros körülbelül 45 perc, naponta körülbelül 26 járat, MXN 145-től; Playa del Carmen körülbelül 1 óra az Alternával, naponta körülbelül 18 járat, MXN 270-től."
+  },
+  {
+   "label": "Ekab, Valladolid–Chichén Itzá transzfer",
+   "supports": "Magán-kisbusz 1–8 utasnak, egy irányban MXN 1944, oda-vissza MXN 3798, ajtótól ajtóig."
+  },
+  {
+   "label": "Posta Yucatán, Tren Maya-viteldíjak Mérida–Cancún (2026. március)",
+   "supports": "Turistaosztály külföldi felnőtt MXN 963,50, hazai MXN 722,50; az IE-TRAM útvonal Teyába a La Plancháról vagy a Paseo 60, MXN 45 látogatóknak; kétperces megállók Tixkokobban, Izamalban, Chichén Itzában, Valladolidban, Nuevo Xcánban és Leona Vicarióban."
+  },
+  {
+   "label": "Tren Maya · hivatalos weboldal, vonatok",
+   "supports": "Minden vonat legfeljebb 160 km/órás sebességet érhet el; Xiinbal általános vonatok, Janal étkezőkocsis vonatok, P'atal távolsági vonatok dönthető ülésekkel vagy fülkékkel."
+  },
+  {
+   "label": "Viva Aerobus, Mexikóváros–Oaxaca",
+   "supports": "MEX–OAX járatok napi viteldíjakkal értékesítve; járatok a Felipe Ángeles (AIFA, NLU) repülőtérről is."
+  },
+  {
+   "label": "Viva Aerobus, Mexikóváros–Mérida",
+   "supports": "MEX–MID járatok napi viteldíjakkal értékesítve; járatok a Felipe Ángeles (AIFA, NLU) repülőtérről is."
+  },
+  {
+   "label": "ADO, cancúni repülőtér–Hotel Zone",
+   "supports": "Közvetlen busz a 2-es, 3-as és 4-es terminálról a Boulevard Kukulcán 9. kilométere melletti Punta Cancún megállóhoz, körülbelül 45 perc, körülbelül MXN 170-től, naponta legfeljebb kilenc indulás; nem áll meg az egyes szállodáknál; az utolsó szakaszra R1-es vagy R2-es helyi busz vagy taxi."
+  },
+  {
+   "label": "ADO, Chichén Itzá Valladolidból",
+   "supports": "Valladolid–Chichén Itzá hétfőn, kedden, pénteken és szombaton körülbelül 10:30-kor (szombaton 15:00-kor is), körülbelül 50 perc, MXN 118-tól; szerdán és csütörtökön nincs ADO-busz."
+  },
+  {
+   "label": "ADO, Cenote Dos Ojos busszal és colectivóval",
+   "supports": "Fehér colectivo kisbuszok az Avenida Tulumról északra néhány percenként, körülbelül MXN 40 és 20–30 perc a 307-es főút melletti Dos Ojos kapujáig; az ADO-buszok nem állnak meg ott."
+  },
+  {
+   "label": "ADO, látnivalók Playa del Carmenben",
+   "supports": "A szabályozott colectivo kisbuszok a 307-es főúton ide-oda közlekednek, és a lehajtóknál tesznek le; legyen Önnél készpénz."
+  },
+  {
+   "label": "ADN40, Monte Albán elérése a központból (2026. szeptember 26.)",
+   "supports": "Turistabuszok a Calle Francisco Javier Minától körülbelül óránként, oda-vissza körülbelül MXN 120–150, 20–30 perc; az R37-es és R54-es városi járat körülbelül MXN 8–10, a bejárat alatt körülbelül 3 km-rel áll meg, emelkedőn."
+  },
+  {
+   "label": "Lescas Co Tours, Monte Albán ingajárat",
+   "supports": "Óránkénti oda-vissza Monte Albán ingajárat a Francisco Javier Mina 518 alól, Centro."
   }
  ],
  "airport": {
@@ -187,27 +331,25 @@
  },
  "photos": {
   "transport-mexico-1": {
-   "alt": "Ezüst ADO-busz áll számozott beszállóhelyek mellett.",
-   "caption": "Az ADO peronja Puebla CAPU buszpályaudvarán."
+   "alt": "Ezüst ADO-busz áll a számozott beszállóhelyek mellett.",
+   "caption": "Az ADO peronja a pueblai CAPU buszpályaudvaron."
   },
   "transport-mexico-2": {
-   "alt": "Utasok közelítenek az alacsony, fehér Mérida-Teya feliratú állomásépülethez.",
-   "caption": "Mérida-Teya állomás a Tren Maya vonalán."
+   "alt": "Az utasok a Mérida-Teya feliratú alacsony, fehér állomásépület felé tartanak.",
+   "caption": "A Mérida-Teya állomás a Tren Mayán."
   },
   "transport-mexico-3": {
-   "alt": "Fémkorlátok osztják részekre a metróállomáshoz felvezető lépcsősort.",
-   "caption": "Terminal Aérea állomás a mexikóvárosi metrón."
+   "alt": "Fém korlátok osztják ketté a metróállomásra vezető lépcsősort.",
+   "caption": "A Terminal Aérea állomás a mexikóvárosi metrón."
   },
   "transport-mexico-4": {
-   "alt": "Kompterminál és tornya a víz túloldaláról nézve.",
-   "caption": "Puerto Juárez az Isla Mujeres-i átkelés cancúni oldalán."
+   "alt": "Kompterminál és tornya a vízen át nézve.",
+   "caption": "Puerto Juárez Cancún felőli oldalon, az Isla Mujeres felé induló átkelésnél."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }
