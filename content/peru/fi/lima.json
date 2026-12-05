@@ -1,191 +1,340 @@
 {
- "lang": "fi",
- "source": "lima",
- "sourceModifiedAt": "2026-11-29",
- "name": "Lima",
- "province": "Lima",
- "title": "Kolme yötä Limassa historiallisesta keskustasta Tyynellemerelle",
- "description": "Valitse majapaikka Limasta, tutustu vanhaankaupunkiin ja Museo Larcoon ja varaa Pachacamacin pyhäkölle oma päivä ennen matkaa sisämaahan.",
- "searchIntent": "Valitse majapaikka Limasta, tutustu vanhaankaupunkiin ja Museo Larcoon ja varaa Pachacamacin pyhäkölle oma päivä ennen matkaa sisämaahan.",
- "intro": "Limalla on kaksi hyvin erilaista horisonttia. Vanhassa pääkaupungissa kirkontornit kohoavat ruutukaavakortteleiden yläpuolelle Rímacjoen lähellä. Mirafloresissa ja Barrancossa kaupunki päättyy jyrkänteeseen Tyynenmeren rannalla. Yövy meren lähellä, jos haluat päättää päivät rantakävelyyn. Varaa historialliselle keskustalle oma aamu.",
- "answer": "Varaa **kolme yötä Mirafloresissa tai Barrancossa**. Vietä yksi päivä siirtomaa-ajan keskustassa ja rannikolla. Valitse sitten **Museo Larco**, jos haluat nähdä esikolumbiaanista taidetta, tai **Pachacamac**, jos haluat arkeologiselle retkelle. Larcon normaalihintainen lippu maksaa **S/50 lippukassalla tai S/45 verkossa**. Pachacamac ilmoittaa aikuisten hinnaksi **S/15**.",
- "duration": "3 yötä",
- "base": "Miraflores tai Barranco",
- "season": "Voit vaihtaa kahden museopäivän järjestystä aukiolopäivien ja saapumisaikasi mukaan.",
- "stayText": "Vertaa majoituksia kohteissa {places}.",
- "keywords": [
-  "Liman historiallinen keskusta",
-  "Museo Larco",
-  "Pachacamacin pyhäkkö"
- ],
- "sections": [
-  {
-   "title": "Aloita vanhastakaupungista päivänvalossa",
-   "paragraphs": [
-    "Kävele historiallisessa keskustassa ennen kuin lähdet kaupungin toiselle puolelle museoon. Vanha pääkaupunki rakennettiin Plaza Mayorin ympärille ruutukaavaan. San Franciscon rakennuskokonaisuudessa näet, mitä luostari merkitsi varakuningaskunnan mittakaavassa: se oli uskonnollinen yhteisö, rakennusryhmä ja tärkeä osa kaupungin julkista elämää.",
-    "Älä pysäytä taksia kadulta. Britannian matkustusohje varoittaa taksinkuljettajina esiintyvien rikollisten ryöstöistä ja lyhytkestoisista sieppauksista, joita tapahtuu yleensä yöllä. Pyydä hotelliasi tilaamaan paluutaksi vanhasta keskustasta ja sovi noutopaikasta ennen kuin lähdet kävelylle."
-   ]
+  "lang": "fi",
+  "source": "lima",
+  "sourceModifiedAt": "2026-12-05",
+  "name": "Lima",
+  "province": "Lima",
+  "title": "Lima kolmessa yössä, historiallisesta keskustasta Tyynellemerelle",
+  "description": "Kolme yötä Liman kallioäyräällä: siirtomaa-ajan keskusta, Museo Larco, adobepyramidi Mirafloresissa ja Pachacamacin oraakkeli sekä cebichea ja anticuchoja.",
+  "searchIntent": "Kuinka monta päivää Limassa kannattaa viettää, missä yöpyä ja miten nähdä historiallinen keskusta, Museo Larco, Huaca Pucllana ja Pachacamac.",
+  "intro": "Lima näyttää matkailijalle kaksi kasvoa. Sisämaan puolella Francisco Pizarron vuonna 1535 perustama kaupunki säilyttää katuruudukkonsa Plaza Mayorin ympärillä: siellä on katedraali, jossa Pizarron jäännökset lepäävät, katakombien päälle rakennettu fransiskaaniluostari ja siirtomaa-ajan parvekkeet jalkakäytävien yläpuolella. Rannikolla Miraflores ja Barranco sijaitsevat kalliolla Tyynenmeren yläpuolella, ja talojen keskellä kohoaa inkoja vanhempi adobepyramidi. Niiden välissä on kaksi paikkaa, jotka selittävät, mitä oli ennen espanjalaisia: Museo Larcon kokoelma 1700-luvun kartanossa ja Pachacamacin oraakkelipyhäkkö 31,5 km etelässä. Kolmessa päivässä ehdit nähdä kaiken rauhallisessa tahdissa.",
+  "answer": "Varaa **kolme yötä Mirafloresista tai Barrancosta** kalliolta ja katso vanha kaupunki päivisin: yksi päivä Plaza Mayorille, katedraalille (**S/30** ulkomaisilta kävijöiltä) ja San Franciscolle, toinen **Museo Larcolle** (**S/45 verkossa**, S/50 kassalla) ja Huaca Pucllanalle sekä kolmas Pachacamacille, joka on suljettu maanantaisin. Andien reitillä kaksi saapumisyötä jättää yhden päivän keskustaa ja Larcoa varten. Varaa ensin huone saapumisyöksi ja sitten Larcon lippu. Poistu historiallisesta keskustasta ennen hämärää ja käytä ennalta tilattuja tai sovelluksella tilattuja takseja, älä koskaan kadulta pysäytettyä.",
+  "duration": "3 yötä",
+  "base": "Miraflores tai Barranco",
+  "season": "Mihin aikaan vuodesta tahansa: rannikolla ei sada juuri lainkaan ympäri vuoden, lämpimintä on tammikuusta maaliskuuhun ja leutoa kesäkuusta lokakuuhun.",
+  "stayText": "Yövy kalliolla paikassa {places}: lentokenttäbussi pysähtyy Mirafloresissa, ja historialliseen keskustaan on tietä pitkin noin 20 minuuttia.",
+  "keywords": [
+    "Liman historiallinen keskusta",
+    "Museo Larco",
+    "Pachacamacin pyhäkkö"
+  ],
+  "sections": [
+    {
+      "title": "Historiallinen keskusta: katedraali, San Francisco ja parvekkeet",
+      "paragraphs": [
+        "Pizarro perusti Liman vuonna 1535 Rímac-joen laaksoon, ja sen Plaza Mayorin ympärillä oleva katuruudukko on ollut UNESCOn maailmanperintöluettelossa vuodesta 1991. Kun seisot aukiolla, katedraali täyttää yhden sivun; kävele ympäröiviä katuja nähdäksesi siirtomaa-ajan talojen parvekkeet ja kirkot, kuten Las Nazarenasin, sekä Santa Rosa de Liman pyhäkön basilikoineen ja puutarhoineen.",
+        "**Katedraali** aloitti kaupungin pääkirkkona samana päivänä, kun Lima perustettiin, kun Pizarro laski peruskiven 18. tammikuuta 1535, ja siitä tuli katedraali vuonna 1541. Maanjäristykset vuosina 1687 ja 1746 vaurioittivat sitä pahoin, ja sen tornit ja pääalttari ovat peräisin jälleenrakennuksesta. Lattian alla arkkipiispojen krypta sisältää useimmat Liman arkkipiispat vuodesta 1575 alkaen, ja juuri täältä Pizarron jäännökset löytyivät töiden aikana vuonna 1977. Katedraalimuseo, jonne sisäänkäynti on Jirón Carabayalta, on avoinna maanantaista perjantaihin kello 09.00:sta 20.00:aan, lauantaisin kello 10.00:sta 22.00:aan ja sunnuntaisin kello 13.00:sta 19.00:aan. Ulkomaiset kävijät maksavat S/30 ja ulkomaiset lapset S/15, ja lippuja myydään myös verkossa.",
+        "**San Francisco**, Jirón Ancashin ja Jirón Lampan kulmassa, oli fransiskaanien pääkonventti koko varakuningaskunnassa; sen rakentaminen aloitettiin vuonna 1546, ja kirkko vihittiin käyttöön vuonna 1672. Sen kirjasto kasvoi yli 25 000 niteeseen, ja kirkon alla katakombit, kapeiden maanalaisten käytävien krypta, säilyttävät Liman vanhojen asukkaiden luita. Kaksikieliset oppaat vievät kävijät espanjaksi tai englanniksi luostarin sisäpihojen, kirjaston ja katakombien läpi joka päivä kello 09.00:sta alkaen.",
+        "Metropolitano-bussi kulkee Barrancon Bulevar-asemalta ja Mirafloresin Ricardo Palma -asemalta vanhan keskustan reunalla olevalle Jirón de la Unión -asemalle. Maksat ladattavalla Metropolitano-kortilla tai Lima Passilla, ja matka runkolinjalla maksaa S/3,20. Varaa keskustaan aamusta iltapäivään kestävä retki."
+      ]
+    },
+    {
+      "title": "Museo Larco: 5 000 vuotta Pueblo Libren kartanossa",
+      "paragraphs": [
+        "Museo Larco selittää muinaiset kulttuurit, joihin törmäät uudelleen Andeilla. Se sijaitsee 1700-luvun varakuninkaan ajan kartanossa Pueblo Librella puutarhojen ympäröimänä, ja sen pysyvä näyttely kuljettaa sinut esikolumbiaanisen taiteen kautta yli 5 000 vuoden läpi muinaisen Perun historiaa. Myös varastot ovat avoinna, kuten ne ovat olleet siitä lähtien, kun museo perustettiin vuonna 1926: kuljet 30 000 luokitellun keramiikkaesineen hyllyjen välissä, niin lähellä, että voit verrata niiden muotoja. Erillinen galleria esittelee esikolumbiaanista eroottista keramiikkaa, josta museo on myös tunnettu. Varaa aikaa kaksi tuntia ja lounasta puutarhakahvilassa, jossa tarjoillaan causa de pollo hintaan S/39.",
+        "Museo, osoitteessa Avenida Simón Bolívar 1515 ja sisäänkäynti Calle Navarralta, on avoinna joka päivä pyhäpäivät mukaan lukien kello 09.00:sta 19.00:aan ja 24., 25. ja 31. joulukuuta sekä 1. tammikuuta kello 18.00:aan asti. Yleinen pääsylippu maksaa S/50 kassalla tai S/45 verkossa; yli 60-vuotiaat maksavat S/35 ja 9–17-vuotiaat S/25. Päivittäinen tunnin mittainen opastettu kierros mestariteoksiin, espanjaksi tai englanniksi, maksaa S/10 lisää. Taksilla Mirafloresista matka kestää 35–50 minuuttia; bussilla ota linja IO-89 kohti Los Olivosia Avenida Pardolta Calle Atahualpan kohdalta, jää pois Avenida Cipriano Dulanton ja Juan Valer Sandovalin kohdalla ja kävele 550 m, yhteensä 50–70 minuuttia."
+      ]
+    },
+    {
+      "title": "Huaca Pucllana, kalliojyrkänne ja Barranco",
+      "paragraphs": [
+        "Mirafloresin talojen keskellä kohoaa **Huaca Pucllana**, miljoonista käsin tehdyistä adobetiilistä rakennettu pyramidi. Lima-kulttuuri rakensi sen seremoniakeskukseksi vuosien 450 ja 650 jKr. välillä; noin vuonna 800 wari käytti sen huippua eliittinsä hautausmaana, ja noin vuonna 1000 ychsma jätti sinne uhrilahjoja ja hautauksia. Vierailu on opastettu kävely arkeologisella alueella, minkä jälkeen on kaivauslöytöjen huone ja pieni puisto kasveista ja eläimistä, joista vanhat limeñot elivät.",
+        "Pucllana, Calle General Borgoñon korttelissa 8, on avoinna kello 09.00:sta 17.00:aan joka päivä paitsi tiistaisin, ja päiväkäynti maksaa S/15. Keskiviikosta sunnuntaihin se on avoinna myös kello 18.30:sta 21.00:aan varauksella hintaan S/17, mikä on hyvä aloitus illalle Mirafloresissa.",
+        "Kävele sitten alas kalliolle. Malecón kulkee Costa Verden yläpuolella Parque del Amorin ohi Larcomarille, ja riippuliitäjät lähtevät Raimondi-puistosta valtameren ylle.",
+        "**Barranco**, naapurina etelässä, sai alkunsa kappelista. Legendan mukaan kalastajat näkivät valoa hohtavan ristin kallioilla noin vuonna 1750, ja kappeli, Ermita, nousi paikalle, jonne kaupunki kasvoi. Rautatie Limasta Chorrillosiin saavutti sen vuonna 1858, siitä tuli kaupunginosa vuonna 1874, ja vuonna 1881 Chilen armeija poltti Ermitan ja Huokausten sillan. 1920-luvulla sen merikylpylät olivat muodissa. MINCETUR saattoi sillan lankutuksen, kaiteiden ja historiallisten lyhtyjen entisöinnin päätökseen vuonna 2026, ja Ermita on seuraava. Niiden ympärillä kulkee mukulakivikatuja, joilla on seinämaalauksia, nykytaiteen gallerioita, käsityöläisliikkeitä ja kahviloita; tule iltapäivän myöhäisessä vaiheessa ja jää illalliselle."
+      ]
+    },
+    {
+      "title": "Pachacamac, oraakkeli kaupungin eteläpuolella",
+      "paragraphs": [
+        "Yli tuhannen vuoden ajan Pachacamac oli keskisen rannikon suuri pyhäkkö, ja pyhiinvaeltajia tuli sinne kaikkialta Andeilta kysymään neuvoa oraakkelilta, jonka uskottiin ennustavan tulevaisuuden ja hallitsevan maanjäristyksiä. Nimi tarkoittaa 'maan sielu, se joka elävöittää maailman'; kukaan ei saanut katsoa jumalaa silmiin, ja hänen pappinsa astuivat hänen pyhäkköönsä takaperin. Kun inka Túpac Yupanqui valtasi laakson, hän antoi rakentaa Auringon temppelin alueen näkyvimmälle kohdalle sekä Acllawasin, kultille omistettujen valittujen naisten talon.",
+        "Aloita museosta, joka avattiin uudelleen vuonna 2016 ja joka seuraa aluetta noin vuodesta 200 jKr. inkojen saapumiseen vuonna 1470 ja espanjalaisten saapumiseen vuonna 1533. Sen helmi on Pachacamacin idoli, joka löytyi Maalatusta temppelistä, sekä Spondylus-simpukoilla ommeltu kangasovi, kalojen ja ihmisten muotoiset wari-kulttuurin uhrilahja-astiat ja inkojen quipu-solmukirjoitukset. Viralliset oppaat odottavat lähellä lipunmyyntiä ja heidät palkataan suoraan; kuukauden ensimmäisenä sunnuntaina heitä ei ole.",
+        "Alue sijaitsee Antigua Panamericana Surin kilometrillä 31,5 Lurínissa. Se on avoinna tiistaista sunnuntaihin, ei koskaan maanantaina; saavu viimeistään kello 15.45 tiistaista lauantaihin ja viimeistään kello 14.45 sunnuntaina varmistaaksesi lipun saannin. Aikuiset maksavat S/15. Bussi 8510 (San Miguel–San Bartolo) pysähtyy ovella; Metropolitanon Matellinin päätepisteeltä ota syöttölinja AS-04 Suprolle, ylitä Panamericanan yli kulkeva jalankulkusilta Universidad Científica del Surin pysäkille ja ota 8510 sieltä. Sovellustaksi on helpompi."
+      ]
+    },
+    {
+      "title": "Kolme yötä kalliolla, Mirafloresissa tai Barrancossa",
+      "paragraphs": [
+        "Nuku rannikolla ja käsittele vanhaa kaupunkia päiväretkenä. Miraflores, jonka keskuksena on Parque Kennedy ja jonka merenrannalla on Larcomar-ostoskeskus, tarjoaa laajimman huonevalikoiman ja kaikki lentokenttäbussin neljä pysäkkiä; Barranco, naapurina etelässä, on boheemi kaupunginosa, jossa on seinämaalauksia, gallerioita, kahviloita ja vanhoja taloja Puente de los Suspirosin eli Huokausten sillan ympärillä. Molemmat sijaitsevat noin 20 minuutin ajomatkan päässä historiallisesta keskustasta.",
+        "Kolme yötä antaa yhden päivän keskustalle, yhden Museo Larcolle ja Huaca Pucllanalle ja yhden Pachacamacille, mikä on [ensimatkan oppaamme](peru/first-trip-peru) alemman reitin tahti. Sen Andien reitillä kaksi saapumisyötä jättää yhden kokonaisen päivän: keskusta aamulla ja Museo Larco, joka on avoinna kello 19.00:aan asti, iltapäivällä. Yhdeksäs yö on lentopäivä Cuscosta ja ilta kalliolla, joten Huaca Pucllana ja Pachacamac kuuluvat kolmen yön oleskeluun. Varaa molemmat Andien reitin majoitukset samasta kaupunginosasta; [majoitusoppaamme](peru/where-to-stay-lima) nimeää hotelleja kummastakin kaupunginosasta hintoineen."
+      ]
+    },
+    {
+      "title": "Perille pääseminen, liikkuminen ja turvallisuus",
+      "paragraphs": [
+        "Lennot laskeutuvat Jorge Chávezin kansainväliselle lentokentälle Callaossa. Airport Express Lima lähtee joka tunti kello 07.00:sta 22.00:aan neljälle pysäkille Mirafloresissa, 50–70 minuutin matkan päähän; paikka maksaa S/15 henkilöltä kahdelle tai useammalle tai S/20 yksin, ja sen voi ostaa uloskäyntien 2 ja 3 lähellä olevilta tiskeiltä tai verkossa. Muina aikoina ota taksi saapumisaulojen virallisilta tiskeiltä, joita pitävät Taxi Green, Taxi Directo ja Taxi 365; Taxi Green veloittaa noin S/60 Mirafloresiin.",
+        "Kaupungissa Britannia varoittaa taksinkuljettajiksi tekeytyvien rikollisten tekemistä ryöstöistä ja pikasieppauksista, yleensä yöllä, ja raportoi turistien aseellisista ryöstöistä Mirafloresissa ja Barrancossa. Käytä hotellisi tilaamaa tai sovelluksella tilattua taksia äläkä koskaan kadulta pysäytettyä. Ranska neuvoo välttämään historiallista keskustaa yön tulosta alkaen, ja Britannia huomauttaa, että mielenosoitukset Limassa pidetään usein siellä ja pääsy on joskus rajoitettu. Muiden hallitusten neuvot ovat [terveys- ja turvallisuusoppaassamme](peru/health-and-safety-peru).",
+        "Lennot [Cuscoon](peru/cusco) ja [Arequipaan](peru/arequipa) kestävät kumpikin noin 1 tunnin 15 minuuttia. Cruz del Surin bussi Arequipaan kestää 17 tuntia 15 minuuttia–20 tuntia, hinnat alkaen S/142, ja jokainen lähtö kello 06.55:n ja 19.30:n välillä viettää yön tiellä, mitä Britannia neuvoo välttämään mahdollisuuksien mukaan, joten lennä."
+      ]
+    },
+    {
+      "title": "Ceviche, causa ja chicharrón-voileipä",
+      "paragraphs": [
+        "Rannikolla syö raakaa kalaa. Mirafloresin La Redissä kokeile pejerreytä, pientä silverside-kalaa, kahdella tavalla: cebichena, limessä maustettuna sipulin ja chilin kanssa, ja tiraditona, ohueksi viipaloituna tulisessa kastikkeessa, kumpikin S/45, lasillisen kanssa chicha moradaa, violetista maissista tehtyä juomaa, hintaan S/10. Sen causa de atún maksaa S/30 ja kermainen kanasta tehty ají de gallina S/35, päivälle, jona haluat jotain kypsennettyä.",
+        "Kaupungin omaa voileipää varten mene El Chinitoon, voileipäliikkeiden ketjuun: viipaleita porsaan kylkeä, ulkoa ruskistettuja ja sisältä mureita, sämpylässä, S/25,90 tai S/31,90 chichan kanssa. Sen tamal, porsaan- tai kananlihalla, maksaa S/12. Anticuchoja varten mene Panchitaan, osoitteessa Calle 2 de Mayo 298 Mirafloresissa, jossa grilli tarjoaa naudan sydänvartaita keltaisten perunoiden, maissin ja kastikkeiden kera hintaan S/58, ja kanalla täytetty causa limeña, riittävän iso jaettavaksi, maksaa S/43. [Ruokaoppaamme](peru/food-peru) käsittelee maan muun ruoanlaiton."
+      ]
+    },
+    {
+      "title": "Milloin matkustaa ja mitä kolme päivää maksaa",
+      "paragraphs": [
+        "Limassa ei sada melkein koskaan: sen sateisin kuukausi, syyskuu, saa keskimäärin 5,4 mm. Tammikuu–maaliskuu ovat lämpimiä kuukausia, ja keskimääräiset päivän ylimmät lämpötilat ovat 25,8–26,5 °C. Kesäkuusta lokakuuhun ylimmät lämpötilat laskevat 18,4–19,9 °C:een ja yöt noin 15 °C:een. [Parhaan matka-ajan oppaamme](peru/best-time-peru) vertaa Limaa Andeihin kuukausi kuukaudelta.",
+        "Tämän oppaan neljän nähtävyyden liput ja lentokenttäbussi maksavat yhteensä noin **S/120 henkilöltä**:",
+        "| Kohde | Henkilöltä |\n|---|---:|\n| Museo Larco, verkossa | S/45 |\n| Liman katedraali, ulkomainen kävijä | S/30 |\n| Huaca Pucllana, päiväkäynti | S/15 |\n| Pachacamac | S/15 |\n| Airport Express, kaksi tai useampi matkustaa | S/15 |\n| Yhteensä | S/120 |",
+        "Tässä mainittujen paikkojen ateriat, cebiche ja chicha morada La Redissä (S/55), chicharrón-voileipä El Chinitossa (S/25,90) ja ají de gallina sekä limonadi La Redissä illallisella (S/43), maksavat noin S/125 henkilöltä päivässä ennen aamiaista ja tippejä. Taksit ja huone ovat lisäksi; [matkakustannusoppaassa](peru/peru-trip-cost) Liman yöt hinnoitellaan kolmella tasolla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Kuinka monta yötä Limassa kannattaa viettää?",
+      "a": "Kolme: yksi päivä historialliselle keskustalle, yksi Museo Larcolle ja Huaca Pucllanalle ja yksi Pachacamacille, joka on suljettu maanantaisin. Andien reitillä kaksi saapumisyötä jättää yhden päivän keskustaa ja Larcoa varten."
+    },
+    {
+      "q": "Missä Limassa kannattaa yöpyä?",
+      "a": "Mirafloresissa tai Barrancossa, kalliolla Tyynenmeren yläpuolella. Mirafloresissa ovat lentokenttäbussin pysäkit ja laajin huonevalikoima; Barranco on pienempi, ja siellä on vanhoja taloja, gallerioita ja Huokausten silta."
+    },
+    {
+      "q": "Miten pääsen Mirafloresista historialliseen keskustaan?",
+      "a": "Ota Metropolitano Mirafloresin Ricardo Palma -asemalta tai Barrancon Bulevar-asemalta Jirón de la Unión -asemalle ja maksa ladattavalla Metropolitano-kortilla tai Lima Passilla; matka maksaa S/3,20. Tietä pitkin keskustaan on noin 20 minuuttia."
+    },
+    {
+      "q": "Paljonko Museo Larco maksaa ja miten sinne pääsee?",
+      "a": "S/45 verkossa tai S/50 kassalla; se on avoinna päivittäin kello 09.00:sta 19.00:aan. Taksilla Mirafloresista matka kestää 35–50 minuuttia, IO-89-bussilla 50–70."
+    },
+    {
+      "q": "Miten pääsen Pachacamacille?",
+      "a": "Bussi 8510 pysähtyy ovella, Antigua Panamericana Surin kilometrillä 31,5 Lurínissa, tai ota sovellustaksi. Se on avoinna tiistaista sunnuntaihin; saavu viimeistään kello 15.45 tai sunnuntaina viimeistään kello 14.45. Aikuiset maksavat S/15."
+    },
+    {
+      "q": "Miten pääsen lentokentältä Mirafloresiin?",
+      "a": "Airport Express Lima kulkee tunnin välein kello 07.00:sta 22.00:aan neljälle pysäkille Mirafloresissa, 50–70 minuuttia, hintaan S/15 henkilöltä kahdelle tai useammalle. Näiden aikojen ulkopuolella ota taksi virallisilta tiskeiltä: noin S/60 Taxi Greenillä."
+    }
+  ],
+  "food": [
+    {
+      "name": "Cebiche de pejerrey",
+      "description": "Limessä maustettu silverside-kala sipulin ja chilin kanssa, Liman raa'an kalan klassikko, hintaan S/45.",
+      "whereToLook": "La Red, Miraflores.",
+      "mealPlan": "Lounas, lasillinen chicha moradaa (S/10) kanssa."
+    },
+    {
+      "name": "Causa limeña",
+      "description": "Kylmä perunaruoka, kerrostettu täytteen ympärille; Panchitan kanalla täytetty versio, riittävän iso jaettavaksi, maksaa S/43.",
+      "whereToLook": "Panchita, osoite Calle 2 de Mayo 298, Miraflores.",
+      "mealPlan": "Jaettava alkuruoka ennen grilliruokaa."
+    },
+    {
+      "name": "Ají de gallina",
+      "description": "Liman kermainen kana ají-kastikkeessa, S/35.",
+      "whereToLook": "La Red, Miraflores.",
+      "mealPlan": "Kypsennetty illallinen museopäivän jälkeen."
+    },
+    {
+      "name": "Anticuchos",
+      "description": "Grillatut naudan sydänvartaat keltaisten perunoiden, maissin ja kastikkeiden kera, S/58.",
+      "whereToLook": "Panchita, osoite Calle 2 de Mayo 298, Miraflores.",
+      "mealPlan": "Illallinen kalliokävelyn jälkeen."
+    },
+    {
+      "name": "Pan con chicharrón",
+      "description": "Viipaleita porsaan kylkeä, ulkoa ruskistettuja ja sisältä mureita, sämpylässä, S/25,90.",
+      "whereToLook": "El Chiniton voileipäliikkeet.",
+      "mealPlan": "Myöhäinen aamiainen tai lounas liikkeellä ollessa."
+    }
+  ],
+  "hotelBases": [
+    {
+      "name": "Miraflores",
+      "note": "Parque Kennedyn tai rannikon vierestä; valitse, kumman haluat oven ulkopuolelle."
+    },
+    {
+      "name": "Barranco",
+      "note": "Pienempää hotellia ja kävelyä kohti valtamerta varten."
+    }
+  ],
+  "sources": [
+    {
+      "label": "UNESCO · Liman historiallinen keskusta",
+      "supports": "Rímacin laakso, siirtomaa-ajan pääkaupunki, San Francisco ja säilynyt historiallinen keskusta."
+    },
+    {
+      "label": "Museo Larco · Vierailijatiedot",
+      "supports": "1700-luvun varakuninkaan ajan kartano puutarhoineen; yli 5 000 vuotta muinaista Peruta; Avenida Simón Bolívar 1515, Pueblo Libre, sisäänkäynti Calle Navarralta; päivittäin 09.00–19.00 pyhäpäivät mukaan lukien, 24., 25. ja 31. joulukuuta sekä 1. tammikuuta 09.00–18.00; S/50 yleinen, S/45 verkossa, S/35 yli 60-vuotiaat, S/25 9–17-vuotiaat; päivittäinen tunnin mittainen opastettu kierros espanjaksi ja englanniksi S/10 lisää; taksi 35–50 minuuttia ja bussi 50–70 minuuttia Mirafloresista; bussi IO-89 Avenida Pardolta ja Calle Atahualpalta, 550 m kävelyä."
+    },
+    {
+      "label": "Kulttuuriministeriö · Museo de Sitio Pachacamac",
+      "supports": "Antigua Panamericana Sur km 31,5, Lurín; tiistaista lauantaihin 09.00–17.00 ja liput viimeistään 16.30, sunnuntaisin 09.00–16.00 ja liput viimeistään 15.30; aikuiset S/15, korkeakouluopiskelijat S/5; lima-, wari-, ychsma- ja inkaesineitä sekä Pachacamacin idoli."
+    },
+    {
+      "label": "La Red, Miraflores · Ruokalista",
+      "supports": "Cebiche de pejerrey S/45, tiradito de pejerrey S/45, causa de atún S/30, ají de gallina S/35, lomo saltado S/52, chicha morada S/10 lasilta, limonadi S/8 lasilta."
+    },
+    {
+      "label": "Perun liikenneministeriö · Siviili-ilmailun hakemisto",
+      "supports": "Viralliset lentokenttien nimet ja palveltavat kaupungit."
+    },
+    {
+      "label": "Britannian ulko-, kansainyhteisö- ja kehitysministeriö (FCDO) · Turvallisuus Perussa",
+      "supports": "Väärät taksinkuljettajat lentokentällä ja linja-autoasemilla; luvanvaraiset puhelimella tai sovelluksella tilattavat taksit, ei pysäyttämistä kadulta, hotellin tilaamat taksit; pikasieppaukset yleensä yöllä; aseellisia ryöstöjä Mirafloresissa ja Barrancossa; ei yksin kävelemistä hiljaisilla alueilla tai yöllä; mielenosoituksia Limassa usein historiallisessa keskustassa, jossa pääsy on rajoitettu; vältä yöllä matkustamista mahdollisuuksien mukaan."
+    },
+    {
+      "label": "Kulttuuriministeriö · Pachacamacille pääsy",
+      "supports": "Tiistaista lauantaihin 09.00–16.00 ja liput viimeistään 15.45, sunnuntaisin 09.00–15.00 ja liput viimeistään 14.45 (aikaisemmin kuin ministeriön museosivulla); bussi 8510 San Miguel–San Bartolo ovella; Metropolitano Matellinille, syöttölinja AS-04 Suprolle, jalankulkusilta Universidad Científica del Surin pysäkille; sovellustaksit; hattu ja aurinkovoide. Uusi museo vihittiin käyttöön 15. helmikuuta 2016."
+    },
+    {
+      "label": "El Chinito, lokakuun 2026 ruokalista",
+      "supports": "Useita El Chiniton toimipisteitä; chicharrón-voileipä ulkoa ruskistetusta ja sisältä murearesta porsaan kyljestä S/25,90; chicharrón-voileipä ja chicha S/31,90; tamal especial S/12, porsaan- tai kananlihalla."
+    },
+    {
+      "label": "Museo Larco · Vierailtavat varastotilat",
+      "supports": "Varastot ovat olleet yleisön avoinna museon perustamisesta vuonna 1926 lähtien, ja niissä on 30 000 luokiteltua keramiikkaesinettä."
+    },
+    {
+      "label": "Museo Catedral de Lima · Vieraile museossa",
+      "supports": "Museon aukioloajat maanantaista perjantaihin 09.00–20.00, lauantaisin 10.00–22.00, sunnuntaisin 13.00–19.00; ulkomaiset kävijät S/30, ulkomaiset lapset S/15; sisäänkäynti Jirón Carabayalta; verkkoliput."
+    },
+    {
+      "label": "Museo Catedral de Lima · Historia",
+      "supports": "Pizarron perustama, peruskivi laskettiin 18. tammikuuta 1535, Liman perustamispäivänä; katedraali vuodesta 1541; jälleenrakennus vuosien 1687 ja 1746 maanjäristysten jälkeen, tornit ja pääalttari siltä ajalta."
+    },
+    {
+      "label": "Museo Catedral de Lima · Kryptat",
+      "supports": "Arkkipiispojen krypta, jossa on useimmat Liman arkkipiispat vuodesta 1575; Pizarron jäännökset löytyivät sieltä vuonna 1977."
+    },
+    {
+      "label": "Museo Convento San Francisco y Catacumbas · Historia",
+      "supports": "Luostari perustettu 1546; kirkko vihitty käyttöön 1672; yli 25 000 niteen kirjasto 1700-luvulla."
+    },
+    {
+      "label": "Museo Convento San Francisco y Catacumbas · Palvelut ja aukioloajat",
+      "supports": "Opastetut kierrokset luostarin sisäpihojen, kirjaston ja katakombien läpi; kaksikieliset oppaat espanjaksi ja englanniksi; avoinna päivittäin kello 09.00:sta alkaen; Jirón Ancashin ja Jirón Lampan kulma."
+    },
+    {
+      "label": "Kulttuuriministeriö · Museo Convento de San Francisco",
+      "supports": "Luostarin rakentaminen aloitettiin 1546 ja se vihittiin käyttöön 1672 koko varakuningaskuntaa hallinneen fransiskaanikunnan pääpaikkana; katakombit maanalaisten käytävien kryptana, jossa on Liman vanhojen asukkaiden luita; avoinna päivittäin kello 09.00:sta alkaen."
+    },
+    {
+      "label": "MINCETUR · Liman historiallinen keskusta",
+      "supports": "Liman historiallinen keskusta UNESCOn maailmanperintöluettelossa vuodesta 1991."
+    },
+    {
+      "label": "PROMPERÚ · Lima",
+      "supports": "Miraflores ja San Isidro meren rannalla; historiallinen keskusta noin 20 minuutin päässä siirtomaa-ajan parvekkeineen, katedraali Pääaukion vieressä, Las Nazarenas ja Santa Rosa de Liman pyhäkkö basilikoineen ja puutarhoineen; Larcomar; riippuliito Costa Verden yllä; Lima Perun kulinaarisena pääkaupunkina; cebiche ja causa limeña. Barranco boheemina kaupunginosana, jossa on seinämaalauksia, gallerioita, käsityöliikkeitä, kahviloita ja Huokausten silta."
+    },
+    {
+      "label": "Mirafloresin kunta · Huaca Pucllanan paikkamuseo",
+      "supports": "Lima-kulttuurin seremoniakeskus, rakennettu 450–650 jKr. miljoonista käsin tehdyistä adobetiilistä; wari-eliitin hautausmaa noin 800 jKr.; ychsma-uhrilahjat ja hautaukset noin 1000 jKr.; opastettu kierros, näyttelyhuone ja kotoperäisen kasviston ja eläimistön puisto; Calle General Borgoñon kortteli 8; pääsymaksut ilmoitettu päiväkäynnille S/15 ja yökäynnille S/17, erillistä ulkomaalaishintaa ei ole."
+    },
+    {
+      "label": "Mirafloresin kunta · Vieraile Mirafloresissa",
+      "supports": "Parque del Amor, Mirafloresin rantakatu ja Kennedyn puisto; riippuliito Raimondi-puistosta; Mirafloresin Metropolitano-asemat yhteydessä keskustaan."
+    },
+    {
+      "label": "Museo Pachacamac · Arkeologinen pyhäkkö",
+      "supports": "Keskisen rannikon pääpyhäkkö yli tuhannen vuoden ajan; oraakkeli, jonka luona kävivät pyhiinvaeltajat kaikkialta Andeilta ja jonka uskottiin ennustavan tulevaisuuden ja hallitsevan maanjäristyksiä; nimen merkitys; pappien takaperin astuminen sisään; Túpac Yupanquin Auringon temppeli näkyvimmällä kohdalla ja Acllawasi."
+    },
+    {
+      "label": "Museo Pachacamac · Museo",
+      "supports": "Aikajana noin vuodesta 200 jKr. inkoihin vuonna 1470 ja espanjalaisiin vuonna 1533; Pachacamacin idoli ja Spondylus-simpukoilla koristeltu kangasovi Maalatusta temppelistä; wari-kulttuurin uhrilahjat kaloina, hahmoina ja kasveina; inkojen quipu-solmukirjoitukset."
+    },
+    {
+      "label": "Museo Pachacamac · Opastetut kierrokset",
+      "supports": "Viralliset matkaoppaat lipunmyynnin lähellä, kävijät palkkaavat heidät suoraan; ei opastusta kunkin kuukauden ensimmäisenä sunnuntaina."
+    },
+    {
+      "label": "ATU · Metropolitanon hinnat ja yöliikenne",
+      "supports": "Metropolitanon asemat Bulevar, Ricardo Palma ja Jirón de la Unión Matellinin ja Naranjalin päätepisteiden välillä; hinnat maksetaan Metropolitano-kortilla tai Lima Passilla; yhdistetty syöttö- ja runkolinjamatka S/3,50."
+    },
+    {
+      "label": "Líbero · Metropolitanon hinnat (toukokuu 2026)",
+      "supports": "ATU:n hinnat 30. toukokuuta 2026 alkaen: pelkkä runkolinjan bussi S/3,20; syöttölinja ja runkolinja S/3,50."
+    },
+    {
+      "label": "France Diplomatie · Perun turvallisuusohjeet",
+      "supports": "Liman historiallista keskustaa ei suositella yön tulosta alkaen; aseellisia ryöstöjä Mirafloresissa, San Isidrossa ja Barrancossa; ei yksin kävelemistä yöllä; vain viralliset tai sovelluksella tilatut taksit."
+    },
+    {
+      "label": "Airport Express Lima · Usein kysytyt kysymykset",
+      "supports": "Bussit noin tunnin välein kello 07.00:sta 22.00:aan lentokentältä; 50–70 minuuttia; neljä pysäkkiä Mirafloresissa; lippukassat uloskäyntien 2 ja 3 lähellä; verkkoliput."
+    },
+    {
+      "label": "Lima Airport Partners · Lentokenttäbussit",
+      "supports": "Airport Express Lima S/20 yhdelle matkustajalle, S/15 henkilöltä kahdelle tai useammalle."
+    },
+    {
+      "label": "Lima Airport Partners · Taksit",
+      "supports": "Viralliset taksitiskit kotimaisten ja kansainvälisten saapumisten aulassa: Taxi Green, Taxi Directo ja Taxi 365."
+    },
+    {
+      "label": "PUCP · Kongressin liikennehuomautus (toukokuu 2026)",
+      "supports": "Taxi Green veloittaa noin S/60 lentokentältä Mirafloresiin."
+    },
+    {
+      "label": "PROMPERÚ · Cuscon matkaopas",
+      "supports": "Lima–Cusco-lento noin 1 t 15 min."
+    },
+    {
+      "label": "PROMPERÚ · Arequipan matkaopas",
+      "supports": "Lima–Arequipa-lento 1 t 15 min."
+    },
+    {
+      "label": "Cruz del Sur · Lima–Arequipa",
+      "supports": "Alkaen S/142; 17 t 15 min–20 t; lähdöt 06.55–19.30; kolme välipysähdystä; hinta riippuu päivästä ja saatavuudesta."
+    },
+    {
+      "label": "WMO · Liman ilmasto",
+      "supports": "Kuukausittainen keskisadanta (korkein 5,4 mm syyskuussa) sekä päivittäiset keskimääräiset alin- ja ylin lämpötila Limassa: ylimmät 25,8–26,5 °C tammi–maaliskuussa, 18,4–19,9 °C kesä–lokakuussa, alimmat noin 15 °C talvella."
+    },
+    {
+      "label": "Museo Larco Café · Lokakuun 2026 ruokalista",
+      "supports": "Causa de pollo S/39."
+    },
+    {
+      "label": "Museo Larco · Etusivu",
+      "supports": "Näkyvä varasto, jossa on 30 000 luetteloitua keramiikkaesinettä; esikolumbiaanisen eroottisen taiteen eroottinen galleria; puutarhat ja kahvila; sisäänkäynti Navarra-kadulta."
+    },
+    {
+      "label": "Barrancon kunta · Barrancon historia",
+      "supports": "Legenda Surcon kalastajien noin vuonna 1750 näkemästä valoa hohtavasta rististä ja ensimmäisestä kappelista; Lima–Chorrillos-rautatie 1858; kaupunginosa perustettu 1874 Ermitan ollessa sen keskus; Chilen armeija poltti Ermitan ja Huokausten sillan 1881; Baños de Barranco muodissa 1920-luvulla."
+    },
+    {
+      "label": "MINCETUR · Huokausten silta entisöity (29. elokuuta 2026)",
+      "supports": "Sillan lankutuksen, kaiteiden ja historiallisten lyhtyjen entisöinti saatettu päätökseen vuonna 2026; Ermitan entisöinti ilmoitettu seuraavaksi vaiheeksi."
+    },
+    {
+      "label": "Panchita · Etusivu",
+      "supports": "Panchita, limalainen kreolimaista ruokaa tarjoava ravintola osoitteessa Calle 2 de Mayo 298, Miraflores."
+    },
+    {
+      "label": "Panchita · Ruokalista",
+      "supports": "Naudan sydämen anticuchos S/58 keltaisten perunoiden, maissin ja kastikkeiden kera; causa limeña kanalla S/43; hinnat soleina verot ja palvelumaksu mukaan lukien."
+    }
+  ],
+  "airport": {
+    "name": "Jorge Chávezin kansainvälinen lentokenttä",
+    "onward": "Airport Express Lima kulkee tunnin välein kello 07.00:sta 22.00:aan neljälle pysäkille Mirafloresissa; muina aikoina ota taksi saapumisaulan virallisilta tiskeiltä."
   },
-  {
-   "title": "Museo kartanossa puutarhan keskellä",
-   "paragraphs": [
-    "Museo Larcon kokoelmat jatkuvat näyttelysalien ulkopuolelle. Lipulla pääset myös varastotiloihin. Voit kävellä 30 000 keramiikkaesineen keskellä ja vertailla niiden muotoja läheltä. Museo toimii 1700-luvun kartanossa, jonka puutarhassa on luonteva pitää tauko käynnin kahden osan välissä.",
-    "Osta normaalilippu verkosta hintaan S/45 tai maksa paikan päällä S/50. Yli 60-vuotiaat, opiskelijat ja 9–17-vuotiaat maksavat vähemmän. Museo on yleensä avoinna päivittäin klo 9–19, myös pyhäpäivinä. Aukioloaika on lyhyempi eräinä päivinä, kuten 24., 25. ja 31. joulukuuta sekä 1. tammikuuta (klo 18:aan). Tarkista museon kalenteri ennen iltapäiväkäyntiä."
-   ]
+  "photos": {
+    "lima-1": {
+      "alt": "Palmut kehystävät Plaza Mayoria Liman keskustassa",
+      "caption": "Plaza Mayor Liman historiallisessa keskustassa."
+    },
+    "lima-2": {
+      "alt": "Monumentti ja ympäröivät rakennukset Plaza San Martínilla",
+      "caption": "Keskusmonumentti kohoaa Plaza San Martínin yllä."
+    },
+    "lima-3": {
+      "alt": "Maaterassit kohoavat sinisen taivaan alla Huaca Pucllanalla",
+      "caption": "Huaca Pucllanan porrasmaiset adoberakenteet Mirafloresissa."
+    },
+    "lima-4": {
+      "alt": "Liman kaupungintalon arkadein koristeltu keltainen julkisivu ja parvekkeet",
+      "caption": "Palacio Municipal sijaitsee Plaza Mayorin vieressä."
+    }
   },
-  {
-   "title": "Varaa Pachacamacille oma retkipäivä",
-   "paragraphs": [
-    "Pachacamacissa on kohteen löytöjä esittelevä museo ja muinaisen pyhäkön jäännökset. Aloita museosta. Sen kokoelma on peräisin alueen tutkimuksista, joten vitriinien esineet liittyvät suoraan ulkona näkyvään maisemaan. Jätä päivästä tarpeeksi aikaa myös itse alueelle.",
-    "Kohde on Lurínissa Antigua Panamericana Sur -tien kilometripylvään 31,5 kohdalla. Museon mukaan bussi 8510 (San Miguel–San Bartolo) pysähtyy sen ovella. Metropolitano-linjan Matellinin päätepysäkiltä museon ohje neuvoo ottamaan Villa El Salvadorin liityntäbussin Suproon ja kulkemaan kävelysiltaa pitkin Universidad Científica del Surin luona olevalle bussipysäkille. Varmista paluupysäkki kuljettajalta. Jos vaihto tuntuu hankalalta, järjestä sovellustaksi sekä meno- että paluumatkalle.",
-    "Kulttuuriministeriö ilmoittaa aikuisen lipun hinnaksi S/15, opiskelijoille ja lapsille alemman hinnan ja käyntipäiviksi tiistaista sunnuntaihin. Ministeriön kaksi kävijäsivua ilmoittavat eri ajat iltapäivän lipunmyynnin päättymiselle. Saavu sunnuntaina ennen klo 14:45 ja tiistaista lauantaihin ennen klo 15:45. Aikaisempien takarajojen noudattaminen antaa parhaat mahdollisuudet päästä sisään. Jätä sen jälkeen aikaa kävelylle alueella."
-   ]
-  },
-  {
-   "title": "Mille rantajaksolle haluat palata illalla?",
-   "paragraphs": [
-    "Miraflores sopii kahdenlaiseen oleskeluun. Valitse Parque Kennedyn ympäristö, jos haluat keskustan tuntumaan, tai rantakatu, jos haluat meren ääreen. Etsi Barrancossa huone rantapromenadin läheltä, jos arvostat lyhyttä kävelyä ennen aamiaista. Pidä sama huone koko kaupunkivierailun ajan."
-   ]
-  },
-  {
-   "title": "Kala- ja äyriäislounas ennen lähtöä sisämaahan",
-   "paragraphs": [
-    "Mirafloresin La Redissä pejerrey-kalaa tarjotaan sekä cebichenä että tiraditona. Kahden hengen lounaalla saman kalan kaksi valmistustapaa tuovat eroja paremmin esiin kuin kaksi samanlaista annosta. Causa tai kypsennetty naudanlihapääruoka tarjoavat toisen näkökulman ruokalistaan.",
-    "Jos haluat vaihtelua kalaruoille, pysähdy Mirafloresin El Chinitoon osoitteessa Jirón Grimaldo del Solar 113. Sen chicharrón-leivässä on pinnalta ruskistettuja porsaankylkiviipaleita. Tamalin täytteeksi voit valita sianlihaa tai kanaa."
-   ]
+  "review": {
+    "status": "translated",
+    "translatedAt": "2026-12-05",
+    "translator": "Claude Sonnet 5.5"
   }
- ],
- "faqs": [
-  {
-   "q": "Montako yötä Limalle kannattaa varata?",
-   "a": "Kolmessa yössä ehdit viettää päivän kaupungilla ja tehdä erillisen museo- tai raunioretken."
-  },
-  {
-   "q": "Sisältyykö Pachacamac Museo Larcon lippuun?",
-   "a": "Kohteilla on omat pääsymaksunsa ja eri ylläpitäjät. Osta lippu siihen kohteeseen, jossa aiot vierailla."
-  },
-  {
-   "q": "Voinko tutustua Limaan vaihtamatta hotellia?",
-   "a": "Kyllä. Valitse Miraflores tai Barranco ja tee vanhaankaupunkiin päiväretki."
-  },
-  {
-   "q": "Mikä on helpoin museokohde maanantaille?",
-   "a": "Pueblo Libressä sijaitseva Museo Larco on avoinna päivittäin. Säästä Pachacamac toiselle päivälle."
-  }
- ],
- "food": [
-  {
-   "name": "Cebiche de pejerrey",
-   "description": "Hopeakylkikalaa cebichenä.",
-   "whereToLook": "La Red, Miraflores.",
-   "mealPlan": "Yksi vaihtoehto kala- ja äyriäislounaalle."
-  },
-  {
-   "name": "Chicharrón",
-   "description": "Rapeaa sianlihaa perinteisessä limalaisessa voileipäravintolassa.",
-   "whereToLook": "El Chinito, Jirón Grimaldo del Solar 113, Miraflores.",
-   "mealPlan": "Pysähdy suolaiselle välipalalle, kun vietät päivää puiston ympäristössä."
-  },
-  {
-   "name": "Causa de atún",
-   "description": "Kylmä peruna-annos, jonka täytteenä on tonnikalaa.",
-   "whereToLook": "La Redin ruokalistan causa-annokset.",
-   "mealPlan": "Tilaa aterian alkuun."
-  },
-  {
-   "name": "Tamal",
-   "description": "El Chinito tekee sekä sianliha- että kanaversioita.",
-   "whereToLook": "El Chinito Mirafloresissa.",
-   "mealPlan": "Kokeile suolaisena välipalana ennen pitkää kävelyä."
-  }
- ],
- "hotelBases": [
-  {
-   "name": "Miraflores",
-   "note": "Parque Kennedy vai rannikko? Valitse, kumman haluat kotiovellesi."
-  },
-  {
-   "name": "Barranco",
-   "note": "Pientä hotellia ja merelle suuntautuvaa kävelyä varten."
-  }
- ],
- "sources": [
-  {
-   "label": "UNESCO · Liman historiallinen keskusta",
-   "supports": "Rímacin laakso, siirtomaa-ajan pääkaupunki, San Francisco ja säilynyt historiallinen keskusta."
-  },
-  {
-   "label": "Museo Larco · Kävijätiedot",
-   "supports": "Varakuningaskunnan aikainen kartano, pysyvä näyttely, yleisölle avoimet varastotilat, eri kävijäryhmien pääsymaksut verkossa ja paikan päällä, päivittäiset aukioloajat sekä eräiden pyhäpäivien lyhennetyt aukioloajat."
-  },
-  {
-   "label": "Kulttuuriministeriö · Museo de Sitio Pachacamac",
-   "supports": "Arkeologisen alueen museo, kokoelma, lipunmyynnin aukioloajat ja pääsymaksut."
-  },
-  {
-   "label": "La Red, Miraflores · Ruokalista",
-   "supports": "Nimetyt kala- ja äyriäisruoat sekä ravintolan listahinnat soleina. Yksittäiset hinnat koskevat tätä ruokalistaa."
-  },
-  {
-   "label": "Perun liikenneministeriö · Siviili-ilmailun hakemisto",
-   "supports": "Lentoasemien viralliset nimet ja niiden palvelemat kaupungit."
-  },
-  {
-   "label": "Britannian ulkoministeriö · Turvallisuus Perussa",
-   "supports": "Ennakkoon tilatut taksit, valekuljettajat ja yleensä yöllä tapahtuvat lyhytkestoiset sieppaukset."
-  },
-  {
-   "label": "3B Barranco · Sijainti",
-   "supports": "Sijainti Barrancossa lähellä merenrantapromenadia."
-  },
-  {
-   "label": "Miraflores City Hotel · Varaaminen",
-   "supports": "Sijainti Parque Kennedyn lähellä ja huoneluokat."
-  },
-  {
-   "label": "Kulttuuriministeriö · Saapuminen Pachacamaciin",
-   "supports": "Kulkuyhteys museoon Antigua Panamericana Suria pitkin, bussilinja 8510 ja sovelluksella tilattavat kyydit. Ministeriön kahden sivun tiedot viimeisestä lipunmyyntiajasta eroavat toisistaan."
-  },
-  {
-   "label": "El Chinito · Liman voileipäravintolat",
-   "supports": "Chicharrón ja Mirafloresin toimipisteen osoite Grimaldo del Solarilla."
-  },
-  {
-   "label": "El Chinito · Lokakuun 2026 ruokalista",
-   "supports": "Voileipien täytteet sekä sianliha- ja kanatamalet."
-  },
-  {
-   "label": "Museo Larco · Yleisölle avoimet varastotilat",
-   "supports": "Yleisölle avoimet varastotilat, joissa on 30 000 luokiteltua keramiikkaesinettä."
-  }
- ],
- "airport": {
-  "name": "Jorge Chávezin kansainvälinen lentoasema",
-  "onward": "Järjestä kyyti siihen Liman kaupunginosaan, josta olet varannut ensimmäisen yön."
- },
- "photos": {
-  "lima-1": {
-   "alt": "Palmut kehystävät Plaza Mayoria Liman keskustassa",
-   "caption": "Plaza Mayor Liman historiallisessa keskustassa."
-  },
-  "lima-2": {
-   "alt": "Muistomerkki ja sitä ympäröivät rakennukset Plaza San Martínilla",
-   "caption": "Muistomerkki kohoaa keskellä Plaza San Martínia."
-  },
-  "lima-3": {
-   "alt": "Maaterassit kohoavat sinistä taivasta vasten Huaca Pucllanassa",
-   "caption": "Huaca Pucllanan porrastetut savitiilirakennelmat Mirafloresissa."
-  },
-  "lima-4": {
-   "alt": "Liman kaupungintalon keltainen holvikaarinen julkisivu ja parvekkeet",
-   "caption": "Palacio Municipal avautuu Plaza Mayorille."
-  }
- },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
- }
 }

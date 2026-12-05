@@ -1,208 +1,479 @@
 {
  "lang": "fi",
  "source": "peru-trip-cost",
- "sourceModifiedAt": "2026-11-29",
- "name": "Mitä kymmenen päivää Perussa maksaa?",
- "province": "Lima",
- "title": "Mitä kymmenen päivää Perussa maksaa? Lima ja Arequipa kahdelle",
- "description": "Vertaa kolmea kymmenen päivän budjettia Limaan ja Arequipaan. Mukana ovat yhteinen huone, ateriat, yksi kotimaanlento, yöbussi ja kaksi museokäyntiä.",
- "searchIntent": "Vertaa kolmea kymmenen päivän budjettia Limaan ja Arequipaan. Mukana ovat yhteinen huone, ateriat, yksi kotimaanlento, yöbussi ja kaksi museokäyntiä.",
- "intro": "Neljä hotelliyötä Limassa, neljä Arequipassa ja yksi yö bussissa antavat kahdelle matkustajalle kymmenen päivää ilman kahta kotimaanlentoa. Huonevalinta selittää suurimman osan kolmen loppusumman erosta. Bussipaikan ja kahden tärkeimmän pääsylipun valinnat ovat kaikilla tasoilla pitkälti samat.",
- "answer": "Kun kaksi aikuista jakaa huoneen, kymmenen päivän kulut henkeä kohti ovat edullisella tasolla noin 2 250 PEN, keskitasolla 2 750 PEN ja mukavuustasolla 3 970 PEN. Jokainen summa sisältää kotimaanlennon, yöbussin ja 10 %:n varauksen ylimääräisiin kuluihin. Bussi Arequipasta Limaan maksaa alkaen 132 PEN henkilöltä yhteen suuntaan.",
- "duration": "10 päivää (9 yötä): kahdeksan hotelliyötä ja yksi yö bussissa",
- "base": "Neljä hotelliyötä Limassa ja neljä Arequipassa",
- "season": "Käytä tavallisia julkaistuja hintoja pyhälisien ulkopuolella. Valittujen päivien saatavuus muuttaa loppusummaa.",
- "stayText": "Vertaa huoneita kohteissa {places} reitin kahdeksalle hotelliyölle.",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Mitä kymmenen päivää Perussa maksaa",
+ "province": "Cusco",
+ "title": "Mitä kymmenen päivää Perussa maksaa: Cusco ja Machu Picchu kahdelle",
+ "description": "Kolme kokonaisbudjettia kymmenelle päivälle Limassa, Pyhässä laaksossa, Machu Picchulla ja Cuscossa kahdelle: nimetyt hotellit, ateriat, lennot, junat ja liput.",
+ "searchIntent": "Kolme kokonaisbudjettia kymmenelle päivälle Limassa, Pyhässä laaksossa, Machu Picchulla ja Cuscossa kahdelle: nimetyt hotellit, ateriat, lennot, junat ja liput.",
+ "intro": "Ensimmäiset kymmenen päivää Perussa [ensimatkan oppaamme](peru/first-trip-peru) Andien reitillä: lennät Limasta Cuscoon ja laskeudut suoraan Pyhään laaksoon. Reittiin kuuluu kaksi yötä Limassa, kaksi Ollantaytambossa, yksi Machu Picchu Pueblossa linnoituksen alapuolella, kolme Cuscossa ja viimeinen yö Limassa. Tämä opas hinnoittelee reitin kolmella tasolla kahdelle huonetta jakavalle matkailijalle arki-iltoina maaliskuussa 2027. Jokainen huone, ateria, lipun hinta ja pääsymaksu on mukana kokonaissummissa, ja ne perustuvat nimettyihin hotelleihin, ravintoloihin ja palveluntarjoajiin; lento Lontoosta tulee oppaan lopussa. Oppaan päättää edullisempi Liman ja Arequipan matka.",
+ "answer": "Kymmenen päivää Andien reitillä Liman, Pyhän laakson, Machu Picchu Puebloin ja Cuscon kautta maksaa noin **S/3 170 henkilöltä edullisesti**, **S/4 610 keskitasolla** tai **S/8 650 mukavasti**, kun kaksi henkilöä jakaa huoneen arki-iltoina maaliskuussa 2027 ja kotimaan lento on vielä maksamatta. Hintaan kuuluvat yhdeksän hotelliyötä, kaikki ateriat, Liman ja Cuscon väliset lennot, junat ja bussit Machu Picchulle ja takaisin, Machu Picchun ja Cuscon liput, kuljetukset, SIM-kortit ja 10 %:n puskuri. Kaksi hintaa kannattaa tietää: Machu Picchun lippu maksaa ulkomaalaiselta aikuiselta **S/163** vuonna 2027, ja Inca Railin juna Ollantaytambosta alkaa hinnasta **USD 62** yhteen suuntaan. Varaa ensin Machu Picchun lippu, sitten juna ja lennot. Meno-paluulento Lontoosta lisää noin GBP 700–1 050 henkilöltä.",
+ "duration": "10 päivää, 9 yötä: 2 Limassa, 2 Ollantaytambossa, 1 Machu Picchu Pueblossa, 3 Cuscossa ja vielä 1 Limassa",
+ "base": "Miraflores Limassa, Ollantaytambo, Machu Picchu Pueblo ja Cuscon keskusta",
+ "season": "Hinnoiteltu arki-illoille maaliskuussa 2027, Andien sadekaudella, hotellien keskimääräisillä arki-illan hinnoilla ja tyypillisillä lipun hinnoilla.",
+ "stayText": "Varaa nämä huoneet kohteissa {places} omille päivämäärillesi; yllä olevat kokonaissummat käyttävät niiden hintoja.",
  "keywords": [
-  "Mitä kymmenen päivää Perussa maksaa?",
-  "Perun-matka",
-  "Perun matkan hinta"
+  "Mitä kymmenen päivää Perussa maksaa",
+  "Perun matkan hinta",
+  "Perun budjetti päivässä",
+  "Machu Picchun matkan budjetti",
+  "Cuscon ja Machu Picchun hinta"
  ],
  "sections": [
   {
-   "title": "Kolmen budjetin kokonaissummat",
+   "title": "Kokonaissummat",
    "paragraphs": [
-    "| Matkan taso | Henkilöltä (PEN) | Kahdelta (PEN) |\n|---|---:|---:|\n| Edullinen | 2 250 | 4 500 |\n| Keskitaso | 2 750 | 5 500 |\n| Mukavuustaso | 3 970 | 7 940 |",
-    "Kaksi viisumivapaasti matkustavaa aikuista jakaa yksityisen huoneen. Lennä Limasta Arequipaan neljäntenä päivänä ja palaa yöbussilla kahdeksantena yönä. Yöt yhdestä kolmeen ja yö yhdeksän vietetään Limassa, yöt neljästä seitsemään Arequipassa. Laskelma kattaa kymmenen aamiaista, lounasta ja illallista. Viimeinen Liman-yö erottaa bussimatkan kansainvälisestä lennosta."
+    "Kymmenen päivää Andien reitillä kahdelle huonetta jakavalle maksaa suunnilleen seuraavasti, kun lentoa Peruun ei ole laskettu mukaan:",
+    "| Taso | Henkilöltä, noin | Kahdelle, noin | Huoneet, kahdelle |\n|---|---:|---:|---:|\n| Edullinen | S/3 170 (GBP 700) | S/6 340 (GBP 1 390) | S/1 790 |\n| Keskitaso | S/4 610 (GBP 1 010) | S/9 230 (GBP 2 020) | S/3 250 |\n| Mukava | S/8 650 (GBP 1 900) | S/17 290 (GBP 3 800) | S/7 310 |",
+    "Kokonaissummiin kuuluvat yhdeksän hotelliyötä (kolme Limassa, kaksi matkan alussa ja yksi lopussa, kaksi Ollantaytambossa, yksi Machu Picchu Pueblossa ja kolme Cuscossa); kolme ateriaa päivässä; meno-paluulento Liman ja Cuscon välillä; junat ja bussit Machu Picchulle ja takaisin Cuscoon; neljä lippua (Machu Picchu, Cuscon turistilippu, Marasin suolalammikot ja Museo Larco); kuljetukset, taksit ja kaksi autoa laaksossa; kaksi SIM-korttia sekä 10 %:n puskuri juomille, välipaloille ja tipeille. Puskuri lisätään kaikkeen paitsi huoneisiin. Ilman huoneita matka maksaa noin S/2 270, S/2 990 tai S/4 990 henkilöltä.",
+    "Kymmenelle päivälle jaettuna se tekee noin S/320, S/460 tai S/860 henkilöltä päivässä huoneen kanssa tai S/230, S/300 tai S/500 ilman huonetta. Dollarihinnat on muutettu Perun keskuspankin pankkien välisellä kurssilla, noin S/3,48 Yhdysvaltain dollarilta, ja punnat noin kurssilla S/4,56 punnalta, ristiin Euroopan keskuspankin kurssien kanssa; [rahaoppaassamme](peru/money-peru) käsitellään kortit, käteinen ja kurssi, jonka todella saat. Kokonaissummat on pyöristetty lähimpään S/10:een ja GBP 10:een, joten rivit voivat poiketa kokonaissummasta S/10."
    ]
   },
   {
-   "title": "Mistä kulut kohteessa koostuvat?",
+   "title": "Matka, jonka tämä budjetti kattaa",
    "paragraphs": [
-    "| Kymmenen päivää kahdelle (PEN) | Edullinen | Keskitaso | Mukavuustaso |\n|---|---:|---:|---:|\n| Huoneet | 940 | 1 520 | 3 120 |\n| Ruoka ja juomat | 1 880 | 2 170 | 2 720 |\n| Liikkuminen | 1 060 | 1 080 | 1 110 |\n| Nähtävyydet | 190 | 190 | 200 |\n| SIM ja lisäkulut | 30 | 40 | 70 |\n| 10 %:n varaus lisäkuluihin | 410 | 500 | 720 |\n| Yhteensä | 4 500 | 5 500 | 7 940 |",
-    "Kukin summa on pyöristetty erikseen lähimpään kymmeneen soliin. Kaksi maksullista käyntiä ovat Museo Larco Limassa ja Santa Catalina Arequipassa. Reitillä jää myös aikaa tutustua Arequipan keskustaan kävellen."
+    "Reitti on [ensimatkan oppaamme](peru/first-trip-peru) Andien reitti. Päivä 2 käytetään Museo Larcoon ja Liman historialliseen keskustaan. Päivänä 3 lennät Cuscoon ja ajat alas Pisacin rauniot ohittaen Ollantaytamboon; päivänä 4 on vuorossa Moray, Marasin suolalammikot ja Ollantaytambon linnoitus. Päivänä 5 otat aamujunan Machu Picchu Puebloon; päivänä 6 astut linnoitukseen aikaisin ja palaat bussilla ja junalla Cuscoon vanhaa kaupunkia, San Pedron toria ja Saqsaywamania varten. Päivänä 9 lennät takaisin Limaan ja päivänä 10 kotiin.",
+    "Malli on matka arki-iltoina maaliskuussa 2027. Maaliskuu kuuluu sadekauteen: tammikuusta huhtikuuhun PeruRail ajaa kaikki Cuscon liikenteensä bussin ja junan yhdistelmänä, ja Cuscon kuivimmat kuukaudet ovat toukokuusta syyskuuhun. Alkaen 1. tammikuuta 2027 SERNANP lisää Machu Picchun lippuun S/11, jolloin ulkomaalaisen aikuisen lippu maksaa yhteensä S/163. Huoneissa käytetään Liman hotellien omia hinnastoja ja muualla KAYAKin keskimääräistä arki-illan hintaa 2. joulukuuta 2026 päättyneeltä kahdelta viikolta, joten hinnoittele omat päivämääräsi erikseen. LATAM, SKY ja JetSMART lentävät Liman ja Cuscon välillä, noin 1 tunnin 15 minuuttia ilmassa; tasot käyttävät KAYAKin tyypillisen meno-paluun USD 89–128 alinta, keskimmäistä ja ylintä hintaa. SKYn edullisimmat meno-paluut maaliskuulle 2027 alkavat hinnasta USD 85, mukana vain käsimatkatavara. Junien hinnat perustuvat Inca Railin julkaistuihin lähtöhintoihin; PeruRail ajaa samalla radalla Expedition- ja Vistadome-junia, joten vertaa sen hintaa omalle päivällesi.",
+    "Aamiainen sisältyy huoneen hintaan Andien hotelleissa, joiden tiedoissa niin sanotaan; Gringo Bill'sin, El MaPin ja Novotelin kohdalla, joissa näin ei ole, lisäämme noin S/40 henkilöltä, eli Museo Larco Caféssa munien (S/25) ja kahvin (S/12) hinnan. Limassa jokainen aamiainen ostetaan ulkoa. Lounas Andien kaupungeissa on päivän lounasmenu (menú del día) noin S/20:llä, oma arviomme D'Casa Foodin Liman menusta S/14 ja juoma. Autojen ja taksien hinnat arvioidaan PeruRailin Cuscon keskustasta lähtevien taksien hinnoista (S/70–85 Ollantaytamboon, S/5–10 kaupungin asemille): noin S/150 autolta jokaisena laaksopäivänä pysähdyksineen ja noin S/10 ja S/20 kahdelle Cuscon taksille. Sovi hinta aina ennen kuin lähdet matkaan."
    ]
   },
   {
-   "title": "Edullinen taso: huone ja ateriat maksetaan erikseen",
+   "title": "Edullinen: noin S/6 340 kahdelle",
    "paragraphs": [
-    "Liman Hotel Panamericano ilmoittaa parisängyllisen huoneen hinnaksi 115 PEN ilman aamiaista. Arequipan Hotel del Sur mainostaa parisängyllistä huonetta alkaen 120 PEN:llä ja luettelee aamiaisen lisäpalveluna. Tällä tasolla jokainen aamiainen lasketaan erikseen. Limassa kuusi aamiaista maksaa kukin 18 PEN ja Arequipassa neljä aamiaista kukin 27 PEN henkilöltä.",
-    "Edullisen tason ruokapäivä Limassa maksaa 95 PEN henkilöltä. Siihen kuuluvat Hotel Panamericanon mannermainen aamiainen, maissia huancaína-kastikkeella, grillattua kanaa La Redin listahinnoin ja kaksi vettä. Arequipassa 92 PEN kattaa amerikkalaisen aamiaisen, kvinoakeiton, lomo saltado -voileivän ja kaksi vettä Lo’kantan listahinnoin. Ruokasummassa on kuusi päivää Liman ja neljä päivää Arequipan listahinnoin, myös matkapäivinä syötävät ateriat.",
-    "Edullisemmaksi lounaaksi Limassa D’Casa Food mainostaa maanantaista lauantaihin päivän menua alkaen 14 PEN:llä. Siihen kuuluvat alkuruoka, pääruoka ja juoma. Toimituksesta Mirafloresiin veloitetaan osoitteen mukaan lisämaksu."
+    "Tämä taso tarkoittaa [majoitusoppaamme](peru/where-to-stay-lima) edullista hotellia Mirafloresissa ja yksinkertaisia aamiaisellisia hotelleja Andeilla, tamaleja, lounasmenuja ja keittoja, tyypillisen lentohinnan alapäätä, Inca Railin Voyager-junaa ja Airport Expressiä Limassa."
+   ],
+   "bullets": [
+    "**Huoneet, noin S/1 790.** Kolme yötä La Casa del Viajerossa Mirafloresissa (S/185 parisänkyhuoneesta), kaksi yötä Las Orquídeasissa Avenida Ferrocarrililla Ollantaytambossa (noin USD 40), yksi yö Hostal Pakarinassa Machu Picchu Pueblossa (noin USD 39) ja kolme yötä Amaru Incassa Cuesta de San Blasilla Cuscossa (noin USD 79). Kaikkien kolmen Andien hotellin tiedoissa lukee ilmainen aamiainen.",
+    "**Ruoka, noin S/1 120.** Noin S/64 päivässä henkilöä kohden neljänä Liman päivänä: tamal El Chinitossa (S/12), D'Casa Foodin toimittama menú del día (alkaen S/14), El Chiniton chicharrón-voileipä chichan kanssa (S/31,90) ja pullo vettä (S/6). Andeilla noin S/49–60 päivässä: lounasmenu (noin S/20), sitten päivän keitto El Albergue -ravintolassa Ollantaytambossa (S/29), andilainen keitto Full Housessa Machu Picchu Pueblossa (S/40) tai grillattu kananrinta Águedassa Cuscossa (S/29).",
+    "**Liikkuminen, noin S/2 210.** Liman ja Cuscon meno-paluu noin USD 89 per henkilö (S/620 kahdelle); Inca Railin Voyager Ollantaytambosta (USD 62), CONSETTURin bussi ylös ja alas (USD 24) sekä bussi ja juna takaisin Cuscoon (alkaen USD 75), yhteensä S/1 120 kahdelle; Airport Express neljä kertaa per henkilö (S/15); neljä Metropolitano-matkaa per henkilö (S/3,20); auto Cuscon lentokentältä Pisacin kautta Ollantaytamboon ja toinen Morayta ja Marasia varten (noin S/150 kumpikin); sekä kaksi taksia Cuscossa (noin S/10 ja S/20).",
+    "**Nähtävyydet, noin S/730.** Kummaltakin: Machu Picchun lippu (S/163), Cuscon turistilippu (S/130 kymmeneksi päiväksi, ja sen 16 kohteen joukossa ovat Pisac, Moray, Ollantaytambo ja Saqsaywaman), Marasin suolalammikot (S/25) ja verkosta ostettu Museo Larco (S/45).",
+    "**SIM-kortit, S/70.** Kaksi Claron prepaid-sirua, S/5 kappale, ja kummallekin S/30 lisäsaldoa.",
+    "**Puskuri, noin S/410.**"
    ]
   },
   {
-   "title": "Keskitaso: tarkista, milloin aamiainen sisältyy hintaan",
+   "title": "Keskitaso: noin S/9 230 kahdelle",
    "paragraphs": [
-    "San Isidro Inn ilmoittaa parisängyllisen huoneen hinnaksi 190 PEN amerikkalaisen aamiaisen ja verojen kanssa. Arequipan Santa Marta ilmoittaa vastaavan huoneen lähtöhinnaksi 190 PEN. Laskelmassa vähennetään neljä aamiaista Limassa. Arequipan neljä aamua hinnoitellaan erikseen, koska hotellipalveluissa mainittu buffet ei välttämättä kuulu jokaiseen huonehintaan. Jos vahvistettu hintasi kattaa nuo aamiaiset, vähennä yhteensä 216 PEN kahdelta.",
-    "Keskihintaisella ruokapäivällä Limassa syödään grillattua kanaa ja tacu tacua (37 PEN ja 45 PEN) sekä juodaan vesi ja lasi limonadia (6 PEN ja 8 PEN). Arequipan Lo’kantan lomo saltado maksaa voileipänä 33 PEN tai pääruokana 44 PEN. Vesi ja limonadi lisäävät 14 PEN. Museo Larcon normaalihintainen verkkolippu maksaa 45 PEN henkilöltä."
+    "Tämä taso tarkoittaa majoitusoppaamme keskitason hotellia Parque Kennedyn vieressä, isompia Andien hotelleja, istumaillallisia, keskihintaista lentoa ja Inca Railin The 360° -junaa."
+   ],
+   "bullets": [
+    "**Huoneet, noin S/3 250.** Kolme yötä Miraflores City Hotelissa (S/300 Superior-huoneesta queen-sängyllä), kaksi yötä Hotel Tierra Inka Sacred Valleyssa Ollantaytambossa (noin USD 107, aamiainen ilmoitettu ilmaiseksi), yksi yö Gringo Bill'sissä Machu Picchu Pueblossa (noin USD 97) ja kolme yötä Hotel Arqueólogossa Calle Pumacurcolla Cuscossa (noin USD 122, aamiainen ilmoitettu ilmaiseksi).",
+    "**Ruoka, noin S/2 170.** Limassa noin S/123 päivässä henkilöä kohden: El Chiniton chicharrón-voileipä aamiaiseksi (S/25,90), kana-causa (S/39) ja chicha morada (S/13) Museo Larco Caféssa sekä ají de gallina (S/35) ja chicha morada (S/10) La Redissä Mirafloresissa. Ollantaytambossa lounasmenu ja El Alberguen pannulla paistettu taimen (S/59). Machu Picchu Pueblossa aamiainen (noin S/40), lounasmenu ja Full Housen valkosipulitaimen (S/58) chicha moradan kanssa (S/20). Cuscossa lounasmenu, sitten alpakan sisäfile (S/47) ja naudansydän-anticucho (S/32) Águedassa.",
+    "**Liikkuminen, noin S/2 460.** Kuten edullisella tasolla, mutta lento on noin USD 108 per henkilö (S/750 kahdelle) ja juna Ollantaytambosta on The 360° (USD 79).",
+    "**Nähtävyydet, noin S/730.** Samat neljä lippua kummallekin.",
+    "**SIM-kortit, S/70.**",
+    "**Puskuri, noin S/540.**"
    ]
   },
   {
-   "title": "Mukavuustaso: sviitti muuttaa loppulaskua",
+   "title": "Mukava: noin S/17 290 kahdelle",
    "paragraphs": [
-    "Miraflores City Hotel ilmoittaa Premium Suite -sviittinsä hinnaksi 500 PEN yöltä. Hotel Santa Martan parisängyllisen sviitin hinnat alkavat 280 PEN:stä. Tällä tasolla aamiainen lasketaan erikseen molemmissa kaupungeissa edullisen tason hinnoilla 18 PEN ja 27 PEN. Liman aterioissa käytetään La Redin tacu tacua, kampasimpukkariisiä, limonadia ja chicha moradaa. Arequipassa laskelmaan kuuluvat Lo’kantan lomo saltado lautasannoksena, taimen ja kaksi limonadia. Mukana on Museo Larcon kassalta ostettu 50 PEN:n normaalilippu."
+    "Tämä taso tarkoittaa majoitusoppaamme merenrantahotellia, Andien ylempiä hotelleja, pidempiä aterioita, virallisia takseja Limassa, tyypillisen lentohinnan yläpäätä ja Inca Railin First Classia. Huoneet ja juna muodostavat yli puolet laskusta."
+   ],
+   "bullets": [
+    "**Huoneet, noin S/7 310.** Kolme yötä JW Marriott Hotel Limassa Malecón de la Reservalla (noin USD 327), kaksi yötä El Albergue Ollantaytambossa aseman vieressä, hintaan sisältyy täysi aamiainen (noin USD 213), yksi yö El MaPi by Inkaterrassa Machu Picchu Pueblossa (noin USD 210) ja kolme yötä Novotel Cuscossa San Agustínilla (noin USD 162): yhdeksältä yöltä noin USD 2 100.",
+    "**Ruoka, noin S/4 160.** Limassa noin S/224 päivässä henkilöä kohden: El Chiniton voileipä ja chicha (S/31,90), lomo saltado (S/72) ja pisco sour (S/35) Museo Larco Caféssa sekä kampasimpukkariisi (S/55), lasillinen talon viiniä (S/16) ja suspiro de limeña (S/14) La Redissä. Ollantaytambossa lounasmenu, sitten taimenceviche (S/51) ja porsaan chicharrón (S/59) El Albergue -ravintolassa. Machu Picchu Pueblossa aamiainen (noin S/40), sitten tiradito (S/46) ja chicha morada (S/20) sekä myöhemmin lomo saltado (S/59) ja andilainen keitto (S/40) Full Housessa. Cuscossa aamiainen (noin S/40), lomo saltado (S/47) ja anticucho (S/32) Águedassa sekä kalasudado (S/120, palvelumaksu mukana) Illaryssa Belmond Monasteriossa.",
+    "**Liikkuminen, noin S/4 120.** Lento noin USD 128 per henkilö (S/890 kahdelle); Inca Railin First Class Ollantaytambosta (USD 292, ylösmeno bussilla mukana), CONSETTURin bussi alas (USD 12) sekä bussi ja juna takaisin (S/2 640 kahdelle); viralliset taksit Liman lentokentälle ja sieltä pois noin S/60 per matka, neljä kertaa; sekä samat Metropolitano-matkat, laaksoautot ja Cuscon taksit kuin muilla tasoilla.",
+    "**Nähtävyydet, noin S/730.** Samat neljä lippua kummallekin.",
+    "**SIM-kortit, S/70.**",
+    "**Puskuri, noin S/910.**"
    ]
   },
   {
-   "title": "Kotimaan matkat ja lisäkulut",
+   "title": "Yksi päivä jokaisella tasolla",
    "paragraphs": [
-    "LATAMin mainostama lähtöhinta Lima–Arequipa-lennolle on 69,24 USD. Marraskuun 26. päivän 2026 pankkienvälisellä viitekurssilla se vastaa noin 241 PEN:iä paikalta. Cruz del Surin 20. marraskuuta 2026 julkaisema reittiyhteenveto ilmoittaa Arequipa–Lima-bussin hinnaksi alkaen 132 PEN yhteen suuntaan. Lisää lentosi mahdollinen matkatavaramaksu. Useat maat kehottavat välttämään yöbusseja. [Perun liikenneoppaamme](peru/transport-peru) selittää ohjeet. Jos palaatkin lentäen, tarvitset toisen lennon ja yhden hotelliyön lisää Arequipassa.",
-    "Matkustajat jakavat neljän Liman-taksikyydin hinnan: lentoasemalta hotellille, hotellilta lentoasemalle, bussiterminaalista hotellille ja vielä hotellilta lentoasemalle. Varaa jokaiseen Liman-kyytiin 45 PEN qp Hotelsin omaan Mirafloresin-lentoasemakyytiin perustuvan arvion mukaan. Arequipan laskelmassa lentoasemalta saapuminen ja hotellilta bussille lähtö maksavat kumpikin 30 PEN. Vertailukohtana on Le Foyerin lentoasemanouto enintään neljälle. Terminaalimatkojen hinnat ovat arvioita. Liman busseihin on laskettu 10, 14 tai 18 matkaa henkilöltä hintaan 3,50 PEN. ATU ilmoittaa tämän hinnan liityntä- ja runkolinjan yhdistävälle matkalle Villa El Salvadoriin. Maksamasi hinta riippuu reitistä. Tässä esimerkissä pohjoisen liityntälinjoilta vaihdetaan runkolinjalle Naranjalissa.",
-    "Kaksi Claron prepaid-SIM-korttia maksaa 5 PEN kappaleelta. Kolmessa budjetissa lisälatauksiin varataan henkilöä kohti 10, 15 tai 30 PEN. 10 %:n varaus lisäkuluihin lasketaan kaikista kohteessa syntyvistä kuluista. Henkilökohtainen matkavakuutus ja ostokset tulevat päälle. Summat koskevat viisumivapaita matkustajia."
+    "Päivä 6 on Machu Picchun päivä: aikainen sisäänpääsy, lounas Machu Picchu Pueblossa sekä bussi ja juna takaisin Cuscoon iltapäivällä. Kustannukset ovat henkilöltä ja sisältävät puolet kyseisen yön Cuscon huoneesta."
+   ],
+   "bullets": [
+    "**Edullinen, noin S/750.** Lippu (S/163), bussi (noin S/83), lounasmenu (noin S/20), bussi ja juna Cuscoon (noin S/261), puoli taksia (S/5) ja illallinen Águedassa (S/29) tekevät S/561, puskurin kanssa S/617, lisäksi puolet Amaru Incan huoneesta (S/137).",
+    "**Keskitaso, noin S/990.** Aamiainen (S/40), Full Housen valkosipulitaimen chicha moradan kanssa (S/78) ja illallinen Águedassa (S/79) samoilla lipun hinnoilla tekevät S/709, puskurin kanssa S/780, lisäksi puolet Arqueólogon huoneesta (S/212).",
+    "**Mukava, noin S/1 050.** Aamiainen (S/40), tiradito ja chicha morada Full Housessa (S/66) ja illallinen Illaryssa (S/120), samalla lipulla, paluujunalla ja taksilla, ja maksettavaksi jää vain bussi alas (noin S/42), koska First Class sisälsi bussin ylös, tekevät S/697, puskurin kanssa S/766, lisäksi puolet Novotelin huoneesta (S/282)."
    ]
   },
   {
-   "title": "Lisää kansainvälinen lento puntina",
+   "title": "Lennot kotoa sekä Liman ja Arequipan matka",
    "paragraphs": [
-    "Iberian mainostama lähtöhinta Lontoon ja Liman meno-paluulle oli 699 GBP ajalle 13. tammikuuta – 7. helmikuuta 2027. Mainoksen matka on tätä reittiä pidempi. Tuolla lentohinnalla esimerkkien kokonaishinnat henkilöltä ovat vastaavasti noin 1 190 GBP, 1 300 GBP ja 1 570 GBP käyttäen EKP:n ja Perun keskuspankin kursseja 26. marraskuuta 2026. Tarkista omalle kymmenen päivän matkallesi meno-paluuhinta päivien, matkustusluokan, vaihtojen ja matkatavaroiden mukaan."
+    "KAYAK näyttää Lontoosta Limaan vain vaihtolentoja, muun muassa Madridin tai Bogotán kautta. KAYAKin Lontoon ja Liman sivulla tyypillinen meno-paluun hinta on GBP 714–1 052, joten varaa noin **GBP 700–1 050 henkilöltä**. Kokonaissummiin lisättynä Andien matka tulee maksamaan:",
+    "| Taso | Henkilöltä, GBP | Kahdelle, GBP |\n|---|---:|---:|\n| Edullinen | 1 400–1 750 | 2 790–3 490 |\n| Keskitaso | 1 710–2 060 | 3 420–4 120 |\n| Mukava | 2 600–2 950 | 5 200–5 900 |",
+    "[Ensimatkan oppaamme](peru/first-trip-peru) edullisempi reitti vaihtaa Andit Arequipaan: kolme yötä Mirafloresissa, sitten lento Arequipaan ja viisi yötä siellä, kolme kaupunkia varten ja kaksi Colcan kanjonia varten yhdellä yöllä Chivayssa, lento takaisin Limaan ja viimeinen yö Limassa. Siinä lennetään molempiin suuntiin jokaisella tasolla, koska Britannian ulkoministeriö neuvoo välttämään yöllä matkustamista, kun mahdollista. Hinnoiteltuna samalla tavalla (neljä Arequipan yötä Hotel del Surissa alkaen S/120, Hotel Santa Martassa alkaen S/190 buffet-aamiaisen kanssa tai Casa Andina Premium Arequipassa noin USD 156; Lo'kanta ja lounasmenut; KAYAKin tyypillisen Arequipan meno-paluun USD 104–156 alin, keskimmäinen ja ylin hinta, ja SKYn edullisimmat meno-paluut maaliskuulle 2027 alkavat hinnasta USD 92; Puno Toursin kaksipäiväinen Colca-retki hintaan USD 80 henkilöltä, mukana yksinkertainen hotelli Chivayssa, kaksi lounasta, illallinen ja aamiainen; Colcan turistilippu S/70, La Calera -kuumat lähteet S/15 ja Santa Catalina S/50) se maksaa noin **S/2 390, S/3 210 tai S/6 550 henkilöltä**."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Sisältyykö keskitason loppusummaan kaksi huonetta?",
-   "a": "Ei. Kaksi aikuista jakaa yhden huoneen kahdeksan yön ajan, ja kummallakin on oma paikka yöbussissa."
+   "q": "Mitä kymmenen päivää Perussa maksaa?",
+   "a": "Andien reitillä Pyhän laakson, Machu Picchu Puebloin ja Cuscon kautta kahdelle huonetta jakavalle noin S/3 170 henkilöltä edullisesti (GBP 700), S/4 610 keskitasolla (GBP 1 010) tai S/8 650 mukavasti (GBP 1 900), ja hintaan kuuluvat yhdeksän hotelliyötä, kaikki ateriat, Liman ja Cuscon väliset lennot, junat ja liput. Meno-paluulento Lontoosta lisää noin GBP 700–1 050 henkilöltä."
   },
   {
-   "q": "Mitä ruokakuluihin sisältyy?",
-   "a": "Henkeä kohti kymmenen aamiaista, lounasta ja illallista sekä juomat. Keskitasolla neljä Liman huonehintaan kuuluvaa aamiaista on vähennetty."
+   "q": "Kuinka suuri osa budjetista menee Machu Picchuun?",
+   "a": "Henkilöltä noin S/720 edullisella tasolla: lippu (S/163 vuonna 2027), Inca Railin Voyager Ollantaytambosta (USD 62), CONSETTURin bussi ylös ja alas (USD 24) sekä bussi ja juna takaisin Cuscoon (alkaen USD 75). The 360° -junalla se on noin S/780 ja First Classilla, johon kuuluu bussi ylös, noin S/1 480."
   },
   {
-   "q": "Miksi lentoa ei ole muunnettu korttini vaihtokurssilla?",
-   "a": "Käytä päivättyä viitekurssia julkaistujen hintojen vertailuun. Vertaa maksaessasi myyjän tarjoamaa valuuttamuunnosta korttisi ehtoihin."
+   "q": "Paljonko kannattaa budjetoida päivässä Perussa?",
+   "a": "Andien reitillä noin S/320 henkilöltä päivässä edullisesti, S/460 keskitasolla ja S/860 mukavasti huoneen kanssa, tai S/230, S/300 ja S/500 ilman huonetta, kymmenen päivän keskiarvona."
   },
   {
-   "q": "Voinko lisätä Machu Picchun tähän loppusummaan?",
-   "a": "Machu Picchu jää tämän Liman ja Arequipan reitin ulkopuolelle. Budjetoi erikseen matka sisäänkäynnille ja kierroksen pääsylippu."
+   "q": "Onko Liman ja Arequipan matka edullisempi?",
+   "a": "On. Ilman Machu Picchun junaa ja lippua kymmenen päivää Limassa ja Arequipassa, kaksi päivää Colcan kanjonilla mukaan lukien, maksaa noin S/2 390 henkilöltä edullisesti, S/3 210 keskitasolla tai S/6 550 mukavasti, kun kaksi jakaa huoneen ja lennetään molempiin suuntiin."
+  },
+  {
+   "q": "Mitä Cuscon turistilippu kattaa?",
+   "a": "Integral-lippu maksaa S/130 kymmeneksi päiväksi ja kattaa 16 kohdetta Cuscossa ja sen ympäristössä sekä laaksossa, muun muassa Saqsaywamanin, Pisacin, Ollantaytambon ja Morayn; COSITUC myy myös yhden ja kahden päivän osalippuja hintaan S/70. Marasin suolalammikoilla on oma S/25:n maksunsa."
   }
  ],
  "food": [],
  "hotelBases": [
   {
    "name": "Lima",
-   "note": "Neljä yötä kahdessa jaksossa: kolme alussa ja yksi yöbussin jälkeen."
+   "note": "Yöt 1–2 ja yö 9, ennen kotiinlentoa.",
+   "hotels": [
+    {
+     "note": "Budjettitason kolme yötä Limassa.",
+     "rate": "S/185 yöltä parisänkyhuoneesta hotellin omalla hinnastolla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskitason kolme yötä Limassa Parque Kennedyn vieressä.",
+     "rate": "S/300 yöltä Superior-huoneesta queen-sängyllä hotellin omilla sivuilla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Mukavan tason kolme yötä Limassa merenrannalla Larcomarin vastapäätä.",
+     "rate": "Noin USD 327 yöltä varaussivustoilla (KAYAKin keskimääräinen arki-illan hinta tälle hotellille), 2. joulukuuta 2026"
+    }
+   ]
+  },
+  {
+   "name": "Ollantaytambo",
+   "note": "Yöt 3–4 Pisacia, Morayta, Marasia ja aamujunaa varten Machu Picchu Puebloon.",
+   "hotels": [
+    {
+     "note": "Budjettitason kaksi yötä laaksossa, aseman suuntaisella kadulla; aamiainen ilmoitettu ilmaiseksi.",
+     "rate": "Noin USD 40 yöltä kahdelle varaussivustoilla (KAYAKin keskimääräinen arki-illan hinta tälle hotellille), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskitason kaksi yötä laaksossa; aamiainen ilmoitettu ilmaiseksi.",
+     "rate": "Noin USD 107 yöltä kahdelle varaussivustoilla (KAYAKin keskimääräinen arki-illan hinta tälle hotellille), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Mukavan tason kaksi yötä laaksossa, asemalla; hintaan sisältyy täysi aamiainen.",
+     "rate": "Noin USD 213 yöltä kahdelle varaussivustoilla (KAYAKin keskimääräinen arki-illan hinta tälle hotellille), 2. joulukuuta 2026"
+    }
+   ]
+  },
+  {
+   "name": "Machu Picchu Pueblo",
+   "note": "Yö 5, jotta pääset linnoitukseen aikaisin päivänä 6.",
+   "hotels": [
+    {
+     "note": "Budjettitason yö linnoituksen alapuolella; aamiainen ilmoitettu ilmaiseksi.",
+     "rate": "Noin USD 39 yöltä kahdelle varaussivustoilla (KAYAKin keskimääräinen arki-illan hinta tälle hotellille), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskitason yö linnoituksen alapuolella.",
+     "rate": "Noin USD 97 yöltä kahdelle varaussivustoilla (KAYAKin keskimääräinen arki-illan hinta tälle hotellille), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Mukavan tason yö linnoituksen alapuolella.",
+     "rate": "Noin USD 210 yöltä kahdelle varaussivustoilla (KAYAKin keskimääräinen arki-illan hinta tälle hotellille), 2. joulukuuta 2026"
+    }
+   ]
+  },
+  {
+   "name": "Cusco",
+   "note": "Yöt 6–8, paluujunan jälkeen Machu Picchu Puebloista.",
+   "hotels": [
+    {
+     "note": "Budjettitason kolme yötä Cuscossa San Blasin kaupunginosassa; aamiainen ilmoitettu ilmaiseksi.",
+     "rate": "Noin USD 79 yöltä kahdelle varaussivustoilla (KAYAKin keskimääräinen arki-illan hinta tälle hotellille), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskitason kolme yötä Cuscossa Plaza de Armasin yläpuolella; aamiainen ilmoitettu ilmaiseksi.",
+     "rate": "Noin USD 122 yöltä kahdelle varaussivustoilla (KAYAKin keskimääräinen arki-illan hinta tälle hotellille), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Mukavan tason kolme yötä Cuscossa keskustassa.",
+     "rate": "Noin USD 162 yöltä kahdelle varaussivustoilla (KAYAKin keskimääräinen arki-illan hinta tälle hotellille), 2. joulukuuta 2026"
+    }
+   ]
   },
   {
    "name": "Arequipa",
-   "note": "Neljä hotelliyötä ennen paluuta Limaan yöbussilla."
+   "note": "Liman ja Arequipan matkaa varten: neljä yötä, joiden välissä on yö Chivayssa kaksipäiväisellä Colca-retkellä.",
+   "hotels": [
+    {
+     "note": "Arequipan matkan budjettitaso keskustassa.",
+     "rate": "Alkaen S/120 yöltä parisänkyhuoneesta hotellin omilla sivuilla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Arequipan matkan keskitaso, kolmen korttelin päässä Santa Catalinasta.",
+     "rate": "Alkaen S/190 yöltä parisänkyhuoneesta hotellin omilla sivuilla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Arequipan matkan mukava taso historiallisessa keskustassa.",
+     "rate": "Noin USD 156 yöltä varaussivustoilla (KAYAKin keskimääräinen arki-illan hinta tälle hotellille), 2. joulukuuta 2026"
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Hotel Panamericano · Liman huone- ja aamiaishinnat",
-   "supports": "Parisängyllinen huone sekä erikseen hinnoiteltu mannermainen ja amerikkalainen aamiainen."
+   "label": "La Casa del Viajero · Hotelli ja hinnat",
+   "supports": "Calle Schell 589, Miraflores; kolmen–neljän korttelin päässä Parque Kennedystä; parisänkyhuone S/185."
   },
   {
-   "label": "San Isidro Inn · Huonehinnat",
-   "supports": "Parisängyllisen huoneen hinta sekä aamiaisen ja verojen sisältyminen siihen."
+   "label": "Miraflores City Hotel · Huonevaraus",
+   "supports": "Calle Berlín 120 Parque Kennedyn vieressä; Superior-huone queen-sängyllä S/300 yöltä."
   },
   {
-   "label": "Miraflores City Hotel · Sviitit",
-   "supports": "Premium Suiten hinta ja king size -vuode."
+   "label": "JW Marriott Lima · Hotellin esittely",
+   "supports": "Osoite Malecón de la Reserva 615 ja sijainti merenrannalla."
   },
   {
-   "label": "Hotel del Sur · Arequipa",
-   "supports": "Mainostettu huoneen lähtöhinta ja palveluissa mainittu aamiainen."
+   "label": "KAYAK · JW Marriott Hotel Lima",
+   "supports": "Keskimääräinen arki-illan hinta USD 327. Vain hinta; osoitteet ja ominaisuudet ovat hotellien omilta sivuilta."
+  },
+  {
+   "label": "Hotel del Sur · Parisänkyhuone",
+   "supports": "Calle San Camilo 104, Arequipa; parisänkyhuone alkaen S/120 yöltä; aamiainen mainittu palveluissa."
   },
   {
    "label": "Hotel Santa Marta · Arequipa",
-   "supports": "Parisängyllisen huoneen ja sviitin lähtöhinnat sekä buffetaamiainen."
+   "supports": "Calle Santa Marta 207; neljän korttelin päässä Plaza de Armasilta ja kolmen päässä Santa Catalinasta; parisänkyhuone alkaen S/190; buffet-aamiainen mainittu."
   },
   {
-   "label": "La Red · Liman ruokalista",
-   "supports": "Huancaína-maissin, grillatun kanan, tacu tacun, kampasimpukkariisin, veden, limonadin ja chicha moradan hinnat."
+   "label": "KAYAK · Casa Andina Premium Arequipa",
+   "supports": "Keskimääräinen arki-illan hinta USD 156; Calle Ugarte 403 historiallisessa keskustassa, kuten siellä ilmoitetaan (ketjun sivustolla ei ole luettavaa hotellisivua)."
   },
   {
-   "label": "Lo’kanta · Arequipan ruokalista",
-   "supports": "Paikallisen aamiaisen, voileipien, pääruokien ja juomien hinnat."
+   "label": "El Chinito · lokakuun 2026 menu",
+   "supports": "Tamal S/12; chicharrón-voileipä S/25,90; Combo Taypá (chicharrón-voileipä ja henkilökohtainen chicha) S/31,90."
   },
   {
-   "label": "LATAM · Limasta Arequipaan",
-   "supports": "Mainostettu yhdensuuntaisen lennon lähtöhinta Limasta Arequipaan."
+   "label": "D'Casa Food · Menú del día",
+   "supports": "Menú del día alkaen S/14, maanantaista lauantaihin kello 07.30–15.00, toimitetaan Mirafloresiin, San Isidroon, Barrancoon ja muihin kaupunginosiin. Perusta noin S/20:n arviolle lounasmenusta Andien kaupungeissa."
   },
   {
-   "label": "Cruz del Sur · Arequipasta Limaan",
-   "supports": "Paluubussin matka-aika, lähtöhinta, palveluluokat ja pysähdykset."
+   "label": "La Red · Liman menu",
+   "supports": "Cebiche de pejerrey S/45, tiradito de la casa S/45, ají de gallina S/35, arroz con conchas de abanico S/55, limonadi S/8, chicha morada S/10, kivennäisvesi S/6, Cusqueña S/12, talon viini lasillinen S/16, suspiro de limeña S/14."
   },
   {
-   "label": "qp Hotels Lima · Kuljetukset",
-   "supports": "Hotellin omaa lentoasemataksia koskeva hinta-arvio."
+   "label": "Lo'kanta · Arequipan menu",
+   "supports": "Amerikkalainen aamiainen S/27, quinoakeitto S/24, soltero de queso S/27, lomo saltado -voileipä S/33, lomo saltado lautasella S/44, rocoto relleno S/36, taimen passionhedelmäkastikkeessa S/45, limonadi tai chicha morada S/10, jäädytetty limonadi S/14, San Luis -vesi S/4."
   },
   {
-   "label": "Le Foyer Arequipa · Kuljetukset",
-   "supports": "Lentoasemanoudon hinta enintään neljälle matkustajalle hotellin Arequipan toimipaikkaan."
+   "label": "KAYAK · Liman ja Arequipan lennot",
+   "supports": "Tyypilliset meno-paluuhinnat USD 104–156; tyypillinen yhteen suuntaan USD 63–114."
   },
   {
-   "label": "ATU · Yhdistetty bussimatka",
-   "supports": "Metropolitanon liityntä- ja runkoyhteyden yhteishinta nimetyllä esimerkkireitillä."
+   "label": "Airport Express Lima · Aikataulut",
+   "supports": "Tunnittaiset lähdöt lentokentältä kello 07.00–22.00; nouse bussiin vähintään kuusi tuntia ennen kansainvälistä lentoa."
   },
   {
-   "label": "Perun keskuspankki · Pankkienvälinen myyntikurssi",
-   "supports": "Päivätty PEN/USD-viitekurssi dollarimääräisen kotimaan lentopaikan vertailuun. Asiakkaan vaihtokurssi voi poiketa siitä."
+   "label": "Airport Express Lima · Usein kysytyt kysymykset",
+   "supports": "Lähdöt Mirafloresista lentokentälle joka tunti kello 07.00–21.00."
   },
   {
-   "label": "Euroopan keskuspankki · Dollarin (USD) ja punnan (GBP) viitekurssit",
-   "supports": "USD:n ja GBP:n määrät yhtä euroa (EUR) kohti 26. marraskuuta 2026, yhdistettynä Perun keskuspankin viitekurssiin puntaesimerkissä."
+   "label": "Lima Airport Partners · Lentokenttäbussit",
+   "supports": "Airport Express Lima S/20 yhdelle matkustajalle, S/15 henkilöltä kahdelle tai useammalle."
   },
   {
-   "label": "Museo Larco · Tietoa kävijöille",
-   "supports": "Normaalihintainen pääsylippu ja verkkolippu."
+   "label": "Le Foyer Arequipa · Vieraille",
+   "supports": "Nouto lentokentältä Arequipan majoitukseen S/30 enintään neljälle henkilölle."
   },
   {
-   "label": "Monasterio de Santa Catalina · Hinnasto",
-   "supports": "Ulkomaalaisen aikuisen pääsymaksu."
+   "label": "Líbero · Metropolitanon hinnat (toukokuu 2026)",
+   "supports": "ATU:n hinnat 30. toukokuuta 2026 alkaen: pelkkä runkobussi S/3,20 (matka Mirafloresista tai Barrancosta keskustaan); syöttöbussi ja runkobussi yhteensä S/3,50."
   },
   {
-   "label": "Claro Perú · Prepaid-liittymä",
-   "supports": "Prepaid-SIM-kortin hinta ja esimerkkejä lataussummista."
+   "label": "Museo Larco · Vierailijatiedot",
+   "supports": "Yleinen pääsylippu S/50 tai S/45 verkosta; päivittäin kello 09.00–19.00."
   },
   {
-   "label": "Iberia · Lontoo–Lima-meno-paluuhinnat",
-   "supports": "Lontoosta lähtevän meno-paluun mainostettu lähtöhinta. Tarjouspäivät eivät liity kohteessa kuljettavan esimerkkireitin päiviin."
+   "label": "Monasterio de Santa Catalina · Aukioloajat ja hinnat",
+   "supports": "Ulkomaalainen aikuinen S/50."
   },
   {
-   "label": "D’Casa Food · Liman lounaslista",
-   "supports": "Menú del día alkaen 14 PEN maanantaista lauantaihin, menun sisältö ja hinta ennen toimituskuluja."
+   "label": "Claro Perú · Prepaid-matkapuhelin",
+   "supports": "Prepaid-siru S/5; lisäsaldo alkaen S/5, ja datalisät alkaen S/15:n lisäsaldosta."
+  },
+  {
+   "label": "Perun keskuspankki · Pankkien välinen myyntikurssi",
+   "supports": "PEN Yhdysvaltain dollaria kohden, pankkien välinen myyntikurssi, 26. marraskuuta 2026 (3,4776); ei vähittäiskurssi."
+  },
+  {
+   "label": "Euroopan keskuspankki · USD:n ja GBP:n viitekurssit",
+   "supports": "26. marraskuuta 2026: USD 1,0975 ja GBP 0,83755 euroa kohden, ristiin Perun keskuspankin kurssin kanssa punnan osalta."
+  },
+  {
+   "label": "KAYAK · Lontoon ja Liman lennot",
+   "supports": "Tyypilliset meno-paluuhinnat GBP 714–1 052; suoria lentoja ei ole listattu; vaihtoyhteyksiä näytetään muun muassa Madridin ja Bogotán kautta."
+  },
+  {
+   "label": "Britannian ulkoministeriö (FCDO) · Turvallisuus Perussa",
+   "supports": "Bussionnettomuudet ovat yleisiä, erityisesti öisin; vältä mahdollisuuksien mukaan yöllä matkustamista."
+  },
+  {
+   "label": "KAYAK · Las Orquídeas Ollantaytambo",
+   "supports": "Keskimääräinen arki-illan hinta USD 40; Avenida Ferrocarril 406, Ollantaytambo; ilmainen buffet-aamiainen."
+  },
+  {
+   "label": "KAYAK · Hotel Tierra Inka Sacred Valley",
+   "supports": "Keskimääräinen arki-illan hinta USD 107; Urb. San Isidro, Calle Turistas, Ollantaytambo; ilmainen mantereinen aamiainen."
+  },
+  {
+   "label": "KAYAK · El Albergue Ollantaytambo",
+   "supports": "Keskimääräinen arki-illan hinta USD 213; Ollantaytambon juna-asemalla."
+  },
+  {
+   "label": "El Albergue · Huoneet",
+   "supports": "Hintaan sisältyy täysi aamiainen (buffet ja tilauksesta valmistettavat ruoat)."
+  },
+  {
+   "label": "El Albergue · Ravintolan menu",
+   "supports": "Menu on linkitetty ravintolan sivulta; ravintola Ollantaytambon asemalla vuodesta 1925; päivän keitto S/29, pannulla paistettu taimen S/59, taimenceviche S/51, chicharrón de la huerta S/59; verot sisältyvät."
+  },
+  {
+   "label": "KAYAK · Hostal Pakarina",
+   "supports": "Keskimääräinen arki-illan hinta USD 39; Avenida Pachacuteq 803, Machu Picchu; ilmainen buffet-aamiainen."
+  },
+  {
+   "label": "KAYAK · Gringo Bill's Boutique Hotel",
+   "supports": "Keskimääräinen arki-illan hinta USD 97; Jirón Colla Raymi 104, Machu Picchu."
+  },
+  {
+   "label": "KAYAK · El MaPi by Inkaterra",
+   "supports": "Keskimääräinen arki-illan hinta USD 210."
+  },
+  {
+   "label": "Inkaterra · El MaPi",
+   "supports": "Osoite Av. Pachacutec 109, Machu Picchu Pueblo."
+  },
+  {
+   "label": "KAYAK · Amaru Inca",
+   "supports": "Keskimääräinen arki-illan hinta USD 79; Cuesta de San Blas 541, Cusco; ilmainen englantilainen aamiainen."
+  },
+  {
+   "label": "KAYAK · Hotel Arqueólogo",
+   "supports": "Keskimääräinen arki-illan hinta USD 122; Calle Pumacurco 408, Cusco; ilmainen englantilainen aamiainen."
+  },
+  {
+   "label": "KAYAK · Novotel Cusco",
+   "supports": "Keskimääräinen arki-illan hinta USD 162; San Agustín 239, Cusco."
+  },
+  {
+   "label": "Museo Larco Café · lokakuun 2026 menu",
+   "supports": "Annoshinnat: Causa de pollo S/39, lomos saltados S/72, chicha morada S/13, pisco sour S/35."
+  },
+  {
+   "label": "Museo Larco Café · lokakuun 2026 brunssimenu",
+   "supports": "Huevos a tu gusto S/25; kahvi (espresso tai americano) S/12; perusta noin S/40:n aamiaisarviolle."
+  },
+  {
+   "label": "Águeda · Menu",
+   "supports": "Annoshinnat: Lomo saltado clásico S/47, lomo de alpaca S/47, anticucho de corazón S/32, pechuga a la parrilla S/29."
+  },
+  {
+   "label": "Full House · Menu",
+   "supports": "Annoshinnat: Sopa andina S/40, trucha al ajo S/58, tiradito S/46, lomo saltado S/59, chicha morada S/20."
+  },
+  {
+   "label": "Belmond Monasterio · Illaryn menu",
+   "supports": "Päivän saaliin sudado S/120; hinnat sisältävät arvonlisäveron ja 10 %:n palvelumaksun."
+  },
+  {
+   "label": "KAYAK · Liman ja Cuscon lennot",
+   "supports": "Tyypilliset meno-paluuhinnat USD 89–128."
+  },
+  {
+   "label": "SKY Airline · Liman ja Cuscon lipun hinnat",
+   "supports": "Edullisimmat meno-paluuliput alkaen USD 85 maaliskuulle 2027; perushintaan sisältyy vain käsimatkatavara."
+  },
+  {
+   "label": "JetSMART · Liman ja Cuscon lipun hinnat",
+   "supports": "JetSMART lentää Liman ja Cuscon välillä."
+  },
+  {
+   "label": "CORPAC · Cuscon lentokentän aukioloajat (27. marraskuuta 2025)",
+   "supports": "LATAM Airlines Perú liikennöi lentoja Cuscon lentokentälle ja sieltä pois."
+  },
+  {
+   "label": "PROMPERÚ · Cuscon matkaopas",
+   "supports": "Liman ja Cuscon lento noin 1 t 15 min."
+  },
+  {
+   "label": "Inca Rail · Machu Picchun junan usein kysytyt kysymykset",
+   "supports": "Marraskuussa 2026: Ollantaytambo–Machu Picchu Pueblo alkaen USD 62 yhteen suuntaan; The Voyager USD 62, The 360° USD 79, The Prime USD 79, The First Class USD 292; Cuscon bimodaalipalvelu alkaen USD 75 yhteen suuntaan. First Class sisältää jo bussin linnoitukselle."
+  },
+  {
+   "label": "PeruRail · Bussi- ja junapalvelu",
+   "supports": "Tammikuusta huhtikuuhun: kaikki yhtiön Cuscoon ja sieltä pois kulkevat vuorot ajetaan bussin ja junan yhdistelmänä."
+  },
+  {
+   "label": "PeruRail · Machu Picchun suunnittelu omin päin",
+   "supports": "Taksiarviot Cuscon keskustasta: San Pedron asema 10 min S/5–8, Wánchaq 10 min S/7–10, Ollantaytambo 1 h 30 min S/70–85; CONSETTURin bussi US$12 yhteen suuntaan, US$24 meno-paluu."
+  },
+  {
+   "label": "PeruRail · Machu Picchun liput ja maksut 2027",
+   "supports": "Ulkomaalainen aikuinen S/163 tavallisilla reiteillä (S/152 plus SERNANPin S/11, joka on poistettu 31. joulukuuta 2026 asti ja peritään uudelleen 1. tammikuuta 2027 alkaen)."
+  },
+  {
+   "label": "COSITUC · Cuscon turistilippujen hinnat",
+   "supports": "Integral-lippu S/130 kymmeneksi päiväksi ja 16 kohteeseen, muun muassa Saqsaywaman, Pisac, Ollantaytambo ja Moray; osaliput S/70."
+  },
+  {
+   "label": "MARASAL · Marasin suolalammikoiden pääsymaksu",
+   "supports": "Kansainvälinen pääsymaksu S/25."
+  },
+  {
+   "label": "WMO · Cuscon ilmasto",
+   "supports": "Pitkän aikavälin kuukausisademäärä: toukokuu 8,7 mm, kesäkuu 1,5 mm, tammikuussa 145,3 mm; toukokuusta syyskuuhun kuivinta aikaa."
+  },
+  {
+   "label": "PUCP · Kongressin liikennehuomautus (toukokuu 2026)",
+   "supports": "Taxi Green, virallinen lentokenttätaksiyhtiö, veloittaa noin S/60 lentokentältä Mirafloresiin."
+  },
+  {
+   "label": "Lima Airport Partners · Taksit",
+   "supports": "Viralliset taksitiskit kotimaan ja kansainvälisen saapumisten hallissa."
+  },
+  {
+   "label": "PeruRail · Machu Picchun kohde",
+   "supports": "Expedition-, Vistadome- ja Vistadome Observatory -junat Machu Picchulle."
+  },
+  {
+   "label": "SKY Airline · Liman ja Arequipan lipun hinnat",
+   "supports": "Edullisimmat meno-paluuliput alkaen USD 92 maaliskuulle 2027; perushintaan sisältyy vain käsimatkatavara."
+  },
+  {
+   "label": "Puno Tours · Colcan kanjoni kaksi päivää",
+   "supports": "USD 80 henkilöltä; yksinkertainen majoitus Chivayssa, aamiainen päivänä 2, kaksi buffet-lounasta ja buffet-illallinen esityksineen mukana; Colcan turistilippu (ulkomaalaiset S/70) ja La Calera -kuumat lähteet (S/15, vapaaehtoinen) eivät sisälly; takaisin Arequipassa noin kello 17.30 päivänä 2."
   }
  ],
  "airport": {
-  "name": "Jorge Chávezin kansainvälinen lentoasema",
-  "onward": "Järjestä rekisteröity taksi tai pyydä majoituspaikastasi noutoa ennen kuin poistut terminaalista."
+  "name": "Jorge Chávezin kansainvälinen lentokenttä",
+  "onward": "Ota Airport Express tai taksi saapumisten hallin virallisilta tiskeiltä."
  },
  "photos": {
   "peru-trip-cost-1": {
-   "alt": "Kivimuuri ja puita Arequipan Calle Santa Catalinan varrella",
-   "caption": "Calle Santa Catalina kulkee Arequipassa luostarin muuria pitkin."
+   "alt": "Kiviseinä ja puita Calle Santa Catalinan varrella Arequipassa",
+   "caption": "Calle Santa Catalina kulkee luostarin muurien vierellä Arequipassa."
   },
   "peru-trip-cost-2": {
-   "alt": "Ostoksilla kävijöitä San Camilon kauppahallin kojujen välissä",
-   "caption": "Arequipan Mercado San Camilon sisätiloja."
+   "alt": "Ostoksilla olevia ihmisiä San Camilon torin katoksen alla olevien kojujen keskellä",
+   "caption": "Arequipan Mercado San Camilon sisällä."
   },
   "peru-trip-cost-3": {
-   "alt": "Tie seuraa Liman rantajyrkänteitä Tyynenmeren äärellä Punta Roquitasissa",
-   "caption": "Costa Verde -tie Punta Roquitasin vieressä Limassa."
+   "alt": "Tie seuraa Liman kallioita Tyynenmeren rannalla Punta Roquitasilla",
+   "caption": "Costa Verden tie Punta Roquitasin vieressä Limassa."
   },
   "peru-trip-cost-4": {
-   "alt": "Katettu jalkakäytävä Liman Mercado Centralin ulkopuolella",
-   "caption": "Mercado Centralin edusta Liman keskustassa."
+   "alt": "Katettu jalkakäytävä Mercado Centralin edessä Limassa",
+   "caption": "Mercado Centralin edustalla Liman keskustassa."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5"
  }
 }

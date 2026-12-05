@@ -1,163 +1,402 @@
 {
  "lang": "fi",
  "source": "transport-peru",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Liikkuminen Perussa",
  "province": "Lima",
- "title": "Liikenne Perussa: Liman lentoasema, yöbussit ja Cuscon junayhteys",
- "description": "Vertaa lentoa ja kaukobussia Liman ja Arequipan välillä ja löydä oikea bussin tai junan lähtöpaikka matkalle Cuscosta Machu Picchuun.",
- "searchIntent": "Vertaa lentoa ja kaukobussia Liman ja Arequipan välillä ja löydä oikea bussin tai junan lähtöpaikka matkalle Cuscosta Machu Picchuun.",
- "intro": "Valitse bussimatkan suunta ennen Lima–Arequipa-matkan hinnan laskemista. Aloita Machu Picchun matka sisäänpääsyajasta ja selvitä siitä taaksepäin ylös vievä bussi, juna ja mahdollinen maantieyhteys Cuscosta.",
- "answer": "Cruz del Sur ilmoittaa Limasta Arequipaan kestoksi 17 tuntia 15 minuuttia – 20 tuntia ja lähtöhinnaksi 142 PEN. Arequipasta Limaan ilmoitettu kesto on 16 tuntia 35 minuuttia – 18 tuntia 50 minuuttia ja lähtöhinta 132 PEN. Machu Picchuun Cuscosta lähtevä matka voi alkaa bussiyhteydellä junalle.",
- "duration": "Varaa etelän kaukobussiin koko yö ja aikaa siirtymiin matkan kummassakin päässä",
- "base": "Etelän reitille Lima ja Arequipa, junalle Cusco tai Ollantaytambo",
- "season": "PeruRail muuttaa Cuscon yhteyksien toteutustapaa tammi–huhtikuussa.",
+ "title": "Perun liikenne: Limän lentokenttä, yöbussit ja Cuscon juna",
+ "description": "Liikkuminen Perussa: kotimaanlennot, Limän lentokenttäbussi ja taksit, päiväbussit, Machu Picchun junat, Pyhä laakso ja Puno sekä hinnat ja matka-ajat.",
+ "searchIntent": "Miten liikkua Perussa: kotimaanlennot, Limän lentokenttäbussi ja taksit, Cruz del Surin päiväbussit, Machu Picchun junat, Pyhä laakso ja tie Punoon sekä hinnat ja matka-ajat.",
+ "intro": "Peru on pitkä maa pystyyn nostettuna. Lima sijaitsee Tyynenmeren rannalla, Cusco 3399 metrin korkeudessa ja Puno yli 3800 metrin korkeudessa, ja niiden väliset tiet nousevat yli 4300 metrin solien kautta. Useimmat matkailijat lentävät pitkät osuudet, ottavat junan Machu Picchulle ja jättävät bussit lyhyille päiväsiirtymille.",
+ "answer": "Lennä Limasta Cuscoon ja Arequipaan sekä niiden välillä: LATAM, SKY ja JetSMART lentävät noin 1 tunti 15 minuuttia, kun yöbussilla matka kestää 17–24 tuntia. Limän lentokentältä Airport Express lähtee joka tunti kello 07.00–22.00 neljälle pysäkille Mirafloresissa, **S/15** henkilöltä kahdelle tai useammalle matkustajalle; muina aikoina ota taksi saapuvien hallin virallisilta tiskeiltä. Machu Picchulle osta ensin pääsylippu ja sitten juna: Inca Railin juna Ollantaytambosta alkaa hinnasta **USD 62** yhteen suuntaan. Käytä busseja päiväsiirtymiin ja valitse suuri yhtiö, ja jätä ylimääräinen yö ennen kansainvälistä lentoa.",
+ "duration": "Lennä pitkät osuudet; varaa kokonainen päivä päiväbussille tai matkalle Cuscosta Punoon",
+ "base": "Lima lentoja ja etelärannikon busseja varten; Cusco tai Ollantaytambo Machu Picchun junia varten",
+ "season": "Tammi–huhtikuussa jokainen PeruRailin vuoro Cuscoon ja Cuscosta alkaa tai päättyy bussiin; Britannia ajoittaa sadekauden marraskuusta toukokuuhun.",
  "keywords": [
   "Liikkuminen Perussa",
-  "Perun-matka",
-  "liikkuminen Perussa"
+  "Matkailu Perussa",
+  "liikenne Peru"
  ],
  "sections": [
   {
-   "title": "Etsi kyytisi Liman lentoasemalla",
+   "title": "Pitkien osuuksien lentäminen",
    "paragraphs": [
-    "Airport Express Limalla on Mirafloresissa neljä pysäkkiä, kuten Marriott Larcomaria vastapäätä ja Parque Kennedy. Lima Airport Partners ilmoittaa yksin matkustavan hinnaksi 20 PEN ja vähintään kahden hengen ryhmätarjoukseksi 15 PEN henkilöltä. Varaa omaan matkustussuuntaasi lentoaseman Airport Express -linkistä. AeroDirecto on erillinen julkinen bussiyhteys. Jos hotellisi sijaitsee pysäkkien ulkopuolella, laske viimeinenkin osuus mukaan verratessasi bussia taksiin.",
-    "Jos saavut myöhään, ota luvallinen taksi matkatavara-aulan ulkopuolella olevalta tiskiltä tai sovi nouto hotellin kanssa. Britannia varoittaa taksinkuljettajina esiintyvistä rikollisista Jorge Chávezin lentoasemalla ja bussiterminaaleissa. qp Hotels Lima arvioi taksin lentoasemalta omaan Mirafloresin-hotelliinsa maksavan noin 45 PEN."
+    "LATAM, SKY ja JetSMART lentävät reitit Lima–Cusco ja Lima–Arequipa, kumpikin noin 1 tunti 15 minuuttia ilmassa; Lima–Juliaca, Punon ja Titicaca-järven lentokenttä, kestää noin 1 tunti 40 minuuttia.",
+    "Nämä ovat KAYAKin tyypilliset hinnat kahdelle pääreitille Yhdysvaltain dollareina:",
+    "| Reitti | Ilmassa | Tyypillinen hinta | Lentoyhtiöt |\n|---|---|---|---|\n| Lima–Cusco | noin 1 h 15 min | USD 89–128 meno-paluu | LATAM, SKY, JetSMART |\n| Lima–Arequipa | noin 1 h 15 min | USD 104–156 meno-paluu, USD 63–114 yhteen suuntaan | LATAM, SKY, JetSMART |",
+    "SKYn perushintaan kuuluu vain käsimatkatavara, joten lisää ruumaan menevä laukku ennen kuin vertailet lentoyhtiöitä. Varaa Cuscon lennot vasta, kun Machu Picchun päivämäärä on varma, ja pidä passi mukana: kotimaanlennoille ja pitkän matkan busseihin otetaan vain matkustajia, jotka voivat näyttää passin, eikä poliisin ilmoitus kadonneesta passista kelpaa, ja Cruz del Sur ottaa ulkomaalaisia matkustajia kyytiin vain alkuperäisellä passilla, ei kopiolla eikä puhelimella otetulla kuvalla. Limän lentokentällä terminaaliin pääsevät vain matkustajat, joilla on lippu. Arequipan lentokentällä, 8 km keskustasta, pääaulassa odottaa yli 80 kuljettajaa kolmessa valtuutetussa yhdistyksessä. [Puno-oppaamme](peru/puno-and-lake-titicaca) kertoo Juliacan lennoista."
    ]
   },
   {
-   "title": "Valitse etelän kaukobussin ajosuunta",
+   "title": "Limän lentokenttä: bussi, taksitiskit ja myöhäinen lasku",
    "paragraphs": [
-    "Cruz del Surin reittisivuilla ilmoitetaan seuraavat hinnat ja matka-ajat. Lopullinen hinta riippuu päivästä ja saatavuudesta. Limasta Arequipaan bussi tekee kolme välipysähdystä ja hinta alkaa 142 PEN:stä. Paluusuunnassa välipysähdyksiä on kaksi ja lähtöhinta on 132 PEN. Molempiin suuntiin on Evolution- ja Suite-paikkoja. Limassa käytä Terminal Javier Pradoa osoitteessa Avenida Javier Prado Este 1109, La Victoria. Arequipassa lähtöpaikka on Terrapuerto, Avenida Arturo Ibáñez, paviljonki B, toimitilat 23–27. Verkkomyynti päättyy tuntia ennen lähtöä. Saavu terminaaliin 30 minuuttia ennen lähtöä.",
-    "LATAMin mainostama lähtöhinta Lima–Arequipa-lennolle on 69,24 USD. Lisää matkatavarat ja kuljetukset kummassakin päässä ennen kuin vertaat lentoa bussiin. Menolento jättää ensimmäisen päivän Arequipalle, ja paluubussi korvaa yhden hotelliyön. Kaikki reitin bussivuorot kulkevat yön yli. Kanada kehottaa välttämään busseja ja kaukobusseja öisin, Britannia välttämään yömatkustamista mahdollisuuksien mukaan ja Saksa kertoo satunnaisista kaukobussien yöryöstöistä Ican ja Arequipan ympäristössä. Jos noudatat ohjeita, valitse lento."
+    "Jorge Chávezin lentokenttä on Callaossa, 50–70 minuutin ajomatkan päässä Mirafloresista. Airport Express Lima, lentokentän virallinen bussi, lähtee joka tunti kello 07.00–22.00 ja pysähtyy Larcomarin vastapäätä Malecón de la Reservalla, matkailuinfopisteellä Avenida José Larcon ja San Martínin kulmassa, Parque Kennedyllä (Diagonal ja Berlín) sekä Avenida José Pardolla Jorge Chávezin kohdalla. Paikka maksaa S/20 yksin matkustavalle tai S/15 henkilöltä kahdelle tai useammalle, matkatavarat mukaan lukien, ja sen ostat uloskäyntien 2 ja 3 lähellä olevilta tiskeiltä tai verkossa. Takaisin lähdettäessä yhtiö neuvoo nousemaan bussiin neljä tuntia ennen kotimaanlentoa ja kuusi tuntia ennen kansainvälistä lentoa.",
+    "Muina aikoina ota taksi saapuvien hallien virallisilta tiskeiltä, joita pyörittävät Taxi Green, Taxi Directo ja Taxi 365: henkilökunta saattaa sinut autoille yksityiselle pysäköintialueelle, ja Taxi Green veloittaa noin S/60 Mirafloresiin. Britannia varoittaa, että rikolliset esiintyvät taksinkuljettajina ja retkijärjestäjinä lentokentällä ja bussiasemilla, ja neuvoo olemaan pysäyttämättä takseja kadulta: tässä ja jokaisessa kaupungissa asioi vain virallisilla tiskeillä, kyytisovelluksella tai hotellisi tilaamalla autolla. Matkatavaroiden noutoalueen vieressä oleva iPerú-piste kertoo, mitkä yhtiöt ovat turvallisia ja paljonko kyydin pitäisi maksaa.",
+    "Jos laskeudut kello 22.00 jälkeen tai lähdet lentoon aamunkoitteessa, yö terminaalin lähellä säästää kaksi kaupungin ylitystä; [Limän majoitusoppaamme](peru/where-to-stay-lima) nimeää siellä olevat hotellit."
    ]
   },
   {
-   "title": "Tarkista Cuscosta lähtevän junalipun bussiosuus",
+   "title": "Liikkuminen Limassa: Metropolitano, sovellukset ja taksit",
    "paragraphs": [
-    "PeruRailin Expedition-, Vistadome- ja Vistadome Observatory -yhdistelmäyhteyksillä bussi lähtee Cuscon Wanchaqista junalle Ollantaytamboon tai Pachariin. Tammi–huhtikuussa PeruRail käyttää bussia ja junaa kaikilla Machu Picchun yhteyksillä Cuscoon tai Cuscosta. Osalla lähdöistä molempia käytetään ympäri vuoden.",
-    "Inca Railin bussi lähtee Cuscosta osoitteesta Avenida El Sol 843 Ollantaytamboon. Sen toinen Cuscon lipunmyyntipiste Plaza de Armasilla myy lippuja, mutta sieltä ei lähde vuoroja."
+    "Metropolitano, Liman bussikaistoilla kulkeva pikabussilinja, ajaa omilla kaistoillaan Barrancon Bulevar-asemalta ja Mirafloresin Ricardo Palma -asemalta Jirón de la Unióniin historiallisen keskustan laidalle. Maksa ladattavalla Metropolitano-kortilla tai Lima Passilla; runkolinjan matka maksaa S/3,20. [Limän oppaamme](peru/lima) esittelee nähtävyydet kummassakin päässä.",
+    "Takseissa ei ole mittaria: sovi hinta ennen kuin nouset kyytiin, pidä mukana pieniä seteleitä, koska kuljettajilla ei usein ole vaihtorahaa, ja maksa perillä. Luvallisessa taksissa rekisterinumero on maalattu eteen, taakse ja molempiin kylkiin, ja sisällä on kuljettajan valokuvallinen akkreditointi."
    ]
   },
   {
-   "title": "Jätä aikaa Machu Picchu Pueblon ja sisäänkäynnin välille",
+   "title": "Bussit: päiväsiirtymät suurilla yhtiöillä",
    "paragraphs": [
-    "Junat päättyvät Machu Picchu Puebloon. PeruRailin mukaan CONSETTURin lipputiski on Avenida Hermanos Ayarilla ennen Puente Ruinasia. Sen oppaassa CONSETTURin matka maksaa ulkomaalaiselta aikuiselta 12 USD yhteen suuntaan tai 24 USD meno-paluuna. Varaa kyytiin noin 30 minuuttia kumpaankin suuntaan. PROMPERÚ neuvoo saapumaan bussiasemalle tuntia ennen sisäänpääsyaikaa, jos käytät CONSETTURia tai San Antonio de Torontoyta. Jos nouset jalan, suositeltu lähtö on kaksi tuntia ennen sisäänpääsyä.",
-    "PeruRail myy junamatkan. Expedition- ja Vistadome-lippuihin ei sisälly nousubussia eikä arkeologisen kohteen pääsymaksua. Pidä erilliset varausvahvistukset mukana ja suunnittele aikataulu sisäänpääsyajasta taaksepäin."
+    "Saksa neuvoo matkustamaan bussilla päivällä aina kun mahdollista ja vain suurilla kansallisilla yhtiöillä, kuten Cruz del Sur, Peru Hop, Oltursa ja Excluciva. Cruz del Surin Limän terminaali on osoitteessa Avenida Javier Prado Este 1109 La Victoriassa, ja se on auki 24 tuntia vuorokaudessa; Arequipassa yhtiö käyttää Terrapuertoa Avenida Arturo Ibáñezilla ja Cuscossa Terminal Terrestrea. Verkkomyynti päättyy tuntia ennen lähtöä, ja yhtiö pyytää saapumaan paikalle 30 minuuttia etukäteen.",
+    "Cruz del Surin tärkeimmät reitit matkailijoille ja alkaen-hinnat soleina:",
+    "| Reitti | Matka-aika | Alkaen | Lähdöt |\n|---|---|---:|---|\n| Lima–Paracas | 3 h – 4 h 45 min | S/60 | kello 04.00–13.30 |\n| Lima–Ica | 3 h 40 min – 6 h 5 min | S/60 | kello 02.00–23.30 |\n| Lima–Arequipa | 17 h 15 min – 20 h | S/142 | kello 06.55–19.30, kaikki yöllä |\n| Arequipa–Lima | 16 h 35 min – 18 h 50 min | S/132 | kello 11.00–22.45, kaikki yöllä |\n| Arequipa–Cusco | 10 h – 10 h 40 min | S/90 | kello 19.00–22.30, kaikki yöllä |\n| Lima–Cusco | 21 h 30 min – 23 h 45 min | S/190 | kello 12.45–16.45, kaikki yöllä |",
+    "Vain etelärannikon osuudet Paracasiin ja Icaan toimivat päiväretkinä. Pitkillä reiteillä Britannia sanoo bussionnettomuuksien olevan yleisiä, erityisesti yöllä, ja neuvoo välttämään yöllä matkustamista aina kun mahdollista, ja Saksa raportoi kaupunkienvälisten bussien yöaikaisista ryöstöistä Ican, Arequipan ja Punon seudulla. Lennä siis Lima–Arequipa, Lima–Cusco ja Arequipa–Cusco, ja matkusta Punoon päivällä alla kuvatulla tavalla."
    ]
   },
   {
-   "title": "Varaa pelivaraa viimeiselle yhteydelle",
+   "title": "Cuscosta Machu Picchulle: junat, nousupaikat ja bussi ylös",
    "paragraphs": [
-    "Tiesulut ja mielenosoitukset voivat häiritä matkantekoa. Jos kuljet kaukobussilla, sijoita viimeinen Liman-yö bussimatkan jälkeen. Vahvista häiriön jälkeen aikataulu liikennöitsijältä uudelleen. Älä jätä jatkolentoa saman päivän optimistisen saapumisajan varaan."
+    "Machu Picchu Pueblon, linnoituksen alapuolisen rautatiekaupungin, luo ei johda tietä. Inca Rail ajaa jopa kuusi junaa päivässä Pyhässä laaksossa sijaitsevasta Ollantaytambosta, ensimmäinen kello 06.40, matka kestää 1 tunnin 20 minuuttia – 1 tunnin 45 minuuttia, ja hinta alkaa USD 62 yhteen suuntaan The Voyager -luokassa, USD 79 The 360° - tai The Prime -luokassa ja USD 292 First Class -luokassa, ainoassa luokassa, johon bussi ylös kuuluu. Sen bussi-ja-juna-yhteys Cuscosta lähtee osoitteesta Avenida El Sol 843 ja kestää 3 tuntia 50 minuuttia – 5 tuntia 25 minuuttia, hinnat alkaen USD 75. PeruRail ajaa 15 junaa päivässä Ollantaytambosta kello 05.05–21.00 toukokuun–joulukuun 2026 aikataulussaan Expedition-, Vistadome- ja Vistadome Observatory -luokissa, ja hinnat vaihtelevat päivämäärän ja jäljellä olevien paikkojen mukaan. Sen Cuscon vuorot lähtevät San Pedron asemalta torin vastapäätä, Poroysta, 20 minuutin ajomatkan päästä, tai bussilla Wanchaqin asemalta Avenida Pachacútecilla; tammi–huhtikuussa jokainen PeruRailin vuoro Cuscoon ja Cuscosta alkaa tai päättyy tähän bussiin.",
+    "Machu Picchu Pueblo sijaitsee Urubamba-joen varrella, missä korkeat Andit väistyvät Amazonin metsälle, ja rata laskeutuu Pyhää laaksoa pitkin sinne: Inca Railin The Voyagerissa ja PeruRailin Vistadomessa on panoraamaikkunat, ja Inca Railin The 360° lisäksi avoin näköalavaunu. Molemmat yhtiöt sallivat junaan yhden enintään 8 kg:n laukun, ja PeruRail rajoittaa sen kokoon 55 x 35 x 25 cm; Inca Rail säilyttää matkalaukut Ollantaytambon asemalla ja PeruRail asemillaan, ilmaiseksi. Lippuun merkitään passisi numero, ja näytät passin noustessasi junaan; PeruRail neuvoo ostamaan lipun kuukautta etukäteen huhtikuusta marraskuuhun. Cuscon keskustasta PeruRail ilmoittaa taksihinnoiksi S/5–8 San Pedroon, S/7–10 Wanchaqiin ja S/25–30 Poroyhin, toteaa, että InDriver ja Uber toimivat Cuscossa, ja pyytää olemaan asemalla 30 minuuttia ennen lähtöä.",
+    "Tavallisiin junalippuihin ei kuulu bussia ylös eikä pääsylippua. CONSETTURin tiski on Avenida Hermanos Ayarilla, kahden minuutin kävelymatkan päässä asemalta, ja ulkomaalainen aikuinen maksaa 25–30 minuutin matkasta USD 12 yhteen suuntaan tai USD 24 meno-paluu. Ole bussipysäkillä tunti ennen pääsylippusi aikaa tai aloita kävely kaksi tuntia aiemmin. Jätä väliin Santa Teresan vesivoimalaitoksen kautta kulkeva tie: Saksa raportoi sen päällystämättömillä vuoristoteillä tapahtuvan usein bussionnettomuuksia ja kutsuu junaa turvallisemmaksi tavaksi. [Machu Picchu -oppaamme](peru/machu-picchu) kertoo pääsylipusta ja kierroksista."
+   ]
+  },
+  {
+   "title": "Pyhä laakso: auto, juna tai colectivo",
+   "paragraphs": [
+    "Pisac on 32 km:n päässä Cuscosta, Urubamba 62 km:n päässä Chincheron tietä pitkin, noin tunnin matka, ja Ollantaytambo 82 km:n päässä, noin 1 tunnin 45 minuutin matka. Taksi tai hotellisi kautta tilattu kuljettaja maksaa noin S/50 Pisaciin, S/50–65 Urubambaan ja S/70–85 Ollantaytamboon.",
+    "PeruRail ajaa myös junia Cuscosta Ollantaytamboon, jotka pysähtyvät siellä eivätkä jatka Machu Picchulle: bussi lähtee Wanchaqista kello 05.40 Poroyn kello 06.40 junalle, joka saapuu kello 08.22, ja juna lähtee San Pedrosta kello 07.30 ja saapuu kello 10.22; ilta-juna lähtee Ollantaytambosta kello 19.08 ja saapuu San Pedroon kello 21.52.",
+    "Colectivot, bussit ja pikkubussit Pisaciin lähtevät Calle Puputilta, 15 minuutin päässä Cuscon keskustasta, hintaan S/4–7, ja yhteiskäyttöiset pakettiautot Urubambaan, Pachariin ja Ollantaytamboon lähtevät Avenida Graulta. Ranska neuvoo välttämään epävirallista liikennettä ja mainitsee yhteistaksit ja huonokuntoiset ylikuormitetut pikkubussit, joten ota taksi tai juna. [Pyhän laakson oppaamme](peru/sacred-valley) suunnittelee päivät ja ajomatkan sinne."
+   ]
+  },
+  {
+   "title": "Puno, järvi ja Bolivia päivänvalossa",
+   "paragraphs": [
+    "Juliacan lentokenttä on noin tunnin ajomatkan päässä Punosta. Valtuutetut taksit odottavat ulkopuolella, ja Puno Toursin yksityinen kuljetus Punon keskustaan maksaa USD 37 autolta enintään kolmelle hengelle tai USD 45 pakettiautolta enintään kuudelle.",
+    "Cuscosta, 389 km:n päästä, kaksi päiväyhteyttä tekevät matkasta nähtävyyspäivän. Turismo Merin Ruta del Sol -bussi ajaa päivittäin molempiin suuntiin kello 07.00–17.30, hinnat alkaen USD 49, mukana kaksikielinen opas, pysähdykset Pukaran museossa, La Rayan solassa 4335 metrin korkeudessa, Raqchissa ja Andahuaylillasissa sekä noutopöytälounas. PeruRailin Titicaca-juna kestää noin 10 tuntia 30 minuuttia, ateriat junassa, ja mukaan saa ottaa enintään 23 kg:n matkalaukun; sen toukokuun–joulukuun 2026 aikataulun mukaan se lähtee Cuscon Wanchaqin asemalta keskiviikkona, perjantaina ja sunnuntaina ja Punosta maanantaina, torstaina ja lauantaina, lähtöaika 07.50 ja saapuminen 18.20. Arequipasta, 325 km:n päästä, mene Colcan kanjonin kautta: Chivay on 151 km:n ja noin 3 tunnin ajomatkan päässä Arequipasta. Puno Toursin kaksipäiväinen Colca-retki (alkaen USD 80) voi päättyä Punoon Arequipan sijaan USD 30 lisämaksulla henkilöltä, jolloin lähdet Chivaysta toisen päivän lounaan jälkeen ja saavut Punon bussiasemalle noin kello 19.00; tai minkä tahansa Colca-vierailun jälkeen 4M Expressin turistibussi lähtee Chivaysta kello 13.00 ja saapuu Punon keskustaan kello 19.00–19.45, hintaan USD 54.",
+    "Bolivia on tunnin Perua edellä, ja Puno Toursin aamubussit ylittävät rajan päivänvalossa: Copacabanaan Kasanin rajanylityspaikan kautta, lähtö kello 07.00 ja saapuminen kello 12.00 Bolivian aikaa, hinta USD 15, ja La Paziin Desaguaderon kautta, lähtö kello 06.00 ja saapuminen kello 13.00, hinta USD 40. Saksa raportoi, että Bolivian liikennelakko on osittain katkaissut bussiyhteyksiä Cuscosta ja Punosta Boliviaan. [Maahantulo-oppaamme](peru/entry-peru) kertoo poistumisleimasta ja [Puno-oppaamme](peru/puno-and-lake-titicaca) rajanylityspaikoista."
+   ]
+  },
+  {
+   "title": "Amazonas ilmateitse",
+   "paragraphs": [
+    "Perun Amazonin porteille mennään lentäen, ei ajamalla. Puerto Maldonado, Tambopatan luonnonsuojelualueen tukikohta, on noin 1 tunnin 40 minuutin lentomatkan päässä Limasta, kun tiellä matka kestää noin 36 tuntia, ja SKY lentää sinne sekä Limasta että Cuscosta. Iquitos, Amazon-joen varrella Loretossa, on myös noin 1 tunnin 40 minuutin lentomatkan päässä Limasta, ja lennot Tarapotosta ja Pucallpasta kestävät noin 50 minuuttia; SKY lentää Lima–Iquitos. Molemmilla alueilla terveysneuvot muuttuvat keltakuumeesta malariaan: lue [terveys- ja turvallisuusoppaamme](peru/health-and-safety-peru) ennen varaamista."
+   ]
+  },
+  {
+   "title": "Ajaminen, ja kun mielenosoitus, lakko tai maanvyörymä sulkee tien",
+   "paragraphs": [
+    "Voimassa oleva ulkomainen ajokorttisi oikeuttaa ajamaan enintään kuuden kuukauden ajan maahantulosta, ja se pidetään mukana passin kanssa sekä vuokra-autossa vuokrasopimuksen kopion kanssa; Saksa ehdottaa espanjankielistä käännöstä, ja kansainvälinen ajolupa kelpaa vain yhdessä kansallisen ajokortin kanssa. Liikennesakko annetaan kirjallisena lappuna, joka maksetaan SATin verotoimistossa tai Banco de la Naciónin konttorissa, ei koskaan käteisenä poliisille. Säilytä jokainen tietulliasi lippu: se oikeuttaa ilmaiseen tienvarsiapuun hajoamisen tai onnettomuuden jälkeen. Suunnittele jokainen tieosuus päättymään päivänvalossa: Saksa neuvoo olemaan ajamatta yöllä.",
+    "Mielenosoitukset voivat alkaa nopeasti, tukkia teitä, pysäyttää junia, myös Machu Picchun junat, ja keskeyttää maahantulotarkastukset maarajoilla, usein ilman tietoa siitä, milloin ne päättyvät. Saksa toteaa, että liikennelakoista ilmoitetaan lyhyellä varoitusajalla.",
+    "Britannia ajoittaa sadekauden marraskuusta toukokuuhun, jolloin kivivyöryt voivat katkaista teitä, kävelyreittejä ja rautateitä Cuscon alueella, myös Santa Teresan tien ja Salkantay-reitin, ja se odottaa El Niñon tuovan rankkasateita ja maanvyörymiä huhtikuuhun 2027 asti, pääasiassa pohjois- ja keskirannikolle. SUTRAN, tieliikenteen sääntelyviranomainen, kartoittaa tiesulut ja hälytykset, ja iPerú, virallinen matkailuneuvonta, vastaa kysymyksiin WhatsAppissa numerossa +51 944 492 314. Jätä ylimääräinen yö pitkän maamatkan ja kansainvälisen lennon väliin."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Maksaako paluubussi saman verran kuin menobussi?",
-   "a": "Yhtiö mainostaa eri suuntiin eri lähtöhintoja. Lopullisen summan ratkaisevat paikka ja lähtö."
+   "q": "Miten pääsen Limän lentokentältä Mirafloresiin?",
+   "a": "Ota Airport Express Lima, joka lähtee joka tunti kello 07.00–22.00 neljälle pysäkille Mirafloresissa, 50–70 minuutin päähän, hintaan S/15 henkilöltä kahdelle tai useammalle tai S/20 yksin. Muina aikoina ota taksi saapuvien virallisilta tiskeiltä; Taxi Green veloittaa noin S/60."
   },
   {
-   "q": "Mistä lähden yhdistetylle bussi- ja junamatkalle Cuscosta?",
-   "a": "Inca Raililla käytä Avenida El Solin lähtöpaikkaa. PeruRaililla noudata oman vuorosi lähtöasemaa. Varaa Machu Picchu Pueblossa aikaa loppumatkan bussille arkeologiselle kohteelle."
+   "q": "Pitäisikö Liman, Arequipan ja Cuscon välillä lentää vai ottaa bussi?",
+   "a": "Lennä. Lennot kestävät noin 1 tunnin 15 minuuttia, kun taas Cruz del Surin bussit kestävät Arequipaan 17–20 tuntia ja Cuscoon jopa 23 tuntia 45 minuuttia, kaikki yöllä. Tyypillinen meno-paluulento Lima–Arequipa maksaa KAYAKin mukaan USD 104–156, kun bussilippu yhteen suuntaan maksaa S/142."
   },
   {
-   "q": "Pääsenkö junalla suoraan Machu Picchuun?",
-   "a": "Pääset Machu Picchu Puebloon. Järjestä jatkomatka sisäänkäynnille ja kohteen pääsylippu erikseen."
+   "q": "Miten pääsen Cuscosta Machu Picchulle?",
+   "a": "Inca Railin bussi-ja-juna-yhteydellä osoitteesta Avenida El Sol 843, hinnat alkaen USD 75, PeruRailin junalla San Pedrosta, Poroysta tai Wanchaqista, tai tietä pitkin Ollantaytamboon ja sieltä Inca Railin junalla, hinnat alkaen USD 62. CONSETTURin bussi Machu Picchu Pueblosta ylös linnoitukselle maksaa ulkomaalaiselta aikuiselta USD 12 yhteen suuntaan."
   },
   {
-   "q": "Mistä kuljettaja on turvallisinta etsiä?",
-   "a": "Käytä valtuutettua taksitiskiä tai ennen saapumista sopimaasi noutoa. Älä ota kyytiä henkilöltä, joka lähestyy sinua yleisessä tuloaulassa."
+   "q": "Miten pääsen Cuscosta Punoon päivällä?",
+   "a": "Turismo Merin Ruta del Sol -bussilla, kello 07.00–17.30 oppaan johtamin pysähdyksin ja lounaalla, hinnat alkaen USD 49, tai PeruRailin Titicaca-junalla, joka lähtee Cuscosta keskiviikkona, perjantaina ja sunnuntaina kello 07.50 ja saapuu kello 18.20."
+  },
+  {
+   "q": "Voinko ajaa Perussa omalla ajokortillani?",
+   "a": "Kyllä, enintään kuuden kuukauden ajan maahantulosta, kun pidät sen mukanasi passin kanssa. Kansainvälinen ajolupa kelpaa vain yhdessä kansallisen ajokortin kanssa."
+  },
+  {
+   "q": "Pääsenkö Colcan kanjonilta Punoon palaamatta Arequipaan?",
+   "a": "Kyllä. Puno Toursin kaksipäiväinen Colca-retki voi päättyä Punoon USD 30 lisämaksulla henkilöltä, saapuminen noin kello 19.00, ja 4M Expressin turistibussi lähtee Chivaysta kello 13.00 ja saapuu Punon keskustaan kello 19.00–19.45, hintaan USD 54."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Cruz del Sur · Limasta Arequipaan",
-   "supports": "Etelään suuntautuvan matkan lähtöhinta, pysähdykset, terminaalit, kesto ja varauksen takaraja 20. marraskuuta 2026."
+   "label": "Cruz del Sur · Lima–Arequipa",
+   "supports": "Alkaen S/142; 17 h 15 min – 20 h; lähdöt kello 06.55–19.30; kolme välipysäkkiä; Javier Prado -terminaali auki 24 tuntia; Terrapuerto Arequipa osoitteessa Av. Arturo Ibáñez, paviljonki B, paikat 23–27; verkkomyynti päättyy tuntia ennen lähtöä; terminaalissa oltava 30 minuuttia ennen lähtöä; kuljettajan vaihto neljän tunnin välein."
   },
   {
-   "label": "Cruz del Sur · Arequipasta Limaan",
-   "supports": "Pohjoiseen suuntautuvan matkan lähtöhinta, pysähdykset, terminaalit, kesto ja varauksen takaraja 20. marraskuuta 2026."
+   "label": "Cruz del Sur · Arequipa–Lima",
+   "supports": "Alkaen S/132; 16 h 35 min – 18 h 50 min; lähdöt kello 11.00–22.45; kaksi pysäkkiä."
   },
   {
-   "label": "LATAM · Limasta Arequipaan",
-   "supports": "Lentoyhtiön Lima–Arequipa-sivun otsikossa mainostettu lähtöhinta. Tietylle päivälle ei ilmoiteta saatavuutta eikä matkatavaraehtoja."
+   "label": "Cruz del Sur · Arequipa–Cusco",
+   "supports": "Alkaen S/90; 10 h – 10 h 40 min; lähdöt kello 19.00–22.30; saapuminen Terminal Terrestre Cuscoon."
+  },
+  {
+   "label": "Cruz del Sur · Lima–Cusco",
+   "supports": "Alkaen S/190; 21 h 30 min – 23 h 45 min; lähdöt kello 12.45–16.45; kolme pysäkkiä."
+  },
+  {
+   "label": "Cruz del Sur · Lima–Paracas",
+   "supports": "Alkaen S/60; 3 h – 4 h 45 min; lähdöt kello 04.00–13.30 Javier Prado -terminaalista."
+  },
+  {
+   "label": "Cruz del Sur · Lima–Ica",
+   "supports": "Alkaen S/60; 3 h 40 min – 6 h 5 min; lähdöt kello 02.00–23.30."
+  },
+  {
+   "label": "Cruz del Sur · Bussimatkustuksen asiakirjat",
+   "supports": "Ulkomaalaiset matkustajat nousevat kyytiin lipulla ja fyysisellä alkuperäisellä passilla, viisumilla, ulkomaalaiskortilla tai henkilökortilla; kopioita, valokuvia ja poliisin ilmoituksia ei hyväksytä."
+  },
+  {
+   "label": "Cruz del Sur · Palvelut ja pääkonttori",
+   "supports": "Av. Javier Prado 1109, La Victoria, Lima; palvelut Suite, Evolution, Confort, Confort Suite ja Ica Express."
+  },
+  {
+   "label": "KAYAK · Lennot Lima–Cusco",
+   "supports": "Tyypilliset meno-paluuhinnat USD 89–128."
+  },
+  {
+   "label": "KAYAK · Lennot Lima–Arequipa",
+   "supports": "Tyypilliset meno-paluuhinnat USD 104–156; tyypilliset yhteen suuntaan USD 63–114."
+  },
+  {
+   "label": "SKY Airline · Lima–Cusco",
+   "supports": "SKY lentää reitin Lima–Cusco; näytetyt hinnat ovat Basic-hintoja, joihin kuuluu vain käsimatkatavara."
+  },
+  {
+   "label": "SKY Airline · Lima–Arequipa",
+   "supports": "SKY lentää reitin Lima–Arequipa."
+  },
+  {
+   "label": "JetSMART · Lima–Cusco",
+   "supports": "JetSMART lentää reitin Lima–Cusco."
+  },
+  {
+   "label": "JetSMART · Lima–Arequipa",
+   "supports": "JetSMART lentää reitin Lima–Arequipa."
+  },
+  {
+   "label": "LATAM · Lima–Arequipa",
+   "supports": "LATAM myy lentoja Lima–Arequipa."
+  },
+  {
+   "label": "CORPAC · Cuscon lentokentän aukioloajat (27. marraskuuta 2025)",
+   "supports": "LATAM Airlines Perú liikennöi lentoja Cuscon lentokentälle ja sieltä pois."
+  },
+  {
+   "label": "PROMPERÚ · Cuscon matkailuopas",
+   "supports": "Lento Lima–Cusco noin 1 h 15 min; Pisac 32 km Cuscosta; Urubamba 62,3 km Chincheron kautta (1 h); Ollantaytambo 82,2 km Chincheron kautta (1 h 45)."
+  },
+  {
+   "label": "PROMPERÚ · Arequipan matkailuopas",
+   "supports": "Lento Lima–Arequipa 1 h 15 min."
+  },
+  {
+   "label": "PROMPERÚ · Punon matkailuopas",
+   "supports": "Puno 3827 metrin korkeudessa; Cusco–Juliaca–Puno 389 km; Arequipa–Puno 325 km; lento Lima–Juliaca 1 h 40."
+  },
+  {
+   "label": "Lima Airport Partners · Lentokenttäbussit",
+   "supports": "Airport Express Lima on lentokentän virallinen bussi; pysäkit Larcomarin vastapäätä Malecón de la Reservalla, matkailuinfopiste osoitteessa Av. José Larco ja San Martín, Kennedy Park (Diagonal ja Berlín) sekä Av. José Pardo Jorge Chávezin kohdalla; S/20 yhdelle matkustajalle, S/15 henkilöltä kahdelle tai useammalle."
+  },
+  {
+   "label": "Airport Express Lima · Aikataulut",
+   "supports": "Lähdöt lentokentältä joka tunti kello 07.00–22.00; matkatavarat mukana; nousu bussiin vähintään neljä tuntia ennen kotimaanlentoa ja kuusi tuntia ennen kansainvälistä lentoa."
+  },
+  {
+   "label": "Airport Express Lima · Usein kysytyt kysymykset",
+   "supports": "50–70 minuuttia Mirafloresiin; lipputiskit uloskäyntien 2 ja 3 lähellä; verkkolippuja."
+  },
+  {
+   "label": "Lima Airport Partners · Taksit",
+   "supports": "Viralliset taksitiskit kotimaan ja kansainvälisten lentojen saapuvien hallissa; henkilökunta saattaa matkustajat kuljettajalle lentokentän sisällä olevalle yksinomaiselle pysäköintialueelle; Taxi Green, Taxi Directo ja Taxi 365."
+  },
+  {
+   "label": "PUCP · Kongressin liikennehuomautus (toukokuu 2026)",
+   "supports": "Taxi Green veloittaa noin S/60 lentokentältä Mirafloresiin."
+  },
+  {
+   "label": "ATU · Metropolitanon hinnat ja yöliikenne",
+   "supports": "Metropolitanon hinnat maksettuna Metropolitano-kortilla tai Lima Passilla."
+  },
+  {
+   "label": "Líbero · Metropolitanon hinnat (toukokuu 2026)",
+   "supports": "ATUn hinnat 30. toukokuuta 2026 alkaen: pelkkä runkolinjan bussi S/3,20."
+  },
+  {
+   "label": "Mirafloresin kunta · Visit Miraflores",
+   "supports": "Metropolitano-asemat Mirafloresissa yhdistävät keskustaan."
+  },
+  {
+   "label": "PROMPERÚ · Liikenne Perussa",
+   "supports": "Taksit Perussa eivät käytä mittaria; käytä turvallisia puhelimella tai sovelluksella tilattavia taksiyhtiöitä; ulkomainen ajokortti kelpaa ajamiseen enintään kuuden kuukauden ajan maahantulosta, ja se pidetään mukana passin kanssa sekä vuokra-autossa vuokrasopimuksen kopion kanssa; matkailujunat Ollantaytambo–Machu Picchu (PeruRail ja Inca Rail) ja Puno–Cusco (PeruRail)."
+  },
+  {
+   "label": "Inca Rail · Junat Machu Picchulle",
+   "supports": "Ollantaytambosta USD 62 (The Voyager), USD 79 (The 360°, The Prime), USD 292 (First Class, johon bussi kuuluu); bimodaalinen yhteys Cuscosta alkaen USD 75, lähtö osoitteesta Av. El Sol 843, 3 h 50 – 5 h 25; ei lähtöjä Poroysta eikä San Pedrosta; kello 06.40 juna saapuu kello 08.01; bussi 25–30 minuuttia, kävely 1–1,5 tuntia; CONSETTUR noin USD 24 meno-paluu ulkomaalaisille. The Voyagerissa on panoraamaikkunat; The 360°:ssä on avoin näköalavaunu ja erityisen leveät panoraamaikkunat."
+  },
+  {
+   "label": "Inca Rail · Nousupaikat",
+   "supports": "Cuscon bussiyhteys junaan Ollantaytambossa; Plaza de Armasin myyntitoimisto ei ole nousupaikka."
+  },
+  {
+   "label": "PeruRail · Aikataulu toukokuu–joulukuu 2026",
+   "supports": "Junat Ollantaytambo–Machu Picchu Pueblo alkaen kello 05.05; Titicaca-juna Cusco (Wanchaq)–Puno keskiviikkona, perjantaina ja sunnuntaina sekä Puno–Cusco maanantaina, torstaina ja lauantaina, kello 07.50–18.20."
   },
   {
    "label": "PeruRail · Bussi- ja junayhteys",
-   "supports": "Cuscon yhdistetyn bussi- ja junayhteyden vaihdot, kausiliikenne ja junien lähtöpaikat."
+   "supports": "Yksityinen bussi Wanchaqin asemalta Ollantaytamboon tai Pachariin, sitten juna; osa vuoroista ympäri vuoden, kaikki vuorot Cuscoon ja Cuscosta tammi–huhtikuussa."
   },
   {
-   "label": "Inca Rail · Lähtöpaikat",
-   "supports": "Yhdistettyjen bussi- ja junamatkojen lähtöpaikat sekä lipputoimiston ero varsinaiseen lähtöpaikkaan."
+   "label": "PeruRail · Cuscon asemat",
+   "supports": "Wanchaqin asema osoitteessa Av. Pachacútec; San Pedron asema San Pedron torin vastapäätä; Poroyn asema 20 minuutin ajomatkan päässä Plaza de Armasilta."
   },
   {
-   "label": "Machu Picchu · Viralliset kierrokset ja reitit",
-   "supports": "Kolme kierrosta, kymmenen reittiä ja tiettyjen sesonkireittien rajoitukset."
+   "label": "PeruRail · Usein kysytyt kysymykset",
+   "supports": "Lippu sidottu passiin tai DNI:hin; osta vähintään kuukautta etukäteen huhtikuusta marraskuuhun; yksi enintään 8 kg:n ja 115 lineaarisen cm:n (55 x 35 x 25 cm) laukku Machu Picchun junissa; yksi enintään 23 kg:n laukku PeruRail Titicacassa; ilmainen matkatavarasäilytys asemilla; Expedition- ja Vistadome-lippuihin ei kuulu bussia ylös eikä pääsylippua."
   },
   {
-   "label": "Britannian ulkoministeriö · Turvallisuus",
-   "supports": "Katuvarkaudet, väärennetyt setelit, taksien ja pankkiautomaattien riskit, seksuaalinen väkivalta ja häiriöt sekä kehotus välttää yöbussimatkoja mahdollisuuksien mukaan."
+   "label": "PeruRail · Machu Picchun suunnittelu omin päin",
+   "supports": "Taksi Cuscon keskustasta: San Pedro S/5–8, Wanchaq S/7–10, Poroy S/25–30, Urubamba S/50–65, Ollantaytambo S/70–85; sovellukset kuten InDriver tai Uber; asemalla oltava 30 minuuttia ennen lähtöä; CONSETTURin tiski osoitteessa Av. Hermanos Ayar, kahden minuutin kävelymatkan päässä asemalta; ulkomainen aikuinen US$12 yhteen suuntaan, US$24 meno-paluu."
   },
   {
-   "label": "qp Hotels Lima · Kuljetukset",
-   "supports": "Hotellin omaa lentoasemataksia koskeva hinta-arvio."
+   "label": "PeruRail · Ollantaytambo",
+   "supports": "Junat Cusco–Ollantaytambo: bussi Wanchaqista 05.40, juna Poroysta 06.40, saapuminen 08.22; San Pedro 07.30, saapuminen 10.22; Ollantaytambo 19.08 – San Pedro 21.52."
   },
   {
-   "label": "Lima Airport Partners · Lentoaseman bussit",
-   "supports": "Mirafloresin pysäkit, Airport Express Liman normaali- ja ryhmähinnat sekä erillinen julkinen lentoasemabussi."
+   "label": "PeruRail · Pyhä laakso",
+   "supports": "Yhteiskäyttöiset pakettiautot ja bussit Cuscon Av. Graulta Pisaciin, Urubambaan, Pachariin ja Ollantaytamboon."
   },
   {
-   "label": "PeruRail · Usein kysyttyä junasta ja rauniokaupungin bussista",
-   "supports": "CONSETTURin bussilipun ostaminen kaupungissa, nousumatkan arvioitu kesto, kävelyvaihtoehto ja Expedition- sekä Vistadome-lippujen ulkopuolelle jäävät palvelut."
+   "label": "PROMPERÚ · Pisacin tori",
+   "supports": "Colectivot, bussit ja pikkubussit Pisaciin Calle Puputilta, 15 minuutin päästä Cuscon keskustasta, S/4–7; taksi noin S/50."
   },
   {
-   "label": "PeruRail · CONSETTUR-bussiopas",
-   "supports": "Kaupungin lipputoimisto ja rautatieyhtiön ilmoittama ulkomaalaisen aikuisen bussilipun hinta matkasuunnan mukaan."
+   "label": "PROMPERÚ · Machu Picchun sisäänkäynnille lähestyminen",
+   "supports": "Ole CONSETTURin tai San Antonio de Torontoyn bussiasemalla tuntia ennen sisäänpääsyä tai aloita kävely kaksi tuntia aiemmin."
   },
   {
-   "label": "PROMPERÚ · Saapuminen Machu Picchun sisäänkäynnille",
-   "supports": "Kahden bussiyhtiön nimet sekä suositellut ennakkoajat bussilla tai jalan kulkeville."
+   "label": "Puno Tours · Juliacan lentokenttäkuljetus",
+   "supports": "Noin 1 tunti Punon keskustaan; USD 37 enintään kolmelle hengelle, USD 45 enintään kuudelle."
   },
   {
-   "label": "Kanadan hallitus · Liikennettä koskevat ohjeet Perussa",
-   "supports": "Kehotus välttää busseja ja kaukobusseja yöllä sekä aseellisten ryöstöjen riski kaupunkien välisissä busseissa."
+   "label": "Aeropuertos Andinos del Perú · Juliacan lentokenttä",
+   "supports": "Juliaca tunnin päässä Punosta; valtuutetut taksit lentokentällä; Rossy Toursin pakettiautot Juliacan ja Punon välillä."
+  },
+  {
+   "label": "Turismo Mer · Ruta del Sol, Puno–Cusco",
+   "supports": "Alkaen US$49; kello 07.00–17.30 päivällä; opastetut vierailut Pukaran museossa, La Rayassa, Raqchissa ja Andahuaylillasissa; noutopöytälounas."
+  },
+  {
+   "label": "PeruRail · PeruRail Titicaca",
+   "supports": "Noin 10 h 30 min Cuscon ja Punon välillä; ateriat junassa; La Raya 4335 metrin korkeudessa."
+  },
+  {
+   "label": "4M Express · Colca- ja Puno-bussit",
+   "supports": "Turistibussi Chivaysta kello 13.00; hinta USD 54; saapuminen Punon keskustaan kello 19.00–19.45."
+  },
+  {
+   "label": "Puno Tours · Bussi Copacabanaan",
+   "supports": "USD 15; lähtö kello 07.00; noin 2 h 45 Kasaniin; saapuminen kello 12.00 Bolivian aikaa."
+  },
+  {
+   "label": "Puno Tours · Suora bussi La Paziin",
+   "supports": "USD 40; lähtö kello 06.00 Desaguaderon kautta; saapuminen La Paziin kello 13.00 Bolivian aikaa; Bolivia on tunnin edellä."
+  },
+  {
+   "label": "Aeropuertos Andinos del Perú · Arequipan lentokenttä",
+   "supports": "Rodríguez Ballónin lentokenttä 8 km:n päässä kaupungin keskustasta; yli 80 taksinkuljettajaa kolmessa yhdistyksessä pääaulassa."
+  },
+  {
+   "label": "Ison-Britannian ulkoministeriö (FCDO) · Perun turvallisuus",
+   "supports": "Väärennetyt taksinkuljettajat ja retkijärjestäjät Jorge Chávezin lentokentällä ja bussiasemilla; älä pysäytä takseja kadulta; bussionnettomuudet yleisiä erityisesti yöllä, vältä yöllä matkustamista aina kun mahdollista, erityisesti vuoristoisilla ja syrjäisillä alueilla; mielenosoitukset pysäyttävät junia, myös Machu Picchulle, ja keskeyttävät maahantulotarkastukset maarajoilla; viimeaikaisia mielenosoituksia Arequipassa, Cuscossa, Punossa, Madre de Diosissa ja Liman historiallisessa keskustassa; sadekausi marraskuusta toukokuuhun, kivivyöryjä Santa Teresan ja Salkantayn reiteillä; El Niñon rankkasateet huhtikuuhun 2027 asti erityisesti pohjois- ja keskirannikolla."
+  },
+  {
+   "label": "Kanadan hallitus · Perun matkustusneuvot",
+   "supports": "Vältä busseja yöllä; takseissa ei ole mittaria ja kuljettajilla ei joskus ole vaihtorahaa, joten varmista hinta ensin ja maksa perillä; kirjalliset liikennesakot maksetaan SATille tai Banco de la Naciónille, ei poliisille."
   },
   {
    "label": "Saksan ulkoministeriö · Peru",
-   "supports": "Satunnaiset kaukobussiryöstöt öisin etenkin Ican, Arequipan ja Punon ympäristössä."
+   "supports": "Maamatkat bussilla päivällä aina kun mahdollista, suurilla kansallisilla yhtiöillä (Cruz del Sur, Peru Hop, Oltursa, Excluciva); kaupunkienvälisten bussien yöaikaiset ryöstöt Ican, Arequipan ja Punon seudulla sekä Puerto Maldonadon ja Cuscon välillä; usein bussionnettomuuksia Santa Teresa–Hidroeléctrica-tiellä, juna turvallisempi; passi tarvitaan kotimaanlennoilla; Limän lentokentän terminaaliin vain lipulla; säilytä tullilippuja ilmaista apua varten; ei ajoa yöllä; ajokortin espanjankielistä käännöstä suositellaan, kansainvälinen ajolupa vain kansallisen ajokortin kanssa; liikennelakot lyhyellä varoitusajalla; Bolivian liikennelakko rajoittaa osittain bussiyhteyksiä Cuscosta ja Punosta Boliviaan."
+  },
+  {
+   "label": "Ranskan ulkoministeriö (France Diplomatie) · Perun turvallisuusneuvot",
+   "supports": "Älä kävele lentokentän ympäristössä äläkä poistu sen alueelta ilman turvallista kuljetusta; iPerú-piste matkatavaroiden noutoalueella neuvoo turvallisista yhtiöistä ja hinnoista; vain viralliset taksiyhtiöt tai sovellukset; rekisterinumero edessä, takana ja kyljissä sekä kuljettajan valokuvallinen akkreditointi sisällä; ei pysäyttämistä kadulta; vältä epävirallista liikennettä, kuten yhteistakseja ja ylikuormitettuja pikkubusseja."
+  },
+  {
+   "label": "SUTRAN · Tiehälytyskartta",
+   "supports": "Interaktiivinen kartta tiehälytyksistä."
+  },
+  {
+   "label": "PROMPERÚ · iPerú-matkailuneuvonta",
+   "supports": "iPerú on PROMPERÚn ilmainen virallinen matkailuneuvonta- ja apupalvelu; WhatsApp 944 492 314."
+  },
+  {
+   "label": "Puno Tours · Colcan kanjoni kaksi päivää",
+   "supports": "Alkaen USD 80 henkilöltä; päivänä 2 Chivayn lounaan jälkeen retki voi jatkua Punoon Arequipan sijaan, saapuminen Punon bussiasemalle noin kello 19.00, lisämaksu USD 30 henkilöltä."
+  },
+  {
+   "label": "MINCETUR · Matkailuinventaario, Sangalle (Colca)",
+   "supports": "Arequipa–Chivay 151 km, 3 tuntia."
+  },
+  {
+   "label": "Puno Tours · Colcan kanjoni päiväretki",
+   "supports": "Arequipasta Chivayhin 3 tunnin ajomatkan jälkeen."
+  },
+  {
+   "label": "PROMPERÚ · Machu Picchu",
+   "supports": "Machu Picchu sijaitsee korkeiden Andien ja Amazonin välisellä siirtymävyöhykkeellä Urubamba-joen varrella."
+  },
+  {
+   "label": "PeruRail · Vistadome",
+   "supports": "Vistadome: täysin panoraamanäkymä."
+  },
+  {
+   "label": "PROMPERÚ · Madre de Dios",
+   "supports": "Lima–Madre de Dios lentäen noin 1 h 40 min, bussilla tai autolla noin 36 h; Puerto Maldonado on alueen pääkaupunki; Tambopatan kansallinen luonnonsuojelualue."
+  },
+  {
+   "label": "PROMPERÚ · Loreto",
+   "supports": "Lima–Iquitos lentäen noin 1 h 40 min; Tarapoto–Iquitos ja Pucallpa–Iquitos lentäen noin 50 min; Amazon-joki."
+  },
+  {
+   "label": "SKY Airline · Lima–Iquitos",
+   "supports": "SKY lentää reitin Lima–Iquitos."
+  },
+  {
+   "label": "SKY Airline · Lima–Puerto Maldonado",
+   "supports": "SKY lentää reitin Lima–Puerto Maldonado."
+  },
+  {
+   "label": "SKY Airline · Cusco–Puerto Maldonado",
+   "supports": "SKY lentää reitin Cusco–Puerto Maldonado."
   }
  ],
  "airport": {
-  "name": "Jorge Chávezin kansainvälinen lentoasema",
-  "onward": "Järjestä rekisteröity taksi tai pyydä majoituspaikastasi noutoa ennen kuin poistut terminaalista."
+  "name": "Jorge Chávezin kansainvälinen lentokenttä",
+  "onward": "Ota Airport Express Lima Mirafloresiin (S/15 henkilöltä kahdelle tai useammalle) tai taksi saapuvien virallisilta tiskeiltä."
  },
  "photos": {
   "transport-peru-1": {
-   "alt": "Sinisiä junavaunuja laiturin vieressä Ollantaytambossa",
+   "alt": "Siniset junavaunut laiturin vieressä Ollantaytambossa",
    "caption": "Vuorenrinteet kohoavat Ollantaytambon laiturien takana."
   },
   "transport-peru-2": {
    "alt": "Metropolitano-bussi katetulla asemalla Limassa",
-   "caption": "Metropolitano-bussi saapuu asemalle Limassa."
+   "caption": "Metropolitano-bussi pysähtyy asemalle Limassa."
   },
   "transport-peru-3": {
-   "alt": "Arequipan rautatieaseman pitkä holvikaarinen julkisivu",
-   "caption": "Holvikaaret ulottuvat Arequipan rautatieaseman päästä päähän."
+   "alt": "Arequipan rautatieaseman pitkä arkadijulkisivu",
+   "caption": "Kaaret kulkevat Arequipan rautatieaseman koko pituudelta."
   },
   "transport-peru-4": {
-   "alt": "Liman Metropolitano-bussin sisätilat kattokahvoineen ja tankoineen",
-   "caption": "Käytävä Liman Metropolitano-bussissa."
+   "alt": "Katossa kaiteet ja tangot Liman Metropolitano-bussin sisällä",
+   "caption": "Käytävä Metropolitano-bussin sisällä Limassa."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5"
  }
 }

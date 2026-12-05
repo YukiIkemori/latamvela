@@ -1,193 +1,271 @@
 {
- "lang": "fi",
- "source": "sacred-valley",
- "sourceModifiedAt": "2026-11-29",
- "name": "Pyhä laakso",
- "province": "Cusco",
- "title": "Kaksi yötä Pyhässä laaksossa: Ollantaytambo, Pisac ja Moray",
- "description": "Yövy kaksi yötä Ollantaytambossa, vertaa Pyhän laakson osalippua Cuscon kokonaislippuun ja valitse Pisacin torin, Morayn ja Marasin välillä.",
- "searchIntent": "Yövy kaksi yötä Ollantaytambossa, vertaa Pyhän laakson osalippua Cuscon kokonaislippuun ja valitse Pisacin torin, Morayn ja Marasin välillä.",
- "intro": "Laakso seuraa Vilcanotajokea halki viljelysten ja kylien, joissa jyrkät terassit kohoavat suoraan talojen takaa. Majoitu Ollantaytamboon, jos seuraava etappisi on junamatka. Rauniot ja kylä antavat ensimmäiselle päivälle ohjelman. Toiselle päivälle voit valita muita laakson kohteita.",
- "answer": "Varaa **kaksi yötä Ollantaytambossa**. Perussa asumattoman ulkomaalaisen aikuisen normaalihinnalla **S/70** saat kierroksen III kahden päivän lipun Ollantaytamboon, Pisaciin, Chincheroon ja Morayhin. Valitse **S/130:n kymmenen päivän kokonaislippu**, jos käyt myös siihen kuuluvissa Cuscon kohteissa. Marasin suola-altaat ja Machu Picchun sisäänpääsyaika edellyttävät kumpikin erillisiä järjestelyjä.",
- "duration": "2 yötä",
- "base": "Ollantaytambo",
- "season": "Säästä avoimet terassit päivän selkeään hetkeen. Osa Cuscon junayhteyksistä muuttuu tammi–huhtikuussa yhdistelmäyhteyksiksi.",
- "stayText": "Vertaa majoituksia kohteissa {places}.",
- "keywords": [
-  "Pyhä laakso",
-  "Ollantaytambon terassit",
-  "Marasin suola-altaat"
- ],
- "sections": [
-  {
-   "title": "Aloita Ollantaytambosta",
-   "paragraphs": [
-    "Terassit ovat osa asutuskeskusta, jolla oli sotilaallisia, uskonnollisia ja maatalouteen liittyviä tehtäviä. Katso Auringontemppelin suuria kivipaasia ja sitä, miten terassit kohoavat kaupungista. Vietä aikaa myös alhaalla. Jokilaakso ja asutus auttavat ymmärtämään, miksi paikka palveli useampaa tarkoitusta."
-   ]
+  "lang": "fi",
+  "source": "sacred-valley",
+  "sourceModifiedAt": "2026-12-02",
+  "name": "Pyhä laakso",
+  "province": "Cusco",
+  "title": "Kaksi yötä Pyhässä laaksossa: Ollantaytambo, Pisac, Moray ja Maras",
+  "description": "Kaksi yötä Ollantaytambossa: Pisacin tori ja rauniot, Moray, Marasin suolaaltaat, Chinchero ja linnoitus, lippujen, colectivojen ja jatkojunan kanssa.",
+  "searchIntent": "Yövy Ollantaytambossa kaksi yötä, vertaa Pyhän laakson passia Cuscon kokonaislippuun ja valitse Pisacin tori, Moray ja Maras.",
+  "intro": "Cuscon alapuolella Vilcanota-joki, jota kutsutaan myös Urubambaksi, virtaa leveän vihreän laakson halki, jossa inkat terassoivat vuorenrinteet maissia, kvinoaa ja perunoita varten ja rakensivat kartanoita, temppeleitä ja linnoituksia peltojen yläpuolelle. Se sijaitsee noin 500 metriä Cuscoa alempana, ja se on lempein paikka aloittaa matka Andeilla; Machu Picchuun johtavat junat alkavat sen kaupungista Ollantaytambosta. Kahdessa yössä ehdit nähdä Pisacin torin ja vuorenhuipun rauniot, Morayn upotetut terassit, Marasin suolaaltaat ja Ollantaytambon yläpuolisen linnoituksen. Tämä opas kuvaa kunkin sekä lipun, tiet ja jatkojunan.",
+  "answer": "Varaa **kaksi yötä Ollantaytambosta**, kaupungista, josta Machu Picchun junat alkavat. Aja Cuscon lentokentältä alas Pisacin tietä pitkin ja pysähdy torilla ja raunioilla; vietä toinen päivä Morayssa, Marasin suolaaltailla ja Ollantaytambon linnoituksessa; ja ota aamujuna Machu Picchu Puebloon kolmantena päivänä. Osta **S/130**:n integral-matkailulippu Pisacissa, ensimmäisessä kohteessasi: sen kymmenen päivää kattavat laakson rauniot ja kattavat reitin lopussa vielä Saqsaywamanin ja Cuscon museot; kierros III, **S/70** kahdeksi päiväksi, sopii pelkälle laaksovierailulle. Suolaaltaat perivät oman **S/25**:n maksunsa. Ilman autoa colectivot kulkevat Cuscosta Pisaciin, Urubambaan ja Ollantaytamboon; Morayn ja Marasin kierrokselle vuokraa taksi päiväksi.",
+  "duration": "2 yötä Ollantaytambossa",
+  "base": "Ollantaytambo, Plaza de Armasin tai aseman lähellä; vaihtoehtona Urubamba",
+  "season": "Toukokuusta syyskuuhun on kuiva kausi ja joulukuusta maaliskuuhun sateisin; tammikuusta huhtikuuhun jokainen PeruRailin vuoro Cuscoon ja Cuscosta alkaa tai päättyy bussimatkaan.",
+  "stayText": "Ollantaytambosta linnoitus ja Machu Picchun junat ovat kävelymatkan päässä; Urubamba on lähempänä Morayta, Marasia ja Chinchero.",
+  "keywords": [
+    "Pyhä laakso",
+    "Ollantaytambon terassit",
+    "Marasin suola-altaat"
+  ],
+  "sections": [
+    {
+      "title": "Ollantaytambo: linnoitus kaupungin yläpuolella",
+      "paragraphs": [
+        "Ollantaytambo oli sotilaallinen, uskonnollinen ja maatalouden keskus, ja sen hienoksi hakatusta kivestä tehdyt terassit nousevat rinteelle suoraan kaupungin reunasta. Huipulla kuusi valtavaa suorakulmaista lohkaretta kuuluu keskeneräiseen Auringon temppeliin; suurin on yli neljä metriä korkea ja kaksi metriä leveä. Kivet tuotiin noin 9 km:n päässä Urubamba-joen lähellä olevasta louhoksesta, ja inkat ohjasivat kokonaisen vesiväylän uuteen uomaan niiden kuljettamiseksi. Inkojen vesikanavat toimivat yhä, ja niiden suihkulähteistä hienoin, Baño de la Ñusta, on veistetty yhdestä kivestä oven muotoiseksi.",
+        "Linnoituksella on paikkansa myös historiassa: vuonna 1536 Manco Inca, joka johti vastarintaa valloittajia vastaan, piti sitä Hernando Pizarron johtamia espanjalaisjoukkoja vastaan ja pakotti ne perääntymään. Sen alapuolella kaupunki säilyttää inkojen asemakaavan, suorat kadut, joilla vesi virtaa kivikanavissa, ja se tunnetaan vanhojen perinteidensä säilyttämisestä; 29. kesäkuuta se juhlii Ollantayraymi-juhlaa.",
+        "Arkeologinen puisto on avoinna päivittäin klo 07.00–17.00 Cuscon matkailulipulla. Puoli päivää riittää terasseille, temppelille ja kaupungin kujille; opas ei ole pakollinen, mutta hän selittää kivityön."
+      ]
+    },
+    {
+      "title": "Pisac: tori ja terassit vuorella",
+      "paragraphs": [
+        "Pisacin kylä sijaitsee 32 km:n päässä Cuscosta, noin 50 minuutin ajomatkan päässä, ja sen pääaukio täyttyy käsityötorista, jossa on satoja kojuja: alpakkakudoksia, chullo-hattuja, hopeakoruja, huiluja ja keramiikkaa sekä laakson hedelmiä ja vihanneksia, joita paikalliset perheet ostavat viikoksi. Tinkiminen kuuluu asiaan. Sunnuntaisin lähiyhteisöjen asukkaat käyvät yhä vaihtokauppaa aukiolla, ja kylän leipomot valmistavat leipää ja empanadoja omissa uuneissaan.",
+        "**Arkeologinen puisto** kruunaa vuoren 7 km kylän yläpuolella, 30 minuutin ajomatkan tai noin 1 tunnin 30 minuutin kävelymatkan päässä. Sen uskotaan olleen inkan Pachacútecin maatila, ja huipulta se vartioi koko laaksoa Antisuyon, valtakunnan itäisen neljänneksen, tiellä. Sen terassit, kastelukanavat, aurinkokello ja tähtitorni, jota käytettiin seuraamaan päivänseisauksia ja päiväntasauksia, ovat levittäytyneet vuorenhuipulle. Se on avoinna päivittäin klo 08.00–16.30 matkailulipulla. Ota taksi huipulle ja kävele alas terassien läpi kylään lounaalle."
+      ]
+    },
+    {
+      "title": "Moray ja Marasin suolaaltaat",
+      "paragraphs": [
+        "**Moray**, 9 km Marasin kylästä luoteeseen, on joukko hieman elliptisiä terassoituja renkaita, muyuja, jotka on upotettu maahan kuin amfiteatterit. Suurin on 45 m syvä, ja jokainen porras on keskimäärin 1,80 m korkea. Morayn uskotaan olleen maataloustutkimuskeskus, jossa villikasveja kesytettiin ja totutettiin, kullakin renkaalla oma mikroilmastonsa. Se on avoinna päivittäin klo 08.30–17.00 matkailulipulla.",
+        "Marasin kylän lähellä **Marasin suolaaltaat** laskeutuvat rinnettä alas: noin kolmetuhatta pientä allasta, joita ruokkii maasta pulppuava suolainen vesi ja joissa aurinko haihduttaa veden, kuten se on tehnyt jo ennen inkoja. Näkymä valkoisten altaiden yli on syy tulla, ja kaupoissa myydään suolaa ja siitä tehtyjä tuotteita. Altaat ovat avoinna päivittäin klo 06.00–18.00; pääsymaksu, S/25 kansainvälisille kävijöille ja S/15 perulaisille, maksetaan MARASALille, eikä se kuulu matkailulippuun. Altailta polku johtaa alas noin tunnissa Pichingotoon, quechua-yhteisöön, jonka talot tarrautuvat vuorenrinteeseen. Marasin kylässä on itsessään siirtomaa-ajan kirkko ja taloja, joissa on yhä alkuperäiskansojen aatelin vaakunat."
+      ]
+    },
+    {
+      "title": "Chinchero ja pienemmät pysähdyspaikat",
+      "paragraphs": [
+        "**Chinchero**, 28 km:n päässä Cuscosta Urubambaan johtavalla ylätiellä, noin 45 minuuttia, rakennutti Tupac Inca Yupanqui vuodesta 1480 alkaen. Sen terassit, portaat ja veistetyt kalkkikivikalliot ovat siirtomaa-ajan kirkon, Nuestra Señora de Monserratin, vieressä, jonka koristeena on Cuscon koulukunnan maalauksia. Sunnuntaisin kylässä pidetään tori, ja sen käsityötoreilla voit seurata tekstiilien valmistusta. Arkeologinen puisto on avoinna päivittäin klo 07.00–18.00 matkailulipulla.",
+        "Päänähtävyyksien välillä laakso palkitsee hitaammat pysähdykset. Yucay Urubamban vieressä säilyttää inkan Sayri Túpacin palatsin. Lamaysta 4,3 km:n nousu, noin kolme tuntia, johtaa Huchuy Qosqoon, ”pieneen Cuscoon”, terassoituun kohteeseen, joka on rakennettu pääkaupungin mallin mukaan. Cuscon ja Pisacin tien varrella Awanakancha pitää laamoja, alpakoita ja vikunjoja ja esittelee luonnonkuiduilla kutomista päivittäin klo 08.00–17.00."
+      ]
+    },
+    {
+      "title": "Kaksi yötä Ollantaytambossa tai Urubambassa",
+      "paragraphs": [
+        "Laaksossa yöpyminen ensin helpottaa korkeuteen tottumista. Urubamba, laakson keskellä, on 2 871 m:n korkeudessa, noin 500 m alempana kuin Cusco, joka on 3 399 m:n korkeudessa, ja Ollantaytambon temppeli on 2 851 m:n korkeudessa. Britannia luettelee vuoristotaudin vakavaksi riskiksi Cuscon ympäristössä, joten [ensimmäisen matkan oppaamme](peru/first-trip-peru) järjestys on se, jota kannattaa noudattaa: lennä Cuscoon, aja suoraan alas ja jätä Cusco itse matkan loppuun.",
+        "**Ollantaytambo** on tukikohta, jonka kannattaa valita ennen Machu Picchua. Se on pieni kaupunki inkakatuineen linnoituksen alapuolella, 82 km:n päässä Cuscosta Chincheron tietä pitkin, noin 1 tunti 45 minuuttia, ja sen asemalta lähtevät Inca Railin junat ja PeruRailin laaksolähdöt Machu Picchu Puebloon, 43 km:n päähän. Yövy Plaza de Armasin ympäristössä tai aseman lähellä, niin pääset kävellen aamujunalle. **Urubamba**, 62 km:n päässä Cuscosta Chincheron kautta, noin tunti, on laakson pääkaupunki ja lähempänä Morayta, Marasia ja Chinchero. [Matkakustannusoppaassamme](peru/peru-trip-cost) mainitaan Ollantaytambon hotelli kolmella hintatasolla.",
+        "Kaksi yötä sopii klassiseen suunnitelmaan: Pisac tullessa, Moray, Maras ja linnoitus toisena päivänä, juna kolmantena aamuna. Lisää kolmas yö Chincheron sunnuntaitorin tai rauhallisemman päivän vuoksi. Toukokuusta syyskuuhun on kuiva kausi ja joulukuusta maaliskuuhun sateisimmat kuukaudet; sateet kestävät suunnilleen marraskuusta maaliskuuhun tai huhtikuuhun, ja Britannia varoittaa, että kivivyöryt ja mutavyöryt voivat silloin häiritä teitä ja polkuja Cuscon alueella."
+      ]
+    },
+    {
+      "title": "Liput ja mitä laaksopäivät maksavat",
+      "paragraphs": [
+        "Ensimmäisen matkan oppaamme Andien-reitillä osta **integral-lippu, S/130 kymmeneksi päiväksi**, Pisacissa sisääntulomatkalla: voimassaolo alkaa ostopäivänä, ja kymmenen päivää kattavat vielä Saqsaywamanin, kukkulakohteet ja museot, kun saavut Cuscoon Machu Picchun jälkeen, S/10 vähemmän kuin kaksi osalippua. Pelkälle laaksovierailulle kierros III kattaa Pisacin, Ollantaytambon, Chincheron ja Morayn **S/70:llä kahdeksi päiväksi**. Enintään 9-vuotiaat lapset pääsevät ilmaiseksi, ja ulkomaiset opiskelijat maksavat integral-lipusta S/70, 10–17-vuotiaat henkilöllisyystodistuksella ja 18–25-vuotiaat voimassa olevalla opiskelijakortilla tai ISIC-kortilla. Matkailulippu ei kata Marasin suolaaltaita, opasta eikä kuljetusta; [Cusco-oppaamme](peru/cusco) esittelee muut kierrokset.",
+        "Liikkuminen on suurempi kuluerä. Taksi Cuscosta Pisaciin maksaa noin S/50 PROMPERÚn luvun mukaan ja Ollantaytamboon S/70–85 PeruRailin mukaan; auto, joka ajaa sinut lentokentältä Pisacin kautta Ollantaytamboon ja odottaa torilla ja raunioilla, maksaa enemmän kuin kumpikaan, ja [matkakustannusoppaassamme](peru/peru-trip-cost) budjetoidaan noin S/150 jokaista tällaista laaksopäivää kohden. Kahdelle jakaen kaksi laaksopäivää tulevat silloin noin S/305:een henkilöltä: S/130 integral-lipusta, joka kattaa myös Cuscon myöhemmin, S/25 suolaaltaista ja S/150 puolena kahden päivän autosta, lisäksi ateriat."
+      ]
+    },
+    {
+      "title": "Perille pääsy ja jatkojuna Machu Picchuun",
+      "paragraphs": [
+        "Cuscon lentokentältä klassinen saapuminen ajaa suoraan alas laaksoon. Taksilla Cuscon keskustasta PeruRailin oppaan mukaan Urubambaan S/50–65 ja Ollantaytamboon S/70–85; Pisacin tietä pitkin Urubambaan on 75 km, noin 2 tuntia, ennen yhtäkään pysähdystä. Colectivot, bussit ja minibussit Pisaciin lähtevät Calle Puputilta, 15 minuutin päästä keskustasta, hintaan S/4–7; jaetut pakettiautot Urubambaan, Pacharille ja Ollantaytamboon lähtevät Avenida Graulta.",
+        "PeruRail ajaa myös Expedition- ja Vistadome Observatory -junia Cuscosta Ollantaytamboon jatkamatta Machu Picchuun: bussi lähtee Wanchaqin asemalta klo 05.40 Poroysta klo 06.40 lähtevään junaan, saapuu klo 08.22, ja juna lähtee San Pedron asemalta klo 07.30 ja saapuu klo 10.22; paluu lähtee Ollantaytambosta klo 19.08 ja saapuu San Pedroon klo 21.52. Tammikuusta huhtikuuhun kaikki PeruRailin vuorot Cuscosta alkavat bussilla.",
+        "Jatkoon Machu Picchuun Inca Railin junat lähtevät Ollantaytambosta klo 06.40, 07.22, 11.15, 12.36, 16.36 ja 19.27, ja matka kestää 1 tunnin 20 minuutista 1 tuntiin 45 minuuttiin, alkaen USD 62 yhteen suuntaan; saavu paikalle vähintään 30 minuuttia ennen lähtöä. Vain yksi enintään 8 kg:n laukku on sallittu kyytiin, ja Inca Rail säilyttää matkalaukkuja Ollantaytambon asemalla enintään 30 päivää. PeruRailin junat kestävät noin 1 tunnin 45 minuuttia; osa sen vuoroista pysähtyy myös Urubambassa. [Machu Picchu -oppaamme](peru/machu-picchu) kattaa lipun, bussin ylös ja yön linnoituksen alapuolella."
+      ]
+    },
+    {
+      "title": "Ruoka laaksossa",
+      "paragraphs": [
+        "Laakso syö omilta pelloiltaan ja joistaan. Pachamanca, kuumilla kivillä maauunissa kypsennetty liha ja vihannekset, on juhla, jonka ympärille kannattaa suunnitella lounas; El Albergue -maatila Ollantaytambon asemalla tarjoaa sitä päivittäin klo 12.00 ja 14.30 peltojensa kierroksen jälkeen noin kahdessa tunnissa, pyynnöstä cuyn kanssa, ja sen ravintola kypsentää tuoretta jokiforellia. Uunipaahdettu cuy ja choclo con queso, maissi juuston kanssa, täyttävät muun laakson ruokalistat.",
+        "Pisacin torilla maista juusto- tai bataattiempanadoja ja paikallisia juomia: chicha de jora, käyneestä maissista tehty, ja frutillada, sama juoma hedelmin. Junapäivän aamuna Café Mayu Ollantaytambon laiturilla tarjoaa kahvia ja voileipiä."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Montako yötä Pyhässä laaksossa kannattaa viettää?",
+      "a": "Kaksi, Ollantaytambossa: Pisac tullessa, Moray, Maras ja linnoitus toisena päivänä ja aamujuna Machu Picchu Puebloon kolmantena. Lisää yö Chincheron sunnuntaitoria varten."
+    },
+    {
+      "q": "Pitäisikö yöpyä Ollantaytambossa vai Urubambassa?",
+      "a": "Ollantaytambossa, jos seuraava osuus on juna Machu Picchuun: asemalle pääsee kävellen. Urubamba, 2 871 m:n korkeudessa, on lähempänä Morayta, Marasia ja Chinchero, mutta Inca Railin junat eivät lähde sieltä."
+    },
+    {
+      "q": "Paljonko Pyhän laakson lippu maksaa?",
+      "a": "Andien-reitillä S/130:n integral-matkailulippu, ostettu Pisacista: se kattaa Pisacin, Ollantaytambon, Chincheron ja Morayn ja kymmeneksi päiväksi myös Cuscon kukkulakohteet ja museot. Pelkälle laaksovierailulle kierros III maksaa ulkomaiselle aikuiselle S/70 ja kattaa neljä laaksokohdetta kahdeksi päiväksi."
+    },
+    {
+      "q": "Kuuluuko Maras matkailulippuun?",
+      "a": "Ei. Suolaaltaat perivät oman pääsymaksunsa, S/25 kansainvälisille kävijöille, maksetaan MARASALille; lähellä oleva Moray kuuluu matkailulippuun."
+    },
+    {
+      "q": "Miten pääsen Cuscosta Pyhään laaksoon ilman retkeä?",
+      "a": "Colectivot Pisaciin lähtevät Calle Puputilta hintaan S/4–7 ja jaetut pakettiautot Urubambaan ja Ollantaytamboon Avenida Graulta. Taksi Ollantaytamboon, 82 km, maksaa noin S/70–85 ja kestää noin 1 tunnin 45 minuuttia."
+    },
+    {
+      "q": "Tarvitsenko oppaan Pyhän laakson raunioille?",
+      "a": "Ei, opas ei ole pakollinen, mutta paikallinen opas selittää kivityön ja terassit. Matkailulippu kattaa vain pääsyn, ei opasta eikä kuljetusta."
+    }
+  ],
+  "food": [
+    {
+      "name": "Pachamanca",
+      "description": "Kanaa, sianlihaa ja lampaanlihaa, jotka on kypsennetty alkuperäisten perunoiden, bataattien ja tilan vihannesten kanssa kuumilla kivillä maauunissa.",
+      "whereToLook": "El Albergue -maatila Ollantaytambon asemalla, päivittäin klo 12.00 ja 14.30.",
+      "mealPlan": "Linnoituspäivän pitkä lounas, noin kaksi tuntia maatilakierroksen kanssa."
+    },
+    {
+      "name": "Trucha",
+      "description": "Tuoretta forellia, tarjoillaan laakson tilojen vihannesten kanssa.",
+      "whereToLook": "El Albergue -ravintola Ollantaytambon asemalla.",
+      "mealPlan": "Päivällinen ennen aamujunaa."
+    },
+    {
+      "name": "Cuy al horno",
+      "description": "Uunissa paahdettu marsu, tarjoillaan perunoiden kanssa.",
+      "whereToLook": "Ravintolat eri puolilla laaksoa, jokiforellin rinnalla ruokalistalla.",
+      "mealPlan": "Jaettu lounas Pisacin raunioiden jälkeen."
+    },
+    {
+      "name": "Choclo con queso",
+      "description": "Isorakeista andilaista maissintähkää, jonka kanssa syödään viipale tuoretta juustoa.",
+      "whereToLook": "Laakson ravintolat, samoilla ruokalistoilla kuin cuy ja forelli.",
+      "mealPlan": "Välipala Morayn ja Marasin välillä."
+    },
+    {
+      "name": "Frutillada",
+      "description": "Chicha de jora, käynyt maissijuoma, valmistettu lisäämällä hedelmiä prosessin aikana, myydään tavallisen chichan rinnalla.",
+      "whereToLook": "Pisacin tori.",
+      "mealPlan": "Lasillinen torilounaan kanssa."
+    }
+  ],
+  "hotelBases": [
+    {
+      "name": "Ollantaytambo",
+      "note": "Terasseja ja aamujunaa varten kaupungista."
+    },
+    {
+      "name": "Urubamba",
+      "note": "Laakson pääkaupunki 2 871 m:n korkeudessa, Morayta, Marasia ja Chinchero varten."
+    }
+  ],
+  "sources": [
+    {
+      "label": "COSITUC · Cuscon matkailulippujen tariffit",
+      "supports": "Kierroksen III osalippu (Ollantaytambo, Pisaq, Chinchero, Moray) S/70 kahdeksi päiväksi; integral-lippu S/130 kymmeneksi päiväksi; ulkomaisen opiskelijan integral S/70, 10–17-vuotiaat henkilöllisyystodistuksella, 18–25-vuotiaat voimassa olevalla opiskelijakortilla tai ISIC-kortilla."
+    },
+    {
+      "label": "PROMPERÚ · Pyhä laakso",
+      "supports": "Vilcanota-joki, laakson kaupungit ja arkeologiset kohteet."
+    },
+    {
+      "label": "PROMPERÚ · Maras ja Moray",
+      "supports": "Marasin suolaaltaat tuhansine valkoisine altaineen; suolatuotteita paikallisissa kaupoissa; Morayn muyut erilaisine mikroilmastoineen, inkojen maatalouskokeilujen keskus."
+    },
+    {
+      "label": "PROMPERÚ · Ollantaytambo",
+      "supports": "Sotilaallinen, uskonnollinen ja maatalouden keskus; hakatut kivitasanteet; Manco Inca voitti Hernando Pizarron joukot vuonna 1536; 82,2 km Cuscosta, 43 km Machu Picchulta; louhos 9 km:n päässä ja uuteen uomaan ohjattu vesiväylä; temppeli 2 851 m:n korkeudessa; Ñustan suihkulähde veistetty yhdestä kivestä portin muotoon; Auringon temppelin kuusi suorakulmaista lohkaretta, suurin yli 4 m korkea ja 2 m leveä, keskeneräinen; suorat kadut kanavineen; avoinna klo 07.00–17.00 matkailulipulla."
+    },
+    {
+      "label": "Inca Rail · Nousupaikat",
+      "supports": "Cuscon bussiyhteydet, junaan nousu Ollantaytambossa ja ero lipputoimistojen ja nousupaikkojen välillä."
+    },
+    {
+      "label": "PeruRail · Bussi- ja junayhteydet",
+      "supports": "Bimodaaliset matkat ja tammi–huhtikuun järjestelyt Cuscon lähdöille ja saapumisille."
+    },
+    {
+      "label": "El Albergue, Ollantaytambo · Ruoka ja juomat",
+      "supports": "Maatilan pachamanca, ravintolan tarjonta ja hotellin puutarhasta ja laaksosta valitut ainekset; ravintola avoinna matkailijoille hotellivieraiden lisäksi; tuoretta forellia ruokalistalla"
+    },
+    {
+      "label": "Perun liikenneministeriö · Sivi-ilmailun hakemisto",
+      "supports": "Virallisat lentokenttien nimet ja palveltavat kaupungit."
+    },
+    {
+      "label": "PROMPERÚ · Cuscon matkailijaopas",
+      "supports": "Urubamba 2 871 m:n korkeudessa, 62,3 km Chincheron kautta (1 h); Ollantaytambo 82,2 km Chincheron kautta (1 h 45), puisto klo 07.00–17.00, tunnettu perinteidensä säilyttämisestä; Ollantayraymi 29. kesäkuuta; Pisacin kylä 32 km (50 min); Pisacin puisto 7 km kylän yläpuolella (1 h 30 jalan, 30 min autolla), klo 08.00–16.30, Pachacútecin maatila, kastelu, tähtitorni, aurinkokello, terassit, näkymä laaksoon Antisuyon suuntaan; Marasin kylä 47 km, siirtomaa-ajan kirkko ja vaakunat; suolaaltaat 58 km, klo 06.00–18.00, noin kolmetuhatta allasta, joita ruokkii suolainen lähdevesi esikolumbiaanisesta ajasta lähtien; Moray 9 km Marasista luoteeseen, klo 08.30–17.00, muyut, syvin 45 m, terassit keskimäärin 1,80 m, maataloustutkimuskeskus; Pichingoto 4 km suolaaltailta, 1 h jalan; Chinchero 28 km (45 min), rakennutti Tupac Inca Yupanqui vuonna 1480, Monserratin kirkko Cuscon koulukunnan maalauksineen, sunnuntaimarkkinat ja kudonta, puisto klo 07.00–18.00; Yucay, Sayri Túpacin palatsi; Huchuy Qosqo 4,3 km, 3 h jalan Lamaysta; Awanakancha, kamelit ja kudonta, klo 08.00–17.00; Urubamba on myös 75 km Cuscosta Pisacin tietä (2 h autolla) ja 62,3 km Chincheron kautta (1 h autolla)"
+    },
+    {
+      "label": "El Albergue · Pachamanca-lounas maatilalla",
+      "supports": "Kuumilla kivillä kypsennetty pachamanca; maatilakierros ja ateria päivittäin klo 12.00 ja 14.30, noin kaksi tuntia; allergiat ja ruokavaliotarpeet varattaessa; kanaa, sianlihaa ja lampaanlihaa alkuperäisten perunoiden, bataattien ja luomuvihannesten kanssa; alpakkaa, kania tai cuya pyynnöstä"
+    },
+    {
+      "label": "MARASAL · Suolatyömaan lippukauppa",
+      "supports": "Kansainvälinen pääsymaksu S/25, kansallinen pääsymaksu S/15."
+    },
+    {
+      "label": "PROMPERÚ · Ruoka Pisacin torilla",
+      "supports": "Käsityötori, jossa on satoja kojuja pääaukiolla: alpakkakudoksia, chulloja, hopeaa, huiluja; laakson tuotteita ja viikon ostoksia; juusto- ja bataattiempanadoja, chicha de jora ja frutillada; tinkiminen; colectivot, bussit ja minibussit Calle Puputilta, 15 minuutin päästä keskustasta, S/4–7; taksi noin S/50; Pisac 45 minuutin päässä Cuscosta; taksi Cuscosta Pisaciin noin S/50"
+    },
+    {
+      "label": "PROMPERÚ · Pisacin leipomot",
+      "supports": "Pisac 33 km Cuscosta; puisto rakennettu Pachacútecin aikana, tähtitorni päivänseisauksia ja päiväntasauksia varten; käsityötori; sunnuntain vaihtokauppa pääaukiolla; leipää ja empanadoja paikallisista uuneista; huhtikuusta lokakuuhun kuivempi kausi."
+    },
+    {
+      "label": "COSITUC · Lipunoston kysymykset",
+      "supports": "Voimassaolo alkaa ostopäivänä; enintään 9-vuotiaat lapset ilmaiseksi; myydään kohteissa; lippu kattaa vain pääsyn, ei opastusta eikä kuljetusta."
+    },
+    {
+      "label": "Inca Rail · Machu Picchun junakysymykset",
+      "supports": "Ollantaytambosta klo 06.40, 07.22, 11.15, 12.36, 16.36 ja 19.27 (marraskuu 2026); 1 h 20 – 1 h 45; alkaen USD 62 yhteen suuntaan; saavu 30 minuuttia etuajassa; yksi 8 kg:n käsimatkatavara; matkalaukut säilytetään Ollantaytambon asemalla enintään 30 päivää; ei lähtöjä Urubambasta."
+    },
+    {
+      "label": "PeruRail · Pyhä laakso",
+      "supports": "Jaetut pakettiautot ja bussit Cuscon Av. Graulta Pisaciin, Urubambaan, Pacharille ja Ollantaytamboon; osa vuoroista lähtee Urubambasta; uunipaahdettu marsu, jokiforelli ja maissi juuston kanssa."
+    },
+    {
+      "label": "PeruRail · Ollantaytambo",
+      "supports": "Cusco–Ollantaytambo-junat: bussi Wanchaqista klo 05.40, juna Poroysta klo 06.40, saapuminen klo 08.22; San Pedro klo 07.30, saapuminen klo 10.22; paluu Ollantaytambosta klo 19.08, Poroy klo 20.52, San Pedro klo 21.52; tie 1 h 30 – 2 h; opas ei pakollinen; kuiva kausi huhtikuusta lokakuuhun."
+    },
+    {
+      "label": "PeruRail · Machu Picchun suunnittelu omin päin",
+      "supports": "Taksi Cuscon keskustasta: Urubamban asema 1 h 20, S/50–65; Ollantaytambon asema 1 h 30, S/70–85."
+    },
+    {
+      "label": "PeruRail · junat Machu Picchuun",
+      "supports": "Ollantaytambosta Machu Picchuun noin 1 h 45 min."
+    },
+    {
+      "label": "Britannian ulkoministeriö (FCDO) · terveys Perussa",
+      "supports": "Vuoristotauti on vakava riski Perun osissa, myös Cuscossa."
+    },
+    {
+      "label": "Britannian ulkoministeriö (FCDO) · turvallisuus Perussa",
+      "supports": "Sadekausi marraskuusta toukokuuhun; kivivyöryt ja mutavyöryt voivat häiritä kävelyreittejä sekä tie- ja rautatieliikennettä koko Cuscon alueella."
+    },
+    {
+      "label": "WMO · Cuscon ilmasto",
+      "supports": "Cuzcon kuukauden keskimääräinen sademäärä: toukokuusta syyskuuhun 1,5–21,8 mm; joulukuu 122,7, tammikuu 145,3, helmikuu 133,7, maaliskuu 107,0 mm; marraskuu 71,9, huhtikuu 43,2 mm."
+    },
+    {
+      "label": "TVPerú (valtion yleisradio) · Inti Raymin ruoat",
+      "supports": "Cuy al horno tarjoillaan keltaisten perunoiden ja salaatin kanssa; pachamanca lihojen, perunoiden, bataattien, papujen ja maissin kanssa, kypsennettynä kuumilla kivillä maan alla."
+    }
+  ],
+  "airport": {
+    "name": "Alejandro Velasco Astetein kansainvälinen lentokenttä",
+    "onward": "Ollantaytambo on 82 km:n päässä Cuscosta Chincheron kautta, noin 1 tunti 45 minuuttia, ja Urubamba 62 km, noin tunti; Pisacin tie Cuscosta Urubambaan on 75 km, noin 2 tuntia, ennen pysähdyksiä."
   },
-  {
-   "title": "Pisac vai Moray toisena päivänä?",
-   "paragraphs": [
-    "Valitse Pisac, jos haluat yhdistää arkeologisen puiston ja käsityötorin. Valitse Moray, jos maisema houkuttelee. Sen kiviterassien kehät painuvat maahan kulhoina, ja eri tasoilla on erilaiset kasvuolosuhteet. Maras on erillinen kohde, jossa suola-altaat laskeutuvat portaittain rinnettä pitkin.",
-    "Jos teet Ollantaytambosta kiertoretken, pyydä kuljettajaa viemään sinut Morayhin, jatkamaan suola-altaille ja tuomaan sinut takaisin kaupunkiin. Morayn arkeologinen kohde on noin 9 km Marasin kaupungista luoteeseen. Sovi ennen lähtöä molemmat pysähdykset, odotusaika ja paluu hotellille. Varaa junalähtöä varten eri puoli päivää."
-   ]
+  "photos": {
+    "sacred-valley-1": {
+      "alt": "Samankeskisiä ruohoisia terasseja kuopassa Morayssa",
+      "caption": "Morayn terassit seuraavat maaston kaarevuutta."
+    },
+    "sacred-valley-2": {
+      "alt": "Harjanteen ympärille kietoutuvia viljelyterasseja Pisacissa",
+      "caption": "Pisacin terassit kohoavat laaksonpohjan yläpuolella."
+    },
+    "sacred-valley-3": {
+      "alt": "Kivimuureja ja portaita rinteellä Ollantaytambossa",
+      "caption": "Ollantaytambon porrasmainen kivikompleksi."
+    },
+    "sacred-valley-4": {
+      "alt": "Pieniä aukkoja kallioseinämässä Pisacin lähellä",
+      "caption": "Kalliorinteen hautausmaa Pisacin raunioita vastapäätä."
+    }
   },
-  {
-   "title": "Laske yhteislippujen hinnat ennen retken valintaa",
-   "paragraphs": [
-    "COSITUC ilmoittaa kierroksen III kahden päivän lipun normaalihinnaksi S/70 Perussa asumattomalle ulkomaalaiselle aikuiselle. Neljä puistoa ovat Ollantaytambo, Pisac (lipussa Pisaq), Chinchero ja Moray. Suola-altaita ei ole luettelossa. Jos retki yhdistää Marasin ja Morayn, kysy myyjältä, mitkä pääsymaksut hintaan sisältyvät. Suola-altaiden oma MARASAL-lipunmyynti ilmoittaa ulkomaisten kävijöiden hinnaksi S/25 ja kotimaisten S/15. Valitse sieltä oikea ryhmä toisen pysähdyksen hintaa laskiessasi.",
-    "Kymmenen päivän kokonaislippu maksaa S/130. Jos käyt täyden hinnan maksavana ulkomaalaisena aikuisena sekä kukkuloiden että laakson kohteissa kymmenen päivän sisällä, säästät S/10 kahteen S/70:n osalippuun verrattuna. Enintään 9-vuotiaat pääsevät ilmaiseksi. Ehdot täyttävälle ulkomaalaiselle opiskelijalle kokonaislippu maksaa S/70. Iältään 10–17-vuotiaat tarvitsevat henkilöllisyystodistuksen ja 18–25-vuotiaat voimassa olevan opiskelijakortin tai ISIC-kortin. Osta lippu ensimmäisen käyntisi päivänä, sillä voimassaolo alkaa ostosta. Budjetoi opas ja kuljetus erikseen."
-   ]
-  },
-  {
-   "title": "Mistä junaan noustaan?",
-   "paragraphs": [
-    "Ollantaytambo sopii erityisen hyvin yöpymispaikaksi ennen aamujunaa Machu Picchu Puebloon. Laaksosta lähtevien Inca Railin matkustajien tulee mennä Ollantaytambon asemalle. Yhtiöllä on myös lipputoimisto Cuscon Plaza de Armasilla, mutta sieltä ei lähde vuoroja."
-   ]
-  },
-  {
-   "title": "Jätä yksi lounas laakson maatilalle",
-   "paragraphs": [
-    "El Alberguen maatilan pachamancassa yhdistyvät peltokierros ja maauunilounas. Kuumat kivet kypsentävät lihan ja kasvikset. Varaa Ollantaytambossa erillinen iltapäivä, jos haluat nauttia aterian kiireettä.",
-    "Käytä El Alberguen pachamanca-sivun varauslomaketta. Ilmoitetut aloitusajat ovat klo 12 ja 14:30. Tilaan ja ateriaan kuluu noin kaksi tuntia. Ilmoita erityisruokavaliosta keittiöön etukäteen. Junamatkapäivänä aseman laiturin Café Mayu tarjoaa kahvia ja voileipiä."
-   ]
+  "review": {
+    "status": "translated",
+    "translatedAt": "2026-12-05",
+    "translator": "Claude Sonnet 5.5"
   }
- ],
- "faqs": [
-  {
-   "q": "Mistä kaupungista junalle on helpoin lähteä?",
-   "a": "Ollantaytambossa voit majoittua lähelle Machu Picchu Puebloon lähtevää junaa."
-  },
-  {
-   "q": "Kuinka kauan Pyhän laakson osalippu on voimassa?",
-   "a": "COSITUC ilmoittaa kierroksen III voimassaoloksi kaksi päivää ja luettelee lippuun neljä arkeologista puistoa."
-  },
-  {
-   "q": "Sisältyykö Maras Morayn lippuun?",
-   "a": "COSITUC luettelee Morayn kierroksella III. Suola-altaiden erillisessä MARASAL-lipunmyynnissä ulkomaalaisen pääsymaksu on S/25."
-  },
-  {
-   "q": "Kannattaako Pisacissa ja Morayssa käydä samana päivänä?",
-   "a": "Valitse Pisac käsityötorin ja arkeologisen puiston vuoksi tai Moray ja Maras maisemapäivään. Yhdistä useampia kohteita vain, jos kuljetus ja juna-aikataulu jättävät aikaa."
-  }
- ],
- "food": [
-  {
-   "name": "Pachamanca",
-   "description": "Maauunissa kypsennettyä lihaa ja kasviksia.",
-   "whereToLook": "El Alberguen maatila Ollantaytambossa.",
-   "mealPlan": "Varaa lounas ennen päivän muun ohjelman suunnittelua."
-  },
-  {
-   "name": "Tuore taimen",
-   "description": "Ravintola tarjoaa taimenta tilan kasvisten ja salaattien rinnalla.",
-   "whereToLook": "El Alberguen ravintola Ollantaytambossa.",
-   "mealPlan": "Valitse se illalliseksi laaksossa."
-  },
-  {
-   "name": "Empanadat",
-   "description": "Pisacin uuneissa paistetaan käsintehtyjä piiraita. Torilla täytteinä on muun muassa juustoa ja bataattia.",
-   "whereToLook": "Pisacin torin ruokakojut.",
-   "mealPlan": "Osta yksi arkeologisessa puistossa käytyäsi."
-  },
-  {
-   "name": "Frutillada",
-   "description": "Käynyt maissi ja hedelmät antavat maun tälle paikalliselle juomalle. Chicha de jora on käynyttä maissijuomaa ilman hedelmää.",
-   "whereToLook": "Pisacin tori.",
-   "mealPlan": "Kokeile lasillinen torilounaan kanssa."
-  }
- ],
- "hotelBases": [
-  {
-   "name": "Ollantaytambo",
-   "note": "Terassien ja kaupungista lähtevän aamujunan vuoksi."
-  }
- ],
- "sources": [
-  {
-   "label": "COSITUC · Cuscon yhteislippujen hinnat",
-   "supports": "Ulkomaalaisten aikuisten normaalihintaiset kokonais- ja osaliput, niiden voimassaolo sekä kunkin kierroksen kohteet. Mukana myös ulkomaalaisen opiskelijan kokonaislipun hinta ja eri ikäisiltä vaaditut todistukset."
-  },
-  {
-   "label": "PROMPERÚ · Pyhä laakso",
-   "supports": "Vilcanotajoki, laakson kaupungit ja arkeologiset kohteet sekä Pisacin tori."
-  },
-  {
-   "label": "PROMPERÚ · Maras ja Moray",
-   "supports": "Marasin porrastetut suola-altaat ja Morayn kehämäiset viljelyterassit."
-  },
-  {
-   "label": "PROMPERÚ · Ollantaytambo",
-   "supports": "Kiviterassit, sotilaalliset, uskonnolliset ja maatalouteen liittyvät tehtävät sekä Auringontemppeli."
-  },
-  {
-   "label": "Inca Rail · Lähtöpaikat",
-   "supports": "Bussiyhteydet Cuscosta, junaan nousu Ollantaytambossa sekä lipputoimistojen ja varsinaisten lähtöpaikkojen ero."
-  },
-  {
-   "label": "PeruRail · Bussi- ja junayhteydet",
-   "supports": "Yhdistetyt bussi- ja junamatkat sekä Cuscosta lähtevien ja Cuscoon saapuvien vuorojen järjestelyt tammi–huhtikuussa."
-  },
-  {
-   "label": "El Albergue, Ollantaytambo · Ruoat ja juomat",
-   "supports": "Maatilan pachamanca, ravintolan annokset sekä hotellin puutarhasta ja laaksosta valitut raaka-aineet."
-  },
-  {
-   "label": "Perun liikenneministeriö · Siviili-ilmailun hakemisto",
-   "supports": "Lentoasemien viralliset nimet ja niiden palvelemat kaupungit."
-  },
-  {
-   "label": "PROMPERÚ · Cuscon käytännön matkaopas",
-   "supports": "Kohteiden kuvaukset, sijainnit suhteessa toisiinsa ja etäisyydet."
-  },
-  {
-   "label": "El Albergue · Pachamanca-lounas maatilalla",
-   "supports": "Varauslomake, aikataulut, kävely tilalla, aterian ainekset ja erityisruokavalioiden ilmoittaminen ennakkoon."
-  },
-  {
-   "label": "MARASAL · Suola-altaiden lipunmyynti",
-   "supports": "Ulkomaisille ja kotimaisille kävijöille tarkoitetut pääsyliput ja ilmoitetut hinnat suola-altaille."
-  },
-  {
-   "label": "PROMPERÚ · Ruokaa Pisacin torilla",
-   "supports": "Juusto- ja bataattitäytteiset empanadat, chicha de jora ja frutillada."
-  },
-  {
-   "label": "PROMPERÚ · Pisacin leipomot",
-   "supports": "Leivät ja empanadat paistetaan paikallisissa uuneissa."
-  },
-  {
-   "label": "COSITUC · Kysymyksiä lipun ostamisesta",
-   "supports": "Voimassaolo alkaa ostopäivänä. Enintään 9-vuotiaat pääsevät ilmaiseksi. Pääsylippuun ei sisälly opastusta eikä kuljetusta."
-  }
- ],
- "airport": {
-  "name": "Alejandro Velasco Asteten kansainvälinen lentoasema",
-  "onward": "Varaa aikaa siirtymiseen majoitukseesi Cuscoon tai Pyhään laaksoon ennen mahdollista jatkoyhteyttä junalla."
- },
- "photos": {
-  "sacred-valley-1": {
-   "alt": "Sisäkkäisiä ruohopeitteisiä terasseja painanteessa Morayssa",
-   "caption": "Morayn terassit myötäilevät maaston kaaria."
-  },
-  "sacred-valley-2": {
-   "alt": "Viljelyterasseja harjanteen ympärillä Pisacissa",
-   "caption": "Pisacin terasseilta näkee laakson pohjalle."
-  },
-  "sacred-valley-3": {
-   "alt": "Kivimuureja ja portaikkoja Ollantaytambon rinteellä",
-   "caption": "Ollantaytambon porrastettu kivirakennelma."
-  },
-  "sacred-valley-4": {
-   "alt": "Pieniä aukkoja kallionseinämässä Pisacin lähellä",
-   "caption": "Kalliohautausmaa vastapäätä Pisacin raunioita."
-  }
- },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
- }
 }
