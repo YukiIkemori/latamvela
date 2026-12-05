@@ -1,140 +1,385 @@
 {
  "lang": "no",
  "source": "transport-brazil",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Transport i Brasil",
  "province": "Brasil",
- "title": "Slik reiser du i Brasil: Rio, São Paulo og toget til Guarulhos",
- "description": "Velg riktig flyplass i Rio og São Paulo, finn togstasjonen på Guarulhos og planlegg innenriksflyet med god margin til den internasjonale forbindelsen.",
- "searchIntent": "Transport på en reise på egen hånd i Brasil",
- "intro": "São Paulo i et flysøk kan bety Guarulhos eller Congonhas. Rio kan bety Galeão eller Santos Dumont. Den lille skriften under bynavnet betyr mest når første billett ender på én flyplass og en separat reservasjon starter fra en annen.",
- "answer": "Velg flyplassene før du sammenligner priser. Ved Rios internasjonale Galeão-flyplass anbefaler Canada bare godkjent taxi, anerkjent appbasert kjøretjeneste eller transport ordnet av hotellet eller en annen pålitelig organisasjon. Unngå kollektivtransport, særlig busser, i begge retninger ifølge rådet. På Guarulhos i São Paulo forbinder gratisbanen AeroGRU alle tre terminalene med togstasjonen.",
- "duration": "Før bestilling og på nytt før avreise",
+ "title": "Å reise i Brasil: fly, transport fra flyplassene, ekspressbusser og drosjer",
+ "description": "Innenriksfly mellom Brasils regioner, veien fra hver flyplass til byen, bussen til Paraty og trygg bruk av drosjer, skyss-apper og leiebil.",
+ "searchIntent": "Transport i Brasil på en selvstendig reise til Brasil",
+ "intro": "Brasil er et land for fly. Rio og São Paulo ligger én time fra hverandre i luften, mens Salvador, Manaus, Pantanal og sanddynene i Lençóis Maranhenses ligger to til fire timer unna, og veiene mellom dem er lange. Bussen har sin plass på kystveien til Paraty. Denne guiden gir deg innenrikrutene og prisene, veien inn til byen fra hver flyplass, bussene, drosjene og appene, og reglene for å kjøre bil.",
+ "answer": "Fly mellom regionene, og spar bussen til kystveien til Paraty. Bestill flyet mellom Rio og São Paulo først: Santos Dumont til Congonhas tar rundt 1 time og 10 minutter og koster som regel **R$274–654** én vei. På Galeão-flyplassen i Rio kjøper du en kupong i skranken for forhåndsbetalt drosje (**R$101** til Botafogo på dagtid) i stedet for å ta bussen. I São Paulo går CPTM-toget fra Guarulhos-flyplassen inn til byen på en metrobillett. Bruk metroen på dagtid og en skyss-app om natten.",
+ "duration": "Før bestilling og igjen før avreise",
  "base": "Brasil",
- "season": "Hele året. Sjekk datoene for den enkelte ruten.",
+ "season": "Hele året; bestill fly tidlig til karneval, jul, nyttår og juli.",
  "keywords": [
   "Transport i Brasil",
-  "reise til Brasil",
+  "Reise i Brasil",
   "Brasil"
  ],
  "sections": [
   {
-   "title": "Finn riktig terminal på Guarulhos",
+   "title": "Fly mellom regionene: innenrikrutene",
    "paragraphs": [
-    "Turen med AeroGRU mellom togstasjonen og terminal 3 tar omtrent ti minutter. Flyplassen har også gratis skyttelbusser: én rundrute forbinder stasjonen med terminal 1 og 3, mens en annen betjener terminal 2. Beregn ventetid og gangtid til gaten.",
-    "Fra Aeroporto–Guarulhos stopper rutetoget Expresso Aeroporto ved Guarulhos–CECAP, Brás og Luz før Palmeiras–Barra Funda. Med den ordinære linjen 13-Jade bytter du på Engenheiro Goulart til linje 12-Safira. Metroen og CPTM-togene i São Paulo bruker QR-enkeltbillett til R$5,40. Sjekk videreforbindelsen mot trafikkmeldingene for den aktuelle dagen."
+    "Salvador, Manaus, Iguaçu og Pantanal ligger hver for seg en dag eller mer med bil fra Rio og São Paulo. GOL, LATAM og Azul flyr rutene guidene våre bruker, de fleste som direktefly fra São Paulo. KAYAK Brazil oppgir disse gjennomsnittlige flytidene og typiske prisene, én vei for pendelruten Rio–São Paulo som reiseforslagene våre bruker, og tur-retur for de andre rutene:",
+    "| Rute | Direkte med | Flytid | Typisk pris |\n| --- | --- | --- | ---: |\n| Rio (Santos Dumont) til São Paulo (Congonhas) | GOL, LATAM, Azul | ca. 1 t 10 min | R$274–654 én vei |\n| São Paulo (Congonhas) til Salvador | LATAM, GOL, Azul | ca. 2 t 25 min | R$970–1 530 |\n| Rio (Santos Dumont) til Salvador | LATAM | ca. 2 t | R$995–1 710 |\n| São Paulo til Foz do Iguaçu | LATAM, Azul, GOL | ca. 1 t 45 min | R$799–1 494 |\n| São Paulo (Guarulhos) til Manaus | LATAM, GOL, Azul | like under 4 t | R$1 446–2 440 |\n| São Paulo til Cuiabá | Azul, LATAM, GOL | ca. 2 t 20 min | R$732–1 322 |\n| São Paulo til Campo Grande | LATAM, GOL, Azul | ca. 1 t 45 min | R$700–1 314 |\n| São Paulo til São Luís | LATAM, Azul, GOL | ca. 3 t 25 min | R$1 100–1 926 |\n| São Paulo til Florianópolis | LATAM, GOL, Azul | ca. 1 t 15 min | R$528–1 129 |",
+    "Fra Rio flyr GOL og LATAM også direkte til Foz do Iguaçu (ca. 2 timer og 15 minutter) og São Luís (ca. 3 timer og 17 minutter), og fra Galeão til Manaus (ca. 4 timer) og Florianópolis (ca. 1 time og 40 minutter). GOL knytter [Salvador](brazil/salvador) og São Luís sammen på ca. 2 timer og 5 minutter. Desember er den dyreste måneden å fly til Salvador og São Luís, og juli er det også til São Luís, porten til [Lençóis Maranhenses](brazil/lencois-maranhenses)."
    ]
   },
   {
-   "title": "Velg en innenriksetappe",
+   "title": "Flyplasser, bagasje og omstigninger",
    "paragraphs": [
-    "LATAM annonserer ruten Rio–São Paulo. Sammenlign alle billettvilkårene, bagasje og faktiske flyplasser med bakketransporten til hotellet. En annonsert fra-pris er et holdepunkt når du sammenligner billetter på bestemte datoer. Et morgenfly mellom byer etterfulgt av et langdistansefly på separat billett gjør begge reisene utsatt ved forsinkelse.",
-    "I Embraturs flyplasstabeller ligger Congonhas rundt 10 km fra São Paulo og Guarulhos rundt 25 km. For Rio er omtrentlige avstander 2 km for Santos Dumont og 20 km for Galeão. Bruk faktisk reise til hotellet når du sammenligner fly."
+    "Rio og São Paulo har to flyplasser hver, så les koden på hver eneste billett. Langdistanseflyene bruker Galeão (GIG) i Rio, ca. 20 km fra sentrum, og Guarulhos (GRU) i São Paulo, ca. 25 km utenfor byen. Pendelflyene mellom byene bruker Santos Dumont (SDU), ca. 2 km fra sentrum av Rio, og Congonhas (CGH), ca. 10 km fra sentrum av São Paulo, begge nær hotellene i [overnattingsguiden](brazil/where-to-stay-brazil) vår.",
+    "Etter ANACs passasjerregler gir hver innenriksbillett rett til minst 10 kg håndbagasje uten tillegg, innenfor målene hvert flyselskap fastsetter. Innsjekket bagasje er en egen tjeneste som flyselskapet kan ta betalt for, så sammenlign priser med bagasjen inkludert. Hvis et fly er forsinket, skylder flyselskapet deg kommunikasjonsmidler etter 1 time, mat etter 2 timer og, etter 4 timer, hotell og transport dit hvis du må overnatte.",
+    "Bagasje som flys inn fra Tyskland blir ikke sjekket gjennom til et innenriksfly: du henter den på den første brasilianske flyplassen og sjekker den inn på nytt. Ha med passet til innsjekking på innenriksfly. Hvis passet er stjålet, kan du fly innenlands med et annet legitimasjonsbevis med bilde eller en politianmeldelse."
    ]
   },
   {
-   "title": "Velg transport i Rio etter etappen",
+   "title": "Rio de Janeiro: Galeão, Santos Dumont og metroen",
    "paragraphs": [
-    "Giro fra MetrôRio er et personlig reisekort. På metroen markerer rosa skilt vognene som er forbeholdt kvinner på tog og plattformer. Ved henting på Santos Dumont eller Galeão, avtal møtested før du forlater ankomsthallen. Sjekk registreringsnummer og sjåfør mot bestillingen før du setter deg inn. Britiske myndigheter fraråder å praie taxi på gaten. Bruk en godkjent taxiskranke på flyplassen eller bestill via den offisielle appen.",
-    "Til sammenligning koster BRT-bussen mellom Galeão og Vicente de Carvalho R$5. Vicente de Carvalho har overgang til metrolinje 2. Enkeltbillett på metroen koster R$7,90. Med det svarte Jaé-kortet eller Jaé-appen blir kombinasjonsprisen ved bytte på Vicente de Carvalho R$9,70. MetrôRio oppgir en overgangsfrist på 120 minutter."
+    "For turer til og fra Galeão anbefaler Canada å bruke bare godkjente drosjer, anerkjente skyss-tjenester eller en transport hotellet ordner, og å unngå kollektivtransport, særlig busser. Ta den forhåndsbetalte drosjen: kjøp en kupong i skranken i ankomsthallen til den prisen som er fastsatt i byens tabell for 2026, pluss eventuell bomavgift. Den høyere tariff 2, i parentes, gjelder fra 21:00 til 06:00 mandag til lørdag og hele døgnet på søndager og helligdager. Santos Dumont og busstasjonen Novo Rio har samme ordning:",
+    "| Til | Fra Galeão | Fra Santos Dumont | Fra busstasjonen Novo Rio |\n| --- | ---: | ---: | ---: |\n| Botafogo | R$101 (R$120) | R$47 (R$56) | R$45 (R$53) |\n| Copacabana | R$122–124 (R$145–148) | R$54–56 (R$64–66) | R$60–63 (R$71–74) |\n| Ipanema | R$124 (R$148) | R$68 (R$80) | R$63 (R$74) |",
+    "I Copacabana avhenger prisen av hvilken side av Rua República do Peru du bor på. Fra Galeão koster kupongen til Novo Rio, for bussen til Paraty, R$81 (R$96).",
+    "I byen er metroen den enkleste måten å komme seg langs kysten på. Linje 1 går fra sentrum via Botafogo til Copacabana og Ipanema, og linje 4 går videre til Leblon, fra 05:00 til midnatt mandag til lørdag og fra 07:00 til 23:00 på søndager og helligdager. En tur koster R$7,90: hold et kontaktløst Visa-, Mastercard- eller Elo-kort eller en telefon mot leseren i porten, eller kjøp et Giro-kort (R$11,90, med R$4 i depositum). Hvert tog har en egen vogn for kun kvinner hele dagen, merket med rosa. Fra Santos Dumont går sporvognen VLT inn til sentrum for R$5, samme pris som bybussen. Bruk bussene med måte: tyverier og vold forekommer på Rios bybusser, særlig i rushtiden."
    ]
   },
   {
-   "title": "Bestill transport til avsides steder som en egen etappe",
+   "title": "São Paulo: Guarulhos, Congonhas og metroen",
    "paragraphs": [
-    "For en Pantanal-lodge, be om nøyaktig flyplass for henting, siste mulige ankomst, siste vei- eller båtetappe og returtransport. For en elvetur fra Manaus, be om navnene på vannveiene og overnattingsstedet. Britiske myndigheter fraråder unødvendige reiser på deler av elvenettet i Amazonas. En rute som bare heter Amazonas, mangler de avgjørende detaljene.",
-    "Paraty ligger omtrent 240 km fra Rio på vei og rundt 300 km fra São Paulo. Costa Verde kjører fra Rio og Reunidas Paulista fra São Paulo, ifølge ICMBio med flere avganger daglig hos begge. Reunidas oppgir egne laveste kampanjepriser for hver retning. Velg dato på operatørens nettside for å finne avgang og pris som kan bestilles."
+    "Guarulhos har sin egen stasjon, Aeroporto–Guarulhos, på CPTMs linje 13-Jade. Gratis skyttelbusser og den gratis personbanen AeroGRU knytter den til de tre terminalene, ca. 10 minutter til terminal 3. Togene går fra 04:00 til midnatt, og til 01:00 på lørdager: flytoget (Expresso Aeroporto) går hver time fra 05:00 til midnatt, hver halve time på søndager, til Brás, Luz og Palmeiras-Barra Funda, mens vanlige tog ender på Engenheiro Goulart for linje 12. På Luz bytter du til metrolinje 1 inne på stasjonen, siden området rundt Luz, der narkotikamiljøet Cracolândia holder til, er blant stedene der besøkende oftest blir ranet. Den enkle QR-billetten, **R$5,40** per tur på metroen og CPTM, selges i billettkontorer, automater, i TOP-appen og på WhatsApp. Kontorene gir bare vekslepenger opp til R$20, så ha med småsedler.",
+    "Bussene til Airport Bus Service går fra terminal 2 og 3 til Congonhas, ca. 1 time og 10 minutter unna, og til Rua da Consolação og hotellene rundt Avenida Paulista, ca. 1 time og 20 minutter unna. Prisene starter på R$39,90, og er R$50,75 på de fleste avgangene som er oppført. Kjøp i skranken, på nett eller av sjåføren, gjerne med kort. Drosjene drives av Guarucoop, kooperativet som har flyplassens konsesjon, til faste priser fra skrankene i ankomsthallene i alle tre terminalene, 24 timer i døgnet, og kan betales med kreditt- eller debetkort. Spør etter prisen til adressen din i skranken.",
+    "Fly fra Rio lander på Congonhas, der en tunnel leder fra terminalen til stasjonen Aeroporto de Congonhas på monorail-linje 17-Ouro, åpen fra 06:00 til 22:00 mandag til lørdag. Ta tre stopp til Campo Belo, bytt til linje 5-Lilás mot Santa Cruz og ta linje 1 nordover til Paraíso, utgangspunktet i [São Paulo-guiden](brazil/sao-paulo) vår. På søndager og sent på kvelden bør du ta drosje: São Paulos taksametre starter på R$6,55 og legger til R$4,80 per kilometer, og kilometerprisen stiger med 30 % fra 20:00 til 06:00 mandag til lørdag og hele døgnet på søndager og helligdager."
+   ]
+  },
+  {
+   "title": "Salvador, Manaus, Florianópolis og Iguaçu fra flyplassen",
+   "paragraphs": [
+    "**Salvador.** En gratis skyttelbuss går hvert 10. til 15. minutt fra terminalen til metrostasjonen Aeroporto, 4 minutter unna, og en metrotur koster R$4,10. Barra, bydelen du bør bo i, har ingen stasjon, så ta drosje fra flyplassen: taksametret starter på R$6,47 og legger til R$3,23 per kilometer, eller R$4,52 med den høyere takstklassen bandeira 2.",
+    "**Manaus og Florianópolis.** Manaus har ingen metro: ta drosje eller en app-skyss fra Eduardo Gomes-flyplassen, og bestill et lodge ved elven før flyturen, siden lodgenes varebiler og båter forlater sentrum av Manaus om morgenen, slik [Manaus-guiden](brazil/manaus) forklarer. I Florianópolis går buss 431 fra flyplassen til TICEN, terminalen i sentrum, fra 06:47 til 00:01 på hverdager, for R$7,70 med QR-kode eller Pix (sjåførene tar ikke kontanter). Det finnes også en drosjeholdeplass som er åpen 24 timer i døgnet og merkede Uber-hentepunkter.",
+    "**Foz do Iguaçu.** Bybuss 120 går fra bybussterminalen forbi flyplassen til porten til den brasilianske parken, og Tancredo Neves-broen til Puerto Iguazú i Argentina er åpen 24 timer i døgnet for biler. Stopp ved begge grenseposter. Canada fraråder reiser som ikke er nødvendige innenfor 20 km fra grensen til Paraguay, noe som omfatter Foz, så [Foz do Iguaçu-guiden](brazil/foz-do-iguacu) vår legger opp til å se de brasilianske fossene som en dagstur fra den argentinske siden.",
+    "**Pantanal og sanddynene.** Lodgen bestemmer hentingen: Jaguar Experience henter gjester på Cuiabá-flyplassen eller på hotellet deres, og den delte transporten til Pantanal Discovery forlater Campo Grande klokken 08:30, så lander du dagen før eller bestiller den private transporten. Fra São Luís til Barreirinhas eller Santo Amaro er det ca. tre og en halv time på asfalterte veier, med privat eller delt transport eller rutebuss."
+   ]
+  },
+  {
+   "title": "Ekspressbusser: Paraty og São Paulo",
+   "paragraphs": [
+    "Paraty er det ene stedet på rutene våre der bussen er det åpenbare valget: ca. 240 km fra Rio via kystveien BR-101 og 300 km fra São Paulo. Costa Verde kjører tolv busser om dagen fra Rios terminal Novo Rio, klokken 04:00, 05:15, 07:00, 08:00, 09:00, 11:00, 12:00, 14:00, 16:00, 18:00, 20:00 og 21:00, og tolv tilbake fra Paraty mellom 02:20 og 21:30. En enkeltbillett koster **R$79,20** med terminalavgiften, og en tur-retur-billett kjøpt i samme kjøp koster R$143,45, på selskapets nettsted eller på terminalene. Fra São Paulo kjører Reunidas Paulista flere busser om dagen, med priser fra R$104,94 til Paraty og fra R$100,13 tilbake.",
+    "[Paraty-guiden](brazil/paraty) tar for seg selve byen. Mellom de to storbyene kjører 1001 busser mellom Rios terminal Novo Rio og Tietê i São Paulo. Tidlig i desember 2026 oppførte selskapets eget nettsted Tietê til Novo Rio til R$129,99, eller R$89,99 på tilbud, men flyet er fortsatt det raskeste valget.",
+    "På busser mellom delstatene lar ANTT, den føderale myndigheten for landtransport, deg ha med opptil 30 kg bagasje gratis i bagasjerommet, høyst én meter på den lengste siden, pluss 5 kg på bagasjehyllen, med kvittering for hver bagasjeenhet i bagasjerommet. Utenlandske passasjerer viser frem passet. Billettene legges ut for salg minst 30 virkedager i forveien, så bestill tidlig til lange helger."
+   ]
+  },
+  {
+   "title": "Drosjer og skyss-apper",
+   "paragraphs": [
+    "Skyss-apper som Uber er utbredt i Brasil, og de er den enkleste måten å komme hjem på om natten. Storbritannia advarer mot ekspresskidnappinger, overfall og ran i drosjer uten tillatelse og i biler med falske kontoer i skyss-apper, og fraråder å vinke inn en drosje på gaten. De fleste flyplasser har skranker for godkjente drosjer. På flyplassene bør du ignorere sjåfører som kommer bort til deg og sier at de kjører for en app.",
+    "Registrerte drosjer har røde registreringsskilt og taksameter, og i Rio er de fleste gule med en blå stripe. Unngå å betale drosjer med kort: beløpet som tastes inn i drosjens kortterminal er av og til feil, sjelden til passasjerens fordel, så betal kontant eller sjekk skjermen før du holder kortet mot terminalen. Motorsykkeldrosjer bør unngås på grunn av ulykkesrisikoen. [Pengeguiden](brazil/money-brazil) vår tar for seg kortterminalene."
+   ]
+  },
+  {
+   "title": "Bilkjøring: førerkort, alkohol og veiene",
+   "paragraphs": [
+    "En leiebil passer bedre til Costa Verde eller en landevei i Pantanal enn til byene, der trafikk og parkering gjør drosje og metro enklere. Reglene for førerkortet ditt avhenger av passet ditt: britiske sjåfører kan bruke et britisk førerkort med bilde (et gammelt førerkort på papir krever det internasjonale førerkortet fra 1968, kjøpt før du reiser fra Storbritannia). Canadiere kan kjøre på førerkortet sitt i opptil 180 dager og bør ha med et internasjonalt førerkort. Tyskland sier at et tysk førerkort sammen med passet er nok, og anbefaler i tillegg et internasjonalt førerkort eller en bekreftet portugisisk oversettelse. Etter 180 dager kreves et brasiliansk førerkort.",
+    "Brasil tolererer ikke alkohol bak rattet. Etter trafikkloven koster kjøring i påvirket tilstand en bot på ti ganger satsen på R$293,47 som gjelder de mest alvorlige lovbruddene, altså R$2 934,70. I tillegg kommer kjøreforbud i 12 måneder, og Storbritannia advarer om at promillekjøring også kan gi opptil tre års fengsel. Politikontroller er vanlige, dag og natt. Noen motorveier har bompenger, som kan betales kontant i bomstasjonene.",
+    "Canada beskriver veiene som generelt gode i de store byene og på de føderale hovedveiene som forbinder dem, og som ofte dårlig vedlikeholdt i landlige områder, med hull i veien, ikke-asfalterte strekninger, dårlig belysning og ras. Reis på vei, enten med bil eller buss, i dagslys: Frankrike fraråder veireiser om natten, også på de lange veiene til Paraty, og Tyskland fraråder landeveisreiser og nattbusser i nordøst. I byene forekommer det bilran ved lyskryss og i tunneler. Hold deg til hovedveiene og sjekk at navigasjonsappen ikke fører deg gjennom en favela. Etter en ulykke ringer du politiet på 190 med en gang og lar bilen stå der den er til politiet har registrert ulykken."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Ligger togstasjonen inne i terminal 3 på Guarulhos?",
-   "a": "Stasjonen ligger nær parkeringen ved terminal 1. Fra terminal 3 tar du automatbanen eller flyplassens skyttelbuss til stasjonen."
+   "q": "Hvordan kommer jeg meg fra Galeão-flyplassen til Copacabana?",
+   "a": "Etter byens tabell for 2026 kjøper du en forhåndsbetalt drosjekupong i skranken i ankomsthallen: R$122–124, eller R$145–148 fra 21:00 til 06:00 og på søndager og helligdager. Canada fraråder kollektivtransport, særlig busser, til og fra Galeão."
   },
   {
-   "q": "Kan jeg gå ut fra at begge flyene i São Paulo bruker Guarulhos?",
-   "a": "Les flyplassen på hver billett. Congonhas og Guarulhos er to forskjellige flyplasser."
+   "q": "Bør jeg fly eller ta bussen mellom Rio og São Paulo?",
+   "a": "Fly. Santos Dumont til Congonhas tar ca. 1 time og 10 minutter med GOL, LATAM eller Azul, som regel R$274–654 én vei, og begge flyplassene ligger nær sentrum. Bussene til 1001 mellom Novo Rio og terminalen Tietê koster R$129,99, eller R$89,99 på tilbud, på selskapets eget nettsted."
   },
   {
-   "q": "Kan jeg bruke morgenen til sightseeing før bybytte?",
-   "a": "Bare etter å ha beregnet utsjekking, begge flyplassturene, bagasje og faktisk avgangstid. Legg tidsbestemte besøk til en hel dag i byen."
+   "q": "Hvordan kommer jeg fra Guarulhos-flyplassen inn til São Paulo?",
+   "a": "Ta den gratis skyttelbussen eller personbanen AeroGRU til stasjonen Aeroporto–Guarulhos og CPTM-toget til Luz, og deretter metroen, alt på én enkeltbillett til R$5,40 QR. Bussene til Airport Bus Service går til Congonhas og hotellene ved Avenida Paulista fra R$39,90, og Guarucoop-drosjene har skranker i ankomsthallene."
   },
   {
-   "q": "Hvordan velger jeg elvetransport fra Manaus?",
-   "a": "Be om navn på alle vannveiene og sammenlign ruten du får med ditt lands regionale reiseråd før du betaler."
+   "q": "Kan jeg bruke Uber i Brasil?",
+   "a": "Ja, skyss-apper som Uber er utbredt. Bestill i den offisielle appen, sjekk at bilen og sjåføren stemmer med bestillingen, og vink aldri inn en drosje på gaten."
+  },
+  {
+   "q": "Er langdistansebussene i Brasil trygge?",
+   "a": "Canada kaller bussene mellom byene generelt pålitelige hvis du bruker et anerkjent selskap, men det skjer jevnlig bussulykker."
+  },
+  {
+   "q": "Kan jeg kjøre bil i Brasil med utenlandsk førerkort?",
+   "a": "I opptil 180 dager. Et britisk førerkort med bilde godtas, Canada anbefaler å ha med et internasjonalt førerkort, og Tyskland anbefaler et internasjonalt førerkort eller en bekreftet oversettelse. Alkohol bak rattet tolereres ikke."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "GRU Airport",
-   "supports": "Plasseringen av togstasjonen og skytteltransport til hver terminal på Guarulhos."
+   "label": "KAYAK Brazil: Santos Dumont til Congonhas",
+   "supports": "Typiske priser én vei R$274-654 (avlest 2. desember 2026, delt med de andre Brasil-guidene), direktefly med GOL, LATAM og Azul, gjennomsnittlig flytid 1 t 09 min."
   },
   {
-   "label": "LATAM Airlines",
-   "supports": "LATAM annonserer ruten Rio de Janeiro–São Paulo og en fra-pris."
+   "label": "KAYAK Brazil: Congonhas til Salvador",
+   "supports": "Direkte med LATAM, GOL og Azul, gjennomsnitt 2 t 25 min, typiske tur-retur-priser R$970-1,530."
   },
   {
-   "label": "MetrôRio",
-   "supports": "Drift av metroen, Giro-kort og kvinnevogner."
+   "label": "KAYAK Brazil: Santos Dumont til Salvador",
+   "supports": "Direkte med LATAM, gjennomsnitt 2 t, typiske tur-retur-priser R$995-1,710."
   },
   {
-   "label": "Canadas utenriksdepartement",
-   "supports": "Sikkerhet og transport: råd om reiser til og fra Rios internasjonale flyplass."
+   "label": "KAYAK Brazil: São Paulo til Salvador",
+   "supports": "Desember er den dyreste måneden på ruten."
   },
   {
-   "label": "Det britiske utenriksdepartementet (FCDO)",
-   "supports": "Navngitte elvestrekninger der alle unødvendige reiser frarådes, og steder med rapporterte tyverier i byen."
+   "label": "KAYAK Brazil: São Paulo til Foz do Iguaçu",
+   "supports": "Typiske tur-retur-priser R$799-1,494, direkte med LATAM, Azul og GOL, gjennomsnittlig direkte flytid 1 t 45 min."
   },
   {
-   "label": "Embratur",
-   "supports": "MASP, Ibirapuera, Liberdade, mathallen, oppførte flyplasser og årstidene i São Paulo."
+   "label": "KAYAK Brazil: Rio de Janeiro til Foz do Iguaçu",
+   "supports": "Direktefly med GOL og LATAM, gjennomsnittlig direkte flytid 2 t 15 min."
   },
   {
-   "label": "Embratur",
-   "supports": "Landskap, kystnære bydeler, museer, gatemat og flyplasser i Rio."
+   "label": "KAYAK Brazil: São Paulo til Manaus",
+   "supports": "Tur-retur-fly koster vanligvis R$1,446–2,440, direkte med LATAM, Azul og GOL fra Guarulhos, gjennomsnittlig flytid 3 t 53 min."
   },
   {
-   "label": "Embratur",
-   "supports": "Utflukter i våtmarkene, dyreliv, retter og overnattingsmuligheter."
+   "label": "KAYAK Brazil: Rio de Janeiro til Manaus",
+   "supports": "Direktefly fra Galeão med GOL og LATAM, gjennomsnittlig flytid 4 t 05 min."
   },
   {
-   "label": "Metrô de São Paulo",
-   "supports": "Enkeltbillett med QR-kode for metro og lokaltog i São Paulo."
+   "label": "KAYAK Brazil: São Paulo til Cuiabá",
+   "supports": "Tur-retur-fly koster vanligvis R$732–1,322, direkte med Azul, LATAM og GOL, gjennomsnittlig flytid 2 t 18 min."
   },
   {
-   "label": "RIOgaleão",
-   "supports": "Pris på BRT-bussen fra Galeão og bytte ved Vicente de Carvalho."
+   "label": "KAYAK Brazil: São Paulo til Campo Grande",
+   "supports": "Tur-retur-fly koster vanligvis R$700–1,314, direkte med LATAM, GOL og Azul, gjennomsnittlig flytid 1 t 46 min."
   },
   {
-   "label": "MetrôRio og AGETRANSP",
-   "supports": "Enkeltpris på metro og kombinert BRT-pris, betalingsvilkår og overgangstid."
+   "label": "KAYAK Brazil: São Paulo til São Luís",
+   "supports": "Tur-retur-reiser koster normalt R$1,100-1,926, direkte med LATAM, Azul og ett selskap til, gjennomsnitt 3 t 25 min, desember og juli er de dyreste månedene."
   },
   {
-   "label": "ICMBio",
-   "supports": "Omtrentlige avstander og ordinære bussruter fra Rio og São Paulo til Paraty."
+   "label": "KAYAK Brazil: Rio de Janeiro til São Luís",
+   "supports": "Tur-retur-reiser koster normalt R$1,092-1,809, direkte med GOL og LATAM, gjennomsnitt 3 t 17 min, desember og juli er de dyreste månedene."
   },
   {
-   "label": "Aerom",
-   "supports": "Driftsmelding 24. november 2026: gratis AeroGRU-bane til de tre terminalene og togstasjonen, samt omtrentlig reisetid til terminal 3."
+   "label": "KAYAK Brazil: Salvador til São Luís",
+   "supports": "Direkte med GOL, gjennomsnitt 2 t 05 min."
   },
   {
-   "label": "Companhia Paulista de Trens Metropolitanos",
-   "supports": "Publiserte stopp for Expresso Aeroporto etter retning, med overgang til flyplassbuss og automatbane."
+   "label": "KAYAK Brazil: São Paulo til Florianópolis",
+   "supports": "Tur-retur-fly koster vanligvis R$528–1,129, direkte med LATAM, GOL og Azul, gjennomsnittlig flytid 1 t 14 min."
   },
   {
-   "label": "Jaé",
-   "supports": "Overgangsrabatter krever svart kort eller Jaé-appen. Kort for sporadisk bruk gir ikke overgang til kommunal fellestakst."
+   "label": "KAYAK Brazil: Rio de Janeiro til Florianópolis",
+   "supports": "Direktefly fra Galeão med GOL og LATAM, gjennomsnittlig flytid 1 t 40 min."
+  },
+  {
+   "label": "France Diplomatie: sikkerhetsråd for Brasil",
+   "supports": "Veier: ikke reis om natten eller i dårlig vær, foretrekk fly på lange avstander. Rios metro er trygg, bussene mindre. Drosjer: sjekk beløpet på betalingsterminalen. Motorsykkeldrosjer frarådes. Paraty har akseptabel sikkerhet, men lange reiser og et usikkert veinett, unngå bilkjøring om natten. Etter en ulykke ring 190 uten å flytte kjøretøyet."
+  },
+  {
+   "label": "Agência Gov (den føderale regjeringens nyhetsbyrå): ANACs regler for håndbagasje",
+   "supports": "ANACs resolusjon 400 av 2016: opptil 10 kg håndbagasje uten ekstra kostnad, flyselskapene fastsetter målene og kan ta betalt for overvekt, flyselskapene tillater vanligvis også en personlig gjenstand."
+  },
+  {
+   "label": "ANACs resolusjon 400 (kopi utgitt av Procon Goiás)",
+   "supports": "Art. 13: innsjekket bagasje er en tilleggsavtale som flyselskapet tilbyr, art. 14: minst 10 kg håndbagasje, art. 27: bistand etter 1 time (kommunikasjon), 2 timer (mat) og 4 timer (overnatting hvis natten må tilbringes der, og transport)."
+  },
+  {
+   "label": "Tysklands utenriksdepartement: reise- og sikkerhetsråd for Brasil",
+   "supports": "Bagasje fra Tyskland må hentes på den første brasilianske flyplassen og sjekkes inn på nytt til et innenriksfly, bompenger kan betales kontant, tysk førerkort sammen med pass er tilstrekkelig, internasjonalt førerkort eller bekreftet portugisisk oversettelse anbefales, ingen landeveisreiser om natten, unngå nattbusser i nordøst."
+  },
+  {
+   "label": "UK FCDO: sikkerhet og trygghet",
+   "supports": "Skyss-apper som Uber er utbredt, ikke vink inn drosjer på gaten, godkjente drosjeskranker på de fleste flyplasser, falske sjåfører i skyss-apper, særlig på flyplasser, bestill i den offisielle appen, vent på et trygt sted, sjekk registreringsnummer og sjåfør, innenriksfly er mulig med legitimasjon med bilde eller en politianmeldelse etter passtyveri, britisk førerkort med bilde, internasjonalt førerkort fra 1968 for førerkort på papir, brasiliansk førerkort etter 180 dager, straff for promillekjøring opptil 3 års fengsel, bilran ved lyskryss og i tunneler, GPS-ruter og favelaer."
+  },
+  {
+   "label": "UK FCDO: regionale risikoer",
+   "supports": "Tyverier i São Paulo rundt Luz stasjon, der Cracolândia ligger."
+  },
+  {
+   "label": "Global Affairs Canada: Brasil",
+   "supports": "Rios internasjonale flyplass: godkjente drosjer, anerkjente skyss-tjenester eller hotelltransport, unngå kollektivtransport, særlig busser, lommetyveri i metroen, tyveri og vold på Rios bybusser, busser mellom byene er generelt pålitelige med et anerkjent selskap, bussulykker skjer jevnlig, registrerte drosjer med røde skilt og taksameter, Rios drosjer er gule med en blå stripe, unngå å betale med kort, canadisk førerkort gyldig i 180 dager, ha med et internasjonalt førerkort, null toleranse for promillekjøring, politikontroller dag og natt, veiforhold, råd om 20 km fra grensen til Paraguay."
+  },
+  {
+   "label": "Rio de Janeiros transportsekretariat: resolusjon 3898 (kopi fra Normas Brasil)",
+   "supports": "Tabeller for forhåndsbetalt drosje fra 11. januar 2026 på Galeão, Santos Dumont, Jacarepaguá, Novo Rio og Píer Mauá, kupong kjøpt i skranken, bompenger kommer i tillegg. Fra Galeão: Botafogo R$101/120, Copacabana R$124/148 og R$122/145, Ipanema R$124/148, Novo Rio R$81/96, Santos Dumont R$90/106. Fra Santos Dumont: Botafogo R$47/56, Copacabana R$56/66 og R$54/64, Ipanema R$68/80. Fra Novo Rio: Botafogo R$45/53, Copacabana R$60/71 og R$63/74, Ipanema R$63/74."
+  },
+  {
+   "label": "Rio de Janeiros transportsekretariat: resolusjon 3893 (kopi fra Normas Brasil)",
+   "supports": "Drosjetariff II fra 21:00 til 06:00 mandag til lørdag og på søndager og helligdager når som helst."
+  },
+  {
+   "label": "MetrôRio: priser og betaling",
+   "supports": "Enkeltbillett R$7.90 på linje 1, 2 og 4 (dekret 50.208 beholder den fra 12. april 2026), kontaktløse Visa-, Mastercard- og Elo-kort og NFC-enheter i portene, Giro-kort R$11.90 (R$4 i depositum, R$7.90 i saldo), QR-billetter."
+  },
+  {
+   "label": "MetrôRio: ofte stilte spørsmål",
+   "supports": "Linje 1, 2 og 4 går mandag til lørdag 05:00-00:00, søndager og helligdager 07:00-23:00, vogner for kun kvinner hele dagen etter delstatsloven 11.143 av 23. mars 2026, merket med rosa, den andre vognen mot Zona Sul."
+  },
+  {
+   "label": "MetrôRio: linjer og stasjoner",
+   "supports": "Linje 1 fra sentrum via Largo do Machado og Botafogo til Copacabana og General Osório, linje 4 til Leblon."
+  },
+  {
+   "label": "VLT Carioca",
+   "supports": "Enkeltbillett R$5.00, linjer fra Santos Dumont til sentrum."
+  },
+  {
+   "label": "Rio Ônibus (sammenslutningen av bussoperatører i Rio de Janeiro): billettpris",
+   "supports": "Billettpris for kommunale busser R$5.00."
+  },
+  {
+   "label": "GRU Airport: tog",
+   "supports": "Stasjonen Aeroporto–Guarulhos på CPTMs linje 13-Jade, knyttet ved Engenheiro Goulart til linje 12 (Tatuapé, Brás) og flytoget til Luz, søndag til fredag 04:00-00:00, lørdag 04:00-01:00, adkomst nær parkeringshuset ved terminal 1, gratis overgang CPTM–T1–T3 og CPTM–T2."
+  },
+  {
+   "label": "GRU Airport: busser",
+   "supports": "Airport Bus Service-linjer til Congonhas, Barra Funda, Tietê og hotellrunden ved Avenida Paulista, fra bussterminalen ved terminal 2, skranker og selvbetjeningsautomater."
+  },
+  {
+   "label": "GRU Airport: drosje",
+   "supports": "Guarucoop, drosjekooperativet i Guarulhos med enerett på flyplassen, faste priser, tospråklig personale, skranker i ankomsthallene, 24 timer i døgnet."
+  },
+  {
+   "label": "Airport Bus Service: spørsmål",
+   "supports": "Linjer Guarulhos–hotellrunden ved Avenida Paulista via República, Congonhas, Tietê, Barra Funda og Tatuapé, billetter på nett, i skranker eller av sjåføren, kreditt- og debetkort på alle linjer."
+  },
+  {
+   "label": "Aerom: oppdatering om AeroGRU",
+   "supports": "Gratis personbane som knytter stasjonen Aeroporto-Guarulhos til alle tre terminalene, ca. 10 minutter fra stasjonen til terminal 3."
+  },
+  {
+   "label": "Companhia Paulista de Trens Metropolitanos: stopp for Expresso Aeroporto",
+   "supports": "Expresso Aeroporto fra Aeroporto-Guarulhos med stopp på Guarulhos-CECAP, Brás, Luz og Palmeiras-Barra Funda: hver time 05:00-00:00 på hverdager, lørdager og helligdager, hvert 30. minutt på søndager."
+  },
+  {
+   "label": "Metrô de São Paulo: billetter",
+   "supports": "Enkel QR-billett R$5.40, én reise, metro og CPTM, selges i billettkontorer, automater, TOP-appen, WhatsApp, Google Wallet og butikker, vekslepenger opp til R$20 i kontorer og R$10 i automater."
+  },
+  {
+   "label": "Metrô São Paulo: stasjonen Paraíso",
+   "supports": "Overgang mellom linje 1 og 2, åpen 04:40-00:00."
+  },
+  {
+   "label": "Metrô São Paulo: stasjonen Aeroporto de Congonhas",
+   "supports": "Stasjon på linje 17-Ouro knyttet til flyplassen med tunnel, 06:00-22:00 mandag til lørdag, neste stasjon Campo Belo."
+  },
+  {
+   "label": "Metrô São Paulo: linje 17-Ouro",
+   "supports": "Monorail i overgangsdrift mandag til lørdag 06:00-22:00, stasjoner i rekkefølge Morumbi, Chucri Zaidan, Vila Cordeiro, Campo Belo, Vereador José Diniz, Brooklin Paulista, Aeroporto de Congonhas, Washington Luís."
+  },
+  {
+   "label": "Metrô São Paulo: stasjonen Campo Belo",
+   "supports": "Stasjon på linje 17-Ouro med overgang til linje 5-Lilás."
+  },
+  {
+   "label": "Metrô São Paulo: stasjonen Santa Cruz",
+   "supports": "Stasjon på linje 1-Azul med gratis overgang til linje 5-Lilás."
+  },
+  {
+   "label": "São Paulo rådhus: drosjetakster",
+   "supports": "Fra 11. august 2025: startpris R$6.55, R$4.80 per km, bandeira 2 legger til 30 % fra 20:00 til 06:00 mandag til lørdag og hele døgnet på søndager og helligdager."
+  },
+  {
+   "label": "Metrô Bahia: stasjonen Aeroporto",
+   "supports": "Gratis skyttelbuss mellom flyplassen og stasjonen Aeroporto hvert 10. minutt i rushtiden og hvert 15. ellers, 4 minutter til stasjonen, metropris R$4.10 betales på stasjonen."
+  },
+  {
+   "label": "A Tarde: drosjetakster i Salvador (januar 2026)",
+   "supports": "Startpris R$6.47, bandeira 1 R$3.23 per km, bandeira 2 R$4.52 per km."
+  },
+  {
+   "label": "Anavilhanas Jungle Lodge: priser for 2027 (PDF)",
+   "supports": "Henting 08:30 på hoteller i sentrum, ingen avganger fra Manaus etter 16:00."
+  },
+  {
+   "label": "Amazon Brasil: Adventure Tour 3 dager, 2 netter",
+   "supports": "Transport kl. 07:45 til havnen Ceasa og hurtigbåt over Meeting of the Waters."
+  },
+  {
+   "label": "Consórcio Fênix: flyplassbuss 431",
+   "supports": "Flyplassen–TICEN, R$7.70 med QR-kode eller Pix, R$7.20 med turistkort, avganger fra flyplassen på hverdager 06:47 til 00:01."
+  },
+  {
+   "label": "Consórcio Fênix: betaling av billettpris",
+   "supports": "Kontanter tas ikke lenger imot om bord på kommunale busser."
+  },
+  {
+   "label": "Floripa Airport: slik kommer du deg hit",
+   "supports": "Drosjeholdeplass åpen 24 timer i døgnet, merkede Uber-hentepunkter."
+  },
+  {
+   "label": "Urbia+Cataratas: generell informasjon",
+   "supports": "Buss linje 120 Parque Nacional–Aeroporto fra bybussterminalen (TTU) til parken."
+  },
+  {
+   "label": "Argentinas regjering: grensesenteret Iguazú",
+   "supports": "Tancredo Neves-broen mellom Puerto Iguazú og Foz do Iguaçu, privatbiler 24 timer i døgnet, langdistansebusser."
+  },
+  {
+   "label": "Jaguar Experience: ofte stilte spørsmål",
+   "supports": "Fly til Cuiabá (CGB), henting på flyplassen eller på et hotell i Cuiabá."
+  },
+  {
+   "label": "Pantanal Discovery: Jungle Lodge-tur",
+   "supports": "Daglig delt henting kl. 08:30 i Campo Grande, privat transport anbefales for ankomster etter 09:00."
+  },
+  {
+   "label": "ICMBio: Plano de Uso Público, PARNA dos Lençóis Maranhenses (2022)",
+   "supports": "São Luís er den nærmeste kommersielle flyplassen, ca. 3:30 t på asfalterte veier avhengig av inngangsporten."
+  },
+  {
+   "label": "Enjoy Maranhão: slik kommer du til Atins",
+   "supports": "São Luís–Barreirinhas med privat transport, delt transport eller rutebuss."
+  },
+  {
+   "label": "ICMBio: slik kommer du til Paraty",
+   "supports": "Ca. 240 km fra Rio via BR-101 gjennom Mangaratiba og Angra dos Reis og 300 km fra São Paulo, faste bussruter fra begge byene."
+  },
+  {
+   "label": "Costa Verde Transportes: linjer og tider",
+   "supports": "Rio–Paraty-avganger fra Rio kl. 04:00, 05:15, 07:00, 08:00, 09:00, 11:00, 12:00, 14:00, 16:00, 18:00, 20:00 og 21:00, fra Paraty tolv om dagen, 02:20 til 21:30."
+  },
+  {
+   "label": "Costa Verde Transportes: priser",
+   "supports": "Rio x Parati R$79.20 med terminalavgift, R$143.45 tur-retur i samme kjøp, salg på terminalene og på nettstedet."
   },
   {
    "label": "Reunidas Paulista",
-   "supports": "Laveste kampanjepriser fra São Paulo til Paraty og tilbake, oppgitt separat for hver retning, samt bestilling etter dato."
+   "supports": "Priser fra R$104.94 São Paulo til Paraty og fra R$100.13 tilbake."
   },
   {
-   "label": "GOV.UK – sikkerhet i Brasil",
-   "supports": "Forholdsregler for taxi og apptransport: ingen praiing på gaten, godkjente flyplasskranker, offisiell app og kontroll av registreringsnummer og sjåfør."
+   "label": "ANTT: passasjerenes rettigheter og plikter (hefte fra 2021)",
+   "supports": "Busser mellom delstatene: opptil 30 kg gratis i bagasjerommet (300 dm³, maks. 1 m i én retning), opptil 5 kg på bagasjehyllen, kvitteringer for innsjekket bagasje, utlendinger legitimerer seg med pass, billetter legges ut for salg minst 30 virkedager før reisen."
+  },
+  {
+   "label": "Brasils trafikklov (lov 9.503), Planalto",
+   "supports": "Art. 165: kjøring i påvirket tilstand, svært alvorlig lovbrudd, bot multiplisert med ti og 12 måneders suspensjon, art. 258: svært alvorlig lovbrudd R$293.47."
+  },
+  {
+   "label": "Embratur: Rio de Janeiro",
+   "supports": "Flyplasser: Santos Dumont ca. 2 km og Galeão ca. 20 km fra byen."
+  },
+  {
+   "label": "Embratur: São Paulo",
+   "supports": "Flyplasser: Congonhas ca. 10 km og Guarulhos ca. 25 km fra byen."
+  },
+  {
+   "label": "Airport Bus Service: Guarulhos til Congonhas",
+   "supports": "Daglige avganger med påstigning ved terminal 2 og 3, gjennomsnitt 1 t 10 min, priser fra R$39.90, oppførte avganger fra R$50.75."
+  },
+  {
+   "label": "Airport Bus Service: Guarulhos til Rua da Consolação",
+   "supports": "Daglige avganger med påstigning ved terminal 2 og 3, gjennomsnitt 1 t 20 min, priser fra R$39.90."
+  },
+  {
+   "label": "Guarucoop",
+   "supports": "Offisiell drosjetjeneste på Guarulhos-flyplassen, 24 timer i døgnet, skranker i ankomsthallene i terminal 1, 2 og 3, kreditt- eller debetkort godtas, faste priser, ingen publisert pristabell."
+  },
+  {
+   "label": "Viação 1001",
+   "supports": "Tilbud São Paulo (Tietê) til Rio de Janeiro (Novo Rio): R$129.99 gjennomstreket, R$89.99 på tilbud (5. desember 2026)."
   }
  ],
  "airport": {
@@ -142,27 +387,25 @@
  },
  "photos": {
   "transport-brazil-1": {
-   "alt": "Tog ved plattformen på Aeroporto–Guarulhos stasjon",
-   "caption": "Tog ved plattformen på Aeroporto–Guarulhos stasjon."
+   "alt": "Tog ved plattformen på stasjonen Aeroporto–Guarulhos",
+   "caption": "Tog ved plattformen på stasjonen Aeroporto–Guarulhos."
   },
   "transport-brazil-2": {
-   "alt": "Terminalbuss utenfor Aeroporto–Guarulhos stasjon",
-   "caption": "Terminalbuss utenfor Aeroporto–Guarulhos stasjon."
+   "alt": "Flyplassbuss utenfor stasjonen Aeroporto–Guarulhos",
+   "caption": "Flyplassbuss utenfor stasjonen Aeroporto–Guarulhos."
   },
   "transport-brazil-3": {
    "alt": "Tog under det buede taket på Luz stasjon",
    "caption": "Tog under det buede taket på Luz stasjon."
   },
   "transport-brazil-4": {
-   "alt": "Overdekket stasjonshall på metroen i Rio",
-   "caption": "Overdekket stasjonshall på metroen i Rio."
+   "alt": "Overbygd hall på en metrostasjon i Rio",
+   "caption": "Overbygd hall på en metrostasjon i Rio."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }
