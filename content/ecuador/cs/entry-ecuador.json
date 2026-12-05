@@ -1,14 +1,14 @@
 {
  "lang": "cs",
  "source": "entry-ecuador",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-02",
  "name": "Vstup do Ekvádoru",
  "province": "Ekvádor",
  "title": "Vstup do Ekvádoru: turistické pasy, lhůta 90 dní a doklady pro ostrovy",
  "description": "Před nákupem letenek do Ekvádoru nebo na Galapágy si zkontrolujte pas, předchozí návštěvy, lhůtu pro prodloužení a celní prohlášení.",
  "searchIntent": "Před nákupem letenek do Ekvádoru nebo na Galapágy si zkontrolujte pas, předchozí návštěvy, lhůtu pro prodloužení a celní prohlášení.",
- "intro": "Než si koupíte zpáteční letenku do Quita, ověřte si pravidla pro pas, na který pojedete, a sečtěte všechny dřívější návštěvy. Druhý let z Quita na Galapágy s sebou nese samostatnou sadu dokladů pro ostrovy.",
- "answer": "Běžné britské, americké, kanadské, německé, japonské a australské pasy umožňují bezvízové turistické návštěvy v délce až 90 dní. Předchozí pobyty mohou zbývající dobu zkrátit. Mějte s sebou doklad o další cestě. Pro Galapágy platí samostatný roční turistický limit 60 dní a je nutná tranzitní karta. Karta stojí USD 20 od dvou let věku, mladší děti ji mají zdarma.",
+ "intro": "Většina návštěvníků přiletí do Quita s pasem a zpáteční letenkou a dostane 90 dní. Potíže přicházejí až později: dřívější návštěvy, které se počítají do týchž 90 dní, okno pro prodloužení, které se otevře teprve 80. den, hotovost vyvážená ze země, pozemní přechod vyžadující výpis z rejstříku trestů a druhá sada kontrol před letem na Galapágy.",
+ "answer": "Řadové pasy občanů Spojeného království, USA, Kanady, Německa, Japonska a Austrálie nevyžadují vízum: dostanete až 90 dní v období 12 měsíců počítaném od prvního vstupu a jedno prodloužení o dalších nejvýše 90 dní stojí v roce 2026 **USD 160,67**. Ekvádor požaduje pas platný šest měsíců; na požádání předložte zpáteční nebo navazující letenku. Nejprve si rezervujte zpáteční letenku a pro ostrovy poté online tranzitní kontrolní kartu na Galapágy: stojí **USD 20** a národní park účtuje zahraničním turistům od 12 let **USD 200** v hotovosti po příletu.",
  "duration": "Před rezervací a na imigrační kontrole",
  "base": "Quito a mezinárodní vstupní místa",
  "season": "Celoročně",
@@ -19,57 +19,107 @@
  ],
  "sections": [
   {
-   "title": "Začněte pasem, který budete předkládat",
+   "title": "Kdo potřebuje vízum a jak dlouho můžete zůstat",
    "paragraphs": [
-    "Pro britské, americké, kanadské a německé návštěvníky činí běžný turistický nárok až 90 dní v období 12 měsíců. Jednotlivé návštěvy se sčítají. Německo uvádí, že tento rok začíná prvním vstupem. Krátký výjezd ze země ani přelom roku vám celý nárok neobnoví. Také Japonsko a Austrálie potvrzují svým občanům bezvízové turistické pobyty v délce až 90 dní.",
-    "Ekvádorská služba pro turistická víza uvádí běžné pasy, jejichž držitelé potřebují vízum před cestou, mimo jiné pasy Číny, Indie, Filipín a Venezuely. Od září 2025 Ekvádor navíc vyžaduje tranzitní vízum od státních příslušníků, kteří ke vstupu potřebují vízum. Při nákupu letenky zkontrolujte každý přestup. Pro brazilské turisty platí jiná pravidla pobytu: článek 56 Organického zákona o lidské mobilitě ve znění novely z roku 2025 umožňuje turistům z Jižní Ameriky pobyt až 180 dní v roce počítaném od jejich prvního vstupu. Vízová povinnost spojená s konkrétním pasem však platí i nadále."
+    "Ekvádor rozděluje návštěvníky do tří skupin, které uvádí tabulka: většina pasů dostane bezplatný turistický pobyt na hranici, Jihoameričané delší pobyt a občané 45 zemí potřebují vízum již před cestou:",
+    "| Řadový pas | Vízum | Turistický pobyt |\n|---|---|---|\n| Všechny státní příslušnosti, které nejsou v následujících dvou řádcích, mimo jiné Spojené království, Spojené státy, Kanada, Německo, Japonsko a Austrálie | Ne | Až 90 dní v období 12 měsíců od prvního vstupu; jedno prodloužení až o 90 dní |\n| Argentina, Bolívie, Brazílie, Chile, Kolumbie, Guyana, Paraguay, Peru, Surinam, Uruguay | Ne; přijímá se také národní průkaz totožnosti (cédula nebo DNI) | Až 180 dní v roce od prvního vstupu |\n| Afghánistán, Albánie, Angola, Bangladéš, Kamerun, Čad, Čína, Pobřeží slonoviny, Kuba, Demokratická republika Kongo, Egypt, Eritrea, Etiopie, Gambie, Ghana, Guinea, Guinea-Bissau, Haiti, Indie, Írán, Irák, Keňa, Kyrgyzstán, Libye, Mali, Mauritánie, Myanmar, Nepál, Nigérie, Severní Korea, Pákistán, Filipíny, Republika Kongo, Senegal, Sierra Leone, Somálsko, Jižní Súdán, Srí Lanka, Súdán, Sýrie, Tádžikistán, Uzbekistán, Venezuela, Vietnam, Jemen | Turistické vízum od ekvádorského konzulátu před cestou: USD 50 za podání žádosti a USD 30 při vydání | 90 dní od vstupu |",
+    "Těch 90 dní je roční nárok, nikoli nové razítko při každém příjezdu. Rok začíná vaším prvním vstupem, takže víkend v Kolumbii nebo Peru ani let domů a zpět jej nezačne znovu: dny všech návštěv v tomto roce se sčítají.",
+    "Od 1. září 2025 potřebují státní příslušníci zemí, jejichž občané potřebují k pobytu v Ekvádoru vízum, také tranzitní vízum (visa de visitante temporal de transeúnte) pro průjezd Ekvádorem."
    ]
   },
   {
-   "title": "Zkontrolujte platnost pasu a záznam o vstupu",
+   "title": "Pas, průkaz totožnosti a otázky na přepážce",
    "paragraphs": [
-    "Od většiny zahraničních cestujících přilétajících letecky Ekvádor požaduje pas platný ještě nejméně šest měsíců. Britská, německá, americká a japonská doporučení tuto lhůtu počítají od příletu. Kanada vyzývá držitele kanadských pasů, aby počítali se šesti měsíci platnosti po předpokládaném odjezdu. Občané jihoamerických zemí mohou vstoupit také na svůj národní průkaz totožnosti (cédula nebo DNI).",
-    "Na imigrační kontrole se vás mohou zeptat na účel návštěvy a požádat o předložení rezervace zpáteční nebo další cesty. Svůj příjezd i odjezd zaregistrujte na oficiálním kontrolním stanovišti. Než si zarezervujete pozemní přechod, ověřte si, zda v den vaší cesty odbavuje zahraniční cestující. Na přechodu si vyřiďte vstupní razítko, i když váš autobus pokračuje dál. Pro pozemní nebo říční přechod z Kolumbie nebo Peru uvádí Spojené království výpis z rejstříku trestů ze země, kde jste žili posledních pět let. Musí mít haagskou apostilu a, pokud byl vydán v jiném jazyce, překlad do španělštiny. Alternativně můžete požádat hraničního úředníka o prověrku v systému SIMIEC. Pravidlo o výpisu z rejstříku trestů se nevztahuje na přílet letadlem. Než začnete pozemní přechod zvažovat, přečtěte si [bezpečnostní doporučení pro jednotlivé oblasti](ecuador/health-and-safety-ecuador)."
+    "Ekvádor požaduje pas platný šest měsíců. Spojené království, Německo, USA a Japonsko počítají šest měsíců od příjezdu, Kanada od odjezdu; šest měsíců po datu vašeho odjezdu vyhoví oběma. Pas nahlášený jako ztracený nebo odcizený je odmítnut.",
+    "Imigrační kontrola je zdarma. Úředník zkontroluje váš pas a může se zeptat, proč zemi navštěvujete, a požádat o zpáteční nebo navazující rezervaci, proto ji mějte v telefonu nebo vytištěnou.",
+    "Jakmile jste v zemi, může vás policie kdykoli požádat o doklad totožnosti. Noste s sebou pas nebo fotokopii stránky s fotografií a záznam o vstupu a digitální kopii mějte uloženou v e-mailu. Ekvádor uznává dvojí státní občanství, ale dvojí občané mohou narazit na odlišná pravidla vstupu a výstupu."
    ]
   },
   {
-   "title": "Když vám docházejí dny pobytu",
+   "title": "Příjezd do Quita nebo Guayaquilu: pořadí kontrol",
    "paragraphs": [
-    "Pro oprávněné turisty, kteří byli vpuštěni na 90 dní, běží řádná lhůta pro žádost o až 90 dalších dní od 80. do 90. dne pobytu. Poplatek činí jednu třetinu národní základní měsíční mzdy, tedy asi USD 160,67 při mzdě USD 482 pro rok 2026. Dekret 538 ukládá ministerstvu práce stanovit od 1. ledna 2027 mzdu USD 500. Při této výši činí jedna třetina asi USD 166,67. Před zaplacením si ověřte částku, kterou vám uvede imigrační úřad. Připravte si platný pas, formulář žádosti a doklad o zaplacení. Než si zarezervujete delší pobyt, požádejte imigrační úřad, aby vám určil počet zbývajících dní.",
-    "Tento postup prodloužení se nevztahuje na státní příslušníky jihoamerických zemí vpuštěné jako turisté, na ruské občany, pro které platí bilaterální pravidla pobytu, ani na cestující, kteří potřebovali vízum předem. Pokud vám původně povolená doba pobytu již uplynula, obraťte se neprodleně na imigrační úřad. Pro oprávněného turistu se lhůta pro opožděnou žádost prodlužuje až na 30 dní po skončení povolené doby a vyžaduje zaplacení pokuty ve výši poloviny základní měsíční mzdy."
+    "Letiště Mariscal Sucre v Tababele u Quita i letiště José Joaquín de Olmedo v Guayaquilu mají imigrační stanoviště otevřená 24 hodin, takže pozdní let se odbavuje stejně jako ranní. Po imigrační přepážce si na pásu vyzvednete zavazadla a půjdete k celnici, kde úředník naskenuje váš pas a světelný signál ukáže, jaký druh kontroly vaše zavazadla čeká.",
+    "Jediný formulář, který můžete potřebovat, je online celní registrace (Formulario de Registro Aduanero, FRA), popsaná v další části; mějte její QR kód nebo PDF připravené spolu s pasem před skenerem.",
+    "Cestu z letiště v Quitu do města, stanoviště taxi a dobu jízdy najdete v [průvodci dopravou](ecuador/transport-ecuador). Pokud váš let na Galapágy navazuje přes Guayaquil, Spojené království odrazuje od všech cest kromě nezbytných do provincie Guayas s výjimkou tranzitu v odletové zóně letiště, a mezinárodní příletový cestující pokračující na Baltru nebo San Cristóbal si musí vyzvednout odbavená zavazadla, projít celnicí a znovu se odbavit ve druhém patře terminálu. Let na ostrovy z Quita se tomu vyhne."
    ]
   },
   {
-   "title": "Co při příletu deklarovat",
+   "title": "Clo: co smíte přivézt a pravidla pro hotovost",
    "paragraphs": [
-    "Na ekvádorské celnici použijte online formulář Formulario de Registro Aduanero (FRA) pro zboží podléhající clu nebo tehdy, když vstupujete či odjíždíte s hotovostí, převoditelnými cennými papíry na doručitele, drahými kovy a drahými kameny v celkové hodnotě USD 10 000 nebo více, včetně ekvivalentu v jiných měnách. Vyplňte jej před celní kontrolou a mějte spolu s pasem připravený QR kód nebo PDF.",
-    "Zdravotní prohlášení slouží k jinému účelu. Ministerstvo zdravotnictví ukládá cestujícím, kteří při příletu mají příznaky jako horečka, kašel, celková nevolnost, ztráta čichu nebo chuti či vyrážka, aby je vyplnili. U žluté zimnice Ekvádor v srpnu 2025 zrušil povinné potvrzení pro přílety z Kolumbie, Peru, Bolívie a Brazílie a doporučuje očkování, zejména pro cesty do džungle. Kanada uvádí povinnost potvrzení pro přílety z Demokratické republiky Kongo nebo Ugandy či pro letištní tranzit v těchto zemích. Před odjezdem si s cestovní ambulancí projděte země uvedené na vaší letence."
+    "Osobní věci v běžném množství vstupují bez cla. Ekvádorská celní správa uvádí mimo jiné až 3 litry alkoholu, až 500 ml parfému na cestujícího, jeden nový a jeden použitý mobilní telefon, jedny nové a jedny použité chytré hodinky a jeden dron v hodnotě do USD 1 000. Zboží nad tento seznam podléhá zdanění: do hodnoty USD 2 000 se proclívá a zdaňuje v příletové hale; nad tuto hodnotu se tam propustit nedá a máte 5 pracovních dní, abyste je poslali zpět, opustili nebo zahájili formální dovoz.",
+    "Hotovost je pravidlo, které většina návštěvníků potřebuje znát. Kdo vstupuje do země nebo ji opouští s částkou USD 10 000 nebo více v hotovosti, cenných papírech na doručitele, drahých kovech a kamenech či v ekvivalentu v jiných měnách, musí před příchodem k celnici online vyplnit FRA. Hranice zahrnuje i přesně USD 10 000 a jednotlivé položky se sčítají.",
+    "Při odjezdu z země s hotovostí platí druhé pravidlo. Ekvádor vybírá daň z odlivu deviz (impuesto a la salida de divisas, ISD) ve výši 5 % z hotovosti vyvezené nad tři základní měsíční mzdy, tedy USD 1 446 na dospělého v roce 2026 a USD 1 500 od 1. ledna 2027 při mzdě USD 500, plus jedna další mzda za každé dítě cestující s dospělým. Cizinec, který není rezident a zůstane nejvýše 90 dní, neplatí nic z hotovosti, kterou při příjezdu přiznal, proto při příletu s větší částkou podejte FRA. [Průvodce penězi](ecuador/money-ecuador) pokrývá karty a bankomaty."
    ]
   },
   {
-   "title": "Let na Galapágy přináší další kontrolu",
+   "title": "Pobyt delší než 90 dní",
    "paragraphs": [
-    "Pro pevninu se doporučuje cestovní a zdravotní pojištění. Článek 49 zákona o zvláštním režimu Galapág vyžaduje, aby zahraniční turisté měli před vstupem na ostrovy soukromé zdravotní pojištění, s výhradou platných dohod o volném pohybu osob. Mějte u sebe údaje o pojistce a zvolte krytí, které zahrnuje evakuaci na pevninu.",
-    "Pro každou návštěvu ostrovů si zajistěte tranzitní kontrolní kartu, zpáteční let a rezervaci v povoleném ubytování nebo pozvání od oprávněného místního obyvatele. Každý cestující starší 18 let musí navíc online vyplnit prohlášení o zboží pro Agenturu pro biologickou bezpečnost Galapág; formulář se otevírá 72 hodin před cestou. Turistický nárok na ostrovech činí až 60 dní pro všechny návštěvy dohromady v roce, který začíná vaším prvním vstupem na ostrovy. Poplatek za národní park a pořadí letištních kontrol najdete v [průvodci po Galapágách](ecuador/galapagos)."
+    "Turista vpuštěný na 90 dní může jednou prodloužit pobyt až o dalších 90 dní prostřednictvím ministerstva vnitra. Řádné okno pro podání žádosti trvá od 80. do 90. dne pobytu. Poplatek činí jednu třetinu národní základní měsíční mzdy: USD 160,67 při mzdě USD 482 pro rok 2026. Prezidentský dekret 538 stanoví od 1. ledna 2027 mzdu USD 500, což činí poplatek USD 166,67.",
+    "Žádost můžete podat online, poté vám zavolá poradce a odpověď přijde e-mailem, nebo osobně v jedné z kanceláří migrační podpory ministerstva (Servicio de Apoyo Migratorio), otevřených od pondělí do pátku od 08:00 do 17:00. V Quitu je kancelář v budově Subsecretaría de Migración na adrese Río Amazonas N32-171 y República; další jsou mimo jiné v Cuence, Ibarře, Ambatu a Puerto Ayora. Vezměte s sebou pas a formulář žádosti.",
+    "Jihoameričané, kteří již mají 180 dní, ruští občané podle dvoustranných pravidel a cestující, kteří potřebovali vízum předem, toto prodloužení využít nemohou. Pokud vaše povolení již vypršelo, může oprávněný turista stále podat žádost až do 30 dní po jeho skončení s pokutou ve výši poloviny základní měsíční mzdy. Přesluhu, která není napravena, pokutují při odjezdu a zpět vás nepustí, dokud pokutu nezaplatíte; Kanada dodává, že lidem, kteří překročili povolený pobyt, může být odepřen vstup na rok nebo mohou být požádáni o vízum před návratem."
+   ]
+  },
+  {
+   "title": "Pozemní hranice s Kolumbií a Peru, přechod po přechodu",
+   "paragraphs": [
+    "Ne každý pozemní hraniční přechod je otevřený mezinárodním cestujícím: Spojené království uvádí Rumichaca na kolumbijské hranici a Huaquillas, Macará, Zapotillo a Lalamor na peruánské hranici a ostatní přechody označuje za uzavřené až do odvolání.",
+    "| Přechod | Kde | Otevírací doba ekvádorského stanoviště | Stav |\n|---|---|---|---|\n| Rumichaca | Mezinárodní most Rumichaca na Panamerické dálnici u Tulcánu (Carchi), ke kolumbijskému stanovišti v Ipiales | 24 hodin | Otevřeno |\n| Huaquillas | Dvoustranné hraniční centrum (CEBAF) v Huaquillas (El Oro); mezinárodní most vede do Aguas Verdes, 27 km (asi 30 minut autem) severně od Tumbesu | 24 hodin | Otevřeno |\n| Macará | Mezinárodní most na jižní Panamerické dálnici (Loja), do La Tina v Piuře | 24 hodin | Znovu otevřeno od července 2026 |\n| Lalamor | Mezinárodní most v Lalamoru (Loja), do Peru | 24 hodin | Otevřeno |\n| Tufiño, San Miguel, Jimbura, La Balsa | Carchi, Sucumbíos, Loja a Zamora Chinchipe | 08:00 až 17:00, 06:00 až 18:00, 24 hodin, 24 hodin | Uzavřeno pro mezinárodní cestující |",
+    "Na každém přechodu opustíte jednu zemi na jejím vlastním stanovišti a poté stojíte frontu na ekvádorském. Na peruánské straně v Huaquillas má peruánská migrační služba své stanoviště CEBAF Tumbes otevřené 24 hodin. Přechody se mohou uzavřít v krátké době: od prosince 2025 nechal Ekvádor otevřené jen Rumichaca a Huaquillas, než v červenci 2026 znovu otevřel jižní hranici v Loje, a v září 2026 na dva týdny omezil pohyb v provincii El Oro od 00:00 do 05:00.",
+    "Od ledna 2024 musí každý cizinec vstupující po souši nebo po řece z Kolumbie či Peru předložit výpis z rejstříku trestů ze země, kde žil posledních pět let, opatřený apostilou a přeložený do španělštiny, nebo požádat úředníka o prověrku v ekvádorském imigračním systému (SIMIEC). Výjimku mají držitelé platného ekvádorského víza, diplomaté, osoby mladší 18 let a osoby žádající o ochranu. Pravidlo se nevztahuje na přílet letadlem.",
+    "Některé dálkové autobusy u imigračního stanoviště nezastavují. Přesto vystupte pro výstupní razítko a pro ekvádorský záznam o vstupu: bez tohoto záznamu vám může být později odepřen vstup nebo můžete být před letem domů posláni zpět na hranici.",
+    "Bezpečnostní doporučení se liší podle přechodu. Spojené království odrazuje od všech cest kromě nezbytných do vzdálenosti 20 km od kolumbijské hranice, ale vyjímá přechod Rumichaca, město Tulcán, Panamerickou dálnici a ekologickou rezervaci El Ángel. Odrazuje od všech cest kromě nezbytných do provincie El Oro, která zahrnuje Huaquillas. [Průvodce zdravím a bezpečností](ecuador/health-and-safety-ecuador) zobrazuje doporučení podle provincií."
+   ]
+  },
+  {
+   "title": "Zdravotní pravidla na hranici",
+   "paragraphs": [
+    "V srpnu 2025 Ekvádor zrušil povinné potvrzení o očkování proti žluté zimnici pro příjezdy z Kolumbie, Peru, Bolívie a Brazílie. Kanada uvádí povinnost potvrzení pro cestující přijíždějící z Demokratické republiky Kongo nebo Ugandy či projíždějící letištěm v těchto zemích.",
+    "Ekvádorská vláda doporučuje očkování proti žluté zimnici každému, jehož trasa vede amazonskými provinciemi Napo, Pastaza, Orellana, Sucumbíos, Zamora Chinchipe a Morona Santiago, a to nejméně 10 dní před cestou tam; jedna dávka chrání na celý život.",
+    "Cestující, kteří přijedou s příznaky, jako jsou horečka, kašel, celková nevolnost, ztráta čichu nebo chuti či vyrážka, mají vyplnit zdravotní prohlášení cestujícího ministerstva zdravotnictví. Cestovní pojištění se doporučuje pro pevninu; pro ostrovy je povinné, jak vysvětluje níže část o Galapágách."
+   ]
+  },
+  {
+   "title": "Galapágy: druhá vstupní kontrola",
+   "paragraphs": [
+    "Ostrovy mají vlastní vstupní kontrolu, kterou provádějí Správní rada Galapág (CGREG), národní park a agentura pro biologickou bezpečnost (ABG). Potřebujete zpáteční let na pevninu, rezervaci v povoleném ubytování nebo pozvání od oprávněného místního obyvatele a soukromé zdravotní pojištění, které zákon o zvláštním režimu ostrovů pro zahraniční turisty stanoví jako povinné; zvolte krytí, které zahrnuje evakuaci na pevninu.",
+    "Kontroly probíhají v tomto pořadí. Před letem se online zaregistrujte pro tranzitní kontrolní kartu (Tarjeta de Control de Tránsito, TCT), zaplaťte USD 20 kreditní kartou a stáhněte si QR kód; děti do dvou let mají kartu zdarma. Do 72 hodin před letem každý cestující starší 18 let vyplní online prohlášení o zboží agentury ABG a uschová si jeho kód. Na letišti v Quitu nebo Guayaquilu, před odbavením u letecké společnosti, ukažte QR kód u přepážky rady a nechte svá zavazadla projít kontrolou ABG. Kabina se před přistáním postříká schváleným insekticidem.",
+    "Po příletu na Baltru nebo San Cristóbal odevzdáte kartu, zaplatíte vstupní poplatek do parku v hotovosti a necháte inspektora ABG zkontrolovat své příruční zavazadlo. Poplatek závisí na státní příslušnosti a věku:",
+    "| Návštěvník | Vstupní poplatek do parku |\n|---|---|\n| Zahraniční turista, od 12 let | USD 200 |\n| Zahraniční turista, do 12 let | USD 100 |\n| Státní příslušník zemí CAN nebo Mercosur, od 12 let / do 12 let | USD 100 / USD 50 |\n| Ekvádorec nebo cizinec s pobytem v Ekvádoru, od 12 let / do 12 let | USD 30 / USD 15 |\n| Dítě do dvou let | Zdarma |",
+    "Kartu si ponechte, dokud ostrovy neopustíte. Turisté mohou na Galapágách strávit nejvýše 60 dní v roce, počítáno od prvního vstupu na ostrovy a včetně opakovaných návštěv. [Průvodce Galapágami](ecuador/galapagos) pokrývá přesuny z letišť a lodě mezi ostrovy."
+   ]
+  },
+  {
+   "title": "Cestování s dětmi a odjezd z Ekvádoru",
+   "paragraphs": [
+    "Děti, které vstupují do Ekvádoru jako turisté, nepotřebují souhlas rodičů, ani když cestují s jedním rodičem nebo jinou dospělou osobou. Při odjezdu se pravidlo mění: dítě ve věku 17 let nebo mladší, které má v Ekvádoru pobyt nebo je v zemi déle než 90 dní, potřebuje k odjezdu samo nebo s jedním rodičem notářsky ověřený souhlas ve španělštině podle článku 137 Organického zákona o lidské mobilitě.",
+    "Pokud dítě zůstane déle než 90 dní nebo je péče o dítě složitá, vyřiďte notářské nebo soudní povolení v Ekvádoru před rezervací letu domů."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Mohu si pobyt na pevnině obnovit tím, že na víkend vycestuji?",
-   "a": "Předchozí návštěvy se do vašeho nároku započítávají. Než si vyberete zpáteční let, vycházejte z dat ve svých záznamech o vstupu."
+   "q": "Potřebuji jako britský, americký nebo kanadský občan do Ekvádoru vízum?",
+   "a": "Ne. Dostanete až 90 dní v období 12 měsíců od prvního vstupu zdarma a můžete jednou prodloužit až o 90 dní za třetinu základní měsíční mzdy, v roce 2026 USD 160,67."
   },
   {
-   "q": "Potřebuje každý cestující pro pozemní hranici výpis z rejstříku trestů?",
-   "a": "Na přílet letadlem do Quita se toto pravidlo nevztahuje. Na dotčených pozemních a říčních přechodech uvádí Spojené království také výjimky pro držitele platného ekvádorského víza, držitele diplomatických pasů, osoby mladší 18 let a některé chráněné cestující."
+   "q": "Mohu si 90 dní obnovit tím, že na víkend vycestuji?",
+   "a": "Ne. Těch 90 dní se počítá za rok od vašeho prvního vstupu a každá návštěva v tomto roce se do nich započítává. Při výběru zpáteční letenky vycházejte z dat svých dřívějších vstupů."
   },
   {
-   "q": "Potřebuji celní prohlášení i při částce přesně USD 10 000?",
-   "a": "Ano, hranice pro celní prohlášení zahrnuje i přesně USD 10 000. Sečtěte všechny dotčené cennosti a měny."
+   "q": "Kdy mohu požádat o prodloužení pobytu?",
+   "a": "Mezi 80. a 90. dnem pobytu, online nebo v kanceláři migrační podpory ministerstva vnitra, například v té na Río Amazonas N32-171 y República v Quitu. Oprávněný turista, jehož pobyt již vypršel, má na podání žádosti dalších 30 dní s pokutou ve výši poloviny základní měsíční mzdy."
   },
   {
-   "q": "Zahrnuje vpuštění na pevninu i doklady pro Galapágy?",
-   "a": "Kontrola na ostrovech je samostatná. Mějte u sebe tranzitní kartu, kód prohlášení pro biologickou bezpečnost, rezervaci zpáteční cesty, doklad o ubytování nebo pozvání a údaje o pojištění."
+   "q": "Potřebuje každý cestující výpis z rejstříku trestů?",
+   "a": "Jen cizinci vstupující po souši nebo po řece z Kolumbie či Peru. Mohou předložit výpis s apostilou a španělským překladem, nebo požádat úředníka o prověrku v ekvádorském imigračním systému. Osoby mladší 18 let, držitelé platného ekvádorského víza, diplomaté a osoby žádající o ochranu mají výjimku a příjezdy letadlem pod pravidlo nespadají."
+  },
+  {
+   "q": "Musím přiznat přesně USD 10 000?",
+   "a": "Ano. Celní formulář se vztahuje na USD 10 000 nebo více v hotovosti, cenných papírech na doručitele, drahých kovech a kamenech, sečteno dohromady, při vstupu nebo odjezdu."
+  },
+  {
+   "q": "Co Galapágy přidávají k nákladům na vstup?",
+   "a": "USD 20 za tranzitní kontrolní kartu, kupovanou online před letem, a vstupní poplatek do parku v hotovosti po příletu: USD 200 za zahraničního turistu od 12 let, USD 100 do 12 let a nic za dítě do dvou let."
   }
  ],
  "food": [],
@@ -77,124 +127,170 @@
  "sources": [
   {
    "label": "Ministerstvo vlády · Vstupní doklady",
-   "supports": "Oficiální imigrační místa, platnost pasu šest měsíců a národní průkazy totožnosti pro občany jihoamerických zemí."
+   "supports": "Vstup a výstup pouze přes oficiální imigrační místa; pas platný šest měsíců; průkaz totožnosti nebo DNI pro občany jihoamerických zemí; očkování proti žluté zimnici doporučeno pro amazonské provincie Napo, Pastaza, Orellana, Sucumbíos, Zamora Chinchipe a Morona Santiago, 10 dní před cestou, jedna dávka na celý život."
   },
   {
-   "label": "Ekvádorské ministerstvo zahraničí · Státní příslušnosti, které potřebují turistické vízum",
-   "supports": "Služba pro žádosti o turistické vízum a státní příslušnosti uvedené ve zvláštním režimu."
+   "label": "Ekvádorské ministerstvo zahraničí · Státní příslušnosti podléhající turistickému vízu",
+   "supports": "Turistické vízum pro státní příslušnosti podle zvláštního režimu (seznam zahrnuje mimo jiné Afghánistán, Čínu, Kubu, Egypt, Indii, Keňu, Nigérii, Pákistán, Filipíny, Venezuelu a Vietnam): USD 50 za podání žádosti a USD 30 při vydání; 90 dní od vstupu."
   },
   {
-   "label": "Britské ministerstvo zahraničí · Podmínky vstupu",
-   "supports": "Turistický nárok pro Brity, doklady, hraniční kontrola, výjimky a požadavky pro ostrovy."
+   "label": "Ministerstvo zahraničí Spojeného království · Vstupní podmínky",
+   "supports": "Pozemní a říční výpis z rejstříku trestů (od 11. ledna 2024), prověrka SIMIEC a výjimky; žádné omezení pro příjezdy letadlem; platnost pasu šest měsíců od příjezdu; ztracené nebo odcizené pasy se odmítají; 90 dní v jakémkoli období 12 měsíců a prodloužení; pokuta za přesluhu a zákaz návratu do zaplacení; registrace vstupu a výstupu, důvod cesty a navazující letenka; otevřené přechody Rumichaca, Huaquillas, Macará, Zapotillo a Lalamor, ostatní uzavřené; autobusy objíždějící kontrolní stanoviště; Galapágy 60 dní, rezervace nebo pozvání, zpáteční let, karta a pojištění; tranzit v odletové zóně v Guayaquilu; notářsky ověřený souhlas pro děti s pobytem nebo po 90 dnech, turisté vyňati (čl. 137)."
   },
   {
    "label": "Ministerstvo zahraničí USA · Ekvádor",
-   "supports": "Platnost amerických pasů, nárok v období 12 měsíců a dřívější návštěvy."
+   "supports": "Platnost pasu pro občany USA, roční nárok 12 měsíců a dřívější návštěvy."
   },
   {
    "label": "Vláda Kanady · Cestovní doporučení pro Ekvádor",
-   "supports": "Platnost kanadských pasů, bezvízová turistika a potvrzení o očkování proti žluté zimnici pro uvedené africké země původu a tranzit."
+   "supports": "Kanadské pasy platné šest měsíců po odjezdu; žádné vízum do 90 dní za 12 měsíců; vstupní razítko na pozemních přechodech a cestující vracení k peruánské hranici; jedno prodloužení o 90 dní; pokuty za přesluhu, roční zákaz vstupu a vízum pro opětovný vstup; doklad totožnosti lze požadovat kdykoli; dvojí státní občanství uznáváno; cesty bez nutné potřeby do okolí Huaquillas se nedoporučují; potvrzení o očkování proti žluté zimnici pro příjezdy z Demokratické republiky Kongo nebo Ugandy či tranzit přes ně; děti narozené v Ekvádoru vyjíždějí na ekvádorské pasy."
   },
   {
-   "label": "Německé spolkové ministerstvo zahraničí · Ekvádor",
-   "supports": "Turistický nárok pro Němce, lhůta počítaná od prvního vstupu a platnost pasu."
+   "label": "Spolkové ministerstvo zahraničí Německa · Ekvádor",
+   "supports": "Německý turistický nárok, lhůta počítaná od prvního vstupu a platnost pasu."
   },
   {
    "label": "Velvyslanectví Japonska v Ekvádoru · Vstup pro japonské občany",
-   "supports": "Osvobození japonských občanů od víz pro krátkodobé pobyty a platnost pasu."
+   "supports": "Japonské osvobození od víza pro krátké pobyty a platnost pasu."
   },
   {
    "label": "Australské ministerstvo zahraničních věcí a obchodu · Ekvádor",
-   "supports": "Osvobození australských turistů od víz, maximální délka pobytu a prodloužení předem."
+   "supports": "Australské osvobození turistů od víza, nejdelší pobyt a prodloužení předem."
   },
   {
-   "label": "Ministerstvo vnitra · Postup migračního prodloužení MDI-45",
-   "supports": "Kdo může žádat a kdo je vyloučen, 80. až 90. den, další pobyt, vzorec poplatku a postup při opožděné žádosti."
+   "label": "Ministerstvo vnitra · Postup prodloužení pobytu MDI-45",
+   "supports": "Oprávněnost a výjimky, dny 80 až 90, dodatečný pobyt, vzorec poplatku a postup při opožděné žádosti."
   },
   {
-   "label": "Ministerstvo práce · Základní mzda pro rok 2026",
+   "label": "Ministerstvo práce · Základní mzda 2026",
    "supports": "Základní mzda v roce 2026 činí USD 482."
   },
   {
-   "label": "Ekvádorská celní správa · Cestující v letecké dopravě",
-   "supports": "Kdy musí letecký cestující vyplnit FRA, hranice včetně uvedené částky, dotčený majetek a předložení na celnici."
+   "label": "Ekvádorská celní správa · Letečtí cestující",
+   "supports": "Osobní věci bez cla (3 litry alkoholu, 500 ml parfému, nový a použitý telefon a chytré hodinky, dron do USD 1 000); pořadí celní kontroly; FRA pro zdanitelné zboží a pro USD 10 000 nebo více v hotovosti a obdobných aktivech, včetně této částky, před celní kontrolou, osobně; zdanitelné zboží do USD 2 000 se vyřizuje v příletové hale, nad to 5 pracovních dní; pokuta za nepřiznání USD 1 000 až 2 000; registrace hotovosti při vstupu pro osvobození od ISD."
   },
   {
-   "label": "Ministerstvo veřejného zdravotnictví · Zdravotní prohlášení cestujícího",
-   "supports": "Zdravotní prohlášení pro přijíždějící s příznaky."
+   "label": "Ministerstvo veřejného zdraví · Zdravotní prohlášení cestujícího",
+   "supports": "Zdravotní prohlášení pro cestující s příznaky."
   },
   {
-   "label": "Ministerstvo veřejného zdravotnictví · Žlutá zimnice",
-   "supports": "Zrušení povinného potvrzení o očkování proti žluté zimnici pro čtyři jmenované jihoamerické země původu."
+   "label": "Ministerstvo veřejného zdraví · Žlutá zimnice",
+   "supports": "Zrušení povinného potvrzení o očkování proti žluté zimnici pro čtyři uvedené jihoamerické země původu."
   },
   {
    "label": "Ecuador Travel · Informace pro návštěvníky",
-   "supports": "Doporučení pojištění pro pevninu, kontroly na pozemních hranicích, tranzitní víza a karta pro Galapágy za USD 20."
+   "supports": "Tranzitní vízum od 1. září 2025 pro státní příslušníky, kteří potřebují vízum; výpis z rejstříku trestů na pozemní hranici nebo prověrka SIMIEC; tranzitní karta na Galapágy USD 20; doporučené zdravotní a cestovní pojištění."
   },
   {
-   "label": "Řídicí rada Galapág · Nařízení o migraci a pobytu",
-   "supports": "Články 45–48: roční turistický limit na ostrovech, samostatná karta pro každou návštěvu, zpáteční cesta, pojištění a povolené ubytování nebo pozvání."
+   "label": "Správní rada Galapág · Nařízení o migraci a pobytu",
+   "supports": "Články 45 až 48: roční turistický limit pro ostrovy, samostatná karta na každou návštěvu, zpáteční cesta, pojištění a povolené ubytování nebo pozvání."
   },
   {
-   "label": "Řídicí rada Galapág · Oznámení o pojištění",
+   "label": "Správní rada Galapág · Oznámení o pojištění",
    "supports": "Rada v roce 2018 odložila vymáhání povinného pojištění na kontrolních stanovištích."
   },
   {
    "label": "Ekvádorský úřední věstník · Zákon o zvláštním režimu Galapág",
-   "supports": "Článek 49 zavádí soukromé zdravotní pojištění pro zahraniční turisty, s výhradou dohod o volném pohybu osob."
+   "supports": "Článek 49 stanoví soukromé zdravotní pojištění pro zahraniční turisty s výhradou dohod o volném pohybu."
   },
   {
-   "label": "Ekvádorský úřední věstník · Zrušení vyhlášky (31. srpna 2026)",
-   "supports": "Zrušení provinční novely 001-CGREG-08-06-2026. Šlo o provinční vyhlášku, oddělenou od článku 49 celostátního zákona o zvláštním režimu."
+   "label": "Ekvádorský úřední věstník · Zrušení nařízení z 31. srpna 2026",
+   "supports": "Zrušení provinční novely 001-CGREG-08-06-2026. Šlo o provinční nařízení, oddělené od článku 49 národního zákona o zvláštním režimu."
   },
   {
-   "label": "Řídicí rada Galapág · Poplatky a výjimky u tranzitní karty",
-   "supports": "Karta je povinná pro každého turistu. Stojí USD 20 a děti mladší dvou let ji mají zdarma."
+   "label": "Správní rada Galapág · Poplatky a výjimky u tranzitní karty",
+   "supports": "Karta je povinná pro každého turistu. Stojí USD 20 a děti do dvou let ji mají zdarma."
   },
   {
-   "label": "Řídicí rada Galapág · Pobyt návštěvníků",
-   "supports": "Turistický rok na ostrovech běží od prvního vstupu. Maximum 60 dní zahrnuje i opakované návštěvy."
+   "label": "Správní rada Galapág · Pobyt návštěvníka",
+   "supports": "Turistický rok na ostrovech běží od prvního vstupu. Maximum 60 dní zahrnuje opakované návštěvy."
   },
   {
-   "label": "Prezidentský úřad Ekvádoru · Výkonný dekret 538",
-   "supports": "Dekret ukládá ministerstvu práce stanovit od 1. ledna 2027 základní mzdu USD 500. Průvodce jednu třetinu vypočítává jako příklad."
+   "label": "Prezidentský úřad Ekvádoru · Prezidentský dekret 538",
+   "supports": "Dekret z 23. listopadu 2026, článek 1: ministr práce má ministerskou dohodou stanovit základní mzdu od 1. ledna 2027 na USD 500 měsíčně. Průvodce z ní odvozuje jednu třetinu (USD 166,67) a tři mzdy (USD 1 500)."
   },
   {
    "label": "Agentura pro biologickou bezpečnost Galapág · Prohlášení o zboží",
-   "supports": "Digitální prohlášení o zboží pro každého cestujícího staršího 18 let, který vstupuje na ostrovy, k dispozici od 72 hodin před cestou."
+   "supports": "Digitální prohlášení o zboží pro každého cestujícího starším 18 let vstupujícího na ostrovy, dostupné od 72 hodin před cestou."
   },
   {
    "label": "Registro Oficial č. 151 · Novela Organického zákona o lidské mobilitě",
-   "supports": "Článek 56 ve znění novely z roku 2025 (strana 16): turisté z Jižní Ameriky mohou pobývat až 180 dní v roce počítaném od prvního vstupu."
+   "supports": "Článek 56 ve znění novely z roku 2025 (strana 16): jihoameričtí turisté mohou zůstat až 180 dní v roce od prvního vstupu."
+  },
+  {
+   "label": "Ministerstvo vnitra · Vstup zahraničních turistů",
+   "supports": "Vstupní požadavky (platný pas, DNI pro deset jihoamerických zemí, státní příslušnosti podléhající vízu); postup na přepážce; bez poplatku; pozemní přechody, přístavy a letiště s jejich otevírací dobou (Rumichaca, Huaquillas, Macará, Jimbura, Lalamor a La Balsa 24 hodin, Tufiño 08:00 až 17:00, San Miguel 06:00 až 18:00; letiště v Quitu a Guayaquilu 24 hodin)."
+  },
+  {
+   "label": "Ministerstvo vnitra · Prodloužení pobytu pro turisty",
+   "supports": "Až 90 dodatečných dní pro turisty, nikoli pro Jihoameričany (180 dní); pas a formulář; online nebo osobně; poplatek jedna třetina základní mzdy; kanceláře migrační podpory a jejich otevírací doba, včetně Quita na Río Amazonas N32-171 y República, pondělí až pátek 08:00 až 17:00; 90 dní v roce od prvního vstupu, jedno prodloužení."
+  },
+  {
+   "label": "Finanční správa (SRI) · Daň z odlivu deviz",
+   "supports": "Hotovost nad tři základní mzdy (USD 1 446 v roce 2026) se při odjezdu zdaňuje, plus jedna mzda za každého doprovázeného nezletilého; obecná sazba 5 % v roce 2026; cizinci bez rezidence, kteří zůstanou nejvýše 90 dní, jsou osvobozeni u hotovosti přiznané při vstupu. Průvodce používá pravidlo tří mezd na mzdu pro rok 2027."
+  },
+  {
+   "label": "Ministerstvo zahraničí Spojeného království · Varování pro Ekvádor",
+   "supports": "Odrazování od všech cest kromě nezbytných do sedmi pobřežních provincií včetně Guayas a El Oro (kromě tranzitu v odletové zóně v Guayaquilu) a do vzdálenosti 20 km od kolumbijské hranice, kromě Rumichaca, Tulcánu, El Ángel a Panamerické dálnice."
+  },
+  {
+   "label": "Národní park Galapágy · Informace o příletu",
+   "supports": "V Quitu a Guayaquilu před odbavením: kancelář rady pro kartu za USD 20, uschovanou do odjezdu; kontrola zavazadel ABG; kabina se před přistáním postříká; na Baltře nebo San Cristóbalu: odevzdání karty, vstupní poplatek, kontrola příručního zavazadla."
+  },
+  {
+   "label": "Správní rada Galapág · Digitální tranzitní karta",
+   "supports": "Online registrace, USD 20 zaplacených kreditní kartou, QR kód ověřovaný u přepážek rady na letištích v Quitu a Guayaquilu."
+  },
+  {
+   "label": "Národní park Galapágy · Vstupní poplatek",
+   "supports": "Zahraniční turisté USD 200 (od 12 let) a USD 100 (do 12 let); státní příslušníci zemí CAN nebo Mercosur USD 100 a USD 50; osoby s pobytem v Ekvádoru USD 30 a USD 15; děti do dvou let osvobozeny."
+  },
+  {
+   "label": "El Peruano · Přechod Macará–La Tina znovu otevřen (8. července 2026)",
+   "supports": "Ekvádor znovu otevřel přechod Macará–La Tina (z Loji do Suyo, Ayabaca, Piura), uzavřený od prosince; mezitím byly otevřené jen Rumichaca a Huaquillas."
+  },
+  {
+   "label": "El Peruano · CEBAF Tumbes otevřeno 24 hodin (16. září 2026)",
+   "supports": "Peruánská migrační kontrola na CEBAF Tumbes funguje 24 hodin; ekvádorské omezení pohybu v provincii El Oro od 00:00 do 05:00 ve dnech 17. až 30. září 2026."
+  },
+  {
+   "label": "Migración Colombia · Obslužná místa",
+   "supports": "Pozemní stanoviště Rumichaca na mezinárodním mostě Rumichaca, budova CENAF, Ipiales (Nariño)."
+  },
+  {
+   "label": "Vláda Peru · Cestovní průvodce Tumbes (PDF)",
+   "supports": "Aguas Verdes 27 km severně od Tumbesu (30 minut autem), s Huaquillas v Ekvádoru spojené mezinárodním mostem."
+  },
+  {
+   "label": "TAGSA (provozovatel letiště v Guayaquilu) · Často kladené otázky",
+   "supports": "Mezinárodní příletový cestující pokračující vnitrostátním letem (Quito, Cuenca, Baltra nebo San Cristóbal) si vyzvedne odbavená zavazadla, projde celnicí a znovu se odbaví ve druhém patře."
   }
  ],
  "airport": {
   "name": "Mezinárodní letiště Mariscal Sucre v Quitu",
-  "onward": "Pro přímý transfer na vaši adresu v Quitu využijte stánek autorizovaných taxi."
+  "onward": "Pro přímý převoz na vaši adresu v Quitu použijte autorizované stanoviště taxi."
  },
  "photos": {
   "entry-ecuador-1": {
-   "alt": "Přechod pro chodce u vjezdu na letiště v Quitu",
-   "caption": "Odbavovací budova mezinárodního letiště Mariscal Sucre v roce 2025."
+   "alt": "Přechod pro chodce u vchodu na letiště v Quitu",
+   "caption": "Pasažérský terminál mezinárodního letiště Mariscal Sucre v roce 2025."
   },
   "entry-ecuador-2": {
-   "alt": "Letištní řídicí věž tyčící se nad rovnou odbavovací plochou",
-   "caption": "Řídicí věž v Tababele, za hranicemi Quita."
+   "alt": "Řídicí věž letiště tyčící se nad rovnou odbavovací plochou",
+   "caption": "Řídicí věž v Tababele u Quita."
   },
   "entry-ecuador-3": {
-   "alt": "Červené nosníky pod střechou příletové haly letiště",
-   "caption": "Příletová hala letiště San Cristóbal."
+   "alt": "Červené trámy pod střechou příletové haly letiště",
+   "caption": "Příletová hala letiště na San Cristóbalu."
   },
   "entry-ecuador-4": {
-   "alt": "Cestující kráčející k nízké odbavovací budově na ostrově Baltra",
-   "caption": "Vchod na letiště Seymour na ostrově Baltra."
+   "alt": "Cestující kráčejí k nízké budově terminálu na Baltře",
+   "caption": "Vchod na letiště Seymour na Baltře."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5"
  }
 }

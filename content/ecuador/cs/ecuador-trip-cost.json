@@ -1,248 +1,451 @@
 {
  "lang": "cs",
  "source": "ecuador-trip-cost",
- "sourceModifiedAt": "2026-11-30",
- "name": "Kolik stojí cesta do Ekvádoru",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Náklady na cestu do Ekvádoru",
  "province": "Ekvádor",
- "title": "Kolik stojí deset nocí v Ekvádoru: Quito, Otavalo a Santa Cruz",
- "description": "Spočítejte jedenáctidenní cestu pro dva dospělé se šesti nocemi v Quitu, výletem do Otavala a čtyřmi nocemi v Puerto Ayora včetně vstupu na Galapágy a letů na ostrovy.",
- "searchIntent": "Spočítejte jedenáctidenní cestu pro dva dospělé se šesti nocemi v Quitu, výletem do Otavala a čtyřmi nocemi v Puerto Ayora včetně vstupu na Galapágy a letů na ostrovy.",
- "intro": "Pět nocí v Quitu dává čas na staré město i na trhový den v Otavalu. Pak leťte na Baltru na čtyři noci na ostrově Santa Cruz a před mezinárodním letem přespěte ještě jednou v Quitu. Tato cesta má deset hotelových nocí. Samostatná [desetidenní trasa](ecuador/ecuador-10-days) jich má devět a zahrnuje druhý ostrov.",
- "answer": "Ve střední variantě počítejte přibližně s 1 420 USD na osobu nebo 2 830 USD pro dva bez letenek, včetně 10% rezervy. Nechte si vystavit nabídku na zpáteční let Quito–Baltra pro oba cestující, včetně zavazadel a podle jejich pobytové kategorie. Tuto nabídku plus 10 % připočtěte k rozpočtu na místě. Mezinárodní let se počítá zvlášť.",
- "duration": "11 dní (10 nocí)",
- "base": "Quito 5 nocí, Puerto Ayora 4, Quito 1",
- "season": "Den v Otavalu naplánujte na úterý nebo sobotu. Ceny všech letů a obou hotelů přepočítejte společně pro svůj měsíc.",
- "stayText": "Prvních pět nocí a poslední noc na pevnině rezervujte zvlášť, se čtyřmi nocemi na ostrově Santa Cruz mezi nimi.",
+ "title": "Kolik stojí deset dní v Ekvádoru: Quito a dva ostrovy Galapág pro dva",
+ "description": "Quito, Santa Cruz a San Cristóbal za deset dní včetně pokojů, letů a poplatků za park: asi USD 1 390 na osobu úsporně, USD 2 120 středně nebo USD 3 460 komfortně.",
+ "searchIntent": "Kolik stojí deset dní v Ekvádoru: celkový rozpočet pro Quito a Galapágy (Santa Cruz a San Cristóbal) v úsporné, střední a komfortní variantě, s hotelovými pokoji, jídlem, lety na ostrovy, poplatky za park, trajektem, výlety, SIM kartou a letenkou z Londýna.",
+ "intro": "Klasická první cesta do Ekvádoru spojuje tři noci v Quitu se šesti nocemi na Galapágách: čtyři v Puerto Ayora na ostrově Santa Cruz a dvě v Puerto Baquerizo Moreno na ostrově San Cristóbal, s příletem na Baltru a odletem ze San Cristóbalu. Tento průvodce ji počítá ve třech úrovních pro dva lidi sdílející pokoj podle nocí naší [desetidenní trasy](ecuador/ecuador-10-days); v součtech je každé jídlo, let na ostrovy, poplatek za park, trajekt i den na lodi, a poté vyčísluje i týden na pevnině; teprve na konci se přičítá jen let z domova.",
+ "answer": "Deset dní v Ekvádoru na naší trase Quito a Galapágy stojí asi **USD 1 390 na osobu v úsporné variantě**, **USD 2 120 ve střední** nebo **USD 3 460 v komfortní**, pro dva lidi sdílející pokoj, bez letenky z domova. V tom je devět hotelových nocí, každé jídlo, oba lety na ostrovy, trajekt, den na lodi k North Seymouru a rezerva 10 %. Dvě částky platí každá úroveň stejně: **USD 200** na osobu za vstup do národního parku Galapágy a **USD 240** za den na North Seymouru. Nejdříve si zarezervujte oba lety na ostrovy, potom čtyři noci v Puerto Ayora. Týden na pevnině místo toho, tedy Quito, Cotopaxi a Baños, stojí asi USD 560, 850 nebo 1 280 na osobu. Zpáteční letenka z Londýna přidá asi 900 až 1 330 GBP na osobu.",
+ "duration": "10 dní, 9 nocí: 3 v Quitu, 4 v Puerto Ayora (Santa Cruz) a 2 v Puerto Baquerizo Moreno (San Cristóbal).",
+ "base": "Quito, Puerto Ayora a Puerto Baquerizo Moreno, s dnem na lodi k North Seymouru a výletem do vysočiny Santa Cruz.",
+ "season": "Ceny platí pro běžné noci ve všední dny mimo Vánoce, karneval a velikonoční týden.",
+ "stayText": "Pokoje v {places} si rezervujte na vlastní termíny; součty výše počítají s jejich cenami.",
  "keywords": [
-  "kolik stojí cesta do Ekvádoru",
-  "cestování po Ekvádoru",
-  "Quito 5 nocí, Puerto Ayora 4 noci, Quito 1 noc"
+  "náklady na cestu do Ekvádoru",
+  "rozpočet na Ekvádor",
+  "kolik stojí Ekvádor",
+  "cena výletu na Galapágy",
+  "Ekvádor 10 dní cena",
+  "rozpočet na cestování po Ekvádoru na den"
  ],
  "sections": [
   {
-   "title": "Tři rozpočty pro dva dospělé",
+   "title": "Součty",
    "paragraphs": [
-    "| Varianta | Na místě na osobu | Na místě pro dva | Pro dva, pokud vnitrostátní lety stojí celkem 540,94 USD |\n| --- | ---: | ---: | ---: |\n| Úsporná | 1 050 USD | 2 090 USD | 2 690 USD |\n| Střední | 1 420 USD | 2 830 USD | 3 430 USD |\n| Komfortní | 1 890 USD | 3 780 USD | 4 380 USD |",
-    "Ceny jsou v amerických dolarech pro dva britské dospělé bez pobytu v Ekvádoru, kteří sdílejí jeden pokoj. Do Quita přiletíte první den včas na večeři a jedenáctý den odjíždíte po snídani. Po prvních pěti nocích jsou všechny čtyři noci na ostrovech v Puerto Ayora. Poslední noc v Quitu vám dává den na přestup na pevnině. Celkové částky jsou zaokrouhleny na nejbližších deset dolarů. Oba sloupce pro dva zahrnují 10% rezervu na náklady, které pokrývají. Poslední sloupec ilustruje zveřejněné nejnižší ceny letenek; první dva sloupce letenky vůbec nezahrnují."
+    "Deset dní pro dva lidi sdílející pokoj stojí asi tolik, bez letenky z domova:",
+    "| Varianta | Na osobu, asi | Pro dva, asi | Z toho pokoje, pro dva |\n| --- | ---: | ---: | ---: |\n| Úsporná | USD 1 390 (GBP 1 060) | USD 2 780 (GBP 2 130) | USD 440 |\n| Střední | USD 2 120 (GBP 1 620) | USD 4 230 (GBP 3 240) | USD 1 480 |\n| Komfortní | USD 3 460 (GBP 2 650) | USD 6 910 (GBP 5 290) | USD 3 220 |",
+    "Zahrnují devět hotelových nocí, všechna jídla, oba lety na ostrovy, poplatky za park, každý transfer a trajekt, výlety, eSIM pro každého a rezervu 10 % na vše kromě pokojů, letů a poplatků. To dělá asi USD 140, 210 nebo 350 na osobu a den; bez pokojů asi USD 1 170, 1 370 nebo 1 840 na osobu. Libra je přepočtena křížovým kurzem Evropské centrální banky, asi USD 1,31 za libru."
    ]
   },
   {
-   "title": "Jaké pokoje za tu cenu dostanete",
+   "title": "Cesta, kterou tento rozpočet pokrývá",
    "paragraphs": [
-    "Všechny tři varianty počítají s pokojem s manželskou postelí a snídaní za 65 USD v hotelu Hotel Seis de Diciembre v Quitu. Na ostrově Santa Cruz je úspornou volbou Costa del Sol Guest House za 50 USD za pokoj plus 12 USD za dvě snídaně. Střední varianta zahrnuje pokoj s manželskou postelí v hotelu Hotel Mainao za 159,99 USD, komfortní jeho pokoj superior s postelí king-size a soukromým balkonem za 292,99 USD. Obě ceny v hotelu Mainao zahrnují daně a snídani.",
-    "Za deset nocí to dává náklady na pokoj se snídaní 638 USD, 1 029,96 USD nebo 1 561,96 USD pro dva. Seis de Diciembre a Costa del Sol na těchto cenících daně zvlášť neuvádějí. Vyžádejte si konečný účet za pokoj pro své termíny; jakýkoli další hotelový poplatek v těchto částkách není zahrnut."
+    "Dva dospělí sledují noci naší trasy [Ekvádor za 10 dní](ecuador/ecuador-10-days): tři v Quitu ve starém městě, let na Baltru ve 4. den, čtyři v Puerto Ayora s North Seymourem a vysočinou, trajekt na San Cristóbal v 8. den, dvě v Puerto Baquerizo Moreno a let zpět do Quita v 10. den, bez jízdy lanovkou TelefériQo z itineráře (USD 18 pro dva). Ceny platí pro běžné noci ve všední dny na konci listopadu 2026, mimo Vánoce, karneval a velikonoční týden. Na čem se každá řádka zakládá:"
+   ],
+   "bullets": [
+    "**Pokoje:** hotely z našeho [průvodce ubytováním](ecuador/where-to-stay-ecuador) za jejich vlastní ceny nebo za průměrnou cenu noci ve všední den podle KAYAKu. Snídaně je v ceně nebo je započtena, kromě hotelů Plaza Grande Hotel, Golden Bay Galápagos a v týdnu na pevnině všech ubytování kromě Los Mortiños u Cotopaxi: při rezervaci se zeptejte na snídani.",
+    "**Jídla:** dva obědy a tři večeře v Quitu, tři obědy a čtyři večeře na Santa Cruz a tři obědy a dvě večeře na San Cristóbalu; lodě k North Seymouru a ke Kicker Rocku podávají oběd. Ceny v Quitu vycházejí z jídelních lístků dvou restaurací; jídla na ostrovech odpovídají zhruba středu rozpětí cen místního provozovatele pro rok 2026: USD 6,50 za menu dne, USD 10 za rybu nebo ceviche v místním podniku, USD 23 v turistické restauraci, USD 3,25 za místní pivo (USD 6 v turistické restauraci).",
+    "**Lety na ostrovy:** typické zpáteční jízdné podle KAYAKu vydělené dvěma (USD 309 až 439 Quito–Baltra, USD 325 až 391 San Cristóbal–Quito), podle úrovně spodní, střední a horní hodnota.",
+    "**Poplatky, transfery a výlety:** úřední poplatky a vlastní ceny provozovatelů; bez poplatku za vízum, protože ho mimo jiné držitelé britských pasů nepotřebují ([průvodce vstupem](ecuador/entry-ecuador))."
    ]
   },
   {
-   "title": "Čtyři jízdy na letiště a z letiště v Quitu",
+   "title": "Úsporná varianta: asi USD 2 780 pro dva",
    "paragraphs": [
-    "Počítejte se čtyřmi transfery: mezinárodní přílet, odjezd na let na Baltru, návrat z Baltry a mezinárodní odlet. Ruta Shuttle nabízí jízdu mezi letištěm a městem od 35 USD za vozidlo pro nejvýše tři osoby. Čtyři jízdy stojí při této nejnižší ceně 140 USD pro oba. Na dny ve městě připočtěte šest jízd metrem na osobu za standardní jízdné 0,45 USD.",
-    "Stránky tras společnosti LATAM pro Ekvádor ukazovaly nejnižší ceny jednosměrných letenek 122,79 USD z Quita na Baltru a 147,68 USD v opačném směru. To by pro dva činilo 540,94 USD bez zavazadel. Z inzerovaných cen není patrné, zda si dva cestující bez pobytu v Ekvádoru mohou tyto tarify koupit na odpovídající data. Rozpočet na místě lety nezahrnuje."
+    "Jednoduché hotely a penziony, polévky a menu dne, veřejný autobus z Baltry a loď za sazbu pro park mezi ostrovy."
+   ],
+   "bullets": [
+    "**Pokoje, asi USD 440.** Hostal Viena Internacional, Flores 600 v Quitu (asi USD 42 se snídaní), Costa del Sol Guest House v Puerto Ayora (USD 50, plus USD 12 za snídani pro dva) a Casa de Jeimy, Colón a Avenida 12 de Febrero, Puerto Baquerizo Moreno (asi USD 35).",
+    "**Lety na ostrovy, asi USD 630.** Asi USD 317 na osobu za oba lety.",
+    "**Vstup do parku a tranzitní karta, USD 440.** USD 200 a USD 20 každý.",
+    "**Jídlo, asi USD 370.** V Quitu asi USD 23 na den na osobu v Hasta la Vuelta, Señor: k obědu humita a tamal de gallina se šťávou, k večeři locro quiteño, bramborovo-sýrová polévka (USD 6,99), s empanadas de verde (USD 5,99). V Puerto Ayora asi USD 18 na den: menu dne na Mercado Municipal u rybího mola (asi USD 6,50) a grilovaná ryba dne s vodou ve stáncích v ulici Calle Charles Binford, které večer zaberou celou ulici (asi USD 11,50). Na San Cristóbalu asi USD 25 na den: encebollado, polévka z tuňáka a manioku (asi USD 3,50), nebo ke snídani bolón de verde, menu dne a grilovaná ryba s rýží a fazolemi v El Sabor Costeño (asi USD 10).",
+    "**Doprava na místě, asi USD 240.** Auto Ruta Shuttle na letiště dvakrát (USD 35 za auto); autobus Lobito (USD 5), přívoz Itabaca (USD 1) a autobus do Puerto Ayora (asi USD 5) pro každého; loď za sazbu pro park na San Cristóbal (USD 30, plus vodní taxi za USD 0,80); a tříhodinový výlet do vysočiny s Taxi Express (USD 84 za auto). Rezerva pokrývá autobus nebo taxi na letiště San Cristóbal (USD 2 až 3).",
+    "**Pamětihodnosti a výlety, asi USD 490.** Kostel La Compañía (USD 6 za zahraničního dospělého) a den na North Seymouru s Feeling Galápagos (USD 240) pro každého z vás.",
+    "**SIM karty, asi USD 50.** Patnáctidenní eSIM Airalo pro každého (USD 23).",
+    "**Rezerva, asi USD 110.**"
    ]
   },
   {
-   "title": "Z Baltry na ubytování a zpět",
+   "title": "Střední varianta: asi USD 4 230 pro dva",
    "paragraphs": [
-    "Provozovatel letiště odhaduje 5 USD za autobus Lobito, 1 USD za převozní člun přes kanál a 2,50 USD za silniční autobus do Puerto Ayora. Úsporná a střední varianta počítají s tímto orientačním údajem 8,50 USD na dospělého pro cestu tam. Komfortní varianta ponechává autobus a člun a od kanálu využívá vůz společnosti Taxi Express za 42 USD pro oba.",
-    "Na zpáteční cestu se používá jiná služba. Ecuador Trails uvádí transfer z hotelu na Baltru od 60 USD na osobu a podle svých stránek jeho řidič vyřizuje dopravní poplatky včetně převozu přes kanál. Na tento směr počítejte se 120 USD pro dva. Po vyhlášení mimořádné situace kvůli povodním na ostrově Santa Cruz hlásilo Spojené království uzavírky silnic a narušení cest na letiště Baltra. Než koupíte kterýkoli z obou nevratných letů, zeptejte se svého organizátora na ostrově, zda budou silnice, převoz i spojení s letištěm fungovat v obou směrech. Pokud vám cestu nedokážou zajistit, [pobyt na ostrově Santa Cruz](ecuador/galapagos) odložte."
+    "Butikový hotel v ulici La Ronda, jídla vsedě v restauraci, trajekt s vyzvednutím u hotelu a okružní plavba po zátoce."
+   ],
+   "bullets": [
+    "**Pokoje, asi USD 1 480.** La Casona de la Ronda v ulici Calle Morales (asi USD 132), Hotel Mainao v Puerto Ayora (USD 159,99 včetně daní) a Casa Opuntia u pláže Playa de Oro (asi USD 224), všechny se snídaní.",
+    "**Lety na ostrovy, asi USD 730.** Asi USD 366 na osobu.",
+    "**Poplatky za park, USD 440.**",
+    "**Jídlo, asi USD 490.** V Quitu asi USD 27 na den na osobu: k obědu llapingachos, bramborové placky plněné sýrem (USD 7,99), a seco de pollo (USD 11,99) nebo večer fritada s chichou v Hasta la Vuelta, Señor, s jednou večeří hornado Cantuña, pečeného vepřového (USD 16,09), v La Capilla. V Puerto Ayora asi USD 27 na den: k obědu ceviche s místním pivem v místním podniku a úlovek dne s pivem ve stáncích v ulici Charles Binford (asi USD 13 na osobu). Na San Cristóbalu asi USD 36 na den: menu dne a úlovek dne s pivem v El Descanso Marinero (hlavní jídla asi USD 15 až 25).",
+    "**Doprava na místě, asi USD 290.** Jako v úsporné variantě, s lodí GPS Ferry (USD 55, vyzvednutí u hotelu).",
+    "**Pamětihodnosti a výlety, asi USD 610.** La Compañía, Museo de la Ciudad (USD 8), North Seymour a okružní plavba po zátoce s Feeling Galápagos (USD 50) k Playa de los Perros, k vyhlídce Tintoreras a k šnorchlovacímu bazénu Las Grietas.",
+    "**SIM karty, asi USD 50.**",
+    "**Rezerva, asi USD 140.**"
    ]
   },
   {
-   "title": "Kolik přidá muzeum, trh a ostrovy",
+   "title": "Komfortní varianta: asi USD 6 910 pro dva",
    "paragraphs": [
-    "Vstup do národního parku Galapágy stojí 200 USD za každého dospělého v této kategorii návštěvníků a elektronická tranzitní karta stojí dalších 20 USD na osobu. V Quitu účtuje Museo de la Ciudad 8 USD za dospělého návštěvníka ze zemí mimo Latinskou Ameriku.",
-    "Všechny tři verze zahrnují úterní nebo sobotní výlet z Quita do Otavala se společností Day Tours Ecuador za 55 USD na osobu. Oběd a certifikovaný průvodce jsou v ceně. Na vstupné ke slunečním hodinám Quitsato si vezměte 5 USD v hotovosti na dospělého.",
-    "Úsporná varianta nechává dny na ostrově Santa Cruz na město a návštěvy pobřeží. Střední přidává výlet po zálivu s průvodcem od Feeling Galapagos od 50 USD na osobu. Výlet navštěvuje Las Grietas, kam vás průvodce smí zavést až poté, co registrovaná galapážská cestovní agentura rezervuje časový termín. Při rezervaci výletu si vyžádejte potvrzený termín. Komfortní varianta přidává tento výlet a zpáteční jízdu k Los Gemelos se společností Taxi Express za 56 USD za vozidlo pro nejvýše čtyři osoby. Tato druhá položka je jen doprava; případný samostatně povinný průvodce nebo vstupní poplatek by se platil navíc."
+    "Velký hotel na hlavním náměstí v Quitu, penzion na nábřeží v Puerto Ayora, jídla v restauracích u vody, taxi od průplavu Itabaca a den na lodi ke Kicker Rocku. Pokoje tvoří téměř polovinu účtu."
+   ],
+   "bullets": [
+    "**Pokoje, asi USD 3 220.** Plaza Grande Hotel na Plaza de la Independencia (asi USD 329), Angermeyer Waterfront Inn v Punta Estrada, kam se jezdí vodním taxi (asi USD 364 se snídaní), a Golden Bay Galápagos v ulici Calle Charles Darwin (asi USD 391).",
+    "**Lety na ostrovy, asi USD 830.** Asi USD 415 na osobu.",
+    "**Poplatky za park, USD 440.**",
+    "**Jídlo, asi USD 810.** V Quitu asi USD 42 na den na osobu: k obědu ceviche z ryby Jipijapa s arašídy (USD 13,99) nebo hornado v La Capilla a večer seco de chivo, jehněčí dušené v omáčce z uvilly (USD 16,99), nebo mořský vlk v krevetové omáčce s craftovým pivem a dezertem v Hasta la Vuelta, Señor. V Puerto Ayora asi USD 51 na den: k obědu Ceviche Lab z ryby, chobotnice a krevet (USD 17,99) se šťávou v 1835 Restaurant & Coffee a grilovaná ryba s pivem v restauraci na nábřeží Avenida Charles Darwin (asi USD 29). Na San Cristóbalu oběd s ceviche v The Pier u mola Jesús de los Mares (asi USD 18,50) a grilovaná ryba s pivem na promenádě malecón (asi USD 29).",
+    "**Doprava na místě, asi USD 320.** Jako ve střední variantě, s taxi od průplavu Itabaca (USD 30 za auto) a vodními taxi k Angermeyeru (USD 0,80 za přeplavbu).",
+    "**Pamětihodnosti a výlety, asi USD 1 020.** Jako ve střední variantě, plus sedmihodinový šnorchlovací den ke Kicker Rocku s Perfect Destiny za USD 208 na osobu, s obědem a vybavením (neopren za příplatek).",
+    "**SIM karty, asi USD 50.**",
+    "**Rezerva, asi USD 220.**"
    ]
   },
   {
-   "title": "Devatenáct obědů a večeří a k tomu snídaně",
+   "title": "Jeden den v každé úrovni",
    "paragraphs": [
-    "Na každého cestujícího připadá devět obědů a deset večeří. Čtyři obědy a čtyři večeře jsou na ostrově Santa Cruz. Jeden z pěti obědů na pevnině je už zahrnut v ceně výletu do Otavala. Všech deset snídaní je započteno v cenách pokojů. Podle níže uvedených cen si můžete vybrat i jiná jídla za podobnou částku.",
-    "V restauraci Hasta la Vuelta, Señor v Quitu tvoří úspornou dvojici jídel polévka locro za 6,99 USD a llapingachos s vejcem a chorizem za 7,99 USD. Střední varianta počítá s kuřecím sendvičem za 8,99 USD a seco de pollo za 11,99 USD. Komfortní s fritadou za 14,99 USD a seco de chivo za 16,99 USD. První částku použijte pro čtyři placené obědy na pevnině a druhou pro šest večeří.",
-    "V 1835 Restaurant & Coffee v Puerto Ayora spočítejte lehčí den podle snídaňového sendviče za 8,99 USD a zeleninového parmigiana za 12,99 USD. Střední varianta kombinuje burger Bahía Gardner za 15,99 USD s těstovinami puttanesca za 17,99 USD. Komfortní kombinuje ceviche za 17,99 USD se středně velkou rybou brujo za 31,99 USD. Odhady jídel používají příslušné jídelní lístky jako místní cenová měřítka a neslibují, že se každé jídlo podává v kteroukoli hodinu.",
-    "Na další nápoje počítejte šest káv v Quitu po 2,05 USD a čtyři kávy na ostrově po 3,75 USD na osobu. Připočtěte 23 USD za ekvádorskou eSIM na 15 dní s 5 GB pro jeden kompatibilní telefon v úsporné variantě, nebo za jednu pro každého cestujícího v ostatních variantách. Před letem na ostrovy si stáhněte mapy; cena dat nezávisí na pokrytí na jednotlivých navštěvovaných místech."
+    "7. den je den ve vysočině: ranní taxi k želvám v El Chato a ke Scalesia lesu v Los Gemelos, potom bezplatná Výzkumná stanice Charlese Darwina. Na osobu, s polovinou taxi (USD 42) a polovinou pokoje, včetně rezervy:"
+   ],
+   "bullets": [
+    "**Úsporná, asi USD 100:** oběd na trhu a večeře ve stánku (asi USD 18), Costa del Sol (USD 31).",
+    "**Střední, asi USD 160:** oběd s ceviche a večeře ve stánku (asi USD 27), Hotel Mainao (USD 80).",
+    "**Komfortní, asi USD 290:** oběd v 1835 a večeře na nábřeží (asi USD 51), dvě vodní taxi, Angermeyer (asi USD 182)."
    ]
   },
   {
-   "title": "Jak se účty sčítají",
+   "title": "Sedm dní na pevnině",
    "paragraphs": [
-    "| Pro dva, USD | Úsporná | Střední | Komfortní |\n| --- | ---: | ---: | ---: |\n| Pokoje a snídaně | 638,00 | 1 029,96 | 1 561,96 |\n| Obědy a večeře | 327,64 | 487,64 | 723,64 |\n| Doprava na místě | 282,40 | 282,40 | 319,40 |\n| Návštěvy a poplatky na ostrovech | 576,00 | 676,00 | 732,00 |\n| Nápoje a mobilní data | 77,60 | 100,60 | 100,60 |\n| Mezisoučet na místě | 1 901,64 | 2 576,60 | 3 437,60 |\n| 10 % na svačiny, spropitné a změny | 190,16 | 257,66 | 343,76 |",
-    "Náklady na místě činí ve střední variantě 2 576,60 USD pro dva bez rezervy. Součet těchto nákladů a skutečných cen vašich letenek na ostrovy vynásobte koeficientem 1,10 a získáte novou celkovou částku. Připočtěte osobní cestovní pojištění a případnou další hotelovou daň uvedenou ve vaší rezervaci."
+    "Naše [sedmidenní trasa](ecuador/ecuador-7-days) ostrovy vynechává: tři noci v Quitu s dnem v Otavalu, jedna v lodži u Cotopaxi a dvě v Baños, s objednaným autem na každém úseku. Pro dva lidi sdílející pokoj, bez večeře v lodži u Cotopaxi:",
+    "| Úroveň | Na osobu, asi | Pro dva, asi | Z toho pokoje, pro dva |\n| --- | ---: | ---: | ---: |\n| Úsporná | USD 560 (GBP 430) | USD 1 130 | USD 280 |\n| Střední | USD 850 (GBP 650) | USD 1 690 | USD 740 |\n| Komfortní | USD 1 280 (GBP 980) | USD 2 550 | USD 1 450 |",
+    "Quito je stejné jako výše. U Cotopaxi: Chuquiragua Lodge (asi USD 102), Hacienda Los Mortiños (asi USD 152 se snídaní) nebo Hacienda El Porvenir (asi USD 175); v Baños Hostal Timara (asi USD 24), La Floresta Hotel (asi USD 95) nebo Sangay Spa Hotel (asi USD 143), za průměrnou cenu noci ve všední den podle KAYAKu. Čtyři auta stojí USD 35, 110, 140 a 110 za vozidlo: z letiště do Quita, dál do lodži, do Baños a zpět na letiště; celodenní auto za USD 170 přes národní park z itineráře místo transferu za USD 140 zvedne střední týden asi na USD 1 730 pro dva.",
+    "Každá úroveň přidává den v Otavalu s Day Tours Ecuador (USD 55 na osobu s obědem, plus USD 5 v hotovosti u slunečních hodin v Quitsatu), La Compañía, Termas de la Virgen (USD 4), Pailón del Diablo (USD 3), eSIM a rezervu 10 %, která pokrývá jízdu do Río Verde. Obědy v Baños jsou talíře na trhu s hornado nebo llapingachos (asi USD 3), nebo v Llanganates v Río Verde v den vodopádu (menu dne USD 17,50, pstruh USD 18,50, šťáva USD 4). Večeře a ostatní obědy v komfortní úrovni stojí asi USD 8, 12 nebo 15, počítáno jako llapingachos, seco de pollo nebo fritada v Hasta la Vuelta, Señor v Quitu. Večeře v lodži je navíc a v těchto součtech není."
    ]
   },
   {
-   "title": "Připočtěte let z domova",
+   "title": "Lety a celkem s letenkou",
    "paragraphs": [
-    "Iberia ukazovala zpáteční let Londýn–Quito od 1 015 GBP na termín od 23. května do 14. června 2027, tedy na delší cestu. Dvě letenky za tuto cenu by k vašim výdajům za Ekvádor přidaly 2 030 GBP. Pokud by i vnitrostátní lety odpovídaly inzerovaným nejnižším cenám, kombinovaný příklad ve střední variantě by činil přibližně 3 430 USD plus 2 030 GBP pro dva. Cenu mezinárodního zpátečního letu si zjistěte pro svých vlastních deset nocí, cestovní třídu a zavazadla."
+    "Lety na ostrovy rezervujte jako první, protože určují termíny celé trasy. Avianca a LATAM létají z Quita na Baltru přímo za asi 2 hodiny 15 minut; přestupujte v Quitu, ne v Guayaquilu ([průvodce Galapágami](ecuador/galapagos)). Vstup do parku zaplaťte v hotovosti v dolarech na Baltře. Po záplavách na Santa Cruz byl 31. října 2026 vyhlášen stav nouze a Británie hlásila uzavřené silnice a omezení cest na letiště Baltra, proto si před odletem ověřte, že silnice Itabaca–Puerto Ayora je otevřená.",
+    "Z Londýna ukazuje KAYAK spojení s jedním přestupem přes Bogotu, Madrid nebo Amsterdam za 902 až 1 333 GBP zpáteční za poslední rok, počítejte tedy asi s **900 až 1 330 GBP na osobu**. S desetidenními součty:",
+    "| Úroveň | Na osobu, GBP | Pro dva, GBP |\n| --- | ---: | ---: |\n| Úsporná | 1 970-2 400 | 3 930-4 790 |\n| Střední | 2 520-2 950 | 5 040-5 910 |\n| Komfortní | 3 550-3 980 | 7 100-7 960 |",
+    "Ve 10. den přistává let ze San Cristóbalu na letišti v Quitu, odkud odlétá let domů. Pokud to jde, rezervujte oba lety na jedné letence; na samostatných letenkách přidejte noc v Quitu a domů leťte až další den."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Jsou čtyři noci na ostrovech rozděleny mezi více ostrovů?",
-   "a": "Ne. Všechny čtyři jsou v Puerto Ayora na ostrově Santa Cruz. Tento rozpočet nezahrnuje žádné jízdenky na rychlé čluny mezi ostrovy."
+   "q": "Kolik stojí desetidenní cesta do Ekvádoru?",
+   "a": "Na naší trase Quito a Galapágy asi USD 1 390 na osobu v úsporné variantě, USD 2 120 ve střední nebo USD 3 460 v komfortní, pro dva lidi sdílející pokoj, s každou nocí, jídlem, letem na ostrovy a poplatkem za park. Zpáteční let z Londýna přidá asi 900 až 1 330 GBP na osobu."
   },
   {
-   "q": "Kolik z nákladů na ostrovy je pro tuto dvojici povinných?",
-   "a": "Vstupné do národního parku a tranzitní kontrolní karty činí celkem 440 USD pro dva britské dospělé bez pobytu v Ekvádoru. Jiné kategorie návštěvníků platí jiné poplatky za vstup do parku."
+   "q": "Kolik mám v Ekvádoru počítat na den?",
+   "a": "Asi USD 140 na osobu a den v úsporné variantě, USD 210 ve střední a USD 350 v komfortní, včetně pokoje, v průměru za deset dní, z nichž šest je na Galapágách. Týden na pevnině vychází asi na USD 80, 120 nebo 180 na den."
   },
   {
-   "q": "Mohu každou položku vydělit dvěma, pokud cestuji sám?",
-   "a": "Ne. Kdo cestuje sám, nemůže se s nikým dělit o cenu pokoje a kyvadlová doprava v Quitu se platí za vozidlo."
+   "q": "Kolik z nákladů tvoří Galapágy?",
+   "a": "Většinu. Na osobu činí vstup do parku a tranzitní karta (USD 220), dva lety na ostrovy (asi USD 317 až 415 podle úrovně), den na North Seymouru (USD 240), loď mezi ostrovy (USD 30 až 55, plus vodní taxi po USD 0,80) a autobus z Baltry, přívoz a autobus nebo taxi dohromady asi USD 820 až 960, ještě před pokoji na ostrovech; jídla na ostrovech za šest dní přidají asi USD 120 až 280."
   },
   {
-   "q": "Proč je jeden transfer na zpáteční cestě dražší?",
-   "a": "Rozpočet pro cestu tam počítá s veřejnou dopravou. Na zpáteční cestu se kupuje konkrétní, předem domluvená služba z hotelu na letiště."
+   "q": "Jsou v součtech zahrnuty lety na Galapágy?",
+   "a": "Ano. Lety z Quita na Baltru a ze San Cristóbalu zpět do Quita jsou počítány podle typického jízdného KAYAKu na každé trase: asi USD 317, 366 nebo 415 na osobu za oba lety, podle úrovně. Samostatně se přičítá jen let z domova."
+  },
+  {
+   "q": "Mohu součty při cestě o samotě vydělit dvěma?",
+   "a": "Ne. Cestující sám platí celý pokoj, auto na letiště (USD 35 za jízdu) i taxi do vysočiny (USD 84)."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "Hotel Seis de Diciembre",
-   "note": "Pět nocí před odletem na Baltru."
+   "name": "Historické centrum Quita",
+   "note": "Noci 1 až 3, před letem na Baltru.",
+   "hotels": [
+    {
+     "note": "Tři noci v Quitu v úsporné variantě, třihvězdičkový hotel několik ulic od kostela Santo Domingo.",
+     "rate": "Asi USD 42 za noc se snídaní, průměrná cena noci ve všední den podle KAYAKu, 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Quitu ve střední variantě, v dlážděné ulici La Ronda.",
+     "rate": "Asi USD 132 za noc se snídaní formou bufetu, průměrná cena noci ve všední den podle KAYAKu, 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Quitu v komfortní variantě, na hlavním náměstí.",
+     "rate": "Asi USD 329 za noc, průměrná cena noci ve všední den podle KAYAKu, 2. prosince 2026; zeptejte se, zda je v ceně snídaně"
+    }
+   ]
   },
   {
-   "name": "Hotel Mainao",
-   "note": "Pokoj s manželskou postelí ve střední variantě i pokoj s postelí king-size v komfortní variantě jsou v tomto hotelu."
+   "name": "Puerto Ayora",
+   "note": "Noci 4 až 7, kvůli výzkumné stanici, North Seymouru a vysočině.",
+   "hotels": [
+    {
+     "note": "Čtyři noci na ostrově v úsporné variantě, penzion vedený rodinou, která žije na Santa Cruz od roku 1940.",
+     "rate": "USD 50 za noc za pokoj s manželskou postelí plus USD 12 za snídani pro dva, vlastní web hotelu, 2. prosince 2026"
+    },
+    {
+     "note": "Čtyři noci na ostrově ve střední variantě, v klidné ulici poblíž hlavních restaurací.",
+     "rate": "USD 159,99 za noc za dvoulůžkový pokoj se snídaní a daněmi, vlastní web hotelu, 2. prosince 2026"
+    },
+    {
+     "note": "Čtyři noci na ostrově v komfortní variantě, kam se dostanete jen vodním taxi.",
+     "rate": "Asi USD 364 za noc se snídaní, průměrná cena noci ve všední den podle KAYAKu, 2. prosince 2026"
+    }
+   ]
   },
   {
-   "name": "Hotel Seis de Diciembre",
-   "note": "Jedna samostatná noc před mezinárodním odletem."
+   "name": "Puerto Baquerizo Moreno",
+   "note": "Noci 8 a 9, před letem ze San Cristóbalu do Quita.",
+   "hotels": [
+    {
+     "note": "Dvě noci na San Cristóbalu v úsporné variantě, třihvězdičkový penzion ve městě; snídaně není v ceně.",
+     "rate": "Asi USD 35 za noc, průměrná cena noci ve všední den podle KAYAKu, 2. prosince 2026"
+    },
+    {
+     "note": "Dvě noci na San Cristóbalu ve střední variantě, vedle pláže Playa de Oro.",
+     "rate": "Asi USD 224 za noc se snídaní, průměrná cena noci ve všední den podle KAYAKu, 2. prosince 2026"
+    },
+    {
+     "note": "Dvě noci na San Cristóbalu v komfortní variantě, čtyřhvězdičkový hotel v ulici Calle Charles Darwin.",
+     "rate": "Asi USD 391 za noc, průměrná cena noci ve všední den podle KAYAKu, 2. prosince 2026; zeptejte se, zda je v ceně snídaně"
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Registro Oficial · Pravidla pro návštěvníky Galapág, článek 6",
-   "supports": "Registrovaná galapážská cestovní agentura zajišťuje předběžné rezervace do Las Grietas a průvodce přírodovědec předkládá rezervaci před vstupem."
+   "label": "KAYAK · Lety z Quita na Baltru",
+   "supports": "Typické zpáteční ceny USD 309 až 439; přímé lety s Avianca a LATAM; průměrná doba letu 2 h 14 min."
   },
   {
-   "label": "Hotel Seis de Diciembre · Ceny",
-   "supports": "Cena pokoje s manželskou postelí, snídaně a adresa v Quitu."
+   "label": "KAYAK · Lety ze San Cristóbalu do Quita",
+   "supports": "Zpáteční lety San Cristóbal–Quito obvykle USD 325 až 391."
+  },
+  {
+   "label": "KAYAK · Lety z Londýna do Quita",
+   "supports": "Zpáteční lety Londýn–Quito se za posledních 12 měsíců pohybují od 902 do 1 333 GBP; spojení mimo jiné přes Madrid, Amsterdam a Bogotu."
+  },
+  {
+   "label": "Evropská centrální banka · referenční kurz amerického dolaru",
+   "supports": "USD 1,0907 za euro dne 1. prosince 2026."
+  },
+  {
+   "label": "Evropská centrální banka · referenční kurz britské libry",
+   "supports": "GBP 0,83543 za euro dne 1. prosince 2026 (asi USD 1,31 za libru, křížový kurz)."
+  },
+  {
+   "label": "KAYAK · Hostal Viena Internacional",
+   "supports": "Průměrná cena noci ve všední den USD 42; 3 hvězdičky; Flores 600, Esq. Chile; snídaně zdarma; nejbližší orientační bod je kostel Santo Domingo."
+  },
+  {
+   "label": "KAYAK · La Casona de la Ronda",
+   "supports": "Průměrná cena noci ve všední den USD 132; adresa La Ronda, Calle Morales OE1-160."
+  },
+  {
+   "label": "La Casona de la Ronda · Pokoje",
+   "supports": "Ceny pokojů zahrnují snídani formou bufetu."
+  },
+  {
+   "label": "KAYAK · Plaza Grande Hotel",
+   "supports": "Průměrná cena noci ve všední den USD 329; adresa García Moreno N5-16 y Chile."
   },
   {
    "label": "Costa del Sol Guest House · Pokoje",
-   "supports": "Cena pokoje s manželskou postelí za noc a příplatek za snídani pro dvě osoby v Puerto Ayora."
+   "supports": "Pokoj s manželskou postelí USD 50 za noc bez snídaně, snídaně pro dva USD 12; Islas Plaza, Puerto Ayora."
   },
   {
    "label": "Hotel Mainao · Ceník pokojů",
-   "supports": "Ceny pokoje s manželskou postelí a pokoje superior včetně daní a snídaně."
+   "supports": "Dvoulůžkový pokoj nebo pokoj s manželskou postelí USD 159,99 včetně daní a snídaně."
   },
   {
-   "label": "Hotel Mainao · Pokoj superior",
-   "supports": "Postel king-size, soukromý balkon a cena."
+   "label": "Hotel Mainao · Adresa",
+   "supports": "Calle Matazarnos e Indefatigable, Puerto Ayora."
   },
   {
-   "label": "Ruta Shuttle · Letištní transfer v Quitu",
-   "supports": "Nejnižší cena za vozidlo, kapacita pro cestující a výchozí a cílová místa na letišti a ve městě."
+   "label": "KAYAK · Angermeyer Waterfront Inn",
+   "supports": "Průměrná cena noci ve všední den USD 364; Punta Estrada, Puerto Ayora; snídaně zdarma připravovaná na objednávku."
   },
   {
-   "label": "Visit Quito · Jak se pohybovat po městě",
-   "supports": "Standardní jízdné v metru pro dospělé a možnosti jízdenek s QR kódem."
+   "label": "KAYAK · Casa de Jeimy",
+   "supports": "Průměrná cena noci ve všední den USD 35; 3 hvězdičky; Colón y Av. 12 de Febrero."
   },
   {
-   "label": "LATAM Ecuador · Z Quita na Baltru",
-   "supports": "Inzerovaná nejnižší cena jednosměrné letenky z Quita na Baltru."
+   "label": "KAYAK · Golden Bay Galápagos",
+   "supports": "Průměrná cena noci ve všední den USD 391; 4 hvězdičky; Calle Charles Darwin, Lote 3."
   },
   {
-   "label": "LATAM Ecuador · Z Baltry do Quita",
-   "supports": "Samostatná nejnižší cena jednosměrné letenky z Baltry do Quita."
+   "label": "KAYAK · Casa Opuntia",
+   "supports": "Průměrná cena noci ve všední den USD 224; Avenida Charles Darwin, Puerto Baquerizo Moreno."
   },
   {
-   "label": "Ecogal · Z Baltry do Puerto Ayora",
-   "supports": "Odhadované jízdné pro cestu tam: autobus, převozní člun a silniční doprava na hlavním ostrově Santa Cruz."
+   "label": "Casa Opuntia · San Cristóbal",
+   "supports": "Hotel u moře vedle pláže Playa de Oro; snídaně v ceně."
   },
   {
-   "label": "Ecuador Trails · Z Puerto Ayora na Baltru",
-   "supports": "Nejnižší cena transferu na letiště při zpáteční cestě na cestujícího, převoz a dopravní poplatky."
+   "label": "Hasta la Vuelta, Señor · Jídelní lístek",
+   "supports": "Restaurace v historickém centru, otevřená od pondělí do soboty od 12:00 do 22:00 a v neděli od 12:00 do 21:00; ceny včetně daně za locro quiteño, locro de quinua, empanadas, humitu, tamal, llapingachos, seco de pollo, fritadu, seco de chivo, ceviche Jipijapa, corvinu a dezerty. Část o sedmi dnech počítá večeře v Baños jako její llapingachos (USD 7,99), seco de pollo (11,99) a fritadu (14,99)."
   },
   {
-   "label": "Taxi Express Galápagos · Transfery na ostrově Santa Cruz",
-   "supports": "Cena za vozidlo pro silniční transfer mezi průlivem Itabaca a Puerto Ayora a výlet k Los Gemelos."
+   "label": "Hasta la Vuelta, Señor · Jídelní lístek 2026 (PDF)",
+   "supports": "Ceny nápojů: voda USD 2,50, čerstvá šťáva 3,50, limonáda s mátou 3,80, chicha 2,99, Pilsener 3,99, craftové pivo 5,99."
   },
   {
-   "label": "Řídicí rada Galapág · Digitální tranzitní karta",
-   "supports": "Tranzitní kontrolní karta za 20 USD a její ověření na letišti."
+   "label": "La Capilla · Restaurace",
+   "supports": "Restaurace naproti kostelu San Francisco; hornado Cantuña za USD 16,09."
   },
   {
-   "label": "Národní park Galapágy · Poplatky pro návštěvníky",
-   "supports": "Obecný poplatek pro dospělé zahraniční návštěvníky a další kategorie."
+   "label": "1835 Restaurant & Coffee · Menu snídaní a obědů",
+   "supports": "Ceny v Puerto Ayora: burger Bahía Gardner USD 15,99, Ceviche Lab 17,99."
   },
   {
-   "label": "Systém muzeí v Quitu · Museo de la Ciudad",
-   "supports": "Vstupné pro dospělé návštěvníky ze zemí mimo Latinskou Ameriku."
+   "label": "1835 Restaurant & Coffee · Nápojový lístek",
+   "supports": "Šťáva dne USD 4,50, voda 3,50."
   },
   {
-   "label": "Day Tours Ecuador · Otavalo",
-   "supports": "Dny odjezdu, cena na osobu, průvodce, doprava, zahrnutý oběd a samostatné vstupné ke slunečním hodinám."
+   "label": "Ruta Shuttle · Transfer z letiště v Quitu",
+   "supports": "Soukromý transfer mezi letištěm a městem od USD 35 za vozidlo, sedan nebo SUV až pro tři cestující."
   },
   {
-   "label": "Feeling Galapagos · Tour de Bahía",
-   "supports": "Nejnižší cena výletu po zálivu na cestujícího, průvodce a program."
+   "label": "Národní park Galapágy · Příjezd na ostrovy",
+   "supports": "Vstup do parku USD 200 pro zahraniční dospělé; tranzitní karta USD 20; autobus Baltra–Itabaca USD 5, přívoz USD 1, autobus do Puerto Ayora asi USD 5 nebo bílý pick-up taxi USD 30 až pro čtyři osoby; letiště San Cristóbal je 10 minut od města. Z letiště San Cristóbal do města autobusem nebo taxi asi USD 2 až 3."
   },
   {
-   "label": "Hasta la Vuelta, Señor · Jídelní lístek v Quitu",
-   "supports": "Ceny obědů a večeří v Quitu včetně daně."
+   "label": "Národní park Galapágy · Vstupní poplatek",
+   "supports": "Poplatky za vstup na ochranu přírody podle kategorie návštěvníka."
   },
   {
-   "label": "Italo Café · Jídelní lístek v Quitu",
-   "supports": "Cena kávy americano v Quitu."
+   "label": "Galápagos Governing Council · Digitální tranzitní karta",
+   "supports": "Online registrace TCT, platba kreditní kartou USD 20 a ověření QR kódu na odletovém letišti na pevnině."
   },
   {
-   "label": "1835 Restaurant & Coffee · Oběd",
-   "supports": "Ceny sendvičů, burgerů a ceviche v Puerto Ayora."
+   "label": "Národní park Galapágy · Lodě mezi ostrovy",
+   "supports": "Osobní lodě mezi obydlenými ostrovy, asi 2 až 3 hodiny, USD 30 na osobu a trasu od agentur poblíž mola."
   },
   {
-   "label": "1835 Restaurant & Coffee · Večeře",
-   "supports": "Ceny zeleninového parmigiana, těstovin puttanesca a středně velké ryby brujo."
+   "label": "GPS Ferry Transfers · Jízdné",
+   "supports": "Místo na lodi Santa Cruz–San Cristóbal USD 55 na osobu."
   },
   {
-   "label": "1835 Restaurant & Coffee · Nápoje",
-   "supports": "Cena kávy americano v Puerto Ayora."
+   "label": "GPS Ferry Transfers · Časté dotazy cestujících",
+   "supports": "Vyzvednutí u hotelu 60 minut před odplutím v ceně; vodní taxi k lodi na Santa Cruz USD 0,80, platí se v hotovosti."
   },
   {
-   "label": "Airalo · Datové tarify pro Ekvádor",
-   "supports": "Datový balíček pro Ekvádor na 15 dní s 5 GB v amerických dolarech."
+   "label": "Ecogal · Doprava na letišti Baltra",
+   "supports": "Autobus Lobito z letiště k průplavu Itabaca asi USD 5 a 10 minut; přívoz USD 1 a 10 minut."
   },
   {
-   "label": "Iberia · Z Londýna do Quita",
-   "supports": "Příklad ceny zpáteční letenky v librách na konkrétní termín pro delší cestu."
+   "label": "Taxi Express Galápagos · Transfery na Santa Cruz",
+   "supports": "Okruh hotel–rezervace El Chato–hotel s Los Gemelos a lávovými tunely, USD 84 pro jednu až čtyři osoby, asi 3 hodiny."
   },
   {
-   "label": "Evropská centrální banka · Referenční kurz dolaru",
-   "supports": "Kurz amerického dolaru vůči euru k 27. listopadu 2026 pro srovnání měn."
+   "label": "Feeling Galápagos · North Seymour",
+   "supports": "Celodenní výlet od USD 240 na osobu: vyzvednutí v 8:00, asi 7 hodin, dvojjazyčný průvodce, oběd, šnorchlovací vybavení, North Seymour a Bachas."
   },
   {
-   "label": "Britské ministerstvo zahraničí (FCDO) · Povodně na ostrově Santa Cruz",
-   "supports": "Mimořádná situace kvůli povodním na ostrově Santa Cruz, uzavírky silnic a narušené cesty na letiště Baltra."
+   "label": "Feeling Galápagos · Okružní plavba po zátoce",
+   "supports": "Plavba po zátoce USD 50, asi 3 hodiny 30 minut, dvojjazyčný průvodce; solné doly, Playa de los Perros, vyhlídka Tintoreras, Canal del Amor a Las Grietas."
+  },
+  {
+   "label": "Perfect Destiny Salvatravel · Celý den u Kicker Rocku",
+   "supports": "Sedmihodinový šnorchlovací výlet ke Kicker Rocku (León Dormido) ze San Cristóbalu za USD 208, oběd a šnorchlovací vybavení v ceně, neopren není v ceně."
+  },
+  {
+   "label": "Fundación Iglesia de la Compañía · Informace pro návštěvníky",
+   "supports": "Zahraniční dospělí USD 6 (ekvádorští dospělí USD 3)."
+  },
+  {
+   "label": "Quito Museums System · Museo de la Ciudad",
+   "supports": "Vstupné USD 8 pro zahraniční návštěvníky mimo Latinskou Ameriku."
+  },
+  {
+   "label": "Charles Darwin Foundation · Návštěva ostrovů",
+   "supports": "Vstup do výzkumné stanice zdarma, otevřeno denně od 08:00 do 18:00; obří želvy v El Chato a Rancho Manzanillo; lesy Scalesia v Los Gemelos."
+  },
+  {
+   "label": "Airalo · eSIM pro Ekvádor",
+   "supports": "Patnáctidenní eSIM pro Ekvádor s 5 GB za USD 23."
+  },
+  {
+   "label": "UK FCDO · Podmínky vstupu do Ekvádoru",
+   "supports": "Pobyty bez víz až na 90 dní v kterémkoli 12měsíčním období; návštěvníci Galapág potřebují doklad o ubytování, zpáteční letenku a zdravotní pojištění."
+  },
+  {
+   "label": "UK FCDO · Záplavy na Santa Cruz",
+   "supports": "Stav nouze vyhlášený 31. října po záplavách na Santa Cruz; uzavřené silnice, výpadky elektřiny a omezení cest na letiště Baltra."
+  },
+  {
+   "label": "Galápagos Land Tours · Jídlo a ceny na Galapágách",
+   "supports": "Typická rozpětí cen pro rok 2026 napříč obydlenými ostrovy: menu dne USD 5 až 8; místní snídaně z bolónu nebo vajec s kávou 3 až 6; ceviche 8 až 12 v místním podniku; talíř grilované ryby 8 až 12 v místním podniku, 18 až 28 v turistické restauraci; místní pivo 2,50 až 4 v místním podniku, 5 až 7 v turistickém; voda v lahvi 1 až 2; encebollado asi 3,50; stánky v ulici Calle Charles Binford, které večer zavírají ulici, a almuerzo na Mercado Municipal v Puerto Ayora; El Sabor Costeño, El Descanso Marinero (hlavní jídla 15 až 25) a The Pier v Puerto Baquerizo Moreno."
+  },
+  {
+   "label": "KAYAK · Chuquiragua Lodge & Spa",
+   "supports": "Průměrná cena noci ve všední den USD 102; Calle Principal Vía al Pucará, poblíž Machachi."
+  },
+  {
+   "label": "KAYAK · Hacienda Los Mortiños",
+   "supports": "Průměrná cena noci ve všední den USD 152; Santa Ana del Pedregal; plná snídaně zdarma."
+  },
+  {
+   "label": "KAYAK · Hacienda El Porvenir",
+   "supports": "Průměrná cena noci ve všední den USD 175; 4 km od severního vchodu do národního parku Cotopaxi."
+  },
+  {
+   "label": "KAYAK · Hostal Timara",
+   "supports": "Průměrná cena noci ve všední den USD 24; Pedro Vicente Maldonado y Luis A. Martínez, Baños."
+  },
+  {
+   "label": "KAYAK · La Floresta Hotel",
+   "supports": "Průměrná cena noci ve všední den USD 95; Montalvo y Thomás Halflants, Baños."
+  },
+  {
+   "label": "KAYAK · Sangay Spa Hotel",
+   "supports": "Průměrná cena noci ve všední den USD 143; Plaza Isidro Ayora 100, Baños."
+  },
+  {
+   "label": "Ruta Shuttle · Z Quita ke Cotopaxi",
+   "supports": "Soukromé auto z hotelu v Quitu nebo z letiště do národního parku Cotopaxi nebo do blízké haciendy od USD 110 za vozidlo."
+  },
+  {
+   "label": "TelefériQo · Časté dotazy",
+   "supports": "Jízdné pro dospělé USD 9 bez ekvádorského občanského průkazu (jízda z desetidenní trasy, v těchto součtech vynechaná)."
+  },
+  {
+   "label": "Discover Baños · Soukromé shuttly",
+   "supports": "Sedan z oblasti ubytování u Cotopaxi do Baños USD 140, asi 3 hodiny; z Baños na letiště v Quitu USD 110, asi 3½ hodiny; jiná města nebo trasy (celodenní jízda parkem v sedmidenní trase) sedan USD 170."
+  },
+  {
+   "label": "Day Tours Ecuador · Celodenní výlet do Otavala",
+   "supports": "USD 55 na osobu, 12hodinový skupinový výlet z Quita v úterý a v sobotu; v ceně trh v Otavalu, kráterové jezero Cuicocha a oběd. Vstup k slunečním hodinám v Quitsatu USD 5, platí se v hotovosti, v ceně není."
+  },
+  {
+   "label": "Discover Baños · Horké prameny",
+   "supports": "Termas de la Virgen, tradiční lázně v centru: dospělí USD 4."
+  },
+  {
+   "label": "Cascada El Pailón · Návštěva",
+   "supports": "Vstup v Río Verde, asi 20 minut po silnici Baños–Puyo; dospělí USD 3 přes den."
+  },
+  {
+   "label": "Hotel Spa Miramelindo · Restaurante Llanganates",
+   "supports": "Restaurace v Río Verde, jídelní lístek 2026 s daní: menú del día USD 17,50, trucha a la plancha 18,50, přírodní šťáva po sklenici 4,00."
+  },
+  {
+   "label": "Quito Trips · Co dělat v Baños",
+   "supports": "Místní provozovatel, aktualizováno 27. října 2026: na centrálním trhu llapingachos nebo talíř hornada pro dva nebo tři dolary."
   }
  ],
  "airport": {
-  "name": "Mezinárodní letiště Mariscal Sucre"
+  "name": "Mezinárodní letiště Mariscal Sucre",
+  "onward": "Rozpočtovaná cesta začíná na letišti v Quitu a v 10. den tam po letu ze San Cristóbalu také končí. [Průvodce dopravou](ecuador/transport-ecuador) popisuje cestu z letiště a spojení mezi ostrovy."
  },
  "photos": {
   "ecuador-trip-cost-1": {
-   "alt": "Kostelní věž a rozlehlé dlážděné náměstí pod modrou oblohou",
-   "caption": "Náměstí Plaza de Santo Domingo v Quitu."
+   "alt": "Kostelní věž a široké dlážděné náměstí pod modrou oblohou",
+   "caption": "Plaza de Santo Domingo v Quitu."
   },
   "ecuador-trip-cost-2": {
-   "alt": "Místo pro nastupování a vystupování před terminálem letiště v Quitu",
+   "alt": "Chodník před terminálem letiště v Quitu",
    "caption": "Příjezd k letišti Mariscal Sucre."
   },
   "ecuador-trip-cost-3": {
    "alt": "Lachtan na mokré podlaze rybího trhu v Puerto Ayora",
-   "caption": "Rybí trh na nábřeží ostrova Santa Cruz."
+   "caption": "Rybí trh na nábřeží Santa Cruz."
   },
   "ecuador-trip-cost-4": {
-   "alt": "Leguán galapážský vedle kaktusu na ostrově Baltra",
-   "caption": "Leguán galapážský u letiště Seymour."
+   "alt": "Leguán suchozemský vedle kaktusu na Baltře",
+   "caption": "Leguán galapážský suchozemský na letišti Seymour."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5"
  }
 }
