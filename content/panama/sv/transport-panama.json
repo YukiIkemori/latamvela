@@ -1,151 +1,298 @@
 {
  "lang": "sv",
  "source": "transport-panama",
- "sourceModifiedAt": "2026-11-30",
- "name": "Att resa runt i Panama",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Att ta sig runt i Panama",
  "province": "Panama",
- "title": "Resa i Panama: två flygplatser i staden, långfärdsbussar och båtar till öarna",
- "description": "Hitta rätt avgång från Panama City till David, Bocas del Toro eller Cartí, och matcha båtbiljetten med ön där du sover.",
- "searchIntent": "Hitta rätt avgång från Panama City till David, Bocas del Toro eller Cartí, och matcha båtbiljetten med ön där du sover.",
- "intro": "Namnet Albrook finns på en tunnelbanestation, en bussterminal och en flygplats. Bara en av dem har flygnummer. Börja med koden på din biljett och arbeta dig sedan baklänges från avgångsdisken till hotelldörren.",
- "answer": "Boka flyget eller långfärdsbussen först, utifrån flygplatskoden eller terminalnamnet på biljetten. Albrooks flygplats är PAC; Tocumen är PTY. Bussen till David avgår från bussterminalen i Albrook. Tunnelbanebiljetten för båda linjerna kostar US$0,85. Shuttlen från Boquete och båten till Bocas Town kostar US$45,85 per person inklusive bokningsavgiften.",
- "duration": "Räkna med en resdag mellan baserna för övernattning i väster",
- "base": "Tocumen och Albrook i Panama City; David och Almirante i väster",
- "season": "Sjöförhållandena kan ändra den sista delen av en transfer till öarna.",
+ "title": "Att ta sig runt i Panama: två flygplatser i staden, långfärdsbussar och öbåtar",
+ "description": "Hitta rätt avgång från Panama City till David, Bocas del Toro eller Cartí, och passa ihop en båtbiljett med den ö där du sover.",
+ "searchIntent": "Hitta rätt avgång från Panama City till David, Bocas del Toro eller Cartí, och passa ihop en båtbiljett med den ö där du sover.",
+ "intro": "Panama är smalt, och de flesta resor följer en och samma linje: Panamericana västerut från huvudstaden till David och gränsen mot Costa Rica, medan de karibiska öarna nås med flyg, minibuss och båt. Namnet Albrook används för både en tunnelbanestation, den nationella busstationen för långfärdsbussar och en inrikesflygplats, och bara flygplatsen har flygnummer.",
+ "answer": "För tiodagarsrutten bokar du de två flygningarna först: Copa från Tocumen till David (cirka **US$80** enkel resa) och Air Panamá eller Flytrip från Bocas del Toro tillbaka till Albrooks flygplats, på andra sidan staden från Tocumen. Mellan dem kostar Panama Shuttles minibuss och vattentaxi från Boquete till Bocas Town **US$40,95** per person. Expreso Bocas, bussen till Almirante för båtarna till Bocas, avgår från Albrook bara klockan 22:00, och Kanada varnar för vägarbeten på natten på Panamericana, så flyg hellre än att åka över natten. Till Guna Yala ingår operatörens delade 4×4-bil till Cartí och båten i vistelsen på ön: ta med ditt original-pass och inträdesavgiften i kontanter. Från Tocumen tar du den officiella taxin från taxiplatsen utanför ankomsthallen, eller skytteln till tunnelbanan om du reser med lätt bagage.",
+ "duration": "Räkna med en resdag mellan övernattningsorterna i väst",
+ "base": "Tocumen och Albrook i Panama City; David, Almirante och Cartí",
+ "season": "Sjöförhållanden kan stoppa öbåtarna, och protester kan stänga Panamericana med kort varsel.",
  "keywords": [
-  "Att resa runt i Panama",
-  "resa till Panama",
+  "att ta sig runt i Panama",
+  "resa i Panama",
   "transport Panama"
  ],
  "sections": [
   {
-   "title": "Från Tocumen till staden",
+   "title": "Två rutter, fem etapper: så reser du var och en",
    "paragraphs": [
-    "Från Terminal 1 går du till dörr 2 för flygplatsens shuttle till tunnelbanan. Från Terminal 2 använder du dörr 18. Flygplatsgrenen ansluter till linje 2 vid Corredor Sur. Byt där i riktning mot San Miguelito, där linje 1 trafikerar bankdistriktet och fortsätter till Albrook. En resa med enbart linje 2 kostar US$0,50 och en resa med båda linjerna US$0,85; det separata laddningsbara resekortet kostar US$2. Tocumen anger också att Visa och Mastercard accepteras.",
-    "Reser du med tunga väskor eller utanför tunnelbanans trafiktider? Boka en bil från Tocumen till hotellet. Om det står PAC på din nästa biljett ger du föraren Marcos A. Gelabert-flygplatsen. Om det står PTY avgår du från Tocumen. Tunnelbanestationen Albrook är förbunden med bussterminalen; en resa till den terminalen ersätter inte en resa till incheckningsdisken för inrikesflyg."
+    "De första resorna i Panama använder tre slags transport: korta inrikesflyg för de långa sträckorna, en delad minibuss och vattentaxibåtar på den västra sidan samt en 4×4-bil och en liten båt till Guna Yala. Tabellen visar varje etapp av de två rutterna i vår [guide för första resan](panama/first-trip-panama), i den ordning du reser dem, med priset för en vuxen:",
+    "| Etapp | Hur | Tid | Pris |\n| --- | --- | --- | --- |\n| Tocumen (PTY) till David (DAV) | Copa, direktflyg | cirka 50 minuter | cirka US$80 |\n| Davids flygplats till Bajo Boquete | Taxi, 40 km | cirka 50 minuter | cirka US$45 per bil |\n| Boquete till Bocas Town | Panama Shuttles minibuss, sedan vattentaxi från Almirante | 3½ till 4½ timmar | US$40,95 |\n| Bocas del Toro till Albrook (PAC) | Air Panamá eller Flytrip | enligt tidtabell 1 timme | cirka US$131 till 171 |\n| Panama City till en ö i Guna Yala | Operatörens delade 4×4-bil till Cartí, sedan en liten båt | cirka 2½ timmar på väg, sedan båten | ingår i paketet på ön, plus US$22 till 23 i avgifter i kontanter |",
+    "Två fakta styr planeringen. Air Panamá och Flytrip flyger från Albrooks flygplats Marcos A. Gelabert (PAC), inte från Tocumen, och Expreso Bocas, bussen till Almirante för båtarna till Bocas, går bara över natten. Därför lämnar tiodagarsrutten med Copa från Tocumen, flyger tillbaka in till Albrook och behåller en sista natt i staden; sjudagarsrutten kräver inget flyg."
    ]
   },
   {
-   "title": "Till David med långfärdsbuss eller flyg",
+   "title": "Ankomst till Tocumen: taxiplats, tunnelbaneskyttel eller förbokad bil",
    "paragraphs": [
-    "Terminales Panamá David säljer sina bussbiljetter vid diskarna B-29 och B-30 på Gran Terminal Nacional de Transporte. Kontrollera bussens avgång vid disken; kontorets öppettider gäller biljettförsäljningen. Resan på väg från huvudstaden till Boquete tar ungefär sju till åtta timmar enligt turistmyndighetens information. Räkna med bytet i David och välj om möjligt en avgång dagtid: [säkerhetsguiden](panama/health-and-safety-panama) tar upp vägresor nattetid.",
-    "För en kortare resdag säljer Copa Tocumen (PTY) till David (DAV), medan Air Panamás tidtabell anger 45 minuter för flyget från Albrook (PAC) till David. Från David räknar du med ungefär 50 minuter på väg till Boquete. Jämför transfern i staden och reglerna för incheckat bagage innan du väljer flyg."
+    "Flygplatsens kooperativs taxibilar väntar vid officiella taxiplatser strax utanför ankomsthallen i båda terminalerna, dygnet runt, till fasta priser för upp till två personer: US$30 till centrala Panama City (Panamá Centro på kooperativets lista), US$35 till Albrook och US$38 till Amador. Förarna bär kooperativets tröja och ett id-kort med foto och sitt enhetsnummer, som bilens officiella dekaler upprepar. Tyskland kallar denna taxiplats, eller en bil som bokats online, mycket säkrare än en taxi som man stoppar på vägen.",
+    "Med lätt bagage tar du flygplatsens skyttel till tunnelbanan: den avgår från dörr 2 vid Terminal 1 och dörr 18 vid Terminal 2 till flygplatsgrenen av linje 2, som ansluter till huvudlinjen vid Corredor Sur. Byt vid San Miguelito till linje 1, som går genom centrum till Albrook. Biljetten kostar, enbart på linje 2, US$0,50, eller US$0,85 över båda linjerna, på ett laddningsbart kort som säljs för US$2 på varje station, och resväskor upp till 100 × 75 × 65 cm får medtas. Tågen går från 5:00 till 23:00 på vardagar, från 5:00 till 22:00 på lördagar och från 7:00 till 22:00 på söndagar och helgdagar, så vid en sen landning blir det taxi.",
+    "Om du vill bli mött inne i hallen tar Encounter Panama US$35 mellan Tocumen och ett hotell i Panama City för en eller två personer."
    ]
   },
   {
-   "title": "Från Boquete till en säng på en ö",
+   "title": "I Panama City: tunnelbana, bussar, taxi och appar",
    "paragraphs": [
-    "Från Parque Central tar Panama Shuttles US$45 per person för minibussen och båten till Bocas Town, plus en bokningsavgift på US$0,85. Betala US$10,85 per person för att boka efter bekräftelsen och US$35 kontant till föraren. Morgonavgången är kl. 7.00 med beräknad ankomst kl. 11.30; eftermiddagsturen går från kl. 13.00 till ungefär kl. 16.30. Bytet från väg till vatten sker i Almirante. Den första båten lägger till på Isla Colón.",
-    "Åker du direkt från Panama City med långfärdsbuss? Transporte Expreso Bocas säljer biljetter till sin fastlandslinje som trafikerar Almirante vid disk K-05. Boka överfarten separat. Bocas Water Taxi anger US$8 per person från Almirante till bryggan i Bocas Town på Isla Colón, ungefär 25–30 minuter på vattnet. Använd mötesplatsen i din bekräftelse för piren i Almirante. Om ditt rum ligger på Bastimentos behöver du ytterligare en överfart: US$8 för en delad tur från stan till Old Bank eller US$11 till Red Frog med samma företag. Väder och sjöförhållanden styr avgångarna."
+    "Linje 1 i tunnelbanan är besökarens linje: den går genom centrum till Albrook, där stationen ansluter till den nationella busstationen för långfärdsbussar, och stationen Vía Argentina betjänar El Cangrejo, cirka 13 minuters promenad från bankdistriktet. En resa enbart på linje 1 kostar US$0,35; en tredje linje är under uppbyggnad. Vår [guide till Panama City](panama/panama-city) planerar stadsdagarna runt dessa hållplatser.",
+    "Bussar fyller luckorna. Metrobus-biljetterna kostar från US$0,25 till US$1,25 per resa beroende på linje, med upp till två byten inkluderade, och betalas med ett laddningsbart kort, samma som tunnelbanans, som också säljs i båda terminalerna på Tocumen; bussarna går från 5:00 till 23:00. Från tunnelbanestationen Albrook går bussen Albrook–Amador var 30:e minut till Amador Causeway och Biomuseo, och buss C810 går från Albrooks terminal till Miraflores slussar; vår [guide till Panamakanalen](panama/panama-canal) beskriver båda besöken. Kanada konstaterar att stadsbussar inte alltid håller en regelbunden linje och att tjuvar verkar på dem, så ha väskan framför dig.",
+    "Stadstaxibilarna är gula och har ingen taxameter: priset beror på vilka zoner du korsar, så kom överens om det innan du far iväg och ha småsedlar. Kanada rekommenderar registrerade taxibilar från taxiplatser vid köpcentrum, hotell och transportknutpunkter, att du sitter i baksätet och vägrar dela bil; Frankrike tillägger att du ska undvika tonade rutor och taxibilar som redan har en passagerare. Samåkningsappar används ofta i hela landet, och Storbritannien rekommenderar dem, eller transport som hotellet ordnar, framför taxi; innan du stiger in ska du kontrollera att föraren och registreringsskylten stämmer med appen, som Kanada råder.",
+    "För Air Panamá och Flytrip åker du till Albrooks flygplats Marcos A. Gelabert vid Avenida Canfield: tunnelbanestationen betjänar busstationen, inte flygplatsen, så ta en taxi, en appbil eller en transfer till dörren. Encounter Panama tar US$20 mellan ett hotell i staden och Albrooks flygplats för en eller två personer."
    ]
   },
   {
-   "title": "Se till att hinna med flyget hem",
+   "title": "Inrikesflyg: David, Bocas del Toro och bagagereglerna",
    "paragraphs": [
-    "Flytrip och Air Panamá publicerar entimmesflyg mellan Isla Colón och huvudstaden. Flytrip använder huvudterminalen på Marcos A. Gelabert i Albrook för Bocas. Enligt tidtabellen går avgången kl. 16.00 från Panama City till Bocas bara vissa datum. Om du vill flyga från Tocumen nästa morgon sover du i huvudstaden natten före. Med en flygstol till PAC får du själv ordna transfern tvärs över staden."
+    "Copa flyger direkt från Tocumen (PTY) till David (DAV), för cirka US$80 enkel resa på datum tidigt 2027, så första etappen på tiodagarsrutten lämnar aldrig den internationella flygplatsen. Air Panamá flyger till David från Albrook klockan 07:15, 13:30 och 16:15, enligt tidtabell 45 minuter, och tillbaka klockan 08:30, 14:45 och 17:30.",
+    "Till Bocas del Toro flyger Air Panamá dagligen från Albrook klockan 06:45, 09:45, 12:45 och 16:00, och tillbaka klockan 08:15, 11:15, 14:15 och 17:30. Flytrip lägger till upp till fyra flygningar om dagen från Albrooks huvudterminal, färre på tisdagar, torsdagar och lördagar. Båda sätter flygtiden till en timme, och enkelbiljetter tillbaka till Albrook kostar cirka US$131 till 171.",
+    "Air Panamá säljer tre biljettyper, och den billigaste har inget incheckat bagage:",
+    "| Air Panamás biljett | Incheckat bagage | Handbagage | Ändringar | Återbetalning |\n| --- | --- | --- | --- | --- |\n| Basic | Mot avgift | 1 kolli upp till 6 kg | Ny biljett plus en straffavgift | Ingen |\n| Plus | 1 kolli på 18 kg | 1 kolli upp till 6 kg | Första ändringen gratis | Tillgodokvitto, minus en straffavgift |\n| Premier | 2 kollin på 18 kg | 1 kolli upp till 6 kg | Upp till 3 gratis | Återbetalningsbar, minus bokningsavgiften |",
+    "Ett extra kolli på upp till 18 kg kostar US$35 plus ITBMS, Panamas moms, och övervikt US$5 per kilo upp till 25 kg; ett surfbräde på upp till 7 fot och 10 kg kostar US$25 plus ITBMS, i mån av plats. Flytrip ber passagerarna komma en timme före avgång, och Air Panamá varnar för att vädret eller en plötslig stängning av flygplatsen kan ändra eller ställa in en flygning, ännu en anledning att sova i Panama City innan du flyger hem."
    ]
   },
   {
-   "title": "Till Guna Yala via vägen till Cartí",
+   "title": "Långfärdsbussar från Albrooks Gran Terminal",
    "paragraphs": [
-    "Boka en transfer som godkänts av lokalsamhället, med fyrhjulsdriven bil från Panama City till Cartí och sedan en liten båt till din ö. Räkna med ungefär 2½ timme för enbart bilresan. Operatören på Wailidub anger för utländska besökare US$20 för inträde till comarcan plus US$3 för hamnen, kontant och utanför paketet.",
-    "Ge operatören din upphämtningsadress i staden och namnet på ön. Följ vägen via Cartí till västra Guna Yala och jämför med de [regionala reseråden](panama/health-and-safety-panama) innan du godtar ett byte av hamn. Om överfarten ställs in stannar du i Panama City och gör besöket vid kanalen tidigare i stället."
+    "Långfärdsbussarna avgår från Gran Terminal Nacional de Transporte i Albrook, bredvid tunnelbanestationen. Varje bolag säljer biljetter vid sin egen lucka:",
+    "| Till | Bolag | Lucka | Luckans öppettider |\n| --- | --- | --- | --- |\n| David | Terminales Panamá David | B-29, B-30 | 5:00 till 24:00 |\n| Paso Canoas, på gränsen mot Costa Rica | Transporte Panamá Chiriquí Frontera | B-27, B-28 | 5:00 till 24:00 |\n| Changuinola | Transporte Panamá Chiriquí Frontera | B-31 | 6:00 till 19:00 |\n| Almirante, för Bocas del Toro | Transporte Expreso Bocas | K-05 | 10:00 till 23:00 |\n| Costa Rica, Nicaragua och Mexiko | Tica Bus | B-32, B-32a | 8:00 till 18:00 |",
+    "Bussen till David tar sju till åtta timmar, plus cirka en timme vidare till Boquete med lokalbuss eller taxi. Expreso Bocas avgår en gång per natt, klockan 22:00, och når Almirante cirka nio timmar senare för US$38, före vattentaxin. Kanada varnar för att vägarbeten på natten är vanliga på den dåligt belysta Panamericana, så valet för dagsljus är att flyga: Copa till David och minibussen över bergen, eller Air Panamá direkt till Bocas.",
+    "Tica Bus avgår till Costa Rica klockan 7:00, tillåter två väskor på 15 kg och sätter gränsformaliteterna till US$5 till 7; [inreseguiden](panama/entry-panama) förklarar de två stämplarna vid Paso Canoas. Vägar kan stängas utan förvarning: Storbritannien och Tyskland noterar att protester blockerar Panamericana, ibland i flera dagar, och avskär Paso Canoas och flygplatserna."
+   ]
+  },
+  {
+   "title": "Från Boquete till Bocas del Toro, och båtar mellan öarna",
+   "paragraphs": [
+    "Mellan höglandet och Karibien tar de flesta resenärer Panama Shuttles delade minibuss. Den avgår från Boquetes Parque Central klockan 7:00 och 13:00, kör över kontinentala vattendelaren genom molnskogen i Fortuna-reservatet till bryggan i Almirante och når Bocas Town vid cirka 11:30 eller 16:30, vattentaxin inräknad. Priset är US$40,95 per person: när bolaget har godkänt bokningen en deposition på US$10,95 via PayPal, Wise eller en betalningslänk för kort, som förloras om du avbokar eller missar upphämtningen, och US$30 i kontanter till föraren. Minibussen tillbaka hämtar vid Express Isla Colón i Bocas Town klockan 8:00 eller 14:00.",
+    "Samma bolags minibuss från Boquete ner till David kostar US$25,95 per person, varav US$15 i kontanter till föraren, och är anpassad efter din flygning; en taxi från Davids flygplats upp till Boquete, 40 km och cirka 50 minuter, kostar cirka US$45. Vår [guide till Boquete](panama/boquete) beskriver staden och gårdarna.",
+    "I arkipelagen är båtarna bussar. Bocas Water Taxis delade båt från Almirante till Bocas Town tar 25 till 30 minuter och kostar US$8 per person. Från Bocas Town kostar en delad plats US$9 till Old Bank på Isla Bastimentos och US$11 till Red Frog Beach, en privat båt för upp till fyra personer US$34 respektive US$58, och bolagets taxi från Bocas flygplats US$6 per person. Om vädret eller sjön ställer in en avgång väljer du ett annat datum eller en återbetalning; avbokar du själv mindre än 24 timmar i förväg får du ingenting tillbaka. Vår [guide till Bocas del Toro](panama/bocas-del-toro) går igenom båtdagarna.",
+    "Från Costa Rica säljer Bocas Water Taxi resan från gränsen vid Sixaola till Bocas Town för US$22 per person delat, gränsavgifter extra."
+   ]
+  },
+  {
+   "title": "Guna Yala: 4×4-bilen till Cartí och båten",
+   "paragraphs": [
+    "Guna Yala nås med en delad 4×4-bil och en liten båt, som säljs tillsammans med vistelsen på ön. Den 40 km långa vägen från El Llano till Cartí är öppen bara för 4×4-bilar som certifierats av myndigheten för landtransporter och Guna General Congress, så boka hos en operatör som har tillstånd att åka in i Gunas territorium. De flesta hämtar dig vid ett hotell i centrala Panama City mellan 4:45 och 5:30 för cirka två och en halv timme över bergen, på en så slingrande väg att Guna Yala Explorer föreslår tabletter mot åksjuka.",
+    "Kongressens kontrollpunkt vid Nusagandi släpper in trafik från 7:00 och ut till 16:00, vilket är anledningen till att båtarna tillbaka avgår senast på eftermiddagen. Innan du kommer in i comarcan kontrollerar den nationella gränstjänsten varje utländsk besökares original-pass och inreisestämpel; kopior godtas inte. Därefter betalar du inträdesavgiften kontant, US$20 för en utländsk besökare, och en hamnavgift i Cartí på US$2 till 3, beroende på operatör. I Cartí tar en liten öppen båt dig vidare till din ö, och sista dagen avgår båten tillbaka vid cirka 15:00 till 15:30. Vår [guide till Guna Yala](panama/guna-yala-san-blas) jämför öarna och deras paket.",
+    "Kongressen stoppar båtarna när sjön är osäker, så behåll natten efter ön i Panama City i stället för att flyga hem samma kväll."
+   ]
+  },
+  {
+   "title": "Att köra själv: körkort, vägtullar, bränsle och trafikregler",
+   "paragraphs": [
+    "Ingen av rutterna för första resan behöver en bil, och Bocas och Guna Yala har nästan inga vägar. En hyrbil är till hjälp för gårdarna längs Boquetes Coffee Circuit, som ligger så långt från varandra att de kräver bil eller taxi.",
+    "Storbritannien tillåter brittiska besökare att köra med ett körkort med foto i upp till tre månader, inte ett pappersexemplar, och att ha med en kopia av passsidan med den daterade inreisestämpeln; Kanada tillåter ett kanadensiskt körkort i upp till 90 dagar och råder till ett internationellt körkort också, och Tyskland tillåter ett tyskt körkort i upp till 90 dagar. Förare och passagerare i framsätet använder bilbälte, barn på fyra år och yngre åker i baksätet i barnstol, och varje spår av alkohol i ett test kan kosta böter, körkortet och bilen.",
+    "Motorvägarna runt Panama City, Corredores, tar ut vägtull via ett Panapass-konto som drivs av ENA, så fråga biltjänsten hur bilen betalar; pumppriserna är tak som fastställs av Secretaría Nacional de Energía, som sätter om dem var 14:e dag. Vägarna är ofta dåligt belysta, med potthål och ofullbordade reparationer; Kanada råder dig att hålla fönstren stängda och dörrarna låsta, och konstaterar att många förare saknar försäkring. Efter en olycka ska du inte flytta bilen förrän en trafikpolis säger till, som Kanada råder."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Kan jag ta tunnelbanan direkt till ett flyg till Bocas?",
-   "a": "En tunnelbaneresa till Albrook tar dig till området kring bussterminalen. Använd flygbolagets uppgifter om flygplats och terminal för att ordna den sista etappen till PAC."
+   "q": "Hur tar jag mig från Panama City till Boquete?",
+   "a": "Flyg med Copa från Tocumen till David, cirka US$80 enkel resa, eller med Air Panamá från Albrook, och ta sedan en taxi de 40 km upp till Boquete, cirka US$45. Bussen från Albrook tar sju till åtta timmar till David, plus cirka en timme till."
   },
   {
-   "q": "Var byter shuttlen från Boquete till båt?",
-   "a": "I Almirante. Med Panama Shuttles kombinerade biljett ingår den första överfarten till Bocas Town."
+   "q": "Finns det en buss från Panama City till Bocas del Toro?",
+   "a": "Expreso Bocas avgår från Albrooks Gran Terminal (lucka K-05) klockan 22:00 och når Almirante cirka nio timmar senare för US$38, sedan vattentaxin för US$8. Eftersom den går på natten flyger de flesta besökare i stället från Albrooks flygplats."
   },
   {
-   "q": "Vilket flyg går till David från Tocumen?",
-   "a": "Copa anger Panama City (PTY) till David (DAV). Avsätt tid för resan landvägen mellan David och Boquete."
+   "q": "Vilken flygplats i Panama City används för inrikesflyg?",
+   "a": "Air Panamá och Flytrip använder Albrooks flygplats Marcos A. Gelabert (PAC); Copas flygningar till David avgår från Tocumen (PTY). Tunnelbanestationen Albrook betjänar busstationen, inte flygplatsen."
   },
   {
-   "q": "Ingår tiden på öarna i bilresan till Cartí?",
-   "a": "Nej. Restiden på vägen slutar i hamnen, där passagerarna byter till operatörens båt."
+   "q": "Hur mycket kostar en taxi från Tocumens flygplats till staden?",
+   "a": "Från de officiella taxiplatserna utanför ankomsthallen i båda terminalerna kostar det US$30 till centrala Panama City, US$35 till Albrook och US$38 till Amador, för upp till två passagerare."
+  },
+  {
+   "q": "Kan jag använda samåkningsappar i Panama?",
+   "a": "Ja. De används ofta i hela landet, och Storbritannien rekommenderar dem, eller transport som hotellet ordnar, framför taxi. Stadstaxibilar har ingen taxameter, så kom överens om priset först om du tar en."
+  },
+  {
+   "q": "Hur mycket bagage får jag ta med på Air Panamá?",
+   "a": "Varje biljettyp tillåter ett handbagage på 6 kg. Plus-biljetten lägger till ett incheckat bagage på 18 kg och Premier-biljetten två; Basic-biljetten tar betalt för allt incheckat bagage. Ett extra kolli kostar US$35 plus moms, och övervikt US$5 per kilo upp till 25 kg."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Tocumens internationella flygplats, anslutning till tunnelbanan",
-   "supports": "Shuttledörrar vid båda terminalerna och godkända betalkort."
+   "label": "Tocumen International Airport, taxitjänst",
+   "supports": "Officiella kooperativets taxiplatser vid utgången från ankomsthallen i terminal 1 och 2, bemannade 24/7; förarens uniform, id-kort med foto och enhetsnummer samt officiella fordonsdekaler; reglerade priser för upp till två passagerare: Panamá Centro US$30, Albrook US$35, Amador US$38."
+  },
+  {
+   "label": "Tocumen International Airport, tillgång till tunnelbanan",
+   "supports": "Extern skyttel till närmaste tunnelbanestation från dörr 2 (terminal 1) och dörr 18 (terminal 2)."
+  },
+  {
+   "label": "Tocumen International Airport, transportmöjligheter",
+   "supports": "Taxi, tunnelbana, MetroBús, biluthyrningsföretag inne på flygplatsen och en gratis skyttel mellan terminalerna."
   },
   {
    "label": "Metro de Panamá, besöksguide och linjekarta",
-   "supports": "Sidorna 1–2: biljettpriser, resekort, linje 1, linje 2, flygplatsgrenen vid Corredor Sur och bytet i San Miguelito."
+   "supports": "Priser US$0,35 linje 1, US$0,50 linje 2, US$0,85 båda; resekort US$2; öppettider måndag till fredag 5:00 till 23:00, lördag 5:00 till 22:00, söndagar och helgdagar 7:00 till 22:00; bagage upp till 100 × 75 × 65 cm; flygplatsgrenen via Corredor Sur och San Miguelito; stationen Vía Argentina och gångtider."
   },
   {
-   "label": "Gran Terminal Nacional de Transporte, tunnelbanans linje 1",
-   "supports": "Tunnelbanestationen Albrooks förbindelse vid bussterminalen."
+   "label": "Metro de Panamá, startsida",
+   "supports": "Linje 3 är under uppbyggnad."
+  },
+  {
+   "label": "Gran Terminal Nacional de Transporte, tunnelbanelinje 1",
+   "supports": "Anslutning till tunnelbanestationen Albrook vid busstationen för långfärdsbussar."
   },
   {
    "label": "Gran Terminal Nacional de Transporte, David",
-   "supports": "Operatör till David och nummer på biljettdiskarna."
+   "supports": "Terminales Panamá David vid luckorna B-29/B-30, öppet 5:00 till 24:00."
   },
   {
    "label": "Gran Terminal Nacional de Transporte, Changuinola",
-   "supports": "Linjen till Almirante som trafikeras av Transporte Expreso Bocas vid disk K-05."
+   "supports": "Transporte Panamá Chiriquí Frontera till Changuinola vid lucka B-31 (6:00 till 19:00); Transporte Expreso Bocas till Changuinola, Almirante och Chiriquí Grande vid lucka K-05 (10:00 till 23:00)."
   },
   {
-   "label": "Copa Airlines, Panama–David",
-   "supports": "Sträckan PTY–DAV."
+   "label": "Gran Terminal Nacional de Transporte, Chiriquí Frontera",
+   "supports": "Transporte Panamá Chiriquí Frontera till gränsen vid luckorna B-27/B-28, 5:00 till 24:00."
   },
   {
-   "label": "Visit Panamá, nationalparken Volcán Barú",
-   "supports": "Flygplatserna i David, vägresa från huvudstaden till Boquete och från David till Boquete."
+   "label": "Gran Terminal Nacional de Transporte, Centralamerika och Mexiko",
+   "supports": "Tica Bus vid luckorna B-32/B-32a, avgång 7:00, kontor 8:00 till 18:00; gränsformaliteter US$5 till 7 beroende på nationalitet och gränsövergång; två väskor på 15 kg vardera."
+  },
+  {
+   "label": "Transporte Expreso Bocas",
+   "supports": "Avgång från Albrooks terminal, lucka K-05, klockan 10:00 PM (22:00); Panamá–Almirante US$38, cirka 9 timmar; Panamá–Changuinola US$40, cirka 10 timmar."
+  },
+  {
+   "label": "KAYAK, flyg från Panama City (PTY) till David",
+   "supports": "Direktflyg med Copa; enkelbiljetter på cirka US$80 på datum tidigt 2027."
   },
   {
    "label": "Air Panamá, flygrutter",
-   "supports": "Tidtabellsenliga restider till David och Bocas."
+   "supports": "Flygningar Panama–David 670, 972 och 970 klockan 07:15, 13:30 och 16:15 (45 min), tillbaka klockan 08:30, 14:45 och 17:30; Panama–Bocas del Toro dagligen klockan 06:45, 09:45, 12:45 och 16:00 (1 timme), tillbaka klockan 08:15, 11:15, 14:15 och 17:30; rutter till Changuinola och Chitré; vädret eller stängda flygplatser kan ändra eller ställa in flygningar; kontor på flygplatsen Marcos A. Gelabert, Ave. Canfield, Albrook."
+  },
+  {
+   "label": "Air Panamá, biljettyper",
+   "supports": "Biljettyperna Basic, Plus och Premier: incheckat bagage (extra kostnad / 1 kolli på 18 kg / 2 kollin på 18 kg), handbagage 6 kg, regler för ändring och återbetalning; extra kolli US$35 plus ITBMS; övervikt US$5 per kilo upp till 25 kg."
+  },
+  {
+   "label": "Air Panamá, bagagepolicy",
+   "supports": "Surfbrädor upp till 7 fot och 10 kg: första brädan US$25 plus ITBMS, andra US$15 plus ITBMS, upp till två i ett fodral, i mån av plats."
   },
   {
    "label": "Flytrip, tidtabeller och rutter",
-   "supports": "Albrookflygplatsens huvudterminal, rutten till Bocas, restider och säsongsavgången kl. 16.00."
+   "supports": "Flygningar till Bocas från huvudterminalen Marcos A. Gelabert; avgångar måndag, onsdag, fredag och söndag 7:00, 11:00, 14:00 och en säsongsbetonad 16:00, tillbaka 8:30, 12:30, 15:30 och 17:30; tisdag, torsdag och lördag 11:00 och 14:00, tillbaka 12:30 och 15:30; tidtabell på en timme; rutter till Pedasí och Contadora; kom minst 1 timme före avgång."
+  },
+  {
+   "label": "Visit Panamá, Bocas del Toro",
+   "supports": "En flygning på 45 minuter från Albrooks flygplats Marcos A. Gelabert till Bocas Town."
+  },
+  {
+   "label": "KAYAK, flyg från Bocas del Toro till Panama City (PAC)",
+   "supports": "Typiskt pris för enkel resa US$131 till 171."
+  },
+  {
+   "label": "Visit Panamá, boenden i Boquete",
+   "supports": "Flygningar på 50 minuter från Tocumen eller Albrook till David; bussar från Albrook till David på 7 till 8 timmar och cirka en timme vidare till Boquete."
+  },
+  {
+   "label": "Spanish at Locations, Boquete, att ta sig dit",
+   "supports": "Taxi från Davids flygplats till boende i Boquete för US$45."
   },
   {
    "label": "Panama Shuttles, Boquete till Bocas del Toro",
-   "supports": "Mötesplats i Boquete, avgångstider och beräknade ankomsttider, pris inklusive vattentaxi, bokningsavgift, handpenning och kontant restbelopp."
+   "supports": "US$40,95 per person; 7:00 (cirka 11:30) och 13:00 (cirka 16:30) från Central Park; 215 km, cirka 3,5 till 4,5 timmar, rastpaus, skogsreservatet Fortuna, vattentaxi från Almirante ingår; deposition US$10,95 (US$10 av priset + US$0,95 bokningsavgift) via onlinebetalning eller betalningslänk för kort, US$30 i kontanter till föraren; depositionen återbetalas inte vid avbokning eller uteblivet besök, men återbetalas om blockerade vägar stoppar resan."
   },
   {
-   "label": "Bocas del Toro Adventures, shuttlar",
-   "supports": "Förbindelsen från Almirante till Isla Colón."
+   "label": "Panama Shuttles, Boquete till David",
+   "supports": "US$25,95 per person, US$15 i kontanter till föraren; 40 km; anpassad efter din flygning."
   },
   {
-   "label": "Bocas Water Taxi, priser för delade turer",
-   "supports": "Almirante, Old Bank och Red Frog: priser och villkor för delade platser."
+   "label": "Panama Shuttles, tidtabell och priser",
+   "supports": "Upphämtning från Bocas del Toro till Boquete vid Express Isla Colón klockan 8:00 och 14:00, US$40,95."
   },
   {
-   "label": "Visit Panamá, Gunayala",
-   "supports": "Väg för fyrhjulsdrivna fordon till Cartí, restid på vägen och små båtar."
+   "label": "Bocas Water Taxi, priser",
+   "supports": "Delade platser Almirante–Bocas Town US$8 (25 till 30 min, nästa båt om den är full), Bocas Town–Red Frog US$11, –Old Bank US$9; privat Old Bank US$34, Red Frog US$58; flygplatstaxi US$6 per person; Sixaola–Isla Colón US$22 delat, US$38 halvprivat; Puerto Viejo–Bocas Town US$38, cirka 4 timmar, gränsavgifter extra; betalning med Visa och Mastercard; avgångarna beror på väder och sjö."
   },
   {
-   "label": "Guna Yala Explorer, transfer till Wailidub",
-   "supports": "Inträdes- och hamnavgifter för utländska besökare och kontant betalning utanför paketet."
+   "label": "Bocas Water Taxi, avbokningsregler",
+   "supports": "Återbetalning minus kortavgifter upp till 24 timmar före; ingen senare; inställda avgångar på grund av väder, sjö, operatör eller myndighet: ett annat datum eller full återbetalning."
   },
   {
-   "label": "Bocas Water Taxi, Almirante till Bocas Town",
-   "supports": "Delad plats, operatörens uppskattade restid och hur den individuella mötesplatsen bekräftas."
+   "label": "Biomuseo, besök",
+   "supports": "Bussen Albrook–Amador var 30:e minut från tunnelbanestationen Albrook."
+  },
+  {
+   "label": "Visit Panamá, museer i Panama City",
+   "supports": "Till Miraflores med kollektivtrafik: valfri linje till Albrooks terminal, sedan buss C810."
+  },
+  {
+   "label": "Encounter Panama, skyttelservice",
+   "supports": "US$35 mellan Tocumen och ett hotell i Panama City och US$20 mellan staden och Albrooks flygplats, för en eller två personer."
+  },
+  {
+   "label": "Guna General Congress, praktisk information",
+   "supports": "Den 40 km långa vägen Llano–Gardi, öppen bara för 4×4-fordon som certifierats av myndigheten för landtransporter och Guna General Congress."
+  },
+  {
+   "label": "Guna General Congress, meddelanden",
+   "supports": "Ordinarie öppettider vid kontrollpunkten i Nusagandi: inpassering från 7:00, utpassering till 16:00."
+  },
+  {
+   "label": "Guna Yala Panama Travel, vanliga frågor",
+   "supports": "Original-pass och inreisestämpel kontrolleras av den nationella gränstjänsten före comarcan; kopior godtas inte."
+  },
+  {
+   "label": "Guna Yala Explorer, Isla Wailidub",
+   "supports": "Upphämtning i centrala Panama City 4:45 till 5:30, cirka 2,5 timmar med 4×4-bil till Cartí, tabletter mot åksjuka föreslås; båt tillbaka 15:00 till 15:30; US$20 inträde och US$3 hamnavgift i kontanter; senare eftermiddagsbåt från december 2026 till april 2027 i mån av tillgång på 4×4-bilar."
+  },
+  {
+   "label": "San Blas Adventours, vad San Blas kostar",
+   "supports": "Avgift för comarcan US$20 för utlänningar och US$2 för bryggan i Cartí, i kontanter."
+  },
+  {
+   "label": "UK FCDO, säkerhet i Panama",
+   "supports": "Protester med vägspärrar som påverkar Paso Canoas och flygplatserna; körkort med foto i upp till 3 månader med en kopia av passets inreisestämpel; bilbälten, barnstolar för barn på 4 år och yngre, påföljder för rattfylleri; dåligt körsätt, dåligt belysta vägar, potthål; vänta i fordonet efter en olycka; samåkningsappar eller transport som hotellet ordnar i stället för taxi."
+  },
+  {
+   "label": "Kanadas regering, reseråd för Panama",
+   "supports": "Nattligt byggarbete på den dåligt belysta Panamericana; fönster stängda, dörrar låsta, vägspärrar; stadsbussar utan regelbundna linjer och stölder; registrerade taxibilar från taxiplatser, sitt i baksätet, inga delade resor; samåkningsappar används ofta i hela landet, kontrollera förarens identitet och registreringsskylt; flytta inte bilen efter en olycka förrän en tjänsteman säger till."
+  },
+  {
+   "label": "France Diplomatie, säkerhet i Panama",
+   "supports": "Bara gula taxibilar, inga tonade rutor, registreringsskylt och licensnummer synliga, aldrig en taxi med en annan passagerare."
+  },
+  {
+   "label": "Tysklands utrikesministerium, Panama",
+   "supports": "Registrerade eller onlinebokade taxibilar vid taxiplatsen i Tocumens ankomsthall är mycket säkrare än taxibilar som stoppas på vägen; vägblockader på Panamericana i timmar eller dagar; tyskt körkort giltigt i upp till 90 dagar."
+  },
+  {
+   "label": "Secretaría Nacional de Energía, bränslepriser 27 november till 11 december 2026",
+   "supports": "Högsta detaljhandelspriser för bränsle vid bensinstationer, uppdateras var 14:e kalenderdag."
+  },
+  {
+   "label": "ENA, Panapass",
+   "supports": "Panapass-konton och påfyllning för vägtullskorridorerna."
+  },
+  {
+   "label": "Tocumen International Airport, Metrobus",
+   "supports": "Metrobus-priser på cirka B/.0,25 till 1,25 per resa beroende på linje; två byten ingår; trafik 5:00 till 23:00 varje dag; resekort säljs i båda terminalerna."
+  },
+  {
+   "label": "Metro de Panamá, kontaktlös betalning",
+   "supports": "Kortet Metro och Mi Bus gäller fortfarande på tunnelbanan vid sidan av kontaktlösa bankkort."
   }
  ],
  "airport": {
-  "name": "Tocumens internationella flygplats"
+  "name": "Tocumen International Airport"
  },
  "photos": {
   "transport-panama-1": {
-   "alt": "Flygbild av Amador Causeway som löper mellan Panamabukten och öarna",
-   "caption": "Flygbild av Amador Causeway som löper mellan Panamabukten och öarna."
+   "alt": "Flygvy över Amador Causeway som löper mellan Panamabukten och öarna",
+   "caption": "Flygvy över Amador Causeway som löper mellan Panamabukten och öarna."
   },
   "transport-panama-2": {
-   "alt": "Hallen och biljettdiskarna inne i bussterminalen i Albrook",
-   "caption": "Hallen och biljettdiskarna inne i bussterminalen i Albrook."
+   "alt": "Hallen och biljettluckorna inne i busstationen i Albrook",
+   "caption": "Hallen och biljettluckorna inne i busstationen i Albrook."
   },
   "transport-panama-3": {
    "alt": "Ett flygplan från Air Panama på plattan vid Albrooks flygplats",
@@ -157,10 +304,8 @@
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }
