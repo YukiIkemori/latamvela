@@ -1,195 +1,331 @@
 {
  "lang": "fi",
  "source": "brazil-trip-cost",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Brasilian matkan hinta",
  "province": "Rio de Janeiro ja São Paulo",
- "title": "Brasilian matkan hinta kahdelle – kymmenen päivää Riossa ja São Paulossa",
- "description": "Suunnittele kymmenen päivän Rio ja São Paulo kahdelle huoneen jakavalle. Vertaa paikalliskuluja ja lisää omien päiviesi lento- ja hotellihinnat.",
- "searchIntent": "Omatoimimatkan hinta Brasiliassa",
- "intro": "Punnittava lounas ja lyhyt lento vaativat erilaista budjetointia. Vertaa tällä kymmenen päivän reitillä nyt hinnoiteltavissa olevia aterioita ja kuljetuksia niihin huoneisiin ja lentoihin, jotka varaat omille päivillesi.",
- "answer": "Kun kaksi jakaa huoneen, varaa keskitasolla ruokaan, paikallisliikenteeseen, käynteihin ja puhelinsaldoon yhteensä 3 652,70 R$. Lisää yhdeksän yötä yhdessä huoneessa, kaksi kotimaanlentolippua ja kaukolennot. Alla olevilla esimerkkihuoneen ja kotimaanlennon summilla esimerkki on noin 7 300 R$ kahdelle (noin 3 650 R$ kummallekin) 10 %:n varmuusvaroineen, ilman kansainvälisiä lentoja. Pyydä tarjous omille vuoden 2027 päivillesi ennen varausta.",
- "duration": "10 päivää ja 9 yötä kahdelle samassa huoneessa",
+ "title": "Brasilian matkan hinta kahdelle: kymmenen päivää Riossa ja São Paulossa",
+ "description": "Kymmenen päivää Riossa ja São Paulossa kahdelle, yhdeksän hotelliyötä mukana: noin R$3 330 henkilöltä edullisesti, R$5 710 keskihintaisesti tai R$9 000 mukavasti.",
+ "searchIntent": "Paljonko kymmenen päivää Brasiliassa maksaa: kaikki mukaan lukeva budjetti Rio de Janeiroon ja São Pauloon edullisella, keskihintaisella ja mukavalla tasolla hotellihuoneineen, ruokineen, lentokenttätakseineen, kotimaanlentoineen, Corcovadoineen, Sugarloafineen, eSIMeineen ja lentoineen Lontoosta.",
+ "intro": "Useimmat ensimmäiset Brasilian-matkat yhdistävät maan kaksi suurta kaupunkia: viisi yötä Rio de Janeirossa Corcovadon, Sugarloafin ja rantojen vuoksi, lyhyt lento ja sitten neljä yötä São Paulossa MASPin, Mercado Municipalin ja Liberdaden vuoksi. Tämä opas hinnoittelee tuon kymmenen päivän reitin ja seitsemän päivän version kolmella tasolla kahdelle huonetta jakavalle matkustajalle: nimetyt hotellit, ateriat kunkin päivän kohteiden lähellä olevien ruokalistojen mukaan, lentokenttätaksit, kotimaanlento, molemmat vuoret ja eSIM. Päiväkohtaiset suunnitelmat ovat [kymmenen päivän matkaohjelmassamme](brazil/brazil-10-days).",
+ "answer": "Kymmenen päivää Riossa ja São Paulossa, viisi yötä Botafogossa ja neljä Paraísossa, maksaa noin **R$3 330 henkilöltä edullisesti**, **R$5 710 keskihintaisesti** tai **R$9 000 mukavasti** kahdelle huonetta jakavalle matkustajalle ennen kansainvälistä lentoa: noin £460, £790 tai £1 240 per henkilö. Viikko, kolme yötä kummassakin kaupungissa, maksaa noin R$2 690, 4 320 tai 6 600. Hintaan kuuluvat huoneet, ateriat, paikallisliikenne, kotimaanlento, nähtävyydet, eSIM ja 10 %:n varaus. Kaksi hintaa kannattaa tietää: virallinen pikkubussi Kristus-patsaalle maksaa **R$132** aikuiselta ja Sugarloafin köysirata **alkaen R$210**. Varaa ensin Rion ja São Paulon välinen lento sekä Rion yöt. Meno-paluulento Lontoosta lisää noin £800–1 200 henkilöltä.",
+ "duration": "10 päivää ja 9 yötä kahdelle huonetta jakavalle aikuiselle: 5 yötä Botafogossa Riossa ja 4 Paraísossa São Paulossa.",
  "base": "Rio de Janeiro ja São Paulo",
- "season": "Saapuminen tiistaina, ei pyhäpäivien eikä suurtapahtumien aikaan.",
- "stayText": "Vertaa viiden Rion-yön ja neljän São Paulon yön hintaa edellä käytettyyn huonesummaan.",
+ "season": "Hinnoiteltu tavalliselle viikolle touko–elokuussa, pyhäpäivien, joulun, uudenvuoden ja karnevaalin ulkopuolella.",
+ "cta": "Valitse tasosi ja varaa sitten Rion ja São Paulon välinen lento, Botafogon ja Paraísoon huoneet sekä aikavaraus Corcovadolle.",
+ "stayText": "Varaa nämä huoneet kohteessa {places} omille päivämäärillesi; yllä olevat summat perustuvat niiden hintoihin.",
  "keywords": [
   "Brasilian matkan hinta",
-  "Brasilian matkailu",
-  "Rio de Janeiro ja São Paulo"
+  "Brasilian matkabudjetti",
+  "paljonko Brasilia maksaa",
+  "Rio de Janeiron ja São Paulon budjetti",
+  "Brasilia 10 päivää hinta",
+  "Brasilian matkabudjetti päivässä"
  ],
  "sections": [
   {
-   "title": "Kymmenen päivää realeina",
+   "title": "Kokonaishinnat",
    "paragraphs": [
-    "Ensimmäinen välisumma kattaa kaksi aikuista ilman huoneita, lentoja ja varmuusvaraa. Viimeiset kaksi riviä havainnollistavat kokonaisuutta alla kuvatuilla huone- ja kotimaanlentosummilla. Varaa ruokarahaa lähtöpäivän illalliseen asti, jos lentosi lähtee myöhään.",
-    "| Kymmenen päivää, R$ | Edullinen | Keskitaso | Tasokkaammat ateriat |\n| --- | ---: | ---: | ---: |\n| Ateriat ja juomat | 2 327,65 | 2 816,70 | 3 845,75 |\n| Paikallisliikenne lentoasemamatkoineen | 432,00 | 432,00 | 432,00 |\n| Corcovado ja kaksi museota | 344,00 | 344,00 | 344,00 |\n| Kaksi prepaid-saldolatausta | 60,00 | 60,00 | 60,00 |\n| Paikallinen välisumma kahdelle ilman huoneita ja lentoja | 3 163,65 | 3 652,70 | 4 681,75 |\n| Esimerkkihuone kahdelle, 9 yötä | 1 670,00 | 2 110,00 | 2 230,00 |\n| Kotimaanlennon esimerkkihinta kahdelle | 873,04 | 873,04 | 873,04 |\n| Kotimaan esimerkki ilman varmuusvaraa | 5 706,69 | 6 635,74 | 7 784,79 |\n| Varmuusvara 10 % | 570,67 | 663,57 | 778,48 |\n| Kotimaan esimerkki kahdelle | 6 277,36 | 7 299,31 | 8 563,27 |\n| Esimerkki henkilöltä, kun kaksi jakaa huoneen | 3 138,68 | 3 649,66 | 4 281,64 |"
+    "| Taso | Kymmenen päivää, henkilöltä | Kymmenen päivää, kahdelle | Siitä huoneet, kahdelle | Seitsemän päivää, henkilöltä |\n| --- | ---: | ---: | ---: | ---: |\n| Edullinen | R$3 330 (£460) | R$6 660 (£920) | R$1 820 | R$2 690 (£370) |\n| Keskihintainen | R$5 710 (£790) | R$11 430 (£1 580) | R$4 080 | R$4 320 (£600) |\n| Mukava | R$9 000 (£1 240) | R$18 000 (£2 480) | R$5 830 | R$6 600 (£910) |",
+    "Nämä summat koskevat kahta huonetta jakavaa matkustajaa: hotelliyöt, kolme ateriaa päivässä juomineen, lentokenttätaksit, Rion ja São Paulon välinen lento, metro-, bussi- ja raitiovaunumatkat, Corcovado, Sugarloaf, Museu do Amanhã, Clarolta kummallekin eSIM sekä 10 %:n varaus juomarahoihin ja ylimääräisiin menoihin, joka lisätään kaikkeen paitsi huoneisiin. Kymmenen päivää tulee maksamaan noin R$330, 570 tai 900 päivässä henkilöltä huoneen kanssa, tai R$240, 370 tai 610 ilman huonetta. Seitsemän päivän matka käyttää samoja hotelleja, aterioita ja hintoja, lentää 4. päivänä, perjantaina, ja lisää MASPin R$85:n lipun päiväkäyntiä varten sinä iltapäivänä.",
+    "Parille kymmenen päivän kulut jakautuvat näin:",
+    "| Kahdelle (R$) | Edullinen | Keskihintainen | Mukava |\n| --- | ---: | ---: | ---: |\n| Huoneet, yhdeksän yötä | 1 820 | 4 080 | 5 830 |\n| Ruoka ja juomat | 2 510 | 4 430 | 8 440 |\n| Liikkuminen | 1 030 | 1 390 | 1 770 |\n| Nähtävyydet | 760 | 760 | 760 |\n| eSIMit | 90 | 90 | 90 |\n| 10 % juomarahoihin ja ylimääräisiin | 440 | 670 | 1 110 |\n| Yhteensä | 6 660 | 11 430 | 18 000 |",
+    "Punnat on muunnettu Euroopan keskuspankin 1. joulukuuta 2026 kursseilla, noin R$7,25 puntaa kohden; Banco Central do Brasilin PTAX-myyntikurssi sinä päivänä oli R$5,5686 Yhdysvaltain dollaria kohden. Luvut on pyöristetty R$10:een ja £10:een, joten sarakkeen summa voi poiketa kokonaissummasta R$10."
    ]
   },
   {
-   "title": "Yhdeksän yötä ja kymmenen aamiaista",
+   "title": "Matka, jonka budjetti kattaa",
    "paragraphs": [
-    "Lapan Hotel Americano ilmoitti vuonna 2026 parivuoteellisen perushuoneen hinnaksi 150 R$ pyhien ja suurtapahtumien ulkopuolella. Hinta on vain Rion huonekulujen vertailuarvo. Korvaa kaikki viisi yötä Botafogon hotellisi tarjouksella. Hotel Paraíso ilmoittaa São Paulon parivuoteellisen huoneen hinnaksi 230 R$ aamiaisineen. Pousada Valparaísossa aamiaisen sisältävä kahden erillisvuoteen huone on 340 R$ ja parivuoteellinen 370 R$ saatavuuden mukaan. Laske neljä yötä samassa São Paulon majapaikassa.",
-    "Ruokabudjetissa on kuusi Rion aamiaista hintaan 30 R$ henkilöltä Americanon aamiaislisän perusteella. Yksi on saapumisaamulle. Jos Botafogon huonehintaan sisältyy viisi aamiaista, vähennä niiden osuus kummaltakin vieraalta.",
-    "Hotel Paraíson varauslomake näytti 14.–18. maaliskuuta 2027 neljälle yölle yhdessä parivuoteellisessa perushuoneessa kahdelle 920 R$ ilman veroja. Hotelli vahvistaa varauksen pyynnön jättämisen jälkeen."
+    "Malli on kymmenen päivän reitti kahdelle aikuiselle, alkaen tiistaina. He laskeutuvat Rion Galeãon lentokentälle (GIG) ja ottavat ennakkoon maksetun taksin Botafogoon, lahden rannalle keskustan ja Copacabanan väliin. 6. päivänä he lentävät kaupunkikentältä Santos Dumontilta (SDU) Congonhasiin (CGH); molemmat ovat lähellä hotelleja. Neljä yötä Paraísossa, Avenida Paulistan lähellä, kattaa MASPin ilmaisena tiistaina, Liberdaden, Mercado Municipalin ja Ibirapueran, ja 10. päivänä metro ja CPTM:n lentokenttäjuna vievät Guarulhosiin (GRU). Seitsemän päivän versio viettää kolme yötä kummassakin kaupungissa.",
+    "Huoneet tulevat [majoitusoppaamme](brazil/where-to-stay-brazil) hotelleista, yksi hintaluokka kutakin tasoa kohti. Hotel Paraíso ja Pousada Valparaíso julkaisevat omat hintansa aamiaisineen, ja niitä on käytetty. Neljä muuta hotellia on hinnoiteltu KAYAK Brazilin sivujen mukaan, joilla näkyvät edullisin ja kallein KAYAKista kahden viime viikon aikana löytynyt huone; otamme näiden keskiarvon. Hinnat muuttuvat viikoittain: pidä niitä tyypillisinä, älä tarjottuina. Malli on tavallinen viikko touko–elokuussa, molempien kaupunkien kuivempina kuukausina; pyhäpäiville, joulun, uudenvuoden ja karnevaalin ajalle (Rion paraatit vuonna 2027 ovat 7., 8. ja 9. helmikuuta) hinnoittele huoneet omille päivämäärillesi.",
+    "Ateriat perustuvat kunkin päivän kohteiden lähellä oleviin ruokalistoihin. Riossa: Riô Restaurante Catetessa, lyhyen kävelymatkan päässä Corcovadon pikkubusseista Largo do Machadolla; Espetto Carioca, kioski Copacabanan rannalla; Rio Tap Beer House Flamengossa; Casa Magnólia Ipanemassa; Sobrado da Cidade vanhassa keskustassa; Fogo de Chão ja Signatures Botafogossa. São Paulossa: Momo Lamen Liberdadessa ja Ponto Chic Paraísossa. Kun ruokalistalla ei ole juomia, ne maksavat edullisella tasolla R$13 (Espetto Carioca pieni tuoppi olutta) ja sitä ylemmillä tasoilla R$18 virvoitusjuomasta tai R$23 mehusta (Fogo de Chãon hinnat).",
+    "HMG Rio tarjoaa vieraille aamiaisen joka päivä eikä ilmoita siitä maksua, ja kaksi edullisempaa São Paulon hotellia sisältävät sen hintaan. ibisin, Novotelin ja Mercuren omilla sivuilla ei ole aamiaisen hintaa, joten keskihintaisella tasolla aamiaiseen varataan R$30 aamulta, sama kuin Hotel Americano Lapassa veloittaa aamiaisen lisäämisestä, ja mukavalla tasolla R$82: tapioca, café com leite ja mehu InterContinental São Paulon aamiaislistalta.",
+    "Viisumimaksua ei ole laskettu mukaan: 10. huhtikuuta 2025 alkaen Yhdysvaltain, Kanadan ja Australian passin haltijat tarvitsevat e-viisumin, US$80,90 henkilöltä (noin R$450); britit ja useimmat EU-matkailijat eivät tarvitse viisumia. [Maahantulo-oppaassa](brazil/entry-brazil) on lisätietoja."
    ]
   },
   {
-   "title": "Viisi ruokapäivää kummassakin kaupungissa",
+   "title": "Edullinen: noin R$6 660 kahdelle",
    "paragraphs": [
-    "Cateten Riôssa neljä arkista lounasta maksaa 89,90 R$/kg ja lauantailounas 109,90 R$/kg. Laske annokseksi 350 g, 500 g tai 650 g. Illallisvertailussa on kolme 54,90 R$:n ja kaksi 64,90 R$:n iltarodíziota. Keskitasolla yksi 64,90 R$:n illallinen vaihtuu Botafogon Fogo de Chãon 149 R$:n pihvi- ja salaattiateriaan. Tasokkaammassa ruokaversiossa molemmat vaihtuvat 249 R$:n täysiin rodízioihin. Botafogon listalta tulee kaksi juomaa päivässä: vesi 16 R$ ja lisäksi toinen vesi, 18 R$:n virvoitusjuoma tai 23 R$:n mehu.",
-    "São Paulon viiden lounaan ja viiden illallisen hintavertailu käyttää Restaurante Oanan paikallista listaa ilman, että laitakaupungin osoitteeseen tarvitaan kymmenen matkaa. Päivittäiset lounas- ja illallisparit ovat 24 R$:n spagetti ja 25 R$:n kana, 32 R$:n kanachaufa ja 31 R$:n pihvi tai 41 R$:n ceviche ja 40 R$:n lohirisotto. Kahteen päivittäiseen juomaan varataan InterContinentalin portugalinkielisen aamiaislistan mukaan 12 R$ veteen sekä toinen vesi, 14 R$:n Nespresso-kahvi tai 23 R$:n tuoremehu. Malli hinnoittelee annokset yksittäin. Fogo de Chãon vapaaehtoinen 13 %:n palvelumaksu tulee lisäksi."
+    "Tämä taso tarkoittaa yksinkertaista vierastaloa, perhehotellia, painon mukaan hinnoiteltuja lounaita ja pizzarodízioja, lamenia ja voileipiä sekä tyypillisistä lentohinnoista halvinta."
+   ],
+   "bullets": [
+    "**Huoneet, noin R$1 820.** Viisi yötä HMG Riossa Rua São Clemente -kadulla, yksinkertaisessa vierastalossa muutaman minuutin päässä Botafogon rantabulevardista (noin R$180 yöltä), ja neljä yötä Hotel Paraísossa Rua Rafael de Barros -kadulla, R$230 yöltä vakiokahden hengen huoneesta aamiaisen kanssa hotellin omalla sivustolla.",
+    "**Ruoka, noin R$2 510.** Riossa noin R$120 päivässä henkilöltä. Lounas on 400 gramman annos Riôn painon mukaan hinnoitellusta noutopöydästä (R$89,90 kilolta arkisin) kolmena päivänä ja kahtena rantapäivänä kaksi naudan- tai kanavartaata Espetto Cariocassa, vastapäätä Rua República do Perua (R$21 kappale helmikuussa 2026). Illallinen on Riôn pizzarodízio noutopöydän kera (R$54,90 tiistaista torstaihin) kolme kertaa ja kahdesti Tap Burger ranskalaisilla Rio Tap Beer Housessa Travessa dos Tamoios -kadulla (R$58,90), lisäksi kaksi R$13:n juomaa päivässä. São Paulossa noin R$130 päivässä: yksi ateria Momo Lamenissa Rua dos Estudantes -kadulla, shoyu-lamen (R$53) ja vesi (R$8), yksi Ponto Chicissä Praça Oswaldo Cruzilla, Bauru, paahtopaistista ja sulatejuustosta tehty voileipä, joka syntyi Ponto Chicissä (R$49,90), virvoitusjuoman (R$9,90) ja kahvin (R$9,38) kera.",
+    "**Liikkuminen, noin R$1 030.** Ennakkoon maksettu Galeãon taksi Botafogoon (R$101 koko autosta), kahdeksan Rion metromatkaa hintaan R$7,90 kukin, bussi 513 Botafogon metroasemalta Sugarloafille ja takaisin sekä kaksi matkaa VLT-raitiovaunulla keskustassa hintaan R$5 kukin, noin R$47 taksista Santos Dumontille (ennakkoon maksettu hinta toiseen suuntaan), noin R$280 henkilöltä lennosta, noin R$60 mittarilla varustetusta taksista Paraísoon (oma arviomme hinnoilla R$6,55 aloitusmaksu ja R$4,80 kilometriltä) sekä yhdeksän São Paulon metro- tai junamatkaa hintaan R$5,40.",
+    "**Nähtävyydet, noin R$760.** Virallinen pikkubussi Corcovadolle Largo do Machadolta (R$132), Sugarloafin köysirata (R$210) ja Museu do Amanhã (R$40) kummallekin; MASP on ilmainen tiistaisin.",
+    "**eSIMit, noin R$90.** Claron flex-passi vierailijoille, 20 Gt 15 päiväksi hintaan R$44,90 kummallekin. **Varaus, noin R$440.**",
+    "**Seitsemän päivää, noin R$5 380 kahdelle**, kolme yötä kummassakin hotellissa (R$1 230)."
    ]
   },
   {
-   "title": "Lentoasema- ja kaupunkiliikenne",
+   "title": "Keskihintainen: noin R$11 430 kahdelle",
    "paragraphs": [
-    "Galeãon (GIG) kuljetuksiin Kanada suosittelee valtuutettua taksia, hyvämaineista kyytipalvelua tai luotettavaa kuljetusta. Tavalliset valtuutetut taksit noudetaan katutason ovelta A. Rion vuoden 2026 ennakkomaksettava taksikuponki Galeãosta Botafogoon maksaa 101 R$ autolta taksalla 1 tai 120 R$ taksalla 2. Rio sallii tavallisille takseille taksan 2 kellonajasta riippumatta 1. joulukuuta klo 06.00 ja 31. joulukuuta 2026 klo 21.00 välisenä aikana. Taulukon kyytiin Botafogoon on laskettu 101 R$. Pyydä maaliskuun 2027 hinta taksitiskiltä ennen maksua. Mahdolliset tietullit tulevat lisäksi.",
-    "Pyydä saapuessasi Aerotáxin paluukorttia. Sen erikoistarjous Botafogosta Galeãoon on 75 R$ autolta. Tarkista paluuhinta erikseen, jos et voi käyttää korttia. Taulukossa oletetaan pienet laukut. Rio sallii tavallisen mittaritaksin veloittaa 3,85 R$ isolta tavaralta (pisin sivu vähintään 60 cm ja lyhyemmät sivut vähintään 30 cm). Yksi yhteinen taksi kumpaankin suuntaan kattaa molemmat matkailijat.",
-    "Kaupunkiliikenteeseen on laskettu kummallekin kahdeksan 7,90 R$:n tavallista Rion metromatkaa. Laske São Paulossa kummallekin kaksitoista 5,40 R$:n metro- tai lähijunamatkaa, myös molemmat Guarulhosin (GRU) matkat. Taulukon kotimaanlentosumma on LATAMin mainostama yhdensuuntainen lähtöhinta 436,52 R$ henkilöltä Santos Dumontista (SDU) Congonhasiin (CGH) eri päivälle ja eri lentoasemaparille kuin tällä reitillä. Vaihda sunnuntain lennon kohdalle oma GIG–GRU-hintasi laukkuineen tai hinnoittele toisen lentoaseman maakuljetukset uudelleen."
+    "Tämä taso tarkoittaa ketjuhotellia ja vierastaloa, lounasmenuja, kahta pihviravintolaillallista Riossa ja keskihintaista lentoa."
+   ],
+   "bullets": [
+    "**Huoneet, noin R$4 080.** Viisi yötä ibis Rio de Janeiro Botafogossa Rua Paulino Fernandes -kadulla (noin R$520 yöltä) ja neljä Pousada Valparaísossa Rua Apeninos -kadulla, R$370 parisänkyhuoneesta aamiaisen kanssa sen omalla sivustolla.",
+    "**Ruoka, noin R$4 430.** Riossa noin R$240 päivässä henkilöltä: aamiainen (R$30); lounas kahdesti Casa Magnóliassa Rua Garcia d'Ávila -kadulla Ipanemassa, kolme ruokalajia hintaan R$89, kerran Sobrado da Cidadessa Rua do Rosário -kadulla CCBB:n lähellä, jonka arkipäivän setti on R$86, ja kahdesti 500 gramman annos Riôssa; illallinen kolmesti Riôn rodízio ja kahdesti Fogo de Chãossa Botafogossa, jossa salaattibaari fraldinha-leikkeellä maksaa R$149, virvoitusjuoma R$18 ja vapaaehtoinen palvelumaksu on 13 %. São Paulossa noin R$200 päivässä: lounas arkisin Momo Lamenissa, sen teishoku-setti (R$68, riisin, misokeiton, salaatin ja hedelmien kera) ja mehu (R$18), sekä musta tonkotsu-lamen (R$63) muina iltoina, ja Ponto Chicin filet mignon -Beirute-voileipä (R$88,18) tuopillisen kera (R$19,90).",
+    "**Liikkuminen, noin R$1 390.** Samat kuljetukset ja hinnat, lennon hinta noin R$460 henkilöltä, KAYAKin tyypillisen yhdensuuntaisen hintavälin keskiarvo. **Nähtävyydet, noin R$760. eSIMit, noin R$90. Varaus, noin R$670.**",
+    "**Seitsemän päivää, noin R$8 640 kahdelle**, kolme yötä kummassakin hotellissa (R$2 670)."
    ]
   },
   {
-   "title": "Liput, puhelin ja erilliset kulut",
+   "title": "Mukava: noin R$18 000 kahdelle",
    "paragraphs": [
-    "Museu do Amanhãn täysi pääsymaksu on 40 R$. Tijucan kansallispuisto ilmoittaa Corcovadon hinnaksi Largo do Machadosta tai Copacabanasta 132 R$ aikuiselta. Paineiras Corcovadon pikkubussin meno-paluu sisältää pääsyn patsaalle, ja hinta riippuu päivästä ja nousupaikasta. MASPin tiistai on maksuton verkkovarauksella. Tavallinen täysi lippu MASPiin maksaa 85 R$. Laske yksi 30 R$:n Claro-lataus jokaiselle matkustajalle, jolla on aktiivinen prepaid-liittymä. Lisää mahdollinen SIM-kortti, vakuutus ja viisumikulut.",
-    "Iberia julkaisee esimerkkihintoja Lontoon–São Paulon menopaluille, mutta ne koskevat eri lentoasemia ja päiviä kuin tämä eri kaupungeista alkava ja päättyvä reitti eivätkä yksilöi vaihtoa. Hinnoittele Lontoo–Rio ja São Paulo–Lontoo yhdessä samalla usean kaupungin varauksella. Keskuspankin PTAX-myyntiviite 27. marraskuuta 2026 oli 5,5430 R$ Yhdysvaltain dollarilta."
+    "Tämä taso tarkoittaa majoitusoppaamme ylempiä hotelleja, Le Cordon Bleun ravintolaa ja Fogo de Chãon täyttä churrascoa Riossa sekä joustavaa lippua. Ruoka on suurin menoerä."
+   ],
+   "bullets": [
+    "**Huoneet, noin R$5 830.** Viisi yötä Novotel RJ Praia de Botafogossa rantatien varrella (noin R$710 yöltä) ja neljä Mercure São Paulo Grand Plaza Paulistassa Rua Leôncio de Carvalho -kadulla, lähellä Paraíson Paulistan päätä (noin R$570).",
+    "**Ruoka, noin R$8 440.** Riossa noin R$480 päivässä henkilöltä: aamiainen (R$82); lounas kerran Signaturesissa, Le Cordon Bleun koulun ravintolassa Rua da Passagem -kadulla Botafogossa, jonka arkipäivän executive-menu maksaa R$120, kerran Casa Magnóliassa, kerran Sobrado da Cidadessa, sen arroz de pato (R$89) ja passionhedelmägincocktail (R$35), ja kahdesti 600 gramman annos Riôssa mehun (R$23) kera; illallinen kolme kertaa täysi rodízio Fogo de Chãossa (R$249), jokaiselle mehu ja tuoppi olutta (R$16) sekä 13 %:n palvelumaksu, ja kahdesti Signaturesissa, gratinoitu sipulikeitto (R$76) ja paahdettu cherne (R$125). São Paulossa noin R$300 päivässä aamiaisen lisäksi: Momo Lamenin musta tonkotsu (R$63) puolen annoksen gyozaa ja oluen kera sekä Ponto Chicin filet mignon -stroganoff (R$177,60) caipirinhan (R$29,49) kera.",
+    "**Liikkuminen, noin R$1 770.** Samat kuljetukset, lennon hinta noin R$650 henkilöltä, KAYAKin tyypillisen hintavälin yläpää, joustavan lipun hinta vilkkaina päivinä. **Nähtävyydet, noin R$760. eSIMit, noin R$90. Varaus, noin R$1 110.**",
+    "**Seitsemän päivää, noin R$13 200 kahdelle**, kolme yötä kummassakin hotellissa (R$3 840)."
+   ]
+  },
+  {
+   "title": "Yksi päivä kullakin tasolla",
+   "paragraphs": [
+    "2. päivä on vuoripäivä: aamulla pikkubussi Largo do Machadolta Kristus-patsaalle, iltapäivällä Copacabanan ranta ja bussi 513 Sugarloafille iltavaloa varten. Henkilöltä: keskimääräinen Rion ruokapäivä, molemmat liput, kolme metro- ja kaksi bussimatkaa (R$33,70), varaus ja puolet yön huoneesta."
+   ],
+   "bullets": [
+    "**Edullinen, noin R$640.** Ruoka (noin R$120), Corcovado (R$132), Sugarloaf (R$210) ja matkat tekevät noin R$500, varauksen kanssa noin R$550; puolikas huone HMG Riossa (noin R$90) nostaa summan noin R$640:een.",
+    "**Keskihintainen, noin R$940.** Ruoka (noin R$240) ja samat liput ja matkat tekevät noin R$620, varauksen kanssa noin R$680; puolikas huone ibisissä (noin R$260) nostaa summan noin R$940:een.",
+    "**Mukava, noin R$1 290.** Ruoka (noin R$480) ja samat liput ja matkat tekevät noin R$850, varauksen kanssa noin R$940; puolikas huone Novotelissa (noin R$355) nostaa summan noin R$1 290:een."
+   ]
+  },
+  {
+   "title": "Lennot ja kokonaishinta lennon kanssa",
+   "paragraphs": [
+    "KAYAKin Lontoo–Rio de Janeiro -sivu antaa meno-paluulennon tyypilliseksi hinnaksi £813–1 193; British Airways lentää suoraan Heathrow'lta Galeãoon noin 11 tunnissa 50 minuutissa. Hinnoittele se yhtenä monikohdelippuna, sisään Rioon ja kotiin São Paulosta. Varaa noin **£800–1 200 henkilöltä**. Kymmenen päivän summiin lisättynä matkan hinta on:",
+    "| Taso | Henkilöltä, £ | Kahdelle, £ |\n| --- | ---: | ---: |\n| Edullinen | 1 270–1 650 | 2 540–3 300 |\n| Keskihintainen | 1 600–1 980 | 3 200–3 960 |\n| Mukava | 2 050–2 430 | 4 110–4 870 |",
+    "Rion ja São Paulon välinen lento on varaus, joka liikuttaa kokonaishintaa eniten: KAYAK Brazil antaa tyypilliseksi yhdensuuntaiseksi hinnaksi Santos Dumontilta Congonhasiin R$274–654, suorana noin 1 tunti 10 minuuttia GOLilla, LATAMilla tai Azulilla. Tarkista, sisältyykö lippuun ruumaan menevä matkatavara. [Liikenneoppaassa](brazil/transport-brazil) on lentokenttäyhteydet molemmissa kaupungeissa."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Kattaako kokonaissumma kansainvälisen lennon?",
-   "a": "Ei. Se sisältää yhden kotimaanlennon. Hinnoittele kansainvälinen usean kaupungin lippu erikseen."
+   "q": "Paljonko kymmenen päivää Brasiliassa maksaa?",
+   "a": "Kahdelle huonetta jakavalle noin R$3 330 henkilöltä edullisesti (£460), R$5 710 keskihintaisesti (£790) tai R$9 000 mukavasti (£1 240), yhdeksän hotelliyötä Riossa ja São Paulossa, kaikki ateriat, kotimaanlento, Corcovado, Sugarloaf ja eSIM mukaan lukien. Meno-paluulento Lontoosta lisää noin £800–1 200 henkilöltä."
   },
   {
-   "q": "Miksi MASPin hinta on laskelmassa nolla?",
-   "a": "Kymmenen päivän reitti käy museossa tiistaina, jolloin verkkovarauksella pääsee ilmaiseksi. Tavallinen täysihintainen lippu on 85 R$."
+   "q": "Paljonko viikko Riossa ja São Paulossa maksaa?",
+   "a": "Kolmella yöllä kummassakin kaupungissa noin R$2 690 henkilöltä edullisesti, R$4 320 keskihintaisesti tai R$6 600 mukavasti, kahdelle huonetta jakavalle, samoilla hotelleilla, aterioilla ja hinnoilla kuin kymmenen päivän matkalla sekä päiväkäyntiin tarkoitetulla MASPin lipulla (R$85)."
   },
   {
-   "q": "Onko mukavuustason summa luksushotellibudjetti?",
-   "a": "Esimerkissä on parivuoteellinen huone São Paulon pousadassa ja kaksi kalliimpaa illallista Riossa. Rion huoneen vertailuhinta on sama kuin muilla tasoilla. Korvaa se oman hotellitoiveesi hinnalla."
+   "q": "Sisältyvätkö hotellihuoneet kokonaissummiin?",
+   "a": "Kyllä: noin R$1 820 kahdelle edullisesti, R$4 080 keskihintaisesti ja R$5 830 mukavasti, viidestä yöstä nimetyssä hotellissa Botafogossa ja neljästä Paraísossa."
   },
   {
-   "q": "Miten päivitän budjetin omalle matkalleni?",
-   "a": "Aloita paikallisesta välisummasta. Lisää yhteisen huoneenne hintatarjous vain kerran ja molemmat kotimaanliput laukkuineen. Lisää summaan 10 % varmuusvaraa ja sen jälkeen kansainvälisen usean kaupungin lipun kokonaishinta molemmille aikuisille. Jaa kahdella saadaksesi henkilökohtaisen hinnan."
+   "q": "Paljonko Brasiliassa kannattaa budjetoida päivässä?",
+   "a": "Tällä reitillä noin R$330 henkilöltä päivässä edullisesti, R$570 keskihintaisesti ja R$900 mukavasti huoneen kanssa, tai R$240, 370 ja 610 ilman sitä, kahdelle huonetta jakavalle."
+  },
+  {
+   "q": "Paljonko Corcovado ja Sugarloaf maksavat?",
+   "a": "Virallinen pikkubussi Kristus-patsaalle maksaa R$132 aikuiselta Largo do Machadolta tai Copacabanalta, meno-paluumatka ja monumentti sisältyvät hintaan; juna Cosme Velhosta maksaa R$139. Sugarloafin köysirata alkaa hinnasta R$210 tavallisesta lipusta, ja siihen kuuluvat molemmat osuudet Praia Vermelhasta."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "Rio de Janeiro",
-   "note": "Viisi yötä. Vertaa Botafogon ajankohtaista hintaa taulukon keskustahuoneen vertailuhintaan."
+   "name": "Botafogo, Rio de Janeiro",
+   "note": "Yöt 1–5.",
+   "hotels": [
+    {
+     "note": "Edullisen tason viisi yötä Riossa, muutaman minuutin päässä rantabulevardista.",
+     "rate": "Noin R$180 yöltä, KAYAK Brazilin kahden viikon huonehinta (R$183), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskihintaisen tason viisi yötä, kymmenen päivän matkaohjelman hotelli Riossa.",
+     "rate": "Noin R$520 yöltä, KAYAK Brazilin kahden viikon hintavälin keskiarvo (R$455–583), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Mukavan tason viisi yötä, rantatien varrella.",
+     "rate": "Noin R$710 yöltä, KAYAK Brazilin kahden viikon hintavälin keskiarvo (R$639–789), 2. joulukuuta 2026"
+    }
+   ]
   },
   {
-   "name": "Paraíso",
-   "note": "Neljä yötä. Vertaa edellä mainittuja huonehintoja 230 R$, 340 R$ ja 370 R$ omille päivillesi."
+   "name": "Paraíso, São Paulo",
+   "note": "Yöt 6–9.",
+   "hotels": [
+    {
+     "note": "Edullisen tason neljä yötä São Paulossa, aamiainen mukana.",
+     "rate": "R$230 yöltä vakiokahden hengen huoneesta aamiaisen kanssa hotellin omalla sivustolla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskihintaisen tason neljä yötä aamiaisen kanssa, lähellä Paraíson asemaa; kymmenen päivän matkaohjelman hotelli São Paulossa.",
+     "rate": "R$370 yöltä parisänkyhuoneesta (R$340 kahden erillisen sängyn huoneesta) aamiaisen kanssa sen omalla sivustolla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Mukavan tason neljä yötä, lähellä Paraíson Paulistan päätä.",
+     "rate": "Noin R$570 yöltä, KAYAK Brazilin kahden viikon huonehinta (R$568), 2. joulukuuta 2026"
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Hotel Americano",
-   "supports": "Rion huone- ja aamiaishinnat vuonna 2026 pyhien ja suurtapahtumien ulkopuolella sekä osoite."
+   "label": "Euroopan keskuspankki: euron viitekurssit",
+   "supports": "Kurssit 1. joulukuuta 2026: EUR 1 = BRL 6,0606 ja GBP 0,83543."
   },
   {
-   "label": "Hotel Paraíso",
-   "supports": "São Paulon perushuone kahdelle, mainostettu hinta yöltä ja huonetiedot."
+   "label": "Banco Central do Brasil: PTAX",
+   "supports": "PTAX 1. joulukuuta 2026: osto 5,56800 ja myynti 5,56860 realia Yhdysvaltain dollaria kohden."
   },
   {
-   "label": "Pousada Valparaíso",
-   "supports": "Paraíson erillis- ja parivuoteellisten huoneiden aamiaisen sisältävät hinnat ja vaihtuvan hinnoittelun ehdot."
+   "label": "KAYAK Brazil: HMG Rio (Hmg Suites Inn Budget Rio)",
+   "supports": "Osoite Rua São Clemente 23, Botafogo; kuvattu Botafogon rantaa vastapäätä; edullisin ja kallein KAYAKista kahden viime viikon aikana löytynyt huone R$183."
+  },
+  {
+   "label": "KAYAK Brazil: ibis Rio de Janeiro Botafogo",
+   "supports": "Osoite Rua Paulino Fernandes 39, Botafogo; KAYAKista kahden viime viikon aikana löytyneet huoneet hintaan R$455–R$583."
+  },
+  {
+   "label": "KAYAK Brazil: Novotel RJ Praia de Botafogo",
+   "supports": "Osoite Praia de Botafogo 330; KAYAKista kahden viime viikon aikana löytyneet huoneet hintaan R$639–R$789."
+  },
+  {
+   "label": "Hotel Paraíso: vakiokahden hengen huone",
+   "supports": "Vakiokahden hengen huone R$230 yöltä aamiaisen kanssa; osoite Rua Rafael de Barros 52, Paraíso."
+  },
+  {
+   "label": "Pousada Valparaíso: hinnat",
+   "supports": "Päivähinnat aamiaisen kanssa: Duplo Standard (kaksi erillistä sänkyä) R$340, Duplo Casal R$370; osoite Rua Apeninos 1102."
+  },
+  {
+   "label": "KAYAK Brazil: Mercure São Paulo Grand Plaza Paulista",
+   "supports": "Edullisin ja kallein KAYAKista kahden viime viikon aikana löytynyt huone R$568."
+  },
+  {
+   "label": "Hotel Americano: hinnat",
+   "supports": "Huoneet ilman aamiaista; aamiainen R$30 lisää henkilöltä; osoite Rua Joaquim Silva 69, Lapa."
   },
   {
    "label": "Riô Restaurante",
-   "supports": "Cateten ravintolan painon mukaan maksettavan lounaan ja iltarodízion hinnat, juomat ja aukiolopäivät."
+   "supports": "Rua do Catete 104; lounaan noutopöytä painon mukaan R$89,90 kilolta maanantaista perjantaihin, R$109,90 lauantaisin, sunnuntaisin ja pyhäpäivinä; lauantain feijoada; illan pizzarodízio noutopöydän kera tiistaista sunnuntaihin klo 18.00–23.00 (sunnuntaisin ja pyhäpäivinä klo 22.00 asti), R$54,90 tiistaista torstaihin tai R$64,90 perjantaista sunnuntaihin ja pyhäpäivinä; juomat laskutetaan erikseen."
   },
   {
-   "label": "Fogo de Chão Botafogo",
-   "supports": "Botafogon ravintolan oma lista, pihvi-salaattiateria, rodízio ja juomahinnat."
+   "label": "Fogo de Chão Botafogo: ruokalista",
+   "supports": "Rodízio completo R$249; salaattibaari fraldinhan tai alcatran kera R$149, filet mignonin kera R$169; kivennäisvesi R$16, virvoitusjuoma R$18, tuoremehu R$23, Heineken tuoppi 250 ml R$16; vapaaehtoista 13 %:n palvelumaksua ei ole laskettu mukaan; suodatettua vettä tarjotaan osavaltion lain 7047/2015 nojalla."
   },
   {
-   "label": "Restaurante Oana",
-   "supports": "São Paulon ruokalista ja nimettyjen annosten hinnat."
+   "label": "Diário do Rio: Zona Sulin executive-lounaslistat",
+   "supports": "Luettelo 20. lokakuuta 2026: Casa Magnólia, Rua Garcia d'Ávila 151, Ipanema, kolmen ruokalajin executive-menu tiistaista perjantaihin klo 12.00–16.00 alkaen R$69, muut pääruoat R$89 (muun muassa kanaparmigiana, stroganoff, grillattu kala); Signatures, Le Cordon Bleun ravintolakoulu, Rua da Passagem 179, Botafogo, executive-menu R$120 tiistaista perjantaihin lounaalla, vaihtuu viikoittain."
   },
   {
-   "label": "InterContinental São Paulo",
-   "supports": "Veden, kahvin ja tuoremehun hinnat hotellin aamiaislistalla."
+   "label": "Momo Lamen: ruokalista",
+   "supports": "Rua dos Estudantes 34, Liberdade; shoyu-lamen R$53, Black Tonkotsu R$63, teishoku-setit R$68 arkilounaalla, gyoza R$28, vesi R$8, virvoitusjuoma R$9, mehu R$18, long neck -olut R$18."
   },
   {
-   "label": "LATAM Airlines",
-   "supports": "LATAM mainostaa Rio de Janeiron ja São Paulon välistä reittiä ja lähtöhintaa."
+   "label": "Ponto Chic: ruokalista",
+   "supports": "Toimipiste osoitteessa Praça Oswaldo Cruz 26, Paraíso; Bauru R$49,90, filet mignon -Beirute R$88,18, filet mignon -stroganoff R$177,60, virvoitusjuomatölkki R$9,90, caipirinha R$29,49, tuoppiolut R$19,90, kahvi R$9,38; Bauru-voileivän tarina."
   },
   {
-   "label": "MetrôRio ja AGETRANSP",
-   "supports": "MetrôRion tavallinen kertalippu ja Giro-kortin pantti."
+   "label": "InterContinental São Paulo: aamiaislista",
+   "supports": "Tapioca R$42, café com leite R$17, tuoremehu R$23; Alameda Santos 1123."
   },
   {
-   "label": "Metrô de São Paulo",
-   "supports": "São Paulon QR-kertalippu ja metron ja lähijunan hinta."
+   "label": "Rio de Janeiron kaupungin liikennesihteeristö: päätös 3898 (kopio Normas Brasilista)",
+   "supports": "Ennakkoon maksettavien taksien taulukko 11. tammikuuta 2026 alkaen: Tom Jobim (Galeão) Botafogoon R$101 tariffi 1, R$120 tariffi 2; Santos Dumont Botafogoon R$47 ja R$56; kuitti ostetaan tiskiltä; tiemaksut erikseen."
   },
   {
-   "label": "Guarulhosin lentoasema",
-   "supports": "Lentoaseman rautatieaseman sijainti ja terminaalikohtaiset jatkokuljetukset Guarulhosissa."
+   "label": "São Paulon kaupungintalo: taksihinnat",
+   "supports": "11. elokuuta 2025 alkaen tavalliset taksit: aloitusmaksu R$6,55, R$4,80 kilometriltä; Bandeira 2 lisää 30 % klo 20.00–06.00 maanantaista lauantaihin sekä koko päivän sunnuntaisin ja pyhäpäivinä."
   },
   {
-   "label": "Museu do Amanhã",
-   "supports": "Museu do Amanhãn täysi pääsymaksu, aikavaraukset, aukiolopäivät ja viimeinen sisäänpääsy."
+   "label": "MetrôRio: hinnat",
+   "supports": "MetrôRion yksittäislippu R$7,90 linjoilla 1, 2 ja 4; asetus 50.208, 10. maaliskuuta 2026, pitää julkisen hinnan R$7,90:ssä 12. huhtikuuta 2026 alkaen, vaikka AGETRANSP vahvisti hinnaksi R$8,20."
   },
   {
-   "label": "Tijucan kansallispuisto",
-   "supports": "Tijucan kansallispuisto ilmoittaa Corcovadon virallisen junan ja pikkubussien nousupaikat sekä kuljetuksen ja sisäänpääsyn yhteishinnat."
+   "label": "Metrô de São Paulo: liput",
+   "supports": "Yksittäinen QR-lippu maksaa R$5,40, on voimassa yhdelle matkalle ja sitä voi käyttää metrossa ja CPTM:ssä."
   },
   {
-   "label": "Museu de Arte de São Paulo",
-   "supports": "Varausvaatimus, täysi pääsymaksu sekä viikoittaiset ja pyhäpäivien sulut."
+   "label": "GRU Airport: juna",
+   "supports": "Aeroporto–Guarulhosin asema CPTM:n linjalla 13-Jade; aukioloajat sunnuntaista perjantaihin klo 04.00–00.00, lauantaisin klo 04.00–01.00; ilmainen sukkulabussi asemalta terminaaleihin 1 ja 3 sekä terminaaliin 2."
   },
   {
-   "label": "Claro Brasil",
-   "supports": "Prepaid-liittymän lataus- ja uusimistarjoukset."
+   "label": "KAYAK Brazil: Santos Dumont – Congonhas",
+   "supports": "Tyypilliset yhdensuuntaiset hinnat R$274–654; suorat lennot GOLilla, LATAMilla ja Azulilla; keskimääräinen kesto 1 h 09 min."
   },
   {
-   "label": "Iberia",
-   "supports": "Lentoyhtiön julkaisema esimerkkihinta Lontoon–São Paulon menopaluulle."
+   "label": "KAYAK UK: Lontoo – Rio de Janeiro",
+   "supports": "Tyypilliset meno-paluuhinnat £813–1 193; suora lento British Airwaysilla, keskimääräinen kesto 11 h 50 min."
   },
   {
-   "label": "Brasilian keskuspankki",
-   "supports": "PTAX:n osto- ja myyntiviitteet 27. marraskuuta 2026."
+   "label": "Tijucan kansallispuisto: miten Corcovadolla vieraillaan",
+   "supports": "Paineiras-Corcovado-pikkubussi Largo do Machadolta tai Copacabanalta R$132 aikuiselta; meno-paluumatka ja monumentti sisältyvät; pelkkä monumentti R$60 kävelijöille; liukuportaiden työt 3. elokuuta 2026 alkaen puolittavat huipun kapasiteetin."
   },
   {
-   "label": "Kanadan ulkoministeriö",
-   "supports": "Turvallisuusohjeet Rion kansainvälisen lentoaseman valtuutetuista kuljetuksista."
+   "label": "Parque Bondinho Pão de Açúcar: liput",
+   "supports": "Bondinho-lippu alkaen R$210, kaksi köysiratavälia Praia Vermelhasta Urca-kukkulan kautta Sugarloafille; viimeinen nousu klo 19.30; Av. Pasteur 520, Urca; metrolla Botafogon asemalle, sitten bussilla 513 (Urca–Metrô Botafogo) UNIRIOn pysäkille ja 260 metrin kävely."
   },
   {
-   "label": "Paineiras Corcovado",
-   "supports": "Virallinen pikkubussin meno-paluu ja pääsy patsaalle. Hinta riippuu päivästä ja nousupaikasta."
+   "label": "Museu do Amanhã: aukioloajat ja liput",
+   "supports": "Täysihintainen pääsylippu R$40, aikavarattu sisäänpääsy, suljettu keskiviikkoisin, viimeinen sisäänpääsy klo 17.00."
   },
   {
-   "label": "Rion liikennevirasto",
-   "supports": "Päätös 3898, artiklat 3–5 ja Tom Jobim -liite: tiskiltä ostettava kuponki, tietullit ja Botafogon taksat."
+   "label": "Museu de Arte de São Paulo: vierailu",
+   "supports": "Täysihintainen pääsylippu R$85; ilmainen tiistaisin klo 10.00–20.00; verkkovaraus pakollinen myös ilmaisina päivinä; suljettu maanantaisin."
   },
   {
-   "label": "Aerotáxi",
-   "supports": "Paluukorttitarjous ja kaupunginosakohtaiset hinnat Galeãoon palattaessa."
+   "label": "Claro: flex-passi vierailijoille",
+   "supports": "eSIM-paketti kansainvälisille vierailijoille: 20 Gt 15 päiväksi R$44,90, 30 Gt 30 päiväksi R$59,90; vain luottokortti; aktivointiin tarvitaan passin numero ja tilapäinen osoite Brasiliassa."
   },
   {
-   "label": "RIOgaleão",
-   "supports": "Valtuutettujen tavallisten taksien noutopaikka katutason ovella A ja taksiosuuskunnat."
+   "label": "Britannian ulko-, kansainyhteisö- ja kehitysministeriö: maahantulovaatimukset",
+   "supports": "Britannian passin haltijat voivat vierailla Brasiliassa ilman viisumia enintään 90 päivää matkailua varten."
   },
   {
-   "label": "Rion liikennevirasto",
-   "supports": "Päätös 3893, artikla 1: taksajaksot ja sallittu suurten matkatavaroiden lisämaksu."
+   "label": "Brasilian pääkonsulaatti San Franciscossa: e-viisumi",
+   "supports": "10. huhtikuuta 2025 alkaen Australian, Kanadan ja Yhdysvaltain passin haltijat tarvitsevat e-viisumin; maksu US$80,90."
   },
   {
-   "label": "Hotel Paraíso – varaukset",
-   "supports": "Maaliskuun 2027 huonehaku kahdelle, neljän yön hinta ilman veroja ja hotellin erillinen vahvistus."
+   "label": "LIESA: liput 2027",
+   "supports": "Kilpailevat paraatit vuonna 2027 7., 8. ja 9. helmikuuta; mestarien lauantai 13. helmikuuta."
   },
   {
-   "label": "Rion liikennevirasto – joulukuun 2026 taksitaksa",
-   "supports": "Päätöksen 3973 artikla 1 (virallinen lehti 26. marraskuuta, s. 10) sallii taksan 2 ympäri vuorokauden ilmoitetulla joulukuun 2026 jaksolla."
+   "label": "HMG Rio",
+   "supports": "Aamiainen tarjolla päivittäin (continental klo 05.00–07.30, noutopöytä klo 07.30–10.00); usein kysytyissä kysymyksissä mainitaan maksut suihkusta (R$35) ja lähellä olevasta pysäköinnistä, mutta ei aamiaisesta."
+  },
+  {
+   "label": "VLT Carioca",
+   "supports": "Yksittäislippu R$5,00; linjat Santos Dumont–Terminal Gentileza, Santos Dumont–Central ja Praça XV–Terminal Gentileza; päivittäin klo 05.00–23.00."
+  },
+  {
+   "label": "Rio Ônibus (Rio de Janeiron bussiyhtiöiden yhdistys): hinta",
+   "supports": "Nykyinen kunnallinen bussilipun hinta R$5,00."
+  },
+  {
+   "label": "Diário do Rio: Rion bussilipun hinta nousee R$5:een",
+   "supports": "Kaupungin 30. joulukuuta 2025 julkaistu asetus: kunnallinen hinta nousee R$4,70:stä R$5:een 4. tammikuuta 2026 alkaen tavallisissa busseissa, BRT:ssä, VLT:ssä ja pikkubusseissa."
+  },
+  {
+   "label": "Diário do Rio: karnevaalin pysähdyspaikat",
+   "supports": "Julkaistu 12. helmikuuta 2026: Espetto Carioca, Avenida Atlântican kioski 11 vastapäätä Rua República do Perua, Copacabana; naudanliha- ja kana-pekonivartaat R$21 kappale farofan ja vinaigreten kera; chope tulipa alkaen R$13; avoinna päivittäin klo 09.00 alkaen."
+  },
+  {
+   "label": "Diário do Rio: missä katsoa jalkapallon MM-kisoja",
+   "supports": "Julkaistu 2. kesäkuuta 2026: Rio Tap Beer House, Travessa dos Tamoios 32, loja C, Flamengo; Tap Búrguer 4.0 ranskalaisilla R$58,90."
+  },
+  {
+   "label": "Diário do Rio: Sobrado da Cidade",
+   "supports": "Julkaistu 4. syyskuuta 2026: Rua do Rosário 34, Centro, CCBB:n lähellä; arkipäivän executive-menu (alkuruoka, pääruoka, jälkiruoka) R$86, klo 11.30–16.30; arroz de pato R$89; Maracugin-cocktail R$35; avoinna maanantaista perjantaihin klo 11.30–17.00, viikonloppuisin klo 12.00–18.00."
+  },
+  {
+   "label": "Signatures by Le Cordon Bleu: ruokalista",
+   "supports": "Rua da Passagem 179, Botafogo; à la carte gratinoitu sipulikeitto Gruyèrellä R$76, paahdettu cherne-fileet R$125."
+  },
+  {
+   "label": "Instituto Nacional de Meteorologia (INMET): ilmastonormaalit",
+   "supports": "Kuukausittaiset sademäärät 1991–2020: São Paulo (Mirante de Santana) toukokuu 66,3, kesäkuu 59,7, heinäkuu 48,4, elokuu 32,3 mm; Rio de Janeiro (Alto da Boa Vista) toukokuu 180,8, kesäkuu 154,1, heinäkuu 179,9, elokuu 150,5 mm, sen vähäsateisimmat kuukaudet; molemmilla asemilla sateisinta on marraskuusta maaliskuuhun."
+  },
+  {
+   "label": "Trem do Corcovado: hyödyllisiä tietoja",
+   "supports": "Aikuisen lippu R$139, meno-paluumatka ja monumentti sisältyvät."
   }
  ],
  "airport": {
-  "name": "Rio de Janeiron Galeãon kansainvälinen lentoasema"
+  "name": "Rio de Janeiro/Galeãon kansainvälinen lentokenttä"
  },
  "photos": {
   "brazil-trip-cost-1": {
@@ -197,23 +333,21 @@
    "caption": "Museu do Amanhãn valkoinen katto veden äärellä Riossa."
   },
   "brazil-trip-cost-2": {
-   "alt": "Palmuja ja muistomerkki Praça Mauálla",
-   "caption": "Palmuja ja muistomerkki Praça Mauálla."
+   "alt": "Palmuja ja monumentti Praça Mauálla",
+   "caption": "Palmuja ja monumentti Praça Mauálla."
   },
   "brazil-trip-cost-3": {
-   "alt": "Vierailijoita São Paulon punarunkoisen MASP-rakennuksen alla",
-   "caption": "Vierailijoita São Paulon punarunkoisen MASP-rakennuksen alla."
+   "alt": "Vierailijoita punakehyksisen MASP-rakennuksen alla São Paulossa",
+   "caption": "Vierailijoita punakehyksisen MASP-rakennuksen alla São Paulossa."
   },
   "brazil-trip-cost-5": {
-   "alt": "Vierailijat tutkivat vuorovaikutteisia näyttelyitä Rion Museu do Amanhãssa",
-   "caption": "Vierailijoita Museu do Amanhãn näyttelysalissa."
+   "alt": "Vierailijat katsovat interaktiivisia näyttelyitä Rion Museu do Amanhãn sisällä",
+   "caption": "Vierailijat tutustuvat Museu do Amanhãn gallerioihin."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5"
  }
 }
