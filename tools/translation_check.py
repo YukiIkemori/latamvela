@@ -434,15 +434,26 @@ def pairs(en, tr):
     return out
 
 
+def english_path(country, slug, tr=None):
+    """The English file an overlay is checked against: the current English, or the frozen copy in
+    content/_frozen/<country>/ when the overlay was translated from that earlier version (see generate.py frozen_english)."""
+    current = ROOT / 'content' / country / 'en' / f'{slug}.json'
+    frozen = ROOT / 'content' / '_frozen' / country / f'{slug}.json'
+    if tr is not None and frozen.exists() and tr.get('sourceModifiedAt') != json.loads(current.read_text()).get('modifiedAt') \
+            and tr.get('review', {}).get('status') == 'published' and tr.get('sourceModifiedAt') == json.loads(frozen.read_text()).get('modifiedAt'):
+        return frozen
+    return current
+
+
 def check(country, lang, slug):
-    english_bytes = (ROOT / 'content' / country / 'en' / f'{slug}.json').read_bytes()
-    en = json.loads(english_bytes)
-    identity_rows = approved_identity_rows(country, lang, slug, english_bytes)
     path = ROOT / 'content' / country / lang / f'{slug}.json'
     try:
         tr = json.loads(path.read_text())
     except json.JSONDecodeError as err:
         return [f'invalid JSON: {err}'], []
+    english_bytes = english_path(country, slug, tr).read_bytes()
+    en = json.loads(english_bytes)
+    identity_rows = approved_identity_rows(country, lang, slug, english_bytes)
     errs, warns = [], []
     if tr.get('sourceModifiedAt') != en['modifiedAt']: errs.append(f'sourceModifiedAt {tr.get("sourceModifiedAt")} != English {en["modifiedAt"]}')
     for k in ('title', 'description', 'keywords', 'intro', 'answer', 'duration', 'base', 'season', 'sections', 'faqs', 'food', 'hotelBases', 'sources', 'photos'):

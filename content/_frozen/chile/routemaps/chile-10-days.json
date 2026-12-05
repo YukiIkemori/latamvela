@@ -1,0 +1,79 @@
+{
+  "stops": [
+    {
+      "id": "santiago",
+      "name": "Santiago",
+      "at": [
+        -70.6510671,
+        -33.4376995
+      ],
+      "guide": "santiago",
+      "nights": [
+        4,
+        1
+      ],
+      "label": "ne"
+    },
+    {
+      "id": "end",
+      "at": [
+        -68.2001376,
+        -22.910832
+      ],
+      "name": "San Pedro de Atacama",
+      "guide": "san-pedro-de-atacama",
+      "nights": 4,
+      "label": "se"
+    }
+  ],
+  "legs": [
+    {
+      "mode": "flight",
+      "path": [
+        "santiago",
+        "calama"
+      ],
+      "bend": -1
+    },
+    {
+      "mode": "road",
+      "path": [
+        "calama",
+        "end"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "end",
+        "calama"
+      ]
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "calama",
+        "santiago"
+      ]
+    }
+  ],
+  "via": [
+    {
+      "id": "calama",
+      "at": [
+        -68.9272181,
+        -22.4623917
+      ],
+      "name": "Calama",
+      "label": "nw"
+    }
+  ],
+  "bbox": [
+    -75,
+    -34.6,
+    -64.2,
+    -21.3
+  ],
+  "legend": "sw",
+  "width": 700
+}

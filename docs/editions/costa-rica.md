@@ -177,3 +177,28 @@ Destination guides name no hotel in their text; rooms are in the where-to-stay g
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
 
 **Wave-1 guides brought in line with the destination guides** (re-checked the same way): MOPT plate rule; Paradise rates to 15 December 2026; La Fortuna and Monteverde plans as in the destination guides; new Tortuguero and Drake Bay bases; Místico added to the budget (where-to-stay, first-trip, trip-cost).
+
+## 2026-12 English expansion, wave 3: planning and practical guides (5 December 2026)
+
+Same procedure as waves 1 and 2 (`docs/expansion-2026-12.md`): four writer groups (itineraries; transport, money and
+health; best time and festivals; food and solo female travel), a separate checker (every new claim in
+`docs/precheck/costa-rica/english-claims.json` read against its page), a blind editor score, one fix round by the writers, then
+a re-check of every changed sentence by a checker who did not write it, with an alignment pass on the wave-1 and wave-2
+guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn`
+2026-12-05. Practical guides name no hotel; the itineraries take theirs from the where-to-stay picks.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| best-time-costa-rica | 1,040 | 2,242 | 8 | 6 | 34 | 8.0 |
+| costa-rica-10-days | 1,371 | 3,549 | 12 | 6 | 62 | 8.5 |
+| costa-rica-7-days | 1,039 | 3,330 | 11 | 6 | 55 | 8.0 |
+| festivals-and-events-costa-rica | 947 | 1,922 | 7 | 6 | 29 | 7.5 |
+| food-costa-rica | 850 | 2,089 | 8 | 6 | 39 | 7.5 |
+| health-and-safety-costa-rica | 1,197 | 2,381 | 9 | 6 | 13 | 7.5 |
+| money-costa-rica | 731 | 1,855 | 8 | 6 | 31 | 7.5 |
+| solo-female-travel-costa-rica | 984 | 1,927 | 7 | 6 | 19 | 7.5 |
+| transport-costa-rica | 1,608 | 2,527 | 8 | 6 | 48 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
+
+**Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): metered taxi to Místico added at every level, so totals are US$1,350 / 1,860 / 3,070 a person and seven days 950 / 1,260 / 2,050 (trip-cost, first-trip); Tracopa fares name the route (₡6,160 by Route 27, ₡4,750 by way of Puriscal, ₡5,740 by the coastal highway; first-trip, manuel-antonio); La Casona hours from both its pages (la-fortuna-and-arenal); Route 735 operator Empresarios Guapileños only (tortuguero).

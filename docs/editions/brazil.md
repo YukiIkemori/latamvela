@@ -193,3 +193,28 @@ Destination guides name no hotel in their text; rooms are in the where-to-stay g
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
 
 **Wave-1 guides brought in line with the destination guides** (re-checked the same way): where-to-stay: Paraty luggage line and Manaus airport sentence follow the destination guides; first-trip and trip-cost already matched.
+
+## 2026-12 English expansion, wave 3: planning and practical guides (5 December 2026)
+
+Same procedure as waves 1 and 2 (`docs/expansion-2026-12.md`): four writer groups (itineraries; transport, money and
+health; best time and festivals; food and solo female travel), a separate checker (every new claim in
+`docs/precheck/brazil/english-claims.json` read against its page), a blind editor score, one fix round by the writers, then
+a re-check of every changed sentence by a checker who did not write it, with an alignment pass on the wave-1 and wave-2
+guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn`
+2026-12-05. Practical guides name no hotel; the itineraries take theirs from the where-to-stay picks.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| best-time-brazil | 471 | 2,161 | 8 | 6 | 23 | 8.0 |
+| brazil-10-days | 622 | 3,514 | 11 | 6 | 72 | 7.5 |
+| brazil-7-days | 644 | 3,189 | 10 | 5 | 63 | 8.0 |
+| festivals-and-events-brazil | 441 | 2,291 | 7 | 6 | 44 | 7.5 |
+| food-brazil | 398 | 2,215 | 8 | 5 | 41 | 8.0 |
+| health-and-safety-brazil | 579 | 2,305 | 8 | 6 | 13 | 8.0 |
+| money-brazil | 468 | 1,974 | 9 | 6 | 33 | 7.5 |
+| solo-female-travel-brazil | 381 | 2,205 | 8 | 6 | 22 | 7.0 |
+| transport-brazil | 657 | 2,514 | 8 | 6 | 67 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
+
+**Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): seven-day week visits MASP by day on the Friday (R$85), so totals are R$2,690 / 4,320 / 6,600 a person (trip-cost, first-trip); the schistosomiasis swimming line of health-and-safety added to foz-do-iguacu and lencois-maranhenses; Manaus's wettest month is April (INMET 1991-2020).

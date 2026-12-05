@@ -1,0 +1,78 @@
+{
+  "stops": [
+    {
+      "id": "lima",
+      "at": [
+        -77.0305912,
+        -12.0459808
+      ],
+      "guide": "lima",
+      "name": "Lima",
+      "nights": [
+        3,
+        1
+      ],
+      "label": "n"
+    },
+    {
+      "id": "arequipa",
+      "at": [
+        -71.5369607,
+        -16.3988667
+      ],
+      "guide": "arequipa",
+      "name": "Arequipa",
+      "nights": 4,
+      "label": "e"
+    }
+  ],
+  "via": [
+    {
+      "id": "pachacamac",
+      "at": [
+        -76.9068412,
+        -12.2556944
+      ],
+      "name": "Pachacamac",
+      "label": "sw"
+    }
+  ],
+  "legs": [
+    {
+      "mode": "road",
+      "path": [
+        "lima",
+        "pachacamac"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "lima",
+        "arequipa"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "arequipa",
+        [
+          -72.7114514,
+          -16.6248458
+        ],
+        [
+          -74.9370624,
+          -14.8277203
+        ],
+        [
+          -75.7290915,
+          -14.0640967
+        ],
+        "lima"
+      ]
+    }
+  ],
+  "legend": "ne",
+  "width": 630
+}

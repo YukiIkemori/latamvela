@@ -328,3 +328,28 @@ Destination guides name no hotel in their text; rooms are in the where-to-stay g
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex.
 
 **Wave-1 guides brought in line with the destination guides** (re-checked the same way): El Chaltén three nights; new Salta and Ushuaia bases; El Calafate regular buses; Iguazú Brazilian side and Canada's 20 km advice (where-to-stay, first-trip, entry).
+
+## 2026-12 English expansion, wave 3: planning and practical guides (5 December 2026)
+
+Same procedure as waves 1 and 2 (`docs/expansion-2026-12.md`): four writer groups (itineraries; transport, money and
+health; best time and festivals; food and solo female travel), a separate checker (every new claim in
+`docs/precheck/argentina/english-claims.json` read against its page), a blind editor score, one fix round by the writers, then
+a re-check of every changed sentence by a checker who did not write it, with an alignment pass on the wave-1 and wave-2
+guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `edition_lint` 0 errors. `factCheckedOn`
+2026-12-05. Practical guides name no hotel; the itineraries take theirs from the where-to-stay picks.
+
+| Guide | Words before | Words after | Sections | FAQs | Sources | Editor score before the fix round |
+|---|---|---|---|---|---|---|
+| argentina-10-days | 587 | 3,669 | 12 | 5 | 67 | 8.0 |
+| argentina-7-days | 582 | 3,493 | 11 | 6 | 68 | 8.2 |
+| best-time-argentina | 366 | 2,227 | 8 | 6 | 42 | 7.5 |
+| festivals-and-events-argentina | 353 | 2,229 | 7 | 6 | 24 | 7.5 |
+| food-argentina | 423 | 2,157 | 8 | 6 | 45 | 8.0 |
+| health-and-safety-argentina | 506 | 2,523 | 9 | 6 | 25 | 7.5 |
+| money-argentina | 461 | 2,344 | 9 | 6 | 37 | 7.0 |
+| solo-female-travel-argentina | 419 | 2,074 | 8 | 6 | 19 | 7.0 |
+| transport-argentina | 572 | 2,516 | 8 | 6 | 57 | 7.5 |
+
+The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
+
+**Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): Pulpería board priced as the picada del piojo, ARS 60,000, so the ten-day totals are ARS 1,200,000 / 3,420,000 a person budget / comfort (trip-cost, first-trip, buenos-aires); December 2026 Bus Vitivinícola tariffs and the extras the ten-day itinerary adds (trip-cost, first-trip); Horcones ARS 15,000 and Confluencia ARS 66,000 under Decree 2596/2026 (mendoza); Cruce Andino at the operator's fares, USD 355 / 439 (bariloche); Tren a las Nubes altitude as in health-and-safety (salta-and-jujuy); an unsourced cash line cut (el-chalten).

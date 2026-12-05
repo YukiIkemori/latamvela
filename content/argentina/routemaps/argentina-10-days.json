@@ -23,7 +23,7 @@
    "name": "Mendoza",
    "guide": "mendoza",
    "nights": 4,
-   "label": "w"
+   "label": "s"
   }
  ],
  "legs": [
@@ -35,6 +35,14 @@
    ]
   },
   {
+   "mode": "road",
+   "path": [
+    "mendoza",
+    "horcones"
+   ],
+   "daytrip": true
+  },
+  {
    "mode": "flight",
    "path": [
     "mendoza",
@@ -43,10 +51,22 @@
   }
  ],
  "bbox": [
-  -71.1,
-  -36.4,
+  -72.6,
+  -36.6,
   -56.7,
-  -30.8
+  -30.6
  ],
- "legend": "nw"
+ "legend": "sw",
+ "via": [
+  {
+   "id": "horcones",
+   "name": "Aconcagua",
+   "at": [
+    -69.94322,
+    -32.80563
+   ],
+   "label": "nw",
+   "osm": "way/345632090"
+  }
+ ]
 }

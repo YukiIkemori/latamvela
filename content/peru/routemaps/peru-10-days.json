@@ -22,7 +22,20 @@
       ],
       "guide": "arequipa",
       "name": "Arequipa",
-      "nights": 4,
+      "nights": [
+        3,
+        1
+      ],
+      "label": "s"
+    },
+    {
+      "id": "chivay",
+      "at": [
+        -71.60222,
+        -15.63669
+      ],
+      "name": "Chivay",
+      "nights": 1,
       "label": "e"
     }
   ],
@@ -35,6 +48,15 @@
       ],
       "name": "Pachacamac",
       "label": "sw"
+    },
+    {
+      "id": "cruz-del-condor",
+      "at": [
+        -71.90644,
+        -15.61115
+      ],
+      "name": "Cruz del Cóndor",
+      "label": "w"
     }
   ],
   "legs": [
@@ -58,17 +80,32 @@
       "path": [
         "arequipa",
         [
-          -72.7114514,
-          -16.6248458
+          -71.62,
+          -16.2
         ],
         [
-          -74.9370624,
-          -14.8277203
+          -71.45,
+          -15.95
         ],
         [
-          -75.7290915,
-          -14.0640967
+          -71.58219,
+          -15.75273
         ],
+        "chivay"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "chivay",
+        "cruz-del-condor"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "arequipa",
         "lima"
       ]
     }

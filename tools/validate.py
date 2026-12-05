@@ -10,7 +10,7 @@ from urllib.parse import urlparse, parse_qs
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from translation_check import check as check_translation
+from translation_check import check as check_translation, english_path
 from site_translation_checks import site_checks
 from inline_links import find_links, invalid_markup, is_body_path, is_valid_target, load_legacy, string_hash, walk_strings
 from theme_data import cost_summary_errors, theme_match
@@ -328,7 +328,7 @@ def check_links(published, live, fallback=None):
             data = published[s]   # a stale overlay (or hidden country) serves the English text
             if f.exists():
                 tr = json.loads(f.read_text())
-                if tr.get('review', {}).get('status') == 'published' and tr.get('sourceModifiedAt') == data['modifiedAt']:
+                if tr.get('review', {}).get('status') == 'published' and tr.get('sourceModifiedAt') in (data['modifiedAt'], json.loads(english_path(country, slug, tr).read_text())['modifiedAt']):
                     data = tr
             link_errors(data, f'{lang}/{s}', lang, available, drafted)
     for f in sorted(CONTENT.glob('*/country.json')) + sorted(CONTENT.glob('*/*/country.json')):
@@ -418,7 +418,12 @@ def cached_translation_check(country, lang, slug):
     if not CHECK_CACHE_PATH:
         return check_translation(country, lang, slug)
     h = hashlib.sha256()
-    for f in (CONTENT / country / 'en' / f'{slug}.json', CONTENT / country / lang / f'{slug}.json'):
+    tr_file = CONTENT / country / lang / f'{slug}.json'
+    try:
+        en_file = english_path(country, slug, json.loads(tr_file.read_text()))
+    except ValueError:
+        en_file = CONTENT / country / 'en' / f'{slug}.json'
+    for f in (en_file, tr_file):
         h.update(f.read_bytes() + b'\0')
     key = f'{country}/{lang}/{slug}:{h.hexdigest()}'
     if key in _check_cache:
@@ -451,7 +456,9 @@ def check_translations(published, only=None):
                     if not (CONTENT / country / lang / 'country.json').exists(): err(f'{lang}/{country}: no country.json')
                     live.setdefault(lang, []).append(s)
                 continue
-            if tr.get('sourceModifiedAt') != en['modifiedAt']:
+            base_file = english_path(country, slug, tr)   # content/_frozen/ copy when translated from an earlier English version
+            base = json.loads(base_file.read_text()) if base_file.parent.name != 'en' else en
+            if tr.get('sourceModifiedAt') != base['modifiedAt']:
                 if country in HIDDEN_COUNTRIES:
                     print(f'note  {lang}/{s}: hidden URL retained with current English fallback until translation is updated')
                     if not (CONTENT / country / lang / 'country.json').exists(): err(f'{lang}/{country}: no country.json')
@@ -464,7 +471,7 @@ def check_translations(published, only=None):
                 for k in ('title', 'description', 'intro', 'answer'):
                     if not tr.get(k): err(f'{lang}/{s}: missing {k}')
                 for k in ('sections', 'faqs', 'food'):
-                    if len(tr.get(k, [])) != len(en.get(k, [])): err(f'{lang}/{s}: {k} count differs from English')
+                    if len(tr.get(k, [])) != len(base.get(k, [])): err(f'{lang}/{s}: {k} count differs from English')
             elif only is None or s in only:
                 errs, warns = cached_translation_check(country, lang, slug)
                 for m in errs: err(f'{lang}/{s}: {m}')

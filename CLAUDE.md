@@ -71,7 +71,10 @@ The basic English workflow (one writes, the other accepts, fixes and merges) is 
 - English first (Yuki, 2026-11-30): all eleven English editions went live on 2026-11-30 before any translation.
   `site/country-policy.json` `liveLanguages` lists the indexed languages; pages in a language not listed are built noindex and stay out of hreflang
   and the sitemaps. All 14 other languages went live on 2026-12-01, once every country's translations were
-  reviewed (all overlays `published`). A new country or guide goes live in all 15 languages only after its own
+  reviewed (all overlays `published`). When the English of a translated guide is rewritten, its earlier English can be
+  kept in `content/_frozen/<country>/<slug>.json` (route map in `routemaps/`): the translated page is then built from that
+  copy, indexed, until an overlay of the current English is published (wave 3, Yuki 2026-12-05). Delete a frozen copy once
+  no overlay uses it. A new country or guide goes live in all 15 languages only after its own
   translation review.
 - Merge only through pull requests; never push to `main`. Yuki does not need to approve merges: merge when
   CI is green and publish. Ask only when something is unclear.

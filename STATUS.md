@@ -106,3 +106,17 @@ Lanquín, Tortuguero, Drake Bay; Mexico City base moved to Roma Norte/Condesa; B
 re-checked. As with wave 1, the 14 overlays of these guides are stale, so their URLs serve English, noindex (1,708 URLs
 in all after wave 2). Next: wave 3 (itineraries, transport, money, health and safety, best time, festivals, food, solo
 female travel), with the items in `docs/expansion-2026-12-followups.md`.
+
+## 2026-12-05 English expansion, wave 3 (planning and practical guides)
+
+The last 97 guides, in all 11 countries (the itineraries, transport, money, health and safety, best time, festivals,
+food and solo female travel), went from a median of about 700 to about 2,200 words (itineraries about 3,500), each
+written, claims-checked, editor-scored, fixed and re-checked by separate agents (edition logs; working files in
+`docs/wave3-state/` on branch `claude/latam-wave3-wip`). The wave-1 and wave-2 guides were then brought in line with them and re-checked. Every claims
+ledger reports 0 problems, `article_check` and `edition_lint` 0 errors; `factCheckedOn` 2026-12-05. 2027 dates for
+Candelaria, Oruro, Gran Poder and Parintins are in `site/calendar.json`. All 219 English guides are now expanded. The 97 wave-3 guides keep their reviewed
+translations live and indexed (Yuki, 5 December): their earlier English is kept in `content/_frozen/<country>/` (with
+its route map), and `generate.py` builds each translated page from that copy until a new overlay of the current English
+is published, which then takes over by itself. The wave-1 and wave-2 guides still serve English, noindex (1,708 URLs).
+Next: re-translation of all 219 guides, one thread per language (Yuki, 5 December); the dated items to re-read
+are under "Freshness" in `docs/expansion-2026-12-followups.md`.
