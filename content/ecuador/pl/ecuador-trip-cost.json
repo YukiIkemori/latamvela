@@ -1,232 +1,437 @@
 {
  "lang": "pl",
  "source": "ecuador-trip-cost",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Koszt podróży do Ekwadoru",
  "province": "Ekwador",
- "title": "Ile kosztuje dziesięć nocy w Ekwadorze: Quito, Otavalo i Santa Cruz",
- "description": "Policz koszt jedenastodniowej podróży dwojga dorosłych: sześć nocy w Quito, wycieczka do Otavalo, cztery noce w Puerto Ayora, wstęp na Galapagos i loty na wyspy.",
- "searchIntent": "Policz koszt jedenastodniowej podróży dla dwojga dorosłych z sześcioma nocami w Quito, wycieczką do Otavalo i czterema nocami w Puerto Ayora, łącznie z opłatą za wstęp na Galapagos i lotami na wyspy.",
- "intro": "Pięć nocy w Quito daje czas na stare miasto i dzień targowy w Otavalo. Potem polecisz na Baltrę i spędzisz cztery noce na wyspie Santa Cruz, a przed lotem międzynarodowym jeszcze raz przenocujesz w Quito. Ta podróż obejmuje dziesięć nocy w hotelach. Osobna [dziesięciodniowa trasa](ecuador/ecuador-10-days) ma ich dziewięć i obejmuje drugą wyspę.",
- "answer": "W wariancie średnim przyjmij około 1420 USD na osobę albo 2830 USD za dwie osoby bez przelotów, łącznie z 10-procentową rezerwą. Poproś o wycenę lotu Quito–Baltra w obie strony dla obojga podróżnych, z bagażem i z uwzględnieniem kategorii rezydencji każdego z nich. Dodaj tę kwotę plus 10% do budżetu na miejscu. Lot międzynarodowy liczy się osobno.",
- "duration": "11 dni (10 nocy)",
- "base": "Quito 5 nocy, Puerto Ayora 4, Quito 1",
- "season": "Zaplanuj dzień w Otavalo na wtorek lub sobotę. Dla wybranego miesiąca wyceń ponownie wszystkie loty i oba hotele jednocześnie.",
- "stayText": "Zarezerwuj osobno pierwsze pięć nocy i ostatnią noc na kontynencie, a pomiędzy nimi cztery noce na wyspie Santa Cruz.",
+ "title": "Dziesięć dni w Ekwadorze: koszt Quito i dwóch wysp Galapagos dla dwojga",
+ "description": "Quito, Santa Cruz i San Cristóbal w dziesięć dni z noclegami, lotami i opłatami parkowymi: ok. 1390 USD na osobę oszczędnie, 2120 USD średnio, 3460 USD komfortowo.",
+ "searchIntent": "Ile kosztuje dziesięć dni w Ekwadorze: kompletny budżet na Quito i Galapagos (Santa Cruz i San Cristóbal) w wariancie oszczędnym, średnim i komfortowym, z pokojami hotelowymi, jedzeniem, lotami na wyspy, opłatami parkowymi, promem, wycieczkami, kartą SIM i lotem z Londynu.",
+ "intro": "Klasyczna pierwsza podróż do Ekwadoru łączy trzy noce w Quito z sześcioma na Galapagos: czterema w Puerto Ayora na wyspie Santa Cruz i dwiema w Puerto Baquerizo Moreno na wyspie San Cristóbal, z przylotem na Baltrę i wylotem z San Cristóbal. Ten przewodnik wycenia ją na trzech poziomach dla dwóch osób dzielących pokój, zgodnie z kolejnością nocy z naszej [dziesięciodniowej trasy](ecuador/ecuador-10-days). W sumach uwzględniono każdy posiłek, lot na wyspy, opłatę parkową, rejs promem i dzień na łodzi; potem wyceniamy też tydzień na kontynencie, a na końcu doliczamy tylko lot z domu.",
+ "answer": "Dziesięć dni w Ekwadorze na naszej trasie Quito i Galapagos kosztuje około **1390 USD na osobę w wariancie oszczędnym**, **2120 USD w średnim** lub **3460 USD w komfortowym**, dla dwóch osób dzielących pokój, przed lotem z domu. W tej cenie jest dziewięć nocy hotelowych, każdy posiłek, oba loty na wyspy, prom, dzień na łodzi na North Seymour i 10-procentowa rezerwa. Dwie pozycje kosztują tyle samo na każdym poziomie: **200 USD** na osobę za wstęp do parku Galapagos i **240 USD** za dzień na North Seymour. Najpierw zarezerwuj oba loty na wyspy, potem cztery noce w Puerto Ayora. Tydzień na kontynencie zamiast tego, czyli Quito, Cotopaxi i Baños, kosztuje około 560, 850 lub 1280 USD na osobę. Bilet powrotny z Londynu dolicza około 900–1330 GBP na osobę.",
+ "duration": "10 dni, 9 nocy: 3 w Quito, 4 w Puerto Ayora (Santa Cruz) i 2 w Puerto Baquerizo Moreno (San Cristóbal).",
+ "base": "Quito, Puerto Ayora i Puerto Baquerizo Moreno, z dniem na łodzi na North Seymour i wycieczką po wyżynie Santa Cruz.",
+ "season": "Ceny dotyczą zwykłych nocy w tygodniu poza Bożym Narodzeniem, karnawałem i tygodniem wielkanocnym.",
+ "stayText": "Zarezerwuj te pokoje w miejscowościach {places} na własne terminy; sumy powyżej opierają się na ich cenach.",
  "keywords": [
   "koszt podróży do Ekwadoru",
-  "podróż do Ekwadoru",
-  "Quito 5 nocy, Puerto Ayora 4 noce, Quito 1 noc"
+  "budżet na Ekwador",
+  "ile kosztuje Ekwador",
+  "koszt podróży na Galapagos",
+  "Ekwador 10 dni koszt",
+  "budżet na podróż po Ekwadorze na dzień"
  ],
  "sections": [
   {
-   "title": "Trzy budżety dla dwojga dorosłych",
+   "title": "Sumy",
    "paragraphs": [
-    "| Wariant | Na miejscu na osobę | Na miejscu za dwie osoby | Za dwie osoby, jeśli loty krajowe kosztują łącznie 540,94 USD |\n| --- | ---: | ---: | ---: |\n| Oszczędny | 1050 USD | 2090 USD | 2690 USD |\n| Średni | 1420 USD | 2830 USD | 3430 USD |\n| Komfortowy | 1890 USD | 3780 USD | 4380 USD |",
-    "Ceny podano w dolarach amerykańskich dla dwojga dorosłych Brytyjczyków bez statusu rezydenta, którzy dzielą jeden pokój. Przylatujesz do Quito na tyle wcześnie, by zdążyć na kolację pierwszego dnia, a wylatujesz po śniadaniu jedenastego dnia. Po pierwszych pięciu nocach wszystkie cztery noce na wyspach spędzasz w Puerto Ayora. Ostatnia noc w Quito daje ci dzień na przesiadkę na kontynencie. Sumy zaokrąglono do najbliższych dziesięciu dolarów. Obie kolumny dla dwóch osób zawierają 10-procentową rezerwę na koszty, które obejmują. Ostatnia kolumna ilustruje opublikowane ceny wyjściowe biletów; dwie pierwsze w ogóle nie uwzględniają przelotów."
+    "Dziesięć dni dla dwóch osób dzielących pokój kosztuje mniej więcej tyle, przed lotem z domu:",
+    "| Poziom | Na osobę, ok. | Za dwie osoby, ok. | W tym pokoje, za dwie osoby |\n| --- | ---: | ---: | ---: |\n| Oszczędny | 1390 USD (1060 GBP) | 2780 USD (2130 GBP) | 440 USD |\n| Średni | 2120 USD (1620 GBP) | 4230 USD (3240 GBP) | 1480 USD |\n| Komfortowy | 3460 USD (2650 GBP) | 6910 USD (5290 GBP) | 3220 USD |",
+    "Sumy obejmują dziewięć nocy hotelowych, wszystkie posiłki, oba loty na wyspy, opłaty parkowe, każdy transfer i prom, wycieczki, po jednej karcie eSIM na osobę oraz 10-procentową rezerwę na wszystko poza pokojami, lotami i opłatami. Daje to około 140, 210 lub 350 USD na osobę dziennie; bez pokoi około 1170, 1370 lub 1840 USD na osobę. Funt szterling przeliczono według kursu krzyżowego Europejskiego Banku Centralnego, około 1,31 USD za funta."
    ]
   },
   {
-   "title": "Jakie pokoje dostajesz za tę cenę",
+   "title": "Podróż, którą obejmuje ten budżet",
    "paragraphs": [
-    "We wszystkich trzech wariantach w Quito nocujesz w Hotel Seis de Diciembre w pokoju dwuosobowym ze śniadaniem za 65 USD. Na wyspie Santa Cruz wariant oszczędny to Costa del Sol Guest House za 50 USD za pokój plus 12 USD za dwa śniadania. W wariancie średnim płacisz za pokój dwuosobowy w Hotel Mainao za 159,99 USD, a w komfortowym za jego pokój superior z łóżkiem king size i prywatnym balkonem za 292,99 USD. Obie stawki Mainao obejmują podatek i śniadanie.",
-    "Za dziesięć nocy daje to koszt pokoju ze śniadaniem w wysokości 638 USD, 1029,96 USD lub 1561,96 USD za dwie osoby. Seis de Diciembre i Costa del Sol nie wyszczególniają podatków na tych stronach z cennikiem. Poproś o ostateczny rachunek za pokój na twoje daty; wszelkie dodatkowe opłaty hotelowe nie są ujęte w tych kwotach."
+    "Dwoje dorosłych podąża za nocami naszej trasy [Ekwador w 10 dni](ecuador/ecuador-10-days): trzy noce w starym mieście Quito, lot na Baltrę 4. dnia, cztery noce w Puerto Ayora z North Seymour i wyżyną, rejs promem na San Cristóbal 8. dnia, dwie noce w Puerto Baquerizo Moreno i lot powrotny do Quito 10. dnia, bez przejazdu kolejką TelefériQo z tej trasy (18 USD za dwie osoby). Ceny dotyczą zwykłych nocy w tygodniu pod koniec listopada 2026 r., poza Bożym Narodzeniem, karnawałem i tygodniem wielkanocnym. Na czym opiera się każda pozycja:"
+   ],
+   "bullets": [
+    "**Pokoje:** hotele z naszego [przewodnika, gdzie nocować](ecuador/where-to-stay-ecuador), po ich własnych cenach albo po średniej cenie za noc w tygodniu według KAYAK. Śniadanie jest wliczone w cenę lub doliczone, z wyjątkiem Plaza Grande Hotel, Golden Bay Galápagos oraz, w tygodniu na kontynencie, wszystkich hoteli poza Los Mortiños koło Cotopaxi: przy rezerwacji zapytaj o śniadanie.",
+    "**Posiłki:** dwa obiady i trzy kolacje w Quito, trzy obiady i cztery kolacje na Santa Cruz oraz trzy obiady i dwie kolacje na San Cristóbal; łodzie na North Seymour i Kicker Rock serwują obiad. Ceny w Quito pochodzą z menu dwóch restauracji; posiłki na wyspach mieszczą się mniej więcej w połowie zakresów cen lokalnego operatora na 2026 r.: 6,50 USD za zestaw obiadowy, 10 USD za rybę lub ceviche w lokalnym lokalu, 23 USD w restauracji dla turystów, 3,25 USD za lokalne piwo (6 USD w restauracji dla turystów).",
+    "**Loty na wyspy:** typowe ceny biletów w obie strony z KAYAK podzielone na pół (309–439 USD Quito–Baltra, 325–391 USD San Cristóbal–Quito), dolna, środkowa i górna wartość zależnie od poziomu.",
+    "**Opłaty, transfery i wycieczki:** oficjalne opłaty i ceny samych operatorów; bez opłaty wizowej, bo posiadacze m.in. brytyjskich paszportów jej nie potrzebują ([przewodnik o wjeździe](ecuador/entry-ecuador))."
    ]
   },
   {
-   "title": "Cztery przejazdy na lotnisko i z lotniska w Quito",
+   "title": "Oszczędny: około 2780 USD za dwie osoby",
    "paragraphs": [
-    "Przyjmij cztery transfery: przylot międzynarodowy, wylot na Baltrę, powrót z Baltry i wylot międzynarodowy. Ruta Shuttle reklamuje przejazd na trasie lotnisko–miasto od 35 USD za pojazd dla maksymalnie trzech osób. Przy tej cenie wyjściowej cztery przejazdy kosztują parę 140 USD. Na dni w mieście dodaj sześć przejazdów metrem na osobę po standardowej cenie 0,45 USD.",
-    "Strony tras LATAM w Ekwadorze pokazywały wyjściowe ceny w jedną stronę 122,79 USD z Quito na Baltrę i 147,68 USD w przeciwnym kierunku. Dla dwóch osób dałoby to 540,94 USD bez bagażu. Reklamowane ceny nie pokazują, czy dwoje pasażerów bez statusu rezydenta może kupić takie bilety na pasujące daty. Budżet na miejscu nie obejmuje lotów."
+    "Proste hotele i pensjonaty, zupy i zestawy obiadowe, publiczny autobus z Baltry i łódź po stawce parkowej między wyspami."
+   ],
+   "bullets": [
+    "**Pokoje, około 440 USD.** Hostal Viena Internacional, Flores 600 w Quito (około 42 USD ze śniadaniem), Costa del Sol Guest House w Puerto Ayora (50 USD, plus 12 USD za śniadanie dla dwóch osób) i Casa de Jeimy, Colón i Avenida 12 de Febrero, Puerto Baquerizo Moreno (około 35 USD).",
+    "**Loty na wyspy, około 630 USD.** Około 317 USD na osobę za oba loty.",
+    "**Wstęp do parku i karta tranzytowa, 440 USD.** Po 200 i 20 USD od osoby.",
+    "**Jedzenie, około 370 USD.** W Quito około 23 USD dziennie na osobę w Hasta la Vuelta, Señor: humita i tamal de gallina z sokiem na obiad oraz locro quiteño, zupa ziemniaczano-serowa (6,99 USD), z empanadas de verde (5,99 USD) na kolację. W Puerto Ayora około 18 USD dziennie: zestaw obiadowy w Mercado Municipal przy nabrzeżu rybnym (około 6,50 USD) oraz ryba dnia z grilla z wodą w kioskach przy Calle Charles Binford, które wieczorem zajmują całą ulicę (około 11,50 USD). Na San Cristóbal około 25 USD dziennie: encebollado, zupa z tuńczyka i manioku (około 3,50 USD), albo bolón de verde na śniadanie, zestaw obiadowy i ryba z grilla z ryżem i fasolą w El Sabor Costeño (około 10 USD).",
+    "**Przemieszczanie się, około 240 USD.** Samochód Ruta Shuttle z lotniska dwa razy (35 USD za samochód); po jednej osobie autobus Lobito (5 USD), barka w Itabaca (1 USD) i autobus do Puerto Ayora (około 5 USD); łódź po stawce parkowej na San Cristóbal (30 USD, plus 0,80 USD za taksówkę wodną); oraz trzygodzinna wycieczka po wyżynie z Taxi Express (84 USD za samochód). Rezerwa pokrywa autobus lub taksówkę na lotnisko San Cristóbal (2–3 USD).",
+    "**Zwiedzanie i wycieczki, około 490 USD.** Kościół La Compañía (6 USD dla dorosłych cudzoziemców) i dzień na North Seymour z Feeling Galápagos (240 USD) dla każdej z was.",
+    "**Karty SIM, około 50 USD.** Po jednej 15-dniowej karcie eSIM Airalo na osobę (23 USD).",
+    "**Rezerwa, około 110 USD.**"
    ]
   },
   {
-   "title": "Z Baltry do pokoju i z powrotem",
+   "title": "Średni: około 4230 USD za dwie osoby",
    "paragraphs": [
-    "Zarządca lotniska szacuje 5 USD za autobus Lobito, 1 USD za barkę przez kanał i 2,50 USD za autobus drogowy do Puerto Ayora. Warianty oszczędny i średni przyjmują ten punkt odniesienia 8,50 USD za dorosłego w drodze tam. Wariant komfortowy zachowuje autobus i barkę, a od kanału korzysta z samochodu Taxi Express za 42 USD dla pary.",
-    "Na powrót przyjęto inną usługę. Ecuador Trails podaje transfer z hotelu na Baltrę od 60 USD na osobę i zapewnia, że jego kierowca opłaca koszty transportu, w tym prom. W tym kierunku przyjmij 120 USD za dwie osoby. Po ogłoszeniu stanu nadzwyczajnego z powodu powodzi na wyspie Santa Cruz Wielka Brytania informowała o zamkniętych drogach i utrudnieniach w dojeździe na lotnisko Baltra. Zanim kupisz którykolwiek z bezzwrotnych lotów, zapytaj swojego organizatora na wyspie, czy połączenia drogowe, barka i dojazd na lotnisko będą działać w obu kierunkach. Jeśli organizator nie jest w stanie zapewnić ci przejazdu, przełóż [pobyt na Santa Cruz](ecuador/galapagos)."
+    "Butikowy hotel przy La Ronda, posiłki w restauracjach, prom z odbiorem z hotelu i wycieczka po zatoce."
+   ],
+   "bullets": [
+    "**Pokoje, około 1480 USD.** La Casona de la Ronda przy Calle Morales (około 132 USD), Hotel Mainao w Puerto Ayora (159,99 USD z podatkami) i Casa Opuntia przy Playa de Oro (około 224 USD), wszystkie ze śniadaniem.",
+    "**Loty na wyspy, około 730 USD.** Około 366 USD na osobę.",
+    "**Opłaty parkowe, 440 USD.**",
+    "**Jedzenie, około 490 USD.** W Quito około 27 USD dziennie na osobę: llapingachos, nadziewane serem placki ziemniaczane (7,99 USD), na obiad oraz seco de pollo (11,99 USD) albo fritada z chichą wieczorem w Hasta la Vuelta, Señor, z jedną kolacją z hornado Cantuña, pieczoną wieprzowiną (16,09 USD), w La Capilla. W Puerto Ayora około 27 USD dziennie: ceviche z lokalnym piwem w lokalnym lokalu na obiad oraz ryba dnia z piwem w kioskach przy Charles Binford (około 13 USD od osoby). Na San Cristóbal około 36 USD dziennie: zestaw obiadowy oraz ryba dnia z piwem w El Descanso Marinero (dania główne około 15–25 USD).",
+    "**Przemieszczanie się, około 290 USD.** Jak w wariancie oszczędnym, z łodzią GPS Ferry (55 USD, odbiór z hotelu).",
+    "**Zwiedzanie i wycieczki, około 610 USD.** La Compañía, Museo de la Ciudad (8 USD), North Seymour oraz wycieczka po zatoce z Feeling Galápagos (50 USD) do Playa de los Perros, na punkt widokowy Tintoreras i do basenu do snorkelingu Las Grietas.",
+    "**Karty SIM, około 50 USD.**",
+    "**Rezerwa, około 140 USD.**"
    ]
   },
   {
-   "title": "Ile dochodzi za muzeum, targ i wyspy",
+   "title": "Komfortowy: około 6910 USD za dwie osoby",
    "paragraphs": [
-    "Opłata za wstęp do parku narodowego Galapagos wynosi 200 USD za każdego dorosłego z tej kategorii odwiedzających, a elektroniczna karta tranzytowa kosztuje dodatkowo 20 USD na osobę. W Quito Museo de la Ciudad pobiera 8 USD od dorosłego zwiedzającego spoza Ameryki Łacińskiej.",
-    "Wszystkie trzy warianty obejmują wtorkową lub sobotnią wycieczkę Day Tours Ecuador z Quito do Otavalo za 55 USD na osobę. W cenie są lunch i certyfikowany przewodnik. Zabierz 5 USD w gotówce na dorosłego na wstęp do zegara słonecznego Quitsato.",
-    "W wariancie oszczędnym dni na Santa Cruz przeznaczasz na miasto i wybrzeże. Wariant średni dodaje wycieczkę z przewodnikiem po zatoce od Feeling Galapagos od 50 USD na osobę. Obejmuje ona Las Grietas, gdzie zarejestrowane biuro podróży z Galapagos musi zarezerwować godzinę wejścia, zanim przewodnik będzie mógł cię tam wprowadzić. Przy rezerwacji wycieczki poproś o potwierdzony termin. Wariant komfortowy dodaje tę wycieczkę oraz przejazd Taxi Express do Los Gemelos i z powrotem za 56 USD za pojazd dla maksymalnie czterech osób. Ten drugi to sam transport; osobno wymagany przewodnik lub opłata za wstęp na miejscu kosztowałyby dodatkowo."
+    "Wielki hotel przy głównym placu Quito, gospoda nad wodą w Puerto Ayora, posiłki w restauracjach przy wodzie, taksówka od kanału Itabaca i dzień na łodzi do Kicker Rock. Pokoje to prawie połowa rachunku."
+   ],
+   "bullets": [
+    "**Pokoje, około 3220 USD.** Plaza Grande Hotel przy Plaza de la Independencia (około 329 USD), Angermeyer Waterfront Inn na Punta Estrada, dostępny taksówką wodną (około 364 USD ze śniadaniem), i Golden Bay Galápagos przy Calle Charles Darwin (około 391 USD).",
+    "**Loty na wyspy, około 830 USD.** Około 415 USD na osobę.",
+    "**Opłaty parkowe, 440 USD.**",
+    "**Jedzenie, około 810 USD.** W Quito około 42 USD dziennie na osobę: ceviche rybne Jipijapa z orzeszkami ziemnymi (13,99 USD) albo hornado w La Capilla na obiad oraz seco de chivo, gulasz jagnięcy w sosie z uvilli (16,99 USD), albo labraks w sosie krewetkowym z piwem kraftowym i deserem w Hasta la Vuelta, Señor. W Puerto Ayora około 51 USD dziennie: Ceviche Lab z ryby, ośmiornicy i krewetek (17,99 USD) z sokiem w 1835 Restaurant & Coffee na obiad oraz ryba z grilla z piwem w restauracji na nabrzeżu Avenida Charles Darwin (około 29 USD). Na San Cristóbal obiad z ceviche w The Pier przy molo Jesús de los Mares (około 18,50 USD) i ryba z grilla z piwem na malecónie (około 29 USD).",
+    "**Przemieszczanie się, około 320 USD.** Jak w wariancie średnim, z taksówką od kanału Itabaca (30 USD za samochód) i taksówkami wodnymi do Angermeyer (0,80 USD za przeprawę).",
+    "**Zwiedzanie i wycieczki, około 1020 USD.** Jak w wariancie średnim, plus siedmiogodzinny dzień snorkelingu przy Kicker Rock z Perfect Destiny za 208 USD od osoby, z obiadem i sprzętem (piankę trzeba dopłacić).",
+    "**Karty SIM, około 50 USD.**",
+    "**Rezerwa, około 220 USD.**"
    ]
   },
   {
-   "title": "Dziewiętnaście obiadów i kolacji oraz śniadania",
+   "title": "Jeden dzień na każdym poziomie",
    "paragraphs": [
-    "Na każdego podróżnego przypada dziewięć obiadów i dziesięć kolacji. Cztery obiady i cztery kolacje wypadają na Santa Cruz. Jeden z pięciu obiadów na kontynencie jest już wliczony w cenę wycieczki do Otavalo. Wszystkie dziesięć śniadań uwzględniono w kosztach pokoi. Korzystając z poniższych cen, możesz wybierać inne dania w podobnej cenie.",
-    "W Hasta la Vuelta, Señor w Quito para posiłków w wariancie oszczędnym to zupa locro za 6,99 USD i llapingachos z jajkiem i chorizo za 7,99 USD. Wariant średni przyjmuje kanapkę z kurczakiem za 8,99 USD i seco de pollo za 11,99 USD. Wariant komfortowy przyjmuje fritadę za 14,99 USD i seco de chivo za 16,99 USD. Pierwszą kwotę zastosuj do czterech płatnych obiadów na kontynencie, a drugą do sześciu kolacji.",
-    "W 1835 Restaurant & Coffee w Puerto Ayora wycenisz lżejszy dzień na podstawie kanapki śniadaniowej za 8,99 USD i parmigiany z warzywami za 12,99 USD. Wariant średni łączy burgera Bahía Gardner za 15,99 USD z puttanescą za 17,99 USD. Wariant komfortowy łączy ceviche za 17,99 USD ze średnią rybą brujo za 31,99 USD. Szacunki posiłków traktują odpowiednie karty dań jako lokalne punkty odniesienia cenowego, bez gwarancji, że każde danie jest podawane o każdej porze.",
-    "Na dodatkowe napoje policz sześć kaw w Quito po 2,05 USD i cztery kawy na wyspie po 3,75 USD na osobę. Dodaj 23 USD za 15-dniową kartę eSIM na Ekwador z 5 GB dla jednego kompatybilnego telefonu w wariancie oszczędnym albo po jednej na podróżnego w pozostałych. Przed lotem na wyspy pobierz mapy; cena pakietu danych nie zależy od zasięgu w poszczególnych miejscach zwiedzania."
+    "Dzień 7 to dzień na wyżynie: poranna taksówka do żółwi w El Chato i lasu Scalesia w Los Gemelos, a potem bezpłatna Stacja Badawcza im. Karola Darwina. Na osobę, z połową taksówki (42 USD) i połową pokoju, z rezerwą:"
+   ],
+   "bullets": [
+    "**Oszczędny, około 100 USD:** obiad na targu i kolacja w kiosku (około 18 USD), Costa del Sol (31 USD).",
+    "**Średni, około 160 USD:** obiad z ceviche i kolacja w kiosku (około 27 USD), Hotel Mainao (80 USD).",
+    "**Komfortowy, około 290 USD:** obiad w 1835 i kolacja nad wodą (około 51 USD), dwie taksówki wodne, Angermeyer (około 182 USD)."
    ]
   },
   {
-   "title": "Jak sumują się rachunki",
+   "title": "Siedem dni na kontynencie",
    "paragraphs": [
-    "| Za dwie osoby, USD | Oszczędny | Średni | Komfortowy |\n| --- | ---: | ---: | ---: |\n| Pokoje i śniadania | 638,00 | 1029,96 | 1561,96 |\n| Obiady i kolacje | 327,64 | 487,64 | 723,64 |\n| Przejazdy na miejscu | 282,40 | 282,40 | 319,40 |\n| Zwiedzanie i opłaty wyspiarskie | 576,00 | 676,00 | 732,00 |\n| Napoje i mobilny internet | 77,60 | 100,60 | 100,60 |\n| Suma kosztów na miejscu | 1901,64 | 2576,60 | 3437,60 |\n| 10% na przekąski, napiwki i zmiany | 190,16 | 257,66 | 343,76 |",
-    "W wariancie średnim koszty na miejscu wynoszą 2576,60 USD za dwie osoby bez rezerwy. Aby uzyskać nową sumę, pomnóż sumę tych kosztów i faktycznych cen lotów na wyspy przez 1,10. Dolicz osobiste ubezpieczenie podróżne i ewentualny dodatkowy podatek hotelowy w twojej rezerwacji."
+    "Nasza [siedmiodniowa trasa](ecuador/ecuador-7-days) omija wyspy: trzy noce w Quito z dniem w Otavalo, jedna w lodży koło Cotopaxi i dwie w Baños, z zamówionym samochodem na każdym odcinku. Dla dwóch osób dzielących pokój, bez kolacji w lodży koło Cotopaxi:",
+    "| Poziom | Na osobę, ok. | Za dwie osoby, ok. | W tym pokoje, za dwie osoby |\n| --- | ---: | ---: | ---: |\n| Oszczędny | 560 USD (430 GBP) | 1130 USD | 280 USD |\n| Średni | 850 USD (650 GBP) | 1690 USD | 740 USD |\n| Komfortowy | 1280 USD (980 GBP) | 2550 USD | 1450 USD |",
+    "Quito jak wyżej. Koło Cotopaxi: Chuquiragua Lodge (około 102 USD), Hacienda Los Mortiños (około 152 USD ze śniadaniem) lub Hacienda El Porvenir (około 175 USD); w Baños Hostal Timara (około 24 USD), La Floresta Hotel (około 95 USD) lub Sangay Spa Hotel (około 143 USD), po średniej cenie za noc w tygodniu według KAYAK. Cztery przejazdy samochodem kosztują 35, 110, 140 i 110 USD za pojazd: z lotniska do Quito, dalej do lodży, do Baños i z powrotem na lotnisko; całodzienny samochód za 170 USD przez park narodowy z trasy, w miejsce transferu za 140 USD, podnosi koszt średniego tygodnia do około 1730 USD za dwie osoby.",
+    "Każdy poziom obejmuje dzień w Otavalo z Day Tours Ecuador (55 USD od osoby z obiadem, plus 5 USD gotówką przy zegarze słonecznym w Quitsato), La Compañía, Termas de la Virgen (4 USD), Pailón del Diablo (3 USD), kartę eSIM i 10-procentową rezerwę, która pokrywa przejazd do Río Verde. Obiady w Baños to talerze z targu z hornado lub llapingachos (około 3 USD) albo, w dniu wodospadu, w Llanganates w Río Verde (zestaw dnia 17,50 USD, pstrąg 18,50 USD, sok 4 USD). Kolacje i pozostałe obiady w wariancie komfortowym kosztują około 8, 12 lub 15 USD, wyceniono je jak llapingachos, seco de pollo albo fritadę w Hasta la Vuelta, Señor w Quito. Kolacja w lodży jest dodatkowa i nie wchodzi do tych sum."
    ]
   },
   {
-   "title": "Dolicz lot z kraju",
+   "title": "Loty i suma z lotem",
    "paragraphs": [
-    "Iberia pokazywała lot Londyn–Quito w obie strony od 1015 GBP na termin od 23 maja do 14 czerwca 2027 r., czyli na dłuższą podróż. Dwa bilety w tej cenie dodałyby 2030 GBP do twoich wydatków na Ekwador. Gdyby loty krajowe również odpowiadały reklamowanym cenom wyjściowym, łączny przykład w wariancie średnim wyniósłby około 3430 USD plus 2030 GBP za dwie osoby. Wyceń lot międzynarodowy w obie strony dla własnych dziesięciu nocy, klasy podróży i bagażu."
+    "Najpierw zarezerwuj loty na wyspy, bo wyznaczają daty całej trasy. Avianca i LATAM latają bezpośrednio z Quito na Baltrę w około 2 godziny 15 minut; przesiadaj się w Quito, nie w Guayaquil ([przewodnik po Galapagos](ecuador/galapagos)). Wstęp do parku zapłać gotówką w dolarach na Baltrze. Po powodzi na Santa Cruz 31 października 2026 r. ogłoszono stan wyjątkowy, a Wielka Brytania zgłosiła zamknięte drogi i utrudnienia w dojeździe na lotnisko Baltra, więc przed lotem sprawdź, czy droga Itabaca–Puerto Ayora jest otwarta.",
+    "Z Londynu KAYAK pokazuje połączenia z jedną przesiadką przez Bogotę, Madryt lub Amsterdam po 902–1333 GBP w obie strony w ciągu ostatniego roku, więc licz około **900–1330 GBP na osobę**. Z sumami za dziesięć dni:",
+    "| Poziom | Na osobę, GBP | Za dwie osoby, GBP |\n| --- | ---: | ---: |\n| Oszczędny | 1970–2400 | 3930–4790 |\n| Średni | 2520–2950 | 5040–5910 |\n| Komfortowy | 3550–3980 | 7100–7960 |",
+    "10. dnia lot z San Cristóbal ląduje na lotnisku w Quito, z którego odlatuje lot do domu. Jeśli możesz, zarezerwuj oba na jednym bilecie; przy osobnych biletach dodaj noc w Quito i leć do domu następnego dnia."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Czy cztery noce na wyspach są podzielone między kilka wysp?",
-   "a": "Nie. Wszystkie cztery wypadają w Puerto Ayora na wyspie Santa Cruz. Ten budżet nie obejmuje biletów na szybkie łodzie między wyspami."
+   "q": "Ile kosztuje dziesięciodniowa podróż do Ekwadoru?",
+   "a": "Na naszej trasie Quito i Galapagos około 1390 USD na osobę w wariancie oszczędnym, 2120 USD w średnim lub 3460 USD w komfortowym, dla dwóch osób dzielących pokój, z każdą nocą, posiłkiem, lotem na wyspy i opłatą parkową. Bilet powrotny z Londynu dolicza około 900–1330 GBP na osobę."
   },
   {
-   "q": "Jaka część kosztów na wyspach jest obowiązkowa dla tej pary?",
-   "a": "Opłata za wstęp do parku i karty kontroli tranzytowej wynoszą łącznie 440 USD dla dwojga dorosłych Brytyjczyków bez statusu rezydenta. Inne kategorie odwiedzających płacą inne opłaty parkowe."
+   "q": "Ile budżetu zaplanować na dzień w Ekwadorze?",
+   "a": "Około 140 USD na osobę dziennie w wariancie oszczędnym, 210 USD w średnim i 350 USD w komfortowym, z pokojem, w przeliczeniu na dziesięć dni, z których sześć spędzasz na Galapagos. Tydzień na kontynencie wychodzi na około 80, 120 lub 180 USD dziennie."
   },
   {
-   "q": "Czy przy podróży w pojedynkę mogę podzielić każdą pozycję na pół?",
-   "a": "Nie. Osoba podróżująca sama nie dzieli kosztu pokoju, a transfer w Quito jest wyceniany za pojazd."
+   "q": "Jaką część kosztów stanowią Galapagos?",
+   "a": "Większość. Na osobę wstęp do parku i karta tranzytowa (220 USD), dwa loty na wyspy (około 317–415 USD zależnie od poziomu), dzień na North Seymour (240 USD), łódź między wyspami (30–55 USD, plus taksówki wodne po 0,80 USD) oraz autobus z Baltry, barka i autobus lub taksówka dają razem około 820–960 USD przed pokojami na wyspach; posiłki na wyspach dodają w ciągu sześciu dni około 120–280 USD."
   },
   {
-   "q": "Dlaczego transfer w drodze powrotnej jest droższy?",
-   "a": "W budżecie na drogę tam przyjęto transport publiczny. Na powrót kupujesz konkretną, wcześniej zamówioną usługę z hotelu na lotnisko."
+   "q": "Czy loty na Galapagos są wliczone w sumy?",
+   "a": "Tak. Loty z Quito na Baltrę i z San Cristóbal z powrotem do Quito wyceniono według typowych cen KAYAK na każdej trasie: około 317, 366 lub 415 USD na osobę za oba loty, zależnie od poziomu. Osobno liczy się tylko lot z domu."
+  },
+  {
+   "q": "Czy mogę po prostu podzielić sumy na pół przy podróży w pojedynkę?",
+   "a": "Nie. Osoba podróżująca samotnie płaci za cały pokój, samochód z lotniska (35 USD za kurs) i taksówkę na wyżynę (84 USD)."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "Hotel Seis de Diciembre",
-   "note": "Pięć nocy przed lotem na Baltrę."
+   "name": "Historyczne centrum Quito",
+   "note": "Noce 1–3, przed lotem na Baltrę.",
+   "hotels": [
+    {
+     "note": "Trzy noce w Quito w wariancie oszczędnym, hotel z trzema gwiazdkami kilka ulic od kościoła Santo Domingo.",
+     "rate": "Około 42 USD za noc ze śniadaniem, średnia cena za noc w tygodniu według KAYAK, 2 grudnia 2026 r."
+    },
+    {
+     "note": "Trzy noce w Quito w wariancie średnim, przy brukowanej ulicy La Ronda.",
+     "rate": "Około 132 USD za noc ze śniadaniem w formie bufetu, średnia cena za noc w tygodniu według KAYAK, 2 grudnia 2026 r."
+    },
+    {
+     "note": "Trzy noce w Quito w wariancie komfortowym, przy głównym placu.",
+     "rate": "Około 329 USD za noc, średnia cena za noc w tygodniu według KAYAK, 2 grudnia 2026 r.; zapytaj, czy śniadanie jest wliczone"
+    }
+   ]
   },
   {
-   "name": "Hotel Mainao",
-   "note": "W tym hotelu znajdują się pokój dwuosobowy z wariantu średniego i pokój z łóżkiem king size z wariantu komfortowego."
+   "name": "Puerto Ayora",
+   "note": "Noce 4–7, dla stacji badawczej, North Seymour i wyżyny.",
+   "hotels": [
+    {
+     "note": "Cztery noce na wyspie w wariancie oszczędnym, w obiekcie prowadzonym przez rodzinę mieszkającą na Santa Cruz od 1940 r.",
+     "rate": "50 USD za noc za pokój z łóżkiem małżeńskim plus 12 USD za śniadanie dla dwóch osób, własna strona hotelu, 2 grudnia 2026 r."
+    },
+    {
+     "note": "Cztery noce na wyspie w wariancie średnim, przy cichej ulicy blisko głównych restauracji.",
+     "rate": "159,99 USD za noc za pokój dwuosobowy ze śniadaniem i podatkami, własna strona hotelu, 2 grudnia 2026 r."
+    },
+    {
+     "note": "Cztery noce na wyspie w wariancie komfortowym, dostępny wyłącznie taksówką wodną.",
+     "rate": "Około 364 USD za noc ze śniadaniem, średnia cena za noc w tygodniu według KAYAK, 2 grudnia 2026 r."
+    }
+   ]
   },
   {
-   "name": "Hotel Seis de Diciembre",
-   "note": "Jedna osobna noc przed wylotem międzynarodowym."
+   "name": "Puerto Baquerizo Moreno",
+   "note": "Noce 8–9, przed lotem z San Cristóbal do Quito.",
+   "hotels": [
+    {
+     "note": "Dwie noce na San Cristóbal w wariancie oszczędnym, pensjonat z trzema gwiazdkami w mieście; śniadanie nie jest wliczone.",
+     "rate": "Około 35 USD za noc, średnia cena za noc w tygodniu według KAYAK, 2 grudnia 2026 r."
+    },
+    {
+     "note": "Dwie noce na San Cristóbal w wariancie średnim, obok Playa de Oro.",
+     "rate": "Około 224 USD za noc ze śniadaniem, średnia cena za noc w tygodniu według KAYAK, 2 grudnia 2026 r."
+    },
+    {
+     "note": "Dwie noce na San Cristóbal w wariancie komfortowym, hotel z czterema gwiazdkami przy Calle Charles Darwin.",
+     "rate": "Około 391 USD za noc, średnia cena za noc w tygodniu według KAYAK, 2 grudnia 2026 r.; zapytaj, czy śniadanie jest wliczone"
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Registro Oficial · Zasady dla odwiedzających Galapagos, artykuł 6",
-   "supports": "Zarejestrowane biuro podróży z Galapagos załatwia wcześniejsze rezerwacje do Las Grietas, a przewodnik przyrodnik okazuje rezerwację przed wejściem."
+   "label": "KAYAK · loty z Quito na Baltrę",
+   "supports": "Typowe ceny biletów w obie strony 309–439 USD; loty bezpośrednie Avianca i LATAM; średni czas lotu 2 godz. 14 min."
   },
   {
-   "label": "Hotel Seis de Diciembre · Ceny",
-   "supports": "Cena pokoju dwuosobowego, śniadanie i adres w Quito."
+   "label": "KAYAK · loty z San Cristóbal do Quito",
+   "supports": "Loty w obie strony San Cristóbal–Quito zwykle kosztują 325–391 USD."
   },
   {
-   "label": "Costa del Sol Guest House · Pokoje",
-   "supports": "Cena pokoju dwuosobowego za noc i dopłata za śniadanie dla dwóch osób w Puerto Ayora."
+   "label": "KAYAK · loty z Londynu do Quito",
+   "supports": "Loty w obie strony Londyn–Quito kosztowały od 902 do 1333 GBP w ciągu ostatnich 12 miesięcy; połączenia m.in. przez Madryt, Amsterdam i Bogotę."
   },
   {
-   "label": "Hotel Mainao · Cennik pokoi",
-   "supports": "Ceny pokoju dwuosobowego i pokoju superior z podatkami i śniadaniem."
+   "label": "Europejski Bank Centralny · referencyjny kurs dolara amerykańskiego",
+   "supports": "1,0907 USD za euro 1 grudnia 2026 r."
   },
   {
-   "label": "Hotel Mainao · Pokój superior",
-   "supports": "Łóżko king size, prywatny balkon i cena."
+   "label": "Europejski Bank Centralny · referencyjny kurs funta szterlinga",
+   "supports": "0,83543 GBP za euro 1 grudnia 2026 r. (po przeliczeniu krzyżowym około 1,31 USD za funta)."
   },
   {
-   "label": "Ruta Shuttle · Transfer lotniskowy w Quito",
-   "supports": "Wyjściowa cena za pojazd, liczba pasażerów oraz punkty początkowe i końcowe na lotnisku i w mieście."
+   "label": "KAYAK · Hostal Viena Internacional",
+   "supports": "Średnia cena za noc w tygodniu 42 USD; 3 gwiazdki; Flores 600, róg ulicy Chile; śniadanie wliczone w cenę; najbliższy punkt orientacyjny to kościół Santo Domingo."
   },
   {
-   "label": "Visit Quito · Poruszanie się po mieście",
-   "supports": "Standardowa cena biletu na metro dla dorosłych i opcje biletów z kodem QR."
+   "label": "KAYAK · La Casona de la Ronda",
+   "supports": "Średnia cena za noc w tygodniu 132 USD; adres La Ronda, Calle Morales OE1-160."
   },
   {
-   "label": "LATAM Ecuador · Z Quito na Baltrę",
-   "supports": "Reklamowana wyjściowa cena w jedną stronę z Quito na Baltrę."
+   "label": "La Casona de la Ronda · pokoje",
+   "supports": "Ceny pokoi obejmują śniadanie w formie bufetu."
   },
   {
-   "label": "LATAM Ecuador · Z Baltry do Quito",
-   "supports": "Osobna wyjściowa cena w jedną stronę z Baltry do Quito."
+   "label": "KAYAK · Plaza Grande Hotel",
+   "supports": "Średnia cena za noc w tygodniu 329 USD; adres García Moreno N5-16 y Chile."
   },
   {
-   "label": "Ecogal · Z Baltry do Puerto Ayora",
-   "supports": "Szacunkowe ceny autobusu, barki i przejazdu drogą na samej wyspie Santa Cruz w drodze tam."
+   "label": "Costa del Sol Guest House · pokoje",
+   "supports": "Pokój z łóżkiem małżeńskim 50 USD za noc bez śniadania, śniadanie dla dwóch osób 12 USD; Islas Plaza, Puerto Ayora."
   },
   {
-   "label": "Ecuador Trails · Z Puerto Ayora na Baltrę",
-   "supports": "Wyjściowa cena powrotnego transferu na lotnisko za pasażera, prom i opłaty transportowe."
+   "label": "Hotel Mainao · cennik pokoi",
+   "supports": "Pokój dwuosobowy lub z łóżkiem małżeńskim 159,99 USD z podatkami i śniadaniem."
   },
   {
-   "label": "Taxi Express Galápagos · Transfery na Santa Cruz",
-   "supports": "Cena za pojazd za transfer drogowy na trasie Itabaca–Puerto Ayora i za wycieczkę do Los Gemelos."
+   "label": "Hotel Mainao · adres",
+   "supports": "Adres: Calle Matazarnos e Indefatigable, Puerto Ayora."
   },
   {
-   "label": "Rada Zarządzająca Galapagos · Cyfrowa karta tranzytowa",
-   "supports": "Karta kontroli tranzytowej za 20 USD i jej zatwierdzenie na lotnisku."
+   "label": "KAYAK · Angermeyer Waterfront Inn",
+   "supports": "Średnia cena za noc w tygodniu 364 USD; położony na Punta Estrada, Puerto Ayora; bezpłatne śniadanie przyrządzane na zamówienie."
   },
   {
-   "label": "Park Narodowy Galapagos · Opłaty dla odwiedzających",
-   "supports": "Ogólna opłata dla dorosłego odwiedzającego z zagranicy i inne kategorie."
+   "label": "KAYAK · Casa de Jeimy",
+   "supports": "Średnia cena za noc w tygodniu 35 USD; 3 gwiazdki; Colón y Av. 12 de Febrero."
   },
   {
-   "label": "System Muzeów Quito · Museo de la Ciudad",
-   "supports": "Cena wstępu dla dorosłych zwiedzających spoza Ameryki Łacińskiej."
+   "label": "KAYAK · Golden Bay Galápagos",
+   "supports": "Średnia cena za noc w tygodniu 391 USD; 4 gwiazdki; Calle Charles Darwin, Lote 3."
   },
   {
-   "label": "Day Tours Ecuador · Otavalo",
-   "supports": "Dni wyjazdów, cena na osobę, przewodnik, transport, lunch w cenie i osobny wstęp do zegara słonecznego."
+   "label": "KAYAK · Casa Opuntia",
+   "supports": "Średnia cena za noc w tygodniu 224 USD; położony przy Avenida Charles Darwin, Puerto Baquerizo Moreno."
   },
   {
-   "label": "Feeling Galapagos · Tour de Bahía",
-   "supports": "Wyjściowa cena wycieczki po zatoce za pasażera, przewodnik i program."
+   "label": "Casa Opuntia · San Cristóbal",
+   "supports": "Hotel nad brzegiem morza obok Playa de Oro; śniadanie wliczone w cenę."
   },
   {
-   "label": "Hasta la Vuelta, Señor · Karta dań w Quito",
-   "supports": "Ceny obiadów i kolacji w Quito z podatkiem."
+   "label": "Hasta la Vuelta, Señor · menu",
+   "supports": "Restauracja w historycznym centrum, otwarta od poniedziałku do soboty od 12:00 do 22:00 i w niedzielę od 12:00 do 21:00; ceny z podatkiem dla locro quiteño, locro de quinua, empanadas, humity, tamal, llapingachos, seco de pollo, fritady, seco de chivo, ceviche Jipijapa, corviny i deserów. W części o siedmiu dniach kolacje w Baños wyceniono jak jej llapingachos (7,99 USD), seco de pollo (11,99) i fritadę (14,99)."
   },
   {
-   "label": "Italo Café · Karta dań w Quito",
-   "supports": "Cena kawy americano w Quito."
+   "label": "Hasta la Vuelta, Señor · menu 2026 (PDF)",
+   "supports": "Ceny napojów: woda 2,50 USD, świeży sok 3,50, lemoniada miętowa 3,80, chicha 2,99, Pilsener 3,99, piwo kraftowe 5,99."
   },
   {
-   "label": "1835 Restaurant & Coffee · Lunch",
-   "supports": "Ceny kanapek, burgerów i ceviche w Puerto Ayora."
+   "label": "La Capilla · restauracja",
+   "supports": "Restauracja naprzeciw kościoła San Francisco; hornado Cantuña za 16,09 USD."
   },
   {
-   "label": "1835 Restaurant & Coffee · Kolacja",
-   "supports": "Ceny parmigiany z warzywami, puttanesci i średniej ryby brujo."
+   "label": "1835 Restaurant & Coffee · menu śniadaniowe i obiadowe",
+   "supports": "Ceny w Puerto Ayora: burger Bahía Gardner 15,99 USD, Ceviche Lab 17,99."
   },
   {
-   "label": "1835 Restaurant & Coffee · Napoje",
-   "supports": "Cena kawy americano w Puerto Ayora."
+   "label": "1835 Restaurant & Coffee · menu napojów",
+   "supports": "Sok dnia 4,50 USD, woda 3,50."
   },
   {
-   "label": "Airalo · Pakiety danych na Ekwador",
-   "supports": "15-dniowy pakiet danych na Ekwador z 5 GB w dolarach amerykańskich."
+   "label": "Ruta Shuttle · transfer z lotniska w Quito",
+   "supports": "Prywatny transfer między lotniskiem a miastem od 35 USD za pojazd, sedan lub SUV dla maksymalnie trzech pasażerów."
   },
   {
-   "label": "Iberia · Z Londynu do Quito",
-   "supports": "Przykładowa cena w funtach szterlingach w obie strony na konkretne daty dłuższej podróży."
+   "label": "Park Narodowy Galapagos · przyjazd na wyspy",
+   "supports": "Wstęp do parku 200 USD dla dorosłych cudzoziemców; karta tranzytowa 20 USD; autobus Baltra–Itabaca 5 USD, barka 1 USD, autobus do Puerto Ayora około 5 USD albo biała taksówka-pickup 30 USD dla maksymalnie czterech osób; lotnisko San Cristóbal 10 minut od miasta. Z lotniska San Cristóbal do miasta autobusem lub taksówką około 2–3 USD."
   },
   {
-   "label": "Europejski Bank Centralny · Kurs referencyjny dolara",
-   "supports": "Kurs dolara amerykańskiego za euro z 27 listopada 2026 r. do porównania walut."
+   "label": "Park Narodowy Galapagos · opłata za wstęp",
+   "supports": "Opłaty ochronne za wstęp według kategorii odwiedzających."
   },
   {
-   "label": "Brytyjskie MSZ (FCDO) · Powódź na Santa Cruz",
-   "supports": "Stan nadzwyczajny z powodu powodzi na Santa Cruz, zamknięte drogi i utrudnienia w dojeździe na lotnisko Baltra."
+   "label": "Rada Zarządzająca Galapagos · cyfrowa karta tranzytowa",
+   "supports": "Rejestracja online karty TCT, płatność kartą kredytową 20 USD i weryfikacja kodu QR na lotnisku wylotu na kontynencie."
+  },
+  {
+   "label": "Park Narodowy Galapagos · łodzie między wyspami",
+   "supports": "Łodzie pasażerskie między zamieszkanymi wyspami, około 2–3 godziny, 30 USD od osoby za odcinek, w agencjach przy molo."
+  },
+  {
+   "label": "GPS Ferry Transfers · ceny",
+   "supports": "Miejsce na trasie Santa Cruz–San Cristóbal 55 USD od osoby."
+  },
+  {
+   "label": "GPS Ferry Transfers · najczęstsze pytania pasażerów",
+   "supports": "Odbiór z hotelu 60 minut przed rejsem wliczony w cenę; taksówka wodna do łodzi na Santa Cruz 0,80 USD, płatna gotówką."
+  },
+  {
+   "label": "Ecogal · transport z lotniska Baltra",
+   "supports": "Autobus Lobito z lotniska do kanału Itabaca około 5 USD i 10 minut; barka 1 USD i 10 minut."
+  },
+  {
+   "label": "Taxi Express Galápagos · transfery na Santa Cruz",
+   "supports": "Przejazd hotel–rezerwat El Chato–hotel z Los Gemelos i tunelami lawowymi, 84 USD dla jednej do czterech osób, około 3 godzin."
+  },
+  {
+   "label": "Feeling Galápagos · North Seymour",
+   "supports": "Wycieczka jednodniowa od 240 USD od osoby: odbiór o 08:00, około 7 godzin, dwujęzyczny przewodnik, obiad, sprzęt do snorkelingu, North Seymour i Bachas."
+  },
+  {
+   "label": "Feeling Galápagos · wycieczka po zatoce",
+   "supports": "Wycieczka po zatoce 50 USD, około 3 godzin 30 minut, dwujęzyczny przewodnik; saliny, Playa de los Perros, punkt widokowy Tintoreras, Canal del Amor i Las Grietas."
+  },
+  {
+   "label": "Perfect Destiny Salvatravel · Kicker Rock, cały dzień",
+   "supports": "Siedmiogodzinna wycieczka ze snorkelingiem do Kicker Rock (León Dormido) z San Cristóbal za 208 USD, z obiadem i sprzętem do snorkelingu, bez pianki."
+  },
+  {
+   "label": "Fundación Iglesia de la Compañía · informacje dla zwiedzających",
+   "supports": "Dorośli cudzoziemcy 6 USD (dorośli Ekwadorczycy 3 USD)."
+  },
+  {
+   "label": "Quito Museums System · Museo de la Ciudad",
+   "supports": "Bilet wstępu 8 USD dla zwiedzających spoza Ameryki Łacińskiej."
+  },
+  {
+   "label": "Fundacja Karola Darwina · zwiedzanie wysp",
+   "supports": "Wstęp do stacji badawczej bezpłatny, otwarta codziennie od 08:00 do 18:00; żółwie słoniowe w El Chato i Rancho Manzanillo; las Scalesia w Los Gemelos."
+  },
+  {
+   "label": "Airalo · eSIM na Ekwador",
+   "supports": "15-dniowa karta eSIM na Ekwador z 5 GB za 23 USD."
+  },
+  {
+   "label": "UK FCDO · wymogi wjazdowe do Ekwadoru",
+   "supports": "Pobyt bez wizy do 90 dni w dowolnym 12-miesięcznym okresie; odwiedzający Galapagos potrzebują potwierdzenia noclegu, biletu powrotnego i ubezpieczenia zdrowotnego."
+  },
+  {
+   "label": "UK FCDO · powódź na Santa Cruz",
+   "supports": "Stan wyjątkowy ogłoszony 31 października po powodzi na Santa Cruz; zamknięte drogi, przerwy w dostawie prądu i utrudnienia w dojeździe na lotnisko Baltra."
+  },
+  {
+   "label": "Galápagos Land Tours · jedzenie i ceny na Galapagos",
+   "supports": "Typowe zakresy cen na 2026 r. na zamieszkanych wyspach: zestaw obiadowy 5–8 USD; lokalne śniadanie z bolónem lub jajkami z kawą 3–6; ceviche 8–12 w lokalnym lokalu; talerz grillowanej ryby 8–12 w lokalnym lokalu, 18–28 w restauracji dla turystów; lokalne piwo 2,50–4 w lokalnym lokalu, 5–7 w turystycznym; woda butelkowana 1–2; encebollado około 3,50; kioski przy Calle Charles Binford zamykające wieczorem ulicę i almuerzo w Mercado Municipal w Puerto Ayora; El Sabor Costeño, El Descanso Marinero (dania główne 15–25) i The Pier w Puerto Baquerizo Moreno."
+  },
+  {
+   "label": "KAYAK · Chuquiragua Lodge & Spa",
+   "supports": "Średnia cena za noc w tygodniu 102 USD; Calle Principal Vía al Pucará, koło Machachi."
+  },
+  {
+   "label": "KAYAK · Hacienda Los Mortiños",
+   "supports": "Średnia cena za noc w tygodniu 152 USD; Santa Ana del Pedregal; bezpłatne pełne śniadanie."
+  },
+  {
+   "label": "KAYAK · Hacienda El Porvenir",
+   "supports": "Średnia cena za noc w tygodniu 175 USD; 4 km od północnego wejścia do Parku Narodowego Cotopaxi."
+  },
+  {
+   "label": "KAYAK · Hostal Timara",
+   "supports": "Średnia cena za noc w tygodniu 24 USD; Pedro Vicente Maldonado y Luis A. Martínez, Baños."
+  },
+  {
+   "label": "KAYAK · La Floresta Hotel",
+   "supports": "Średnia cena za noc w tygodniu 95 USD; Montalvo y Thomás Halflants, Baños."
+  },
+  {
+   "label": "KAYAK · Sangay Spa Hotel",
+   "supports": "Średnia cena za noc w tygodniu 143 USD; Plaza Isidro Ayora 100, Baños."
+  },
+  {
+   "label": "Ruta Shuttle · z Quito do Cotopaxi",
+   "supports": "Prywatny samochód z hotelu w Quito lub z lotniska do Parku Narodowego Cotopaxi albo pobliskiej haciendy od 110 USD za pojazd."
+  },
+  {
+   "label": "TelefériQo · najczęstsze pytania",
+   "supports": "Bilet dla dorosłego 9 USD bez ekwadorskiego dowodu osobistego (przejazd z trasy dziesięciodniowej, pominięty w tych sumach)."
+  },
+  {
+   "label": "Discover Baños · prywatne transfery",
+   "supports": "Sedan z okolicy noclegów koło Cotopaxi do Baños 140 USD, około 3 godzin; z Baños na lotnisko w Quito 110 USD, około 3½ godziny; inne miasta lub trasy (całodzienny przejazd przez park z trasy siedmiodniowej) sedan 170 USD."
+  },
+  {
+   "label": "Day Tours Ecuador · wycieczka do Otavalo",
+   "supports": "55 USD od osoby, 12-godzinna wycieczka grupowa z Quito we wtorki i soboty; targ w Otavalo, jezioro kraterowe Cuicocha i obiad wliczone. Wstęp do zegara słonecznego w Quitsato 5 USD, płatny gotówką, niewliczony."
+  },
+  {
+   "label": "Discover Baños · gorące źródła",
+   "supports": "Termas de la Virgen, tradycyjne łaźnie w centrum: dorośli 4 USD."
+  },
+  {
+   "label": "Cascada El Pailón · zwiedzanie",
+   "supports": "Wejście w Río Verde, około 20 minut drogą Baños–Puyo; dorośli 3 USD w ciągu dnia."
+  },
+  {
+   "label": "Hotel Spa Miramelindo · Restaurante Llanganates",
+   "supports": "Restauracja w Río Verde, menu 2026 z podatkiem: menú del día 17,50 USD, trucha a la plancha 18,50, sok naturalny w szklance 4,00."
+  },
+  {
+   "label": "Quito Trips · co robić w Baños",
+   "supports": "Lokalny operator, aktualizacja z 27 października 2026 r.: na centralnym targu llapingachos lub talerz hornado za dwa lub trzy dolary."
   }
  ],
  "airport": {
-  "name": "Międzynarodowy port lotniczy Mariscal Sucre"
+  "name": "Międzynarodowy port lotniczy Mariscal Sucre",
+  "onward": "Podróż z tego budżetu zaczyna się na lotnisku w Quito i kończy się tam 10. dnia, po locie z San Cristóbal. [Przewodnik po transporcie](ecuador/transport-ecuador) opisuje dojazd z lotniska i połączenia między wyspami."
  },
  "photos": {
   "ecuador-trip-cost-1": {
-   "alt": "Wieża kościoła i szeroki brukowany plac pod błękitnym niebem",
+   "alt": "Wieża kościoła i szeroki wybrukowany plac pod błękitnym niebem",
    "caption": "Plaza de Santo Domingo w Quito."
   },
   "ecuador-trip-cost-2": {
-   "alt": "Podjazd przed terminalem lotniska w Quito",
+   "alt": "Krawężnik przed terminalem lotniska w Quito",
    "caption": "Dojazd do lotniska Mariscal Sucre."
   },
   "ecuador-trip-cost-3": {
@@ -239,10 +444,8 @@
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet)"
  }
 }
