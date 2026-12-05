@@ -1,17 +1,17 @@
 {
  "lang": "fi",
  "source": "best-time-brazil",
- "sourceModifiedAt": "2026-12-01",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Paras aika matkustaa Brasiliaan",
  "province": "Brasilia",
- "title": "Milloin Brasiliaan? Kaupunkien sateet, karnevaalit ja Amazonin vuodenajat",
- "description": "Vertaa Rion, São Paulon, Salvadorin ja Manauksen sateita. Valitse kuivemmat kävelypäivät, dyynien täyttyneet laguunit tai karnevaaliyöt.",
- "searchIntent": "Brasilian paras matka-aika omatoimimatkailijalle",
- "intro": "Sekä Riossa että São Paulossa sataa elokuussa keskimäärin vähemmän kuin joulukuussa. Salvadorissa sateisemmat kuukaudet osuvat vuodessa aikaisemmaksi. Lençóis Maranhensesissa sade täyttää dyynien välisiä altaita.",
- "answer": "Jos haluat historiallisten havaintojen perusteella vähemmän sadetta sekä Riossa että São Paulossa, katso kesä–elokuuta. Salvadorin aseman tilastossa huhti- ja toukokuu olivat erityisen sateisia. Jos tähtäät Rion karnevaaliin, valitse ensin paraati-ilta.",
- "duration": "Ennen varausta ja uudelleen ennen lähtöä",
+ "title": "Milloin matkustaa Brasiliaan: kaupunkien sade, karnevaali ja Amazonin vuodenajat",
+ "description": "Vertaa Rion, São Paulon, Salvadorin ja Manausin omia sadekuvioita ja valitse sitten kuivien kävelypäivien, täyttyneiden dyynilaguunien ja karnevaaliiltojen välillä.",
+ "searchIntent": "Paras aika matkustaa Brasiliaan itsenäisellä Brasilian-matkalla",
+ "intro": "Brasilia on niin suuri, että siellä on kaksi sadekautta samaan aikaan. Rio, São Paulo ja Paraty saavat raskaimmat sateensa kuumana eteläisenä kesänä marraskuusta maaliskuuhun; Salvadorin ympäristössä sateiset kuukaudet ovat huhtikuusta heinäkuuhun. Amazon ja Pantanal seuraavat jokiensa nousua ja laskua, ja Lençóis Maranhensesin dyynilaguunit täyttyvät vasta pohjoisen sateiden jälkeen. Tässä oppaassa vertaillaan kunkin portin ilmastoa, arvioidaan jokainen kuukausi ja luetellaan vuoden 2027 päivämäärät, jotka täyttävät huoneet.",
+ "answer": "Ensimmäiselle matkalle Rioon ja São Pauloon kannattaa lähteä toukokuun ja elokuun välillä: São Paulossa sataa keskimäärin 32,3 mm elokuussa ja 292,1 mm tammikuussa, ja keskimääräiset päivän ylimmät lämpötilat ovat molemmissa kaupungeissa noin 23–25°C. Kymmenen päivän matka on yhdeksän yötä, viisi Riossa ja neljä São Paulossa; [ensimmäisen matkan oppaassamme](brazil/first-trip-brazil) on reitti. Lisää Salvador syyskuusta helmikuuhun, Lençóis Maranhenses kesäkuusta syyskuuhun ja Pantanal toukokuusta syyskuuhun. Joulukuuksi ja tammikuuksi, Brasilian omaksi lomahuipuksi, sekä karnevaalille (Rion paraatit ovat 7., 8. ja 9. helmikuuta 2027) varaa huoneet ennen lentoja. Sambadromin katsomopaikka maksaa **R$250** illalta; naisten jalkapallon MM-kisojen liput (24. kesäkuuta–25. heinäkuuta 2027) alkavat hinnasta **R$30** ottelulta.",
+ "duration": "Ennen varaamista ja uudelleen ennen lähtöä",
  "base": "Brasilia",
- "season": "Ympäri vuoden. Tarkista valitsemasi reitin päivät.",
+ "season": "Ympäri vuoden; tarkista päivämäärät oman reitin mukaan.",
  "keywords": [
   "Paras aika matkustaa Brasiliaan",
   "Brasilian matkailu",
@@ -19,121 +19,223 @@
  ],
  "sections": [
   {
-   "title": "Rio ja São Paulo samalla matkalla",
+   "title": "Kaksi sadekautta, yksi maa",
    "paragraphs": [
-    "INMETin vuosien 1991–2020 ilmastollisissa vertailuarvoissa São Paulossa satoi elokuussa keskimäärin 32,3 mm ja joulukuussa 231,3 mm. INMET ei julkaise vuosien 1991–2020 vertailuarvoja Rion keskustan asemalle; vuosien 1961–1990 sarjassa näkyi siellä sama kuvio: kuivempi elokuu (50,5 mm) ja sateisempi joulukuu (169 mm). Käytä lukuja kuukauden valintaan ja paikallista ennustetta Corcovadon retkiaamun valintaan. Historiallinen kuukausikeskiarvo ei ennusta sen aamun pilvisyyttä.",
-    "Rion vuoden 2027 karnevaalin Grupo Especialin kilpailuillat ovat 7., 8. ja 9. helmikuuta. Mestarit palaavat 13. helmikuuta. Tarkista lippujen saatavuus ennen lentojen ostamista."
+    "Brasilian vuodenajat ovat eteläisen pallonpuoliskon vuodenaikoja, ja sen sade noudattaa kahta kalenteria. Britannian hallitus ilmoittaa sadekaudeksi marraskuusta maaliskuuhun etelässä ja kaakossa, Rio de Janeiro mukaan lukien, ja huhtikuusta heinäkuuhun koillisessa, lisäten, että rankkasadetta voi tulla millä tahansa alueella myös näiden kausien ulkopuolella. Manausin ympärillä sataa ympäri vuoden, eniten joulukuusta toukokuuhun; Pantanalilla lähes kaikki sade tulee lokakuun ja huhtikuun välillä.",
+    "Brasilian kansallisen sääpalvelun INMET:n ilmastonormaalit 1991–2020 näyttävät kuvion kussakin portissa (sademäärä, paitsi Riossa, jossa sadepäivät kertovat enemmän):",
+    "| Kohde (asema) | Kuivin kuukausi | Sateisin kuukausi | Parhaat kuukaudet |\n| --- | --- | --- | --- |\n| Rio de Janeiro (Alto da Boa Vista) | kesä- ja heinäkuu, 8 sadepäivää | marraskuu, 13 sadepäivää | toukokuusta elokuuhun |\n| São Paulo (Mirante de Santana) | elokuu, 32,3 mm | tammikuu, 292,1 mm | toukokuusta elokuuhun |\n| Salvador (Ondina) | joulukuu, 63,4 mm | toukokuu, 302,2 mm | syyskuusta helmikuuhun |\n| Lençóis Maranhenses (São Luís) | lokakuu, 2,8 mm | maaliskuu, 452,8 mm | kesäkuusta syyskuuhun |\n| Manaus | elokuu, 56,1 mm | huhtikuu, 331,0 mm | ympäri vuoden, joka vuodenaikana eri joki |\n| Pantanal (Cuiabá) | heinäkuu, 10,2 mm | helmikuu, 261,9 mm | toukokuusta syyskuuhun |\n| Florianópolis | kesäkuu, 86,3 mm | tammikuu, 241,3 mm | joulukuusta maaliskuuhun rannalle, heinäkuusta marraskuuhun valaille |",
+    "Voimakkaan El Niñon odotetaan alkavan loppuvuodesta 2026 ja jatkuvan alkuvuoteen 2027. Britannia varoittaa, että se voi tuoda Etelä-Brasiliaan rankkasateita, tulvia ja maanvyörymiä sekä pohjoiseen ja koilliseen kuivuutta, kuumuutta ja maastopaloja."
    ]
   },
   {
-   "title": "Salvador ja rannikko",
+   "title": "Rio, São Paulo ja Paraty: kuiva eteläinen talvi",
    "paragraphs": [
-    "Salvadorin asemalla satoi vuosina 1991–2020 toukokuussa keskimäärin 302,2 mm ja tammikuussa 76,9 mm. Poutaiselta vaikuttava päivä sopii Pelourinhoon ja rantakadulle. Säästä pitempi ateria tai sisäkohde sadekuuron ajalle. Karnevaali vaikuttaa säästä riippumatta siihen, missä kannattaa yöpyä ja miten palata illalla."
+    "Toukokuusta elokuuhun kaksi suurta kaupunkia ovat kirkkaimmillaan, hyviä pitkille kävelyille ja näköalapaikoille. São Paulossa sataa vain 4 tai 5 päivänä kuukaudessa kesäkuusta elokuuhun, kun tammikuussa sadepäiviä on 17, ja päivän ylin keskilämpötila laskee tammikuun 28,6°C:sta 22,9°C:een kesä- ja heinäkuussa, yöt ovat noin 13°C, joten pakkaa takki mukaan. [São Paulo -oppaassamme](brazil/sao-paulo) on museot sadepäivää varten.",
+    "Rion talvi ei ole kuiva, mutta siellä on helpompi kävellä. INMET:n Alto da Boa Vistan asemalla, Tijucan kukkuloilla, kesä- ja heinäkuussa on 8 sadepäivää ja elokuussa 9, kun joulukuussa niitä on 12 ja marraskuussa 13. Kuumuus laskee vielä enemmän: vain yksi tai kaksi talvipäivää kuukaudessa yltää 30°C:een, kun tammikuussa niitä on 18 ja helmikuussa 19, ja päivän ylin keskilämpötila on noin 24°C kesäkuusta elokuuhun. Siksi Sokeritoppaan nouseminen tai päivä vanhassa keskustassa on helpompaa kuin kesällä; valitse Corcovadon aamu sääennusteen mukaan. [Rio de Janeiro -oppaassamme](brazil/rio-de-janeiro) nähtävyydet on järjestetty järjestykseen.",
+    "Paraty, joka sijaitsee rannikkotien varrella kahden kaupungin välissä, jakaa kaakon kesäsateet, ja Britannia varoittaa, että äkkitulvat ja maanvyörymät ovat yleisiä siellä, missä vuoret kohtaavat rannikon, kuten täällä. Huhtikuusta lokakuuhun on varmempi valinta purjelaivapäivälle. Joka marraskuu Nossa Senhora do Rosário e São Benedito -juhla täyttää vanhan kaupungin kulkueilla ja afrikkalaista alkuperää olevilla tansseilla; varaa hyvissä ajoin. [Paraty-oppaassamme](brazil/paraty) on veneretket."
    ]
   },
   {
-   "title": "Manaus ja Pantanal",
+   "title": "Salvador ja koillisrannikko",
    "paragraphs": [
-    "Manauksessa satoi maaliskuussa keskimäärin 320,9 mm ja elokuussa 56,1 mm. Pohjoisen Pantanalin reitin lähtökaupungissa Cuiabássa satoi tammikuussa keskimäärin 238,3 mm ja heinäkuussa 10,2 mm. Mittaukset ovat kaupungeista. Kysy majapaikasta omien päiviesi tulvatilanteesta, tuloteistä ja veneiden rantautumispaikoista.",
-    "Itse Pantanal Matogrossensen kansallispuistoon ICMBio suosittelee touko–syyskuuta. Joulukuusta alkaen sade voi tehdä Porto Jofreen vievästä Transpantaneirasta hyvin vaikeakulkuisen. Kansallispuistovierailu edellyttää ICMBion etukäteen myöntämää poikkeuslupaa."
+    "Salvador kääntää kalenterin ympäri. Ondinan asemalla huhtikuussa sataa keskimäärin 284,9 mm ja toukokuussa 302,2 mm, kun taas joulukuu (63,4 mm) ja tammikuu (76,9 mm) ovat kuivimmat kuukaudet, ja päivän ylin lämpötila pysyy 26,6°C:n (heinäkuu) ja 31,1°C:n (helmikuu) välillä. Kesä on juhlakausi joulukuun alusta karnevaaliin, joka kestää 4.–9. helmikuuta 2027. Suunnittele rantapäivät Porto da Barralle syyskuun ja helmikuun välille ja jätä Pelourinhon kirkot ja museot sateiselle iltapäivälle. [Salvador-oppaassamme](brazil/salvador) on kolmen päivän ohjelma.",
+    "Kauempana rannikkoa pitkin sadekausi huipentuu myöhemmin. Recifessä sataa keskimäärin 390,5 mm kesäkuussa, sateisimpana kuukautena, ja 39,0 mm marraskuussa, kuivimpana. Kesäkuu on myös São Joãon kuukausi, koillisen keskikesän juhlat; Campina Grande, sisämaassa ylätasangolla, on kuivempi, 125,8 mm kesäkuussa. [Juhla-oppaassa](brazil/festivals-and-events-brazil) ovat kaupungit ja niiden vuoden 2027 päivämäärät."
    ]
   },
   {
-   "title": "Sade täyttää laguunit",
+   "title": "Lençóis Maranhenses: odota veden tuloa",
    "paragraphs": [
-    "Lençóis Maranhensesissa sadevesi kerääntyy dyyniharjanteiden väliin kausiluonteisiksi laguuneiksi. Lähtökaupungin vähäsateinen kuukausi ja yksittäisen laguunin hyvä vedenkorkeus ovat eri asioita. Jätä dyyneille toinenkin aamu.",
-    "Atinsin laguuneille hyvä lähtökohta on kesä–syyskuu, jonka Embratur mainitsee täyteläisempien vesialtaiden ajaksi. Kysy viikon vesitilanteesta ennen reitin valintaa."
+    "Valkoisten dyynien väliset laguunit ovat sadevettä, joten paras aika tulee sateiden jälkeen. São Luísissa, porttilentokentällä, sataa keskimäärin 452,8 mm maaliskuussa ja 431,4 mm huhtikuussa, sitten 312 mm toukokuussa, 174,3 mm kesäkuussa ja 22,5 mm elokuussa; syys- ja lokakuussa ei sada juuri lainkaan. Puistoviranomainen ICMBio sanoo, että maisema on kauneimmillaan toukokuusta alkaen, kun laguunit ovat täynnä ja sää vakaa, ja kausi jatkuu syys- ja lokakuuhun, jolloin tuuli tuo leijalautailijat. Kesäkuusta syyskuuhun on varmin ajanjakso, kun laguunit ovat täynnä ja sadetta tulee joka kuukausi vähemmän.",
+    "Heinäkuu, koulujen lomakuukausi, on puiston vilkkain, toisin kuin muualla Brasiliassa, missä huippu on joulu- ja tammikuussa: varaa 4x4-retket ja huoneet ennen matkaa. São Luísissa rumpujen ja kirjailtujen härkien bumba-meu-boi-kausi huipentuu kesäkuun lopussa. [Lençóis Maranhenses -oppaassamme](brazil/lencois-maranhenses) verrataan Barreirinhasia ja Santo Amaroa."
+   ]
+  },
+  {
+   "title": "Amazon ja Pantanal: korkea vesi, matala vesi",
+   "paragraphs": [
+    "Manausin ympärillä sataa joka kuukausi, mutta epätasaisesti: 331,0 mm huhtikuussa ja 56,1 mm elokuussa, jolloin kuumuus nousee syyskuuhun mennessä 34,1°C:n päivälämpötiloihin. Joki merkitsee enemmän. Rio Negrolla vesi nousee yli 11 metriä vuoden aikana: maaliskuusta alkaen se tulvii matalan metsän igapóksi, jota tutkitaan veneellä, ja syyskuun tienoilla se on matalimmillaan, jolloin valkohiekkaisia rantoja ilmestyy Anavilhanasin saariston varrelle. Molemmat vuodenajat sopivat. [Manaus-oppaassamme](brazil/manaus) käsitellään lodget.",
+    "Pantanal toimii päinvastoin. ICMBio ilmoittaa parhaiksi kuukausiksi toukokuun syyskuuhun, jolloin vesi laskee ja eläimet on helpompi nähdä. Sateet kestävät lokakuusta huhtikuuhun; joulukuusta alkaen hyttysiä on paljon, kuumuus on kova ja Transpantaneira Porto Jofreen muuttuu lähes kulkukelvottomaksi. Jaguaareja varten Jaguar Experience, toimisto, joka noutaa vieraat Cuiabásta ja järjestää venesafareita Porto Jofresta, nimeää parhaaksi ajaksi heinäkuusta lokakuuhun, kun joet ovat matalalla ja kissat metsästävät rantoja pitkin. Kuiva kausi on myös kuuma: Cuiabán päivän ylin keskilämpötila nousee kesäkuun 31,8°C:sta syyskuun 35,6°C:een, ja Britannia varoittaa, että metsäpalot ovat yleisiä toukokuusta syyskuuhun, erityisesti heinä- ja elokuussa, joten tarkista palouutiset ennen lähtöä. Joulukuusta maaliskuuhun kosteikko on vihreä ja täynnä lintuja halvemmilla hinnoilla, mutta tiet ovat vaikeakulkuisempia ja jaguaareja on vaikeampi nähdä. [Pantanal-oppaassamme](brazil/pantanal) verrataan pohjoista ja etelää."
+   ]
+  },
+  {
+   "title": "Iguaçu ja Florianópolis: etelä",
+   "paragraphs": [
+    "Iguaçun putoukset ovat korkealla eteläisen sadekauden aikana, marraskuusta maaliskuuhun, ja korkea vesi voi sulkea Paholaisen kurkulle johtavan kävelysillan. Puisto sulki sen varotoimena 26. marraskuuta 2026, kun joki kuljetti yli 9,5 miljoonaa litraa sekunnissa, yli kuusi kertaa keskimääräistä enemmän; polku ja näköalapaikat pysyivät auki. Lomat tuovat väkijoukot: puisto ylitti vuonna 2026 2 miljoonaa kävijää 21. marraskuuta, mustan tietoisuuden arkipyhän viikonloppuna. Osta aikaan sidottu sisäänpääsypaikka heti, kun päivämääräsi ovat varmat. [Foz do Iguaçu -oppaassamme](brazil/foz-do-iguacu) on liput.",
+    "Florianópolis on kesäsaari, jonka ylimmät lämpötilat ovat noin 29,5°C tammi- ja helmikuussa, jolloin siellä sataa myös eniten (241,3 mm tammikuussa). Talvi on leuto ja hiljainen, ja ylin lämpötila on 21,1°C heinäkuussa. Heinäkuusta marraskuuhun eteläiset oikeanvalaat hoitavat vasikoitaan lähellä rannikkoa saaren eteläpuolella, usein maalta nähtävissä, ja huippu on elokuusta lokakuuhun Imbituban, Garopaban ja Lagunan ympärillä. [Florianópolis-oppaassamme](brazil/florianopolis) on rannat."
+   ]
+  },
+  {
+   "title": "Karnevaali, lomat ja vuoden 2027 vilkkaat viikot",
+   "paragraphs": [
+    "Brasilialaisten omat lomat vaikuttavat hintoihin enemmän kuin sää. ICMBio sijoittaa kansallisen huipun joulu- ja tammikuuhun, kesä- ja koululomiin; heinäkuu, talven koululoma, on toinen vilkas kuukausi. Vuoden 2027 päivämäärät, jotka muuttavat varausta:",
+    "| Päivämäärät vuonna 2027 | Mitä tapahtuu | Mihin se vaikuttaa |\n| --- | --- | --- |\n| 4.–9. helmikuuta | Salvadorin karnevaali | Barran huoneet, lennot |\n| 7., 8., 9. ja 13. helmikuuta | Rion Sambadromin paraatit | Rion huoneet, liput |\n| 26.–28. maaliskuuta | Pääsiäinen; pitkäperjantai on kansallinen vapaapäivä | pitkä viikonloppu |\n| 27. toukokuuta | Corpus Christi | pitkä viikonloppu |\n| kesäkuu | São João; Parintins 25. kesäkuuta alkaen | juhlakaupungit täyttyvät |\n| 24. kesäkuuta–25. heinäkuuta | Naisten jalkapallon MM-kisat | isäntäkaupunkien ottelupäivät |\n| heinäkuu | talven koululomat | Lençóis Maranhensesin huippu |\n| 20. marraskuuta | Mustan tietoisuuden päivä | väkijoukot Iguaçulla |\n| 31. joulukuuta | uudenvuodenaatto | Copacabanan huoneet |",
+    "Naisten jalkapallon MM-kisat pelataan Belo Horizontessa, Brasíliassa, Fortalezassa, Porto Alegressa, Recifessä, Rio de Janeirossa, Salvadorissa ja São Paulossa, ja avausottelu ja finaali pelataan Maracanãssa; liput myydään vain FIFA:n verkkosivustolla.",
+    "Karnevaalin maanantaina ja tiistaina pankkikonttorit ovat kiinni ja avautuvat uudelleen keskipäivällä Brasílian ajan mukaan tuhkakeskiviikkona pankkien liitto Febrabanin mukaan; pankkiautomaatit ja Pix, välitön tilisiirtojärjestelmä, toimivat edelleen. [Juhla-oppaassa](brazil/festivals-and-events-brazil) käsitellään karnevaalilippuja, katujuhlia ja sitä, missä yöpyä."
+   ]
+  },
+  {
+   "title": "Kuukausi kuukaudelta",
+   "paragraphs": [
+    "**Tammikuu (kuuma, vilkas):** kesälomat; São Paulon sateisin kuukausi; Salvadorissa kuivaa, ja Lavagem do Bonfim 14. tammikuuta.",
+    "**Helmikuu (karnevaali):** karnevaali Salvadorissa ja Riossa; Pantanalin sateisin kuukausi.",
+    "**Maaliskuu (märkä):** rankkaa sadetta Riossa ja São Luísissa; pääsiäinen 28. maaliskuuta.",
+    "**Huhtikuu (hyvä kaakossa):** São Paulo kuivuu; Salvadorin sateet alkavat; Manausin sateisin kuukausi.",
+    "**Toukokuu (hyvä):** kuiva kausi kaakossa ja Pantanalilla; Lençóis vielä märkä, São Luísissa 312 mm.",
+    "**Kesäkuu (paras Riolle ja São Paulolle):** São João, Parintins ja MM-kisat; Recife sateisimmillaan.",
+    "**Heinäkuu (paras, vilkas):** koululomat, Lençóisin huippu, jaguaarikausi alkaa.",
+    "**Elokuu (paras):** São Paulon ja Manausin kuivin kuukausi; valaat huipussaan.",
+    "**Syyskuu (hyvä):** matalat joet Pantanalilla ja Amazonilla; Lençóisin laguunit vielä täynnä.",
+    "**Lokakuu (vaihteleva):** sateet palaavat kaakkoon ja Pantanalille; leijalautailutuulet Lençóisilla.",
+    "**Marraskuu (sateisempi):** Iguaçu täyttyy; Paratyn Rosário-juhla; mustan tietoisuuden päivä.",
+    "**Joulukuu (kuuma, vilkas):** Salvadorin kuivin kuukausi; joulu ja uusi vuosi Copacabanalla."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Mikä kuukausi sopii kävelyyn sekä Riossa että São Paulossa?",
-   "a": "Tässä käytetyissä historiallisissa tilastoissa elokuun keskimääräinen sademäärä oli molemmilla asemilla pienin. Suunnittele ulkopäiviin joustoa."
+   "q": "Mikä on paras kuukausi matkustaa Brasiliaan?",
+   "a": "Riolle ja São Paulolle toukokuusta elokuuhun, molempien kaupunkien kuivin ajanjakso. Valitse Salvadorille syyskuusta helmikuuhun, Lençóis Maranhensesille kesäkuusta syyskuuhun ja Pantanalille toukokuusta syyskuuhun."
   },
   {
-   "q": "Onko toukokuu kuiva kaikkialla Brasiliassa?",
-   "a": "Salvadorin historiallinen toukokuun keskiarvo oli 302,2 mm."
+   "q": "Milloin Rio de Janeirossa on sadekausi?",
+   "a": "Marraskuusta maaliskuuhun, kuuma kesä, jonka Britannia ilmoittaa Rion sadekaudeksi. Sadetta tulee 12 tai 13 päivänä kuukaudessa marras- ja joulukuussa, kun talvella niitä on 8 tai 9, ja useimpina tammi- ja helmikuun päivinä lämpötila ylittää 30°C; pidä varalla yksi päivä Corcovadolle."
   },
   {
-   "q": "Kertooko Manauksen sääkaavio joen vedenkorkeuden?",
-   "a": "Käytä asematietoja ilmaston arviointiin ja selvitä rantautumispaikkasi tämänhetkinen vedenkorkeus järjestäjältä."
+   "q": "Milloin laguunit ovat täynnä Lençóis Maranhensesilla?",
+   "a": "Kesäkuusta syyskuuhun, jolloin laguunit ovat täynnä ja sadetta tulee joka kuukausi vähemmän. Heinäkuu on vilkkain kuukausi."
   },
   {
-   "q": "Voinko suunnitella karnevaalin ilmastokaaviosta?",
-   "a": "Varaa paraati-ilta järjestäjän kalenterin mukaan. Rion sambadromin kilpailuilla ja katutapahtumilla on eri ohjelmat."
+   "q": "Milloin minun pitäisi mennä Pantanalille tai Amazonille?",
+   "a": "Pantanalille toukokuusta syyskuuhun ja jaguaareja varten heinäkuusta lokakuuhun. Amazon sopii ympäri vuoden: korkea vesi tulvii metsän maaliskuusta alkaen, ja syyskuun tienoilla Rio Negrolle ilmestyy rantoja."
+  },
+  {
+   "q": "Milloin karnevaali on vuonna 2027?",
+   "a": "Salvadorin karnevaali kestää 4.–9. helmikuuta 2027. Rion Sambadromin paraatit ovat 7., 8. ja 9. helmikuuta, ja voittajien paraati on 13. helmikuuta."
+  },
+  {
+   "q": "Tekevätkö naisten jalkapallon MM-kisat 2027 Brasilian vilkkaammaksi?",
+   "a": "Kahdeksassa isäntäkaupungissa ottelupäivinä 24. kesäkuuta ja 25. heinäkuuta 2027 välisenä aikana. Varaa huoneet Riossa, São Paulossa, Salvadorissa tai Recifessä hyvissä ajoin, jos päivämääräsi osuvat samaan aikaan."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Instituto Nacional de Meteorologia (INMET)",
-   "supports": "Cuiabán kuukausittaiset sade- ja lämpötilanormaalit vuosilta 1991–2020."
+   "label": "INMET: ilmastonormaalit 1991–2020, kuukausittainen sademäärä",
+   "supports": "Kuukausittainen sademäärä 1991–2020: São Paulo Mirante de Santana 83781 (tammikuu 292,1, huhtikuu 87,0, toukokuu 66,3, elokuu 32,3 mm); Salvador Ondina 83229 (tammikuu 76,9, huhtikuu 284,9, toukokuu 302,2, joulukuu 63,4 mm); São Luís 82280 (maaliskuu 452,8, huhtikuu 431,4, toukokuu 312,0, kesäkuu 174,3, elokuu 22,5, syyskuu 2,9, lokakuu 2,8 mm); Manaus 82331 (huhtikuu 331,0, elokuu 56,1 mm; yli 230 mm joulukuusta toukokuuhun); Cuiabá 83361 (helmikuu 261,9, heinäkuu 10,2 mm); Florianópolis 83897 (tammikuu 241,3, kesäkuu 86,3 mm); Recife Curado 82900 (kesäkuu 390,5, marraskuu 39,0 mm); Campina Grande 82795 (kesäkuu 125,8 mm)."
   },
   {
-   "label": "Instituto Nacional de Meteorologia (INMET)",
-   "supports": "Manauksen kuukausittaiset sade- ja lämpötilanormaalit vuosilta 1991–2020."
+   "label": "INMET: ilmastonormaalit 1991–2020, keskimääräinen ylin lämpötila",
+   "supports": "Päivän ylin keskilämpötila: São Paulo 28,6°C tammikuussa, 22,9°C kesä- ja heinäkuussa, 28,0–29,0°C joulukuusta maaliskuuhun; Salvador 31,1°C helmikuussa, 26,6°C heinäkuussa; Manaus 34,1°C syyskuussa; Cuiabá 31,8°C kesäkuussa, 35,6°C syyskuussa; Florianópolis 29,4°C tammikuussa, 29,5°C helmikuussa, 21,1°C heinäkuussa; Rio Alto da Boa Vista 24,1–24,6°C kesäkuusta elokuuhun ja 25,0°C toukokuussa; São Paulo 23,4°C toukokuussa, 24,5°C elokuussa."
   },
   {
-   "label": "WMO ja Instituto Nacional de Meteorologia",
-   "supports": "Rio de Janeiron kuukausittaiset sade- ja lämpötilanormaalit vuosilta 1961–1990."
+   "label": "INMET: ilmastonormaalit 1991–2020, keskimääräinen alin lämpötila",
+   "supports": "Päivän alin keskilämpötila, São Paulo Mirante de Santana: 13,5°C kesäkuussa, 12,8°C heinäkuussa."
   },
   {
-   "label": "Instituto Nacional de Meteorologia (INMET)",
-   "supports": "Salvadorin kuukausittaiset sade- ja lämpötilanormaalit vuosilta 1991–2020."
+   "label": "Yhdistyneen kuningaskunnan ulko-, kansainyhteisö- ja kehitysministeriö (FCDO): Brasilian turvallisuus",
+   "supports": "Sadekausi marraskuusta maaliskuuhun etelässä ja kaakossa (Rio de Janeiro mukaan lukien) ja huhtikuusta heinäkuuhun koillisessa; rankkasade ja tulvat mahdollisia näiden kausien ulkopuolella millä tahansa alueella; äkkitulvat ja maanvyörymät yleisiä siellä, missä vuoret ovat lähellä rannikkoa; rankkasade häiritsee infrastruktuuria, erityisesti maaseudulla; voimakkaan El Niñon odotetaan alkavan loppuvuodesta 2026 ja jatkuvan alkuvuoteen 2027, ja se tuo rankkasateita, tulvia ja maanvyörymiä Etelä-Brasiliaan sekä kuivuutta, korkeita lämpötiloja ja maastopaloja pohjoiseen ja koilliseen; metsäpalot yleisiä toukokuusta syyskuuhun, erityisesti heinä- ja elokuussa."
   },
   {
-   "label": "Instituto Nacional de Meteorologia (INMET)",
-   "supports": "São Paulon kuukausittaiset sade- ja lämpötilanormaalit vuosilta 1991–2020."
+   "label": "Ibram: Rosário-juhla, Museu de Arte Sacra de Paraty",
+   "supports": "Nossa Senhora do Rosário e São Benedito -juhla pidetään joka marraskuu Paratyn historiallisessa keskustassa messujen, kulkueiden ja afrikkalaista alkuperää olevien tanssien kera."
   },
   {
-   "label": "Unescon maailmanperintökeskus",
-   "supports": "Maranhãon rannikkodyynit, sadeveden täyttämät kausilaguunit ja ekosysteemit."
+   "label": "Salvadorin kaupungin matkailu: kesän 2027 juhlakalenteri",
+   "supports": "Ohjelma 4. joulukuuta 2026–10. helmikuuta 2027: Virada Salvador 30. joulukuuta–3. tammikuuta; Lavagem do Bonfim 14. tammikuuta; Iemanjá 2. helmikuuta; karnevaali 4.–9. helmikuuta 2027; tuhkakeskiviikon Arrastão 10. helmikuuta."
   },
   {
-   "label": "LIESA",
-   "supports": "Grupo Especialin kolme virallista kilpailuiltaa vuonna 2027 ja mestariparaatin päivä."
+   "label": "ICMBio: Plano de Uso Público, PARNA dos Lençóis Maranhenses",
+   "supports": "Kansallisesti kävijähuippu on joulu- ja tammikuu (kesä- ja koululomat); puistossa huippu on heinäkuu (myös koululomat), koska maisema on kauneimmillaan toukokuusta alkaen laguunien ollessa täynnä ja sään vakaana; kausi jatkuu syys- ja lokakuuhun leijalautailijat tuovien tuulten kanssa."
   },
   {
-   "label": "Brasilian matkailuministeriö ja ICMBio",
-   "supports": "Kansallispuiston venematkojen pituudet, ennakkolupa, lähtöpaikat ja touko–syyskuun vierailukausi."
+   "label": "UNESCOn aineeton kulttuuriperintö: Bumba-meu-boi Maranhãosta",
+   "supports": "Rituaalinen musiikin, tanssin ja esityksen harjoittaminen, jonka keskiössä on härkä; kirjailtu härännahka ja puvut; juhlasykli, joka huipentuu kesäkuun lopussa."
   },
   {
-   "label": "Embratur",
-   "supports": "Atinsin ympäristön laguunikausi kesä–syyskuussa. Kylä sijaitsee Preguiçasjoen suulla."
+   "label": "Anavilhanas Jungle Lodge: hinnat ja ehdot",
+   "supports": "Rio Negron vedenkorkeus vaihtelee yli 11 metriä vuodessa; maaliskuusta alkaen nouseva vesi tulvii matalan metsän (igapó); syyskuun tienoilla joki on matalimmillaan ja valkohiekkaisia rantoja ilmestyy saariston varrelle."
   },
   {
-   "label": "Pousada Piuval – reitti Poconéen",
-   "supports": "Pohjoisen Pantanalin majapaikka kuvaa saapumisen Cuiabásta."
+   "label": "ICMBio: Pantanal Matogrossense -kansallispuiston vierailu",
+   "supports": "Paras kausi toukokuusta syyskuuhun, jolloin sataa vähemmän ja eläinten havainnointi paranee veden laskiessa toukokuusta alkaen; sateet lokakuusta huhtikuuhun, tammi- ja helmikuu sateisimmat; joulukuusta alkaen paljon hyttysiä, kova kuumuus ja Transpantaneira lähes kulkukelvoton, mikä vaikeuttaa pääsyä Porto Jofreen."
+  },
+  {
+   "label": "Jaguar Experience: usein kysytyt kysymykset",
+   "supports": "Paras aika jaguaareille heinäkuusta lokakuuhun kuivalla kaudella, kun joet laskevat ja jaguaarit tulevat rannoille metsästämään; joulukuusta maaliskuuhun vihreää, täynnä lintuja ja halvempaa, mutta jotkin tiet vaikeita ja jaguaareja vaikeampi nähdä."
+  },
+  {
+   "label": "Urbia+Cataratas: kävelysilta tilapäisesti suljettu (26. marraskuuta 2026)",
+   "supports": "Kävelysilta suljettiin varotoimena kello 08.00 alkaen 26. marraskuuta 2026; virtaama yli 9,5 miljoonaa litraa sekunnissa, kun historiallinen keskiarvo on noin 1,5 miljoonaa; polku ja tärkeimmät näköalapaikat auki."
+  },
+  {
+   "label": "Urbia+Cataratas: vuotuinen kävijäennätys",
+   "supports": "2 miljoonaa kävijää saavutettiin 21. marraskuuta 2026 mustan tietoisuuden arkipyhän aikana; vuosina 2019 ja 2025 vasta joulun tienoilla."
+  },
+  {
+   "label": "Matkailuministeriö: valaiden katselu",
+   "supports": "Eteläiset oikeanvalaat tulevat lähelle rantaa hoitamaan vasikoitaan matalassa vedessä ja ovat nähtävissä maalta; pääalue on Baleia Francan suojelualue (Imbituba, Garopaba, Laguna) Santa Catarinassa; kausi heinäkuusta marraskuuhun, huippu elokuusta lokakuuhun."
+  },
+  {
+   "label": "LIESA: Rion karnevaali 2027, jäljellä olevat liput (1. joulukuuta 2026)",
+   "supports": "Rion karnevaali 2027 7., 8. ja 9. helmikuuta, kuusi parasta sambakoulua palaa 13. helmikuuta; erikoiskatsomot ja sektorin 12 tuolit R$250 illalta (R$125 puoleen hintaan)."
+  },
+  {
+   "label": "FIFA: Naisten jalkapallon MM-kisat Brasilia 2027",
+   "supports": "Turnaus 24. kesäkuuta–25. heinäkuuta 2027 kahdeksassa isäntäkaupungissa: Belo Horizonte, Brasília, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador ja São Paulo."
+  },
+  {
+   "label": "FIFA: avausottelu ja finaali Maracanãssa",
+   "supports": "Avausottelu 24. kesäkuuta ja finaali 25. heinäkuuta 2027 Estádio do Maracanãssa, Rio de Janeirossa."
+  },
+  {
+   "label": "Salvadorin kaupungin matkailu: naisten jalkapallon MM-kisojen lipunmyynti",
+   "supports": "Ensimmäinen myyntivaihe 1.–8. joulukuuta 2026 vain osoitteessa FIFA.com/tickets; usean ottelun paketit kategorian 3 lipuilla alkaen R$30 ottelulta; loppuarvonta 11. joulukuuta 2026, jonka jälkeen otteluohjelma ja aloitusajat vahvistetaan."
+  },
+  {
+   "label": "Joinvillen kunta: vuoden 2027 vapaapäiväkalenteri",
+   "supports": "Vuoden 2027 päivämäärät liittovaltion lain mukaan: 1. tammikuuta, pitkäperjantai 26. maaliskuuta, 21. huhtikuuta, 1. toukokuuta, 7. syyskuuta, 12. lokakuuta, 2. marraskuuta, 15. marraskuuta, 20. marraskuuta ja 25. joulukuuta; karnevaali 8.–9. helmikuuta ja Corpus Christi 27. toukokuuta."
+  },
+  {
+   "label": "Portal Amazônia: Festival de Parintins 2027 -liput",
+   "supports": "Vuoden 2027 festivaalin ensimmäinen ilta on 25. kesäkuuta 2027."
+  },
+  {
+   "label": "INMET: ilmastonormaalit 1991–2020, päivät, joina sataa vähintään 1 mm",
+   "supports": "Päivät kuukaudessa, joina sataa vähintään 1 mm, 1991–2020: Rio de Janeiro Alto da Boa Vista 83007 kesäkuu 8, heinäkuu 8, elokuu 9, marraskuu 13, joulukuu 12; São Paulo Mirante de Santana 83781 tammikuu 17, kesäkuu 5, heinäkuu 4, elokuu 4."
+  },
+  {
+   "label": "INMET: ilmastonormaalit 1991–2020, päivät, joina ylin lämpötila on vähintään 30°C",
+   "supports": "Päivät kuukaudessa, joina ylin lämpötila on vähintään 30°C, Rio de Janeiro Alto da Boa Vista 83007: tammikuu 18, helmikuu 19, kesäkuu 1, heinäkuu 1, elokuu 2, marraskuu 8, joulukuu 14."
+  },
+  {
+   "label": "IstoÉ Dinheiro: pankit karnevaalina, Febrabanin mukaan",
+   "supports": "Karnevaali 2026 (Febraban): pankit kiinni karnevaalin maanantaina ja tiistaina, avautuvat uudelleen tuhkakeskiviikkona kello 12.00 Brasílian aikaa; ei pankkien välistä selvitystä (TED); Pix toimii 24 tuntia vuorokaudessa joka päivä, arkipyhät mukaan lukien; pankkiautomaatit ja pankkisovellukset toimivat normaalisti."
   }
  ],
  "airport": {
-  "name": "São Paulon Guarulhosin kansainvälinen lentoasema"
+  "name": "São Paulo/Guarulhosin kansainvälinen lentokenttä"
  },
  "photos": {
   "best-time-brazil-1": {
-   "alt": "Pilviä heijastuu kausiluonteisesta laguunista Lençóis Maranhensesissa",
-   "caption": "Pilviä heijastuu kausiluonteisesta laguunista Lençóis Maranhensesissa."
+   "alt": "Pilvet heijastuvat Lençóis Maranhensesin kausiluonteisessa laguunissa",
+   "caption": "Pilvet heijastuvat Lençóis Maranhensesin kausiluonteisessa laguunissa."
   },
   "best-time-brazil-2": {
-   "alt": "Aamuvaloa tuulen muovaamalla dyynillä Maranhãossa",
-   "caption": "Aamuvaloa tuulen muovaamalla dyynillä Maranhãossa."
+   "alt": "Aamuvalo tuulen muovaamalla dyynillä Maranhãossa",
+   "caption": "Aamuvalo tuulen muovaamalla dyynillä Maranhãossa."
   },
   "best-time-brazil-3": {
-   "alt": "Pilvi Sokeritoppavuoren ja Guanabaranlahden yllä",
-   "caption": "Pilvi Sokeritoppavuoren ja Guanabaranlahden yllä."
+   "alt": "Pilvi Sokeritopan ja Guanabaran lahden yllä",
+   "caption": "Pilvi Sokeritopan ja Guanabaran lahden yllä."
   },
   "best-time-brazil-4": {
-   "alt": "Aurinko puun takana Pantanalissa",
-   "caption": "Aurinko puun takana Pantanalissa."
+   "alt": "Aurinko puun takana Pantanalilla",
+   "caption": "Aurinko puun takana Pantanalilla."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5"
  }
 }

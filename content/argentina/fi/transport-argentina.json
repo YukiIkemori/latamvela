@@ -1,143 +1,375 @@
 {
- "lang": "fi",
- "source": "transport-argentina",
- "sourceModifiedAt": "2026-11-30",
- "name": "Liikkuminen Argentiinassa",
- "province": "Buenos Aires",
- "title": "Argentiina bussilla, junalla ja lentäen: varaa aikaa vaihtoihin",
- "description": "Suunnittele yhteydet Ezeizan tai Aeroparquen kautta, vertaa Mendozan bussia lentoon ja varaa aikaa Chilen rajanylitykseen.",
- "searchIntent": "Matkaopas: liikkuminen Argentiinassa",
- "intro": "Lippuun merkitty kaupunki ei aina kerro kohtaamispaikkaa. Buenos Airesissa on lentoasemien välinen kuljetus, Mendozan busseissa eri istuinluokkia ja Andien ylitys riippuu solan tilanteesta. Sovita ensin yhteen saapumis- ja lähtöpaikat ja vertaa vasta sitten hintoja.",
- "answer": "Varaa lyhyellä reitillä Buenos Airesin ja Mendozan välisille bussimatkoille omat matkapäivät. Liikennöitsijä arvioi menomatkan kestoksi noin 14 tuntia. Buenos Airesissa pelkkään Tienda Leónin maantiekuljetukseen Ezeizan ja Aeroparquen välillä kuluu arvion mukaan 1 tunti 20 minuuttia.",
- "duration": "Varaa bussille Buenos Airesista Mendozaan oma matkapäivä",
- "base": "Buenos Aires, Mendoza ja pohjoinen Patagonia",
- "season": "Tarkista Cristo Redentorin solan tilanne ennen matkaa Mendozasta Chileen.",
- "keywords": [
-  "Liikkuminen Argentiinassa",
-  "matka Argentiinaan",
-  "Buenos Airesin lentoasemien välinen kuljetus"
- ],
- "sections": [
-  {
-   "title": "Ezeiza vai Aeroparque?",
-   "paragraphs": [
-    "Jos seuraavan lentoaseman koodi vaihtuu EZE:stä AEP:hen, matkustajien ja matkatavaroidenkin on vaihdettava lentoasemaa. Saavu paikalle 15 minuuttia ennen valitsemasi Tienda Leónin lentoasemien välisen bussin lähtöä. Kanada neuvoo käyttämään Ezeizassa vain tuloalueen virallisen taksitolpan virallisesti merkittyjä takseja. Kaupungissa Britannia suosittelee tilaamaan taksin etukäteen aina kun mahdollista. Jos pysäytät taksin kadulla, valitse vain radiotaksi, jonka ovissa on yhtiön tunnus. Varaa kuljetus siihen suuntaan, johon oikeasti matkustat.",
-    "Kaupunkivierailua varten Tienda León ilmoittaa Ezeizan ja Terminal Pellegrinin väliseksi matka-ajaksi tunnin ja hinnaksi ennen verkkotarjouksia 20 000 ARS henkilöltä suuntaansa. Aeroparquen ja Terminal Pellegrinin välillä ilmoitettu aika on 30 minuuttia ja hinta 9 000 ARS suuntaansa. Huomioi liikenne ja viimeinen osuus hotellille. Yhtiö mainostaa myös verkkotarjouksia, vastaavasti 16 500 ARS ja 7 500 ARS."
-   ]
+  "lang": "fi",
+  "source": "transport-argentina",
+  "sourceModifiedAt": "2026-12-05",
+  "name": "Liikkuminen Argentiinassa",
+  "province": "Buenos Aires",
+  "title": "Argentiina bussilla, junalla ja lentäen: varaa aikaa vaihtoihin",
+  "description": "Liiku Argentiinassa: Buenos Airesin lentoasemat, lähimaksu kaupungissa, kotimaanlennot, kaukobussit, lautat Uruguayhin ja rajanylitykset Chileen ja Brasiliaan.",
+  "searchIntent": "Matkaopas: liikkuminen Argentiinassa",
+  "intro": "Argentiina on liian pitkä ylitettäväksi maanteitse lyhyellä matkalla: Mendoza on 1 050 km:n päässä Buenos Airesista, Salta 1 510 km ja Ushuaia 3 228 km. Useimmat matkailijat lentävät alueelta toiselle ja jättävät bussit lyhyemmille osuuksille, kuten El Calafatesta El Chalténiin. ",
+  "answer": "Lennä alueelta toiselle Buenos Airesin keskustan Aeroparquesta: Mendozaan on noin kaksi tuntia, Iguazúun 1 tunti 55 minuuttia, Saltaan 2 tuntia 15 minuuttia ja El Calafateen 3 tuntia 20 minuuttia, suoralla lennolla Aerolíneas Argentinasilla ja JetSMARTilla. Varaa nuo lennot ensin ja vasta sitten huoneet. Pitkän matkan lennot laskeutuvat Ezeizaan, 22 km:n päähän: Tienda Leónin bussi kaupunkipäätteelleen kestää noin tunnin ja maksaa verkosta ostettuna **ARS 16 500**, ja lentoasemien välinen kuljetus kestää 1 tunnin 20 minuuttia, joten nuku yö kaupungissa kansainvälisen ja kotimaanlennon välillä. Pääkaupungissa voit maksaa lähimaksukortilla (Visa tai Mastercard) busseissa ja subten porteilla. Patagoniassa bussit yhdistävät El Calafaten ja El Chalténin noin kolmessa tunnissa hintaan **ARS 70 000** yhteen suuntaan.",
+  "duration": "Lennä alueelta toiselle; jätä yksi yö Buenos Airesiin kansainvälisen ja kotimaanlennon väliin",
+  "base": "Buenos Aires (Ezeiza ja Aeroparque), lennot Mendozaan, Iguazúun, Saltaan, Barilochelle ja Patagoniaan",
+  "season": "Lumi sulkee Andien solat Chileen usein touko–syyskuussa; Route 40:n bussi El Chalténin ja Barilochen välillä liikennöi lokakuusta huhtikuuhun.",
+  "keywords": [
+    "Liikkuminen Argentiinassa",
+    "matka Argentiinaan",
+    "Buenos Airesin lentoasemien välinen kuljetus"
+  ],
+  "sections": [
+    {
+      "title": "Ezeiza vai Aeroparque: saapuminen ja lentoasemien vaihto",
+      "paragraphs": [
+        "Buenos Airesissa on kaksi lentoasemaa, ja lipussasi oleva koodi kertoo, kumpaa käytät. Ezeiza (EZE), 22 km:n päässä keskustasta, ottaa vastaan pitkän matkan lennot. Aeroparque Jorge Newbery (AEP), Avenida Rafael Obligadon varrella Río de la Platan rannalla ja 2 km:n päässä keskustasta, hoitaa kotimaanlennot ja Uruguayn-lennot. Kun ulkomailta saapuminen yhdistetään lentoon Mendozaan tai Iguazúun, joutuu yleensä vaihtamaan lentoasemaa, ja yö kaupungissa välissä on parempi kuin saman päivän jatkoyhteys, koska lentojen myöhästymiset ja lakot ovat tavallisia.",
+        "Tienda León liikennöi lentoasemabusseja Terminal Pellegrinistä osoitteessa Pellegrini 971; verkkohinta on alempi kuin listahinta:",
+        "| Bussi | Aika | Listahinta | Verkkohinta |\n| --- | --- | ---: | ---: |\n| Ezeiza – Terminal Pellegrini | noin 1 h | ARS 20 000 | ARS 16 500 |\n| Aeroparque – Terminal Pellegrini | noin 30 min | ARS 9 000 | ARS 7 500 |\n| Ezeiza – Aeroparque | noin 1 h 20 min | ARS 22 000 | ARS 17 000 |",
+        "Ajat kattavat vain tieosuuden; Pellegrinistä pääset huoneeseesi lyhyellä taksimatkalla. Ezeizassa on myös virallinen taksiasema saapuvien hallissa, ja Uber ja Cabify toimivat molemmilta lentoasemilta."
+      ]
+    },
+    {
+      "title": "Buenos Airesin ympärillä: SUBE, lähimaksukortit, subte ja taksit",
+      "paragraphs": [
+        "Subte (metro), kaupungin bussit (colectivot) ja lähijunat kulkevat SUBE-kortilla, ladattavalla kortilla, joka maksaa ARS 1 500 Punto SUBE -kioskeissa (SUBE-sovellus löytää lähimmän), asiakaspalvelupisteissä ja verkossa. Kortitta pärjää myös. Jokaisessa pääkaupunkiseudun bussissa ja jokaisessa muualla olevassa bussissa, joka käyttää SUBEa, voi maksaa lähimaksulla Visalla tai Mastercardilla, myös ulkomailla myönnetyllä, tai NFC-puhelimella: kerro kuljettajalle määränpääsi ja napauta sitten lukijaa. Lähimaksukortti maksaa rekisteröidyn SUBE-kortin hinnan, eli alemman hinnan, ilman rekisteröintiä, ja päivän matkat näkyvät yhtenä veloituksena. Subten kaikilla asemilla on lähimaksukorteille merkityt portit.",
+        "Hinnat riippuvat siitä, kuka linjaa liikennöi, ja busseissa siitä, kuinka pitkän matkan ajat. Pääkaupunkiseudun hinnat lyhimmille matkoille:",
+        "| Matka | Rekisteröity SUBE | Rekisteröimätön SUBE |\n| --- | ---: | ---: |\n| Kaupungin bussi, enintään 3 km | ARS 996,60 | ARS 1 584,59 |\n| Provinssin bussi, enintään 3 km | ARS 1 348,71 | ARS 2 697,42 |\n| Valtakunnallinen bussi, enintään 3 km | ARS 742,81 | ARS 1 485,62 |\n| Lähijuna, vyöhyke 1 | ARS 450 | ARS 900 |\n| Subte, kuukauden matkat 1–20 | ARS 1 966 | ARS 2 536,14 |",
+        "Subte aukeaa arkisin klo 5.30, lauantaisin klo 6.00 sekä sunnuntaisin ja pyhäpäivinä klo 8.00; viimeiset junat lähtevät noin klo 22.00 ja 0.20 välillä linjasta ja päivästä riippuen, aikaisimmin sunnuntaisin ja pyhäpäivinä.",
+        "Musta-keltaisia takseja voi pysäyttää kadulta, ja kaupungilla on oma taksisovelluksensa. Taksit kulkevat mittarilla: ARS 2 550 perusmaksu ja ARS 255 joka 200 metriltä, sitten ARS 3 100 ja ARS 310 1. helmikuuta 2027 alkaen, ja klo 22.00–6.00 hinta on 20 % korkeampi. Tilaa taksi tai auto puhelimella tai sovelluksella aina kun voit, varsinkin pimeän jälkeen; kadulta ota vain radiotaksi, jonka ovissa on yhtiön logo, ja maksa tasarahalla, koska jotkut kuljettajat vaihtavat hyvän setelin väärennettyyn."
+      ]
+    },
+    {
+      "title": "Kotimaanlennot ja ensimmäinen kyyti perillä",
+      "paragraphs": [
+        "Aerolíneas Argentinas ja JetSMART lentävät suoraan Buenos Airesista alueille, jotka useimpiin ensimmäisiin matkoihin kuuluvat, ja useimmat kotimaanlennot käyttävät Aeroparquea. Aerolíneas Argentinasin Promo- ja Base-hintoihin kuuluu 4. toukokuuta 2026 alkaen vain enintään 3 kg:n henkilökohtainen käsimatkatavara, kun taas korkeammat hinnat lisäävät 8 kg:n matkalaukun ohjaamoon, joten vertaa hintoja tarvitsemiesi laukkujen kanssa.",
+        "Keskimääräiset suorien lentojen ajat Buenos Airesista, KAYAKin tyypilliset meno-paluuhinnat 2. joulukuuta 2026 tekemällämme tarkistuksella ja ensimmäinen kyyti toisessa päässä:",
+        "| Lennä kohteeseen | Suora lento | Tyypillinen meno-paluu | Lentoasemalta |\n| --- | --- | ---: | --- |\n| Mendoza (MDZ) | noin 2 h | USD 87–181 | yksityisauto keskustan hotelliin hintaan alkaen ARS 34 900 enintään kolmelle |\n| Puerto Iguazú (IGR) | noin 1 h 55 min | USD 94–183 | taksit, remisit ja kuljetusyritykset; Río Uruguayn bussit kulkevat kaupungin terminaalista putouksille 20 minuutin välein |\n| Salta (SLA) | noin 2 h 15 min | USD 100–212 | Balutin bussit Saltasta Jujuyyn, Purmamarcaan, Tilcaraan ja Humahuacaan |\n| Bariloche (BRC) | noin 2 h 24 min | USD 110–215 | Mi Busin linja 72 keskustaan, ARS 7 144,09 |\n| El Calafate (FTE) | noin 3 h 20 min | USD 195–389 | lentoasema 22 km:n päässä kaupungista; Chaltén Travelin kuljetus hotelliisi ARS 14 000 henkilöltä |\n| Ushuaia (USH) | noin 3 h 40 min | USD 184–346 | lentoasema 5 km:n päässä kaupungista, ei julkista liikennettä: ota taksi tai remís |",
+        "El Calafatesta ja Ushuaiasta on suora lentoyhteys, noin 1 tunti 20 minuuttia, tyypillisesti USD 206–361 meno-paluu; bussi lähtee Ushuaiasta klo 3.00 ja saapuu El Calafateen vasta seuraavana päivänä Chilen ja Río Gallegosin kautta. [Matkabudjettioppaassamme](argentina/argentina-trip-cost) on hinnoiteltu päivätty meno-paluu Mendozaan veroineen."
+      ]
+    },
+    {
+      "title": "Kaukobussit: Retiron terminaali, istuinluokat ja yöbussimatkat",
+      "paragraphs": [
+        "Argentiinan kaukobussit ovat ilmastoituja ja mukavia, ja Buenos Airesissa ne lähtevät Retiron bussiterminaalista. Yöbussissa istuinluokalla on väliä: Andesmarin semi-cama-istuimet kallistuvat 140 asteeseen ja ejecutivo-istuimet 160 asteeseen, joten tarkista jokaisen lähdön luokka ennen ostamista.",
+        "Matka Buenos Airesista Mendozaan, 1 050 km tietä pitkin, kestää noin 14 tuntia, ja Vía Barilochen bussit Retirosta kattavat 1 580 km Barilochelle arviolta 24 tunnissa. Puerto Iguazún bussiterminaali vastaanottaa busseja ympäri maata. Luoteessa Balut yhdistää Saltan San Salvador de Jujuyhin ja Quebrada de Humahuacaan aina La Quiacaan asti; [Salta ja Jujuy -oppaassamme](argentina/salta-and-jujuy) on reitti laaksoa ylös.",
+        "Pidä arvoesineet mukanasi, älä ylähyllyillä. Retirossa on oltava varovainen: bussiterminaalin ympärillä on paljon pikkurikollisuutta, ja Ranska varoittaa jyrkästi Retiron aseman ympäristöstä yöllä, joten ota taksi tai sovellusauto terminaalin ovelle äläkä valitse lähtöä, joka jättää sinut odottamaan sinne myöhään. Taskuvarkaita on usein myös Mendozan bussiterminaalissa."
+      ]
+    },
+    {
+      "title": "Patagonia: jäätikköbussit, Route 40 ja tie Ushuaiaan",
+      "paragraphs": [
+        "El Calafate ja El Chaltén ovat 220 km:n päässä toisistaan asfaltoitua tietä pitkin, ja kolme yhtiötä liikennöi niiden välillä bussein hintaan ARS 70 000 yhteen suuntaan, noin kolme tuntia. El Calafatesta Chaltén Travel lähtee klo 8.00, 11.00, 15.00 ja 18.00 ja pysähtyy lentoasemalla 20 minuuttia myöhemmin; Cal-Tur lähtee klo 8.00 ja 18.00 lentoaseman kautta ja Taqsa klo 8.00, 10.00, 12.30, 16.30 ja 18.00. Taqsa antaa alennuksen käteismaksusta luukullaan. [El Chaltén -oppaassamme](argentina/el-chalten) on polut.",
+        "Taqsa liikennöi myös El Calafatesta Río Gallegosiin joka päivä klo 3.00, 11.30 ja 15.00 (ARS 55 000) ja Chilen Puerto Natalesiin, Torres del Painen tukikohtaan, joka päivä klo 11.45 (ARS 75 000). Lokakuusta huhtikuuhun bussit kulkevat Route 40:tä pohjoiseen Barilochelle, 1 392 km:n päähän; Taqsan bussi lähtee El Chalténiin perjantaisin klo 13.00 hintaan ARS 320 000.",
+        "Ushuaia sijaitsee Tulimaalla, ja sinne vievä tie poistuu Argentiinasta kahdesti: noin 60 km Río Gallegosista Integración Australin rajalle, noin 100 km Chilen halki puolen tunnin lautalle Punta Delgadassa, noin 120 km San Sebastiánin rajalle ja vielä 293 km Ushuaiaan. Migraciones pitää molemmat rajanylityspaikat avoinna klo 8.00–22.00, ja pilaantuvaa ruokaa ei saa tuoda rajan yli. Taqsan perjantaibussi Río Gallegosista lähtee klo 8.00 (ARS 130 000); Ushuaiasta Taqsa ja Marga lähtevät tiistaista lauantaihin klo 3.00 El Calafateen Río Gallegosin kautta hintaan ARS 175 000."
+      ]
+    },
+    {
+      "title": "Junat: yksi kaukoliikennelinja ja maisemajunat",
+      "paragraphs": [
+        "Argentiinan harvat jäljellä olevat kaukojunayhteydet ovat vanhentuneita ja sopivat vain matkailijoille, joilla on paljon aikaa. Ainoa, jota matkailija saattaa käyttää, on viikoittainen Tren Patagónico Viedman, Atlantin rannalla 960 km:n päässä Buenos Airesista, ja Barilochen välillä: se lähtee Viedmasta perjantaisin klo 17.00 ja saapuu Barilochelle lauantaisin klo 12.10, ja paluumatkalla lähtee sunnuntaisin klo 17.00 ja saapuu Viedmaan maanantaisin klo 12.20. Pullman-paikka maksaa ulkomaalaiselle ARS 138 820 tammi–helmikuun hinnaston mukaan.",
+        "Muut rautatiet ovat retkiä. Tren a las Nubes on bussi–juna–bussi-päivä Saltasta: bussi nousee San Antonio de los Cobresiin, 3 775 m:n korkeuteen, ja juna jatkaa La Polvorillan viaduktille, yli 4 200 m:n korkeuteen merenpinnasta, ja ulkomaisille matkailijoille hinta on ARS 267 000 tammi–maaliskuussa 2027. Tren del Fin del Mundo jäljittelee Ushuaian vankilaa palvelleen radan viimeistä osuutta ja kulkee 7 km Tierra del Fuegon kansallispuistoon, jonka pääsylippu tarvitaan lisäksi, asemaltaan 8 km:n päässä kaupungista, noin 1 tunnin 45 minuutin meno-paluumatkana, lähtöinä klo 9.30, 12.00 ja 15.00 syyskuusta huhtikuuhun. Iguazússa metsäjuna kuuluu puiston lippuun; katso [Puerto Iguazú -oppaamme](argentina/puerto-iguazu)."
+      ]
+    },
+    {
+      "title": "Rajanylitys Uruguayhin, Brasiliaan ja Chileen",
+      "paragraphs": [
+        "**Uruguay lautalla.** Colonia del Sacramento, Río de la Platan toisella puolella, sopii päiväretkeksi Barrio Históricon vuoksi: se on kivetty vanha kaupunginosa kaupungissa, josta Espanja ja Portugali ovat aikoinaan taistelleet, ja UNESCO:n maailmanperintökohde vuodesta 1995. Colonia Express lähtee osoitteesta Avenida Elvira Rawson de Dellepiane 155, Puerto Madero Surista, Coloniaan 1 tunnissa 15 minuutissa, viidestä seitsemään kertaa päivässä, yleensä klo 7.30 tai 8.00 alkaen klo 20.00 asti, joulukuun 2026 – toukokuun 2027 aikataulunsa mukaan; viimeinen vene takaisin lähtee Coloniasta yleensä klo 20.15. Sen päivämatkat meno-paluuna alkavat hinnasta ARS 93 773 välipalan kera, meno klo 12.30 ja paluu klo 20.15; Montevideo on vene plus jatkobussi, yhteensä 3 tuntia 30 minuuttia. Buquebus lähtee omalta terminaaliltaan satamassa Coloniaan ja myy Montevideon ja Punta del Esten matkoja. Migraciones hoitaa Argentiinan maastapoistumistarkastuksen molemmissa terminaaleissa.",
+        "**Brasilia Iguazússa.** Tancredo Nevesin silta yhdistää Puerto Iguazún ja Foz do Iguaçun, ja Migraciones miehittää Argentiinan puolen 24 tuntia vuorokaudessa; ylitä taksilla, remísillä tai autolla. Ylitä päivällä; [terveys- ja turvallisuusoppaassamme](argentina/health-and-safety-argentina) on hallituksen neuvot yöllisistä ylityksistä ja Foz do Iguaçusta.",
+        "**Chileen Mendozasta.** Route 7 nousee Cristo Redentorin tunneliin yli 3 000 metrin korkeuteen ja jatkuu Chilessä Route 60:nä; Santiago on noin kolmen tunnin päässä ylityspaikan jälkeen. Molemmat maat tarkastavat matkustajat yhdessä Los Horconesissa, Argentiinan puolella. Chilen matkailuviranomainen kertoo, että ylityspaikka on auki 24 tuntia kesällä mutta talvella vain klo 8.00–20.00, samat ajat kuin Migraciones ilmoittaa omalle asemalleen, joten suunnittele ylittäväsi päivällä; Andesmar myy bussilippuja Mendozasta Santiagoon. Lumi sulkee tämän solan ja muut Chileen vievät solat usein touko–syyskuussa: lue tilasivu matkapäivän aamuna ja jätä varapäivä ennen Santiagosta lähtevää lentoa.",
+        "**Chileen pohjoisesta ja järvialueelta.** Andesmar myy bussilippuja Saltasta ja Jujuysta San Pedro de Atacamaan Jaman solan kautta, jossa on henkilökuntaa klo 8.00–18.00. Barilochesta Cruce Andino ylittää rajan Puerto Varasiin ympäri vuoden bussilla ja veneellä Nahuel Huapin, Fríasin ja Todos los Santosin järvien yli, kansallispuistojen läpi molemmilla puolilla: noin 12 tuntia yhteen suuntaan hintaan USD 355 operaattorin muiden kansallisuuksien hinnalla, tai yöpymisellä Peullassa tai Puerto Blestissä hintaan alkaen USD 439 henkilöltä kahden hengen huoneessa. Argentiinassa vuokrattu auto saa mennä Chileen vain vuokrausyhtiön luvalla; [maahantulo-oppaassa](argentina/entry-argentina) on tämä ja kunkin maan maahantulosäännöt."
+      ]
+    },
+    {
+      "title": "Ajaminen: paperit, yöllä kulkevat tiet ja pitkät välimatkat",
+      "paragraphs": [
+        "Vuokra-auto kannattaa siellä, missä bussiyhteydet harvenevat, kuten Quebrada de Humahuacassa. Pidä mukana kansainvälinen ajokortti ajokorttisi lisäksi; brittiläiset kuljettajat tarvitsevat vuoden 1949 version, joka ostetaan Britanniassa ennen lähtöä. Autossa on oltava varoituskolmio, sammutin, heijastinliivi ja ensiapupakkaus, poliisin tarkastuksia on usein, ja polttoaine voi loppua joskus syrjäisillä alueilla. Vialidad Nacional julkaisee tieolosuhteet.",
+        "Aja päivänvalossa. Tieliikenneonnettomuudet ovat Argentiinan suurin vaara, ja maassa on yksi maailman korkeimmista tieliikennekuolemien määristä, ja Ranska neuvoo välttämään yöllä ajamista kaikkialla maassa. Onnettomuuden jälkeen paikan päällä ei täytetä raporttia: kuljettajat vaihtavat vakuutusyhtiöidensä tiedot. Varkaudet vuokra-autoista ovat yleisiä, Barilochessa varsinkin.",
+        "Kun ajat etelään Patagoniaan, ohitat SENASAn tarkastuspisteitä, jotka takavarikoivat tuoreita hedelmiä ja todistamattomia eläintuotteita; [maahantulo-oppaassa](argentina/entry-argentina) luetellaan, mitä ei saa tuoda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Mitä Buenos Airesin lentoasemaa kotimaanlennot käyttävät?",
+      "a": "Aeroparque Jorge Newberyä, 2 km:n päässä keskustasta; pitkän matkan lennot laskeutuvat Ezeizaan, 22 km:n päähän. Tienda Leónin bussi niiden välillä kestää noin 1 tunnin 20 minuuttia (ARS 17 000 verkosta ostettuna)."
+    },
+    {
+      "q": "Voinko maksaa busseissa Buenos Airesissa omalla pankkikortillani?",
+      "a": "Kyllä. Jokainen pääkaupunkiseudun bussi hyväksyy lähimaksulla Visa- ja Mastercard-kortit, myös ulkomaiset, rekisteröidyn SUBE-kortin hinnalla, ja subten asemilla on niitä varten merkityt portit. SUBE-kortti maksaa ARS 1 500."
+    },
+    {
+      "q": "Kuinka kauan bussimatka Buenos Airesista Mendozaan kestää?",
+      "a": "Noin 14 tuntia 1 050 km:n matkalla, kun lentäen menee noin kaksi tuntia tyypillisellä USD 87–181 meno-paluuhinnalla. Valitse istuinluokka ostamallesi lähdölle."
+    },
+    {
+      "q": "Miten pääsen El Calafatesta El Chalténiin?",
+      "a": "Bussilla El Calafaten bussiterminaalista Chaltén Travelin, Cal-Turin tai Taqsan kyydillä: noin kolme tuntia ja ARS 70 000 yhteen suuntaan. Chaltén Travel ja Cal-Tur pysähtyvät lentoasemalla."
+    },
+    {
+      "q": "Miten pääsen Buenos Airesista Uruguayhin?",
+      "a": "Lautalla: Colonia Express pääsee Colonia del Sacramentoon 1 tunnissa 15 minuutissa, päivämatkat meno-paluuna alkaen ARS 93 773, ja myy Montevideon jatkobussin kanssa, yhteensä 3 tuntia 30 minuuttia; Buquebus lähtee omalta terminaaliltaan. Argentiinan maastapoistumistarkastus tehdään terminaalissa."
+    },
+    {
+      "q": "Voinko ottaa bussin Mendozasta Santiago de Chileen?",
+      "a": "Kyllä, Andesmar myy bussilippuja Cristo Redentorin solan yli, jossa molemmat maat tarkastavat matkustajat Los Horconesissa. Lumi sulkee solan usein touko–syyskuussa."
+    }
+  ],
+  "food": [],
+  "hotelBases": [],
+  "sources": [
+    {
+      "label": "Tienda León · lentoasemabussit",
+      "supports": "Hinnat verkosta ostettuna ja listahintoina sekä matka-ajat: Ezeiza – Terminal Pellegrini ARS 16 500 / 20 000, 1 h; Aeroparque – Pellegrini ARS 7 500 / 9 000, 30 min; Ezeiza – Aeroparque ARS 17 000 / 22 000, 1 h 20 min; Terminal Pellegrini osoitteessa Pellegrini 971; yksityinen remís-palvelu käytettävissä 24 tuntia; varaussovellus."
+    },
+    {
+      "label": "Argentiinan hallitus · Buenos Airesiin pääsy",
+      "supports": "Aeroparque 2 km:n päässä keskustasta Avenida Rafael Obligadon varrella, kotimaanlentojen sekä Uruguayn-lentojen lentoasema; Ezeiza 22 km:n päässä keskustasta; tieetäisyydet Buenos Airesista Mendozaan 1 050 km, Saltaan 1 510 km, Ushuaiaan 3 228 km ja Viedmaan 960 km; Trenes Argentinosin kaukoliikenne ja kuusi lähijunalinjaa; lautat Uruguayn suunnasta tavalliseen tapaan."
+    },
+    {
+      "label": "Argentiina · Buenos Airesin suurkaupunkialueen joukkoliikenteen hinnat",
+      "supports": "Kaupungin, provinssin ja valtakunnalliset bussihinnat matkan pituuden ja kortin rekisteröinnin mukaan (kaupunki 0–3 km ARS 996,60 rekisteröity, ARS 1 584,59 rekisteröimätön; provinssi ARS 1 348,71 / 2 697,42; valtakunnallinen ARS 742,81 / 1 485,62); juna, vyöhyke 1: ARS 450 / 900; subte ARS 1 966 rekisteröity matkoille 1–20 ja ARS 2 536,14 rekisteröimätön."
+    },
+    {
+      "label": "Argentiina · SUBE-kortin hankkiminen",
+      "supports": "SUBE-kortteja myydään Punto SUBE -pisteissä (löytyvät SUBE-sovelluksella), asiakaspalvelupisteissä ja verkossa; kortti maksaa ARS 1 500."
+    },
+    {
+      "label": "Argentiina · SUBE-avoin maksu",
+      "supports": "Lähimaksulla Visa- ja Mastercard-luottokortit, -debit-kortit ja -ennakkomaksukortit, NFC-puhelimet ja -kellot sekä QR-koodit hyväksytään kaikissa AMBAn busseissa ja kaikissa sisämaan busseissa, jotka käyttävät SUBEa; ulkomailla myönnetyt kortit hyväksytään; kerro kuljettajalle ensin määränpääsi; hinta sama kuin rekisteröidyllä käyttäjällä; ei ennakkorekisteröintiä; päivän matkat ryhmitellään yhdeksi veloitukseksi."
+    },
+    {
+      "label": "Emova · subten maksutavat",
+      "supports": "Lukijat hyväksyvät luotto-, debit- ja ennakkomaksukortit, NFC-laitteet ja QR-koodin kaikilla asemilla merkityillä porteilla; minkä tahansa pankin Visa ja Mastercard, myös Argentiinan ulkopuolella myönnetyt kortit; rekisteröintiä ei tarvita."
+    },
+    {
+      "label": "Emova · subten palveluajat",
+      "supports": "Liikenne alkaa klo 5.30 maanantaista perjantaihin, klo 6.00 lauantaisin ja klo 8.00 sunnuntaisin ja pyhäpäivinä; viimeiset lähdöt linjoittain noin klo 20.47–0.20; perjantain ja lauantain yöliikenne klo 1.30 asti kahdeksalta asemalta, mukaan lukien Carlos Pellegrini ja Leandro N. Alem."
+    },
+    {
+      "label": "Kanadan hallitus · Argentiinan matkustustiedote",
+      "supports": "Vain virallisesti merkityt taksit Ezeizan saapuvien hallin virallisesta taksiasemasta; kadulta pysäytettävät musta-keltaiset taksit; Buenos Airesin taksisovellus; merkitse muistiin kuljettajan nimi tunnuksesta; maksa tasarahalla, koska setelit vaihdetaan väärennettyihin; kyydinjako (ridesharing) käytettävissä; arvoesineet eivät kaukobussien ylähyllyille; pikkurikollisuutta Retiron bussiaseman ympärillä; ylitä kolmen maan rajaseutu ennen pimeää; pidä mukana kansainvälinen ajokortti."
+    },
+    {
+      "label": "Buenos Airesin kaupunki · asetus 373/2026, liite I (PDF)",
+      "supports": "1. marraskuuta 2026 alkaen: päivätaksa ARS 2 550 perusmaksu (10 fichaa) ja ARS 255 joka 200 m tai odotusminuutti; yötaksa klo 22.00–6.00, 20 % päivätaksaa korkeampi."
+    },
+    {
+      "label": "Buenos Airesin kaupunki · asetus 373/2026, liite II (PDF)",
+      "supports": "1. helmikuuta 2027 alkaen: päivätaksa ARS 3 100 perusmaksu ja ARS 310 joka 200 m tai odotusminuutti; yö ARS 3 720 ja ARS 372."
+    },
+    {
+      "label": "Britannian ulkoministeriö · turvallisuus Argentiinassa",
+      "supports": "Varaa taksit etukäteen ja kadulta pysäyttäessäsi käytä vain radiotakseja, joiden ovissa on logo; lennot Argentiinasta voivat olla epäluotettavia; varovaisuutta Retiron bussiterminaalissa; vuoden 1949 kansainvälinen ajokortti ja brittiläinen ajokortti, ostettu ennen Britanniasta lähtöä; varkaudet vuokra-autoista, usein Barilochessa; varovaisuutta ajettaessa Misionesissa Paraguayn ja Brasilian rajojen lähellä salakuljetuksen vuoksi."
+    },
+    {
+      "label": "Saksan liittovaltion ulkoministeriö · Argentiina",
+      "supports": "Kotimaanlennot ja hyvät ilmastoidut bussit; harvat jäljellä olevat rautatiet sopivat vain matkailijoille, joilla on paljon aikaa; lentojen myöhästymiset ja lakot yleisiä, otettava huomioon jatkoyhteyksissä; Cristo Redentorin ja muiden Chileen vievien solien sulkeminen lumen vuoksi usein touko–syyskuussa; kuoppia, harhailevia eläimiä ja huonosti merkittyjä töyssyjä; varoituskolmio, sammutin, liivi ja ensiapupakkaus pakollisia; polttoainepula maaseudulla; usein poliisin tarkastuksia; taksit puhelimella tai sovelluksella pimeän jälkeen; Uber tai Cabify lentoasemilta, remís-asemat Ezeizan saapuvien hallissa ja Tienda Leónin bussit; kansainvälistä ajokorttia suositellaan."
+    },
+    {
+      "label": "Ranska Diplomatie · Argentiinan turvallisuusohjeet",
+      "supports": "Retiron ja Constitución-asemien ympäristöä ei suositella jyrkästi yöllä; taskuvarkauksia usein Mendozan bussiterminaalissa; tieväkivalta on suurin turvattomuuden lähde ja yöllä ei pidä ajaa missään päin maata; paikan päällä ei tehdä onnettomuusraporttia, vakuutusyhtiöiden tiedot vaihdetaan; ei yöllisiä ylityksiä Iguazún alueelta Brasiliaan tai Paraguayhin paikallisella taksilla tai remísillä."
+    },
+    {
+      "label": "La Nación · Aerolíneas Argentinasin Base-hinnan matkatavarat",
+      "supports": "4. toukokuuta 2026 alkaen jokaiseen Aerolíneas Argentinasin kotimaanlennon hintaan kuuluu enintään 3 kg:n henkilökohtainen käsimatkatavara; Promo- ja Base-hintoihin ei kuulu ohjaamoon otettavaa laukkua, korkeampiin hintoihin enintään 8 kg:n käsimatkatavara."
+    },
+    {
+      "label": "KAYAK · lennot Buenos Airesista Mendozaan",
+      "supports": "Suorat lennot Aerolíneas Argentinasilla ja JetSMARTilla; keskimääräinen kesto 1 h 59 min; tyypilliset meno-paluumatkat USD 87–181 Argentiina-oppaissa käytetyllä 2. joulukuuta 2026 tehdyllä tarkistuksella."
+    },
+    {
+      "label": "KAYAK · lennot Buenos Airesista Puerto Iguazúun",
+      "supports": "Suorat lennot Aerolíneas Argentinasilla ja JetSMARTilla; keskimääräinen kesto 1 h 55 min; tyypilliset meno-paluumatkat USD 94–183 Argentiina-oppaissa käytetyllä 2. joulukuuta 2026 tehdyllä tarkistuksella."
+    },
+    {
+      "label": "KAYAK · lennot Buenos Airesista Saltaan",
+      "supports": "Suorat lennot Aerolíneas Argentinasilla ja JetSMARTilla; keskimääräinen kesto 2 h 15 min; tyypilliset meno-paluumatkat USD 100–212 Argentiina-oppaissa käytetyllä 2. joulukuuta 2026 tehdyllä tarkistuksella."
+    },
+    {
+      "label": "KAYAK · lennot Buenos Airesista Barilochelle",
+      "supports": "Suorat lennot Aerolíneas Argentinasilla ja JetSMARTilla; keskimääräinen kesto 2 h 24 min; tyypilliset meno-paluumatkat USD 110–215 Argentiina-oppaissa käytetyllä 2. joulukuuta 2026 tehdyllä tarkistuksella."
+    },
+    {
+      "label": "KAYAK · lennot Buenos Airesista El Calafateen",
+      "supports": "Suorat lennot Aerolíneas Argentinasilla ja JetSMARTilla; keskimääräinen kesto 3 h 20 min; tyypilliset meno-paluumatkat USD 195–389 Argentiina-oppaissa käytetyllä 2. joulukuuta 2026 tehdyllä tarkistuksella."
+    },
+    {
+      "label": "KAYAK · lennot Buenos Airesista Ushuaiaan",
+      "supports": "Suorat lennot Aerolíneas Argentinasilla ja JetSMARTilla; keskimääräinen kesto 3 h 41 min; tyypilliset meno-paluumatkat USD 184–346 Argentiina-oppaissa käytetyllä 2. joulukuuta 2026 tehdyllä tarkistuksella."
+    },
+    {
+      "label": "KAYAK · lennot El Calafatesta Ushuaiaan",
+      "supports": "Suorat lennot; keskimääräinen kesto 1 h 20 min; tyypilliset meno-paluumatkat USD 206–361 Argentiina-oppaissa käytetyllä 2. joulukuuta 2026 tehdyllä tarkistuksella."
+    },
+    {
+      "label": "Wolcen Viajes · Mendozan lentoasemalta kaupungin hotelleihin",
+      "supports": "Yksityisauto Francisco Gabriellin lentoaseman ja Mendozan keskustan hotellin välillä hintaan alkaen ARS 34 900 ajoneuvolta enintään kolmelle matkustajalle."
+    },
+    {
+      "label": "Iguazún kansallispuisto · aukioloajat ja pääsy",
+      "supports": "Puerto Iguazú 18 km:n päässä puistosta; taksit, remisit, kuljetus- ja retkitoimistot sekä julkinen liikenne lentoasemalta; kaupungin bussiterminaali vastaanottaa liikennettä ympäri maata."
+    },
+    {
+      "label": "Iguazú Argentinan puiston toiminnanharjoittaja · kävijöiden kysymykset",
+      "supports": "Río Uruguayn bussit Puerto Iguazún bussiterminaalista putouksille 20 minuutin välein."
+    },
+    {
+      "label": "Balut · reitit",
+      "supports": "Pohjoiset kohteet, mukaan lukien San Salvador de Jujuy, Humahuaca, La Quiaca, Tilcara, Purmamarca ja Salta."
+    },
+    {
+      "label": "San Carlos de Barilochen kunta · päätös 2283-I-2026",
+      "supports": "8. heinäkuuta 2026 alkaen linja 72 kaupungin keskustasta kansainväliselle lentoasemalle maksaa ARS 7 144,09."
+    },
+    {
+      "label": "Chaltén Travel · palvelut ja hinnat",
+      "supports": "Lentoaseman ja hotellin väliset kuljetukset El Calafatessa hintaan ARS 14 000 henkilöltä suuntaansa."
+    },
+    {
+      "label": "Kansallispuistot · Los Glaciaresin saavutettavuus",
+      "supports": "220 km, kokonaan asfaltoitua, El Calafaten ja El Chalténin välillä."
+    },
+    {
+      "label": "El Chalténin kunta · säännölliset bussit (PDF)",
+      "supports": "Chaltén Travelin, Cal-Turin ja Taqsan aikataulut El Calafaten, lentoaseman ja El Chalténin välillä hintaan ARS 70 000; Taqsan käteisalennus luukulla; Taqsa El Calafate – Río Gallegos klo 3.00, 11.30 ja 15.00 (ARS 55 000), Río Gallegos – Ushuaia perjantaisin klo 8.00 (ARS 130 000), El Calafate – Puerto Natales päivittäin klo 11.45 (ARS 75 000) ja El Chaltén – Bariloche perjantaisin klo 13.00 (ARS 320 000)."
+    },
+    {
+      "label": "El Chalténin kunnan matkailu · bussilla",
+      "supports": "Barilochesta Route 40:tä pitkin 1 392 km El Chalténiin, liikennöinti lokakuusta huhtikuuhun."
+    },
+    {
+      "label": "Ushuaian matkailusihteeristö · perille pääsy",
+      "supports": "Río Gallegosista noin 60 km Integración Australiin, noin 100 km Punta Delgadan lautalle, puolen tunnin ylitys, noin 120 km San Sebastiániin ja 293 km Ushuaiaan; lentoasema 5 km:n päässä kaupungista."
+    },
+    {
+      "label": "Ushuaian matkailusihteeristö · liikenneyhteydet",
+      "supports": "Mittarilla kulkevat taksit ja puhelimella tilattavat kiinteähintaiset remisit; Taqsan ja Margan bussi lähtee Ushuaiasta tiistaista lauantaihin klo 3.00 ja jatkaa Río Gallegosista El Calafateen klo 20.30 ja saapuu seuraavana päivänä, ARS 175 000."
+    },
+    {
+      "label": "Migraciones · kansainväliset ylityspaikat ja aukioloajat",
+      "supports": "Migracionesin toimistojen aukioloajat: Buenos Airesin satama 24 tuntia; Buquebusin ja Colonia Expressin satamaterminaalit; Iguazú–Tancredo Neves -silta 24 tuntia; Cristo Redentor klo 8.00–20.00; Jama – San Pedro de Atacama klo 8.00–18.00; Integración Austral ja San Sebastián klo 8.00–22.00."
+    },
+    {
+      "label": "Tren Patagónico · reitit ja hinnat",
+      "supports": "Viedma–Bariloche perjantaisin klo 17.00, saapuminen klo 12.10; Bariloche–Viedma sunnuntaisin klo 17.00, saapuminen klo 12.20; Pullman-hinta ulkomaalaisille tammi–helmikuussa ARS 138 820."
+    },
+    {
+      "label": "Tren a las Nubes · hinnat",
+      "supports": "Bussi–juna–bussi-hinta ulkomaalaisille ARS 267 000 tammi–maaliskuussa 2027."
+    },
+    {
+      "label": "Tren del Fin del Mundo · usein kysytyt kysymykset",
+      "supports": "Pääasema 8 km:n päässä Ushuaian keskustasta Route 3:n varrella; 7 km:n reitti, noin 1 h 45 min meno-paluu; lähdöt klo 9.30, 12.00 ja 15.00 1. syyskuuta – 30. huhtikuuta; reitti 7 km, noin 1 h 45 min meno-paluu; pääasema 8 km:n päässä Ushuaiasta, 1 km ennen kansallispuiston sisäänkäyntiä."
+    },
+    {
+      "label": "Andesmar · bussit",
+      "supports": "Semi-cama-istuimet, jotka kallistuvat 140 asteeseen, ja ejecutivo-istuimet 160 asteeseen; kansainväliset bussit Mendoza–Santiago, Bariloche–Santiago, Salta–San Pedro de Atacama ja Jujuy–San Pedro de Atacama."
+    },
+    {
+      "label": "Andesmar · Buenos Airesista Mendozaan",
+      "supports": "Usean yhtiön bussilippujen myynti Buenos Aires–Mendoza-reitille; noin 14 tunnin matka."
+    },
+    {
+      "label": "Vía Bariloche · bussit Barilochelle",
+      "supports": "Bussit Buenos Airesin Retiron terminaalista Barilochelle; arvioitu matka-aika 24 tuntia noin 1 580 km:n matkalla."
+    },
+    {
+      "label": "Colonia Express · aikataulut ja reitit",
+      "supports": "Aikataulu 1. joulukuuta 2026 – 31. toukokuuta 2027: Buenos Aires–Colonia 1 h 15 min, yleensä viidestä seitsemään lähtöä päivässä klo 7.30 tai 8.00 alkaen klo 20.00 asti (myöhäisempiä veneitä joinakin päivinä); viimeinen Colonia–Buenos Aires-lähtö yleensä klo 20.15; kolme lähtöä kumpaankin suuntaan 24. ja 31. joulukuuta; Montevideo veneellä ja bussilla 3 h 30 min."
+    },
+    {
+      "label": "Colonia Express · terminaalit",
+      "supports": "Buenos Airesin terminaali osoitteessa Av. Elvira Rawson de Dellepiane 155, Puerto Madero Sur."
+    },
+    {
+      "label": "Buquebus · Argentiina",
+      "supports": "Lauttaliput Coloniaan, Montevideoon ja Punta del Esteen."
+    },
+    {
+      "label": "Argentiinan hallitus · Cristo Redentorin rajakeskus",
+      "supports": "Cristo Redentorin tunneli yli 3 000 metrin korkeudessa yhdistää Mendozan Valparaísoon RN 7:llä ja Chilen Route 60:llä; yhdennetyt matkailijatarkastukset Los Horconesin kompleksissa; rajakeskus avoinna 24 tuntia."
+    },
+    {
+      "label": "Argentiina · Sistema Cristo Redentor",
+      "supports": "Mendoza–Chile-ylityspaikan (Villa Las Cuevas – Los Andes) tilasivu."
+    },
+    {
+      "label": "Chile Travel · Los Libertadoresin rajanylityspaikka",
+      "supports": "Ylityspaikka avoinna 24 tuntia kesällä ja klo 8.00–20.00 talvella; Santiago noin kolmen tunnin päässä ylityspaikalta."
+    },
+    {
+      "label": "Cruce Andino",
+      "supports": "Ylitys ympäri vuoden, 365 päivää, Todos los Santosin, Fríasin ja Nahuel Huapin järvien sekä Vicente Pérez Rosalesin ja Nahuel Huapin kansallispuistojen kautta; Bariloche–Puerto Varas yöpymisellä Peullassa tai Puerto Blestissä hintaan alkaen USD 439 henkilöltä kahden hengen huoneessa; Puerto Varas–Bariloche bussilla ja veneellä 12 tunnissa."
+    },
+    {
+      "label": "Cruce Andino · voimassa olevat hinnat",
+      "supports": "Listahinnat 1. huhtikuuta 2026 – 31. maaliskuuta 2028: muut kansallisuudet USD 355 yhteen suuntaan ja USD 533 meno-paluu 12-vuotiaille ja sitä vanhemmille aikuisille (USD 178 ja USD 267 2–11-vuotiaille lapsille); Chilen ja Argentiinan asukkaat USD 277; lähdöt osoitteesta Mitre 150 Barilochessa ja Del Salvador 72 Puerto Varasissa; liikennöi joka päivä paitsi 1. toukokuuta ja Chilen pakollisina vaalipäivinä."
+    },
+    {
+      "label": "ARCA · matkustaminen Chileen",
+      "supports": "Vuokra-autot: Mercosurin liikennöintilupa tullissa rekisteröidyltä vuokrausyhtiöltä, jolla on lupa valitulle ylityspaikalle."
+    },
+    {
+      "label": "SENASA · Patagonian este",
+      "supports": "Sisäiset tarkastuspisteet Patagoniaan saavuttaessa; eläintuotteet kielletty ilman todistusta; tuoreet hedelmät kielletty; takavarikko."
+    },
+    {
+      "label": "Cal-Tur · säännöllinen El Chalténin bussi",
+      "supports": "Päivittäiset aamu- ja iltapäivälähdöt El Calafaten bussiterminaalista; matka noin 3 tuntia; jotkin lähdöt pysähtyvät lentoasemalla."
+    },
+    {
+      "label": "Barilochen matkailu · julkinen liikenne",
+      "supports": "Kaupunkibusseja liikennöi Mi Bus, ja niissä maksetaan SUBElla; linja 72 keskusta–linja-autoasema–lentoasema."
+    },
+    {
+      "label": "El Chalténin kunta · lentäen",
+      "supports": "El Calafaten lentoasema (FTE) 22 km:n päässä El Calafatesta."
+    },
+    {
+      "label": "Saltan matkailuministeriö · Punan ja Andien tiekartta (PDF)",
+      "supports": "San Antonio de los Cobres 3 775 m:n korkeudessa."
+    },
+    {
+      "label": "Colonia Express · päiväretket Coloniaan",
+      "supports": "Päiväretket meno-paluulauttalipulla hintaan alkaen ARS 93 773 (Vianda a bordo, meno klo 12.30, paluu klo 20.15, välipala mukana) aina ARS 141 750:een asti."
+    },
+    {
+      "label": "Uruguay Natural (matkailuministeriö) · Colonia",
+      "supports": "Colonia del Sacramenton Barrio Histórico, UNESCO:n maailmanperintökohde vuodesta 1995; Espanjan ja Portugalin kruunujen välisen kiistan historia; mukulakivikadut."
+    },
+    {
+      "label": "Tren a las Nubes · etusivu",
+      "supports": "Matka nousee yli 4 200 m:n korkeuteen merenpinnasta La Polvorillan viaduktilla."
+    },
+    {
+      "label": "Tren del Fin del Mundo · etusivu",
+      "supports": "Jäljittelee Ushuaian historiallisen vankijunan viimeisiä kilometrejä Tierra del Fuegon kansallispuiston läpi; puiston pääsylippu ei sisälly junan hintaan ja on pakollinen."
+    }
+  ],
+  "airport": {
+    "name": "Ministro Pistarinin kansainvälinen lentoasema",
+    "onward": "Järjestä jatkomatka Buenos Airesiin lippuusi merkityltä saapumislentoasemalta."
   },
-  {
-   "title": "Kaupunkibussit ja SUBE-maksu",
-   "paragraphs": [
-    "Buenos Airesin kaupungin, maakunnan ja valtion bussilinjoilla on erilliset hinnastot. Kaupungin taulukossa enintään 3 km:n matka rekisteröidyllä SUBE-kortilla maksaa 920,48 ARS. Rekisteröimättömällä kortilla saman matkapituuden hinta on 1 463,56 ARS. Toimialueiden rajan ylittävään nähtävyyspäivään voi sisältyä toisen hinnaston matkoja."
-   ]
+  "photos": {
+    "transport-argentina-1": {
+      "alt": "Subten portaat Avenida 9 de Julion ja Avenida Corrientesin kohdalla, Buenos Aires",
+      "caption": "Subten portaat Avenida 9 de Julion ja Avenida Corrientesin kohdalla, Buenos Aires."
+    },
+    "transport-argentina-2": {
+      "alt": "Rautatien lähestymisosuus Federico Lacrozessa Buenos Airesissa",
+      "caption": "Rautatien lähestymisosuus Federico Lacrozessa Buenos Airesissa."
+    },
+    "transport-argentina-3": {
+      "alt": "Matkustajia ja opasteita Aeroparquen terminaalissa, Buenos Aires",
+      "caption": "Matkustajia ja opasteita Aeroparquen terminaalissa, Buenos Aires."
+    },
+    "transport-argentina-4": {
+      "alt": "Rakennuksia ja teitä Puerto Maderon rantabulevardin vieressä Buenos Airesissa",
+      "caption": "Rakennuksia ja teitä Puerto Maderon rantabulevardin vieressä Buenos Airesissa."
+    }
   },
-  {
-   "title": "Tasankojen halki Mendozaan",
-   "paragraphs": [
-    "Andesmarin Buenos Aires–Mendoza-myyntisivun istuinvaihtoehtoja ovat Semi Cama, Salón Cama ja Premium 180° vuoron liikennöitsijän mukaan. Katso varattava vuoro ennen kuin oletat istuimen taittuvan vuoteeksi. Buenos Airesin vuorot lähtevät Retirosta. Kanada luettelee Retiron bussiaseman ympäristön kaupungin pikkurikollisuuden keskittymissä. Jos lähdet iltabussilla, tilaa terminaaliin taksi sovelluksella ja pidä laukkusi mukanasi. Pidä arvoesineet yöbussissa itselläsi. Kanada neuvoo välttämään niitä sisältävien laukkujen jättämistä ylähyllylle. Päivämatkalla epävarmaa saapumista ei tarvitse laskea hotelliyöksi.",
-    "[Matkabudjetin](argentina/argentina-trip-cost) Aerolíneas Argentinasin Economy Base -esimerkissä tammikuun lento Aeroparquesta Mendozaan kesti aikataulun mukaan kaksi tuntia ja helmikuun paluu tunnin ja neljäkymmentä minuuttia. Hinta sisälsi verot ja lentoyhtiön maksut. Matkustamolaukku ja ruumalaukku maksoivat kumpikin erikseen. Wolcen Viajes ilmoittaa yksityisauton hinnaksi Mendozan lentoaseman ja keskustahotellin välillä alkaen 34 900 ARS suuntaansa enintään kolmelle hengelle."
-   ]
-  },
-  {
-   "title": "Juna ja vuoristosolat",
-   "paragraphs": [
-    "Tren Patagónico ilmoittaa junareitin Viedman ja San Carlos de Barilochen välillä. Selvitä todellisen junavuoron hinta yhdessä Viedmaan suuntautuvan matkan kanssa. Kun lähdet Mendozasta länteen kohti Santiagoa, tarkista virallinen Sistema Cristo Redentor -tilannetieto ennen lähtöä. Ostopäivänä avoin sola ei takaa pääsyä matkapäivänä."
-   ]
+  "review": {
+    "status": "translated",
+    "translatedAt": "2026-12-05",
+    "translator": "Claude Sonnet 5.5"
   }
- ],
- "faqs": [
-  {
-   "q": "Onko ilmoitettu ajoaika vaihtoyhteyden vähimmäisaika?",
-   "a": "Ei. Liikennöitsijän arvio kattaa vain sen oman maantiematkan."
-  },
-  {
-   "q": "Maksaako jokainen kaupunkialueen bussi saman verran?",
-   "a": "Linjasta vastaava viranomainen, matkan pituus ja kortin rekisteröinti vaikuttavat hintaan."
-  },
-  {
-   "q": "Voinko olettaa minkä tahansa istuimen kallistuvan vaakatasoon?",
-   "a": "Valitse nimenomainen luokka siltä vuorolta, jonka ostat."
-  },
-  {
-   "q": "Mitä tilannetietoa seuraan Mendoza–Santiago-bussia varten?",
-   "a": "Katso solan tilannetiedote matkapäivänä ja bussiyhtiön lähtöilmoitus."
-  }
- ],
- "food": [],
- "hotelBases": [],
- "sources": [
-  {
-   "label": "Andesmar · Buenos Airesista Mendozaan",
-   "supports": "Useiden yhtiöiden bussilippujen myynti, noin 14 tunnin matka-aika ja tarjolla olevat istuinluokat."
-  },
-  {
-   "label": "Argentiina · Sistema Cristo Redentor",
-   "supports": "Mendozan ja Chilen kansainvälisen tieyhteyden tila ja tietojen aikaleimat."
-  },
-  {
-   "label": "Argentiina · Buenos Airesin suurkaupunkialueen joukkoliikenteen hinnat",
-   "supports": "Lyhyiden kaupunkibussimatkojen hinnat kortin rekisteröinnin mukaan sekä erilliset kaupungin, maakunnan ja valtion taulukot."
-  },
-  {
-   "label": "Manuel Tienda León · Ezeiza–Aeroparque-kuljetus",
-   "supports": "Lentoasemien välinen kuljetus, arvioitu kesto 1 tunti 20 minuuttia ja pyyntö saapua 15 minuuttia etukäteen."
-  },
-  {
-   "label": "Kanadan hallitus · Argentiinan matkustustiedote",
-   "supports": "Tavanomainen varovaisuus koko maassa ja erityinen varovaisuus Buenos Airesin suurkaupunkialueella ja Rosariossa. Pikkurikokset ja sieppausvarkaudet myös Retiron bussiaseman ympäristössä, taksisovellukset, kävely pimeän jälkeen, automaatit ja vaihtopisteet, Ezeizan taksit, arvoesineet kaukobusseissa, kolmen maan rajaseudun ylitys ennen pimeää, alaikäisten maastapoistuminen sekä todisteet jatkomatkasta ja varoista."
-  },
-  {
-   "label": "Andesmar · Mendozasta Buenos Airesiin",
-   "supports": "Paluubussin reitti ja varattava matkustussuunta."
-  },
-  {
-   "label": "Tren Patagónico · Reitit",
-   "supports": "Perinteinen junayhteys Viedman ja San Carlos de Barilochen välillä."
-  },
-  {
-   "label": "Tienda León · Lentoasemabussit",
-   "supports": "Reitit, lista- ja verkkohinnat sekä arvioidut matka-ajat Ezeizasta ja Aeroparquesta Terminal Pellegriniin."
-  },
-  {
-   "label": "Wolcen Viajes · Mendozan lentoasemalta keskustan hotelleihin",
-   "supports": "Suora yksityiskuljetus lentoaseman ja keskustahotellin välillä, autokohtainen lähtöhinta ja matkustajamäärä."
-  },
-  {
-   "label": "Aerolíneas Argentinas · Aeroparque–Mendoza-meno-paluu kahdelle",
-   "supports": "Kahden aikuisen Economy Base -lennot 30. tammikuuta ja 3. helmikuuta 2027, hintaerittely ennen ostoa ja matkatavaraehdot."
-  },
-  {
-   "label": "Britannian ulkoministeriö · Turvallisuus Argentiinassa",
-   "supports": "Taksien ennakkovaraus ja vain radiotaksien pysäyttäminen kadulta."
-  }
- ],
- "airport": {
-  "name": "Ministro Pistarinin kansainvälinen lentoasema",
-  "onward": "Järjestä jatkomatka Buenos Airesiin lippuusi merkityltä saapumislentoasemalta."
- },
- "photos": {
-  "transport-argentina-1": {
-   "alt": "Metron portaat Avenida 9 de Julion ja Avenida Corrientesin kulmassa Buenos Airesissa",
-   "caption": "Metron portaat Avenida 9 de Julion ja Avenida Corrientesin kulmassa Buenos Airesissa."
-  },
-  "transport-argentina-2": {
-   "alt": "Rata Federico Lacrozen asemalle Buenos Airesissa",
-   "caption": "Rata Federico Lacrozen asemalle Buenos Airesissa."
-  },
-  "transport-argentina-3": {
-   "alt": "Matkustajia ja opasteita Buenos Airesin Aeroparquen terminaalissa",
-   "caption": "Matkustajia ja opasteita Buenos Airesin Aeroparquen terminaalissa."
-  },
-  "transport-argentina-4": {
-   "alt": "Rakennuksia ja teitä Puerto Maderon rannalla Buenos Airesissa",
-   "caption": "Rakennuksia ja teitä Puerto Maderon rannalla Buenos Airesissa."
-  }
- },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
- }
 }

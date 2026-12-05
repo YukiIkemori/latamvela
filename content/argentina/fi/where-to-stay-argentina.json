@@ -1,229 +1,596 @@
 {
- "lang": "fi",
- "source": "where-to-stay-argentina",
- "sourceModifiedAt": "2026-11-30",
- "name": "Missä yöpyä Argentiinassa?",
- "province": "Buenos Aires, Mendoza ja Río Negro",
- "title": "Missä yöpyä Argentiinassa: San Telmo, Mendozan keskusta vai järviseutu?",
- "description": "Vertaa Buenos Airesin kaupunkimajoitusta, Mendozan viiniretkien lähtöjä ja Barilochen järvipäiviä. Sovita hotellin osoite illan paluuseen ja ensimmäiseen retkeen.",
- "searchIntent": "Matkaopas: missä yöpyä Argentiinassa?",
- "intro": "Huone viinitarhalla, Mendozan ravintolan lähellä tai lyhyen kyydin päässä Buenos Airesin teatterista sopii eri tarpeisiin. Aloita ensimmäisestä aamusta. Jos kuljettaja noutaa sinut maisteluihin, selkeän nouto-osoitteen kaupunkihotelli sopii paremmin kuin maiseman vuoksi valittu kaukainen tila.",
- "answer": "San Telmo sopii Buenos Airesin vierailuun, jonka pääkohteita ovat kauppahalli ja vanhat kadut. Mendozan keskusta toimii yhdistettäessä kaupunki- ja viinitilapäiviä. Päätä Barilochessa ennen hotellin valintaa, painavatko enemmän kaupungin ravintolat vai järviretki. Barilochessa sijaitsevaksi ilmoitettu huone voi olla kaukana seuraavan retken lähtöpaikasta.",
- "duration": "Valitse majoitusalue ennen tulokuljetuksen sopimista",
- "base": "San Telmo, Mendoza ja Bariloche",
- "season": "Vertaa huoneita samoille matkapäiville",
- "keywords": [
-  "Missä yöpyä Argentiinassa?",
-  "matka Argentiinaan",
-  "San Telmon hotellit"
- ],
- "sections": [
-  {
-   "title": "Yöpyminen Mercado San Telmon lähellä",
-   "paragraphs": [
-    "Circus Hostel & Hotel tarjoaa osoitteessa Chacabuco 1020 huoneita, joissa on oma kylpyhuone. Athos osoitteessa Avenida San Juan 1171 kertoo henkilökunnan palvelevan vastaanotossa ympäri vuorokauden. Valitse huoneluokka ennen myöhäisestä saapumisesta sopimista. Ranska varoittaa taskuvarkaista San Telmossa ja kehottaa painokkaasti välttämään Constituciónin ja Retiron asemien ympäristöä yöllä."
-   ]
-  },
-  {
-   "title": "Palermo ja myöhäinen saapuminen",
-   "paragraphs": [
-    "Toinen mahdollinen tukikohta Buenos Airesissa on Palo Santo, joka auttaa järjestämään kyytejä ympäri vuorokauden. Ranska mainitsee myös Palermon ja Recoletan Buenos Airesia koskevassa valppausohjeessaan. Ennakkoon sovittu nouto ja tarkka osoite merkitsevät myöhään saapuessa enemmän kuin kaupunginosien maineiden vertailu."
-   ]
-  },
-  {
-   "title": "Mendoza viinitilapäivää varten",
-   "paragraphs": [
-    "Casa Reconquista on kymmenen huoneen hotelli uima-altaineen osoitteessa Reconquista 31 Mendozan kaupungissa. Alamo Hostel & Suites osoitteessa Necochea 740 ilmoittaa sekä huoneita omalla kylpyhuoneella että yksityishuoneita, joiden kylpyhuone on huoneen ulkopuolella. Ucon laakson maistelu edellyttää omia meno- ja paluukuljetuksia hotellista riippumatta.",
-    "Hostel Plazassa on kahden hengen yksityishuoneita kerrossängyllä tai parisängyllä ja omalla kylpyhuoneella. Aamiainen kuuluu hintaan. Tavanomainen aikuisen sisäänkirjautumisikä on 18–45 vuotta. Alle 18-vuotiaat voivat majoittua yksityishuoneeseen vanhemman tai laillisen huoltajan kanssa. Hostelli lisää korttimaksuihin 10 %."
-   ]
-  },
-  {
-   "title": "Bariloche ja järvitie",
-   "paragraphs": [
-    "Hotel Tierra Gaucha ja Hostería Suiza ovat kaupunkivaihtoehtoja yksityishuonetta etsiville. Hostería Suiza kuvailee kahden erillisen vuoteen huonettaan, mistä on hyötyä yhdessä matkustaville ystäville. Puerto Pañuelo sijaitsee Llao Llao -hotellia vastapäätä noin 25 km:n päässä Barilochen keskustasta. Vertaa huoneen sijaintia järviristeilyn lähtöpaikkaan ennen risteilyn ostoa."
-   ]
-  }
- ],
- "faqs": [
-  {
-   "q": "Onko San Telmon hotelli riittävä syy kävellä myöhään takaisin?",
-   "a": "Ei. Kanada kehottaa välttämään yksin kävelyä pimeän jälkeen, etenkin keskustassa ja puistoissa. Suunnittele paluukyyti erikseen hotellin valinnasta."
-  },
-  {
-   "q": "Kannattaako kuljetus järjestää ennen lentoa?",
-   "a": "Silloin ehdit tarkistaa tapaamispaikan ja hotellin ohjeet myöhään saapuvalle."
-  },
-  {
-   "q": "Sopiiko Mendozan keskustahotelli viinitilavierailuille?",
-   "a": "Kyllä. Vahvista juuri oman majoituspaikkasi nouto ja paluu kuljettajan tai retkijärjestäjän kanssa."
-  },
-  {
-   "q": "Takaako järvenrantahotelli lyhyen matkan lähtöpaikkaan?",
-   "a": "Tarkista varsinainen lähtösatama. Järvi ulottuu kauas keskustan ulkopuolelle."
-  }
- ],
- "food": [],
- "hotelBases": [
-  {
-   "name": "San Telmo",
-   "note": "Vertaa yksityishuonetta palveluja tarjoavaan hotelliin.",
-   "hotels": [
+  "lang": "fi",
+  "source": "where-to-stay-argentina",
+  "sourceModifiedAt": "2026-12-02",
+  "name": "Missä yöpyä Argentiinassa",
+  "province": "Buenos Aires, Mendoza, Río Negro, Misiones, Santa Cruz, Salta ja Tulimaa",
+  "title": "Missä yöpyä Argentiinassa: Buenos Aires, Mendoza, Bariloche ja Iguazú",
+  "description": "Yhdeksän tukikohtaa ensimmäiselle Argentiinan-matkalle, San Telmosta ja Mendozasta Iguazúun, Patagoniaan, Saltaan ja Ushuaiaan, kussakin kolme hotellia.",
+  "searchIntent": "Missä yöpyä Argentiinassa -matkaopas",
+  "intro": "Argentiina on liian suuri yhdelle tukikohdalle. Ensimmäinen matka alkaa yleensä Buenos Airesista, ja siihen lisätään lentäen yksi tai kaksi aluetta: Mendozan viinitarhat, Bariloche-kaupungin ympäristön järvet, subtrooppisen pohjoisen Iguazún putoukset, El Calafaten lähellä olevat jäätiköt ja El Chalténin vaellusreitit, siirtomaa-ajan luoteisosa Saltan ympärillä tai Ushuaia Beaglen kanavan rannalla. Tämä opas kertoo, missä kussakin tukikohdassa kannattaa yöpyä, kuinka monta yötä se vaatii ja mitkä kolme hotellia sinne sopivat nimeltä mainittuina, yksinkertaisesta mukavaan.",
+  "answer": "Varaa ensin Buenos Aires: kolme tai neljä yötä San Telmossa, jos haluat vanhan kaupungin ja Mercado San Telmon, tai Palermossa, jos haluat puistoja, museoita ja myöhäisiä illallisia. Lisää kolme tai neljä yötä Mendozan keskustassa Plaza Independencian lähellä viinitilapäivää varten, kolme yötä Barilochen keskustassa järveä varten, kaksi yötä Puerto Iguazússa putouksia varten ja kaksi El Calafatessa jäätikköä varten, kolme yötä El Chalténissa vaellusreittejä varten, kaksi yötä Saltan keskustassa ennen kahta yötä Quebrada de Humahuacassa tai kolme yötä Ushuaian keskustassa Beaglen kanavaa varten. Kahden hengen huone alla olevissa hotelleissa maksaa **noin USD 40:stä 300:aan** arkiyöltä, ja Iguazún puiston yleinen päivälippu ulkomailta saapuville vierailijoille maksaa **ARS 60 000**. Maksa ulkomailla myönnetyllä kortilla: ALV-rekisteröidyt hotellit jättävät silloin huoneesta pois 21 prosentin ALV:n.",
+  "duration": "Kaksi–neljä yötä tukikohtaa kohden",
+  "base": "Buenos Aires, Mendoza, Bariloche, Puerto Iguazú, El Calafate, El Chaltén, Salta ja Ushuaia",
+  "season": "Varaa ensin Buenos Aires ja toinen tukikohtasi; vertaa huoneita samoille päiville",
+  "stayText": "Kolme hotellia kutakin tukikohtaa kohden, edullisesta ylempään luokkaan. Vertaa huoneita omille päivillesi: {places}.",
+  "keywords": [
+    "Missä yöpyä Argentiinassa?",
+    "matka Argentiinaan",
+    "San Telmon hotellit"
+  ],
+  "sections": [
     {
-     "note": "Saatavilla huoneita omalla kylpyhuoneella.",
-     "rate": "Circusin varaussivun hinta yksityiselle parisängylliselle huoneelle ajalle 30. tammikuuta – 3. helmikuuta 2027 oli 62 410 ARS yöltä ilman aterioita ja 21 %:n arvonlisäveroa. Tarkista hinta omille päivillesi."
+      "title": "Yhdeksän tukikohtaa ja miten matka yhdistää ne",
+      "paragraphs": [
+        "Kansainväliset lennot laskeutuvat Ezeizaan, ja useimmat kotimaanlennot lähtevät Aeroparquen kaupunkilentokentältä, joten ensimmäisen matkan ensimmäiset yöt vietetään Buenos Airesissa ja sieltä jatketaan lentäen. [Kymmenen päivän reitti](argentina/argentina-10-days) varaa neljä yötä pääkaupungissa, neljä Mendozassa ja viimeisen yön takaisin Buenos Airesissa ennen kotiinlentoa; [seitsemän päivän reitti](argentina/argentina-7-days) antaa kummallekin kolme yötä ja päättyy Mendozaan. Jos haluat viinin sijaan vesiputouksia tai jäätä, vaihda Mendoza Puerto Iguazúun tai El Calafateen, lisää Bariloche järvien takia tai lennä pohjoiseen Saltaan Andien luoteisosaan tai etelään Ushuaiaan Beaglen kanavalle. Varaa jokainen tukikohta erillisenä majoituksena, ja varaa Buenos Airesin yöt ja toinen tukikohtasi ensimmäisinä.",
+        "Yhdeksän tukikohtaa vertautuvat toisiinsa näin. Esimerkkinä on yhden nimetyn hotellin keskimääräinen arkiyön hinta ja tavallinen tapa päästä sinne lentokentältä:",
+        "| Tukikohta | Yöt | Missä nukkua | Huone kahdelle, yöltä | Lentokentältä | Parhaiten sopii |\n| --- | --- | --- | --- | --- | --- |\n| San Telmo, Buenos Aires | Kolme tai neljä | Plaza Dorregon ja Mercado San Telmon ympäristö | Hotel Patios de San Telmo, noin USD 73 | Tienda Leónin bussi Ezeizasta Terminal Pellegrinille, noin 1 tunti, ARS 16 500 verkossa, sitten taksilla | Tori, vanhat kahvilat ja La Boca päiväsaikaan |\n| Palermo, Buenos Aires | Kolme tai neljä | Palermo Soho ja Palermo Hollywood | Hotel Clasico, noin USD 135 | Sama bussi Ezeizasta, sitten taksilla; Palo Santo järjestää yksityiskuljetuksia | Puistot, Japanilainen puutarha, MALBA ja myöhäiset illalliset |\n| Mendoza | Kolme tai neljä | Kaupungin keskusta Plaza Independencian ympärillä | Huentala Hotel, noin USD 119 | Yksityisauto keskustan hotelliin, alkaen ARS 34 900 enintään kolmelle hengelle | Viinitilapäivä ja Andien tie |\n| Bariloche | Kolme | Kaupungin keskusta Centro Cívicon lähellä | Hotel Cristal, noin USD 117 | Linjan 72 bussi keskustaan, ARS 7 144 SUBE-kortilla, lentokentältä kello 07.15 ja 22.20 välillä | Nahuel Huapi -järvi, Isla Victoria ja suklaakaupat |\n| Puerto Iguazú | Kaksi | Kaupungin keskusta | Raíces Esturión, noin USD 84 | Takseja, remiseitä ja kuljetusyrityksiä lentokentällä; kysy hinta hotellistasi | Aikainen lähtö putouksille, 18 km:n päähän |\n| El Calafate | Kaksi, kolme jos mukana on venematka tai jäätikkökävely | Kaupungin keskusta | Hotel Kosten Aike, noin USD 184 | Chaltén Travelin kuljetus hotellillesi, ARS 14 000 henkilöltä | Perito Morenon kävelysillat, 80 km:n päässä |\n| El Chaltén | Kolme | Kylä, josta reitit alkavat | Fitz Roy Hostería de Montaña, noin USD 128 | Bussi El Calafaten linja-autoasemalta, osa lentokentän kautta: noin 3 tuntia, ARS 70 000 | Päiväretket, esimerkiksi Laguna Capri |\n| Salta | Kaksi, sitten kaksi Quebradassa | Historiallinen keskusta katedraalin ja Cabildon ympärillä | Ayres de Salta, noin USD 79 | Taksi tai remis Güemesin lentokentältä kansallista tietä 51 pitkin | MAAM, Tren a las Nubes ja peñat |\n| Ushuaia | Kolme, neljä jos mukana ovat pingviinit | Avenida San Martínin ja rantakadun välissä | Hotel Cap Polonio, noin USD 104 | Taksi, remis tai kuljetus, 5 km; ei julkista bussia | Tulimaan kansallispuisto ja Beaglen kanava |",
+        "Lue oman hallituksesi ohjeet ja [terveys- ja turvallisuusoppaamme](argentina/health-and-safety-argentina), ennen kuin valitset kadun. Ranska neuvoo painokkaasti välttämään Constituciónin ja Retiron asemien ympäristöä Buenos Airesissa yöllä. Jos saavut missä tahansa myöhään, ota taksi tai tilattu kyyti hotellin ovelle sen sijaan, että kävelisit asemalta tai linja-autoasemalta."
+      ]
     },
     {
-     "note": "Henkilökuntaa vastaanotossa kellon ympäri.",
-     "rate": "Athos ilmoittaa kahden hengen huoneen hinnaksi 85 000 ARS yöltä aamiaisineen ja veroineen. Hinnastossa ei anneta matkapäiviä."
+      "title": "San Telmo: tori, Plaza Dorrego ja vanhat kahvilat",
+      "paragraphs": [
+        "San Telmo on Buenos Airesin vanha kaupunginosa, ja siellä kannattaa yöpyä sen vuoksi, mitä oven ulkopuolella on: Mercado San Telmo, katettu tori, jossa antiikkikojut jakavat käytävät ruokatiskien kanssa, Plaza Dorregon pieni aukio ja historialliset kahvilat, kuten El Federal Carlos Calvon ja Perún kulmassa, jossa on matala puutiski lasimaalausholvin alla. Se sopii matkaajille, jotka haluavat tutustua vanhaan kaupunkiin jalan, kun Teatro Colón ja La Boca ovat taksimatkan päässä. Tienda Leónin bussi Ezeizasta saapuu Terminal Pellegrinille noin tunnissa, ja taksi hoitaa viimeisen pätkän.",
+        "Edulliseen majoitukseen uima-altaalla sopii **Circus Hostel & Hotel** osoitteessa Chacabuco 1020, kolmen korttelin päässä Plaza Dorregosta: siinä on ulkoilmalämpöallas, ja jokaisessa huoneessa, myös useamman hengen huoneissa, on oma kylpyhuone ja ilmastointi; hotellin omalla varaussivulla yksityinen kahden hengen huone maksaa ARS 62 410 yöltä, vain huone, neljälle yölle alkaen 30. tammikuuta 2027, ennen 21 prosentin ALV:ä. **Hotel Patios de San Telmo**, art deco -tyylinen nelitähtihotelli samalla kadulla ylempänä osoitteessa Chacabuco 752, sopii keskitason majoitukseen: siinä on ulkoilmauima-allas, kattoterassi ja poreallas, ja hinta on noin USD 73 arkiyöltä. **Anselmo Buenos Aires, Curio Collection by Hilton**, osoitteessa Anselmo Aieta 1069, sijaitsee suoraan Plaza Dorregon laidalla, ja siinä on Café Anselmo ja kuntosali; hinta on noin USD 168. [Buenos Airesin oppaassamme](argentina/buenos-aires) on niiden välissä olevat nähtävyydet."
+      ]
     },
     {
-     "note": "Hotellin oma ravintola ja huonepalvelu mahdollistavat ruokailun hotellissa.",
-     "rate": "Kysy kahden hengen huoneen hintaa omille päivillesi."
+      "title": "Palermo: puistot, museot ja myöhäiset illalliset",
+      "paragraphs": [
+        "Palermo on puistojen ja myöhäisten illallisten Buenos Aires. Parque 3 de Febrero sisältää Japanilaisen puutarhan (Avenida Casares 3500, avoinna kello 10.00 ja 18.45 välillä, ARS 24 000 vierailijoilta, jotka eivät ole maan asukkaita), ja MALBA, Latinalaisen Amerikan taiteen museo osoitteessa Avenida Figueroa Alcorta 3415, on auki torstaista maanantaihin kello 12.00 ja 20.00 välillä ja keskiviikkoisin kello 11.00 ja 20.00 välillä. Palermo Soho ja Palermo Hollywood ovat ravintola- ja baarikatuja.",
+        "**Cristoforo Colombo** osoitteessa Fray Justo Santa María de Oro 2747 on edullinen valinta puistoaamuihin: nelitähtihotelli 300 metrin päässä Avenida del Libertadorista, ulkoilmauima-allas, buffetaamiainen ja kuntosali Palermon metsien puolella, hinta noin USD 64 arkiyöltä. **Hotel Clasico** osoitteessa Costa Rica 5480 Palermo Hollywoodissa on kävelymatkan päässä Palermo Sohosta ja Las Cañitasista illallisretkiä varten, ja siinä on kattoterassi ja kuntosali; hinta on noin USD 135. **Palo Santo Hotel** osoitteessa Bonpland 2275, 10 minuutin kävelymatkan päässä Ministro Carranzan asemalta, on ulkoilmauima-allas, poreallas ja kattoterassi, hintaan kuuluu aamiainen ja hotelli järjestää lentokenttäkuljetukset; hinta on noin USD 231."
+      ]
+    },
+    {
+      "title": "Mendoza: kaupunkitukikohta viinialueelle",
+      "paragraphs": [
+        "Mendoza on kaupunkitukikohta viinialueelle ja Andien yli kulkevalle tielle. Sen keskusta on rakennettu Plaza Independencian ympärille, ja suuri Parque General San Martín sijaitsee sen laidalla. Keskustan hotelli antaa laajimman illallisvalikoiman, helpon noudon viinitilapäivälle Maipússa tai Uco-laaksossa ja lyhyen matkan linja-autoasemalle Chileen johtavaa tietä varten. Lennä Buenos Airesista tai ota bussi, jonka Andesmar arvioi kestävän noin 14 tuntia. Varaa kolme yötä kaupunkia ja yhtä viinialuetta varten, neljä, jos haluat lisätä vuoristotien; [Mendozan oppaamme](argentina/mendoza) suunnittelee päivät.",
+        "**Hotel Laerte**, kolmen tähden hotelli, jossa on 20 huonetta, osoitteessa Aguirre 19, noin 600 metrin päässä Plaza Independenciasta, sopii edulliseen majoitukseen aamiaisen kanssa, hinta noin USD 44 arkiyöltä. **Huentala Hotel** osoitteessa Primitivo de la Reta 1007 tarjoaa lisäksi ulkoilmauima-altaan, kylpylän ja täyden aamiaisen, hinta noin USD 119. **Park Hyatt Mendoza Hotel Casino & Spa**, viiden tähden hotelli entisöidyn 1800-luvun siirtomaa-ajan julkisivun takana osoitteessa Chile 1124, lähellä Plaza Independenciaa, tarjoaa uima-altaan, kylpylän ja kasinon, hinta noin USD 206."
+      ]
+    },
+    {
+      "title": "Bariloche: kaupunki Nahuel Huapi -järven rannalla",
+      "paragraphs": [
+        "San Carlos de Bariloche on Pohjois-Patagonian järvikaupunki Nahuel Huapi -järven rannalla. Keskustassa Centro Cívicon ympärillä ovat suklaakaupat, ravintolat ja retkien lähtöpaikat. Useimmat vierailijat yöpyvät kaupungissa, koska iltaisin siellä on helpompi liikkua ja Isla Victorian veneillä on kuljetus osoitteesta Mitre 150. Järvenrantamaja sopii rauhallisempaan oleskeluun, mutta Puerto Pañuelo, Llao Llao -hotellia vastapäätä oleva laituri, on noin 25 km:n päässä keskustasta, joten tarkista, kummalla rannalla huone sijaitsee, ennen kuin varaat. Kolme yötä riittää kaupunkiin ja yhteen purjehdukseen; [Bariloche-oppaassa](argentina/bariloche) on veneet.",
+        "**Hotel Tirol** osoitteessa Libertad 175 Centro Cívicon vieressä on edullinen valinta jalan liikkuvalle: siinä on 33 huonetta ja buffetaamiainen kuuluu hintaan, noin USD 79 arkiyöltä. **Hotel Cristal** osoitteessa Mitre 355, samalla kadulla kuin venekuljetus osoitteessa Mitre 150, tarjoaa sisä- ja ulkoaltaat ja saunan, noin USD 117. **NH Bariloche Edelweiss** osoitteessa Avenida San Martín 202, muutaman askelen päässä Centro Cívicosta ja järvestä, on ylimmän kerroksen uima-allas, ja se kutsuu itseään retkien noutopisteeksi; hinta on noin USD 159."
+      ]
+    },
+    {
+      "title": "Puerto Iguazú: kaksi yötä putouksia varten",
+      "paragraphs": [
+        "Puerto Iguazú on Argentiinan puoleinen kaupunki putousten luona, jossa Argentiina kohtaa Brasilian ja Paraguayn. Sen tehtävä on putoukset: Argentiinan puiston sisäänkäynti on 18 km:n päässä kansallisia teitä 12 ja 101 pitkin, puisto on auki kello 08.00 ja 18.00 välillä, ja Río Uruguayn bussit lähtevät kaupungin linja-autoasemalta putouksille 20 minuutin välein. Kaksi yötä antaa yhden kokonaisen puistopäivän aikaisella lähdöllä; kolmas lisää Brasilian puiston, joka myy omat lippunsa vain verkossa (R$134 täydellä vuoden 2026 hinnalla, johon sisältyy vapaaehtoinen R$3). Kanada neuvoo välttämään matkustamista, joka ei ole välttämätöntä, 20 km:n sisällä Brasilian ja Paraguayn rajasta, ja tähän vyöhykkeeseen kuuluvat Foz do Iguaçu ja Brasilian puisto, joten kanadalaisten matkailijoiden kannattaa pysyä Argentiinan puolella. [Puerto Iguazún oppaassa](argentina/puerto-iguazu) on liput ja kierrokset. Yövy keskustassa, linja-autoaseman ulottuvilla. Takseja, remiseitä ja kuljetusyrityksiä odottaa lentokentällä; kysy hotellilta sen kuljetuksen hinta varatessasi.",
+        "**Hotel Lilian**, yksinkertainen kahden tähden hotelli, jossa on 24 huonetta, osoitteessa Fray Luis Beltrán 183, tarjoaa ulkoilmauima-altaan ja aamiaisen hinnassa, noin USD 37 arkiyöltä. **Raíces Esturión Hotel** osoitteessa Avenida Tres Fronteras 650, noin 1,5 km:n päässä keskustasta, sopii perheille: siinä on ulkoilmauima-allas, lastenallas, ravintola ja aamiainen kuuluu hintaan, noin USD 84. **Hotel Saint George** osoitteessa Avenida Córdoba 148 keskustassa tarjoaa ulkoilmauima-altaan, porealtaan ja buffetaamiaisen hinnassa, noin USD 154. Ainoa kansallispuiston sisällä oleva hotelli, Gran Meliá Iguazú, maksaa keskimäärin noin USD 923 arkiyöltä."
+      ]
+    },
+    {
+      "title": "El Calafate ja El Chaltén: jäätikkö ja vaellusreitit",
+      "paragraphs": [
+        "El Calafate on Los Glaciaresin kansallispuiston eteläosan porttikaupunki, 44 km:n päässä tieltä 40, ja se on paikka nukkua, syödä ja varata retkiä eikä itsessään nähtävyys. Syy tulla on Perito Morenon jäätikkö, jonka kävelysillat ovat 80 km:n päässä provinssin tietä 11 pitkin; päivälippu maksaa ARS 50 000, ja säännölliset bussit kulkevat kaupungin linja-autoasemalta. Kaksi yötä antaa yhden kokonaisen jäätikköpäivän; kolmas lisää venematkan jäämuurille tai kävelyn jäätiköllä. Chaltén Travelin kuljetus hotellillesi maksaa ARS 14 000 henkilöltä suuntaansa. [El Calafate -oppaassamme](argentina/el-calafate) ovat kävelysillat ja vene.",
+        "**Hotel Kapenke**, kolmen tähden hotelli osoitteessa 9 de Julio 112, noin 600 metrin päässä alueellisesta museosta ja 1 km:n päässä Laguna Nimezistä, sisältää aamiaisen, noin USD 79 arkiyöltä. **Hotel Kosten Aike** osoitteessa Gobernador Moyano 1243 keskustassa tarjoaa 80 huonetta, kylpylän, saunan ja aamiaisen hinnassa, noin USD 184. **Xelena Hotel & Suites**, viiden tähden hotelli René Favaloro -kadulla noin 2 km:n päässä keskustasta Laguna Nimezin lähellä, on sisäuima-allas ja kylpylä, ja hotelli tarjoaa ilmaisen kuljetuksen ostoskeskukseen; hinta on noin USD 283.",
+        "El Chaltén, 220 km pohjoiseen ja noin kolmen tunnin bussimatkan päässä El Calafaten linja-autoasemalta (ARS 70 000 suuntaansa Cal-Turin, Chaltén Travelin tai Taqsan kanssa, osa pysähtyy lentokentällä), on puiston pohjoisosan vaelluskylä: reitit alkavat kylästä, ja Laguna Capri on 4 km:n päässä, noin 1 tunnin 45 minuutin kävelymatkan päässä suuntaansa. Sen palvelut ovat yleensä auki lokakuusta pääsiäiseen. Kolme yötä antaa kaksi pitkää vaellusta tai yhden ja varapäivän tuulta ja pilviä varten, jotka usein peittävät Fitz Royn. **Tranqueras de El Chaltén**, 13 huoneen maja osoitteessa Lionel Terray 211, sisältää aamiaisen, noin USD 113 arkiyöltä. **Fitz Roy Hostería de Montaña** osoitteessa Avenida San Martín 520 tarjoaa 30 huonetta ja buffetaamiaisen, noin USD 128. **Los Cerros Boutique Hotel** osoitteessa Las Loicas 01 lisää kylpylän, saunan ja porealtaan reitin jälkeen, noin USD 299. [El Chaltén -oppaassamme](argentina/el-chalten) ovat reitit."
+      ]
+    },
+    {
+      "title": "Salta: siirtomaa-ajan keskusta, sitten Quebrada",
+      "paragraphs": [
+        "Salta, 1 187 metrin korkeudessa Lerman laaksossa, on Argentiinan Andien luoteisosan porttikaupunki. Se on 1 510 km:n päässä Buenos Airesista tietä pitkin, joten lennä: suora lento kestää noin 2 tuntia 15 minuuttia. Yövy historiallisessa keskustassa katedraalibasilikan ja siirtomaa-ajan Cabildon ympärillä, jossa toimii Museo Histórico del Norte; kirkot, MAAM, jossa säilytetään Llullaillacon inkalapset, ja historiallinen Mercado San Miguel ovat silloin kävelymatkan päässä, ja Tren a las Nubes kirjaa matkustajat sisään kello 06.15 rautatieasemaa vastapäätä. Kaksi yötä kattaa kaupungin ja junan. Siirry sitten Quebrada de Humahuacaa ylöspäin kahdeksi yöksi Tilcaraan tai Purmamarcaan ja lisää yksi tai kaksi yötä Cafayatessa viinilaakson vuoksi; [Salta ja Jujuy -oppaamme](argentina/salta-and-jujuy) suunnittelee reitin.",
+        "**Hotel Plaza**, kolmen tähden hotelli, jossa on 49 huonetta, osoitteessa Facundo de Zuviría 135, noin 300 metrin päässä keskustasta, sopii edulliseen majoitukseen aamiaisen kanssa, noin USD 47 arkiyöltä. **Ayres de Salta** osoitteessa General Güemes 650, kolmen korttelin päässä Plaza 9 de Julio -aukiolta, tarjoaa kattouima-altaan, josta on näkymät kaupungin ja Lerman laakson yli, sekä kattokuntosalin, noin USD 79. **Hotel Alejandro I**, viiden tähden hotelli, jossa on 167 huonetta, osoitteessa Balcarce 252 katedraalin lähellä, lisää sisäuima-altaan, kylpylän ja saunan, noin USD 122."
+      ]
+    },
+    {
+      "title": "Ushuaia: pääkadun ja Beaglen kanavan välissä",
+      "paragraphs": [
+        "Ushuaia, Tulimaan pääkaupunki, on tukikohta sen kansallispuistolle ja Beaglen kanavan veneille. Yövy keskustassa Avenida San Martínin, ravintoloiden, toimistojen ja kauppojen pääkadun, ja rantakävelykadun välissä, joka kulkee vanhojen uudisasukkaiden talojen ohi kaupalliselle laiturille. Kolme yötä antaa puistopäivän, kanavapäivän ja päivän vankilamuseolle ja rannalle; neljäs lisää pingviinit Isla Martillolla tai kävelyn Laguna Esmeraldalle. Lentokenttä on 5 km:n päässä kaupungista, eikä sinne ole julkista liikennettä, joten ota taksi, remis tai kuljetus. [Ushuaia-oppaassamme](argentina/ushuaia) ovat veneet ja reitit.",
+        "**Hotel Mustapic**, yksinkertainen yhden tähden hotelli, jossa on 20 huonetta, osoitteessa Piedrabuena 230, sisältää itsepalveluaamiaisen, noin USD 46 arkiyöltä. **Hotel Cap Polonio** osoitteessa Avenida San Martín 746 pääkadulla tarjoaa 30 huonetta, ravintolan ja buffetaamiaisen, noin USD 104. **Canal Beagle Hotel** osoitteessa Avenida Maipú 547 matkailutoimiston lähellä lisää buffetaamiaiseensa sisäuima-altaan, kylpylän ja saunan, noin USD 198."
+      ]
+    },
+    {
+      "title": "Verot, maksaminen ja kesähuippu",
+      "paragraphs": [
+        "Argentiinalaisten huoneiden hinnat ilmoitetaan usein ilman 21 prosentin ALV:ä. Ulkomaiset turistit eivät maksa sitä huoneesta eivätkä hintaan sisältyvästä aamiaisesta, kun he yöpyvät ALV-rekisteröidyssä hotellissa ja maksavat ulkomailla myönnetyllä luotto- tai pankkikortilla tai ulkomaanvaluuttaisella tilisiirrolla; hotelli antaa tällöin erityisen laskun. Näytä passisi sisäänkirjautuessa ja maksa omalla ulkomaisella kortillasi. [Raha-oppaassa](argentina/money-argentina) kerrotaan korteista, käteisestä ja valuuttakursseista.",
+        "Tämän oppaan hinnat ovat KAYAKin keskimääräisiä arkiyön hintoja kahden viikon ajalta tai hotellin oma tarjous, jos se on mainittu, joten ne vaihtelevat vuodenajan ja viikonpäivän mukaan. Patagoniassa eteläinen kesä on kalliimpi: KAYAKin kuukausitietojen mukaan tammikuu on kallein kuukausi El Calafaten Hotel Kapenkessä, noin 12 prosenttia keskiarvoa korkeampi, ja El Chalténin Fitz Roy Hostería -hotellissa noin 37 prosenttia keskiarvoa korkeampi, kun taas Barilochen Hotel Tirol on kallein heinäkuussa. Varaa nämä kaupungit ensin, jos matkustat joulukuun ja helmikuun välillä."
+      ]
     }
-   ]
-  },
-  {
-   "name": "Mendozan keskusta",
-   "note": "Vertaa kaupunkimajoitusta päiväretkien tukikohdaksi.",
-   "hotels": [
+  ],
+  "faqs": [
     {
-     "note": "Saatavilla yksityishuoneita.",
-     "rate": "Näytetyt huonehinnat olivat voimassa lokakuuhun 2026 asti."
+      "q": "Pitäisikö yöpyä San Telmossa vai Palermossa?",
+      "a": "San Telmo, jos haluat vanhan kaupungin jalan, torin ja historialliset kahvilat; Palermo, jos haluat puistoja, museoita ja myöhään auki olevia ravintoloita. Ne ovat taksimatkan päässä toisistaan, joten kumpi tahansa sopii ensimmäiselle vierailulle."
     },
     {
-     "note": "Keskustassa lähellä Avenida San Martínia.",
-     "rate": "Kysy kahden hengen huoneen hintaa omille päivillesi."
+      "q": "Kuinka monta yötä kannattaa varata kussakin tukikohdassa?",
+      "a": "Kolme tai neljä Buenos Airesissa, kolme tai neljä Mendozassa, kolme Barilochessa, kaksi sekä Puerto Iguazússa että El Calafatessa (kolme El Calafatessa, jos mukana on venematka tai jäätikkökävely), kolme El Chalténissa, kaksi Saltassa ja kaksi Quebrada de Humahuacassa sekä kolme Ushuaiassa. Lisää viimeinen yö Buenos Airesissa ennen kansainvälistä lentoa."
     },
     {
-     "note": "Kymmenen huonetta ja uima-allas.",
-     "rate": "Pyydä hinta haluamillesi päiville."
+      "q": "Onko Mendozassa parempi yöpyä kaupungissa vai viinitarhojen keskellä?",
+      "a": "Kaupungissa ensimmäisellä vierailulla: saat enemmän illallisvaihtoehtoja, helpon noudon viinitilapäivälle ja lyhyen matkan linja-autoasemalle. Viinitilamajoitus sopii rauhallisemmalle matkalle, jolla on auto tai tilatut kuljetukset."
+    },
+    {
+      "q": "Pitäisikö Barilochessa yöpyä kaupungissa vai Llao Llaossa?",
+      "a": "Kaupungissa, jos haluat ravintoloita, kauppoja ja retkien lähtöpaikat; Puerto Pañuelo ja Llao Llaon alue ovat noin 25 km:n päässä, mikä sopii rauhalliseen järvenrantamajoitukseen."
+    },
+    {
+      "q": "Maksanko hotellihuoneista ALV:ä Argentiinassa?",
+      "a": "Et ulkomaisena turistina, joka maksaa ulkomailla myönnetyllä kortilla tai ulkomaanvaluuttaisella tilisiirrolla ALV-rekisteröidyssä hotellissa: huoneesta ja hintaan sisältyvästä aamiaisesta perittävä 21 prosentin ALV hyvitetään laskussa."
+    },
+    {
+      "q": "Voiko Iguazúun tai Perito Morenolle tehdä päiväretken Buenos Airesista?",
+      "a": "Ei. Molemmat ovat kaukana Buenos Airesista, ja putoukset ovat 18 km:n ja jäätikön kävelysillat 80 km:n päässä lähimmästä kaupungista. Varaa kaksi yötä Puerto Iguazússa tai El Calafatessa."
     }
-   ]
-  },
-  {
-   "name": "Barilochen keskusta",
-   "note": "Valitse huone lähellä illallispaikkoja ja kaupunkikohteita.",
-   "hotels": [
+  ],
+  "food": [],
+  "hotelBases": [
     {
-     "note": "Yli 18-vuotiaille vieraille. Parisängyllisissä huoneissa on oma kylpyhuone, kun taas kahden hengen kerrossänkyhuoneessa kylpyhuone on jaettu.",
-     "rate": "Kysy kahden hengen huoneen hintaa omille päivillesi."
+      "name": "San Telmo",
+      "note": "Kolme tai neljä yötä Plaza Dorregon ja Mercado San Telmon ympäristössä, jos haluat tutustua vanhaan kaupunkiin jalan.",
+      "hotels": [
+        {
+          "note": "Kolmen korttelin päässä Plaza Dorregosta, ulkoilmalämpöallas ja oma kylpyhuone jokaisessa huoneessa: edullinen tukikohta uima-altaalla.",
+          "rate": "ARS 62 410 yöltä yksityisestä kahden hengen huoneesta, pelkkä huone, 21 prosentin ALV ilmoitettu erikseen, ajalle 30. tammikuuta – 3. helmikuuta 2027 hotellin omalla varaussivulla, luettu 29. marraskuuta 2026"
+        },
+        {
+          "note": "Art deco -tyylinen nelitähtihotelli samalla kadulla kuin Circus, ulkoilmauima-allas, kattoterassi ja poreallas.",
+          "rate": "Noin USD 73 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Plaza Dorregon laidalla, Café Anselmo ja kuntosali: aukio ovella.",
+          "rate": "Noin USD 168 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        }
+      ]
     },
     {
-     "note": "Yksityisiä parisängyllisiä huoneita lähellä järveä sekä matkatavarasäilytys.",
-     "rate": "Kysy kahden hengen huoneen hintaa omille päivillesi."
+      "name": "Palermo",
+      "note": "Kolme tai neljä yötä Palermo Sohossa tai Palermo Hollywoodissa puistoja, museoita ja myöhäisiä illallisia varten.",
+      "hotels": [
+        {
+          "note": "300 metrin päässä Avenida del Libertadorista, uima-allas, buffetaamiainen ja kuntosali Palermon metsien puolella: puistoaamuja varten.",
+          "rate": "Noin USD 64 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Kävelymatkan päässä Palermo Sohosta ja Las Cañitasista, kattoterassi: illallisretkiä varten.",
+          "rate": "Noin USD 135 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "10 minuutin kävelymatkan päässä Ministro Carranzan asemalta, uima-allas, poreallas, aamiainen ja lentokenttäkuljetukset.",
+          "rate": "Noin USD 231 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        }
+      ]
     },
     {
-     "note": "Lämmin aamiainen sisältyy hintaan ja hotellissa on oma ravintola.",
-     "rate": "Kysy kahden hengen huoneen hintaa omille päivillesi."
+      "name": "Mendozan keskusta",
+      "note": "Kolme tai neljä yötä Plaza Independencian lähellä viinitilapäivää ja linja-autoasemaa varten.",
+      "hotels": [
+        {
+          "note": "20 huonetta noin 600 metrin päässä Plaza Independenciasta, aamiainen kuuluu hintaan: edullinen tukikohta viinitilapäivää varten.",
+          "rate": "Noin USD 44 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Ulkoilmauima-allas, kylpylä ja täysi aamiainen, Plaza Españan lähellä.",
+          "rate": "Noin USD 119 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Viiden tähden hotelli Plaza Independencian lähellä, uima-allas, kylpylä ja kasino.",
+          "rate": "Noin USD 206 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        }
+      ]
+    },
+    {
+      "name": "Barilochen keskusta",
+      "note": "Kolme yötä kaupungin keskustassa ravintoloita, suklaakauppoja ja venekuljetuksia varten.",
+      "hotels": [
+        {
+          "note": "Centro Cívicon vieressä, buffetaamiainen kuuluu hintaan: jalan liikkuvalle.",
+          "rate": "Noin USD 79 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Mitre-kadulla, venekuljetuksen kadulla, sisä- ja ulkoaltaat ja sauna.",
+          "rate": "Noin USD 117 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Muutaman askelen päässä Centro Cívicosta ja järvestä, ylimmän kerroksen uima-allas ja retkien noudot.",
+          "rate": "Noin USD 159 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        }
+      ]
+    },
+    {
+      "name": "Puerto Iguazú",
+      "note": "Kaksi yötä kaupungin keskustassa, koska bussi putouksille lähtee 20 minuutin välein.",
+      "hotels": [
+        {
+          "note": "24 huonetta keskustassa, ulkoilmauima-allas ja aamiainen kuuluu hintaan: edullinen tukikohta.",
+          "rate": "Noin USD 37 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Ulkoilma- ja lastenallas sekä aamiainen, noin 1,5 km:n päässä keskustasta: perheille.",
+          "rate": "Noin USD 84 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Keskustassa, ulkoilmauima-allas, poreallas ja buffetaamiainen.",
+          "rate": "Noin USD 154 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        }
+      ]
+    },
+    {
+      "name": "El Calafate",
+      "note": "Kaksi yötä pääkadun lähellä kokonaista päivää varten Perito Morenon jäätiköllä; kolme, jos mukana on venematka tai jäätikkökävely.",
+      "hotels": [
+        {
+          "note": "Noin 600 metrin päässä alueellisesta museosta, aamiainen kuuluu hintaan: edullinen tukikohta jäätikköpäivää varten.",
+          "rate": "Noin USD 79 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Keskustassa, kylpylä, sauna ja aamiainen kuuluu hintaan.",
+          "rate": "Noin USD 184 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Noin 2 km:n päässä Laguna Nimezin lähellä, sisäuima-allas, kylpylä ja ilmainen kuljetus ostoskeskukseen.",
+          "rate": "Noin USD 283 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        }
+      ]
+    },
+    {
+      "name": "El Chaltén",
+      "note": "Kolme yötä kylässä, josta Los Glaciaresin pohjoisosan reitit alkavat, kahta reittipäivää varten, neljä huonon sään varalta; auki lokakuusta pääsiäiseen.",
+      "hotels": [
+        {
+          "note": "13 huoneen maja, aamiainen kuuluu hintaan.",
+          "rate": "Noin USD 113 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "30 huonetta pääkadulla, buffetaamiainen.",
+          "rate": "Noin USD 128 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Kylpylä, sauna ja poreallas vaellusreittipäivän jälkeen.",
+          "rate": "Noin USD 299 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        }
+      ]
+    },
+    {
+      "name": "Saltan keskusta",
+      "note": "Kaksi yötä historiallisessa keskustassa katedraalin ja Cabildon ympärillä ennen kahta yötä Quebrada de Humahuacassa.",
+      "hotels": [
+        {
+          "note": "Kolmen tähden hotelli, 49 huonetta keskustassa, aamiainen kuuluu hintaan: yksinkertainen tukikohta museoille jalan.",
+          "rate": "Noin USD 47 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Kolmen korttelin päässä Plaza 9 de Julio -aukiolta, kattouima-allas kaupungin ja Lerman laakson yllä.",
+          "rate": "Noin USD 79 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Viiden tähden hotelli katedraalin lähellä, sisäuima-allas, kylpylä ja sauna.",
+          "rate": "Noin USD 122 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        }
+      ]
+    },
+    {
+      "name": "Ushuaian keskusta",
+      "note": "Kolme yötä Avenida San Martínin ja rantakadun välissä, neljä, jos mukana ovat pingviinit tai Laguna Esmeralda.",
+      "hotels": [
+        {
+          "note": "Yksinkertainen 20 huoneen hotelli keskustassa, itsepalveluaamiainen: oleskelulle, jossa retkeillään veneillä ja puistossa.",
+          "rate": "Noin USD 46 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Pääkadulla, ravintola ja buffetaamiainen, kävelymatkan päässä rannasta.",
+          "rate": "Noin USD 104 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        },
+        {
+          "note": "Matkailutoimiston lähellä, sisäuima-allas, kylpylä ja sauna kylmän ulkopäivän jälkeen.",
+          "rate": "Noin USD 198 arkiyöltä KAYAKissa (kahden viikon keskiarvo), 2. joulukuuta 2026"
+        }
+      ]
     }
-   ]
+  ],
+  "sources": [
+    {
+      "label": "France Diplomatie — Argentiinan turvallisuusohjeet",
+      "supports": "Valppaus kaikissa Buenos Airesin kaupunginosissa, erityistä huomiota Recoletassa, Puerto Maderossa, Palermossa ja Belgranossa; taskuvarkaat ja ilmoitetut väkivaltaiset hyökkäykset San Telmossa; Constituciónin ja Retiron asemat yöllä; taskuvarkaudet Mendozan linja-autoasemalla ja valaisemattomat polut Parque General San Martínissa yöllä."
+    },
+    {
+      "label": "Nahuel Huapin kansallispuisto — järviretket",
+      "supports": "Etäisyys Barilochen keskustasta Puerto Pañuelolle ja Llao Llaon alueelle."
+    },
+    {
+      "label": "Bariloche Tourism — Puerto Pañuelo",
+      "supports": "Laituri on Llao Llao -hotellia vastapäätä Avenida Bustillolla."
+    },
+    {
+      "label": "Hilton — Anselmo Buenos Aires -hotellin tiedot",
+      "supports": "Katuosoite, ravintola, huonepalvelu ja maksullisen aamiaisen saatavuus."
+    },
+    {
+      "label": "Circus — suoravaraus, 30. tammikuuta – 3. helmikuuta 2027",
+      "supports": "Pelkkä huone, yksityinen kahden hengen huone näytetään hintaan ARS 62 410 yöltä neljän yön oleskelulle (luettu 29. marraskuuta 2026); varaussivu ilmoittaa 21 prosentin ALV:n erikseen (nähty uudelleen 2. joulukuuta 2026)."
+    },
+    {
+      "label": "Circus Hostel & Hotel — Buenos Aires",
+      "supports": "San Telmon osoite Chacabuco 1020, kolmen korttelin päässä Plaza Dorregosta; oma kylpyhuone ja ilmastointi jokaisessa huoneessa, myös useamman hengen huoneissa."
+    },
+    {
+      "label": "Palo Santo Hotel — vieraspalvelut",
+      "supports": "Vihreän designin butiikkihotelli osoitteessa Bonpland 2275, Palermo Hollywood; vastaanotto auki 24 tuntia; yksityiset lentokenttäkuljetukset."
+    },
+    {
+      "label": "ARCA — ALV:n palautus majoituksesta ulkomaisille turisteille",
+      "supports": "ALV:hen rekisteröidyt hotellit ja vastaavat majoitusliikkeet voivat myöntää ulkomaisille turisteille ALV:n palautuksen majoituksesta T-luokan laskuilla."
+    },
+    {
+      "label": "AFIP — yleinen päätös 3971/2016",
+      "supports": "2 artikla: majoituksen ja hintaan sisältyvän aamiaisen ALV palautetaan ulkomaisille turisteille koko maassa, kun se maksetaan kansainvälisellä ulkomailla myönnetyllä luotto- tai pankkikortilla tai ulkomaanvaluuttaisella tilisiirrolla."
+    },
+    {
+      "label": "Buenos Airesin kaupungin matkailu — Mercado San Telmo",
+      "supports": "Katetun torin arkkitehtuuri, antiikki ja ruokaliikkeet."
+    },
+    {
+      "label": "Buenos Airesin kaupunginhallitus — Bares Notables",
+      "supports": "El Federal, s. 32–37: Carlos Calvo 599 Perún kulmassa, tiski ja lasimaalaus."
+    },
+    {
+      "label": "Tienda León — lentokenttäbussit",
+      "supports": "Ezeiza–Terminal Pellegrini -bussi: noin yksi tunti, listahinta ARS 20 000 ja verkossa ARS 16 500."
+    },
+    {
+      "label": "Argentiinan hallitus — matka Buenos Airesiin",
+      "supports": "Aeroparquen kotimaanliikenne ja erillinen kansainvälinen terminaali Ezeizassa."
+    },
+    {
+      "label": "Jardín Japonés — Buenos Aires",
+      "supports": "Parque 3 de Febrerossa Palermossa; sisäänkäynti osoitteessa Avenida Casares 3500; avoinna kello 10.00 ja 18.45 välillä; ARS 24 000 maan asukkaisiin kuulumattomilta."
+    },
+    {
+      "label": "MALBA — vierailu",
+      "supports": "Latinalaisen Amerikan taiteen museo osoitteessa Avenida Figueroa Alcorta 3415; avoinna torstaista maanantaihin kello 12.00 ja 20.00 välillä ja keskiviikkoisin kello 11.00 ja 20.00 välillä."
+    },
+    {
+      "label": "Andesmar — Buenos Aires–Mendoza",
+      "supports": "Noin 14 tunnin bussimatka."
+    },
+    {
+      "label": "Bariloche Tourism — paikalliset ruoat",
+      "supports": "Suklaakaupat ja teetalot Avenida Bustillon varrella."
+    },
+    {
+      "label": "Turisur — julkaistut järviretkien hinnat",
+      "supports": "Isla Victorian veneet Puerto Pañuelosta ajastetulla kuljetuksella osoitteesta Mitre 150."
+    },
+    {
+      "label": "Parque Nacional Iguazú — aukioloajat ja pääsy",
+      "supports": "Avoinna päivittäin kello 08.00 ja 18.00 välillä; pääsy kansallisia teitä 12 ja 101 pitkin; Puerto Iguazú 18 km:n päässä; taksit, remisit, kuljetusyritykset ja retkitoimistot lentokentältä."
+    },
+    {
+      "label": "Iguazú Argentina -puiston toimilupayhtiö — vierailijoiden kysymykset",
+      "supports": "Río Uruguayn bussit Puerto Iguazún linja-autoasemalta 20 minuutin välein."
+    },
+    {
+      "label": "Administración de Parques Nacionales — pääsymaksut",
+      "supports": "Yleiset päivähinnat: Iguazú ARS 60 000 ja Los Glaciares ARS 50 000 ulkomailta saapuville vierailijoille, voimassa kesäkuusta 2026."
+    },
+    {
+      "label": "National Parks — Los Glaciaresin portit ja aukioloajat",
+      "supports": "El Calafate 44 km:n päässä tieltä 40 tietä RP 11 pitkin; Perito Morenon kävelysillat 80 km:n päässä El Calafatesta; El Chaltén 220 km:n päässä El Calafatesta; Comandante Armando Tolan kansainvälinen lentokenttä El Calafatessa."
+    },
+    {
+      "label": "Cal-Tur — matka Perito Morenolle",
+      "supports": "Bussin lähtö El Calafaten linja-autoasemalta."
+    },
+    {
+      "label": "KAYAK: Hotel Patios de San Telmo",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 73; 4 tähteä; Chacabuco 752, San Telmo. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Anselmo Buenos Aires, Curio Collection by Hilton",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 168; 4 tähteä; Anselmo Aieta 1069, San Telmo; halvin kuukausi huhtikuu, kallein marraskuu. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Cristoforo Colombo",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 64; 4 tähteä; Fray Justo Santa María de Oro 2747, Palermo; lähin maamerkki La Exposición Rural. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Hotel Clasico",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 135; 4 tähteä; Costa Rica 5480, Palermo. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Palo Santo Hotel",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 231; 4 tähteä; Bonpland 2275, Palermo. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Hotel Laerte",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 44; 3 tähteä; Aguirre 19, kaupungin keskusta; lähin maamerkki Plaza Chile. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Huentala Hotel",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 119; 4 tähteä; Primitivo de la Reta 1007, kaupungin keskusta; lähin maamerkki Plaza España; halvin kuukausi helmikuu, kallein heinäkuu. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Park Hyatt Mendoza Hotel Casino & Spa",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 206; 5 tähteä; Chile 1124, kaupungin keskusta. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Hotel Tirol",
+      "supports": "Osoite, 33 huonetta, buffetaamiainen, keskimääräinen arkiyön hinta ja heinäkuu kalleimpana kuukautena."
+    },
+    {
+      "label": "KAYAK: Hotel Cristal",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 117; 4 tähteä; Mitre 355. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: NH Bariloche Edelweiss",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 159; 4 tähteä; San Martín 202; lähin maamerkki Casino de Bariloche. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Hotel Lilian",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 37; 2 tähteä; Fray Luis Beltrán 183, 0,3 mailia keskustasta. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Raíces Esturión Hotel",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 84; 4 tähteä; Avenida Tres Fronteras 650, 0,9 mailia keskustasta. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Hotel Saint George",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 154; 4 tähteä; Avenida Córdoba 148, 0,2 mailia keskustasta. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Gran Meliá Iguazú",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 923; 5 tähteä; Parque Nacional Iguazún sisällä. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Hotel Kapenke",
+      "supports": "Osoite, kolme tähteä, aamiainen, läheiset etäisyydet, keskimääräinen arkiyön hinta ja tammikuu kalleimpana kuukautena (12 prosenttia keskiarvon yläpuolella)."
+    },
+    {
+      "label": "KAYAK: Hotel Kosten Aike",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 184; 4 tähteä; Gobernador Moyano 1243, 0,5 mailia keskustasta. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Xelena Hotel & Suites",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 283; 5 tähteä; René Favaloro; lähin maamerkki Laguna Nimez. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "Wolcen Viajes — Mendozan lentokenttäkuljetukset",
+      "supports": "Yksityisauto Francisco Gabriellin lentokentän ja Mendozan keskustan hotellin välillä alkaen ARS 34 900 ajoneuvolta enintään kolmelle matkustajalle."
+    },
+    {
+      "label": "Bariloche Tourism — julkinen liikenne",
+      "supports": "Linja 72 kulkee keskustasta linja-autoaseman kautta lentokentälle, lentokentältä kello 07.15 ja 22.20 välillä; maksetaan SUBE-kortilla."
+    },
+    {
+      "label": "KAYAK: Circus Hotel & Hostel",
+      "supports": "Circuksella on ulkoilmalämpöallas (oppaan hinta on hotellin oma tarjous)."
+    },
+    {
+      "label": "San Carlos de Barilochen kunta — päätös 2283-I-2026",
+      "supports": "Linjan 72 hinta kaupungin keskustan ja lentokentän välillä ARS 7 144,09 SUBE-kortilla, 8. heinäkuuta 2026 alkaen."
+    },
+    {
+      "label": "Chaltén Travel — lentokenttäkuljetukset",
+      "supports": "Lentokentän ja hotellin välinen kuljetus El Calafatessa, ARS 14 000 henkilöltä suuntaansa, voimassa 1. tammikuuta 2026 alkaen 30. huhtikuuta 2027 asti."
+    },
+    {
+      "label": "Cal-Tur — El Chalténin säännöllinen bussi",
+      "supports": "Bussi El Calafaten linja-autoasemalta El Chalténiin."
+    },
+    {
+      "label": "El Chalténin kunta — kävelykartta",
+      "supports": "Laguna Capri 4 km, noin 1 tunti 45 minuuttia suuntaansa kylästä."
+    },
+    {
+      "label": "El Chalténin kunnan matkailu — oleskelun suunnittelu",
+      "supports": "Matkailupalvelut ovat yleensä auki lokakuusta pääsiäiseen."
+    },
+    {
+      "label": "Los Glaciaresin kansallispuisto — suunnittele vierailusi",
+      "supports": "Pohjoisosan reitit alkavat El Chalténista."
+    },
+    {
+      "label": "KAYAK: Tranqueras de El Chaltén",
+      "supports": "Osoite, 13 huonetta, aamiainen ja keskimääräinen arkiyön hinta."
+    },
+    {
+      "label": "KAYAK: Fitz Roy Hostería de Montaña",
+      "supports": "Osoite, 30 huonetta, buffetaamiainen, keskimääräinen arkiyön hinta ja tammikuu kalleimpana kuukautena (37 prosenttia keskiarvon yläpuolella)."
+    },
+    {
+      "label": "KAYAK: Los Cerros Boutique Hotel",
+      "supports": "Osoite, kylpylä, sauna ja poreallas sekä keskimääräinen arkiyön hinta."
+    },
+    {
+      "label": "Argentiinan hallitus — matka Saltaan",
+      "supports": "Tieetäisyys Buenos Airesista Saltaan 1 510 km; Martín Miguel de Güemesin kansainvälinen lentokenttä kansallisella tiellä 51, km 5."
+    },
+    {
+      "label": "Saltan matkailuministeriö — Saltan kaupunki",
+      "supports": "Salta Lerman laaksossa 1 187 metrin korkeudessa; kävelyt historiallisessa keskustassa; Mercado San Miguel; MAAM ja Llullaillacon inkalapset; Museo Histórico del Norte Cabildossa; Catedral Basílica; peñat."
+    },
+    {
+      "label": "KAYAK — lennot Buenos Airesista Saltaan",
+      "supports": "Suorat lennot, keskimääräinen kesto 2 tuntia 15 minuuttia."
+    },
+    {
+      "label": "Tren a las Nubes — reitti",
+      "supports": "Sisäänkirjautuminen kello 06.15 Plazoleta Antofagastalla, Saltan rautatieasemaa vastapäätä."
+    },
+    {
+      "label": "KAYAK: Hotel Plaza, Salta",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 47; 3 tähteä; Facundo de Zuviría 135, 0,2 mailia keskustasta; 49 huonetta; mantereinen aamiainen kuuluu hintaan. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Ayres de Salta",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 79; 4 tähteä; General Güemes 650 historiallisessa keskustassa, kolmen korttelin päässä Plaza 9 de Julio -aukiolta; kattouima-allas, josta näkymät kaupungin ja Lerman laakson yli; kattokuntosali. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Hotel Alejandro I, Affiliated by Meliá",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 122; 5 tähteä; Balcarce 252, lähin maamerkki Saltan katedraali; 167 huonetta; sisäuima-allas, kylpylä ja sauna. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "Ushuaian matkailusihteeristö — kaupunki",
+      "supports": "Avenida San Martín on ravintoloiden, toimistojen ja kauppojen pääkatu; rantakävelykatu Bahía Encerradasta vanhojen uudisasukkaiden talojen ohi kaupalliselle laiturille."
+    },
+    {
+      "label": "Ushuaian matkailusihteeristö — perille pääsy",
+      "supports": "Lentokenttä on 5 km:n päässä kaupungista, eikä sinne ole julkista liikennettä: taksi, remis tai kuljetus."
+    },
+    {
+      "label": "KAYAK: Hotel Mustapic",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 46; 1 tähti; Piedrabuena 230; 20 huonetta; itsepalveluaamiainen kuuluu hintaan. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Hotel Cap Polonio",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 104; 3 tähteä; Avenida San Martín 746; 30 huonetta; ravintola; buffetaamiainen kuuluu hintaan. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "KAYAK: Canal Beagle Hotel",
+      "supports": "Vain hinta, luettu 2. joulukuuta 2026: keskimääräinen arkiyö USD 198; 4 tähteä; Avenida Maipú 547, lähin maamerkki matkailutoimisto; sisäuima-allas, kylpylä ja sauna; buffetaamiainen kuuluu hintaan. Osoitteet ja tähdet hotellin ilmoittamien tietojen mukaan."
+    },
+    {
+      "label": "Urbia+Cataratas — vuoden 2026 lippujen hinnat",
+      "supports": "Täysi lippu Brasilian puistoon R$134 vuonna 2026."
+    },
+    {
+      "label": "Kanadan hallitus — Brasilian matkustusohjeet",
+      "supports": "Vältä matkustamista, joka ei ole välttämätöntä, 20 km:n sisällä Brasilian ja Paraguayn rajasta."
+    },
+    {
+      "label": "El Chalténin kunta — säännölliset bussit",
+      "supports": "Chaltén Travel, Cal-Tur ja Taqsa El Calafaten ja El Chalténin välillä hintaan ARS 70 000 suuntaansa; Chaltén Travelin ja Cal-Turin bussit pysähtyvät lentokentällä."
+    },
+    {
+      "label": "Cal-Tur — El Chalténin säännöllinen bussi",
+      "supports": "Päivittäiset aamu- ja iltapäivälähdöt El Calafaten linja-autoasemalta; noin 3 tuntia; osa lähdöistä pysähtyy lentokentällä."
+    },
+    {
+      "label": "National Parks — Los Glaciaresin aktiviteetit",
+      "supports": "Perito Morenon alueelle pääsee yksityisellä tai vuokra-autolla, säännöllisillä busseilla linja-autoasemalta, remiseillä tai järjestetyillä retkillä."
+    }
+  ],
+  "airport": {
+    "name": "Ministro Pistarinin kansainvälinen lentokenttä",
+    "onward": "Järjestä jatkomatka Buenos Airesiin lippuun merkityn saapumislentokentän mukaan."
+  },
+  "photos": {
+    "where-to-stay-argentina-1": {
+      "alt": "Café La Poesía kadunkulmassa San Telmossa, Buenos Aires",
+      "caption": "Café La Poesía kadunkulmassa San Telmossa, Buenos Aires."
+    },
+    "where-to-stay-argentina-2": {
+      "alt": "Junínin katu Recoletassa, Buenos Aires",
+      "caption": "Junínin katu Recoletassa, Buenos Aires."
+    },
+    "where-to-stay-argentina-3": {
+      "alt": "Rautaiset kattotuet Mercado San Telmon sisällä, Buenos Aires",
+      "caption": "Rautaiset kattotuet Mercado San Telmon sisällä, Buenos Aires."
+    },
+    "where-to-stay-argentina-4": {
+      "alt": "Valaistu kaupungin tunnus Plaza Independencialla Mendozassa",
+      "caption": "Valaistu kaupungin tunnus Plaza Independencialla Mendozassa."
+    }
+  },
+  "review": {
+    "status": "translated",
+    "translatedAt": "2026-12-05",
+    "translator": "Claude Sonnet 5.5"
   }
- ],
- "sources": [
-  {
-   "label": "Ranskan ulkoministeriö · Argentiinan turvallisuusohjeet",
-   "supports": "Rikollisuus ja varotoimet Buenos Airesissa, Rosariossa ja Mendozassa, nimetyt kaupunginosat, Caminito ja puistoja koskeva yövaroitus."
-  },
-  {
-   "label": "Circus Hostel & Hotel · Buenos Aires",
-   "supports": "San Telmon osoite Chacabuco 1020 ja huonekohtaiset kylpyhuoneet myös makuusaleissa."
-  },
-  {
-   "label": "Athos Hotel · Buenos Aires",
-   "supports": "San Telmon osoite Avenida San Juan 1171 ja ympärivuorokautinen vastaanotto."
-  },
-  {
-   "label": "Palo Santo Hotel · Vieraspalvelut",
-   "supports": "Apua kuljetusten järjestämiseen ympäri vuorokauden."
-  },
-  {
-   "label": "Alamo Hostel & Suites · Huoneet",
-   "supports": "Keskustaosoite Necochea 740 sekä yksityiset ja jaetut huonetyypit, joista yhteen kuuluu huoneen ulkopuolinen yksityinen kylpyhuone."
-  },
-  {
-   "label": "Casa Reconquista · Mendoza",
-   "supports": "Kymmenen huoneen kaupunkihotelli, uima-allas, osoite sekä yhteydet Mendozan kaupunki- ja viiniretkille."
-  },
-  {
-   "label": "Hotel Tierra Gaucha · Bariloche",
-   "supports": "Barilochen hotelli, vastaanotto ja majoitusvaihtoehdot."
-  },
-  {
-   "label": "Hostel Inn Bariloche",
-   "supports": "Barilochen majoitus ja saatavilla olevien huoneiden varustelu."
-  },
-  {
-   "label": "Hostería Suiza · Huoneet",
-   "supports": "Yksityismajoitus ja kahden erillisen vuoteen huoneen järjestely Barilochessa."
-  },
-  {
-   "label": "Kanadan hallitus · Argentiinan matkustustiedote",
-   "supports": "Tavanomainen varovaisuus koko maassa ja erityinen varovaisuus Buenos Airesin suurkaupunkialueella ja Rosariossa. Nimetyt kaupunki- ja rajaseutujen riskit, naisten turvallisuus, yksin kävely pimeän jälkeen, taksit, terveys ja vaellus."
-  },
-  {
-   "label": "Nahuel Huapin kansallispuisto · Järviretket",
-   "supports": "Etäisyys Barilochen keskustasta Puerto Pañueloon ja Llao Llaon alueelle."
-  },
-  {
-   "label": "Hilton · Anselmo Buenos Airesin hotellitiedot",
-   "supports": "Katuosoite, ravintola, huonepalvelu ja maksullinen aamiainen."
-  },
-  {
-   "label": "Hilton · Hampton Barilochen hotellitiedot",
-   "supports": "Osoite, lämmin aamiainen ja hotellin ravintola."
-  },
-  {
-   "label": "Hostel Plaza Mendoza · Huonetyypit ja hinnat",
-   "supports": "Kahden hengen yksityishuoneet, kuten kerrossänkyhuone ja parisängyllinen huone omilla kylpyhuoneilla."
-  },
-  {
-   "label": "Hostel Plaza Mendoza · Vieraiden kysymykset",
-   "supports": "Aamiainen kaikille vieraille ja sisäänkirjautumisen ikärajat."
-  },
-  {
-   "label": "Hostel Plaza · Varausehdot",
-   "supports": "Julkinen huonehaku, maksuehdot ja saatavuus valittuina päivinä."
-  },
-  {
-   "label": "Asociación de Hoteles de Turismo · Huentala jäsenluettelossa",
-   "supports": "Osoite Mendozan keskustassa ja sijainti lähellä Avenida San Martínia."
-  },
-  {
-   "label": "Circus · Suora varaus 30. tammikuuta – 3. helmikuuta 2027",
-   "supports": "Neljän yön yksityisen parisängyllisen huoneen hinta ilman aterioita ilmoitetaan ARS:na. Varaussivu luettelee arvonlisäveron erikseen."
-  },
-  {
-   "label": "Barilochen matkailutoimisto · Puerto Pañuelo",
-   "supports": "Laituri sijaitsee Llao Llao -hotellia vastapäätä Avenida Bustillolla."
-  }
- ],
- "airport": {
-  "name": "Ministro Pistarinin kansainvälinen lentoasema",
-  "onward": "Järjestä jatkomatka Buenos Airesiin lippuusi merkityltä saapumislentoasemalta."
- },
- "photos": {
-  "where-to-stay-argentina-1": {
-   "alt": "Café La Poesía kadunkulmassa Buenos Airesin San Telmossa",
-   "caption": "Café La Poesía kadunkulmassa Buenos Airesin San Telmossa."
-  },
-  "where-to-stay-argentina-2": {
-   "alt": "Junín-katu Buenos Airesin Recoletassa",
-   "caption": "Junín-katu Buenos Airesin Recoletassa."
-  },
-  "where-to-stay-argentina-3": {
-   "alt": "Katon rautatuet Buenos Airesin Mercado San Telmon sisällä",
-   "caption": "Katon rautatuet Buenos Airesin Mercado San Telmon sisällä."
-  },
-  "where-to-stay-argentina-4": {
-   "alt": "Valaistu kaupungin tunnus Mendozan Plaza Independencialla",
-   "caption": "Valaistu kaupungin tunnus Mendozan Plaza Independencialla."
-  }
- },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
- }
 }
