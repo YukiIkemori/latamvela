@@ -1,143 +1,374 @@
 {
  "lang": "sv",
  "source": "transport-argentina",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Transport i Argentina",
  "province": "Buenos Aires",
- "title": "Argentina med buss, tåg och flyg: förbindelser som behöver tidsmarginal",
- "description": "Planera byten via Ezeiza eller Aeroparque, jämför bussen till Mendoza med flyget och avsätt tid för gränspassagen till Chile.",
- "searchIntent": "Reseguide: Transport i Argentina",
- "intro": "Ett stadsnamn på biljetten är inte alltid en mötesplats. Buenos Aires har transfer mellan flygplatserna, bussarna till Mendoza har olika platskategorier och en resa över Anderna beror på bergspasset. Börja med att stämma av ankomst- och avreseplatser och jämför sedan priser.",
- "answer": "På en kort resrutt bör bussresorna mellan Buenos Aires och Mendoza få egna resdagar. Operatören räknar med cirka 14 timmar på ditresan. I Buenos Aires uppskattas enbart Tienda Leóns vägtransfer mellan Ezeiza och Aeroparque till 1 timme och 20 minuter.",
- "duration": "Avsätt en resdag för bussen från Buenos Aires till Mendoza",
- "base": "Buenos Aires, Mendoza och norra Patagonien",
- "season": "Kontrollera Cristo Redentor-passet före en resa från Mendoza till Chile.",
+ "title": "Argentina med buss, tåg och flyg: förbindelser som kräver tidsmarginal",
+ "description": "Resa i Argentina: Buenos Aires flygplatser, kontaktlösa biljetter, inrikesflyg, långfärdsbussar, Patagonien, färjor till Uruguay och gränsen till Chile och Brasilien.",
+ "searchIntent": "Transport i Argentina reseguide",
+ "intro": "Argentina är för stort för att korsa på väg under en kort resa: Mendoza ligger 1 050 km från Buenos Aires, Salta 1 510 km och Ushuaia 3 228 km. De flesta besökare flyger mellan regionerna och sparar långfärdsbussarna till kortare sträckor, som El Calafate–El Chaltén.",
+ "answer": "Flyg mellan regionerna från Aeroparque i centrala Buenos Aires: Mendoza ligger ungefär två timmar bort, Iguazú 1 timme och 55 minuter, Salta 2 timmar och 15 minuter och El Calafate 3 timmar och 20 minuter, direktflyg med Aerolíneas Argentinas och JetSMART. Boka flygen först och sedan rummen. Långdistansflyg landar på Ezeiza, 22 km från centrum: Tienda Leóns buss till bolagets stadsterminal tar ungefär en timme och kostar **ARS 16 500** online, och bolagets transfer mellan flygplatserna tar 1 timme och 20 minuter, så sov en natt i staden mellan ett internationellt flyg och ett inrikesflyg. I huvudstaden blippar du med ett kontaktlöst Visa- eller Mastercard-kort på bussarna och vid subtens spärrar. I Patagonien går bussar mellan El Calafate och El Chaltén på ungefär tre timmar för **ARS 70 000** enkel resa.",
+ "duration": "Flyg mellan regionerna; lägg in en natt i Buenos Aires mellan ett internationellt flyg och ett inrikesflyg",
+ "base": "Buenos Aires (Ezeiza och Aeroparque), med flyg till Mendoza, Iguazú, Salta, Bariloche och Patagonien",
+ "season": "Snö stänger ofta Andernas bergspass mot Chile mellan maj och september; Route 40-bussen mellan El Chaltén och Bariloche går från oktober till april.",
  "keywords": [
-  "Transport i Argentina",
-  "Resa till Argentina",
-  "Inrikesflyg i Argentina"
+  "transport i Argentina",
+  "resa i Argentina"
  ],
  "sections": [
   {
-   "title": "Ezeiza eller Aeroparque?",
+   "title": "Ezeiza eller Aeroparque: ankomst och byte av flygplats",
    "paragraphs": [
-    "Om nästa flygplatskod ändras från EZE till AEP måste både resenärer och bagage byta flygplats. Passagerare måste vara på plats 15 minuter före den bokade avgången med Tienda Leóns buss mellan flygplatserna. Kanada rekommenderar bara officiellt märkta taxibilar från den officiella hållplatsen i Ezeizas ankomsthall. I staden rekommenderar Storbritannien förbokning av taxi när det går och enbart radiotaxi med logotyp på dörrarna om du vinkar in en bil. Boka transfern för den riktning din resrutt faktiskt går.",
-    "För boende i staden anger Tienda León en timme mellan Ezeiza och Terminal Pellegrini och 20 000 ARS per person och enkel resa före webbkampanjer. Mellan Aeroparque och Terminal Pellegrini anges 30 minuter och 9 000 ARS enkel väg. Räkna med trafik och sista sträckan till hotellet. Operatören annonserar också webbpriser på 16 500 ARS respektive 7 500 ARS."
+    "Buenos Aires har två flygplatser, och koden på din biljett visar vilken du ska till. Ezeiza (EZE), 22 km från centrum, tar emot långdistansflygen. Aeroparque Jorge Newbery (AEP), på Avenida Rafael Obligado vid Río de la Plata och 2 km från centrum, har inrikesflygen och flygen till Uruguay. Om du kombinerar en ankomst från utlandet med ett flyg till Mendoza eller Iguazú måste du oftast byta flygplats, och en natt i staden emellan är bättre än ett byte samma dag, eftersom förseningar och strejker hör till vardagen.",
+    "Tienda León kör flygplatsbussarna från sin Terminal Pellegrini på Pellegrini 971; onlinepriset är lägre än listpriset:",
+    "| Buss | Tid | Listpris | Onlinepris |\n| --- | --- | ---: | ---: |\n| Ezeiza till Terminal Pellegrini | ungefär 1 tim | ARS 20 000 | ARS 16 500 |\n| Aeroparque till Terminal Pellegrini | ungefär 30 min | ARS 9 000 | ARS 7 500 |\n| Ezeiza till Aeroparque | ungefär 1 tim 20 min | ARS 22 000 | ARS 17 000 |",
+    "Tiderna gäller bara själva vägen; från Pellegrini tar du en kort taxiresa till ditt rum. Ezeiza har också en officiell taxihållplats i ankomsthallen, och Uber och Cabify fungerar från båda flygplatserna."
    ]
   },
   {
-   "title": "Stadsbussar och SUBE-priser",
+   "title": "Runt i Buenos Aires: SUBE, kontaktlösa kort, subten och taxi",
    "paragraphs": [
-    "Busslinjer som tillhör staden Buenos Aires, provinsen eller staten har skilda pristabeller. I stadens tabell kostar en resa på högst 3 km med registrerat SUBE-kort 920,48 ARS. Med oregistrerat kort kostar samma sträcka 1 463,56 ARS. En utflyktsdag över administrativa gränser kan även omfatta en annan taxa."
+    "Subten (tunnelbanan), stadsbussarna (colectivos) och förortstågen går på SUBE, ett laddningsbart kort som kostar ARS 1 500 vid SUBE-kiosker (Punto SUBE; SUBE-appen visar den närmaste), vid servicecenter och online. Du klarar dig också utan det. Alla bussar i storstadsområdet, och alla bussar på andra håll som använder SUBE, tar emot ett kontaktlöst Visa- eller Mastercard-kort, även om det är utfärdat utomlands, eller en NFC-telefon: säg till föraren vart du ska och blippa sedan mot validatorn. Ett kontaktlöst kort betalar priset för registrerat SUBE, det lägre priset, utan registrering, och dagens resor syns som en enda debitering. Subten har markerade spärrar för kontaktlösa kort på varje station.",
+    "Priset beror på vem som kör linjen och, på bussarna, hur långt du åker. Storstadsområdets taxor för de kortaste resorna:",
+    "| Resa | Registrerat SUBE | Oregistrerat SUBE |\n| --- | ---: | ---: |\n| Stadsbuss, upp till 3 km | ARS 996,60 | ARS 1 584,59 |\n| Provinsbuss, upp till 3 km | ARS 1 348,71 | ARS 2 697,42 |\n| Nationell buss, upp till 3 km | ARS 742,81 | ARS 1 485,62 |\n| Förortståg, zon 1 | ARS 450 | ARS 900 |\n| Subten, resa 1 till 20 under en månad | ARS 1 966 | ARS 2 536,14 |",
+    "Subten öppnar 05:30 på vardagar, 06:00 på lördagar och 08:00 på söndagar och helgdagar; de sista tågen går mellan ungefär 22:00 och 00:20, beroende på linje och dag, tidigast på söndagar och helgdagar.",
+    "Svartgula taxibilar kan vinkas in på gatan, och staden har en egen taxiapp. Taxi går på taxameter: ARS 2 550 i startavgift och ARS 255 per 200 m, därefter ARS 3 100 och ARS 310 från 1 februari 2027, med 20 % tillägg från 22:00 till 06:00. Beställ taxi eller bil per telefon eller app när du kan, framför allt efter mörkrets inbrott; på gatan ska du bara ta en radiotaxi med bolagets logotyp på dörrarna, och betala med jämna pengar, eftersom vissa förare byter en god sedel mot en falsk."
    ]
   },
   {
-   "title": "Över slätten till Mendoza",
+   "title": "Inrikesflyg, och första färden på andra sidan",
    "paragraphs": [
-    "På Andesmars försäljningssida för Buenos Aires–Mendoza finns bland annat Semi Cama, Salón Cama och Premium 180°, beroende på vilket bolag som kör avgången. Läs vad som gäller för den aktuella bussen innan du räknar med liggplats. Bussarna från Buenos Aires avgår från Retiro och Kanada pekar ut området kring Retiros busstation som en plats där småbrott förekommer. Beställ taxi till terminalen via app för en kvällsbuss och håll väskorna intill dig. Behåll värdesaker hos dig på nattbussar. Kanada avråder från att lämna väskor med värdesaker i facken ovanför sätena. Med en dagresa slipper du räkna en osäker ankomst som hotellnatt.",
-    "I exemplet med Aerolíneas Argentinas Economy Base i [resebudgeten](argentina/argentina-trip-cost) tog januariflyget från Aeroparque till Mendoza enligt tidtabellen två timmar och återresan i februari en timme och fyrtio minuter. Skatter och flygbolagets avgifter ingick. Kabinväska och incheckat bagage kostade extra var för sig. Wolcen Viajes anger privat bil mellan Mendozas flygplats och centralt hotell från 34 900 ARS enkel väg för högst tre personer."
+    "Aerolíneas Argentinas och JetSMART flyger direkt från Buenos Aires till de regioner som de flesta förstagångsresor omfattar, och de flesta inrikesflygen använder Aeroparque. Sedan 4 maj 2026 ingår bara ett personligt föremål på upp till 3 kg i Aerolíneas Argentinas biljettyper Promo och Base, medan de dyrare biljettyperna lägger till en kabinväska på 8 kg, så jämför priserna utifrån de väskor du behöver.",
+    "Genomsnittlig restid för direktflyg från Buenos Aires, KAYAKs typpriser för tur och retur vid vår avläsning den 2 december 2026 och första färden på andra sidan:",
+    "| Flyg till | Direktflyg | Typpris tur och retur | Från flygplatsen |\n| --- | --- | ---: | --- |\n| Mendoza (MDZ) | ungefär 2 tim | USD 87-181 | privatbil till ett centralt hotell från ARS 34 900 för upp till tre personer |\n| Puerto Iguazú (IGR) | ungefär 1 tim 55 min | USD 94-183 | taxi, remises och transferbyråer; bussar från Río Uruguay går från stadens terminal till fallen var 20:e minut |\n| Salta (SLA) | ungefär 2 tim 15 min | USD 100-212 | Balut-bussar från Salta till Jujuy, Purmamarca, Tilcara och Humahuaca |\n| Bariloche (BRC) | ungefär 2 tim 24 min | USD 110-215 | Mi Bus linje 72 till centrum, ARS 7 144,09 |\n| El Calafate (FTE) | ungefär 3 tim 20 min | USD 195-389 | flygplatsen ligger 22 km från staden; Chaltén Travels transfer till ditt hotell ARS 14 000 per person |\n| Ushuaia (USH) | ungefär 3 tim 40 min | USD 184-346 | flygplatsen ligger 5 km från staden, utan kollektivtrafik: ta taxi eller remís |",
+    "El Calafate och Ushuaia är förbundna med ett direktflyg på ungefär 1 timme och 20 minuter, vanligen USD 206-361 tur och retur; bussen lämnar Ushuaia 03:00 och når El Calafate först nästa dag, via Chile och Río Gallegos. Vår [guide till resekostnader](argentina/argentina-trip-cost) räknar på en daterad returresa till Mendoza inklusive skatter."
    ]
   },
   {
-   "title": "Tåg och bergspass",
+   "title": "Långfärdsbussar: Retiro, platskategorier och nattresor",
    "paragraphs": [
-    "Tren Patagónico listar tågsträckan mellan Viedma och San Carlos de Bariloche. Kontrollera priset för den faktiska avgången tillsammans med kostnaden för att nå Viedma. Västerut från Mendoza mot Santiago, kontrollera den officiella lägesrapporten från Sistema Cristo Redentor före avfärd. Ett öppet pass på bokningsdagen garanterar inte att passet är öppet på resdagen."
+    "Argentinas långfärdsbussar är luftkonditionerade och bekväma, och i Buenos Aires avgår de från busstationen Retiro. På en nattbuss spelar platskategorin roll: Andesmars semi-cama-säten fälls ned till 140° och ejecutivo-sätena till 160°, så kontrollera kategorin på varje avgång innan du köper.",
+    "Buenos Aires till Mendoza, 1 050 km på väg, tar ungefär 14 timmar, och Vía Barilochebussarna från Retiro klarar de 1 580 km till Bariloche på beräknade 24 timmar. Puerto Iguazús busstation tar emot bussar från hela landet. I nordväst förbinder Balut Salta med San Salvador de Jujuy och Quebrada de Humahuaca, ända till La Quiaca; vår [guide till Salta och Jujuy](argentina/salta-and-jujuy) beskriver rutten uppför dalen.",
+    "Ha värdesakerna hos dig, inte i hyllorna ovanför sätena. Retiro kräver försiktighet: småbrott är vanliga kring busstationen, och Frankrike avråder bestämt från omgivningarna kring Retiro-stationen på natten, så ta taxi eller appbil ända fram till terminalens dörr och undvik en avgång som lämnar dig väntande där sent på kvällen. Ficktjuvar är också vanliga vid busstationen i Mendoza."
+   ]
+  },
+  {
+   "title": "Patagonien: glaciärbussarna, Route 40 och vägen till Ushuaia",
+   "paragraphs": [
+    "El Calafate och El Chaltén ligger 220 km från varandra på asfalterad väg, och tre bolag kör bussar mellan dem för ARS 70 000 enkel resa, ungefär tre timmar. Från El Calafate avgår Chaltén Travel 08:00, 11:00, 15:00 och 18:00 och stannar vid flygplatsen 20 minuter senare; Cal-Tur avgår 08:00 och 18:00 via flygplatsen, och Taqsa 08:00, 10:00, 12:30, 16:30 och 18:00. Taqsa ger rabatt för kontantbetalning vid sin lucka. Vår [guide till El Chaltén](argentina/el-chalten) beskriver lederna.",
+    "Taqsa kör också från El Calafate till Río Gallegos varje dag 03:00, 11:30 och 15:00 (ARS 55 000) och till Puerto Natales i Chile, basen för Torres del Paine, varje dag 11:45 (ARS 75 000). Från oktober till april går bussar norrut längs Route 40 till Bariloche, 1 392 km bort; Taqsas buss lämnar El Chaltén på fredagar 13:00 för ARS 320 000.",
+    "Ushuaia ligger på Eldslandet, och vägen dit lämnar Argentina två gånger: ungefär 60 km från Río Gallegos till gränsen vid Integración Austral, ungefär 100 km genom Chile till färjan vid Punta Delgada (en halvtimme), ungefär 120 km till gränsen vid San Sebastián och 293 km vidare till Ushuaia. Migraciones håller båda gränsstationerna öppna från 08:00 till 22:00, och lättförstörbar mat är förbjuden vid gränsen. Taqsas fredagsbuss från Río Gallegos avgår 08:00 (ARS 130 000); från Ushuaia avgår Taqsa och Marga tisdag till lördag 03:00 till El Calafate, via Río Gallegos, för ARS 175 000."
+   ]
+  },
+  {
+   "title": "Tåg: en långdistanslinje och de natursköna järnvägarna",
+   "paragraphs": [
+    "Argentinas få återstående långdistansjärnvägar är föråldrade och passar bara resenärer med gott om tid. Den som en besökare kan tänkas använda är den veckovisa Tren Patagónico mellan Viedma, vid Atlanten 960 km från Buenos Aires, och Bariloche: den lämnar Viedma på fredagar 17:00 och når Bariloche på lördagar 12:10, och återvänder på söndagar 17:00 för att nå Viedma på måndagar 12:20. En Pullman-plats för icke-bosatta kostar ARS 138 820 enligt taxan för januari–februari.",
+    "De övriga järnvägarna är utflykter. Tren a las Nubes är en dag med buss, tåg och buss från Salta: bussen klättrar till San Antonio de los Cobres, på 3 775 m, och tåget fortsätter till viadukten La Polvorilla, mer än 4 200 m över havet, för ARS 267 000 för utländska besökare från januari till mars 2027. Tren del Fin del Mundo återskapar den sista sträckan av järnvägen som betjänade Ushuaias fängelse och går 7 km in i nationalparken Tierra del Fuego, vars inträdesbiljett du också behöver, från sin station 8 km utanför staden, ungefär 1 timme och 45 minuter tur och retur, med avgång 09:30, 12:00 och 15:00 från september till april. Vid Iguazú ingår skogståget i parkbiljetten; se vår [guide till Puerto Iguazú](argentina/puerto-iguazu)."
+   ]
+  },
+  {
+   "title": "Gränspassager till Uruguay, Brasilien och Chile",
+   "paragraphs": [
+    "**Till Uruguay med färja.** Colonia del Sacramento, på andra sidan Río de la Plata, är en dagsutflykt för Barrio Histórico, den kullerstensbelagda gamla stadsdelen i en stad som Spanien och Portugal en gång slogs om och som sedan 1995 är Unesco-världsarv. Colonia Express avgår från Avenida Elvira Rawson de Dellepiane 155, i Puerto Madero Sur, till Colonia på 1 timme och 15 minuter, fem till sju gånger om dagen, vanligen från 07:30 eller 08:00 till 20:00, enligt tidtabellen för december 2026 till maj 2027; den sista båten tillbaka lämnar vanligen Colonia 20:15. Dagsbiljetterna tur och retur börjar på ARS 93 773 med mellanmål ombord, ut 12:30 och tillbaka 20:15; till Montevideo tar du båten plus en anslutande buss, 3 timmar och 30 minuter sammanlagt. Buquebus avgår från sin egen terminal i hamnen till Colonia och säljer resor till Montevideo och Punta del Este. Migraciones sköter den argentinska utresekontrollen i båda terminalerna.",
+    "**Till Brasilien vid Iguazú.** Bron Tancredo Neves förbinder Puerto Iguazú med Foz do Iguaçu, och Migraciones bemannar den argentinska sidan 24 timmar om dygnet; res över med taxi, remís eller bil. Res över på dagen; vår [guide till hälsa och säkerhet](argentina/health-and-safety-argentina) har regeringens råd om nattliga gränspassager och om Foz do Iguaçu.",
+    "**Till Chile från Mendoza.** Route 7 stiger till Cristo Redentor-tunneln på mer än 3 000 m och fortsätter i Chile som Route 60; Santiago ligger ungefär tre timmar bortom gränsövergången. Båda länderna kontrollerar passagerarna tillsammans vid Los Horcones, på argentinsk sida. Chiles turistmyndighet säger att övergången är öppen 24 timmar om dygnet på sommaren men bara från 08:00 till 20:00 på vintern, de tider som Migraciones anger för sin station, så planera att passera på dagen; Andesmar säljer bussresor från Mendoza till Santiago. Snö stänger ofta detta pass och de andra in i Chile från maj till september: läs statussidan på morgonen du reser, och lämna en reservdag före ett flyg ut från Santiago.",
+    "**Till Chile från norr och från sjöarna.** Andesmar säljer bussresor från Salta och Jujuy till San Pedro de Atacama över Jamapasset, bemannat från 08:00 till 18:00. Från Bariloche korsar Cruce Andino till Puerto Varas året runt med buss och båt över sjöarna Nahuel Huapi, Frías och Todos los Santos, genom nationalparker på båda sidor: ungefär 12 timmar enkel resa för USD 355 enligt operatörens pris för andra nationaliteter, eller med en natt i Peulla eller Puerto Blest från USD 439 per person i delat dubbelrum. En hyrbil från Argentina får bara föras in i Chile med biluthyrarens tillstånd; [guiden till inresa](argentina/entry-argentina) har detta och varje lands inreseregler."
+   ]
+  },
+  {
+   "title": "Att köra bil: papper, nattvägar och de långa avstånden",
+   "paragraphs": [
+    "En hyrbil lönar sig där bussarna blir glesa, som i Quebrada de Humahuaca. Ha ett internationellt körkort med dig tillsammans med ditt vanliga körkort; brittiska förare behöver 1949 års version, som köps i Storbritannien före avresan. Bilen måste ha varningstriangel, brandsläckare, reflexväst och förbandslåda, polisens kontroller är täta och bränslet kan ibland ta slut i avlägsna områden. Vialidad Nacional publicerar vägförhållanden.",
+    "Kör i dagsljus. Trafikolyckor är den främsta faran i Argentina, som har en av världens högsta dödstal i trafiken, och Frankrike avråder från att köra bil på natten var som helst i landet. Efter en olycka upprättas ingen rapport på platsen: förarna utbyter försäkringsbolagens uppgifter. Stölder från hyrbilar är vanliga, framför allt i Bariloche.",
+    "När du kör söderut in i Patagonien passerar du SENASA-kontroller som beslagtar färsk frukt och icke-certifierade animaliska produkter; [guiden till inresa](argentina/entry-argentina) listar vad som är förbjudet."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Är den angivna körtiden en regel för kortaste bytestid?",
-   "a": "Nej. Operatörens uppskattning gäller bara själva vägsträckan."
+   "q": "Vilken flygplats i Buenos Aires används för inrikesflyg?",
+   "a": "Aeroparque Jorge Newbery, 2 km från centrum; långdistansflyg landar på Ezeiza, 22 km bort. Tienda Leóns buss mellan dem tar ungefär 1 timme och 20 minuter (ARS 17 000 online)."
   },
   {
-   "q": "Kostar alla bussar i stadsområdet lika mycket?",
-   "a": "Linjens huvudman, avståndet och kortets registrering påverkar priset."
+   "q": "Kan jag betala för bussarna i Buenos Aires med mitt eget bankkort?",
+   "a": "Ja. Alla bussar i storstadsområdet tar emot kontaktlösa Visa- och Mastercard-kort, även utländska, till priset för registrerat SUBE, och subten har markerade spärrar för dem. Ett SUBE-kort kostar ARS 1 500."
   },
   {
-   "q": "Kan jag räkna med att alla säten går att fälla till liggläge?",
-   "a": "Välj den specifika platskategorin på den avgång du köper."
+   "q": "Hur lång tid tar bussen från Buenos Aires till Mendoza?",
+   "a": "Ungefär 14 timmar för 1 050 km, jämfört med ungefär två timmar med flyg till ett typpris på USD 87-181 tur och retur. Välj platskategori på den avgång du köper."
   },
   {
-   "q": "Vilket lägesbesked gäller för en buss från Mendoza till Santiago?",
-   "a": "Kontrollera passrapporten på resdagen och bussbolagets avgångsbesked."
+   "q": "Hur tar jag mig från El Calafate till El Chaltén?",
+   "a": "Med buss från busstationen i El Calafate med Chaltén Travel, Cal-Tur eller Taqsa: ungefär tre timmar och ARS 70 000 enkel resa. Chaltén Travel och Cal-Tur stannar vid flygplatsen."
+  },
+  {
+   "q": "Hur tar jag mig från Buenos Aires till Uruguay?",
+   "a": "Med färja: Colonia Express når Colonia del Sacramento på 1 timme och 15 minuter, med dagsbiljetter tur och retur från ARS 93 773, och säljer Montevideo med en anslutande buss, 3 timmar och 30 minuter sammanlagt; Buquebus avgår från sin egen terminal. Den argentinska utresekontrollen sker i terminalen."
+  },
+  {
+   "q": "Kan jag ta buss från Mendoza till Santiago de Chile?",
+   "a": "Ja, Andesmar säljer bussresor över passet Cristo Redentor, där båda länderna kontrollerar passagerarna vid Los Horcones. Snö stänger ofta passet mellan maj och september."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Andesmar – Buenos Aires till Mendoza",
-   "supports": "Försäljning av biljetter till flera bussbolag, cirka 14 timmars restid och tillgängliga platskategorier."
+   "label": "Tienda León — flygplatsbussar",
+   "supports": "Online- och listpriser och restider: Ezeiza–Terminal Pellegrini ARS 16 500 / 20 000, 1 tim; Aeroparque–Pellegrini ARS 7 500 / 9 000, 30 min; Ezeiza–Aeroparque ARS 17 000 / 22 000, 1 tim 20 min; Terminal Pellegrini på Pellegrini 971; privat remís-tjänst tillgänglig 24 timmar om dygnet; bokningsapp."
   },
   {
-   "label": "Argentina – Sistema Cristo Redentor",
-   "supports": "Status för den internationella vägförbindelsen mellan Mendoza och Chile samt tidsangivelser för väginformationen."
+   "label": "Argentinas regering — att ta sig till Buenos Aires",
+   "supports": "Aeroparque 2 km från centrum på Avenida Rafael Obligado, med inrikesflyg och flyg till och från Uruguay; Ezeiza 22 km från centrum; vägavstånd från Buenos Aires till Mendoza 1 050 km, Salta 1 510 km, Ushuaia 3 228 km och Viedma 960 km; Trenes Argentinos långdistanstrafik och sex förortslinjer; färjor på det vanliga sättet från Uruguay."
   },
   {
-   "label": "Argentina – kollektivtrafikpriser i Buenos Aires storstadsområde",
-   "supports": "Taxor för korta stadsbussresor efter kortets registrering, med skilda tabeller för stad, provins och nationell trafik."
+   "label": "Argentina — kollektivtrafikens priser i Buenos Aires storstadsområde",
+   "supports": "Pris för stads-, provins- och nationella bussar efter avstånd och kortregistrering (stad 0–3 km ARS 996,60 registrerat, ARS 1 584,59 oregistrerat; provins ARS 1 348,71 / 2 697,42; nationell ARS 742,81 / 1 485,62); tåg zon 1: ARS 450 / 900; subten ARS 1 966 registrerat för resorna 1–20 och ARS 2 536,14 oregistrerat."
   },
   {
-   "label": "Manuel Tienda León – transfer Ezeiza–Aeroparque",
-   "supports": "Transfer mellan flygplatserna, uppskattad restid 1 timme och 20 minuter och önskad inställelsetid 15 minuter före avgång."
+   "label": "Argentina — skaffa ett SUBE-kort",
+   "supports": "SUBE-kort säljs vid Punto SUBE-ställen (som hittas via SUBE-appen), vid servicecenter och online; kortet kostar ARS 1 500."
   },
   {
-   "label": "Kanadas regering – reseråd för Argentina",
-   "supports": "Normala försiktighetsåtgärder i landet och skärpt försiktighet i Buenos Aires storstadsområde och Rosario. Småbrott och ryckstölder bland annat kring Retiros busstation, taxiappar, promenader efter mörkrets inbrott, bankomater och växlingskontor, taxi på Ezeiza, värdesaker på långfärdsbussar, passage genom tregränsområdet före mörkrets inbrott, minderårigas utresa samt bevis på vidare resa och tillräckliga medel."
+   "label": "Argentina — SUBE open payment",
+   "supports": "Kontaktlösa kredit-, debet- och förbetalda kort från Visa och Mastercard, NFC-telefoner och -klockor samt QR-koder accepteras på alla bussar i AMBA och på alla bussar i inlandet som använder SUBE; kort utfärdade utomlands accepteras; säg först till föraren vart du ska; priset är detsamma som för registrerade användare; ingen föregående registrering; dagens resor samlas i en enda debitering."
   },
   {
-   "label": "Andesmar – Mendoza till Buenos Aires",
-   "supports": "Returbussens rutt och bokningsriktning."
+   "label": "Emova — betalsätt i subten",
+   "supports": "Validatorer som tar emot kredit-, debet- och förbetalda kort, NFC-enheter och QR på markerade spärrar på varje station; Visa och Mastercard från vilken bank som helst, även kort utfärdade utanför Argentina; ingen registrering behövs."
   },
   {
-   "label": "Tren Patagónico – linjer",
-   "supports": "Den traditionella tågförbindelsen mellan Viedma och San Carlos de Bariloche."
+   "label": "Emova — subtens trafiktider",
+   "supports": "Trafik från 05:30 måndag till fredag, 06:00 på lördagar och 08:00 på söndagar och helgdagar; sista avgångar per linje från ungefär 20:47 till 00:20; nattrafik på fredagar och lördagar till 01:30 från åtta stationer, bland andra Carlos Pellegrini och Leandro N. Alem."
   },
   {
-   "label": "Tienda León – flygbussar",
-   "supports": "Linjer, ordinarie priser och webbpriser samt uppskattade restider från Ezeiza och Aeroparque till Terminal Pellegrini."
+   "label": "Kanadas regering — reseråd för Argentina",
+   "supports": "Bara officiellt märkta taxibilar från den officiella hållplatsen i Ezeizas ankomsthall; svartgula taxibilar som vinkas in på gatan; Buenos Aires taxiapp; notera förarens namn på brickan; betala med jämna pengar på grund av utbyte mot förfalskade sedlar; samåkningstjänster finns; värdesaker inte i bagagehyllorna på långfärdsbussar; småbrott kring busstationen Retiro; passera tregränsområdet före mörkrets inbrott; ha ett internationellt körkort med dig."
   },
   {
-   "label": "Wolcen Viajes – från Mendozas flygplats till stadens hotell",
-   "supports": "Direkt privat transfer mellan flygplatsen och centrala hotell, frånpris per bil och antal passagerarplatser."
+   "label": "Staden Buenos Aires — dekret 373/2026, bilaga I (PDF)",
+   "supports": "Från 1 november 2026: dagtaxa ARS 2 550 i startavgift (10 fichas) och ARS 255 per 200 m eller väntminut; nattaxa 22:00 till 06:00, 20 % över dagtaxan."
   },
   {
-   "label": "Aerolíneas Argentinas – Aeroparque–Mendoza tur och retur för två",
-   "supports": "Flyg i Economy Base för två vuxna den 30 januari och 3 februari 2027, med prisspecifikation före köp och bagagevillkor."
+   "label": "Staden Buenos Aires — dekret 373/2026, bilaga II (PDF)",
+   "supports": "Från 1 februari 2027: dagtaxa ARS 3 100 i startavgift och ARS 310 per 200 m eller väntminut; natt ARS 3 720 och ARS 372."
   },
   {
-   "label": "Brittiska utrikesdepartementet – säkerhet i Argentina",
-   "supports": "Förbokning av taxi och råd att bara välja radiotaxi när man vinkar in en bil."
+   "label": "Storbritanniens utrikesdepartement — säkerhet i Argentina",
+   "supports": "Boka taxi i förväg och använd, när du vinkar in en bil, bara radiotaxi med logotyp på dörrarna; flyg från Argentina kan vara opålitliga; försiktighet vid busstationen Retiro; internationellt körkort av 1949 års typ tillsammans med brittiskt körkort, köpt före avresan från Storbritannien; stölder från hyrbilar, ofta i Bariloche; var försiktig vid körning i Misiones nära de paraguayanska och brasilianska gränserna på grund av smuggling."
+  },
+  {
+   "label": "Tysklands utrikesministerium — Argentina",
+   "supports": "Inrikesflyg och goda luftkonditionerade bussar; de få återstående järnvägslinjerna passar bara resenärer med gott om tid; flygförseningar och strejker är vanliga och bör räknas med vid anslutningar; Cristo Redentor och andra pass till Chile är ofta stängda från maj till september på grund av snö; potthål, lösspringande djur och dåligt markerade farthinder; varningstriangel, brandsläckare, väst och förbandslåda är obligatoriska; bränslebrist i landsbygdsområden; täta polisens kontroller; taxi per telefon eller app efter mörkrets inbrott; Uber eller Cabify från flygplatserna, remís-hållplatser i Ezeizas ankomsthall och Tienda León-bussar; internationellt körkort rekommenderas."
+  },
+  {
+   "label": "France Diplomatie — Argentinas säkerhetsråd",
+   "supports": "Omgivningarna kring stationerna Retiro och Constitución avrådes bestämt från på natten; täta ficktjuvserier vid busstationen i Mendoza; våld i trafiken är den främsta källan till otrygghet och ingen körning på natten någonstans i landet; ingen olycksrapport på plats, försäkringsuppgifter utbyts; inga nattliga gränspassager från Iguazú-området till Brasilien eller Paraguay med lokal taxi eller remís."
+  },
+  {
+   "label": "La Nación — bagage på Aerolíneas Argentinas biljettyp Base",
+   "supports": "Från 4 maj 2026 ingår ett personligt föremål på upp till 3 kg i varje inrikesbiljett från Aerolíneas Argentinas; biljettyperna Promo och Base innehåller ingen kabinväska, de dyrare biljettyperna en handbagageväska på upp till 8 kg."
+  },
+  {
+   "label": "KAYAK — flyg från Buenos Aires till Mendoza",
+   "supports": "Direktflyg med Aerolíneas Argentinas och JetSMART; genomsnittlig restid 1 tim 59 min; typiska returresor USD 87-181 vid avläsningen den 2 december 2026 som används i alla Argentina-guider."
+  },
+  {
+   "label": "KAYAK — flyg från Buenos Aires till Puerto Iguazú",
+   "supports": "Direktflyg med Aerolíneas Argentinas och JetSMART; genomsnittlig restid 1 tim 55 min; typiska returresor USD 94-183 vid avläsningen den 2 december 2026 som används i alla Argentina-guider."
+  },
+  {
+   "label": "KAYAK — flyg från Buenos Aires till Salta",
+   "supports": "Direktflyg med Aerolíneas Argentinas och JetSMART; genomsnittlig restid 2 tim 15 min; typiska returresor USD 100-212 vid avläsningen den 2 december 2026 som används i alla Argentina-guider."
+  },
+  {
+   "label": "KAYAK — flyg från Buenos Aires till Bariloche",
+   "supports": "Direktflyg med Aerolíneas Argentinas och JetSMART; genomsnittlig restid 2 tim 24 min; typiska returresor USD 110-215 vid avläsningen den 2 december 2026 som används i alla Argentina-guider."
+  },
+  {
+   "label": "KAYAK — flyg från Buenos Aires till El Calafate",
+   "supports": "Direktflyg med Aerolíneas Argentinas och JetSMART; genomsnittlig restid 3 tim 20 min; typiska returresor USD 195-389 vid avläsningen den 2 december 2026 som används i alla Argentina-guider."
+  },
+  {
+   "label": "KAYAK — flyg från Buenos Aires till Ushuaia",
+   "supports": "Direktflyg med Aerolíneas Argentinas och JetSMART; genomsnittlig restid 3 tim 41 min; typiska returresor USD 184-346 vid avläsningen den 2 december 2026 som används i alla Argentina-guider."
+  },
+  {
+   "label": "KAYAK — flyg från El Calafate till Ushuaia",
+   "supports": "Direktflyg; genomsnittlig restid 1 tim 20 min; typiska returresor USD 206-361 vid avläsningen den 2 december 2026 som används i alla Argentina-guider."
+  },
+  {
+   "label": "Wolcen Viajes — från Mendozas flygplats till stadshotell",
+   "supports": "Privatbil mellan flygplatsen Francisco Gabrielli och ett centralt hotell i Mendoza från ARS 34 900 per fordon för upp till tre passagerare."
+  },
+  {
+   "label": "Nationalparken Iguazú — öppettider och tillträde",
+   "supports": "Puerto Iguazú ligger 18 km från parken; taxi, remises, transfer- och turistbyråer och kollektivtrafik från flygplatsen; stadens busstation tar emot trafik från hela landet."
+  },
+  {
+   "label": "Iguazú Argentina, parkens koncessionshavare — besökarfrågor",
+   "supports": "Río Uruguay-bussar från busstationen i Puerto Iguazú till fallen var 20:e minut."
+  },
+  {
+   "label": "Balut — rutter",
+   "supports": "Destinationer i norr, bland dem San Salvador de Jujuy, Humahuaca, La Quiaca, Tilcara, Purmamarca och Salta."
+  },
+  {
+   "label": "Kommunen San Carlos de Bariloche — resolution 2283-I-2026",
+   "supports": "Från 8 juli 2026 kostar linje 72 från stadens centrum till den internationella flygplatsen ARS 7 144,09."
+  },
+  {
+   "label": "Chaltén Travel — tjänster och priser",
+   "supports": "Transfer mellan flygplatsen och hotellet och mellan hotellet och flygplatsen i El Calafate för ARS 14 000 per person och enkel resa."
+  },
+  {
+   "label": "Nationalparksmyndigheten — tillträde till Los Glaciares",
+   "supports": "220 km, helt asfalterat, mellan El Calafate och El Chaltén."
+  },
+  {
+   "label": "Kommunen El Chaltén — reguljära bussar (PDF)",
+   "supports": "Tidtabeller för Chaltén Travel, Cal-Tur och Taqsa mellan El Calafate, flygplatsen och El Chaltén för ARS 70 000; Taqsas kontantrabatt vid luckan; Taqsa El Calafate–Río Gallegos 03:00, 11:30 och 15:00 (ARS 55 000), Río Gallegos–Ushuaia fredagar 08:00 (ARS 130 000), El Calafate–Puerto Natales dagligen 11:45 (ARS 75 000) och El Chaltén–Bariloche fredagar 13:00 (ARS 320 000)."
+  },
+  {
+   "label": "El Chalténs kommunala turism — med buss",
+   "supports": "Från Bariloche längs Route 40, 1,392 km till El Chaltén, med trafik från oktober till april."
+  },
+  {
+   "label": "Ushuaias turistsekretariat — så tar du dig dit",
+   "supports": "Från Río Gallegos ungefär 60 km till Integración Austral, ungefär 100 km till färjan vid Punta Delgada, överfart på en halvtimme, ungefär 120 km till San Sebastián och 293 km till Ushuaia; flygplatsen ligger 5 km från staden."
+  },
+  {
+   "label": "Ushuaias turistsekretariat — transportförbindelser",
+   "supports": "Taxi med taxameter och remises med fast pris som bokas per telefon; Taqsa- och Marga-bussen lämnar Ushuaia tisdag till lördag 03:00 och fortsätter från Río Gallegos till El Calafate 20:30 och kommer fram nästa dag, ARS 175 000."
+  },
+  {
+   "label": "Migraciones — internationella gränsövergångar och öppettider",
+   "supports": "Migraciones kontorstider: Buenos Aires hamn 24 timmar om dygnet; hamnterminalerna för Buquebus och Colonia Express; bron Iguazú–Tancredo Neves 24 timmar om dygnet; Cristo Redentor 08:00 till 20:00; Jama–San Pedro de Atacama 08:00 till 18:00; Integración Austral och San Sebastián 08:00 till 22:00."
+  },
+  {
+   "label": "Tren Patagónico — rutter och priser",
+   "supports": "Viedma–Bariloche fredagar 17:00, ankomst 12:10; Bariloche–Viedma söndagar 17:00, ankomst 12:20; Pullman-pris för icke-bosatta i januari–februari ARS 138 820."
+  },
+  {
+   "label": "Tren a las Nubes — priser",
+   "supports": "Pris för buss, tåg och buss för utlänningar ARS 267 000 från januari till mars 2027."
+  },
+  {
+   "label": "Tren del Fin del Mundo — vanliga frågor",
+   "supports": "Huvudstationen 8 km från Ushuaias centrum vid Route 3; 7 km lång sträcka, ungefär 1 tim 45 min tur och retur; avgångar 09:30, 12:00 och 15:00 från 1 september till 30 april; sträcka 7 km, ungefär 1 tim 45 min tur och retur; huvudstationen 8 km från Ushuaia, 1 km före nationalparkens ingång."
+  },
+  {
+   "label": "Andesmar — bussar",
+   "supports": "Semi-cama-säten som fälls ned till 140° och ejecutivo-säten till 160°; internationella bussar Mendoza–Santiago, Bariloche–Santiago, Salta–San Pedro de Atacama och Jujuy–San Pedro de Atacama."
+  },
+  {
+   "label": "Andesmar — Buenos Aires till Mendoza",
+   "supports": "Försäljning av bussresor från flera bolag på sträckan Buenos Aires–Mendoza; ungefärlig restid 14 timmar."
+  },
+  {
+   "label": "Vía Bariloche — bussar till Bariloche",
+   "supports": "Bussar från terminalen Retiro i Buenos Aires till Bariloche; beräknad restid 24 timmar över ungefär 1 580 km."
+  },
+  {
+   "label": "Colonia Express — tidtabeller och rutter",
+   "supports": "Tidtabell 1 december 2026 till 31 maj 2027: Buenos Aires–Colonia 1 tim 15 min, vanligen fem till sju avgångar om dagen från 07:30 eller 08:00 till 20:00 (senare båtar vissa datum); sista avgången Colonia–Buenos Aires vanligen 20:15; tre avgångar i vardera riktningen den 24 och 31 december; Montevideo med båt plus buss 3 tim 30 min."
+  },
+  {
+   "label": "Colonia Express — terminaler",
+   "supports": "Terminalen i Buenos Aires på Av. Elvira Rawson de Dellepiane 155, Puerto Madero Sur."
+  },
+  {
+   "label": "Buquebus — Argentina",
+   "supports": "Färjebiljetter till Colonia, Montevideo och Punta del Este."
+  },
+  {
+   "label": "Argentinas regering — gränscentret Cristo Redentor",
+   "supports": "Cristo Redentor-tunneln på mer än 3 000 m förbinder Mendoza med Valparaíso via RN 7 och den chilenska Route 60; integrerade turistkontroller vid komplexet Los Horcones; gränscentret har öppet 24 timmar om dygnet."
+  },
+  {
+   "label": "Argentina — Sistema Cristo Redentor",
+   "supports": "Statussida för gränsövergången mellan Mendoza och Chile (Villa Las Cuevas–Los Andes)."
+  },
+  {
+   "label": "Chile Travel — gränsövergången Los Libertadores",
+   "supports": "Övergången är öppen 24 timmar om dygnet på sommaren och 08:00 till 20:00 på vintern; Santiago ligger ungefär tre timmar från övergången."
+  },
+  {
+   "label": "Cruce Andino",
+   "supports": "Överfart året runt, alla 365 dagar, genom sjöarna Todos los Santos, Frías och Nahuel Huapi och nationalparkerna Vicente Pérez Rosales och Nahuel Huapi; Bariloche till Puerto Varas med en natt i Peulla eller Puerto Blest från USD 439 per person i dubbelrum; Puerto Varas till Bariloche med buss och båt på 12 timmar."
+  },
+  {
+   "label": "Cruce Andino — gällande priser",
+   "supports": "Ordinarie priser 1 april 2026 till 31 mars 2028: andra nationaliteter USD 355 enkel resa och USD 533 tur och retur för vuxna från 12 år (USD 178 och USD 267 för barn 2-11 år); bosatta i Chile och Argentina USD 277; avgångar från Mitre 150 i Bariloche och Del Salvador 72 i Puerto Varas; trafikerar varje dag utom 1 maj och Chiles obligatoriska valdagar."
+  },
+  {
+   "label": "ARCA — resa till Chile",
+   "supports": "Hyrbilar: tillstånd för trafik inom Mercosur från ett biluthyrningsföretag som är registrerat hos tullen och godkänt för den valda gränsövergången."
+  },
+  {
+   "label": "SENASA — Patagoniabarriären",
+   "supports": "Interna kontrollstationer vid inresa till Patagonien; animaliska produkter begränsade utan certifiering; färsk frukt begränsad; beslagtagning."
+  },
+  {
+   "label": "Cal-Tur — reguljär buss till El Chaltén",
+   "supports": "Dagliga avgångar på förmiddagen och eftermiddagen från busstationen i El Calafate; restid ungefär 3 timmar; vissa avgångar stannar vid flygplatsen."
+  },
+  {
+   "label": "Bariloche Tourism — kollektivtrafik",
+   "supports": "Stadsbussar som drivs av Mi Bus och betalas med SUBE; linje 72 centrum–busstationen–flygplatsen."
+  },
+  {
+   "label": "Kommunen El Chaltén — med flyg",
+   "supports": "Flygplatsen i El Calafate (FTE) ligger 22 km från El Calafate."
+  },
+  {
+   "label": "Salta turistministerium — vägkarta över Puna och Anderna (PDF)",
+   "supports": "San Antonio de los Cobres på 3 775 m."
+  },
+  {
+   "label": "Colonia Express — dagsutflykter till Colonia",
+   "supports": "Dagsutflykter med färjebiljett tur och retur från ARS 93 773 (Vianda a bordo, ut 12:30, tillbaka 20:15, mellanmål ombord) upp till ARS 141 750."
+  },
+  {
+   "label": "Uruguay Natural (turistministeriet) — Colonia",
+   "supports": "Barrio Histórico i Colonia del Sacramento, Unesco-världsarv sedan 1995; historia av tvist mellan den spanska och den portugisiska kronan; kullerstensgator."
+  },
+  {
+   "label": "Tren a las Nubes — startsida",
+   "supports": "Resan når mer än 4 200 m över havet vid viadukten La Polvorilla."
+  },
+  {
+   "label": "Tren del Fin del Mundo — startsida",
+   "supports": "Återskapar de sista kilometrarna av Ushuaias historiska fångtåg genom nationalparken Tierra del Fuego; parkens inträde ingår inte i tågbiljetten och är obligatoriskt."
   }
  ],
  "airport": {
-  "name": "Ministro Pistarinis internationella flygplats",
-  "onward": "Planera den fortsatta resan till Buenos Aires utifrån ankomstflygplatsen på biljetten."
+  "name": "Internationella flygplatsen Ministro Pistarini",
+  "onward": "Ordna din vidareresa till Buenos Aires utifrån den ankomstflygplats som står på din biljett."
  },
  "photos": {
   "transport-argentina-1": {
-   "alt": "Tunnelbanetrappor vid Avenida 9 de Julio och Avenida Corrientes i Buenos Aires",
-   "caption": "Tunnelbanetrappor vid Avenida 9 de Julio och Avenida Corrientes i Buenos Aires."
+   "alt": "Trappor till subten vid Avenida 9 de Julio och Avenida Corrientes, Buenos Aires",
+   "caption": "Trappor till subten vid Avenida 9 de Julio och Avenida Corrientes, Buenos Aires."
   },
   "transport-argentina-2": {
-   "alt": "Tåginfarten vid Federico Lacroze i Buenos Aires",
-   "caption": "Tåginfarten vid Federico Lacroze i Buenos Aires."
+   "alt": "Spåren vid Federico Lacroze i Buenos Aires",
+   "caption": "Spåren vid Federico Lacroze i Buenos Aires."
   },
   "transport-argentina-3": {
-   "alt": "Passagerare och informationsskyltar i Aeroparques terminal i Buenos Aires",
-   "caption": "Passagerare och informationsskyltar i Aeroparques terminal i Buenos Aires."
+   "alt": "Passagerare och informationsskyltar i terminalen på Aeroparque, Buenos Aires",
+   "caption": "Passagerare och informationsskyltar i terminalen på Aeroparque, Buenos Aires."
   },
   "transport-argentina-4": {
-   "alt": "Byggnader och vägar vid kajerna i Puerto Madero i Buenos Aires",
-   "caption": "Byggnader och vägar vid kajerna i Puerto Madero i Buenos Aires."
+   "alt": "Byggnader och vägar vid vattenfronten i Puerto Madero i Buenos Aires",
+   "caption": "Byggnader och vägar vid vattenfronten i Puerto Madero i Buenos Aires."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }
