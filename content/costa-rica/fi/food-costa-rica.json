@@ -1,172 +1,332 @@
 {
- "lang": "fi",
- "source": "food-costa-rica",
- "sourceModifiedAt": "2026-11-30",
- "name": "Mitä syödä Costa Ricassa?",
- "province": "Costa Rica",
- "title": "Mitä syödä Costa Ricassa – kauppahallin pinto, casado ja Karibian rondón",
- "description": "Tilaa aamiainen San Josén kauppahallin tiskiltä, tutustu soda-ruokalan lounaslistaan ja valitse Karibian rannikolla kookosriisi papuineen tai rondón.",
- "searchIntent": "Tilaa aamiainen San Josén kauppahallin tiskiltä, tutustu soda-ruokalan lounaslistaan ja valitse Karibian rannikolla kookosriisi papuineen tai rondón.",
- "intro": "San Josén Soda Talan aamiaisluukulla valitseminen alkaa riisin ja papujen tilaamisen jälkeen. Päälle tulee kananmuna, paistettua juustoa tai lusikallinen perunapicadilloa, ja kaikki kääritään banaaninlehteen. Karibian rannikolla riisi ja pavut voivat tarkoittaa aivan toista ateriaa.",
- "answer": "Kokeile aamiaiseksi **gallo pintoa** ja lounaaksi **casadoa** sodassa eli pienessä paikallisruokalassa. Etsi Karibian rannikolla listalta englanninkieliset sanat **rice and beans**. Cahuitan El Encantossa casado maksaa **5 900 ₡** ja kookosriisi papuineen **6 500 ₡**. Hintoihin lisätään 13 % veroa ja 10 % palvelumaksua.",
- "duration": "Yksi kauppahalliaamiainen ja pöytään tarjoiltu ateria kummallakin vierailemallasi rannikolla",
- "base": "San José kauppahallin tiskille, Cahuita ja Puerto Viejo karibialaiseen keittiöön",
- "season": "Rannikon ruokalistat ja päivän kala riippuvat keittiöstä.",
- "keywords": [
-  "gallo pinto",
-  "casado",
-  "Karibian rondón"
- ],
- "sections": [
-  {
-   "title": "Aloita San Josén paistotasolta",
-   "paragraphs": [
-    "Mercado Centralin luoteiskulmassa Soda Tala tarjoilee talon Tala Pintoa luukusta. Riisi ja pavut ovat kattiloissa valmiina, munat ja maissiletut kypsyvät kuumalla paistotasolla. Lisukkeeksi saa paistettua juustoa, natillaa eli hapatettua kermaa, munan, makkaraviipaleita tai perunapicadilloa. Lämmitetty banaaninlehti helpottaa mukaan ottamista, mutta luukun ääreen istumalla näet seuraavan annoksen kokoamisen. Kanada mainitsee Mercado Centralin ympäristön San Josén suuren varkausriskin alueena. Pidä puhelin ja lompakko piilossa käytävillä.",
-    "Gallo pinto on paistettua riisiä ja papuja, joiden mausteina voi olla sipulia, paprikaa ja korianteria. Vieressä voi olla kananmuna, mutta se on lisuke. Jos tilaaja välttää munia tai maitotuotteita, kerro, mitä haluat lautaselle, ja kysy keittiöltä papujen valmistustapa."
-   ]
+  "lang": "fi",
+  "source": "food-costa-rica",
+  "sourceModifiedAt": "2026-12-05",
+  "name": "Mitä Costa Ricassa syödään",
+  "province": "Costa Rica",
+  "title": "Mitä Costa Ricassa syödään: toripinto, casado ja karibialainen rondón",
+  "description": "Gallo pinto San Josén torin ikkunassa, casado maaseudun sodassa, ceviche Tyynellämerellä ja rondón Karibialla: mitä tilata, mistä ja millä hinnalla.",
+  "searchIntent": "Gallo pinto San Josén torin ikkunassa, casado maaseudun sodassa, ceviche Tyynellämerellä ja rondón Karibialla: mitä tilata, mistä ja millä hinnalla.",
+  "intro": "Soda Talan ikkunalla San Josén Mercado Centralissa valinta alkaa vasta riisin ja papujen tilaamisen jälkeen: päälle tulee kananmuna, paistettua juustoa tai perunapicadillo, ja koko annos tulee käärittynä lämmitettyyn banaaninlehteen. Tuo gallo pinto ja sitä seuraava lounaan casado ruokkivat sinut koko maassa; rannikot lisäävät sitten cevichen Tyynellämerellä ja kookosmaidon Karibialla.",
+  "answer": "Klassisella yhdeksän yön reitillä, yksi yö San Josessa, kolme La Fortunassa, kaksi Santa Elenassa Monteverdea varten ja kolme Manuel Antonion lähellä, syö **gallo pintoa** aamiaiseksi ja lounaaksi **casadoa**, tavallista riisin, papujen ja valitsemasi lihan tai kalan lautasta, sodassa, pienessä perheravintolassa. Aloita Soda Talasta San Josén Mercado Centralissa (maanantaista lauantaihin, 08.00–17.00); rondónia sekä kookosmaidossa keitettyä riisiä ja papuja varten lisää kolme yötä Cahuitassa tai Puerto Viejossa Karibialla. Kaksi hintaa tiedettäväksi: La Casona Los Rodríguez La Fortunan lähellä veloittaa **₡5 500** puulla lämmitetystä casadostaan hedelmäjuoman kanssa, vero ja palvelumaksu mukaan lukien, ja BALDIS+ Manuel Antoniossa **₡7 000** kalacevichestä patacones-lisukkeineen.",
+  "duration": "Kolme ateriaa päivässä reitin varrella, yksi toriaamiainen ja yksi karibialainen lounas",
+  "base": "San José, La Fortuna, Santa Elena, Manuel Antonio ja eteläinen Karibia",
+  "season": "Ympäri vuoden; tamalet ja pan bon kuuluvat jouluun ja pääsiäiseen.",
+  "keywords": [
+    "gallo pinto",
+    "casado",
+    "Karibian rondón"
+  ],
+  "sections": [
+    {
+      "title": "Aamiainen: gallo pinto ja desayuno típico",
+      "paragraphs": [
+        "Gallo pinto on kansallisruoka: riisiä ja mustia tai punaisia papuja paistettuna yhdessä sipulin, paprikan ja korianterin kanssa. Se on aamiaisruoka, vaikka useimmat ravintolat tarjoavat sitä mihin aikaan tahansa, ja sen kanssa tulee paistettuja tai munakokkelina tehtyjä kananmunia, leipää tai tortilla natillan, hapankerman, kanssa sekä kahvia tai tuoremehua. Kokonaisena annoksena tilattuna se on desayuno típico, ja jokainen keittiö lisää siihen omat piirteensä: kypsää keittobanaania, maissitortillan, siivun tuorejuustoa.",
+        "Joka pysäkillä on hyvä paikka. Francossa Avenida 7:llä Barrio Escalantessa, San Josén ravintolakorttelissa, desayuno típico sisältää kaksi laiduntavien kanojen munaa, maissitortillan, Turrialban juustoa, pico de galloa, natillaa ja kypsää keittobanaania hintaan ₡5 600, arkisin 07.00 alkaen. Monteverdessa Santa Elenan luonnonsuojelualueen portin luona oleva ravintola Selvaverde tarjoilee gallo pintoa kananmunien ja paistetun keittobanaanin kanssa hintaan ₡4 000 kello 07.15 alkaen, ajoissa metsäaamua varten."
+      ]
+    },
+    {
+      "title": "Lounas sodassa: casado, chifrijo ja lasku",
+      "paragraphs": [
+        "Soda on pieni perheen pitämä ruokapaikka, ja sen lounas on casado: valkoista riisiä ja papuja, lusikallinen picadilloa, esimerkiksi perunaa tai papaijajuurta, kypsää keittobanaania ja salaattia valitsemasi pääruoan ympärillä, yleensä kanaa, naudanlihaa, porsaankyljystä tai kalaa, usein kananmunan kanssa. La Fortunan Rain Forest Café tarjoilee casado ejecutivon talon juoman kanssa kello 11.00–14.00 hintaan ₡3 500, ja Manuel Antonion Mimosíticossa kalalla tehty casado maksaa ₡5 500.",
+        "Kaksi muuta annosta täyttää samat ruokalistat. Chifrijo, tyypillinen kulho, kerrostaa riisiä ja papuja chicharrónin, paistettujen sianrasvanahkojen, tuoreen pico de gallon ja maissilastujen kanssa; Monteverdessa Tree House tarjoilee sitä valtavan fikuspuun alla, jonka ympärille se on rakennettu, Santa Elenan katolisen kirkon edessä. Olla de carne on naudan kylkiluista tai kyljestä tehty pata maniokin, taron, perunan ja keittobanaanin kanssa, tarjolla mihin aikaan tahansa useimmissa sodissa ja hyvä viileänä, märkänä päivänä.",
+        "Ravintolalaskuihin lisätään 13 prosentin arvonlisävero ja 10 prosentin palvelumaksu, ja tuo 10 prosenttia on tippi. Ruokalistoissa hinnat ilmoitetaan joko niiden kanssa tai ilman, joten ₡5 000 ennen molempia on laskussa noin ₡6 150. Pienet ravintolat hinnoittelevat coloneina, jotka ovat noin ₡440 Yhdysvaltain dollarilta; [rahaoppaamme](costa-rica/money-costa-rica) kertoo korteista."
+      ]
+    },
+    {
+      "title": "San José: torin tiski ja kaupunkilounas",
+      "paragraphs": [
+        "Mercado Central täyttää korttelin Calle 6:lla Avenida Centralin ja Avenida 1:n välissä, ja se on auki maanantaista lauantaihin kello 08.00–17.00. Sen luoteiskulmassa Soda Talan perusti 1960-luvun alussa Natalia Cervantes, jota kutsuttiin Talaksi. Leveiden ikkunoiden läpi näet gallo pinto -padat, lämmitettyjen banaaninlehtien pinon ja paistolevyt, joilla kypsyvät munatortat, tortillat ja chorreadat, maissilätyt. Tala Pinto tulee paistetun juuston, natillan, kananmunan, paistetun makkaran tai perunapicadillon kanssa lehteen käärittynä, ja lisukkeineen se on täysi ateria, joten ikkuna pysyy vilkkaana aamiaisen jälkeenkin. Juo sen kanssa tuoreena haudutettua kahvia, aguadulcea tai horchataa. Mercado Centralin alue on yksi San Josén suuren varkausriskin alueista, joten pidä puhelin piilossa käytävillä.",
+        "Lounaaksi museoiden välissä Nuestra Tierra on Plaza de la Democracian vastapäätä Avenida 2:lla ja avaa joka päivä kello 07.00. Se tunnetaan lihaleikkeistään, mutta costaricalaiset alkuruoat tekevät kevyemmän aterian: patacones y piquitos, paistettua vihreää keittobanaania, uudelleen lämmitettyjä papuja, guacamolea ja pico de galloa, hintaan ₡3 900 ja kalaceviche hintaan ₡5 700, ennen veroa. [San José -oppaamme](costa-rica/san-jose) suunnittelee päivän torin ja museoiden ympärille."
+      ]
+    },
+    {
+      "title": "La Fortuna ja Monteverde: puusavu ja maitotilojen seutu",
+      "paragraphs": [
+        "Pohjoiset tasangot laittavat maalaisruokaa. Sonaflucassa, kymmenen minuutin päässä La Fortunan keskustasta, La Casona Los Rodríguez on vanha perhetilan päärakennus, jossa kaikki valmistetaan puutulella. Sen casado tradicional, riisiä, papuja, picadilloa, kypsää keittobanaania, salaattia, kananmuna ja valitsemasi liha luonnollisen hedelmäjuoman kanssa, maksaa ₡5 500. Aloita chorreadoilla, maissi- tai maniokilätyillä, kotitekoisen natillan kanssa, tai gallolla, jossa on papaijajuuripicadilloa kahden käsin taputellun tortillan välissä; sen chifrijo tulee maniokkikulhossa savustetun sianlihan kanssa. Sen ruokalistasivu ilmoittaa ravintolan aukioloajoiksi 12.00–22.00 tiistaista sunnuntaihin, maanantaisin suljettu, kun taas pääsivusto ilmoittaa 07.00–22.00 joka päivä, joten kysy WhatsAppilla ennen maanantaikäyntiä.",
+        "Yhtä pitkää illallista varten kaupungissa Don Rufino on seissyt La Fortunan keskeisellä kulmalla vuodesta 2005 ja on auki päivittäin kello 12.00–21.30. Sen viiden ruokalajin Huetar Norte -maistelumenu, valmistettu paikallisista raaka-aineista, maksaa ₡44 000 veron ja palvelumaksun kanssa, ja sitä tarjotaan rajoitettu määrä, joten varaa pöytä, erityisesti viikonloppuisin.",
+        "Monteverde on maitotilojen seutu: vuonna 1951 saapuneet amerikkalaiset kveekarit rakensivat meijereitä ja juustotehtaan, ja hieno juusto kantoi paikallista taloutta noin 40 vuotta. Kylässä perheen pitämä Sabor Tico, urheilukentän vastapäätä (09.00–21.00) ja Plaza Monteverden ostoskeskuksen yläkerrassa (09.00–23.00), valmistaa olla de carnea, tuoreesta maissista tehtyjä chorreadoja smetanan kanssa ja tamal de maízia, banaaninlehteen käärittyä maissitaikinaa, jonka täytteenä on kanaa, riisiä ja kasviksia. [Monteverde-oppaassamme](costa-rica/monteverde) on metsäpäivät."
+      ]
+    },
+    {
+      "title": "Tyynimeri: ceviche, merenelävakeitto ja auringonlaskupöytä",
+      "paragraphs": [
+        "Tyynellämerellä merenelävät johtavat. Ceviche on raakaa kalaa, joka ”kypsytetään” sitrusmehussa ja tarjoillaan kylmänä, täällä patacones-lisukkeen, kahdesti paistetun vihreän keittobanaanin, kanssa; BALDIS+ Manuel Antoniossa, auki päivittäin kello 09.00–21.00, kalaceviche maksaa ₡7 000. Sopa de mariscos on rannikon keitto, tomaattipohjainen liemi simpukoiden, sinisimpukoiden, katkarapujen, mustekalan ja kalan kanssa; Mimosítico tarjoilee sitä riisin kanssa arroz con mariscosin, sekalaisilla merenelävillä kypsytetyn riisin, rinnalla.",
+        "Kaksi kukkulan pöytää käyttää hyväkseen näköalaa. Ronny’s Place, puistotien varrella olevan tilan korkeimmalla kohdalla, on auki päivittäin kello 12.00–22.00 ja katsoo yksityisen rannan yli auringonlaskuun: aloita sopa negralla, mustapapukeitolla, jossa on kananmuna, sipuli, paprika ja korianteri, ja tilaa sitten kokonainen paistettu punasnapper hintaan ₡12 500 plus vero ja palvelumaksu. El Avión, noin 150 m rannan yläpuolella, rakensi baarinsa 1980-luvun Iranin asekauppaskandaalista peräisin olevan Fairchild C-123 -rahtikoneen ympärille ja tarjoilee kookoskatkarapuja, keltaevätonnikalaa ja päivän tuoretta kalaa. Aterioiden välillä juo pipaa, puusta tuoreena otettua kookospähkinää. [Manuel Antonio -oppaamme](costa-rica/manuel-antonio) hinnoittelee puistopäivän näiden aterioiden kanssa."
+      ]
+    },
+    {
+      "title": "Karibia: kookos, scotch bonnet ja patí",
+      "paragraphs": [
+        "Karibian rannikolla ruoanlaitto on afrokaribialaista, ja riisi ja pavut eivät ole gallo pintoa: riisi ja pavut hauduteaan kookosmaidossa scotch bonnet -pippurin kanssa ja ne tulevat kanan tai kalan kanssa. El Encantossa Cahuitassa riisi ja pavut karibialaistyylisen kanan tai päivän kalan kanssa maksavat ₡6 500 ja casado ₡5 900, ennen 13 prosentin veroa ja 10 prosentin palvelumaksua.",
+        "Rondón, englannin sanasta ”run-down”, on annos, jonka ääreen istutaan: kalaa, merenelävää tai lihaa haudutettuna vihreän keittobanaanin ja juuresten, kuten jamssin, maniokin ja malangan, kanssa kookosmaidossa scotch bonnetilla. Limónilaisen kokin resepti kansallisessa perinneruokakokoelmassa lisää nyyttejä ja kutsuu sitä paksuksi, raskaaksi keitoksi juhliin, kirkon jälkeen tai mihin päivään tahansa; sen sanotaan herättävän kuolleet. Matkailulautakunta lähettää sinut Limóniin sen takia, ja sen jälkeen kävelylle Parque Vargasiin tai malecónille, rantakadulle.",
+        "Välipalat kulkevat hyvin mukana. Patí on jauhelihalla, mausteilla ja tulisella chilillä täytetty leivonnainen: Bakerin perhe leipoo omansa Pulpería La Negritan vieressä Playa Negralla Puerto Viejossa. Pan bon on tumma leipä, joka on makeutettu tapa de dulcella, haihdutetulla ruokosokerilla, ja jota myydään kahviloissa ja katukojuissa rannikon varrella ja syödään pääsiäisenä pääsiäisbonina. Plantintá, englannin sanasta ”plantain tart”, on makea keittobanaanista ja juustosta tehty leivonnainen, jossa on punertava täyte. Juomaksi pyydä agua de sapoa eli hielia, joka on tehty limetistä, tapa de dulcesta, inkivääristä ja vedestä.",
+        "Kaakaota kasvaa täälläkin: Talamancan viljelyyhteisöt, alkuperäisväestöä ja muita, näyttävät vieraille luomukaakaota hedelmänä ja suklaana, ja Puerto Viejossa Bread and Chocolate valmistaa oman pavusta patukaksi -suklaansa. [Puerto Viejo ja Cahuita -oppaamme](costa-rica/puerto-viejo-and-cahuita) auttaa valitsemaan kylän."
+      ]
+    },
+    {
+      "title": "Kahvi- ja juustotilat, hedelmäjuomat ja juhlaruoka",
+      "paragraphs": [
+        "Costa Rica viljelee lain mukaan vain arabicakahvia, enimmäkseen San Josén, Alajuelan, Puntarenasin, Heredian ja Cartagon maakunnissa. Juo se chorreadona: kuumaa vettä kaadetaan käsin puuvillasuodattimen läpi chorreador-keittimessä, perinteisessä costaricalaisessa kahvinkeittimessä. San Josessa Alma de Café, Teatro Nacionalin sisällä oleva kahvila, on auki maanantaista lauantaihin kello 09.00–19.00 ja sunnuntaina kello 18.00 asti.",
+        "Monteverdessa voit seurata papua siemenestä kuppiin. Café Monteverden tila ja paahtimo, 10 minuutin ajomatkan päässä kylästä, järjestää kaksituntisia kierroksia englanniksi päivittäin kello 09.30, 14.00 ja 15.00, pelloilta käsittelyn ja paahdon kautta maistelun, hintaan US$45 aikuiselta; marraskuusta maaliskuuhun poimit kahvia itse, varaa päivää etukäteen, ja casado-lounas voi seurata aamukierrosta. Finca Paraísolla, perhetilalla noin 15 minuutin päässä Santa Elenasta, kaksituntinen Farm and Cheese Tour (US$35) päättyy siihen, että teet queso frescon käsin.",
+        "Lounaan kanssa tilaa natural, tuore hedelmäjuoma, tai batido, vedellä tai maidolla tehty hedelmäshake; guanábana, piikkiannoona, on se, jota kannattaa kokeilla. Tamalet, banaaninlehteen käärittyä maissitaikinaa täytteellä, kuuluvat joulun ja pääsiäisen pöytään. Väkevien juomien kanssa tarvitaan yhtä varovaisuutta: halvoissa paikallisissa väkevissä juomissa, guaro, ruokosokerilikööri mukaan lukien, oleva metanoli on aiheuttanut kuolemia, joten osta alkoholia vain luotettavista baareista ja kaupoista."
+      ]
+    },
+    {
+      "title": "Mitä ateriat maksavat, ja kasvissyönti",
+      "paragraphs": [
+        "[Matkakustannusoppaamme](costa-rica/costa-rica-trip-cost) hinnoittelee kymmenen päivän reitin jokaisen aterian matkan varrella olevien ravintoloiden ruokalistoista, veron ja palvelumaksun kanssa, noin US$750 kahdelta edullisesti (casadoja sodissa ja paikallisissa ravintoloissa), US$910 keskitasolla (istumapaikalla tarjoiltavine kalaillallisineen) ja US$1 530 mukavasti. Manuel Antonion päivän aikana aamiainen ja kanacasado Mimosíticossa sekä mustapapukeitto kalacevichen kanssa Ronny’s Placessa tulevat yhteensä noin ₡25 000 henkilöltä veron ja palvelumaksun kanssa.",
+        "Kasvissyöjät syövät hyvin aamiaisella, sillä gallo pinto, kananmunat, juusto ja keittobanaani eivät tarvitse lihaa, ja useimmat reitin varrella olevat keittiöt listaavat kasvis-casadon, ₡5 000:sta Rain Forest Cafésta ja Mimosíticosta ₡5 500:aan La Casona Los Rodríguezissa; Francolla on vegaaninen vaihtoehto típicolleen. Vesijohtovesi on juomakelpoista matkailulautakunnan mukaan, ja pullovettä neuvotaan vain muutamilla maaseutualueilla; [terveys- ja turvallisuusoppaamme](costa-rica/health-and-safety-costa-rica) kertoo loput."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Mitä eroa on gallo pintolla ja karibialaisella riisillä ja pavuilla?",
+      "a": "Gallo pinto on sipulilla, paprikalla ja korianterilla paistettua riisiä ja papuja, enimmäkseen aamiaiseksi. Karibialainen riisi ja pavut keitetään kookosmaidossa scotch bonnetilla ja tarjoillaan kanan tai kalan kanssa."
+    },
+    {
+      "q": "Mikä on soda, ja paljonko casado maksaa?",
+      "a": "Pieni perheen pitämä ruokapaikka. Sen casado, riisiä, papuja, picadilloa, keittobanaania, salaattia ja valitsemasi pääruoka, maksaa reitin varrella noin ₡3 500–₡5 900."
+    },
+    {
+      "q": "Sisältyykö tippi ravintolalaskuihin Costa Ricassa?",
+      "a": "Kyllä. Laskuihin lisätään 10 prosentin palvelumaksu, joka on tippi, ja 13 prosentin vero; osa ruokalistoista ilmoittaa hinnat molemmat mukaan lukien, osa ennen niitä."
+    },
+    {
+      "q": "Mistä voin kokeilla rondónia?",
+      "a": "Karibian rannikolla. Matkailulautakunta ohjaa Limóniin, jossa voit jatkaa kulhon jälkeen kävelylle Parque Vargasiin tai rantakadulle."
+    },
+    {
+      "q": "Onko costaricalainen ruoka helppoa kasvissyöjille?",
+      "a": "Kyllä aamiaisella, ja useimmat reitin varrella olevat ravintolat listaavat kasvis-casadon noin ₡5 000–₡5 500 hintaan. Olla de carne, chifrijo ja rondón eivät ole kasvisruokia."
+    },
+    {
+      "q": "Voiko vesijohtovettä juoda?",
+      "a": "Kyllä: matkailulautakunnan mukaan se on juomakelpoista, ja pullovettä neuvotaan vain muutamilla maaseutualueilla."
+    }
+  ],
+  "food": [
+    {
+      "name": "Tala Pinto",
+      "description": "Lämmitettyyn banaaninlehteen käärittyä gallo pintoa ja valitsemasi paistettu juusto, natilla, kananmuna, makkara tai perunapicadillo.",
+      "whereToLook": "Soda Tala, San Josén Mercado Centralin luoteiskulmassa.",
+      "mealPlan": "Aamiainen tai varhainen lounas ennen museoita."
+    },
+    {
+      "name": "Casado",
+      "description": "Riisiä, papuja, picadilloa, kypsää keittobanaania, salaattia, kananmuna ja valitsemasi liha, valmistettu puutulella.",
+      "whereToLook": "La Casona Los Rodríguez Sonaflucassa, kymmenen minuutin päässä La Fortunasta (maanantaisin suljettu).",
+      "mealPlan": "Lounas La Fortunan päivänä; ₡5 500 hedelmäjuoman kanssa, vero ja palvelumaksu mukaan lukien."
+    },
+    {
+      "name": "Olla de carne",
+      "description": "Naudanlihapata maniokin, taron, perunan ja keittobanaanin kanssa.",
+      "whereToLook": "Sabor Tico Santa Elenassa, urheilukentän vastapäätä tai Plaza Monteverdessa.",
+      "mealPlan": "Illallinen viileänä Monteverden iltana."
+    },
+    {
+      "name": "Ceviche patacones-lisukkeella",
+      "description": "Sitrusmehussa kypsytettyä raakaa kalaa, tarjoillaan kylmänä kahdesti paistetun vihreän keittobanaanin kanssa.",
+      "whereToLook": "BALDIS+ Manuel Antoniossa: kala ₡7 000, sekalainen ₡8 000.",
+      "mealPlan": "Lounas kansallispuiston jälkeen."
+    },
+    {
+      "name": "Karibialainen riisi ja pavut",
+      "description": "Kookosmaidossa keitettyä riisiä ja papuja, karibialaistyylistä kanaa tai päivän kalaa.",
+      "whereToLook": "El Encanto, Cahuita.",
+      "mealPlan": "Lounas Playa Blancan kävelyn jälkeen."
+    },
+    {
+      "name": "Patí",
+      "description": "Jauhelihalla, mausteilla ja tulisella chilillä täytetty leivonnainen.",
+      "whereToLook": "Baker’s Paty Pulpería La Negritan vieressä, Playa Negra, Puerto Viejo.",
+      "mealPlan": "Ota yksi mukaan rannalle."
+    }
+  ],
+  "hotelBases": [],
+  "sources": [
+    {
+      "label": "Costa Rican matkailulautakunta, ruokailutiedote",
+      "supports": "Gallo pinton ainekset ja lisukkeet, syödään mihin aikaan tahansa; karibialainen riisi ja pavut kookosmaidolla; olla de carnen ainekset, useimmissa ravintoloissa ja sodissa; sopa de mariscos; patí; hiiligrillattu meriahven ja palmito-salaatti sekä guanábana-batido Arenal-järven lähellä; pipa, tamalet, chorreador-kahvi; vain arabica lain mukaan; kahvia viljelevät maakunnat."
+    },
+    {
+      "label": "Costa Rican matkailulautakunta, kulinaariset seikkailut",
+      "supports": "Soda perheen pitämänä ruokapaikkana; casado; gallo pinto chorreador-kahvin kanssa; Tyynenmeren merenelävät ja sopa de mariscos; pipa, guanábana-batido ja maissichorreadat; kahvimaakunnat; kasvissyöjät ja vegaanimatkailijat."
+    },
+    {
+      "label": "Costa Rican matkailulautakunta, matka- ja turvallisuusvinkit",
+      "supports": "13 prosentin arvonlisävero ja 10 prosentin tippi sisältyvät ravintola- ja hotellilaskuihin, lisätippi vapaaehtoinen; vesijohtovesi juomakelpoista, pullovettä suositellaan muutamilla maaseutualueilla."
+    },
+    {
+      "label": "Costa Rican matkailulautakunta, San Josén historiakävely",
+      "supports": "Mercado Central Calle 6:lla Avenida Centralin ja Avenida 1:n välissä, maanantaista lauantaihin 08.00–17.00."
+    },
+    {
+      "label": "Costa Rican yliopisto, Soda Tala",
+      "supports": "Perustettu 1960-luvun alussa, Natalia Cervantes (Tala), torin luoteisosassa; Tala Pinto banaaninlehdessä paistetun juuston, natillan, kananmunan, makkaran tai perunapicadillon kanssa; paistolevyn tortat, tortillat ja chorreadat; tarjoillaan täytenä casadona; kahvi, aguadulce, horchata."
+    },
+    {
+      "label": "Franco, ruokalista",
+      "supports": "Desayuno típico ₡5 600 ja sen sisältö; vegaaninen vaihtoehto pyynnöstä."
+    },
+    {
+      "label": "Franco, sijainnit ja aukioloajat",
+      "supports": "Barrio Escalanten toimipiste Avenida 7:llä; maanantaista perjantaihin 07.00 alkaen."
+    },
+    {
+      "label": "Nuestra Tierra, ruokalista",
+      "supports": "Patacones y piquitos ₡3 900 ja kalaceviche ₡5 700; hinnat eivät sisällä veroja."
+    },
+    {
+      "label": "Nuestra Tierra, sijainti ja aukioloajat",
+      "supports": "Avenida 2, Plaza de la Democracian vastapäätä; auki päivittäin 07.00 alkaen; costaricalainen lihaleikkeisiin erikoistunut ravintola."
+    },
+    {
+      "label": "Teatro Nacional, Alma de Café",
+      "supports": "Kahvila teatterin sisällä, maanantaista lauantaihin 09.00–19.00 ja sunnuntaina 09.00–18.00."
+    },
+    {
+      "label": "Rain Forest Café, La Fortunan ruokalista",
+      "supports": "Desayuno típico ₡3 800, mini típico ₡2 000; casado típico ja kasvis-casado ₡5 000; casado ejecutivo 11.00–14.00 ₡3 500 talon juoman kanssa; arroz con pollo ₡5 650; sekoitetut luonnonjuomat ₡2 000; chorreado-kahvi ₡1 450; 10 prosentin palvelumaksu ei sisälly."
+    },
+    {
+      "label": "La Casona Los Rodríguez, ruokalista",
+      "supports": "Casado tradicional ja kasvis-casado ₡5 500 luonnonjuoman kanssa; chorreadat ja papaijajuuripicadillo-gallo ₡2 500; chifrijo ₡5 500; luonnonjuomat ₡1 200; arvonlisävero ja palvelumaksu sisältyvät; tiistaista sunnuntaihin 12.00–22.00, maanantaisin suljettu."
+    },
+    {
+      "label": "La Casona Los Rodríguez, etusivu ja sijainti",
+      "supports": "Yli 120 vuotta vanha maatilan päärakennus; ruoanlaitto 100-prosenttisesti puulla; Sonafluca, 10 minuutin päässä La Fortunan keskustasta."
+    },
+    {
+      "label": "Don Rufino, La Fortuna",
+      "supports": "La Fortunan keskeisellä kulmalla vuodesta 2005; auki päivittäin 12.00–21.30; viiden ruokalajin Huetar Norte -maistelumenu paikallisilla raaka-aineilla, rajoitettu saatavuus; varaukset suositeltavia viikonloppuisin."
+    },
+    {
+      "label": "Don Rufino, ruokalista",
+      "supports": "Huetar Norte -maistelumenu, kokki Santiago Fernández Benedetto, viisi ruokalajia, ₡44 000; hinnat sisältävät 10 prosentin palvelumaksun ja 13 prosentin arvonlisäveron."
+    },
+    {
+      "label": "Costa Rican matkailulautakunta, Monteverden kysymykset",
+      "supports": "Amerikkalaiset kveekarit saapuivat 1951 ja rakensivat meijereitä, kouluja ja juustotehtaan; hieno juusto talouden selkäranka noin 40 vuotta."
+    },
+    {
+      "label": "Finca Paraíso, costaricalainen juusto",
+      "supports": "Perheen maitotila noin 15 minuutin päässä Santa Elenasta; 2 tunnin Farm and Cheese Tour, jossa tehdään queso frescoa käsin, US$35 aikuiselta."
+    },
+    {
+      "label": "Sabor Tico, Santa Elena",
+      "supports": "Perheravintola yli 25 vuoden ajan; toimipisteet urheilukentän vastapäätä (09.00–21.00) ja Plaza Monteverdessa, toinen kerros (09.00–23.00); olla de carne, chorreadat smetanalla, tamal de maíz jouluksi ja pääsiäiseksi, kasvis-casado."
+    },
+    {
+      "label": "Reserva Santa Elena, ravintola Selvaverde",
+      "supports": "Auki 07.15–15.30; gallo pinto keittobanaanin ja kananmunien kanssa ₡4 000; casado tradicional ₡5 500; sekabatido vedellä ₡2 500, maidolla ₡3 500."
+    },
+    {
+      "label": "Mimosítico, ruokalista",
+      "supports": "Típico kananmunalla ₡4 150; casado kastikkeessa olevalla kanalla ₡4 500, kalalla ₡5 500, kasvis ₡5 000; sopa de mariscos riisin kanssa ₡8 950; arroz con mariscos ₡8 950; verot eivät sisälly."
+    },
+    {
+      "label": "BALDIS+, ruokalista ja aukioloajat",
+      "supports": "Kalaceviche ₡7 000, katkarapu ₡7 500, sekalainen ₡8 000, tarjoillaan patacones-lisukkeen kanssa; auki 09.00–21.00."
+    },
+    {
+      "label": "Ronny’s Place, ruokalista",
+      "supports": "Ceviche: sitrusmehussa kypsytetty kala ”kypsäksi” asti, tarjoillaan kylmänä; sopa negra ₡4 200 kananmunan, sipulin, paprikan ja korianterin kanssa; kokonainen paistettu punasnapper ₡12 500; grillattu tonnikala ₡10 500; plus 13 prosentin vero ja 10 prosentin palvelumaksu."
+    },
+    {
+      "label": "Ronny’s Place, sijainti ja aukioloajat",
+      "supports": "Manuel Antonion kansallispuistoon johtavan tien varrella olevan tilan korkeimmalla kohdalla; auki päivittäin 12.00–22.00; auringonlaskunäkymä."
+    },
+    {
+      "label": "El Avión, Manuel Antonio",
+      "supports": "1980-luvun Iranin asekauppaskandaalista peräisin oleva Fairchild C-123 -rahtikone muutettuna baariksi; noin 150 m rannan yläpuolella; kookoskatkaravut, keltaevätonnikalapihvit, päivän tuoreen kalan erikoisannokset."
+    },
+    {
+      "label": "Costa Rican matkailulautakunta, Karibian opas",
+      "supports": "Riisi ja pavut kookosmaidolla ja scotch bonnetilla; rondón englannin sanasta run-down keittobanaanien ja mukuloiden kanssa kookosmaidossa; patí; plantintá; agua de sapo; pan bon myydään ravintoloissa, kahviloissa ja katukojuissa; luomukaakao Talamancan viljelyyhteisöissä."
+    },
+    {
+      "label": "Costa Rican matkailulautakunta, kymmenen karibialaista ruokaa",
+      "supports": "Rondónin sanotaan herättävän kuolleet; patacones kahdesti paistettuna vihreänä keittobanaanina; agua de sapo limetin, tapa de dulcen (haihdutettu ruokosokeri, panela) ja inkiväärin kanssa; plantintá kypsällä keittobanaanilla; patí täytettynä lihalla, mausteilla ja tulisella chilillä."
+    },
+    {
+      "label": "El Encanto, Cahuitan ruokalista",
+      "supports": "Riisi ja pavut karibialaistyylisen kanan tai päivän kalan kanssa ₡6 500; casado ₡5 900; 13 prosentin verot ja 10 prosentin palvelumaksu eivät sisälly."
+    },
+    {
+      "label": "Costa Rican perinneruoanlaitto, Heredia ja Limón",
+      "supports": "Limónilaisen kokin rondón-resepti nyyttien kanssa; paksu, raskas keitto, jota syödään juhlissa, kirkon jälkeen tai mihin päivään tahansa, valmistetaan suuri määrä."
+    },
+    {
+      "label": "Kulttuuri- ja nuorisoministeriö, Baker’s Paty",
+      "supports": "Bakerin perheen paty, jauhelihaa, tulista chiliä ja mausteita vehnätaikinassa; Pulpería La Negritan vieressä, Playa Negra, Puerto Viejo."
+    },
+    {
+      "label": "Kulttuuri- ja nuorisoministeriö, pan bon",
+      "supports": "Kutsutaan myös pääsiäisboniksi, syödään pyhäviikolla; tehdään yleensä tapa de dulcella; myydään joissakin Cahuitan liikkeissä ja paikallisten naisten toimesta."
+    },
+    {
+      "label": "Bread and Chocolate, Puerto Viejo",
+      "supports": "Leipomo ja kahvila, aamiainen ja lounas, leivonnaiset ja pavusta patukaksi -suklaa."
+    },
+    {
+      "label": "Kanadan hallitus, Costa Rican matkustusneuvot",
+      "supports": "Mercado Centralin alue yhtenä San Josén suuren varkausriskin alueista; osta alkoholia luotettavista paikoista (metanoli)."
+    },
+    {
+      "label": "Britannian ulkoministeriö (FCDO), turvallisuus",
+      "supports": "Kuolemat ja sairastumiset halvoissa paikallisissa väkevissä juomissa, guaro mukaan lukien, olevan metanolin takia."
+    },
+    {
+      "label": "Banco General, BCCR:n viitekurssit",
+      "supports": "Keskuspankin viitekurssi ₡438,12 osto ja ₡445,26 myynti 5. joulukuuta 2026."
+    },
+    {
+      "label": "La Casona Los Rodríguez · yhteystiedot ja usein kysytyt kysymykset",
+      "supports": "Sona Fluca, 10 minuutin päässä La Fortunan keskustasta."
+    },
+    {
+      "label": "Tree House, Monteverden ruokalista",
+      "supports": "Chifrijo: riisi, pavut, tuore pico de gallo, sianrasvanahat ja maissilastut"
+    },
+    {
+      "label": "Tree House, Monteverde",
+      "supports": "Santa Elenan keskustassa katolisen kirkon edessä; rakennettu valtavan fikuspuun ympärille"
+    },
+    {
+      "label": "Café Monteverde Farm & Roastery, kahvikierros",
+      "supports": "Siemenestä kuppiin -kierros noin kaksi tuntia, englanniksi 09.30, 14.00 ja 15.00, aikuiset US$45, 10 minuutin ajomatkan päässä keskustasta, sato marras–maaliskuussa, varaa päivää etukäteen sesonkina, casado-lounas aamukierrosten jälkeen"
+    },
+    {
+      "label": "Café Britt, chorreador",
+      "supports": "Chorreador: perinteinen costaricalainen keittotapa, kuuma vesi kaadetaan puuvillasuodattimen läpi"
+    }
+  ],
+  "airport": {
+    "name": "Juan Santamaríán kansainvälinen lentokenttä"
   },
-  {
-   "title": "Katso casadon koko sisältö ennen lisukkeen tilaamista",
-   "paragraphs": [
-    "Casado on kokonainen ateria. Katso pääraaka-aineen vaihtoehdot ennen toisen annoksen lisäämistä. Cahuitan El Encantossa vaihtoehtoina ovat muun muassa kana ja päivän kala. Yksi voi tilata casadon ja toinen kookosriisin papuineen, jolloin ruokia voi verrata saman keittiön valmistamina. Nämä kaksi annosta maksavat yhteensä 12 400 ₡ ilman ravintolan veroa ja palvelumaksua.",
-    "[San Josén museoiden](costa-rica/san-jose) välissä Avenida Segundan Nuestra Tierra tarjoaa alkuruoaksi patacones y piquitos papujen, guacamolen ja pico de gallon kanssa. Hinta ilman veroa on 3 900 ₡. Kalaceviche maksaa 5 700 ₡ ilman veroa. Plaza de la Democraciaa vastapäätä sijaitsevan ravintolan alkupaloista saa jaettavan kevyen aterian kauppahalliaamiaisen jälkeen.",
-    "Kun sodassa tarjotaan olla de carnea, kysy päivän padan sisällöstä. Nautapadassa voi olla maniokkia, taroa, perunaa ja keittobanaania. Kulhollinen sopii riisi-papulautasen vaihtoehdoksi varsinkin, jos kaipaat kuumaa lusikoitavaa."
-   ]
+  "photos": {
+    "food-costa-rica-1": {
+      "alt": "Lautanen, jolla on riisiä, mustia papuja, keittobanaania ja useita kasvislisukkeita",
+      "caption": "Kasvis-casado tarjoiltuna Alajuelassa."
+    },
+    "food-costa-rica-2": {
+      "alt": "Kasa riisiä ja papuja kananmunan, juuston ja maissitortillan vieressä",
+      "caption": "Aamiaiseksi tarjoiltu gallo pinto Zarcerossa, Alajuelassa."
+    },
+    "food-costa-rica-3": {
+      "alt": "Riisiä ja papuja keittobanaanin ja lihan kanssa lautasella keltaisen juoman vieressä",
+      "caption": "Lautasellinen riisiä ja papuja Limónissa."
+    },
+    "food-costa-rica-4": {
+      "alt": "Suuria vihreitä guanábanoja kasattuna hedelmäkojuun",
+      "caption": "Guanábanaa myynnissä Goicoecheassa sijaitsevalla viljelijöiden torilla."
+    }
   },
-  {
-   "title": "Maista riisiä ja papuja kookoksen kanssa",
-   "paragraphs": [
-    "Eteläisellä Karibian rannikolla rice and beans -nimellä on oma historiansa. Paikallisen tavan mukaan riisi ja pavut kypsennetään kookosmaidossa, ja pataan voi tulla timjamia, sipulia tai selleriä. Vierellä voi olla kanaa kastikkeessa tai paistettua kalaa sekä kypsää keittobanaania. El Encantossa kana ja kala ovat saman annoksen vaihtoehtoja. Valitse niistä toinen ennen lisäproteiinin tilaamista.",
-    "Patí sopii pieneksi matka-ateriaksi. Etsi Baker’s Paty Playa Negrasta Puerto Viejon läheltä Pulpería La Negrita -kaupan vierestä. Perhe täyttää vehnätaikinan naudanjauhelihalla ja tulisella chilillä. Pan bon taas on mausteinen hedelmäleipä, jossa voi olla panela-ruokosokeria ja tähtianista. Etsi molempia karibialaisesta leipomosta ja valitse suolainen välipala tai makeaa myöhemmäksi."
-   ]
-  },
-  {
-   "title": "Varaa rondónille oma ateria",
-   "paragraphs": [
-    "Rondón on sakea karibialainen keitto. Costa Rican perinneruokakokoelmassa limónilaisen kokin versio yhdistää kalan, kookosmaidon, vihreän banaanin, maniokin ja taikinanyytit. Sen vuoksi keitto riittää ateriaksi. Kysy päivän merenelävistä etenkin, jos joku seurueesta välttää äyriäisiä tai nilviäisiä.",
-    "[Puerto Viejon](costa-rica/puerto-viejo-and-cahuita) Bread and Chocolatessa voit tutustua alueen kaakaoon toisella tavalla. Kahvila valmistaa suklaansa pavuista levyiksi ja leipoo itse. Valitse suklaajälkiruoka tai pala suklaata kahvin kanssa ja varaa kokonainen iltapäivä sille rannikon aterialle, jota eniten haluat maistaa."
-   ]
+  "review": {
+    "status": "translated",
+    "translatedAt": "2026-12-05",
+    "translator": "Claude Sonnet 5.5"
   }
- ],
- "faqs": [
-  {
-   "q": "Mitä eroa on gallo pintolla ja Karibian rice and beans -annoksella?",
-   "a": "Gallo pinto on tuttu maustetusta paistetusta riisistä ja pavuista koostuva aamiainen. Karibian versiossa käytetään kookosmaitoa, ja se tarjoillaan usein kanan tai kalan kanssa."
-  },
-  {
-   "q": "Tarkoittaako soda virvoitusjuomakauppaa?",
-   "a": "Costa Ricassa soda tarkoittaa pientä paikallisruokalaa. Etsi päivän lounasannosta, jota kutsutaan usein casadoksi."
-  },
-  {
-   "q": "Kuuluuko casadoon aina sama liha?",
-   "a": "Valitse keittiön vaihtoehdoista. Esimerkiksi El Encantossa casadon saa kanalla tai kalalla, ja sillä on eri hinta kuin kookosriisillä papuineen."
-  },
-  {
-   "q": "Saanko varmasti kasvisaterian tilaamalla papuja?",
-   "a": "Kerro keittiölle, mitä vältät. Tarkista lisukkeiden ohella liemi ja paistorasva. Lisukevaihtoehdot eivät kerro, miten itse pata valmistettiin."
-  }
- ],
- "food": [
-  {
-   "name": "Tala pinto",
-   "description": "Banaaninlehteen käärittyä riisiä ja papuja, päälle valinnan mukaan munaa, juustoa tai muuta.",
-   "whereToLook": "Soda Tala San Josén Mercado Centralin sisällä.",
-   "mealPlan": "Täyttävä aamiainen tiskillä."
-  },
-  {
-   "name": "Casado",
-   "description": "Valitsemasi pääraaka-aineen ympärille koottu lautasannos.",
-   "whereToLook": "Cahuitan El Encantossa vaihtoehtoina ovat kana ja kala.",
-   "mealPlan": "Suunnittele El Encantoon myöhäinen lounas tai illallinen."
-  },
-  {
-   "name": "Karibian rice and beans",
-   "description": "Kookosmaidossa kypsennettyä riisiä ja papuja. Kana kastikkeessa tai kala muuttaa annoksen luonnetta.",
-   "whereToLook": "El Encanton karibialainen ruokalista Cahuitassa.",
-   "mealPlan": "Maista rinnakkain casadon tilanneen kanssa."
-  },
-  {
-   "name": "Patí",
-   "description": "Mausteista naudanjauhelihaa taikinakuoressa paistettuna.",
-   "whereToLook": "Baker’s Paty Pulpería La Negritan vieressä Puerto Viejon Playa Negrassa.",
-   "mealPlan": "Ota mukaan iltapäiväretkelle."
-  },
-  {
-   "name": "Rondón",
-   "description": "Ruokaisa kookoskeitto, jossa on mereneläviä ja tärkkelyspitoisia kasviksia.",
-   "whereToLook": "Kysy päivän padasta karibialaisessa keittiössä Limónin maakunnassa.",
-   "mealPlan": "Säästä aterialle, jolla ehdit istua rauhassa."
-  }
- ],
- "hotelBases": [],
- "sources": [
-  {
-   "label": "Universidad de Costa Rica · Soda Tala",
-   "supports": "Kauppahallisijainti, Tala Pinton, paistotasoruokien ja lisukkeiden valmistus."
-  },
-  {
-   "label": "Costa Rican matkailuvirasto · ruokaopas",
-   "supports": "Gallo pinto, alueellinen rice and beans, olla de carne, soda-ateriat ja patí."
-  },
-  {
-   "label": "Nuestra Tierra · pääruokalista",
-   "supports": "Patacones, kalaceviche ja ilmoitetut verottomat hinnat."
-  },
-  {
-   "label": "Nuestra Tierra · sijainti",
-   "supports": "Osoite San Joséssa Plaza de la Democraciaa vastapäätä."
-  },
-  {
-   "label": "El Encanto · Cahuitan ruokalista",
-   "supports": "Casado ja rice and beans kanalla tai kalalla, hinnat colóneina sekä erikseen lisättävät verot ja palvelumaksu."
-  },
-  {
-   "label": "Costa Rican matkailuvirasto · Cahuitan ja Puerto Viejon opas",
-   "supports": "Karibian rice and beans, mausteet ja lisukkeet sekä patí, pan bon ja rondón."
-  },
-  {
-   "label": "Costa Rican perinneruoat · Heredia ja Limón",
-   "supports": "Limónilaisen kirjoittajan rondón-reseptin raaka-aineet ja valmistus."
-  },
-  {
-   "label": "Bread and Chocolate Puerto Viejossa",
-   "supports": "Oman kahvilan leivonnaiset, aamiaiset, suklaanvalmistus ja jälkiruoat."
-  },
-  {
-   "label": "Kulttuuri- ja nuorisoministeriö · Baker’s Paty",
-   "supports": "Cahuitan kulttuuriperintöluettelon tiedot perheen reseptistä ja Playa Negran toimipaikasta."
-  },
-  {
-   "label": "Kanadan hallitus · Costa Rican matkustustiedote",
-   "supports": "Mercado Centralin ympäristö San Josén suuren varkausriskin alueena."
-  }
- ],
- "airport": {
-  "name": "Juan Santamarían kansainvälinen lentoasema"
- },
- "photos": {
-  "food-costa-rica-1": {
-   "alt": "Lautasella riisiä, mustapapuja, keittobanaania ja useita kasvislisukkeita",
-   "caption": "Kasviscasado Alajuelassa."
-  },
-  "food-costa-rica-2": {
-   "alt": "Riisi-papukeko kananmunan, juuston ja maissitortillan vieressä",
-   "caption": "Gallo pintoa aamiaisella Alajuelan Zarcerossa."
-  },
-  "food-costa-rica-3": {
-   "alt": "Riisiä ja papuja keittobanaanin ja lihan kanssa, vieressä keltainen juoma",
-   "caption": "Riisi-papulautanen Limónissa."
-  },
-  "food-costa-rica-4": {
-   "alt": "Suuria vihreitä guanábanoja hedelmäkojun pinossa",
-   "caption": "Guanábanaa myynnissä Goicoechean viljelijätorilla."
-  }
- },
- "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
- }
 }
