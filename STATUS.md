@@ -112,7 +112,7 @@ female travel), with the items in `docs/expansion-2026-12-followups.md`.
 The last 97 guides, in all 11 countries (the itineraries, transport, money, health and safety, best time, festivals,
 food and solo female travel), went from a median of about 700 to about 2,200 words (itineraries about 3,500), each
 written, claims-checked, editor-scored, fixed and re-checked by separate agents (edition logs; working files in
-`docs/wave3-state/`). The wave-1 and wave-2 guides were then brought in line with them and re-checked. Every claims
+`docs/wave3-state/` on branch `claude/latam-wave3-wip`). The wave-1 and wave-2 guides were then brought in line with them and re-checked. Every claims
 ledger reports 0 problems, `article_check` and `edition_lint` 0 errors; `factCheckedOn` 2026-12-05. 2027 dates for
 Candelaria, Oruro, Gran Poder and Parintins are in `site/calendar.json`. All 219 English guides are now expanded. The 97 wave-3 guides keep their reviewed
 translations live and indexed (Yuki, 5 December): their earlier English is kept in `content/_frozen/<country>/` (with
