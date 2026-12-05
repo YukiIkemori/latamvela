@@ -1,101 +1,256 @@
 {
  "lang": "es",
  "source": "money-chile",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Dinero en Chile",
  "province": "Chile",
- "title": "Pesos chilenos, tarjetas y efectivo: cómo pagar durante un viaje por Chile",
- "description": "Aprende a leer un precio chileno, separa la referencia en dólares del tipo de cambio de la tarjeta y ten a mano suficiente dinero para el siguiente trayecto.",
- "searchIntent": "Aprende a leer un precio chileno, separa la referencia en dólares del tipo de cambio de la tarjeta y ten a mano suficiente dinero para el siguiente trayecto.",
- "intro": "Planifica por separado el traslado entre el aeropuerto de Santiago y la ciudad y los trayectos por la ciudad. Lleva un segundo medio de pago para el resto del viaje.",
- "answer": "Los precios que siguen están en pesos chilenos (CLP). El Banco Central de Chile registró CLP 1.037,91 por dólar estadounidense el 27 de noviembre de 2026. Una tienda o una casa de cambio pueden indicar otro tipo de cambio.",
+ "title": "Dinero en Chile: pesos, tarjetas, cajeros y lo que se paga en efectivo",
+ "description": "Cómo pagar en Chile: el peso y su cotización, dónde funcionan las tarjetas, cajeros y cambio, la exención del IVA en hoteles, precios, propinas y estafas con tarjeta.",
+ "searchIntent": "Entender los precios chilenos, pagar con tarjeta y en efectivo en los lugares adecuados, evitar el fraude con tarjetas y no pagar el IVA de las habitaciones de hotel.",
+ "intro": "Chile es uno de los países más caros de Sudamérica, y casi todo funciona con tarjeta: el Metro de Santiago acepta una tarjeta bancaria sin contacto en los torniquetes, y los hoteles, los vuelos, las excursiones y las entradas a los parques se pueden pagar en línea. El efectivo sigue importando en los ascensores de Valparaíso, en los negocios pequeños fuera de Santiago y dondequiera que se pierda la señal del móvil. Esta guía explica cómo leer un precio chileno, dónde sacar y cambiar dinero, cómo evitar el IVA del 19 % en tu habitación y cuánto cuesta un día.",
+ "answer": "La moneda de Chile es el peso, que se escribe con el signo **$**. Con el tipo del Banco Central del 1 de diciembre de 2026, **USD 1 = CLP 1.034,97**. Paga con tarjeta casi en todas partes, acerca una Visa o Mastercard sin contacto a los torniquetes del Metro y saca pesos de un cajero dentro de un banco en horario comercial. Lleva algo de efectivo para las tiendas pequeñas fuera de Santiago y para los lugares sin señal móvil, y paga el hotel en dólares estadounidenses con tu tarjeta de turista para no pagar el IVA. En la ruta de Santiago y el Atacama, un viaje de gama media cuesta unos **CLP 125.000** por persona al día con la habitación.",
  "duration": "Antes y durante el viaje",
  "base": "Santiago y las bases siguientes",
  "season": "Todo el año",
  "keywords": [
-  "Dinero en Chile",
-  "Viajar a Chile",
-  "Santiago y las bases siguientes"
+  "dinero en Chile",
+  "peso chileno",
+  "cajeros automáticos en Chile",
+  "propinas en Chile",
+  "IVA para turistas en Chile"
  ],
  "sections": [
   {
-   "title": "Lee primero el monto en pesos",
+   "title": "El peso: billetes, monedas y la cotización",
    "paragraphs": [
-    "Los anuncios chilenos usan el signo de peso para el CLP. Comprueba la moneda antes de comparar dos ofertas, sobre todo si una está en dólares estadounidenses. Dos boletos sencillos de Centropuerto de CLP 2.500 cuestan CLP 5.000 en total; su boleto de ida y vuelta de CLP 4.300 ahorra CLP 700 si usas el boleto dentro de su vigencia de 90 días. Los hoteles inscritos en el servicio de impuestos de Chile pueden tratar el alojamiento pagado en moneda extranjera por turistas extranjeros sin residencia en Chile como una exportación, sin IVA. Pregunta al establecimiento antes de reservar si lo aplica y qué documento de ingreso necesita."
+    "El peso chileno (CLP) tiene billetes de 1.000, 2.000, 5.000, 10.000 y 20.000 y monedas de 10, 50, 100 y 500. Los precios llevan el signo de dólar, que en Chile significa pesos, con un punto entre los millares: los ascensores de Valparaíso publican su tarifa para turistas extranjeros como $1.000, es decir, CLP 1.000. Cuando una oferta se indica en dólares estadounidenses, como las tarifas de los hoteles y algunas excursiones, busca US o USD antes de compararla con un precio en pesos. Esta guía y el resto de nuestras guías de Chile escriben CLP 1.000.",
+    "Las conversiones de aquí usan los tipos de referencia del Banco Central de Chile, los mismos que en nuestra [guía de costes del viaje](chile/chile-trip-cost): USD 1 = CLP 1.034,97, EUR 1 = CLP 1.125,21 y GBP 1 = CLP 1.348,32. Son tipos de referencia: las casas de cambio y las tiendas aplican el suyo, que puede diferir. Para hacer cuentas rápidas:",
+    "| Pesos | Dólares estadounidenses | Euros | Libras |\n| ---: | ---: | ---: | ---: |\n| CLP 1.000 | USD 0,97 | EUR 0,89 | GBP 0,74 |\n| CLP 10.000 | USD 9,66 | EUR 8,89 | GBP 7,42 |\n| CLP 50.000 | USD 48,31 | EUR 44,44 | GBP 37,08 |\n| CLP 100.000 | USD 96,62 | EUR 88,87 | GBP 74,17 |",
+    "Una regla aproximada: quita tres ceros a un precio en pesos para obtener más o menos el precio en dólares estadounidenses, algo menos en euros y alrededor de tres cuartas partes en libras."
    ]
   },
   {
-   "title": "Convierte una tasa de referencia en una comparación",
+   "title": "Tarjetas: dónde funcionan y dónde no",
    "paragraphs": [
-    "La cifra del dólar observado del banco central es una referencia de mercado con fecha. Para una compra, compara el cálculo de cambio actual de tu proveedor de tarjeta más las comisiones con el monto real que ofrece un mostrador. Haz la cuenta con los pesos que vas a recibir, no con la tasa escrita en letras más grandes.",
-    "Para tener una idea de la escala, CLP 50.000 divididos por 1.037,91 son unos USD 48,17 con esa tasa de referencia. Compara los montos finales en pesos después de las comisiones."
+    "Puedes pagar sin efectivo casi en todas partes de Chile, salvo en las zonas sin señal móvil, y las tarjetas de crédito solo tienen limitaciones en los lugares más pequeños: algunos restaurantes y tiendas pequeños fuera de Santiago pueden no aceptarlas.",
+    "En Santiago, los torniquetes del Metro aceptan una Visa o Mastercard sin contacto, incluidas las tarjetas emitidas en el extranjero, y cobran la tarifa de la hora: CLP 735, CLP 815 o CLP 895. Los buses rojos no aceptan tarjetas bancarias; necesitan una tarjeta bip! o un código QR de la aplicación Red, y la tarjeta bip! se recarga en las taquillas del Metro. La [guía de transporte](chile/transport-chile) explica las tarifas y el bus del aeropuerto, que cuesta CLP 2.500 en un sentido.",
+    "Casi todo lo que reservas con antelación se paga en línea con tarjeta: los vuelos nacionales, las excursiones y la entrada al parque de Rapa Nui. En restaurantes y tiendas pequeñas, no pierdas de vista la tarjeta mientras pagas."
    ]
   },
   {
-   "title": "Separa la tarifa de llegada del crédito para la ciudad",
+   "title": "Cajeros automáticos y cambio de dinero",
    "paragraphs": [
-    "Centropuerto publica CLP 2.500 solo ida entre el aeropuerto de Santiago y sus paradas en la ciudad. Red Movilidad usa la bip! o un QR habilitado en el sistema integrado. En el Metro, los adultos también pueden acercar al lector una tarjeta Visa o Mastercard sin contacto, incluidas las emitidas en el extranjero."
+    "La mayoría de los cajeros de Chile entregan efectivo con una tarjeta de crédito o débito extranjera. Por seguridad, usa uno en horario comercial, en una zona pública o dentro de un banco o un negocio: un cajero dentro de una sucursal bancaria o de un centro comercial, de día, mejor que uno en una calle vacía de noche.",
+    "Sal del cajero con el dinero ya guardado: los atracadores se fijan en las personas que llevan grandes cantidades de dinero al salir de los cajeros y de las casas de cambio.",
+    "Los dólares estadounidenses se cambian con facilidad en los bancos y las casas de cambio oficiales de todo el país, aunque solo se puede comprar en dólares en ciertas tiendas de Santiago. Cambia en un banco o en una casa de cambio oficial y compara los pesos que recibirás después de las comisiones, no el tipo del cartel. Si llegas con más de USD 10.000 en efectivo o valores, decláralos en la aduana a la llegada, y haz lo mismo al salir; la [guía de entrada](chile/entry-chile) explica el formulario de aduana."
    ]
   },
   {
-   "title": "Elige un cajero automático en el interior, en horario comercial",
+   "title": "Dónde sigues necesitando efectivo",
    "paragraphs": [
-    "El ministerio de relaciones exteriores de Alemania recomienda usar los cajeros automáticos en horario comercial. Canadá recomienda las máquinas ubicadas en zonas públicas o dentro de un banco o un comercio. Tapa el teclado y guarda el dinero antes de salir a la calle. Lleva tu tarjeta de pago de respaldo por separado."
+    "Valparaíso es el lugar donde conviene llevar pesos en la mano: Chile Travel aconseja llevar efectivo para los funiculares, porque muchos no aceptan tarjetas, y cada viaje cuesta CLP 1.000 a los turistas extranjeros, un billete y no una moneda. El funicular de San Cristóbal, en Santiago, en cambio, acepta tarjetas de crédito y débito en su taquilla además de en línea.",
+    "Pagar con tarjeta también necesita señal, y los lugares más salvajes de Chile apenas la tienen. En Torres del Paine, la única señal móvil está en Villa Monzino, el centro administrativo del parque, y solo con Movistar; en el resto del parque, un datáfono puede no conectarse, así que lleva pesos suficientes para el día. El transbordador de Chacao a Chiloé acepta efectivo o tarjetas en Pargua.",
+    "Rapa Nui funciona al revés: reserva con antelación en línea. Mahinatur, por ejemplo, cobra el alquiler de coches por Webpay, PayPal o transferencia bancaria, y la entrada al parque nacional se vende en línea.",
+    "Un cobro en la ruta de los Lagos requiere dinero argentino: en la travesía Cruce Andino a Bariloche, la entrada al parque Nahuel Huapi (ARS 35.000 para extranjeros) y una tasa de embarque (ARS 7.600) se pagan solo en Puerto Pañuelo, aparte de la tarifa; la [guía de Puerto Varas](chile/puerto-varas-and-frutillar) explica el cruce."
+   ]
+  },
+  {
+   "title": "Paga el hotel en dólares y evita el IVA del 19 %",
+   "paragraphs": [
+    "El IVA de Chile es del 19 %. Según la norma del servicio de impuestos (SII), el alojamiento pagado en moneda extranjera por turistas extranjeros sin domicilio ni residencia en Chile cuenta como una exportación, de modo que un hotel inscrito para ello no cobra IVA por la habitación. Pagada así, una habitación con el precio con IVA cuesta alrededor de un 16 % menos.",
+    "Para solicitarlo, paga en dólares estadounidenses y muestra tu Tarjeta Única Migratoria (TUM), la tarjeta de turista que te da la PDI en inmigración; un hotel que aplica la exención pide verla como prueba de que eres un turista que no vive en Chile. Solo los hoteles inscritos en el SII la aplican; la [guía de dónde alojarse](chile/where-to-stay-chile) nombra hoteles por zonas.",
+    "Guarda la TUM junto con el pasaporte durante todo el viaje: los hoteles la piden y debes mostrarla en inmigración al salir. Si la pierdes, la PDI emite un duplicado gratuito en línea, como explica la [guía de entrada](chile/entry-chile)."
+   ]
+  },
+  {
+   "title": "Cuánto cuestan las cosas en Chile",
+   "paragraphs": [
+    "Estos son los precios publicados de las cosas que incluyen casi todos los primeros viajes, en pesos:",
+    "| Concepto | Precio | Notas |\n| --- | ---: | --- |\n| Bus del aeropuerto Centropuerto | CLP 2.500 | En un sentido; CLP 4.300 de ida y vuelta |\n| Viaje en el Metro de Santiago | CLP 735 a 895 | Según la hora del día |\n| FlixBus de Santiago a Valparaíso | Desde CLP 3.999 | En un sentido |\n| Ascensor de Valparaíso | CLP 1.000 | Turistas extranjeros; residentes CLP 200 |\n| Museo Chileno de Arte Precolombino | CLP 12.000 | Turistas extranjeros |\n| Mirador Sky Costanera | CLP 25.000 | Adultos; tarifa de atardecer CLP 30.000 |\n| SKY de Santiago a Calama, ida y vuelta | CLP 83.980 | Tarifa Basic, del 16 al 20 de diciembre de 2026 |\n| Van del aeropuerto de Calama a San Pedro | CLP 17.900 | En un sentido; CLP 34.000 de ida y vuelta |\n| Entrada al Valle de la Luna | CLP 10.800 | Se cobra con una excursión de Sincro de CLP 40.000 |\n| Parque nacional de Rapa Nui | CLP 95.000 | Adulto extranjero |\n| Paquete de SIM prepago de Entel | CLP 5.000 | 10 GB y 250 minutos |",
+    "Comer fuera depende de la región: los platos y bebidas populares cuestan unos CLP 5.000 a 15.000 en el Valle Central, un plato principal CLP 12.000 a 20.000 en el norte, los platos CLP 10.000 a 25.000 en el sur y CLP 25.000 a 50.000 o más en Rapa Nui, donde la logística de la isla encarece todos los precios.",
+    "Para un viaje completo, nuestra [guía de costes del viaje](chile/chile-trip-cost) pone precio a diez días en Santiago y el Atacama para dos personas que comparten habitación: unos CLP 89.000 por persona al día en nivel económico, CLP 125.000 en gama media y CLP 297.000 en confort, con la habitación, o CLP 64.000, 84.000 y 98.000 sin ella. Los vuelos internacionales van aparte; el vuelo nacional a Calama está incluido."
+   ]
+  },
+  {
+   "title": "Propinas: el 10 % sugerido",
+   "paragraphs": [
+    "En Chile la propina viene impresa en la cuenta. Según la Ley 20.729 de 2014, todo restaurante, bar, pub, café y local similar con servicio de mesa debe sugerir una propina de al menos el 10 % en cada cuenta, escrita como un importe exacto en un documento aparte del comprobante tributario (la boleta). El cliente la paga a menos que diga que no quiere hacerlo.",
+    "Por eso, busca el importe sugerido en la cuenta antes de añadir nada por tu cuenta. Es voluntaria por ley: para no dejarla, dilo al pagar."
+   ]
+  },
+  {
+   "title": "Estafas, fraude con tarjetas y dónde denunciarlas",
+   "paragraphs": [
+    "El fraude con tarjetas, el fraude en cajeros y las estafas telefónicas son habituales en Chile, y también los robos por distracción en los que se derrama un líquido sobre la víctima. No respondas nunca a un mensaje de texto de un número desconocido ni abras sus enlaces.",
+    "La estafa más cara afecta a los viajeros en el aeropuerto de Santiago, donde conductores sin licencia han cobrado CLP 5.000.000 en lugar de CLP 50.000 en datáfonos cuyas pantallas no se podían leer. Paga un taxi oficial en un mostrador dentro de la terminal, como explica la [guía de transporte](chile/transport-chile), y en cualquier otro lugar lee el importe de la pantalla, ceros incluidos, antes de acercar la tarjeta o introducir el PIN.",
+    "Denuncia una tarjeta robada o un robo a Carabineros, la policía nacional, en el 133 o en la comisaría más cercana; la PDI, en el 134, se ocupa de los fraudes."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "¿Cuál es la moneda de Chile?",
-   "a": "El peso chileno, abreviado CLP."
+   "q": "¿Puedo pagar en dólares estadounidenses en Chile?",
+   "a": "Casi nunca: solo se puede comprar en dólares en ciertas tiendas de Santiago, aunque los dólares se cambian con facilidad en los bancos y las casas de cambio oficiales. La excepción que compensa es el hotel: un hotel inscrito no cobra el IVA del 19 % por una habitación pagada en moneda extranjera por un turista extranjero que muestre la TUM."
   },
   {
-   "q": "¿Para qué me sirve el dólar observado?",
-   "a": "Es una referencia para comparar. Tu banco o casa de cambio fija las condiciones de la transacción."
+   "q": "¿Se aceptan tarjetas en todo Chile?",
+   "a": "Casi. Puedes pagar sin efectivo casi en todas partes, salvo donde no hay señal móvil, aunque algunos restaurantes y tiendas pequeños fuera de Santiago pueden no aceptar tarjetas de crédito. El Metro de Santiago acepta tarjetas Visa y Mastercard sin contacto, también las extranjeras."
   },
   {
-   "q": "¿El bus del aeropuerto está incluido en la tarifa del Metro?",
-   "a": "Centropuerto publica su propio boleto. El transporte urbano usa el sistema de tarifas de Red."
+   "q": "¿Qué significa $12.000 en una etiqueta de precio chilena?",
+   "a": "Doce mil pesos chilenos, CLP 12.000: el signo de dólar representa los pesos y el punto separa los millares. Con el tipo del 1 de diciembre de 2026, son unos USD 11,59."
   },
   {
-   "q": "¿Dónde debo sacar efectivo?",
-   "a": "Prefiere un cajero en el interior de un banco o comercio abierto y tapa tu clave."
+   "q": "¿Aceptan los cajeros de Chile tarjetas extranjeras?",
+   "a": "Sí: la mayoría de los cajeros entregan pesos con una tarjeta de crédito o débito extranjera. Elige uno dentro de un banco o de una tienda, en horario de apertura."
+  },
+  {
+   "q": "¿Cuánta propina debo dejar en un restaurante chileno?",
+   "a": "La cuenta sugiere al menos el 10 %, porque la ley obliga a los restaurantes, bares y cafés a hacerlo. La pagas a menos que digas que no quieres hacerlo."
+  },
+  {
+   "q": "¿Cuánto dinero necesito al día en Chile?",
+   "a": "En nuestra ruta de diez días por Santiago y el Atacama, unos CLP 89.000 por persona al día en nivel económico, CLP 125.000 en gama media y CLP 297.000 en confort, con una habitación compartida y el vuelo nacional. La [guía de costes del viaje](chile/chile-trip-cost) los detalla."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Banco Central de Chile · Serie de referencia observada del mercado peso–dólar",
-   "supports": "Serie de referencia observada del mercado peso–dólar."
+   "label": "Banco Central de Chile · Indicadores diarios",
+   "supports": "Dólar observado CLP 1.034,97 y euro CLP 1.125,21 para el 1 de diciembre de 2026 (cifras tal como se usan en la guía de costes del viaje)."
   },
   {
-   "label": "Chile Travel · Moneda oficial y la diferencia entre una referencia y la cotización de un mostrador",
-   "supports": "Moneda oficial y la diferencia entre una referencia y la cotización de un mostrador."
+   "label": "Banco Central de Chile · Monedas extranjeras en pesos",
+   "supports": "Libra esterlina a CLP 1.348,32 en la lista diaria de monedas extranjeras."
   },
   {
-   "label": "Centropuerto · Paradas del bus al aeropuerto",
-   "supports": "Paradas del bus al aeropuerto, frecuencia, tiempos estimados de viaje por sentido y precios del boleto abierto."
+   "label": "Chile Travel · Moneda y costes",
+   "supports": "Peso chileno (CLP); billetes de 1.000, 2.000, 5.000, 10.000 y 20.000; monedas de 10, 50, 100 y 500; las casas de cambio y las tiendas pueden aplicar un tipo distinto de la referencia del Banco Central."
   },
   {
-   "label": "Red Movilidad · Precios de adulto del bus y del Metro/Tren Nos según horario, y condiciones de integración",
-   "supports": "Precios de adulto del bus y del Metro/Tren Nos según horario, y condiciones de integración."
+   "label": "Ascensores de Valparaíso · El Peral",
+   "supports": "Tarifa $200, los turistas extranjeros pagan $1.000 por viaje."
   },
   {
-   "label": "Ministerio Federal de Relaciones Exteriores de Alemania · Seguridad de tarjetas y cajeros automáticos",
-   "supports": "Seguridad de tarjetas y cajeros automáticos, delincuencia y peligros señalizados de minas."
+   "label": "Ministerio Federal de Asuntos Exteriores de Alemania · Consejos de viaje y seguridad para Chile",
+   "supports": "Pago sin efectivo casi en todas partes, salvo en zonas sin señal móvil; tarjetas de crédito limitadas solo en lugares más pequeños; efectivo en la mayoría de los cajeros con una tarjeta de crédito o débito; usar los cajeros solo en horario comercial; llevar solo el efectivo necesario para el día y no grandes sumas; fraude con tarjetas, estafas telefónicas y trucos de distracción habituales; nivel de precios relativamente alto; efectivo por encima de USD 10.000 declarado en la aduana."
   },
   {
-   "label": "Gobierno de Canadá · Nivel de riesgo nacional",
-   "supports": "Nivel de riesgo nacional, seguridad regional, dinero, transporte y riesgos ambientales."
+   "label": "Gobierno de Canadá · Consejos de viaje para Chile",
+   "supports": "Algunos restaurantes y tiendas pequeños fuera de Santiago pueden no aceptar tarjetas de crédito; dólares estadounidenses que se cambian con facilidad en bancos y casas de cambio oficiales, compras en dólares solo en ciertas tiendas de Santiago; fraude con tarjetas y cajeros; cajeros en zonas públicas o dentro de un banco o un negocio; comprobar el importe en el datáfono; evitar datáfonos irregulares; estafas telefónicas frecuentes. La tarjeta de turista debe conservarse y presentarse en inmigración a la salida. No responder nunca a mensajes de texto de números desconocidos ni hacer clic en sus enlaces."
   },
   {
-   "label": "Servicio de Impuestos Internos · Exención del IVA para el alojamiento de turistas extranjeros",
-   "supports": "Condiciones en que los hoteles inscritos tratan el alojamiento pagado en moneda extranjera por turistas extranjeros no residentes como una exportación exenta de IVA."
+   "label": "France Diplomatie · Consejos de seguridad para Chile",
+   "supports": "Dejar tarjetas, efectivo, documentos de identidad y billetes en la caja fuerte del hotel; no perder nunca de vista la tarjeta bancaria en restaurantes y tiendas pequeñas; vigilancia especial al salir de las casas de cambio y de los cajeros automáticos."
   },
   {
-   "label": "Red Movilidad · Tarjetas sin contacto para las tarifas de tren de adultos",
-   "supports": "Pago con Visa o Mastercard en el Metro de Santiago y en Tren Nos, incluidas las tarjetas emitidas en el extranjero."
+   "label": "FCDO del Reino Unido · Seguridad",
+   "supports": "Los atracadores se fijan en las personas que llevan grandes cantidades de dinero, por ejemplo al salir de cajeros o casas de cambio; taxistas sin licencia del aeropuerto que cobran CLP 5.000.000 en lugar de CLP 50.000 en datáfonos ilegibles; pagar en las casetas de taxis oficiales."
+  },
+  {
+   "label": "Red Movilidad · Tarifas",
+   "supports": "Tarifas del Metro CLP 735, 815 y 895 según la franja horaria; buses con una tarjeta bip! o un código QR de la aplicación Red."
+  },
+  {
+   "label": "Red Movilidad · Tarjetas sin contacto en el Metro",
+   "supports": "Pago sin contacto con Visa y Mastercard en los torniquetes del Metro y el Tren Nos, incluidas las tarjetas emitidas en el extranjero."
+  },
+  {
+   "label": "Red Movilidad · Tarjeta bip!",
+   "supports": "Tarjetas bip! vendidas y recargadas en las taquillas del Metro."
+  },
+  {
+   "label": "Centropuerto · Horario y tarifas del bus del aeropuerto",
+   "supports": "CLP 2.500 en un sentido y CLP 4.300 de ida y vuelta."
+  },
+  {
+   "label": "Servicio Nacional de Aduanas · Viajeros",
+   "supports": "Declaración de efectivo o valores por encima de USD 10.000 al entrar en Chile o salir de él."
+  },
+  {
+   "label": "CONAF · Parque Nacional Torres del Paine",
+   "supports": "Señal de telefonía móvil solo en Villa Monzino (Movistar); teléfono fijo público en Villa Monzino."
+  },
+  {
+   "label": "Turisur · Tarifas y cargos de Puerto Pañuelo",
+   "supports": "Entrada al parque nacional Nahuel Huapi ARS 35.000 para extranjeros; tasa de embarque ARS 7.600; ambas se pagan solo en Puerto Pañuelo."
+  },
+  {
+   "label": "SII · IVA y servicios hoteleros para turistas extranjeros",
+   "supports": "Los hoteles que reciben moneda extranjera por servicios a turistas extranjeros sin domicilio ni residencia en Chile pueden tratarlos como exportaciones, exentas de IVA."
+  },
+  {
+   "label": "Hostal Forestal (Santiago) · Cómo aplica un hotel la exención del IVA",
+   "supports": "Los turistas extranjeros que pagan en dólares están exentos del IVA del 19 %; solo para extranjeros no residentes en Chile, mostrando la Tarjeta Única Migratoria (TUM)."
+  },
+  {
+   "label": "SERMIG · Estancia temporal y la TUM emitida por la PDI",
+   "supports": "La Tarjeta Única Migratoria (TUM) la entrega la Policía de Investigaciones (PDI) a la entrada y registra la estancia permitida."
+  },
+  {
+   "label": "PDI a través de ChileAtiende · Duplicado de la tarjeta de turista",
+   "supports": "Duplicado gratuito de la tarjeta de turista solicitado en línea."
+  },
+  {
+   "label": "FlixBus Chile · De Santiago a Valparaíso",
+   "supports": "Desde CLP 3.999 en un sentido (5 de diciembre de 2026)."
+  },
+  {
+   "label": "Museo Chileno de Arte Precolombino · Entradas",
+   "supports": "Turistas extranjeros CLP 12.000."
+  },
+  {
+   "label": "Sky Costanera · Tarifas",
+   "supports": "Adulto (13 años o más) CLP 25.000; tarifa de atardecer CLP 30.000."
+  },
+  {
+   "label": "SKY Airline · De Santiago a Calama",
+   "supports": "Ida y vuelta con tarifa Basic CLP 83.980 para el 16-20 de diciembre de 2026 (2 de diciembre de 2026), la tarifa que usa nuestra guía de costes del viaje."
+  },
+  {
+   "label": "Transfer Pampa · Traslados Calama-San Pedro",
+   "supports": "CLP 17.900 en un sentido y CLP 34.000 de ida y vuelta por persona."
+  },
+  {
+   "label": "Sincro Atacama · Excursión al Valle de la Luna",
+   "supports": "Excursión CLP 40.000 más CLP 10.800 de entrada que se cobra junto con la excursión."
+  },
+  {
+   "label": "Tienda de entradas del Parque Nacional Rapa Nui (tur.com) · Precios para extranjeros",
+   "supports": "Entrada de adulto extranjero CLP 95.000 en los datos de la página."
+  },
+  {
+   "label": "Entel Chile · Ofertas prepago",
+   "supports": "10 GB y 250 minutos por CLP 5.000."
+  },
+  {
+   "label": "Chile Travel · Cocina típica por región",
+   "supports": "Precios estimados: platos principales del norte CLP 12.000-20.000; platos y bebidas populares del Valle Central CLP 5.000-15.000; platos del sur CLP 10.000-25.000; platos de Rapa Nui CLP 25.000-50.000 o más por la logística de la isla."
+  },
+  {
+   "label": "Dirección del Trabajo · Propinas en restaurantes",
+   "supports": "Ley 20.729 del 4 de marzo de 2014: los establecimientos con servicio de camareros (restaurantes, pubs, bares, cafés, discotecas, fondas y similares) deben sugerir una propina de al menos el 10 % en cada cuenta como un importe preciso en un documento aparte del comprobante tributario; el cliente la paga a menos que indique lo contrario."
+  },
+  {
+   "label": "Chile Travel · Precauciones de seguridad",
+   "supports": "133 para Carabineros de Chile en cualquier emergencia en un lugar público, o la comisaría más cercana; 134 para la PDI, en caso de fraude y otros delitos específicos."
+  },
+  {
+   "label": "Chile Travel · Ruta del funicular de Valparaíso",
+   "supports": "Lleva efectivo para pagar los funiculares, porque muchos no aceptan tarjetas."
+  },
+  {
+   "label": "Funicular Santiago · Pago",
+   "supports": "Entradas en línea con tarjeta de crédito o débito, o en la taquilla con tarjeta de crédito, débito o efectivo en pesos chilenos."
+  },
+  {
+   "label": "Naviera Cruz del Sur · Travesía Pargua-Chacao",
+   "supports": "Formas de pago: efectivo y tarjetas."
+  },
+  {
+   "label": "Mahinatur · Alquiler de coches en Rapa Nui",
+   "supports": "Pago por Webpay, PayPal o transferencia electrónica; se necesita la entrada del parque para entrar en el parque nacional."
   }
  ],
  "airport": {
@@ -104,27 +259,25 @@
  },
  "photos": {
   "money-chile-1": {
-   "alt": "La fachada de arcos del Mercado Central de Santiago",
-   "caption": "La fachada de arcos del Mercado Central de Santiago."
+   "alt": "La fachada con arcos del Mercado Central de Santiago",
+   "caption": "La fachada con arcos del Mercado Central de Santiago."
   },
   "money-chile-2": {
-   "alt": "Andenes en la estación de Metro Villa Frei de Santiago",
-   "caption": "Andenes en la estación de Metro Villa Frei de Santiago."
+   "alt": "Andenes de la estación de Metro Villa Frei, en Santiago",
+   "caption": "Andenes de la estación de Metro Villa Frei, en Santiago."
   },
   "money-chile-3": {
-   "alt": "Una casa esquina en el cerro Alegre de Valparaíso",
-   "caption": "Una casa esquina en el cerro Alegre de Valparaíso."
+   "alt": "Una casa de esquina en el cerro Alegre, en Valparaíso",
+   "caption": "Una casa de esquina en el cerro Alegre, en Valparaíso."
   },
   "money-chile-4": {
-   "alt": "Botes junto al agua en Angelmó, Puerto Montt",
-   "caption": "Botes junto al agua en Angelmó, Puerto Montt."
+   "alt": "Barcos junto al agua en Angelmó, Puerto Montt",
+   "caption": "Barcos junto al agua en Angelmó, Puerto Montt."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }

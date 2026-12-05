@@ -1,162 +1,333 @@
 {
  "lang": "es",
  "source": "transport-chile",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Transporte en Chile",
  "province": "Chile",
- "title": "Transporte en Chile: el aeropuerto de Santiago, Calama y la Patagonia",
- "description": "Elige una parada del bus del aeropuerto de Santiago, calcula una combinación con el Metro y considera el camino después de volar a Calama, Puerto Natales o Punta Arenas.",
- "searchIntent": "Elige una parada del bus del aeropuerto de Santiago, calcula una combinación con el Metro y considera el camino después de volar a Calama, Puerto Natales o Punta Arenas.",
- "intro": "El aeropuerto más cercano en un mapa puede pertenecer a una ciudad distinta de la que figura en la confirmación de tu hotel. Calama atiende el oasis de San Pedro. Punta Arenas puede servir para un viaje que empieza en Puerto Natales. Calcula el costo del traslado por carretera además del vuelo.",
- "answer": "Desde el aeropuerto de Santiago, Centropuerto publica CLP 2.500 solo ida o CLP 4.300 ida y vuelta. Elige Pajaritos para un tramo más corto desde el aeropuerto o República para una parada más adentro de la ciudad. Para llegar a San Pedro, vuela a Calama y considera un traslado por carretera de 100 km. Para llegar a Torres del Paine, haz coincidir las fechas del parque con las fechas de apertura del aeródromo.",
- "duration": "De un traslado urbano a un día completo de viaje interurbano",
- "base": "Santiago, Calama y Puerto Natales",
- "season": "Revisa el calendario de la pista para un viaje vía Puerto Natales.",
+ "title": "Transporte en Chile: aeropuerto de Santiago, buses, vuelos y conducción",
+ "description": "Muévete por Chile: bus y Metro desde el aeropuerto de Santiago, buses a Valparaíso, vuelos a Calama, Puerto Montt y Punta Arenas con tarifas y equipaje, y conducción.",
+ "searchIntent": "Muévete por Chile: el bus del aeropuerto de Santiago y el Metro, los buses a Valparaíso, los vuelos a Calama, Puerto Montt y Punta Arenas con sus tarifas y su equipaje, y las normas para conducir.",
+ "intro": "Chile es largo y angosto: por carretera, Santiago está a unos 1.039 km de Puerto Montt y a unos 1.560 km de Calama. En la capital y hasta la costa, el Metro y los buses hacen el trabajo a bajo precio; para el desierto, los lagos, la Patagonia y Rapa Nui se vuela, y el último tramo se hace en shuttle, bus o auto de alquiler.",
+ "answer": "Desde el aeropuerto de Santiago, toma el bus Centropuerto hasta una parada de la Línea 1 del Metro por **CLP 2.500** el trayecto de ida, o paga por adelantado un taxi oficial en los mostradores después de recoger el equipaje. A Valparaíso se va en bus, unas dos horas, y todo lo que queda más lejos se vuela: a Calama para San Pedro de Atacama, y luego la van compartida de Transfer Pampa por **CLP 17.900** el trayecto de ida; a Puerto Montt para los lagos y Chiloé; a Punta Arenas, o a Puerto Natales en sus días de apertura, para Torres del Paine. Reserva primero los vuelos y después los traslados que dependen de sus horarios.",
+ "duration": "Desde un traslado urbano hasta un día entero de viaje",
+ "base": "Santiago, Calama, Puerto Montt y Punta Arenas",
+ "season": "Todo el año; el aeródromo de Puerto Natales solo abre en días fijos de enero a marzo de 2027.",
  "keywords": [
   "Transporte en Chile",
-  "Viajar a Chile",
-  "Santiago, Calama y Puerto Natales"
+  "bus del aeropuerto de Santiago",
+  "vuelos nacionales Chile",
+  "de Calama a San Pedro de Atacama",
+  "bus de Punta Arenas a Puerto Natales"
  ],
  "sections": [
   {
-   "title": "Elige la parada del aeropuerto según el sentido",
+   "title": "Vuela en los tramos largos, toma el bus en los cortos",
    "paragraphs": [
-    "Desde la terminal internacional T2, Centropuerto calcula 16 minutos hasta Pajaritos y 48 minutos hasta República. Hacia el aeropuerto indica unos 26 minutos desde Pajaritos o 45 desde República hasta la T2. La salida desde la ciudad es en Echaurren 16, cerca de República, en reemplazo de Los Héroes."
+    "La distancia decide el transporte. Los buses más rápidos de FlixBus tardan 13 horas 20 minutos de Santiago a Puerto Montt y 21 horas 40 minutos a Calama; los vuelos tardan alrededor de 1 hora 45 minutos y 2 horas. Por eso conviene tomar un bus para Valparaíso, un vuelo para el desierto y el sur, y un shuttle, un bus local o un auto de alquiler para el último tramo.",
+    "Los tramos principales de un primer viaje, con el tiempo programado más rápido y una tarifa tomada de la página del propio operador:",
+    "| Tramo | Cómo | Tiempo | Tarifa |\n| --- | --- | --- | --- |\n| Del aeropuerto de Santiago a la ciudad | Bus Centropuerto | De 16 a 48 minutos | CLP 2.500 el trayecto de ida |\n| De Santiago a Valparaíso | Bus desde Pajaritos o Alameda | De 1 hora 29 minutos a unas 2 horas | CLP 3.999 el trayecto de ida (FlixBus) |\n| De Santiago a Calama | Vuelo con LATAM, SKY o JetSMART | Unas 2 horas | CLP 83.980 ida y vuelta (SKY Basic, del 16 al 20 de diciembre de 2026) |\n| Del aeropuerto de Calama a San Pedro de Atacama | Van compartida de Transfer Pampa | Unas 1 hora 15 minutos | CLP 17.900 el trayecto de ida |\n| Del aeropuerto de Punta Arenas a Puerto Natales | Bus de Bus-Sur | 3 horas 15 minutos | CLP 11.000 el trayecto de ida |"
    ]
   },
   {
-   "title": "Combinaciones con el Metro en Santiago",
+   "title": "Llegada al aeropuerto de Santiago: el bus, los taxis oficiales y las vans compartidas",
    "paragraphs": [
-    "La tarifa de adulto del Metro y de Tren Nos es de CLP 735 en la banda baja, CLP 815 en horario valle y CLP 895 en horario punta. La tarifa regular de adulto del bus urbano es de CLP 795. Usa una tarjeta bip! o un código QR aceptado. Red permite hasta dos combinaciones en dos horas desde el primer viaje, en el mismo sentido, sin repetir el recorrido de un bus. El bus del aeropuerto tiene una tarifa aparte."
+    "El aeropuerto Arturo Merino Benítez está a 17 km del centro de Santiago. Los vuelos internacionales usan el Terminal 2 (T2) y los nacionales el Terminal 1 (T1). Después de recoger el equipaje, los mostradores de transporte autorizado están en la salida del T2: los buses, las vans compartidas y los taxis que se venden allí están regulados y supervisados por el aeropuerto.",
+    "El modo más barato de llegar a la ciudad es Centropuerto, el bus oficial del aeropuerto. De día sale de ambos terminales cada 7 a 8 minutos hacia Pajaritos, a unos 16 minutos del T2, y cada 10 minutos hacia USACH por Terminal Alameda (unos 34 minutos), Estación Central (unos 40) y Metro República (unos 48). Todas las paradas están junto a la Línea 1 del Metro, y los buses circulan durante la noche, con menos frecuencia. El billete abierto sigue siendo válido durante 90 días: CLP 2.500 solo ida o CLP 4.300 ida y vuelta. Para volver al aeropuerto, sube en Echaurren 16, junto a Metro República, a unos 45 minutos del T2, o en Pajaritos. TurBus Aeropuerto opera el otro bus oficial, desde su Terminal Alameda.",
+    "Si prefieres un taxi, usa las dos categorías oficiales del aeropuerto, Taxi Básico Oficial y Taxi Turismo Oficial: pagas en un mostrador dentro del terminal antes del viaje, no se cobra nada más en el auto, y subes en una zona reservada para vehículos acreditados. Transvip, Cabify y WeTransport venden los minibuses oficiales, compartidos o privados. En el hall de llegadas trabajan personas vestidas como conductores autorizados, con credenciales de aspecto oficial y listas de precios, y conductores sin licencia han cobrado CLP 5.000.000 en lugar de CLP 50.000 en lectores de tarjetas cuyas pantallas no se podían leer: nunca subas a un auto que no hayas pagado dentro del edificio."
    ]
   },
   {
-   "title": "De Santiago al puerto de Valparaíso",
+   "title": "Moverse por Santiago: el Metro, los buses y los taxis",
    "paragraphs": [
-    "FlixBus llega a la parada Pajaritos de Santiago y al Terminal Rodoviario de Valparaíso. Las tarifas en la ruta Santiago–Valparaíso parten en CLP 4.199. El viaje más corto anunciado dura 1 hora y 29 minutos, y la ruta más corta mide 113 km. Transantin indica unas dos horas como duración promedio del viaje. Usa la parada que figura en tu boleto."
+    "El Metro es la forma más rápida de recorrer la capital. Funciona de 06:00 a 23:00 los días laborables, desde las 06:30 los sábados y desde las 07:30 los domingos y festivos, y la tarifa depende de la hora: CLP 895 en las horas punta de los días laborables (de 07:00 a 08:59 y de 18:00 a 19:59), CLP 815 en la mitad del día (de 09:00 a 17:59 y de 20:00 a 20:44) y todo el día los fines de semana, y CLP 735 temprano y tarde en los días laborables (de 06:00 a 06:59 y de 20:45 a 23:00). Un bus rojo cuesta CLP 795 a cualquier hora. Una tarifa cubre hasta dos combinaciones dentro de los 120 minutos posteriores al primer viaje, en el mismo sentido y sin repetir una línea de bus.",
+    "En los torniquetes del Metro puedes acercar una tarjeta Visa o Mastercard sin contacto, incluidas las emitidas en el extranjero, la forma más sencilla de pagar en una estadía corta. Los buses aceptan la tarjeta bip! o un código QR de la app Red. Compra y carga una tarjeta bip! en las boleterías del Metro, desde CLP 1.000 hasta CLP 25.500 por vez.",
+    "Los carteristas actúan en el Metro y en los terminales de buses, a menudo en parejas, y uno de ellos provoca la distracción. Después del anochecer, un auto reservado es mejor que un taxi parado en la calle: Canadá aconseja usar empresas de taxi de confianza o aplicaciones de transporte, y la app de Cabify en Santiago incluye una categoría Cabify Taxi que cobra las tarifas base reguladas por el Ministerio de Transportes."
    ]
   },
   {
-   "title": "Del aeropuerto de Calama a San Pedro",
+   "title": "Buses entre ciudades, a Mendoza y el único tren hacia el sur",
    "paragraphs": [
-    "LATAM vende Santiago–Calama y Calama–Santiago. Revisa los dos tramos de vuelo por separado y haz coincidir tu recogida en Calama con la llegada real. Desde el Aeropuerto El Loa, la Ruta 23 lleva a San Pedro. En el regreso, sal del oasis con tiempo suficiente para el trayecto por carretera y los trámites del aeropuerto.",
-    "Transfer Pampa cobra CLP 17.900 por persona solo ida o CLP 34.000 ida y vuelta por su traslado compartido entre el aeropuerto de Calama y San Pedro. Para los vuelos que llegan desde las 21:15 hasta poco antes de las 06:25, el operador ofrece solo traslados privados, según disponibilidad. Envía los datos del vuelo con tu solicitud y espera a que el operador te confirme un cupo."
+    "Los terminales de buses de Santiago se alinean a lo largo de la Alameda (Avenida Libertador Bernardo O'Higgins): Terminal Alameda, en el número 3570, para la mayor parte del país; el terminal Santiago (antes Terminal Sur) para el sur y la costa; y San Borja (antes Terminal Norte) y Los Héroes para el norte. Cruz del Sur, que une Santiago con Chiloé desde 1958, opera buses de dos pisos desde su propio andén en Los Héroes hasta Puerto Montt, Ancud y Castro, y vende pasajes en sus propios terminales de la isla. FlixBus también para en Pajaritos, Avenida Los Pajaritos 3820, junto a la estación de Metro y a una parada de Centropuerto, el punto de partida más cómodo para ir a Valparaíso directamente desde el aeropuerto.",
+    "Los buses a Valparaíso salen de Pajaritos y de Alameda durante todo el día. FlixBus va de Pajaritos al Terminal Rodoviario de Valparaíso desde CLP 3.999, en el mejor de los casos 1 hora 29 minutos; calcula casi dos horas. Compra en el sitio web o la app del operador, o en el mostrador de su terminal. La [guía de Valparaíso](chile/valparaiso) explica los ascensores y las colinas al otro lado.",
+    "Los buses nocturnos cuestan una noche y casi un día entero: el servicio más rápido de FlixBus entre Santiago y Puerto Varas tarda 12 horas 50 minutos, desde CLP 26.299, y el de Santiago a Calama, como mínimo 21 horas 40 minutos, desde CLP 37.099. A los pasajeros les roban mientras duermen en los buses interurbanos, sobre todo en las rutas desde Calama, así que no dejes el equipaje de mano en el portaequipajes superior, como aconseja Alemania.",
+    "También hay buses que cruzan los Andes hasta Mendoza, en Argentina, por el paso Los Libertadores, a 3.220 metros de altura en la Ruta 60. Andesmar y Buses Ahumada operan la ruta; los asientos semi-cama de Andesmar se reclinan hasta 140° y los ejecutivo hasta 160°, y Buses Ahumada admite dos maletas de 23 kg en la bodega y reembolsa un pasaje hasta 4 horas antes de la salida con un cargo del 10 %. La nieve puede cerrar el paso en invierno sin fecha fijada de reapertura; la [guía de entrada](chile/entry-chile) explica la frontera.",
+    "El único tren de larga distancia de Chile sale de Estación Central, en la Línea 1 del Metro, hacia Chillán, unos 400 km al sur, en unas 4 horas 40 minutos, con paradas en Rancagua, Talca y Linares: es útil para los valles centrales, pero no para las rutas de nuestras guías. Alrededor de Valparaíso, el tren Limache–Puerto une el puerto con Viña del Mar. EFE, la empresa estatal de ferrocarriles, vende los pasajes."
    ]
   },
   {
-   "title": "Las puertas de entrada del sur",
+   "title": "Vuelos nacionales: tarifas, equipaje y Rapa Nui",
    "paragraphs": [
-    "El aeropuerto de Puerto Montt sirve a Puerto Varas y Frutillar por carretera. SKY publica tarifas Santiago–Puerto Natales para todos los meses desde noviembre de 2026 hasta julio de 2027. Si no, vuela a Punta Arenas y toma la Ruta 9 hacia Natales. Para Chiloé, distingue entre volar a Castro y aterrizar en Puerto Montt para seguir por carretera y ferry.",
-    "Las obras de conservación y mejora restringen los vuelos a Puerto Natales del 1 de enero al 31 de marzo de 2027. El aeródromo abre todos los días del 1 al 10 de enero y después en fechas seleccionadas, de viernes a domingo o de sábado a domingo. Por ejemplo, cierra del 29 al 31 de marzo. En una fecha de cierre, vuela vía Punta Arenas. La página de reservas de una aerolínea puede seguir mostrando vuelos en una fecha cerrada, así que haz coincidir cualquier vuelo a Natales con los días de apertura publicados."
+    "LATAM, SKY y JetSMART cubren las rutas principales desde Santiago, y las tres vuelan a Calama. SKY publica un calendario de tarifas para cada ruta y fija el precio de cada par de fechas por separado: nuestra [guía de costos del viaje](chile/chile-trip-cost) calcula un pasaje Basic de ida y vuelta a Calama, con salida el 16 y regreso el 20 de diciembre de 2026, en CLP 83.980. Las guías de destino dan las tarifas para Puerto Montt, Castro y Punta Arenas.",
+    "La tarifa Basic incluye únicamente un bolso personal pequeño. En los vuelos nacionales, un bolso de cabina de hasta 25 x 35 x 55 cm cuesta desde USD 16 si se añade al reservar, y la primera maleta facturada de 23 kg, desde USD 22 al reservar o USD 39 en el aeropuerto. De diciembre a febrero, reserva los vuelos antes que las habitaciones y los traslados que dependen de sus horarios.",
+    "El aeródromo de Puerto Natales, a 15 minutos de la ciudad y el más cercano a Torres del Paine, solo tiene operaciones parciales del 1 de enero al 31 de marzo de 2027. Funciona con normalidad del 1 al 10 de enero, y después sobre todo los fines de semana, y está cerrado a los vuelos comerciales los demás días; la [guía de Torres del Paine](chile/puerto-natales-and-torres-del-paine) incluye el calendario. La página de reservas de una aerolínea puede seguir mostrando un vuelo en una fecha de cierre, así que haz coincidir los dos tramos con el calendario, o vuela a Punta Arenas, que funciona con normalidad todo el año.",
+    "A Rapa Nui se llega únicamente en un vuelo directo desde Santiago al aeropuerto de Mataveri, a 5 horas 30 minutos. Rellena el formulario de ingreso a la isla (FUI) en las 48 horas previas al vuelo y lleva un pasaje de regreso dentro de 30 días y una reserva de alojamiento registrada; la [guía de entrada](chile/entry-chile) enumera los documentos. En la isla te mueves con un tour o con un auto de alquiler: el Suzuki Jimny 4x4 de Mahinatur cuesta CLP 80.000 por 24 horas, y en Rapa Nui no hay seguro de auto disponible, de modo que cualquier daño lo pagas tú."
+   ]
+  },
+  {
+   "title": "San Pedro de Atacama: el camino desde Calama y un auto para el desierto",
+   "paragraphs": [
+    "San Pedro no tiene aeropuerto propio. Vuela al aeropuerto El Loa, en Calama, a 100 km por la Ruta 23. Las vans compartidas de Transfer Pampa reciben a los pasajeros después de recoger el equipaje, donde muestras la reserva en su mostrador, y te dejan en tu alojamiento en alrededor de 1 hora 15 minutos, por CLP 17.900 el trayecto de ida o CLP 34.000 ida y vuelta por persona, con un artículo de mano y otro bulto por persona. Para las llegadas desde las 21:15 hasta antes de las 06:25 el servicio compartido no funciona, solo hay transporte privado a pedido, así que elige un vuelo que aterrice dentro del horario. En el regreso, la van sale de San Pedro 3 horas 30 minutos antes de un vuelo nacional y 5 horas antes de uno internacional.",
+    "Los robos en el aeropuerto y en el terminal de buses de Calama han aumentado mucho: mantén el equipaje en tus manos hasta que esté dentro de la van.",
+    "Un auto te permite organizar el desierto a tu propio ritmo: el Valle de la Luna está a 15 km del pueblo, y los géiseres del Tatio a 80 km por la Ruta B-245, de ripio, a alrededor de 1 hora 30 minutos. En KAYAK, los autos pequeños en el aeropuerto de Calama cuestan en promedio unos USD 31 al día y los SUV unos USD 46. El mal agudo de montaña puede hacer que un conductor pierda de pronto el control, así que pasa uno o dos días en San Pedro antes de subir en auto a los géiseres. La [guía de San Pedro](chile/san-pedro-de-atacama) enumera las entradas a los parques que conviene comprar con antelación."
+   ]
+  },
+  {
+   "title": "Los lagos, Chiloé y la Patagonia",
+   "paragraphs": [
+    "El aeropuerto El Tepual de Puerto Montt (PMC) es la puerta de entrada a la Región de los Lagos y a Chiloé. Puerto Varas está a 22 km, a unos 30 minutos en bus o en auto, y Frutillar a 40 km; la [guía de los lagos](chile/puerto-varas-and-frutillar) explica los barcos y el cruce a Bariloche.",
+    "Para Chiloé, vuela directo al aeropuerto de Mocopulli, en Castro, a unas 2 horas de Santiago, o aterriza en Puerto Montt y sigue por carretera hasta Pargua, desde donde los transbordadores cruzan el canal de Chacao hacia la isla las 24 horas, todos los días del año; un auto cuesta CLP 16.000 por cruce. Un auto de alquiler facilita mucho visitar las iglesias de madera y el parque nacional; la [guía de Chiloé](chile/chiloe) explica los buses y los tours de la isla. Más allá de la isla, los transbordadores de Naviera Austral zarpan de Puerto Montt, Castro y Quellón hacia Chaitén, donde comienza la Carretera Austral.",
+    "Para Torres del Paine, el aeropuerto de Punta Arenas (PUQ), a 20 km de la ciudad, tiene vuelos directos desde Santiago. Los buses de Bus-Sur a Puerto Natales paran en el aeropuerto en cada salida: 3 horas 15 minutos, desde CLP 11.000. De septiembre a abril salen de Punta Arenas desde las 07:00 hasta las 21:00 (el de las 21:00 desde octubre), y de mayo a agosto hasta las 19:00; si aterrizas después del último, necesitarás una noche en Punta Arenas, para la cual nuestra [guía de dónde alojarse](chile/where-to-stay-chile) nombra tres hoteles.",
+    "Desde Puerto Natales, los buses del parque de Bus-Sur circulan de septiembre a abril: el de las 07:00 llega a Laguna Amarga, la entrada principal, hacia las 09:00 y al muelle del catamarán de Pudeto hacia las 10:00, y el último regreso sale de Laguna Amarga a las 20:15. Un tramo cuesta CLP 18.000, o CLP 30.000 hacia o desde el sector Grey."
+   ]
+  },
+  {
+   "title": "Conducir en Chile: licencias, normas y riesgos en la carretera",
+   "paragraphs": [
+    "Un auto de alquiler conviene mucho más para el desierto, los lagos y Chiloé que para Santiago, donde los autos pequeños en el aeropuerto cuestan en promedio unos USD 25 al día en KAYAK. Una licencia británica con foto es válida durante 3 meses y una licencia canadiense hasta 90 días, aunque Canadá también aconseja llevar un Permiso Internacional de Conducir. El conductor debe llevar el pasaporte y la tarjeta de turista o el sello de entrada.",
+    "Chile tiene tolerancia cero con conducir bajo los efectos del alcohol, que se castiga con suspensión de la licencia, multas y detención, y está prohibido girar a la derecha con la luz roja a menos que una señal lo permita. La velocidad y el cansancio de los conductores causan graves accidentes de autos y buses, sobre todo en las largas carreteras del norte.",
+    "Los autos de alquiler son un blanco en Santiago y Valparaíso: los ladrones pinchan un neumático, a menudo en los semáforos, y roban a los ocupantes que bajan a mirar, y se fuerzan los autos estacionados en miradores y estaciones de servicio. Después de un pinchazo, Francia aconseja quedarse en el auto, llamar a la empresa de alquiler y rechazar la ayuda de desconocidos.",
+    "Cerca de las fronteras con Perú, Bolivia y Argentina, quédate en los caminos señalizados: la mayoría de los campos minados están cercados y señalizados, pero algunas señales son antiguas. Los pasos de los Andes hacia Argentina cierran con el mal tiempo del invierno, de junio a septiembre, y un auto de alquiler necesita el permiso por escrito de la empresa para cruzar, que Canadá aconseja pedir con tres a cinco días de anticipación; nuestra [guía de entrada](chile/entry-chile) enumera los pasos."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "¿El mismo bus del aeropuerto para en ambas terminales de Santiago?",
-   "a": "Sí. Centropuerto atiende tanto la terminal nacional (T1) como la internacional (T2). Los tiempos anteriores son desde la T2."
+   "q": "¿Cómo llego del aeropuerto de Santiago al centro de la ciudad?",
+   "a": "Toma el bus Centropuerto, CLP 2.500 solo ida: unos 16 minutos hasta Pajaritos o 48 hasta Metro República, ambos en la Línea 1. Si prefieres un taxi, paga en un mostrador oficial dentro del terminal."
   },
   {
-   "q": "¿Puedo tomar el Metro de Santiago directamente desde la terminal?",
-   "a": "Estos trayectos del aeropuerto usan un bus aparte antes de combinar con la Línea 1 en una parada de la ciudad."
+   "q": "¿Puedo pagar el Metro de Santiago con una tarjeta bancaria?",
+   "a": "Sí. Los torniquetes del Metro aceptan tarjetas Visa y Mastercard sin contacto, incluidas las emitidas en el extranjero. Los buses requieren una tarjeta bip! o un código QR de la app Red."
   },
   {
-   "q": "¿Calama es la base para las excursiones al desierto?",
-   "a": "Reserva un traslado por carretera a San Pedro si tu excursión sale desde el oasis."
+   "q": "¿Conviene ir a San Pedro de Atacama en bus o en avión?",
+   "a": "En avión. De Santiago a Calama se tarda unas 2 horas, y luego la van de Transfer Pampa alrededor de 1 hora 15 minutos; el bus más rápido tarda 21 horas 40 minutos."
   },
   {
-   "q": "¿Necesito un auto para llegar a Natales desde Punta Arenas?",
-   "a": "Los buses interurbanos también conectan las dos ciudades. Haz coincidir el horario real con tu llegada antes de reservar."
+   "q": "¿Cómo llego a Torres del Paine de enero a marzo de 2027?",
+   "a": "Vuela a Puerto Natales solo en sus días de apertura, del 1 al 10 de enero y después sobre todo los fines de semana. Si no, vuela a Punta Arenas y toma Bus-Sur desde el aeropuerto, 3 horas 15 minutos, y luego el bus del parque de las 07:00."
+  },
+  {
+   "q": "¿Hay tren de Santiago al sur de Chile?",
+   "a": "Solo hasta Chillán, a unas 4 horas 40 minutos de Estación Central. Para los lagos, Chiloé y la Patagonia, hay que volar."
+  },
+  {
+   "q": "¿Necesito un Permiso Internacional de Conducir en Chile?",
+   "a": "Para una estadía corta se acepta tu licencia de origen: 3 meses con una licencia británica con foto y 90 días con una canadiense. Canadá aun así aconseja llevar un Permiso Internacional de Conducir."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Centropuerto · Paradas del bus al aeropuerto",
-   "supports": "Paradas del bus al aeropuerto, frecuencia, tiempos estimados de viaje por sentido y precios del boleto abierto."
+   "label": "FlixBus Chile · De Santiago a Puerto Montt",
+   "supports": "Unos 1.039 km, mínimo 13 horas 20 minutos, desde CLP 22.599; salidas desde el Terminal San Borja y el Terminal Sur."
   },
   {
-   "label": "Centropuerto · Reemplazo del punto de salida de Los Héroes por República",
-   "supports": "Reemplazo del punto de salida de Los Héroes por República."
+   "label": "FlixBus Chile · De Santiago a Puerto Varas",
+   "supports": "Unos 1.021 km, mínimo 12 horas 50 minutos, desde CLP 26.299, primera salida habitualmente hacia las 18:20."
   },
   {
-   "label": "Red Movilidad · Precios de adulto del bus y del Metro/Tren Nos según horario, y condiciones de integración",
-   "supports": "Precios de adulto del bus y del Metro/Tren Nos según horario, y condiciones de integración."
+   "label": "FlixBus Chile · De Santiago a Calama",
+   "supports": "Unos 1.560 km, mínimo 21 horas 40 minutos, desde CLP 37.099."
   },
   {
-   "label": "LATAM Chile · Tarifa inicial Santiago–Calama en pesos chilenos",
-   "supports": "Tarifa inicial Santiago–Calama en pesos chilenos."
+   "label": "FlixBus Chile · De Santiago a Valparaíso",
+   "supports": "De Santiago (Pajaritos, Av. Los Pajaritos 3820, Maipú, junto a la estación de Metro) al Terminal Rodoviario de Valparaíso; mínimo 1 hora 29 minutos; desde CLP 3.999 (5 de diciembre de 2026); pasajes en el sitio web, en la app o en los puntos de venta autorizados."
   },
   {
-   "label": "LATAM Chile · Tarifa inicial Calama–Santiago en pesos chilenos",
-   "supports": "Tarifa inicial Calama–Santiago en pesos chilenos."
+   "label": "Chile Travel · Valparaíso",
+   "supports": "Buses desde los terminales de Alameda y Pajaritos, con un trayecto de casi 2 horas."
   },
   {
-   "label": "Chile Travel · Cerros",
-   "supports": "Cerros, barrios, Mercado Central y el aeropuerto de Santiago."
+   "label": "Centropuerto · Horarios y tarifas del bus del aeropuerto",
+   "supports": "Billete abierto válido 90 días, CLP 2.500 solo ida y CLP 4.300 ida y vuelta; paradas en Pajaritos, USACH · Terminal Alameda, Estación Central y Metro República, junto a la Línea 1; de día cada 7 a 8 minutos hasta Pajaritos (unos 16 minutos desde el T2) y cada 10 minutos hasta USACH (34), Estación Central (40) y República (48); de República al T2 unos 45 minutos, de Pajaritos al T2 unos 26; añade unos 5 minutos desde el T1 (vuelos nacionales); menos buses de noche."
   },
   {
-   "label": "Chile Travel · Miradores del puerto",
-   "supports": "Miradores del puerto, ascensores, barrios de los cerros y acceso desde Santiago."
+   "label": "Centropuerto · República sustituye a Los Héroes",
+   "supports": "La salida desde la ciudad se trasladó de Los Héroes a Metro República, Echaurren 16."
   },
   {
-   "label": "Chile Travel · San Pedro",
-   "supports": "San Pedro, salares, géiseres y la conexión por carretera con Calama."
+   "label": "Nuevo Pudahuel (operador del aeropuerto) · Taxis oficiales",
+   "supports": "Taxi Básico Oficial y Taxi Turismo Oficial, regulados, 24 horas; pago en los mostradores dentro del aeropuerto antes del viaje, sin cargos adicionales en el vehículo; abordaje en una zona restringida para vehículos acreditados."
   },
   {
-   "label": "Chile Travel · Costanera de Puerto Natales",
-   "supports": "Costanera de Puerto Natales, Cueva del Milodón, aeropuerto de temporada y acceso por carretera."
+   "label": "Nuevo Pudahuel (operador del aeropuerto) · Buses oficiales",
+   "supports": "Buses oficiales Centropuerto y TurBus Aeropuerto, este último hacia y desde el Terminal Alameda."
   },
   {
-   "label": "Chile Travel · Glaciar Grey",
-   "supports": "Glaciar Grey, senderos W y O y accesos desde Natales y Punta Arenas."
+   "label": "Nuevo Pudahuel (operador del aeropuerto) · Minibuses oficiales",
+   "supports": "Operadores oficiales de minibuses Cabify (vans compartidas o exclusivas, mostradores en el aeropuerto), Transvip y WeTransport."
   },
   {
-   "label": "Chile Travel · Pueblos del Llanquihue",
-   "supports": "Pueblos del Llanquihue, Teatro del Lago y acceso desde el aeropuerto de Puerto Montt."
+   "label": "Chile Travel · Cómo moverse por Chile",
+   "supports": "Mostradores de transporte autorizado en la salida del T2 después de recoger el equipaje; terminales de Santiago Alameda (Av. Libertador Bernardo O'Higgins 3570), Los Héroes, San Borja (antes Terminal Norte) y Santiago (antes Terminal Sur) con sus destinos; Estación Central en Av. Libertador Bernardo O'Higgins 3170, en la Línea 1; tren Chillán-Estación Central, unos 400 km, unas 4 horas 40 minutos, con paradas en Rancagua, Talca y Linares; tren Limache-Puerto; tarjeta bip! o QR de la app Red."
   },
   {
-   "label": "Chile Travel · Casas sobre pilotes de Chiloé",
-   "supports": "Casas sobre pilotes de Chiloé, iglesias, parques y acceso en ferry o por aire."
+   "label": "Chile Travel · Santiago",
+   "supports": "Aeropuerto a 17 km del centro."
   },
   {
-   "label": "Transfer Pampa · Precios por persona del traslado compartido Calama–San Pedro, solo ida y ida y vuelta",
-   "supports": "Precios por persona del traslado compartido Calama–San Pedro, solo ida y ida y vuelta."
+   "label": "FCDO del Reino Unido · Seguridad y protección",
+   "supports": "Impostores en el hall de llegadas con credenciales, chaquetas y listas de precios; conductores sin licencia que cobran CLP 5.000.000 en lugar de 50.000 en lectores de tarjetas ilegibles; pagar en una de las dos casetas oficiales después de la aduana; reservar los taxis con antelación; empresas de taxi que se pueden reservar mediante aplicaciones de transporte; no guardar objetos de valor en los compartimentos de equipaje de los buses; pinchazos de neumáticos de autos de alquiler y robos en miradores y estaciones de servicio; licencia británica con foto válida 3 meses; pasaporte y tarjeta de turista en el vehículo; carreteras principales asfaltadas; cada vez más carreteras de peaje; campos minados cerca de las fronteras con Perú, Bolivia y Argentina, algunos hasta el borde de las autopistas; cierres fronterizos en invierno, de junio a septiembre; sin seguro de auto en Rapa Nui."
   },
   {
-   "label": "CONAF · Entrada anticipada al Valle de la Luna",
-   "supports": "Entrada anticipada al Valle de la Luna, tarifa general y sectores de la reserva Los Flamencos."
+   "label": "Gobierno de Canadá · Consejos de viaje para Chile",
+   "supports": "Carteristas en el metro de Santiago y en los terminales de buses que usan la distracción; empresas de taxi de confianza o aplicaciones de transporte; robos a pasajeros dormidos en los buses interurbanos, sobre todo de Calama a Antofagasta, San Pedro de Atacama o Santiago; robos tras pinchar neumáticos de autos de alquiler en Valparaíso y Santiago; licencia canadiense hasta 90 días, con Permiso Internacional de Conducir aconsejado; tolerancia cero con conducir bajo los efectos del alcohol; prohibido girar a la derecha con luz roja salvo señal en contrario; autorización por escrito para un auto de alquiler en el extranjero de 3 a 5 días antes; sin seguro de auto en la Isla de Pascua; peligros de los caminos secundarios y de montaña; pasos fronterizos con Argentina cerrados en invierno, de junio a septiembre."
   },
   {
-   "label": "FlixBus Chile · Duración mínima del operador Santiago–Valparaíso",
-   "supports": "Duración mínima del operador Santiago–Valparaíso, distancia, precio inicial y direcciones de los terminales."
+   "label": "Ministerio Federal de Asuntos Exteriores de Alemania · Consejos de viaje y seguridad para Chile",
+   "supports": "Nunca poner el equipaje de mano en el portaequipajes superior de los buses de larga distancia; seguir hasta una estación de servicio tras un (supuesto) pinchazo; trenes desde Santiago solo hacia el sur hasta Chillán; graves accidentes de autos y buses, sobre todo en el norte; licencia alemana reconocida hasta 90 días, se recomienda traducción al español o licencia internacional. Graves accidentes de autos y buses, sobre todo en el norte, causados por la velocidad y el cansancio de los conductores."
   },
   {
-   "label": "Buses Transantin · Duración promedio publicada Santiago–Valparaíso",
-   "supports": "Duración promedio publicada Santiago–Valparaíso."
+   "label": "France Diplomatie · Conseils aux voyageurs, Chili",
+   "supports": "Fuerte aumento de los robos en el aeropuerto y en el terminal de buses de Calama, extrema vigilancia allí y en los buses; pinchazos de autos de alquiler: quedarse en el vehículo, llamar a la empresa de alquiler y rechazar la ayuda de desconocidos; el mal agudo de montaña puede provocar una pérdida repentina del control de un vehículo."
   },
   {
-   "label": "Chile Travel · Disponibilidad de la pista de Puerto Natales por fecha y períodos de restricción, de enero a marzo de 2027",
-   "supports": "Disponibilidad de la pista de Puerto Natales por fecha y períodos de restricción, de enero a marzo de 2027."
+   "label": "Metro de Santiago · Horarios y tarifas",
+   "supports": "De lunes a viernes de 06:00 a 23:00, sábados de 06:30 a 23:00, domingos y festivos de 07:30 a 23:00; tarifas de CLP 895, 815 y 735 según la franja horaria."
   },
   {
-   "label": "SKY Airline · De Santiago a Puerto Natales",
-   "supports": "Calendario mensual de tarifas, incluidos junio y julio de 2027. Las tarifas son de búsquedas recientes y la disponibilidad depende de la fecha del vuelo."
+   "label": "Red Movilidad · Tarifas",
+   "supports": "Metro y Tren Nos CLP 735 (06:00 a 06:59, 20:45 a 23:00), CLP 815 (días laborables de 09:00 a 17:59 y de 20:00 a 20:44, fines de semana y festivos), CLP 895 (07:00 a 08:59, 18:00 a 19:59); bus CLP 795; tarjeta bip! o QR de la app Red o de la app BancoEstado; hasta dos combinaciones dentro de 120 minutos en el mismo sentido sin repetir líneas de bus."
   },
   {
-   "label": "LATAM · De Santiago a Puerto Natales",
-   "supports": "Vuelos directos anunciados Santiago–Puerto Natales, incluidas fechas que caen dentro del cierre publicado del aeródromo."
+   "label": "Red Movilidad · Tarjeta bip!",
+   "supports": "Cargas de CLP 1.000 a CLP 25.500; se vende y se carga en las boleterías del Metro y de Tren Nos, en Centro bip! y en Puntos bip!; las recargas remotas se validan en un tótem."
+  },
+  {
+   "label": "Red Movilidad · Tarjetas sin contacto en el Metro",
+   "supports": "Pago sin contacto con Visa y Mastercard en los torniquetes del Metro y de Tren Nos, incluidas las tarjetas emitidas en el extranjero."
+  },
+  {
+   "label": "Chile Travel · Centro histórico",
+   "supports": "Estaciones Plaza de Armas (Líneas 3 y 5) y Bellas Artes (Línea 5)."
+  },
+  {
+   "label": "Chile Travel · Lastarria y Bellas Artes",
+   "supports": "Estaciones Universidad Católica (Línea 1) y Bellas Artes (Línea 5)."
+  },
+  {
+   "label": "Chile Travel · Sky Costanera",
+   "supports": "Estación Tobalaba, en las Líneas 1 y 4."
+  },
+  {
+   "label": "Geysers del Tatio · Cómo llegar",
+   "supports": "Vuelo Santiago-Calama de unas 2 horas con LATAM, Sky Airline y JetSMART."
+  },
+  {
+   "label": "SKY Airline · Tarifas de Santiago a Calama",
+   "supports": "Ida y vuelta con tarifa Basic CLP 83.980 del 16 al 20 de diciembre de 2026 (consulta del 2 de diciembre de 2026, compartida con la guía de costos del viaje); cada par de fechas se tarifica por separado; tarifa Basic solo con bolso de mano."
+  },
+  {
+   "label": "SKY Airline · Lista de precios de productos",
+   "supports": "Vuelos nacionales: bolso de cabina de hasta 25x35x55 cm desde USD 16 (USD 32 en la otra columna); primera maleta facturada de 23 kg desde USD 22 al reservar y USD 39."
+  },
+  {
+   "label": "Chile Travel · Aeródromo de Natales de enero a marzo de 2027",
+   "supports": "Operaciones parciales del 1 de enero al 31 de marzo de 2027, funcionamiento normal del 1 al 10 de enero, y después sobre todo de viernes a domingo o de sábado a domingo; se enumeran los días abiertos y cerrados, cerrado del 29 al 31 de marzo; el aeropuerto de Punta Arenas funciona con normalidad todo el año con vuelos diarios desde Santiago."
+  },
+  {
+   "label": "Chile Travel · Puerto Natales",
+   "supports": "Aeródromo a 15 minutos del centro con vuelos de temporada desde Santiago."
+  },
+  {
+   "label": "Chile Travel · Rapa Nui",
+   "supports": "Único acceso por el aeropuerto de Mataveri con un vuelo directo exclusivamente desde Santiago, 5 horas 30 minutos, 3.700 km."
+  },
+  {
+   "label": "Chile Travel · Requisitos de entrada y visa",
+   "supports": "FUI de Rapa Nui en las 48 horas previas al vuelo y un pasaje de regreso dentro de 30 días."
+  },
+  {
+   "label": "Mahinatur · Alquiler de autos en Rapa Nui",
+   "supports": "CLP 80.000 por 24 horas por un Suzuki Jimny 4x4, entregado con el tanque lleno."
+  },
+  {
+   "label": "Chile Travel · San Pedro de Atacama",
+   "supports": "Aeropuerto de Calama a 100 km por la Ruta 23; aeropuerto de Antofagasta a 315 km, 4 horas."
+  },
+  {
+   "label": "Transfer Pampa · Traslados Calama-San Pedro",
+   "supports": "CLP 17.900 el trayecto de ida y CLP 34.000 ida y vuelta por persona; un artículo de mano y un bulto adicional; encuentro tras recoger el equipaje, con la reserva validada en el mostrador; alrededor de 1 hora 15 minutos; sin servicio regular para llegadas de 21:15 a antes de las 06:25, solo privado; el regreso sale de San Pedro 3 h 30 antes de un vuelo nacional y 5 h antes de uno internacional."
+  },
+  {
+   "label": "Chile Travel · Valle de la Luna",
+   "supports": "A 15 km de San Pedro por la Ruta 23."
+  },
+  {
+   "label": "Chile Travel · Géiseres del Tatio",
+   "supports": "80 km y 1 hora 30 minutos por la Ruta B-245, un camino de ripio."
+  },
+  {
+   "label": "KAYAK · Alquiler de autos en el aeropuerto El Loa de Calama",
+   "supports": "Autos pequeños, normalmente unos USD 31 al día; los SUV, la categoría más popular, a USD 46 al día en promedio."
+  },
+  {
+   "label": "KAYAK · Alquiler de autos en el aeropuerto de Santiago",
+   "supports": "Autos pequeños, normalmente unos USD 25 al día."
+  },
+  {
+   "label": "Chile Travel · Puerto Varas y Frutillar",
+   "supports": "Vuelos a El Tepual desde Santiago, 1 hora 45 minutos; Puerto Varas a 22 km y 30 minutos, Frutillar a 40 km y 50 minutos."
+  },
+  {
+   "label": "Chile Travel · Chiloé",
+   "supports": "Vuelos de Santiago a Mocopulli, en Castro, 2 horas; alternativa por El Tepual y el transbordador de Pargua; en bus hasta Castro unas 14 horas, incluido el cruce."
+  },
+  {
+   "label": "Naviera Cruz del Sur · Cruce Pargua-Chacao",
+   "supports": "Transbordadores Pargua-Chacao las 24 horas, 365 días al año; auto, SUV o station wagon CLP 16.000."
+  },
+  {
+   "label": "Chile Travel · Punta Arenas",
+   "supports": "Aeropuerto Presidente Carlos Ibáñez del Campo con vuelos directos desde Santiago, a 20 km del centro."
+  },
+  {
+   "label": "Bus-Sur · Rutas y horarios",
+   "supports": "Punta Arenas-Puerto Natales todos los días, 3 h 15 min, desde CLP 11.000, conexión con el aeropuerto de Punta Arenas en todas las salidas; temporada alta (septiembre a abril) salidas de 07:00 a 21:00 (21:00 desde octubre), temporada baja (mayo a agosto) de 07:00 a 19:00; Natales-Torres del Paine de septiembre a abril, CLP 18.000 el tramo, CLP 30.000 hacia o desde Grey, traslados internos de CLP 5.000 o 10.000 que se venden en las oficinas y no en línea; regresos desde Laguna Amarga a las 11:00 (desde noviembre), 15:00 y 20:15, llegada a Natales hacia las 17:05 o las 21:30; Natales-El Calafate todo el año, unas 6 horas, desde CLP 40.000, la llegada puede variar según los trámites fronterizos."
+  },
+  {
+   "label": "Chile Travel · Torres del Paine",
+   "supports": "Glaciar Grey, circuitos W y O, y accesos desde Natales y Punta Arenas."
+  },
+  {
+   "label": "Unidad de Pasos Fronterizos del Ministerio del Interior · Paso Los Libertadores",
+   "supports": "Complejo Los Libertadores: todos los vehículos, 3.220 m sobre el nivel del mar, Ruta 60 CH, localidad más cercana Los Andes."
+  },
+  {
+   "label": "Cabify · Tarifas de Santiago",
+   "supports": "Las categorías disponibles en Santiago incluyen Cabify Taxi; las tarifas base son las reguladas por el Ministerio de Transportes y Telecomunicaciones."
+  },
+  {
+   "label": "Buses Cruz del Sur · Página de inicio",
+   "supports": "Salidas de Santiago desde su propio andén en el Terminal Los Héroes; rutas a Temuco, Valdivia, Osorno, Puerto Montt, Ancud y Castro; terminales y boleterías propias en Ancud, Castro y Quellón; buses de dos pisos. Une Santiago y Chiloé desde 1958."
+  },
+  {
+   "label": "Andesmar · Buses",
+   "supports": "Mendoza–Santiago y otras rutas a Santiago de Chile; asientos semi-cama que se reclinan hasta 140° y asientos ejecutivo hasta 160°."
+  },
+  {
+   "label": "Buses Ahumada · Servicio internacional",
+   "supports": "Servicio internacional Santiago–Mendoza; pasaporte vigente obligatorio; hasta 2 maletas de 23 kg en la bodega y 1 bolso de mano; reembolsos hasta 4 horas antes de la salida con un cargo del 10 %."
+  },
+  {
+   "label": "Unidad de Pasos Fronterizos del Ministerio del Interior · Cierre de Los Libertadores",
+   "supports": "Sistema Cristo Redentor cerrado por acumulación de nieve en Los Libertadores, sin fecha de reapertura; Jama, Pino Hachado y Cardenal Antonio Samoré en funcionamiento."
+  },
+  {
+   "label": "Naviera Austral · Rutas",
+   "supports": "Rutas Puerto Montt–Chaitén, Castro–Chaitén y Quellón–Chaitén entre siete rutas y 18 puertos del sur de Chile."
   }
  ],
  "airport": {
   "name": "Aeropuerto Internacional Arturo Merino Benítez",
-  "onward": "Centropuerto conecta el aeropuerto con Pajaritos y República."
+  "onward": "Centropuerto conecta ambos terminales con la Línea 1 del Metro en Pajaritos, USACH, Estación Central y República."
  },
  "photos": {
   "transport-chile-1": {
-   "alt": "Un tren de pasajeros cerca de la estación Puerto de Valparaíso",
-   "caption": "Un tren de pasajeros cerca de la estación Puerto de Valparaíso."
+   "alt": "Un tren de pasajeros cerca de la estación Puerto en Valparaíso",
+   "caption": "Un tren de pasajeros cerca de la estación Puerto en Valparaíso."
   },
   "transport-chile-2": {
    "alt": "Los andenes de buses de Lo Ovalle en Santiago",
@@ -167,15 +338,13 @@
    "caption": "El hall de pasajeros del aeropuerto de Santiago."
   },
   "transport-chile-4": {
-   "alt": "El exterior de la estación de tren Puerto de Valparaíso",
-   "caption": "El exterior de la estación de tren Puerto de Valparaíso."
+   "alt": "El exterior de la estación de trenes Puerto en Valparaíso",
+   "caption": "El exterior de la estación de trenes Puerto en Valparaíso."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }

@@ -1,18 +1,18 @@
 {
  "lang": "es",
  "source": "chile-7-days",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Chile en 7 días",
  "province": "Chile",
  "title": "Chile en 7 días: Santiago y dos noches en Valparaíso",
- "description": "Sigue un itinerario por carretera de seis noches entre Santiago y Valparaíso, con dos noches en los cerros, museos y una última noche en Santiago antes del vuelo.",
- "searchIntent": "Sigue un itinerario por carretera de seis noches entre Santiago y Valparaíso, con dos noches en los cerros, museos y una última noche en Santiago antes del vuelo.",
- "intro": "Seis noches bastan para conocer el Chile central sin añadir un vuelo interno. Deja una habitación en Santiago para el final, en lugar de intentar hacer un check-in internacional desde un cerro del puerto.",
- "answer": "Pasa tres noches en Santiago, dos en Valparaíso y una más de vuelta en Santiago. Reserva primero el alojamiento de la costa si necesitas una entrada accesible en vehículo. Un boleto solo ida en el bus de Centropuerto entre el aeropuerto y la ciudad cuesta CLP 2.500. La entrada estándar al museo precolombino para un visitante extranjero es de CLP 12.000.",
+ "description": "Chile en 7 días sin vuelos internos: tres noches en Santiago, dos en los cerros pintados de Valparaíso y una última noche en Santiago, con hoteles y costo.",
+ "searchIntent": "Chile en 7 días sin vuelos internos: tres noches en Santiago, dos en los cerros pintados de Valparaíso y una última noche cerca del aeropuerto, con hoteles y costo.",
+ "intro": "Una semana en Chile puede hacerse sin despegar del suelo. Santiago, al pie de los Andes, te ofrece una plaza colonial, un mercado de mariscos, dos cerros y la casa urbana de Neruda; Valparaíso, a un trayecto en bus de la costa, trepa desde su puerto de trabajo por cerros de casas pintadas servidos por ascensores centenarios. Esta ruta duerme tres noches en las calles de Bellas Artes de la capital, dos en el Cerro Concepción sobre la bahía y una última noche de vuelta en Santiago, de modo que el vuelo de regreso nunca dependa de un bus de la mañana.",
+ "answer": "Reserva seis noches: tres en las calles de Lastarria y Bellas Artes de Santiago, dos en el Cerro Concepción de Valparaíso y una última en Santiago. Reserva primero la habitación de Valparaíso; los autos llegan hasta la puerta del Gran Hotel Gervasoni, así que un taxi puede llevarte las maletas. El bus no necesita reserva anticipada, con FlixBus desde CLP 3.999 desde Pajaritos. Lleva billetes pequeños para los ascensores: los visitantes extranjeros pagan CLP 1.000 por viaje. En categoría media, la semana cuesta unos CLP 570.000 por persona compartiendo habitación entre dos, sin contar el vuelo internacional.",
  "duration": "7 días (6 noches)",
  "base": "Santiago 3 noches, Valparaíso 2, Santiago 1",
- "season": "Primavera u otoño para caminar por la ciudad",
- "stayText": "Reserva cada alojamiento en el orden del viaje, incluida la última noche en Santiago, que va por separado.",
+ "season": "Todo el año; de diciembre a marzo para la costa, primavera u otoño para caminar por la ciudad",
+ "stayText": "Reserva {places} en el orden del viaje, cada uno por las noches indicadas, incluida la última noche aparte en Santiago.",
  "keywords": [
   "Chile en 7 días",
   "Viajar a Chile",
@@ -20,190 +20,417 @@
  ],
  "sections": [
   {
-   "title": "Días 1 y 2 · Santiago a pie",
+   "title": "Reserva seis noches en dos lugares",
    "paragraphs": [
-    "Aterriza en SCL y toma Centropuerto hasta Pajaritos o República si la conexión posterior se ajusta a tu hotel. Deja libre la primera tarde. Empieza el segundo día por la Plaza de Armas y dedica luego una tarde sin apuro al Museo Chileno de Arte Precolombino. Elige Lastarria o la zona de Bellas Artes para cenar, de modo que la caminata de vuelta sea manejable. Si el segundo día cae en lunes o en un feriado irrenunciable, visita el museo el tercer día."
+    "Usa una sola cama por parada: **Santiago las noches 1 a 3**, **Valparaíso las noches 4 y 5** y **Santiago otra vez la noche 6**. El día 7 termina en el aeropuerto Arturo Merino Benítez (SCL), donde empezó el viaje. No hay vuelo interno: Valparaíso está a 120 km de Santiago por la Ruta 68, y los buses tardan casi dos horas.",
+    "Las camas son las opciones de categoría media de nuestra [guía de dónde alojarse](chile/where-to-stay-chile). En Santiago, el **Altiplanico Bellas Artes**, en Santo Domingo 526, es un hotel de tres estrellas con 24 habitaciones en las calles de Bellas Artes, cerca del Cerro Santa Lucía, con desayuno buffet y recepción las 24 horas, por unos CLP 89.000 (USD 86) la noche entre semana. En Valparaíso, el **Gran Hotel Gervasoni**, en Paseo Gervasoni 1, en el Cerro Concepción, tiene 15 habitaciones decoradas de forma individual en uno de los paseos que cuelgan sobre la bahía, con desayuno incluido, por unos CLP 87.000 (USD 84). Ambas tarifas son los precios medios de KAYAK para una noche entre semana en cada hotel. Reserva la última noche en Santiago como una estadía aparte.",
+    "Reserva primero Valparaíso: el Gervasoni tiene solo 15 habitaciones. Los cerros son empinados y escalonados, pero los autos llegan hasta la puerta del hotel, donde hay tres plazas de estacionamiento, así que un taxi desde el terminal de buses te lleva las maletas hasta el final. Los buses a la costa salen todo el día y no necesitan reserva anticipada. En Santiago no hace falta reservar nada con antelación; la [guía de entrada](chile/entry-chile) explica la tarjeta de turista y la estricta declaración de alimentos del SAG a la llegada. Los museos de Santiago, las dos casas de Neruda y el Baburizza cierran los lunes, así que empieza un lunes o un martes: el lunes cae entonces en el día de llegada, cuando solo te pierdes el museo de bellas artes, o en el día del vuelo de regreso.",
+    "Los consejos de seguridad condicionan las noches más que la ruta. Canadá recomienda un alto grado de precaución en Chile y, como se ha robado a turistas incluso de día, pide evitar caminar después del anochecer por el Cerro Alegre y los demás cerros de Valparaíso, y por los parques de Santiago, Bellavista y Lastarria, el Cerro Santa Lucía, el parque del Cerro San Cristóbal y los alrededores de la Plaza de Armas y el Mercado Central. Es una razón para planificar las noches, no para dormir en otro sitio: visita cada lugar de día. En Santiago, toma un taxi de una empresa de confianza o un auto de una aplicación de transporte desde la cena hasta la puerta del hotel; en Valparaíso, cena en el Café Turri, que el hotel incluye entre los restaurantes cercanos, o toma un taxi de vuelta desde la parte baja de la ciudad. La [guía de salud y seguridad](chile/health-and-safety-chile) trata los robos y los terremotos."
    ]
   },
   {
-   "title": "Día 3 · un cerro y un barrio",
+   "title": "Día 1: aterriza, luego Cerro Santa Lucía y Lastarria",
    "paragraphs": [
-    "Aprovecha la parte más despejada del día para el San Cristóbal. Para una subida más corta, combina el Santa Lucía con Lastarria. Averigua el terminal de salida y las condiciones de equipaje del bus interurbano de la mañana siguiente. Quédate en la misma habitación de Santiago las tres primeras noches."
+    "Los buses de Centropuerto salen de ambas terminales más o menos cada 10 minutos durante el día hacia Metro República, a unos 48 minutos de la Terminal 2, donde haces transbordo a la Línea 1 del Metro en dirección este hacia el centro. El pasaje cuesta CLP 2.500 solo ida o CLP 4.300 ida y vuelta, vale 90 días y no necesita reserva; un viaje en Metro cuesta entre CLP 735 y 895 según la hora, con una tarjeta bip! o un código QR. Si llevas maletas pesadas, paga un taxi en una de las dos casetas oficiales de la sala de llegadas, justo después de la aduana: el Reino Unido advierte de que conductores sin licencia dentro del aeropuerto, algunos con chaquetas y credenciales de aspecto oficial, han cobrado a los visitantes muchas veces la tarifa.",
+    "Si aterrizas a primera hora de la tarde, deja las maletas y sube al **Cerro Santa Lucía**, la roca de 69 metros que los mapuches llamaban Huelén, donde Pedro de Valdivia fundó Santiago el 12 de febrero de 1541. Desde 1872 el intendente Benjamín Vicuña Mackenna transformó el peñón pelado en un parque de terrazas, fuentes y un camino alrededor del cerro, coronado por el Castillo Hidalgo, con vistas sobre el centro. Lastarria se extiende al pie oriental del cerro, con calles arboladas de cafés, librerías, galerías y tiendas de diseño. Al otro lado del Parque Forestal, el **Museo Nacional de Bellas Artes**, instalado desde 1910 en el palacio que Émile Jéquier diseñó para el centenario de Chile, es gratuito, de martes a domingo de 10:00 a 18:30 (última entrada a las 18:20). Duerme en el Altiplanico Bellas Artes, noche 1."
    ]
   },
   {
-   "title": "Día 4 · de la capital al puerto",
+   "title": "Día 2: la Plaza de Armas, el mercado y el museo precolombino",
    "paragraphs": [
-    "Viaja en bus interurbano a Valparaíso y trasládate desde el terminal hasta tu alojamiento. Si llevas maleta, elige una dirección accesible en vehículo en el cerro Alegre o el cerro Concepción. Deja el equipaje antes del paseo de la tarde. Empieza en la Plaza Sotomayor y luego sube por los cerros para ver el puerto mientras haya luz.",
-    "FlixBus indica salidas desde Pajaritos, en Santiago, y llegadas al Terminal Rodoviario de Valparaíso. La tarifa de ida parte en CLP 4.199. FlixBus da un tiempo mínimo de viaje de 1 hora y 29 minutos para unos 113 km. Transantin calcula un promedio de unas dos horas. Usa la parada que figura en tu boleto."
+    "Empieza en la Plaza de Armas, donde la Catedral Metropolitana ocupa el lado occidental; Joaquín Toesca dibujó su fachada neoclásica a partir de 1780, y desde 1899 Ignacio Cremonesi añadió las dos torres, los vitrales y la bóveda de cañón pintada. A poca distancia a pie, el **Mercado Central** abrió en 1872 bajo una estructura de hierro fabricada en Escocia; sus restaurantes sirven el almuerzo marinero del centro de Chile, el caldillo de congrio, una sopa de anguila de mar.",
+    "Dedica la tarde al **Museo Chileno de Arte Precolombino**. Su primera exposición agrupa el arte de las Américas antes de Colón por áreas culturales, desde Mesoamérica hasta los Andes Centrales; la segunda, Chile antes de Chile, recorre más de 14.000 años de presencia humana en lo que hoy es Chile, desde el Norte Grande hasta Rapa Nui. La sala textil y la sala surandina están cerradas temporalmente. El museo abre de martes a domingo de 10:00 a 18:00, con última entrada a las 17:15, y cierra los lunes y los feriados irrenunciables; los visitantes extranjeros pagan CLP 12.000.",
+    "Termina en **La Moneda**, la sede del gobierno, un largo bloque neoclásico de muros de más de un metro de grosor, iniciado en 1784 según el diseño de Toesca como Real Casa de Moneda, inaugurado en 1805 y sede presidencial desde 1846; quedó restaurado en 1981 tras su destrucción en el golpe de 1973. El barrio empedrado de París-Londres está a unos 800 metros. Duerme en Santiago, noche 2."
    ]
   },
   {
-   "title": "Día 5 · los barrios de los cerros",
+   "title": "Día 3: La Chascona y el Cerro San Cristóbal",
    "paragraphs": [
-    "Dedica una mañana a los pasajes y miradores, y otra parte del día a La Sebastiana, según sus condiciones de apertura. Comprueba si el ascensor Reina Victoria o el de El Peral está funcionando antes de contar con él. Duerme otra vez en Valparaíso. Al reservar la mesa, organiza el regreso después de una cena tardía.",
-    "La Sebastiana recibe a los visitantes por orden de llegada en Ricardo de Ferrari 692, en el cerro Bellavista. La entrada general en 2026 cuesta CLP 11.000. La última entrada es a las 18:00 de marzo a diciembre y a las 19:00 en enero y febrero, de martes a domingo durante todo el año. Si el quinto día es lunes, traslada la visita al museo al cuarto o al sexto día."
+    "Cruza el Mapocho hacia Bellavista para visitar **La Chascona**. Pablo Neruda comenzó la casa en 1953 en un terreno empinado y cubierto de zarzas al pie del San Cristóbal para Matilde Urrutia, su amor secreto, y la nombró así por el apodo que le daba a ella, por su melena de pelo rojo; busca el retrato de dos cabezas de Matilde pintado por Diego Rivera. Recibe a los visitantes por orden de llegada, sin reserva, de martes a domingo desde las 10:00, con última entrada a las 18:00 (a las 19:00 en enero y febrero), en Fernando Márquez de la Plata 0192. La entrada general cuesta CLP 11.000.",
+    "Luego sube en el **funicular**, inaugurado en 1925, desde Pío Nono 450, a diez minutos a pie de la estación Baquedano, hasta la cumbre en 5 a 7 minutos. Arriba, el Santuario de la Inmaculada Concepción y sus miradores se asoman sobre la ciudad hacia los Andes, en un parque de más de 720 hectáreas que además alberga el Jardín Japonés y el Zoológico Nacional. El funicular funciona de martes a domingo de 10:00 a 19:45 y los lunes desde las 13:00, salvo el primer lunes de cada mes.",
+    "Si la tarde está despejada, termina en el **Sky Costanera**, en los pisos 61 y 62 de la Gran Torre Costanera, a 300 metros de altura, sobre la estación Tobalaba de las Líneas 1 y 4. La entrada cuesta CLP 25.000, o CLP 30.000 de 18:00 a 21:00 para el atardecer, cuando se encienden las luces de la ciudad a tus pies; el último ascensor sube a las 21:00. Duerme en Santiago, noche 3."
    ]
   },
   {
-   "title": "Días 6 y 7 · regreso antes del vuelo",
+   "title": "Día 4: el bus a la costa y el Cerro Alegre",
    "paragraphs": [
-    "Vuelve a Santiago el sexto día. FlixBus publica tarifas desde CLP 4.199 en este sentido y un viaje mínimo de 1 hora y 34 minutos. Reserva la última tarde para un almuerzo en el mercado o para un museo que no pudiste ver por el mal tiempo. Duerme en Santiago la sexta noche. El séptimo día, elige entre la parada del bus al aeropuerto o un taxi formal de una empresa establecida según tu hora de check-in y tu equipaje, en lugar de comenzar la mañana en la costa."
+    "Toma la Línea 1 del Metro hacia el oeste hasta Pajaritos, donde FlixBus sale del andén 16 del terminal junto a la estación, en Avenida Los Pajaritos 3820. Las tarifas parten de CLP 3.999, y el viaje dura al menos 1 hora 29 minutos; cuenta casi dos horas. El primer bus suele salir hacia las 06:00 y el último hacia las 22:30. También salen buses del terminal Alameda; usa la parada impresa en tu pasaje. El terminal de buses de Valparaíso está frente al Congreso Nacional, y una micro o un colectivo llega a la Plaza de la Justicia en unos 10 minutos; con equipaje, toma un taxi hasta el hotel.",
+    "Valparaíso, Sitio del Patrimonio Mundial, trepa directamente desde su puerto, y sus calles más bellas, en el Cerro Alegre y el Cerro Concepción, son callejuelas empedradas de casas de colores y galerías de arte. La ciudad sube y baja en **ascensores**, funiculares con más de un siglo de historia. Los visitantes extranjeros pagan CLP 1.000 por viaje, y El Peral, Reina Victoria y Concepción funcionan de 07:00 a 21:30.",
+    "Por la tarde, sube en el **Ascensor El Peral** desde la Plaza de la Justicia, junto a la Plaza Sotomayor, hasta el **Paseo Yugoslavo** en el Cerro Alegre, donde el **Palacio Baburizza** alberga el Museo de Bellas Artes de Valparaíso, de martes a domingo de 10:00 a 18:00; los visitantes extranjeros pagan CLP 6.000. Después recorre los dos cerros: las casas restauradas de los inmigrantes europeos del siglo XIX, el Paseo Dimalow con su arte callejero y la parte alta del ascensor Reina Victoria, la Iglesia Luterana, la Escalera Piano y el Paseo Atkinson. El ascensor Concepción, el más antiguo de la ciudad, sube al **Paseo Gervasoni**, el paseo de tu hotel, con sus galerías y la bahía abajo. Cena cerca del hotel en el Café Turri, en Templeman 147. Duerme en el Gran Hotel Gervasoni, noche 4."
+   ]
+  },
+  {
+   "title": "Día 5: La Sebastiana, los murales y la bahía",
+   "paragraphs": [
+    "En 1959 Neruda pidió a dos amigos que le encontraran una casa en Valparaíso. Hallaron el esqueleto de una mansión iniciada por un español, Sebastián Collado, que había planeado todo el tercer piso como pajarera y murió en 1949 con la casa llena de escaleras e inconclusa. Neruda la compartió con la escultora Marie Martner y su marido, se quedó con el tercer y el cuarto piso y la torre, y bromeó diciendo que no había comprado más que escaleras y terrazas. La llamó **La Sebastiana**, colgó un gran retrato de Walt Whitman, la inauguró con una fiesta el 18 de septiembre de 1961 y recibió aquí su último Año Nuevo, el de 1972 a 1973. Su estudio del cuarto piso tiene una de las mejores vistas de la bahía.",
+    "Ve por la mañana. Sube en el ascensor **Espíritu Santo** (de 07:00 a 22:00) y camina diez minutos por la calle Ferrari, o toma un colectivo o un taxi desde la parte baja y plana de la ciudad. La casa, en Ricardo de Ferrari 692, en el Cerro Bellavista, recibe a los visitantes por orden de llegada, de martes a domingo desde las 10:00, con última entrada a las 18:00 (a las 19:00 en enero y febrero); la entrada general cuesta CLP 11.000. De camino, la calle Ferrari atraviesa el **Museo a Cielo Abierto**, unos 20 murales en fachadas y escaleras del Cerro Bellavista, algunos de Roberto Matta, Nemesio Antúnez y Mario Carreño; la escalera de colores tiene un mapa con su ubicación.",
+    "Baja a la **Plaza Sotomayor**, el corazón cívico de la ciudad, donde el Monumento a los Héroes de Iquique se alza frente a la sede de la Armada de Chile. A tres minutos a pie, salen botes del **Muelle Prat** para paseos por la bahía, la forma clásica de ver desde el agua los cerros de colores y los buques portacontenedores. Para almorzar, toma un bus local o un colectivo durante unos 20 minutos, o el tren de abajo hasta la estación Portales, para ir a **Caleta Portales**, una caleta de pescadores donde se comen mariscos frescos frente al océano y se ven los lobos marinos. Duerme en Valparaíso, noche 5.",
+    "Para cambiar de aires, el tren de cercanías Limache–Puerto va desde la estación Puerto o Bellavista hasta Viña del Mar, la vecina ciudad jardín de Valparaíso, todo dentro de la misma zona tarifaria; una tarjeta recargable cuesta CLP 3.000 con CLP 500 de saldo, y los trenes salen de Puerto desde las 06:00 los días hábiles, las 08:00 los sábados y las 09:00 los domingos. Nuestra [guía de Valparaíso](chile/valparaiso) trata Viña, los demás ascensores y los fuegos artificiales de Año Nuevo."
+   ]
+  },
+  {
+   "title": "Días 6-7: de vuelta a Santiago y a casa",
+   "paragraphs": [
+    "**Día 6.** Toma por la mañana un FlixBus de regreso a Pajaritos, de al menos 1 hora 34 minutos en este sentido, con el primer bus normalmente hacia las 05:40 y el último hacia las 22:25. Desde Pajaritos, la Línea 1 del Metro va hacia el este hasta el centro. Pasa la tarde al oeste del centro, en el **Museo de la Memoria y los Derechos Humanos**, junto a la estación Quinta Normal de la Línea 5. Abrió en 2010 para dar visibilidad a las violaciones de los derechos humanos cometidas por el Estado chileno entre 1973 y 1990 y para honrar a las víctimas y a sus familias; la entrada es gratuita, de martes a domingo de 10:00 a 18:00 (última entrada a las 17:30), y cierra el 1 de enero, el 1 de mayo, el 18 y el 19 de septiembre y el 25 de diciembre. Duerme en el Altiplanico Bellas Artes, noche 6.",
+    "**Día 7.** Desde Metro República, Centropuerto tarda unos 45 minutos hasta la Terminal 2, la terminal internacional, con un bus más o menos cada 10 minutos durante el día; desde Pajaritos son unos 26 minutos, frente a 16 en sentido contrario. Hacia el aeropuerto el bus para primero en la Terminal 1, la terminal nacional, así que quédate hasta la Terminal 2. En hora punta, calcula de 15 a 20 minutos más. La [guía de transporte](chile/transport-chile) explica las paradas del aeropuerto y el Metro."
+   ]
+  },
+  {
+   "title": "Completos, caldillo y mariscos del puerto: comer por el camino",
+   "paragraphs": [
+    "La cocina de Santiago es la comida criolla del Valle Central. El día 2, come un completo italiano, la versión chilena del hot dog, en las antiguas picadas bajo los portales del Portal Fernández Concha de la Plaza de Armas, y un caldillo de congrio o una empanada de pino en el Mercado Central. Después del funicular el día 3, compra un mote con huesillo en la cumbre, trigo cocido y duraznos secos en un almíbar dulce. Para una cena tardía, Gennaros, en Dr. Pedro Lautaro Ferrer 3181 en Providencia, sirve una chorrillana chica, papas fritas bajo tiras de carne, cebolla frita y dos huevos, por CLP 9.900, y un lomo a lo pobre por CLP 15.950, con un pisco sour a CLP 5.900.",
+    "Valparaíso come del mar. En el almuerzo del día 5, el Restaurant Caleta Portales, a pocos pasos de la estación Portales, sirve machas a la parmesana, almejas gratinadas con parmesano, por CLP 18.150, pastel de jaibas, un pastel de cangrejo, por CLP 16.900 y caldillo de congrio por CLP 14.850, con un pisco sour a CLP 4.500; su cocina abre a las 12:00 todos los días. Por las noches, el Café Turri, en el Cerro Concepción, sirve pastel de jaiba por CLP 19.500 y machas a la parmesana por CLP 23.000, con un pisco sour a CLP 7.000 y una copa de Sauvignon Blanc chileno a CLP 5.800. Nuestra [guía de la gastronomía chilena](chile/food-chile) trata el resto del país."
+   ]
+  },
+  {
+   "title": "Cuánto cuestan siete días en Chile, todo incluido",
+   "paragraphs": [
+    "**Unos CLP 1.130.000 para dos, unos CLP 570.000 cada uno** (unas GBP 840 para dos), por siete días en categoría media, sin contar el vuelo internacional. Nuestra [guía de costos del viaje](chile/chile-trip-cost) valora esta ruta con los mismos hoteles, y estas son sus cifras de categoría media. Cubren las seis noches, tres comidas al día, los buses del aeropuerto, los viajes en Metro y el FlixBus de ida y vuelta, el museo precolombino, La Chascona y La Sebastiana, una SIM prepago de Entel para cada uno y un margen del 10%.",
+    "**Para dos:** habitaciones CLP 530.000; comida unos CLP 437.000; desplazamientos unos CLP 35.000; atracciones unos CLP 68.000; SIM CLP 10.000; margen del 10% unos CLP 55.000.",
+    "Las habitaciones son cuatro noches en el Altiplanico Bellas Artes y dos en el Gran Hotel Gervasoni a sus tarifas medias entre semana. La comida es el día de Santiago de categoría media de la guía de costos, unos CLP 25.800 por persona, en los cinco días de Santiago, y unos CLP 44.650 en los dos días de Valparaíso: machas a la parmesana en el Restaurant Caleta Portales al almuerzo, y luego pastel de jaiba y un pisco sour en el Café Turri. Los desplazamientos son un Centropuerto de ida y vuelta para cada uno, seis viajes en Metro a la tarifa de hora punta y FlixBus de ida y vuelta a su tarifa más baja, CLP 3.999. La SIM es el paquete prepago de Entel de 10 GB y 250 minutos por CLP 5.000. El margen, que se suma a todo salvo las habitaciones, cubre snacks, propinas, taxis nocturnos, los ascensores, el museo Baburizza y un bus más caro. Las libras se calculan al tipo de cambio del Banco Central de Chile del 1 de diciembre de 2026, GBP 1 = CLP 1.348,32.",
+    "Tres extras quedan fuera del total: el Sky Costanera al atardecer (CLP 30.000 por persona), el funicular de San Cristóbal y el paseo en bote desde el Muelle Prat. La misma semana cuesta unos CLP 360.000 por persona en presupuesto bajo, con el Hostal Forestal y el Hotel Ecomusic, o unos CLP 1.300.000 con más comodidad. Un vuelo de ida y vuelta desde Londres en turista suma unas GBP 900-1.300 por persona, el rango habitual de KAYAK; con él, la semana de categoría media sale por unas GBP 1.320-1.720 cada uno. La [ruta de diez días](chile/chile-10-days) cambia la costa por cuatro noches en el Atacama."
+   ]
+  },
+  {
+   "title": "Los siete días de un vistazo",
+   "paragraphs": [
+    "Una línea por día, con el lugar donde duermes cada noche:",
+    "| Día | Qué haces | Noche |\n| --- | --- | --- |\n| 1 | Aterrizar en SCL, Cerro Santa Lucía, Lastarria, museo de bellas artes | Santiago |\n| 2 | Plaza de Armas, Mercado Central, museo precolombino, La Moneda | Santiago |\n| 3 | La Chascona, funicular de San Cristóbal, Sky Costanera al atardecer | Santiago |\n| 4 | FlixBus a Valparaíso, El Peral, Cerro Alegre y Cerro Concepción | Valparaíso |\n| 5 | La Sebastiana, los murales, Plaza Sotomayor, Caleta Portales | Valparaíso |\n| 6 | FlixBus de regreso, Museo de la Memoria o un museo que te perdiste | Santiago |\n| 7 | Centropuerto a SCL, vuelo a casa | - |"
    ]
   }
  ],
  "faqs": [
   {
-   "q": "¿Cuántas camas debo reservar?",
-   "a": "Tres noches en Santiago, dos en Valparaíso y una última noche en Santiago: seis en total."
+   "q": "¿Siete días significan seis noches?",
+   "a": "Sí: tres en Santiago, dos en Valparaíso y una última en Santiago. Vuelas a casa desde Santiago el día 7."
   },
   {
-   "q": "¿Necesito un vuelo interno?",
-   "a": "No. Esta ruta usa el camino entre Santiago y Valparaíso."
+   "q": "¿Qué día de la semana conviene empezar el viaje?",
+   "a": "Un lunes o un martes. Los museos de Santiago, las dos casas de Neruda y el Baburizza cierran los lunes, así que el lunes cae entonces en el día de llegada o en el del vuelo de regreso."
   },
   {
-   "q": "¿Cabe una visita a una viña en el traslado?",
-   "a": "Solo con una viña reservada de antemano, con una solución para el equipaje y con transporte para seguir. Si no, conviene mantener entero el día de la costa."
+   "q": "¿Por qué no dormir en Valparaíso la última noche?",
+   "a": "Para que el vuelo nunca dependa del bus. El aeropuerto está del lado de Santiago, y desde la ciudad Centropuerto tarda unos 26 minutos desde Pajaritos o 45 desde Metro República hasta la Terminal 2."
   },
   {
-   "q": "¿Puedo pasar la última noche en Valparaíso?",
-   "a": "Este plan vuelve primero a Santiago para que un retraso del bus interurbano no se coma el margen del vuelo."
+   "q": "¿Puedo hacer Valparaíso como excursión de un día?",
+   "a": "Puedes, con buses todo el día desde Pajaritos, pero casi cuatro horas en la carretera dejan poco tiempo para los cerros, y te pierdes verlos al atardecer. Dos noches dan un día completo en los cerros y otro para La Sebastiana y la bahía."
+  },
+  {
+   "q": "¿Cabría una viña en el camino a la costa?",
+   "a": "Sí, en el Valle de Casablanca, 40 km antes de Valparaíso por la Ruta 68. El tour Aromas de Casas del Bosque dura unos 50 minutos con cuatro vinos por CLP 38.000 reservado en línea, a diario a las 10:30, 12:15, 15:00 y 16:30; con maletas, lo más sencillo es un auto con chofer. Nuestra [guía de los valles vitivinícolas](chile/chilean-wine-valleys) tiene los detalles."
+  },
+  {
+   "q": "¿Cuál es la mejor época para esta ruta?",
+   "a": "La primavera y el otoño son el mejor tiempo para caminar por Santiago, con máximas medias de 22,9 °C en octubre y 23,1 °C en abril; de diciembre a marzo es la mejor temporada en la costa. Canadá advierte de que los incendios de matorral y de bosque son frecuentes de diciembre a marzo desde la región de Valparaíso hacia el sur. La [guía de la mejor época](chile/best-time-chile) va mes a mes."
   }
  ],
  "food": [
   {
-   "name": "Empanada de pino",
-   "description": "Una masa doblada rellena de carne, cebolla, huevo y aceituna.",
-   "whereToLook": "Panaderías del Chile central y picadas tradicionales.",
-   "mealPlan": "Pide una para un almuerzo liviano."
+   "name": "Completo italiano",
+   "description": "La versión chilena del hot dog, un almuerzo rápido en el centro.",
+   "whereToLook": "Las antiguas picadas bajo los portales del Portal Fernández Concha, en la Plaza de Armas.",
+   "mealPlan": "Un almuerzo rápido el día 2, antes del museo precolombino."
   },
   {
-   "name": "Pastel de choclo",
-   "description": "Un relleno salado horneado bajo una cubierta de choclo.",
-   "whereToLook": "Cocinas tradicionales del Chile central.",
-   "mealPlan": "Un almuerzo contundente, no un acompañamiento."
+   "name": "Caldillo de congrio",
+   "description": "Una contundente sopa de anguila de mar, el clásico marinero del centro de Chile.",
+   "whereToLook": "Los restaurantes del Mercado Central.",
+   "mealPlan": "Almuerzo del día 2."
   },
   {
-   "name": "Humitas",
-   "description": "Una preparación tradicional de verano a base de choclo.",
-   "whereToLook": "Menús de temporada en los valles centrales.",
-   "mealPlan": "Pregunta si la cocina ha preparado una tanda."
+   "name": "Mote con huesillo",
+   "description": "Trigo cocido con duraznos secos en un almíbar dulce, servido frío.",
+   "whereToLook": "La cumbre del Cerro San Cristóbal.",
+   "mealPlan": "Después del funicular el día 3."
   },
   {
-   "name": "Cazuela de ave",
-   "description": "Ave y verduras en un caldo reconfortante.",
-   "whereToLook": "Locales de almuerzo tradicionales del Chile central.",
-   "mealPlan": "Pídela como plato principal de una comida en un día fresco."
+   "name": "Machas a la parmesana",
+   "description": "Almejas gratinadas con queso parmesano.",
+   "whereToLook": "Restaurant Caleta Portales, a pocos pasos de la estación Portales (CLP 18.150), o Café Turri, Templeman 147, Cerro Concepción (CLP 23.000).",
+   "mealPlan": "Almuerzo del día 5."
+  },
+  {
+   "name": "Pastel de jaiba",
+   "description": "Un pastel de cangrejo horneado en su fuente, un clásico de la costa chilena.",
+   "whereToLook": "Café Turri, Templeman 147, Cerro Concepción (CLP 19.500).",
+   "mealPlan": "Cena cerca del hotel el día 4."
+  },
+  {
+   "name": "Chorrillana",
+   "description": "Papas fritas bajo tiras de carne, cebolla frita y huevos, hecha para compartir.",
+   "whereToLook": "Gennaros, Dr. Pedro Lautaro Ferrer 3181, Providencia (CLP 9.900 el tamaño chico).",
+   "mealPlan": "Una cena tardía en Santiago, con un pisco sour."
   }
  ],
  "hotelBases": [
   {
-   "name": "Hostal Forestal",
-   "note": "El desayuno está incluido. La recepción atiende las 24 horas."
+   "name": "Altiplanico Bellas Artes",
+   "note": "Noches 1-3: un hotel de tres estrellas con 24 habitaciones en las calles de Bellas Artes, cerca del Cerro Santa Lucía, con desayuno buffet y recepción las 24 horas."
   },
   {
-   "name": "Casa Vander",
-   "note": "Un hotel en un cerro cerca del ascensor Reina Victoria. Confirma cómo es el último tramo de acceso con el equipaje."
+   "name": "Gran Hotel Gervasoni",
+   "note": "Noches 4-5: 15 habitaciones decoradas de forma individual en el Paseo Gervasoni sobre la bahía, con desayuno incluido."
   },
   {
-   "name": "Hostal Forestal",
-   "note": "El desayuno está incluido. La recepción atiende las 24 horas."
+   "name": "Altiplanico Bellas Artes",
+   "note": "Noche 6: la última noche antes del vuelo a casa, reservada como una estadía aparte."
   }
  ],
  "sources": [
   {
-   "label": "Centropuerto · Paradas del bus al aeropuerto",
-   "supports": "Paradas del bus al aeropuerto, frecuencia, tiempos estimados de viaje por sentido y precios del boleto abierto."
+   "label": "Chile Travel · Valparaíso",
+   "supports": "Sitio del Patrimonio Mundial; Cerros Alegre y Concepción con calles empedradas, casas de colores y galerías de arte; 120 km por la Ruta 68; buses frecuentes desde los terminales Alameda y Pajaritos que tardan casi 2 horas; verano (de diciembre a marzo) ideal."
   },
   {
-   "label": "Chile Travel · Cerros",
-   "supports": "Cerros, barrios, Mercado Central y el aeropuerto de Santiago."
+   "label": "Centropuerto · Bus del aeropuerto",
+   "supports": "CLP 2.500 solo ida, CLP 4.300 ida y vuelta, boleto abierto por 90 días; paradas junto a la Línea 1 del Metro; del aeropuerto a Metro República cada 10 minutos, unos 48 minutos desde la T2; de República a la T2 unos 45 minutos, de Pajaritos a la T2 unos 26 minutos. Hacia el aeropuerto el bus para primero en la T1 y luego en la T2; de la T2 a Pajaritos unos 16 minutos; suma de 15 a 20 minutos en hora punta."
   },
   {
-   "label": "Chile Travel · Miradores del puerto",
-   "supports": "Miradores del puerto, ascensores, barrios de los cerros y acceso desde Santiago."
+   "label": "Red Movilidad · Tarifas",
+   "supports": "Tarifas del Metro CLP 735, 815 y 895 según la franja horaria; pago con tarjeta bip! o código QR."
   },
   {
-   "label": "Chile Travel · Arquitectura y calles peatonales del cerro Alegre y el cerro Concepción",
-   "supports": "Arquitectura y calles peatonales del cerro Alegre y el cerro Concepción."
+   "label": "UK FCDO · Seguridad y protección",
+   "supports": "Taxistas sin licencia en el aeropuerto de Santiago, impostores con credenciales y chaquetas de aspecto oficial; paga por adelantado en una de las dos casetas oficiales de taxis de la sala de llegadas, inmediatamente después de la aduana."
   },
   {
-   "label": "UNESCO · Barrio histórico del puerto",
-   "supports": "Barrio histórico del puerto, trazado y patrimonio del transporte en los cerros."
+   "label": "Gobierno de Canadá · Consejos de viaje para Chile",
+   "supports": "Alto grado de precaución; turistas atacados incluso de día; evitar caminar después del anochecer por el Cerro Alegre y otros cerros de Valparaíso, por los parques de Santiago, Bellavista y Barrio Lastarria, el Cerro Santa Lucía, el parque del Cerro San Cristóbal, la Plaza de Armas y el Mercado Central; empresas de taxis de confianza o aplicaciones de viajes compartidos; incendios de matorral y de bosque frecuentes de diciembre a marzo, normalmente desde la región de Valparaíso hasta la de La Araucanía."
   },
   {
-   "label": "Museo Chileno de Arte Precolombino · Entrada de adulto extranjero y descuentos",
-   "supports": "Entrada de adulto extranjero y descuentos."
+   "label": "Consejo de Monumentos Nacionales · Cerro Santa Lucía",
+   "supports": "Huelén, de 69 m de altura; Santiago fundado a sus pies el 12 de febrero de 1541; remodelación de 1872 por Vicuña Mackenna; Castillo Hidalgo."
   },
   {
-   "label": "Gennaros · Menú de Providencia",
-   "supports": "Menú de Providencia, platos fijos y precios publicados."
+   "label": "Chile Travel · Santiago en dos días",
+   "supports": "París-Londres a unos 800 m de La Moneda; cafés, librerías, galerías y tiendas de diseño de Lastarria; completo italiano en el Portal Fernández Concha; mote con huesillo de trigo cocido, duraznos secos y almíbar."
   },
   {
-   "label": "Chile Travel · Comida regional",
-   "supports": "Comida regional, incluidos el pino, las sopas del norte, el curanto, el cordero patagónico y las comidas de la isla."
+   "label": "Museo Nacional de Bellas Artes · Planifica tu visita",
+   "supports": "Entrada gratuita; de martes a domingo de 10:00 a 18:30, última entrada a las 18:20."
   },
   {
-   "label": "France Diplomatie · Vigilancia reforzada en zonas determinadas del sur",
-   "supports": "Vigilancia reforzada en zonas determinadas del sur, consejos sobre taxis, robos, la noche y el alojamiento."
+   "label": "Museo Nacional de Bellas Artes · Historia",
+   "supports": "Palacio de Bellas Artes de Émile Jéquier, inaugurado el 21 de septiembre de 1910 para el centenario."
   },
   {
-   "label": "FCDO del Reino Unido · Taxis",
-   "supports": "Taxis, drogas en las bebidas, delincuencia, protestas y precauciones ante terremotos."
+   "label": "Consejo de Monumentos Nacionales · Catedral de Santiago",
+   "supports": "Fachada neoclásica de Toesca desde 1780; obras de Cremonesi desde 1899: dos torres, vitrales, bóveda de cañón con imágenes bíblicas."
+  },
+  {
+   "label": "Consejo de Monumentos Nacionales · Mercado Central",
+   "supports": "Inaugurado en 1872; estructura central fabricada por Laidlaw & Sons en Escocia."
+  },
+  {
+   "label": "Chile Travel · Gastronomía típica",
+   "supports": "Cocina criolla del Valle Central con empanada de pino y caldillo de congrio en las picadas y en el Mercado Central."
+  },
+  {
+   "label": "Museo Chileno de Arte Precolombino · Entradas",
+   "supports": "Turistas extranjeros CLP 12.000; cerrado los lunes y los feriados irrenunciables."
+  },
+  {
+   "label": "Museo Chileno de Arte Precolombino · Horarios",
+   "supports": "De martes a domingo de 10:00 a 18:00, última entrada a las 17:15, cerrado los lunes; Sala Textil y Sala Surandina cerradas temporalmente."
+  },
+  {
+   "label": "Museo Chileno de Arte Precolombino · América precolombina en el arte",
+   "supports": "Arte de los pueblos precolombinos agrupado por áreas culturales, incluidas Mesoamérica y los Andes Centrales."
+  },
+  {
+   "label": "Museo Chileno de Arte Precolombino · Chile antes de Chile",
+   "supports": "Más de 14.000 años de presencia humana en Chile; secciones desde el Norte Grande hasta Rapa Nui."
+  },
+  {
+   "label": "Consejo de Monumentos Nacionales · Palacio de La Moneda",
+   "supports": "Real Casa de Moneda de Toesca, obras desde 1784, inaugurada en 1805, muros de más de un metro de grosor; sede de gobierno desde 1846; restauración tras el golpe de 1973 terminada en 1981."
+  },
+  {
+   "label": "Fundación Pablo Neruda · La Chascona",
+   "supports": "Construida desde 1953 para Matilde Urrutia, nombrada por su pelo rojo; terreno empinado cubierto de zarzas al pie del San Cristóbal; retrato de Diego Rivera."
+  },
+  {
+   "label": "Fundación Pablo Neruda · Información para visitantes",
+   "supports": "Entrada general CLP 11.000; de martes a domingo, entrada hasta las 18:00 (19:00 en enero y febrero); sin reserva, por orden de llegada; La Chascona en Fernando Márquez de la Plata 0192; La Sebastiana en Ricardo de Ferrari 692, Cerro Bellavista."
+  },
+  {
+   "label": "Funicular de Santiago · Horarios y preguntas frecuentes",
+   "supports": "Pío Nono 450; lunes de 13:00 a 19:45, de martes a domingo de 10:00 a 19:45, cerrado el primer lunes de cada mes; 5-7 minutos; los extranjeros pagan otra tarifa; estación Baquedano a unos 10 minutos a pie."
+  },
+  {
+   "label": "Chile Travel · Cerro San Cristóbal",
+   "supports": "Parque Metropolitano de más de 720 hectáreas, Jardín Japonés, Zoológico Nacional, el santuario en la cumbre."
+  },
+  {
+   "label": "Sky Costanera · Tarifas y horarios",
+   "supports": "Pisos 61 y 62 de la Gran Torre Costanera, 300 m; a diario de 10:00 a 22:00, último ascensor de subida a las 21:00; adulto CLP 25.000, tarifa del atardecer CLP 30.000."
+  },
+  {
+   "label": "FlixBus Chile · Santiago–Valparaíso",
+   "supports": "Desde CLP 3.999 (5 de diciembre de 2026); mínimo 1 hora 29 minutos; parada de Santiago (Pajaritos) junto a la estación de Metro Pajaritos, andén 16, Av. Los Pajaritos 3820; hasta el Terminal Rodoviario de Valparaíso; el primer bus suele salir hacia las 06:00, el último hacia las 22:30."
+  },
+  {
+   "label": "FlixBus Chile · Valparaíso–Santiago",
+   "supports": "Mínimo 1 hora 34 minutos; el primer bus suele salir hacia las 05:40, el último hacia las 22:25."
+  },
+  {
+   "label": "Chile Travel · Ruta de los ascensores de Valparaíso",
+   "supports": "Terminal de buses frente al Congreso, micro o colectivo unos 10 minutos hasta la Plaza de la Justicia; El Peral hasta el Paseo Yugoslavo y el Palacio Baburizza; arte callejero del Paseo Dimalow y Reina Victoria; ascensor Concepción, el más antiguo, hasta el Paseo Gervasoni con sus galerías; restaurantes en el Cerro Alegre; Cerro Concepción para un almuerzo de mariscos con vistas."
+  },
+  {
+   "label": "Chile Travel · Ruta de los ascensores",
+   "supports": "Ascensores que forman parte del Sitio del Patrimonio Mundial, con más de un siglo de historia; calles empinadas; lleva efectivo para los boletos."
+  },
+  {
+   "label": "Chile Travel · Imprescindibles de Valparaíso y Viña del Mar",
+   "supports": "CLP 1.000 por viaje para los turistas extranjeros en los funiculares; Escalera Piano; Plaza Sotomayor con el Monumento a los Héroes de Iquique y el edificio de la Armada; Muelle Prat a 3 minutos a pie con paseos en bote por la bahía."
+  },
+  {
+   "label": "Ascensores de Valparaíso · El Peral",
+   "supports": "En funcionamiento; de 7:00 a 21:30; turistas extranjeros CLP 1.000 por viaje."
+  },
+  {
+   "label": "Ascensores de Valparaíso · Reina Victoria",
+   "supports": "En funcionamiento; de 7:00 a 21:30; turistas extranjeros CLP 1.000 por viaje."
+  },
+  {
+   "label": "Ascensores de Valparaíso · Concepción",
+   "supports": "En funcionamiento; de 7:00 a 21:30."
+  },
+  {
+   "label": "Ascensores de Valparaíso · Espíritu Santo",
+   "supports": "En funcionamiento; de 7:00 a 22:00; turistas extranjeros CLP 1.000 por viaje."
+  },
+  {
+   "label": "Museo Baburizza · Información para visitantes",
+   "supports": "Paseo Yugoslavo 176, Cerro Alegre; de martes a domingo de 10:00 a 18:00; extranjeros CLP 6.000, menores de 12 años gratis."
+  },
+  {
+   "label": "Chile Travel · Dos días en los cerros",
+   "supports": "El Peral desde la Plaza de la Justicia hasta el Paseo Yugoslavo y el Palacio Baburizza; Cerro Concepción, Paseo Gervasoni y Paseo Dimalow; Iglesia Luterana, Paseo Atkinson, Escalera Piano; La Sebastiana por la mañana; Caleta Portales a unos 20 minutos en transporte local para mariscos y lobos marinos; paseo en bote por la bahía desde el Muelle Prat."
+  },
+  {
+   "label": "Chile Travel · Cerro Alegre y Concepción",
+   "supports": "Arquitectura de los inmigrantes europeos del siglo XIX y casas restauradas; Iglesia Luterana; paseos Gervasoni y Yugoslavo."
+  },
+  {
+   "label": "Fundación Pablo Neruda · La Sebastiana",
+   "supports": "La búsqueda de 1959; la casa inconclusa de Sebastián Collado con una pajarera en el tercer piso, su muerte en 1949; compra compartida con Marie Martner y su marido; el tercer y cuarto piso y la torre de Neruda; «escaleras y terrazas»; retrato de Walt Whitman; fiesta de inauguración el 18 de septiembre de 1961; su último Año Nuevo, 1972-73."
+  },
+  {
+   "label": "Chile Travel · La Sebastiana",
+   "supports": "Estudio del cuarto piso con vistas a la bahía; colectivo o taxi desde el Plan, o el ascensor Espíritu Santo y 10 minutos a pie por la calle Ferrari."
+  },
+  {
+   "label": "Meganoticias · Museo a Cielo Abierto",
+   "supports": "Museo al aire libre en el Cerro Bellavista: 20 murales en fachadas y escaleras; obras de Roberto Matta, Nemesio Antúnez y Mario Carreño; calle Ferrari y la escalera de colores con un mapa de los murales."
+  },
+  {
+   "label": "Chile Travel · Plaza Sotomayor",
+   "supports": "Corazón cívico de Valparaíso; Monumento a los Héroes de Iquique; sede de la Armada de Chile; paseos en bote desde el Muelle Prat."
+  },
+  {
+   "label": "EFE · Servicio Limache–Puerto",
+   "supports": "Estaciones como Puerto, Bellavista y Viña del Mar; primeros trenes a las 06:00 de lunes a viernes, a las 08:00 los sábados y a las 09:00 los domingos y festivos."
+  },
+  {
+   "label": "EFE · Tarifas Limache–Puerto",
+   "supports": "Zona A; tarjeta de transporte CLP 3.000 con CLP 500 de carga inicial."
+  },
+  {
+   "label": "Chile Travel · Día de la Comida Chilena",
+   "supports": "Chorrillana, pastel de jaiba y machas a la parmesana."
+  },
+  {
+   "label": "Chile Travel · Valle de Casablanca",
+   "supports": "Sauvignon Blanc, Chardonnay y Pinot Noir de clima frío; Casablanca a 80 km de Santiago y a 40 km de Valparaíso por la Ruta 68."
+  },
+  {
+   "label": "Viña Casas del Bosque · Tour Aromas",
+   "supports": "CLP 38.000; unos 50 minutos; de lunes a domingo a las 10:30, 12:15, 15:00 y 16:30; en inglés o español; cuatro vinos."
+  },
+  {
+   "label": "Museo de la Memoria y los Derechos Humanos · Visita",
+   "supports": "De martes a domingo de 10:00 a 18:00, última entrada a las 17:30; cerrado el 1 de enero, el 1 de mayo, el 18 y el 19 de septiembre y el 25 de diciembre; junto a la estación Quinta Normal de la Línea 5."
+  },
+  {
+   "label": "Museo de la Memoria y los Derechos Humanos · Sobre el museo",
+   "supports": "Violaciones de los derechos humanos por el Estado chileno entre 1973 y 1990; homenaje a las víctimas y a sus familias; inaugurado en enero de 2010."
+  },
+  {
+   "label": "Chile Travel · Museos y centros culturales",
+   "supports": "Museo de la Memoria y los Derechos Humanos, entrada gratuita."
+  },
+  {
+   "label": "KAYAK · Altiplanico Bellas Artes",
+   "supports": "Santo Domingo 526; tres estrellas; 24 habitaciones; desayuno buffet gratuito; recepción las 24 horas; precio medio de una noche entre semana USD 86 (2 de diciembre de 2026)."
+  },
+  {
+   "label": "KAYAK · Gran Hotel Gervasoni",
+   "supports": "Paseo Gervasoni 1; 15 habitaciones decoradas de forma individual; restaurante; desayuno gratuito; precio medio de una noche entre semana USD 84 (2 de diciembre de 2026)."
+  },
+  {
+   "label": "Gennaros · Carta",
+   "supports": "Dr. Pedro Lautaro Ferrer 3181, Providencia; chorrillana chica CLP 9.900 (papas fritas, churrasco, cebolla frita, 2 huevos); lomo a lo pobre CLP 15.950; pisco sour CLP 5.900."
+  },
+  {
+   "label": "Entel Chile · Ofertas prepago",
+   "supports": "10 GB y 250 minutos por CLP 5.000."
+  },
+  {
+   "label": "Banco Central de Chile · Monedas extranjeras en pesos",
+   "supports": "Libra esterlina a CLP 1.348,32 el 1 de diciembre de 2026."
+  },
+  {
+   "label": "KAYAK · Vuelos de Londres a Santiago",
+   "supports": "Ida y vuelta habitual GBP 904-1.276."
+  },
+  {
+   "label": "OMM · Normales climáticas de Santiago",
+   "supports": "Normales de Santiago: máxima de abril 23,1 °C; máxima de octubre 22,9 °C."
   },
   {
    "label": "OpenStreetMap · Santiago",
-   "supports": "Coordenadas representativas de las localidades para el mapa de ruta."
+   "supports": "Coordenadas representativas de la ciudad para el mapa de la ruta."
   },
   {
    "label": "OpenStreetMap · Valparaíso",
-   "supports": "Coordenadas representativas de las localidades para el mapa de ruta."
+   "supports": "Coordenadas representativas de la ciudad para el mapa de la ruta."
   },
   {
-   "label": "Hostal Forestal · Dirección en Coronel Santiago Bueras y recepción multilingüe las 24 horas",
-   "supports": "Dirección en Coronel Santiago Bueras y recepción multilingüe las 24 horas."
+   "label": "Hotel Gervasoni · Hotel y preguntas frecuentes",
+   "supports": "Paseo Gervasoni 1, Cerro Concepción; 15 habitaciones, desayuno incluido; tres plazas de estacionamiento frente al hotel; restaurante abierto actualmente solo para eventos; restaurantes cercanos La Concepción y Café Turri."
   },
   {
-   "label": "Hostal Forestal · Precios iniciales por persona por noche",
-   "supports": "Precios iniciales por persona por noche, desayuno, baño compartido o privado y condiciones de impuestos."
+   "label": "Café Turri · Dirección",
+   "supports": "Restaurante Café Turri, Templeman 147, Cerro Concepción, Valparaíso."
   },
   {
-   "label": "Casa Vander · Dirección en el cerro Alegre y cercanía al ascensor Reina Victoria",
-   "supports": "Dirección en el cerro Alegre y cercanía al ascensor Reina Victoria."
+   "label": "Café Turri · Carta",
+   "supports": "Machas a la parmesana CLP 23.000; pastel de jaiba CLP 19.500; crema del día CLP 10.000; pisco sour tradicional CLP 7.000; copa de Sauvignon Blanc CLP 5.800."
   },
   {
-   "label": "FlixBus Chile · Duración mínima del operador Santiago–Valparaíso",
-   "supports": "Duración mínima del operador Santiago–Valparaíso, distancia, precio inicial y direcciones de los terminales."
+   "label": "Restaurant Caleta Portales · Horarios y ubicación",
+   "supports": "En Caleta Portales, Avenida España, a pocos pasos de la estación Portales (Metro Valparaíso); cocina de 12:00 a 17:30 de lunes a viernes, de 12:00 a 18:00 sábados y domingos."
   },
   {
-   "label": "Buses Transantin · Duración promedio publicada Santiago–Valparaíso",
-   "supports": "Duración promedio publicada Santiago–Valparaíso."
-  },
-  {
-   "label": "Fundación Pablo Neruda · Entrada general a la casa museo",
-   "supports": "Entrada general de 2026, última entrada según la temporada, dirección y condiciones para entrar sin reserva."
-  },
-  {
-   "label": "Museo Chileno de Arte Precolombino · Horario de visita",
-   "supports": "Días de apertura, última entrada y cierres temporales de las salas."
-  },
-  {
-   "label": "FlixBus · De Valparaíso a Santiago",
-   "supports": "Tarifa mínima del bus y tiempo de viaje en el sentido de regreso."
+   "label": "Restaurant Caleta Portales · Carta",
+   "supports": "Machas a la parmesana CLP 18.150; pastel de jaibas CLP 16.900; caldillo de congrio CLP 14.850; merluza austral frita CLP 11.400; pisco sour CLP 4.500; Kunstmann CLP 6.500."
   }
  ],
  "airport": {
   "name": "Aeropuerto Internacional Arturo Merino Benítez",
-  "onward": "Centropuerto conecta el aeropuerto con Pajaritos y República."
+  "onward": "Los buses de Centropuerto van desde ambas terminales hasta Pajaritos y Metro República, junto a la Línea 1 del Metro, por CLP 2.500 solo ida."
  },
  "photos": {
   "chile-7-days-1": {
-   "alt": "Palmeras y las terrazas del cerro Santa Lucía",
-   "caption": "Palmeras y las terrazas del cerro Santa Lucía."
+   "alt": "Palmeras y las terrazas del Cerro Santa Lucía",
+   "caption": "Palmeras y las terrazas del Cerro Santa Lucía."
   },
   "chile-7-days-2": {
-   "alt": "Una vista a través de la Plaza Sotomayor en Valparaíso",
-   "caption": "Una vista a través de la Plaza Sotomayor en Valparaíso."
+   "alt": "Vista de la Plaza Sotomayor en Valparaíso",
+   "caption": "Vista de la Plaza Sotomayor en Valparaíso."
   },
   "chile-7-days-3": {
    "alt": "Los pisos superiores de La Sebastiana sobre Valparaíso",
@@ -215,10 +442,8 @@
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }
