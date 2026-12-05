@@ -1,4 +1,15 @@
 {
   "about": "Report items a person or model checked and chose to keep, so tools/maintenance.py stops listing them until `until`. Keys: price:<country>/<slug>:<json path>, date:<country>/<slug>:<json path>:<YYYY-MM-DD>, link:<url>. Give the reason and the day it was checked; never add an entry without a real check. See docs/runbooks/maintenance.md.",
-  "items": {}
+  "items": {
+    "date:chile/transport-chile:sections[4].paragraphs[0]:2026-11-30": {
+      "reason": "SKY's Santiago-Puerto Natales fare list covers a range of months (November 2026 to July 2027) that is still running; the sentence stays true",
+      "checked": "2026-12-05",
+      "until": "2027-07-31"
+    },
+    "date:guatemala/where-to-stay-guatemala:sources[61].supports:2026-12-06": {
+      "reason": "Source note records the hotel prices shown for a sample night when the page was read; history, not a deadline for the guide text",
+      "checked": "2026-12-05",
+      "until": "2027-12-05"
+    }
+  }
 }
