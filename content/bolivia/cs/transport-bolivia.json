@@ -1,135 +1,253 @@
 {
  "lang": "cs",
  "source": "transport-bolivia",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Doprava po Bolívii",
  "province": "Bolívie",
- "title": "Doprava po Bolívii: letadla, dálkové autobusy a lanovky v La Pazu",
- "description": "Porovnejte let či noční autobus do Uyuni, přejezd přes jezero, jízdné v lanovkách v La Pazu a dopravu na letiště v Sucre.",
- "searchIntent": "Porovnejte let či noční autobus do Uyuni, přejezd přes jezero, jízdné v lanovkách v La Pazu a dopravu na letiště v Sucre.",
- "intro": "Na trase z La Pazu do Sucre je nejcitlivější návaznost na začátek výletu z Uyuni. Zpožděný autobus nebo zrušený let vás může stát místo ve voze. Pokud přijíždíte hlavně kvůli výletu na solnou pláň, před odjezdem přenocujte ve městě.",
- "answer": "Pokud je na váš termín místo, leťte z El Alta do Uyuni. BoA zveřejňuje ceny od 825 BOB na osobu a maximální referenční cena letenky stanovená regulátorem je 1 445 BOB včetně letištního poplatku. Noční autobus je samostatná silniční varianta. Zveřejněné běžné jízdné v lanovce v La Pazu je 3 BOB za první linku a 2 BOB za přestup.",
- "duration": "Vybírejte podle dne cesty a návaznosti",
+ "title": "Doprava po Bolívii: lety, dálkové autobusy a lanovky v La Pazu",
+ "description": "Jak se dopravit po Bolívii: let do Uyuni, denní autobusy do Potosí a Sucre, autobusy k jezeru, lanovky v La Pazu, jižní vlak a blokády silnic.",
+ "searchIntent": "Jak se dopravit po Bolívii: let do Uyuni, denní autobusy do Potosí a Sucre, autobusy k jezeru, lanovky v La Pazu, jižní vlak a blokády silnic.",
+ "intro": "Na klasické trase z La Pazu do Sucre nahradí jeden krátký let noc v autobuse a všechno ostatní jede za denního světla: autobusy přes altiplano k jezeru Titicaca, lodě na Isla del Sol, autobusy hornickou krajinou mezi Uyuni, Potosí a Sucre a lanovky nad La Pazem. Tři z těchto jízd stojí za to zažít samy o sobě: přívoz v Tiquině, Červená linka nad La Pazem a týdenní vlak jižně od Uyuni.",
+ "answer": "Nejdřív si rezervujte let z El Altu do Uyuni: BoA a EcoJet tam létají přímo asi hodinu, za typické jednosměrné jízdné **USD 129 až 181**. Všechny ostatní úseky klasické trasy jedou ve dne: přímý autobus v 07:00 z La Pazu do Copacabany (**USD 7**), autobus zpět v 13:30, autobus v 09:00 z Uyuni do Potosí a autobus ve 14:00 dál do Sucre, odkud BoA letí zpět do La Pazu přes Cochabambu. Před každým dnem na silnici si zkontrolujte mapu silničního úřadu, zda nejsou blokády.",
+ "duration": "Vybírejte podle dne cesty a návazností",
  "base": "La Paz, Copacabana, Uyuni, Potosí a Sucre",
- "season": "Blokády a nedostatek paliva mohou zasáhnout dopravu v kterémkoli ročním období.",
+ "season": "Blokády silnic, stávky a nedostatek paliva mohou kdykoli během roku na krátké upozornění zastavit silniční dopravu.",
  "keywords": [
-  "Doprava po Bolívii",
+  "doprava po Bolívii",
   "cestování po Bolívii",
-  "Doprava po Bolívii"
+  "jak se dostat po Bolívii"
  ],
  "sections": [
   {
-   "title": "Z El Alta na solnou pláň",
+   "title": "Přehled trasy a co rezervovat jako první",
    "paragraphs": [
-    "Vyhledejte u aerolinek let La Paz (LPB) – Uyuni (UYU) pro celou svou skupinu. Z referenčních 1 445 BOB připadá 1 430 BOB na tarif a 15 BOB na letištní poplatek. Zavazadla, dostupnost míst a možnost průběžného tarifu závisí na letence. Při porovnání mezinárodního příletu považujte Viru Viru (VVI) v Santa Cruz za jiné vstupní letiště.",
-    "U autobusu počítá Todo Turismo s deseti hodinami mezi svými kancelářemi. V La Pazu je sraz na Pasaje Kramer 710 u Avenida Uruguay, mimo hlavní autobusové nádraží. V Uyuni využijte kancelář na Avenida Cabrera. Na jízdence si přečtěte čas odjezdu i čas, kdy se máte dostavit. Při výběru spoje se ptejte na bezpečnostní pás. Britské úřady upozorňují na nehody dálkových autobusů a krádeže cenností během spánku cestujících. Kanada uvádí časté nehody autobusů, zejména na nočních linkách. Německo i Francie doporučují nejezdit po silnici v noci, takže kde je to možné, je bezpečnější denní let či autobus."
+    "Klasická první cesta z našeho [průvodce první cestou](bolivia/first-trip-bolivia) spojuje La Paz, jezero Titicaca, solnou pláň Uyuni, Potosí a Sucre. Před odjezdem z domova má smysl rezervovat jediný úsek: let z El Altu do Uyuni, který ušetří noc na silnici a přistává ráno, takže odpoledne zůstane volné ve městě. Ostatní jsou krátké denní jízdy, prodávané na terminálech, v kanceláři Mirrorland v Uyuni nebo online.",
+    "Úseky této trasy v pořadí:",
+    "| Úsek | Čím | Odjezd | Trvá | Jízdné, jedním směrem |\n| --- | --- | --- | --- | --- |\n| La Paz – Copacabana | Přímý autobus z autobusového terminálu v La Pazu | 07:00 | asi 4 h | USD 7, plus BOB 2 v Tiquině |\n| Copacabana – Isla del Sol | Veřejná loď z hlavního mola | 08:30 | asi 1 h 30 do Yumani | BOB 30 až 40 tam a zpět |\n| Copacabana – La Paz | Přímý autobus z Plaza Sucre | 13:30 | příjezd v 17:30 | USD 7, plus BOB 2 v Tiquině |\n| El Alto – Uyuni | BoA nebo EcoJet, přímý let | ráno | asi 1 h | typicky USD 129 až 181 |\n| Uyuni – Potosí | Autobus Diana Tour | 09:00 | příjezd ve 13:00 | USD 9 |\n| Potosí – Sucre | Autobus Trans Emperador | 14:00 | příjezd v 18:00 | USD 7 |\n| Sucre – La Paz | BoA, přes Cochabambu | večer | 2 h 10 až 3 h 30 | typicky USD 82 až 146 |",
+    "Německo a Francie nedoporučují cestovat po silnici v noci a Kanada uvádí, že autobusové nehody jsou časté, zvláště u nočních spojů: proto denní autobusy a let. Další cestovní doporučení shrnuje náš [průvodce zdravím a bezpečností](bolivia/health-and-safety-bolivia)."
    ]
   },
   {
-   "title": "Přejezd přes jezero mění plán dne",
+   "title": "Létání: Uyuni, Santa Cruz, Sucre a Amazonie",
    "paragraphs": [
-    "Před Copacabanou vede silnice přes průliv Tiquina. Jednodenní výlet Bolivia Hop vyzvedává cestující brzy ráno v centru La Pazu, překonává průliv cestou tam i zpět a plánuje návrat do La Pazu ve 22:30. Dvoudenní [výlet k jezeru s přenocováním](bolivia/copacabana-and-isla-del-sol) poskytne noc v Copacabaně a plavbu na ostrov před návratem do La Pazu ve 22:30. Většinu zpáteční cesty jedete za tmy. Německo a Francie nedoporučují noční silniční cesty, Kanada uvádí časté nehody autobusů, zejména na nočních linkách. Chcete-li se vracet ve dne, přidejte druhou noc v Copacabaně a využijte ranní autobus známé firmy. Provozovatel inzeruje cenu 59 USD na osobu. Ubytování, jídlo a vstup na území komunity Yumani za 20 BOB se připlácejí zvlášť.",
-    "Pro ubytované mimo oblast hotelového svozu, včetně Sopocachi, uvádí dopravce sraz v centru. Ulici vyzvednutí si potvrďte podle jízdenky. Lodě na jezeře jsou často velmi jednoduché. Zkontrolujte, zda jsou na palubě záchranné vesty pro všechny a nenastupujte na plavidlo, které působí přetíženě. Před odletem si ponechte čas po návratu do La Pazu."
+    "Boliviana de Aviación (BoA) a EcoJet létají přímo z El Altu na Joya Andina, letiště v Uyuni, asi hodinu: dva až tři lety denně, všechny odlétají ráno, za typické jednosměrné jízdné USD 129 až 181. Přistanete tak, že vám zůstane odpoledne na hřbitov lokomotiv a noc odpočinku před solnou pláni. Náš [průvodce Salar de Uyuni](bolivia/salar-de-uyuni) srovnává zájezdy, které začínají následující den.",
+    "Mnoho dálkových letenek končí ve Viru Viru v Santa Cruz, odkud BoA a EcoJet létají do La Pazu sedmkrát až desetkrát denně, asi 1 h 05 ve vzduchu, za typické jednosměrné jízdné USD 88 až 130. Tento úsek odlétejte: silnice vede přes Chapare, kam Spojené království nedoporučuje cestovat jinak než z nezbytných důvodů, včetně silnic 4 a 24. Mezi Sucre a La Pazem není přímý let; BoA spojuje přes Cochabambu za 2 h 10 až 3 h 30, za typické jednosměrné jízdné USD 82 až 146, a její večerní lety přistávají v El Altu pozdě v noci. Do Amazonie létá EcoJet z El Altu do Rurrenabaque asi třikrát týdně, zhruba za 40 minut, za asi USD 100 až 104 jedním směrem.",
+    "Vnitrostátní lety se někdy na krátké upozornění ruší nebo mají velké zpoždění a let ze Sucre přistává pozdě, takže si před letem domů nechte noc v La Pazu."
    ]
   },
   {
-   "title": "Jak jezdit lanovkami v La Pazu",
+   "title": "Přílet do El Altu, Uyuni a Sucre",
    "paragraphs": [
-    "Mi Teleférico se hodí na městský výlet, při kterém jsou jízda a výhled součástí zážitku. Podle běžných tarifů v oznámení ministerstva veřejných prací z prosince 2025 stojí jízda po dvou navazujících linkách 5 BOB za dospělého. Při samostatné cestě zpět se účtuje znovu. Porovnejte stanice s adresou a s posledním úsekem pěšky, zejména máte-li zavazadla.",
-    "Dočasný pozdější konec provozu v oznámení platil při konkrétním přerušení dopravy. Řiďte se provozními údaji dopravce pro den své cesty. Pro letištní odvoz ode dveří ke dveřím si nechte hotelem objednat registrované radiotaxi. Vyhněte se vozům, v nichž už někdo jede. Německo informuje o loupežích po vyzvednutí cestujících neobjednaným taxi na letišti El Alto či na autobusovém nádraží v La Pazu, s komplici vydávajícími se za policisty. Každý v uniformě by měl ukázat služební průkaz."
+    "Letiště El Alto leží na altiplanu ve výšce asi 4 070 metrů a jízda dolů do centra La Pazu trvá 30 až 45 minut. Požádejte hotel, aby poslal radio taxi, jehož název společnosti a telefonní číslo jsou na střeše. Tarif regulátora z roku 2018 uvádí BOB 62 do centra a BOB 67 do Sopocachi; taxíky nemají taxametr, takže cenu si dohodněte před nástupem. Regulovaný letištní minibus stojí BOB 4,50 na Plaza Isabel La Católica a je to volba jen pro lehká zavazadla. Předem objednaný soukromý transfer, například od Tangolu, stojí USD 57 na osobu pro dva v roce 2026 a USD 38 podle sazby pro rok 2027. Německo hlásí loupeže páchané falešnými taxikáři v El Altu a na autobusovém terminálu v La Pazu, což je důvod, proč si auto objednat.",
+    "V Uyuni stojí soukromý denní transfer s řidičem od Oasis Bolivia USD 19 na osobu pro dva z letiště, nebo USD 11 z autobusového terminálu či nádraží (v noci USD 12). Lety do Sucre používají letiště Alcantarí (SRE). Departementní vláda stanovuje cenu schváleného taxíku na BOB 80 z centra a okolních ulic a BOB 100 z El Tejar, Villa Margarita a oblasti starého letiště a minibus Tu Lobo na BOB 15 na osobu z Las Plantitas."
    ]
   },
   {
-   "title": "Potosí, Sucre a letiště",
+   "title": "Dálkové autobusy: terminál, sedadla a noční spoje",
    "paragraphs": [
-    "Prodejce jízdenek Mirrorland uvádí z Uyuni autobus Diana Tour kolem 09:00 s plánovaným příjezdem do Potosí asi za čtyři hodiny za 9 USD za sedadlo. Před pokračováním přenocujte. Pro další úsek prodejce Tickets Bolivia nabízí Trans Emperador z Potosí kolem 10:00, s příjezdem do Sucre asi za čtyři hodiny, od 7 USD za místo. Ani jeden dopravce na internetu nezveřejňuje vlastní jízdní řád. U prodejce si ověřte sedadla a odjezdový terminál pro svůj den. Ze zveřejněného jízdního řádu nezjistíte, zda blokáda uzavřela křižovatku.",
-    "Podle tarifu správy departementu Chuquisaca z července 2026 stojí minibus Tu Lobo z Las Plantitas na letiště Alcantarí 15 BOB na cestujícího. Taxi oprávněného sdružení Alcantarí z centra Sucre stojí 80 BOB, zveřejněná sazba pro okrajové části je 100 BOB. Při plánování odjezdu započtěte i cestu na zastávku minibusu."
+    "Hlavní autobusový terminál La Pazu leží na Avenida Perú na severu města a každý cestující si před nástupem kupuje terminálový poplatek asi BOB 2,50. Autobusy prodávají sedadla až ve třech třídách, regular, semicama a cama, za stoupající ceny: autobus 6 de Octubre ze Sucre do Uyuni například stojí USD 13, 16 nebo 19. V Uyuni prodává Mirrorland místenky většiny společností ve své kanceláři na Avenida Ferroviaria mezi ulicemi Arce a Sucre a Tickets Bolivia prodává mnoho tras online, s cenami v amerických dolarech.",
+    "Každý přímý autobus mezi La Pazem a Uyuni jede přes noc, odjíždí zhruba mezi 19:00 a 22:30 a přijíždí kolem úsvitu. Todo Turismo, které trasu obsluhuje denně s večeří a snídaní na palubě, odjíždí ve 21:00 v obou směrech z vlastních kanceláří: v La Pazu na Pasaje Kramer 710, z Avenida Uruguay asi 100 metrů před autobusovým terminálem, a v Uyuni na Avenida Cabrera 158. Jízda trvá asi deset hodin; sedadla stojí podle třídy USD 34 až USD 49 a změna data stojí USD 5 na cestujícího až do 48 hodin před odjezdem. Jiné společnosti prodávají místa od asi USD 16.",
+    "Ostatní dálkové autobusy jedou také přes noc. Autobus Trans Copacabana s polohovacími sedadly odjíždí z La Pazu do Sucre mezi 19:00 a 20:00 a přijíždí kolem 08:00, za USD 28 až 31 online; autobusy do Potosí odjíždějí z La Pazu mezi 20:30 a 21:30 na desetihodinovou jízdu k Nueva Terminal, za USD 22. Ze Santa Cruz odjíždějí 6 de Octubre a El Mexicano z bimodálního terminálu na Avenida Intermodal v 15:30 a v 18:00 na 13 až 14 hodin dlouhou jízdu do Sucre. Jízdenka prodávaná jako „condicionado“ znamená, že společnost nemusí být schopna zaručit příjezd, takže ji kupujte jen tehdy, když si můžete dovolit vyčkat zpoždění."
    ]
   },
   {
-   "title": "Když chybí palivo nebo je silnice neprůjezdná",
+   "title": "Jezero Titicaca autobusem a lodí",
    "paragraphs": [
-    "V červnu 2026 společnost YPFB oznámila, že blokády zdržely cisterny mířící do skladu Senkata, který zásobuje La Paz a El Alto. Britské úřady upozorňují na pravidelný nedostatek benzinu a nafty, který může přerušit meziměstské autobusy i městskou dopravu. Jejich doporučení pro Bolívii odkazují na celostátní mapu stavu silnic ABC. Než opustíte hotel, prověřte svůj úsek včetně silnice na letiště. Let může proběhnout, i když se k němu po zemi nedostanete.",
-    "Zůstaňte na výchozí straně blokády. Odtud kontaktujte dopravce kvůli posunu jízdenky nebo počkejte na obnovení provozu. Todo Turismo žádá dotčené cestující, aby se ozvali. Kdo se neozve, je veden jako cestující, který se nedostavil. U samostatně rezervované navazující lodi, letu nebo džípu si musíte změnu domluvit zvlášť."
+    "V polovině 154 km dlouhé cesty do Copacabany všichni vystupují z autobusu u úžiny Tiquina: cestující přeplují jezero malým přívozem za BOB 2, zatímco autobus a zavazadla je následují na dřevěném voru. Přímé autobusy společností Vicuna Travel, Trans Titicaca a Diana Tours odjíždějí z autobusového terminálu v La Pazu v 07:00, 07:30, 08:00 a 10:00, za USD 7 za místo; autobus v 07:00 má dorazit do Copacabany v 11:00.",
+    "Zpět z Copacabany odjíždějí přímé autobusy z Plaza Sucre od 13:30 do 18:30. Autobus v 13:30, s příjezdem v 17:30, přijíždí za denního světla. Z peruánského Puna má autobus Bolivia Hop v 08:00 dorazit do Copacabany v 13:30, za USD 49 až do La Pazu, s hostem, který pomáhá na hranici v Kasani; razítka vysvětluje [průvodce vstupem](bolivia/entry-bolivia).",
+    "Lodě na Isla del Sol odplouvají z hlavního mola Copacabany na malecónu v 08:30 a 13:30, asi 1 h 30 do Yumani na jihu a 2 až 2 h 30 do Challapampy na severu, za BOB 30 až 40 tam a zpět, koupené v kioscích na molu. Lodníci často čekají na plnou loď, takže počítejte s rezervou. Kanada radí nastupovat jen na loď se záchrannými vestami pro každého cestujícího, a ne na takovou, která vypadá přetížená. Náš [průvodce Copacabanou a Isla del Sol](bolivia/copacabana-and-isla-del-sol) popisuje procházky a vstupenky pro komunity."
+   ]
+  },
+  {
+   "title": "Jih: Uyuni, Potosí, Sucre a týdenní vlak",
+   "paragraphs": [
+    "Z Uyuni do Potosí je to 204 km, asi čtyři hodiny autobusem. Autobus Diana Tour v 09:00, s příjezdem ve 13:00, stojí v Mirrorlandu USD 9; jiné společnosti jezdí s autobusy semicama od 07:30, uváděnými online za USD 11 až 15. Z Potosí odjíždí z Nueva Terminal na Avenida Las Banderas 13 autobusů denně mezi 06:00 a 19:00 na 155 km do terminálu v Sucre na Avenida Ostria Gutiérrez. Autobus Trans Emperador ve 14:00, s příjezdem v 18:00, stojí USD 7 a nechává ráno volné na mincovnu; [náš průvodce Potosí](bolivia/potosi) uvádí časy prohlídek.",
+    "6 de Octubre provozuje denní autobus ze Sucre do Uyuni v 09:30, s příjezdem v 17:00. Do Argentiny odjíždí Trans Tupiza z Uyuni do pohraničního města Villazón v 10:00, s příjezdem v 15:00, za USD 16. Třídenní zájezd po lagunách může také končit na chilské hranici u San Pedro de Atacama, pokud to dohodnete při rezervaci.",
+    "Expreso del Sur společnosti Ferroviaria Andina, ferrobus, je jediný osobní vlak přes Uyuni, jednou týdně v každém směru. Z Oruro odjíždí v pondělí ve 21:30 a do Uyuni přijíždí ve 04:23 (BOB 60), pak jede z Uyuni na jih v úterý v 06:00 přes Atocha a Tupizu, město mezi červenými kopci a kaňony, do Villazónu v 16:30, za BOB 22, 25 a 25 za tři etapy. Jižně od Uyuni trať klesá o zhruba 800 metrů, kolem Atochy, starého hornického města obklopeného horami a řekami, do Tupizy ve výšce 2 850 metrů, položené mezi červenými kopci, kaňony a řekami; u Tupizy, v San Vicente, prý v roce 1908 zahynuli Butch Cassidy a Sundance Kid. Vlak se vrací na sever ve čtvrtek a z Uyuni do Oruro odjíždí v pátek v 01:00. Provoz je omezený a nepravidelný, takže se jím svezte kvůli krajině, ne kvůli návaznosti."
+   ]
+  },
+  {
+   "title": "Doprava po La Pazu a Sucre",
+   "paragraphs": [
+    "V La Pazu je deset linek lanovky Mi Teleférico nejrychlejším způsobem, jak se dostat přes město, a kabiny ukazují, jak město vyplňuje svůj kaňon. První linka stojí BOB 3 a každý přestup BOB 2 a síť jezdí od 06:30 do 22:30 od pondělí do soboty a od 07:00 do 21:00 v neděli a o státních svátcích. Červená linka stoupá za 11 minut ze stanice Estación Central, na místě staré železniční stanice, kolem Hlavního hřbitova do 16 de Julio na okraji El Altu; Žlutá linka klesá ze stanice Mirador, na okraji El Altu, přes Sopocachi do Libertador za 17 minut a Zelená linka pokračuje dolů do Irpavi v Zona Sur za 16 minut. Náš [průvodce La Pazem](bolivia/la-paz) navrhuje okruh s nejlepšími výhledy.",
+    "Jinak použijte radio taxi objednané přes hotel; aplikace pro objednávání jízd nejsou v mnoha bolivijských městech dostupné. Minibusy pokrývají zbytek La Pazu a výlety za město: do Tiwanaku stojí minibus z La Pazu BOB 7. Centrum Sucre je dost malé na to, abyste ho prošli pěšky, a [náš průvodce Sucre](bolivia/sucre) popisuje městské autobusy a kyvadlovou dopravu ke stopám dinosaurů."
+   ]
+  },
+  {
+   "title": "Jízda vlastním autem",
+   "paragraphs": [
+    "Pronajaté auto na této trase přidává málo; mezi městy je bezpečnější volbou auto s místním řidičem, zvláště v období dešťů. Pokud řídíte sami, vezměte si k řidičskému průkazu mezinárodní řidičský průkaz, který potřebujete k pronájmu i k řízení; britští řidiči potřebují průkaz podle úmluvy z roku 1949, který se prodává jen ve Spojeném království, takže si ho obstarejte před odjezdem. Zákonný limit alkoholu v krvi je 0,00 %. Po nehodě zůstaňte na místě, dokud nepřijede policie; po nehodě se zraněními může řidič počítat s tím, že bude zpočátku zadržen, ať už zavinil nehodu kdokoli.",
+    "Další omezení jsou pohonné hmoty. Nedostatek benzinu a nafty způsobuje dlouhé fronty, které mohou řidiče zablokovat na několik dní, nafta se neprodává soukromým řidičům aut s motory pod čtyři litry a některé stanice odmítly prodat palivo vozidlům se zahraniční registrací. Pohon všech kol je mimo velká města nezbytný, zvláště v horách a v období dešťů, a Francie nedoporučuje jezdit vlastním vozidlem po solné pláni, především v období dešťů."
+   ]
+  },
+  {
+   "title": "Blokády silnic, stávky a plán B",
+   "paragraphs": [
+    "Kanada jmenuje silnice k letišti El Alto, k jezeru Titicaca, do Uyuni, Potosí a Tiwanaku mezi těmi, které je třeba zkontrolovat před vyjetím. V červnu 2026 byl vyhlášen celostátní výjimečný stav, aby bezpečnostní složky mohly blokády odstranit, a Německo očekává, že potrvá do 17. prosince 2026. Dopravní odbory vyhlásily 30. listopadu 2026 stávku na dobu neurčitou, která omezuje městskou i meziměstskou dopravu po celé zemi.",
+    "Před každým dnem na silnici zkontrolujte online mapu stavu silnic silničního úřadu (ABC), která se otevře jen z Bolívie, a zeptejte se autobusové společnosti. Nikdy neprojíždějte blokádu, ani takovou, která vypadá neobsazená; vezměte si vodu, jídlo, teplé oblečení a léky pro dlouhé čekání, a pokud se silnice uzavře, zůstaňte na místě a přesuňte další rezervaci. Todo Turismo žádá cestující zadržené blokádou, aby je kontaktovali kvůli domluvě čekání nebo vyzvednutí cestou, a toho, kdo se neozve, bere jako nedostavivšího se; Tickets Bolivia umožňuje nechat datum otevřené bez příplatku, dokud se doprava nevrátí k normálu. Let může probíhat, i když je silnice k letišti zablokovaná, takže ověřte obojí."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Zaručuje 1 445 BOB sedadlo do Uyuni?",
-   "a": "Je to maximální referenční cena letenky regulátora pro La Paz–Uyuni. V nabídce aerolinek pro dané datum ověřte tarif, zavazadla v ceně a volná místa."
+   "q": "Mám z La Pazu do Uyuni letět, nebo jet autobusem?",
+   "a": "Leťte: asi hodinu přímo s BoA nebo EcoJet, za typické jednosměrné jízdné USD 129 až 181. Každý přímý autobus jede přes noc, asi deset hodin, za USD 16 až 49."
   },
   {
-   "q": "Mohou dva lidé jet letištním minibusem v Sucre za jedno jízdné?",
-   "a": "Jízdné činí 15 BOB na osobu, dvě místa z Las Plantitas tedy stojí 30 BOB."
+   "q": "Jede z La Pazu do Sucre autobus?",
+   "a": "Jen přes noc: autobus Trans Copacabana s polohovacími sedadly odjíždí z La Pazu mezi 19:00 a 20:00 a přijíždí kolem 08:00, za USD 28 až 31. Ve dne leťte přes Cochabambu, nebo jeďte denními autobusy z Uyuni přes Potosí."
   },
   {
-   "q": "Ovlivní uzavřená silnice také cestu na letiště?",
-   "a": "Blokáda může uzavřít příjezdovou silnici. Spojte se zvlášť s aerolinkami a poskytovatelem odvozu."
+   "q": "Jak se dostanu z letiště El Alto do centra La Pazu?",
+   "a": "Radio taxi, které vám objednal hotel: BOB 62 do centra nebo BOB 67 do Sopocachi podle tarifu regulátora z roku 2018, 30 až 45 minut. Minibus stojí BOB 4,50."
   },
   {
-   "q": "Zahrnuje autobusový balíček s nocí v Copacabaně také hotel?",
-   "a": "Zpáteční balíček za 59 USD zahrnuje autobus a loď. Pokoj v Copacabaně si rezervujte a počítejte i s jídlem a poplatkem 20 BOB za vstup na jih Isla del Sol."
+   "q": "Jak se dostanu z Uyuni do Sucre za denního světla?",
+   "a": "Vezměte autobus v 09:00 do Potosí, s příjezdem ve 13:00, přenocujte a jeďte autobusem ve 14:00 do Sucre, s příjezdem v 18:00 (USD 9 a USD 7). Pro okruh opačným směrem odjíždí denní autobus 6 de Octubre ze Sucre do Uyuni v 09:30, s příjezdem v 17:00."
+  },
+  {
+   "q": "Jezdí do Uyuni vlak?",
+   "a": "Jednou týdně: Expreso del Sur společnosti Ferroviaria Andina odjíždí z Oruro v pondělí ve 21:30 a do Uyuni přijíždí ve 04:23, za BOB 60."
+  },
+  {
+   "q": "Co se stane s mou jízdenkou na autobus, když je silnice zablokovaná?",
+   "a": "Zavolejte společnosti: Todo Turismo domluví čekání nebo vyzvednutí cestou a cestující, kteří nezavolají, bere jako nedostavivší se; Tickets Bolivia vám umožní nechat datum otevřené bez příplatku."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "ATT – referenční vnitrostátní letecké tarify",
-   "supports": "Přechodný maximální referenční tarif na LPB–UYU, 1 430 BOB plus 15 BOB za použití letiště, a další vnitrostátní spojení."
+   "label": "KAYAK — lety z La Pazu do Uyuni",
+   "supports": "2. prosince 2026: přímé lety BoA a EcoJet, průměrně 1 h; 2 až 3 lety denně, všechny odlétají ráno; typické jednosměrné ceny USD 129 až 181."
   },
   {
-   "label": "Boliviana de Aviación – oznámení o vnitrostátních tarifech",
-   "supports": "Zveřejněná výchozí a maximální referenční cena pro La Paz–Uyuni, bez údajů o dostupnosti míst na konkrétní datum."
+   "label": "KAYAK — lety ze Santa Cruz do La Pazu",
+   "supports": "5. prosince 2026: přímé lety BoA a EcoJet, průměrně 1 h 05 min; 7 až 10 letů denně; typické jednosměrné ceny USD 88 až 130."
   },
   {
-   "label": "Todo Turismo – otázky cestujících",
-   "supports": "Kanceláře v La Pazu a Uyuni, odhadovaná doba jízdy dopravce a jeho postup při blokádách silnic."
+   "label": "KAYAK — lety ze Sucre do La Pazu",
+   "supports": "2. prosince 2026: spoje BoA s jedním přestupem v Cochabambě, 2 h 10 až 3 h 30; večerní odlety přistávají pozdě v noci. 5. prosince 2026: typické jednosměrné ceny USD 82 až 146."
   },
   {
-   "label": "Bolivia Hop – program výletu k jezeru",
-   "supports": "Plánovaný jednodenní výlet z La Pazu překonává průliv Tiquina. Pořadatel uvádí podmínky vyzvednutí v centru a vstupné ostrovní komunity účtuje zvlášť."
+   "label": "KAYAK — lety z La Pazu do Rurrenabaque",
+   "supports": "5. prosince 2026: přímé lety EcoJet, průměrně 40 min, asi 3 lety týdně; typické jednosměrné ceny USD 100 až 104."
   },
   {
-   "label": "Bolivia Hop – dvoudenní cesta k jezeru",
-   "supports": "Dvoudenní nabídka s nocí v Copacabaně a návratem ve 22:30, pozemní doprava a loď v ceně, pokoj, strava a komunitní vstupné zvlášť."
+   "label": "ATT — tarif taxíků a minibusů z letiště El Alto (2018)",
+   "supports": "Rozhodnutí z roku 2018: taxi z letiště El Alto, oblast 3 (centrum) BOB 62, oblast 2 (Sopocachi) BOB 67; regulovaný minibus na Plaza Isabel La Católica."
   },
   {
-   "label": "Bolivijské ministerstvo veřejných prací – jízdné v lanovkách",
-   "supports": "Oznámení z 19. prosince 2025 uvádí standardní jízdné za první linku a přestup. Uvedená provozní doba platila jen ten den."
+   "label": "Tangol — z letiště El Alto do centra La Pazu",
+   "supports": "Soukromý transfer pro dva: USD 57 na osobu v roce 2026, USD 38 na osobu v roce 2027; průměrná doba jízdy 30 až 45 minut."
   },
   {
-   "label": "Mirrorland Uyuni – autobusové jízdenky",
-   "supports": "Agentura v Uyuni nabízí běžný denní autobus Diana Tour do Potosí za 9 USD od 09:00 do 13:00."
+   "label": "Oasis Bolivia — soukromé transfery v Uyuni",
+   "supports": "Ceny na osobu pro dva, jen řidič: letiště USD 19 ve dne; autobusový terminál a nádraží USD 11 ve dne, USD 12 v noci."
   },
   {
-   "label": "Tickets Bolivia – jízdenky z Potosí do Sucre",
-   "supports": "Nabídka prodejce na běžný autobus Trans Emperador od 10:00 do 14:00 od 7 USD a adresy terminálů."
+   "label": "Departementní vláda Chuquisaca — doprava z letiště Alcantarí",
+   "supports": "Schválený taxík BOB 80 z centra a okolních ulic, BOB 100 z El Tejar, Villa Margarita a oblasti starého letiště; minibus Tu Lobo BOB 15 na osobu z Las Plantitas."
   },
   {
-   "label": "Správa departementu Chuquisaca – doprava mezi Sucre a letištěm Alcantarí",
-   "supports": "Oznámení z 31. července 2026 uvádí dvě oprávněné služby, odjezd z Las Plantitas, cenu minibusu na cestujícího a ceny taxi z města na letiště."
+   "label": "Todo Turismo — turistický autobus La Paz–Uyuni",
+   "supports": "Denní turistická linka La Paz–Uyuni a Uyuni–La Paz s večeří a snídaní na palubě; odjezd i zpáteční odjezd ve 21:00; sedadla uváděna za USD 34 (semicama) a USD 39 (cama) a lůžko executive USD 49 a semicama master suite USD 44."
   },
   {
-   "label": "Britské ministerstvo zahraničí – silniční doprava v Bolívii",
-   "supports": "Nedostatek paliva, blokády včetně příjezdu k letišti, bezpečnost autobusů a krádeže v nočních spojích, radiotaxi, přímé autobusy Copacabana–La Paz a jednoduché jezerní lodě bez záruky záchranných vest."
+   "label": "Todo Turismo — otázky cestujících",
+   "supports": "Kancelář v La Pazu na Pasaje Kramer 710 u Avenida Uruguay, asi 100 m před autobusovým terminálem; kancelář v Uyuni na Avenida Cabrera 158; 10 hodin; zpevněná silnice; změna data USD 5 až do 48 hodin předem; postup při blokádě a pravidlo o nedostavení se."
   },
   {
-   "label": "YPFB – dodávky paliva do Senkaty",
-   "supports": "Zpráva z června 2026 spojuje přerušení dodávek cisternami s frontami na palivo v La Pazu a El Altu."
+   "label": "Mirrorland Uyuni — jízdní řád autobusů",
+   "supports": "Kancelář na Avenida Ferroviaria mezi ulicemi Arce a Sucre. 5. prosince 2026: odjezdy La Paz–Uyuni 19:00 až 21:00, příjezd 07:00 až 07:30; Uyuni–Potosí Diana Tour 09:00 až 13:00; Trans Tupiza Uyuni–Villazón 10:00 až 15:00 USD 16; 6 de Octubre Sucre–Uyuni 09:30 až 17:00 USD 13, 16 nebo 19 (regular, semicama, cama). 30. listopadu 2026: Diana Tour Uyuni–Potosí za USD 9."
   },
   {
-   "label": "Vláda Kanady – cestovní doporučení pro Bolívii",
-   "supports": "Časté nehody autobusů, zejména na nočních spojích. Záchranné vesty a přetížené přívozy na jezeře Titicaca. Opatrnost v taxi na letiště a z letišť, zejména v La Pazu a Santa Cruz. Pachatelé se často vydávají za policisty."
+   "label": "Tickets Bolivia — z La Pazu do Uyuni",
+   "supports": "Přímé autobusy odjíždějí večer, 21:00 až 22:00, příjezd kolem 05:30 až 07:00; terminálový poplatek BOB 2,5 na osobu v La Pazu; ceny od USD 16 do USD 49; online prodej v dolarech."
   },
   {
-   "label": "Německé spolkové ministerstvo zahraničí: cestovní a bezpečnostní doporučení pro Bolívii",
-   "supports": "Využívejte známé autobusové společnosti a vyhněte se nočním jízdám. Loupeže po vyzvednutí cestujících domnělými taxikáři na nádraží v La Pazu či na letišti El Alto s uniformovanými komplici vydávajícími se za policisty. Od policistů si vyžádejte služební průkaz."
+   "label": "Tickets Bolivia — z Uyuni do Potosí",
+   "supports": "Asi 4 hodiny, 204 km; odjezdy od 07:30 téměř každou hodinu; sedadla semicama; USD 11 až 15."
   },
   {
-   "label": "France Diplomatie – bezpečnostní doporučení pro Bolívii",
-   "supports": "Vyhněte se nočnímu cestování autem nebo autobusem."
+   "label": "Tickets Bolivia — z Potosí do Sucre",
+   "supports": "13 odjezdů denně 06:00 až 19:00 z nového terminálu na Avenida Las Banderas na terminál v Sucre na Avenida Ostria Gutiérrez; 155 km, 3 až 4 hodiny; Trans Emperador 14:00 až 18:00 USD 7; možnost otevřeného data při výpadcích dopravy."
+  },
+  {
+   "label": "Tickets Bolivia — z La Pazu do Copacabany",
+   "supports": "Přímé autobusy z autobusového terminálu v La Pazu společností Vicuna Travel, Trans Titicaca a Diana Tours v 07:00 (příjezd 11:00), 07:30, 08:00 a 10:00; USD 7; 154 km, asi 4 hodiny; BOB 2 za přeplavbu v Tiquině."
+  },
+  {
+   "label": "Tickets Bolivia — z Copacabany do La Pazu",
+   "supports": "Přímé autobusy z Plaza Sucre denně od 13:30 do 18:30; USD 7; asi 4 hodiny."
+  },
+  {
+   "label": "Bolivia Hop — průvodce Copacabanou",
+   "supports": "Cesta z La Pazu zahrnuje povinnou přeplavbu v úžině Tiquina, kde cestující přeplouvají na malém osobním přívozu, zatímco zavazadla jedou na dřevěném voru."
+  },
+  {
+   "label": "Bolivia Hop — Puno–Copacabana–La Paz",
+   "supports": "USD 49; host pomáhá při přechodu hranice; Puno 08:00, Copacabana 13:30 (jízdní řád podle stavu z 2. prosince 2026)."
+  },
+  {
+   "label": "Bolivia Hop — průvodce Isla del Sol",
+   "supports": "Lodě z hlavního mola Copacabany na malecónu denně v 08:30 a 13:30; tam a zpět BOB 30 až 40; asi 1,5 hodiny do Yumani a 2 až 2,5 hodiny do Challapampy."
+  },
+  {
+   "label": "Ferroviaria Andina — ferrobus Expreso del Sur",
+   "supports": "Oruro–Uyuni pondělí 21:30 až 04:23, BOB 60; Uyuni–Atocha úterý 06:00 až 08:08 BOB 22; Atocha–Tupiza 08:28 až 11:43 BOB 25; Tupiza–Villazón 13:23 až 16:30 BOB 25; Villazón–Tupiza čtvrtek 14:30; Uyuni–Oruro 01:00 až 07:55, BOB 60; Tupiza obklopená červenými kopci, kaňony a řekami. Provozovatel uvádí dvě osobní linky, Ferrobús (Oruro–Uyuni–Villazón) a Buscarril (Atocha–Tupiza a Viacha–Charaña); Atocha historické hornické středisko ve výšce 3 658 m obklopené horami a řekami; Tupiza ve výšce 2 850 m mezi červenými kopci, kaňony a řekami, pro projížďky na koních, výlety a pěší túry; Butch Cassidy a Sundance Kid prý zahynuli u Tupizy, v San Vicente, v roce 1908."
+  },
+  {
+   "label": "Bolivijské ministerstvo veřejných prací — linky, provozní doba a jízdné Mi Teleférico",
+   "supports": "Deset linek; pondělí až sobota 06:30 až 22:30, neděle a svátky 07:00 až 21:00; BOB 3 první linka, BOB 2 přestup; Červená linka 11 minut, Žlutá linka 17, Zelená linka 16."
+  },
+  {
+   "label": "Správa lokality Tiwanaku — otázky návštěvníků",
+   "supports": "Minibus z La Pazu do Tiwanaku BOB 7."
+  },
+  {
+   "label": "Administradora Boliviana de Carreteras — služba stavu silnic",
+   "supports": "Webová stránka silničního úřadu transitabilidad.abc.gob.bo se průběžně aktualizuje podle stavu každé trasy celostátní sítě."
+  },
+  {
+   "label": "Britské ministerstvo zahraničí — cestovní doporučení pro Bolívii",
+   "supports": "Aktualizováno 2. prosince 2026: výjimečný stav; neprojíždět blokády; mapa silničního úřadu dostupná jen z Bolívie; stávka veřejné dopravy; jízdenky „condicionado“ nemusí zaručovat příjezd."
+  },
+  {
+   "label": "Britské ministerstvo zahraničí — bezpečnost v Bolívii",
+   "supports": "Nedostatek paliva a fronty, které mohou řidiče zablokovat na několik dní; mezinárodní řidičský průkaz podle úmluvy z roku 1949 koupený před odjezdem ze Spojeného království; bezpečnost autobusů se liší, turistické společnosti bývají vybaveny bezpečnostními pásy a lépe vyškolenými řidiči; blokády včetně silnic k letištím; Chapare; jednoduché lodě na jezeře Titicaca."
+  },
+  {
+   "label": "Britské ministerstvo zahraničí — regionální rizika v Bolívii",
+   "supports": "Doporučení necestovat do oblasti Chapare jinak než z nezbytných důvodů, včetně Villa Tunari a silnic 4 a 24."
+  },
+  {
+   "label": "Vláda Kanady — cestovní doporučení pro Bolívii",
+   "supports": "Zkontrolovat silnice k letišti El Alto, k jezeru Titicaca, do Uyuni, Potosí a Tiwanaku; neprojíždět blokády, ani když jsou neobsazené; autobusové nehody časté, zvláště přes noc; hlavní autobusový terminál na Avenida Perú; sdílené jízdy nejsou v mnoha městech dostupné; taxíky bez taxametru; záchranné vesty a přetížené lodě; vlaková doprava omezená a nepravidelná; pohon všech kol mimo velká města; vyžadován mezinárodní řidičský průkaz; limit alkoholu v krvi 0,00 %; zůstat na místě nehody; Uyuni 3 656 m."
+  },
+  {
+   "label": "Německé spolkové ministerstvo zahraničí — cestovní a bezpečnostní doporučení pro Bolívii",
+   "supports": "Výjimečný stav vyhlášený v červnu 2026, očekávaný do 17. prosince 2026; stávka dopravních odborů na dobu neurčitou od 30. listopadu 2026; vyhýbat se nočním cestám; lety se někdy ruší nebo mají zpoždění; falešní taxikáři na autobusovém terminálu v La Pazu a na letišti El Alto; vhodné auto s řidičem; nafta se neprodává soukromým vozidlům pod čtyři litry; stanice odmítající zahraniční vozidla; zadržení po nehodách se zraněními; Teleférico a PumaKatari přístupné; letiště El Alto ve výšce 4 070 m."
+  },
+  {
+   "label": "France Diplomatie — bezpečnostní doporučení pro Bolívii",
+   "supports": "Vyhýbat se cestování v noci autem nebo autobusem; lodníci čekají na plné lodě; vyhýbat se jízdě vlastním vozidlem po Salar de Uyuni, zvláště v období dešťů."
+  },
+  {
+   "label": "Tickets Bolivia — z La Pazu do Sucre",
+   "supports": "Přímý autobus asi 12 hodin, odjezd z terminálu v La Pazu 19:00 až 20:00, příjezd kolem 08:00 na terminál v Sucre; autobus Trans Copacabana s polohovacími sedadly; všechny autobusy odjíždějí večer; USD 28 až 31."
+  },
+  {
+   "label": "Tickets Bolivia — z La Pazu do Potosí",
+   "supports": "Přímý autobus asi 10 hodin, odjezd z terminálu v La Pazu 20:30 až 21:30, příjezd na nový terminál v Potosí na Avenida Las Banderas; USD 22."
+  },
+  {
+   "label": "Tickets Bolivia — ze Santa Cruz do Sucre",
+   "supports": "Z bimodálního terminálu na Avenida Intermodal; 13 až 14 hodin; přímé autobusy v 15:30 a v 18:00 společností 6 de Octubre a El Mexicano, příjezd další ráno na terminál v Sucre na Avenida Ostria Gutiérrez."
+  },
+  {
+   "label": "Mi Teleférico — seznam stanic",
+   "supports": "Červená linka: Estación Central na Av. Manco Kapac u bývalého nádraží, stanice Cementerio za Cementerio General, 16 de Julio na Av. Panorámica Norte, El Alto; Žlutá linka: Mirador na Av. Panorámica, El Alto, Sopocachi, Libertador."
   }
  ],
  "airport": {
@@ -141,12 +259,12 @@
    "caption": "Červená kabina lanovky nad údolím La Pazu."
   },
   "transport-bolivia-2": {
-   "alt": "Dálkový autobus před obloukovým průčelím autobusového nádraží v La Pazu",
-   "caption": "Dálkový autobus před obloukovým průčelím autobusového nádraží v La Pazu."
+   "alt": "Autobus před obloukovým průčelím autobusového terminálu v La Pazu",
+   "caption": "Autobus před obloukovým průčelím autobusového terminálu v La Pazu."
   },
   "transport-bolivia-3": {
-   "alt": "Autobus plující na prámu přes průliv Tiquina",
-   "caption": "Autobus plující na prámu přes průliv Tiquina."
+   "alt": "Autobus převážený na voru přes úžinu Tiquina",
+   "caption": "Autobus převážený na voru přes úžinu Tiquina."
   },
   "transport-bolivia-4": {
    "alt": "Letecký pohled na letiště Viru Viru a okolní zelená nížinná pole",
@@ -154,10 +272,8 @@
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-12-01",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5"
  }
 }

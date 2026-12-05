@@ -1,140 +1,385 @@
 {
  "lang": "cs",
  "source": "transport-brazil",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Doprava v Brazílii",
  "province": "Brazílie",
- "title": "Doprava v Brazílii: Rio, São Paulo a letištní vlak v Guarulhosu",
- "description": "Vyberte letiště v Riu a São Paulu, najděte železniční stanici v Guarulhosu a naplánujte vnitrostátní let bez ohrožení mezinárodního přestupu.",
- "searchIntent": "Doprava po Brazílii na vlastní pěst",
- "intro": "Ve vyhledávači letů může São Paulo znamenat Guarulhos nebo Congonhas. Rio označuje Galeão nebo Santos Dumont. Údaj pod názvem města je nejdůležitější, když první letenka končí na jednom letišti a další samostatná rezervace začíná na druhém.",
- "answer": "Než porovnáte letenky, zvolte letiště. Pro mezinárodní letiště Galeão v Riu doporučuje Kanada výhradně licencované taxi, spolehlivou odvozovou aplikaci nebo transfer domluvený přes hotel či jinou důvěryhodnou organizaci. V obou směrech doporučuje vyhnout se veřejné dopravě, zejména autobusům. Na letišti Guarulhos v São Paulu spojuje bezplatný vláček AeroGRU všechny tři terminály se železniční stanicí.",
+ "title": "Jak se po Brazílii pohybovat: lety, transfery z letišť, dálkové autobusy a taxi",
+ "description": "Vnitrostátní lety mezi brazilskými regiony, cesta z každého letiště do města, autobus do Paraty a bezpečné používání taxi, aplikací a půjčeného auta.",
+ "searchIntent": "Doprava v Brazílii při individuální cestě do Brazílie",
+ "intro": "Brazílie je země letadel. Rio a São Paulo dělí ve vzduchu hodina, zatímco Salvador, Manaus, Pantanal a duny Lençóis Maranhenses jsou od nich vzdáleny každé dvě až čtyři hodiny letu a silnice mezi nimi jsou dlouhé. Dálkový autobus si své místo zaslouží na pobřežní silnici do Paraty. Tento průvodce uvádí vnitrostátní trasy a jízdné, cestu do města z každého letiště, dálkové autobusy, taxi a aplikace i pravidla pro řízení.",
+ "answer": "Mezi regiony létejte a autobus si nechte na pobřežní silnici do Paraty. Nejdřív zarezervujte let Rio–São Paulo: ze Santos Dumont na Congonhas trvá asi 1 hodinu 10 minut a stojí obvykle **R$274–654** jedním směrem. Na rijském letišti Galeão si koupte poukaz u přepážky předplacených taxi (**R$101** do Botafoga ve dne) a nejezděte autobusem; v São Paulu jede z letiště Guarulhos do města vlak CPTM na jízdenku do metra. Ve dne používejte metro, v noci aplikaci pro objednání jízdy.",
  "duration": "Před rezervací a znovu před odjezdem",
  "base": "Brazílie",
- "season": "Celoročně, ověřte termíny pro konkrétní trasu.",
+ "season": "Celoročně; lety na karneval, o Vánocích, na Nový rok a v červenci rezervujte s předstihem.",
  "keywords": [
   "Doprava v Brazílii",
-  "Cestování po Brazílii",
+  "cestování po Brazílii",
   "Brazílie"
  ],
  "sections": [
   {
-   "title": "Přesuny mezi terminály v Guarulhosu",
+   "title": "Létejte mezi regiony: vnitrostátní trasy",
    "paragraphs": [
-    "Jízda AeroGRU mezi železniční stanicí a terminálem 3 trvá asi deset minut. Letiště zajišťuje i bezplatné kyvadlové autobusy. Jeden okruh spojuje stanici s terminály 1 a 3, druhý obsluhuje terminál 2. Nechte si čas na čekání a chůzi k odletové bráně.",
-    "Z Aeroporto–Guarulhos zastavuje pravidelný Expresso Aeroporto v Guarulhos–CECAP, Brás a Luz, než dojede do Palmeiras–Barra Funda. Na běžné lince 13-Jade přestupte v Engenheiro Goulart na linku 12-Safira. V metru a vlacích CPTM v São Paulu stojí jednotlivá QR jízdenka R$5,40. Porovnejte navazující spoj s provozními zprávami na daný den."
+    "Salvador, Manaus, Iguaçu a Pantanal jsou od Ria a São Paula vzdáleny nejméně den cesty po silnici. Trasy, které naši průvodci používají, obsluhují GOL, LATAM a Azul, většinu z nich přímo ze São Paula. KAYAK Brazil uvádí tyto průměrné doby letu a typické ceny, jedním směrem u kyvadlové linky Rio–São Paulo, kterou naše itineráře využívají, a zpáteční u ostatních tras:",
+    "| Trasa | Přímo s | Doba letu | Typická cena |\n| --- | --- | --- | ---: |\n| Rio (Santos Dumont) – São Paulo (Congonhas) | GOL, LATAM, Azul | asi 1 h 10 min | R$274–654 jedním směrem |\n| São Paulo (Congonhas) – Salvador | LATAM, GOL, Azul | asi 2 h 25 min | R$970–1 530 |\n| Rio (Santos Dumont) – Salvador | LATAM | asi 2 h | R$995–1 710 |\n| São Paulo – Foz do Iguaçu | LATAM, Azul, GOL | asi 1 h 45 min | R$799–1 494 |\n| São Paulo (Guarulhos) – Manaus | LATAM, GOL, Azul | těsně pod 4 h | R$1 446–2 440 |\n| São Paulo – Cuiabá | Azul, LATAM, GOL | asi 2 h 20 min | R$732–1 322 |\n| São Paulo – Campo Grande | LATAM, GOL, Azul | asi 1 h 45 min | R$700–1 314 |\n| São Paulo – São Luís | LATAM, Azul, GOL | asi 3 h 25 min | R$1 100–1 926 |\n| São Paulo – Florianópolis | LATAM, GOL, Azul | asi 1 h 15 min | R$528–1 129 |",
+    "Z Ria létají GOL a LATAM přímo také do Foz do Iguaçu (asi 2 hodiny 15 minut), do São Luís (asi 3 hodiny 17 minut) a z letiště Galeão do Manausu (asi 4 hodiny) a do Florianópolis (asi 1 hodinu 40 minut); GOL spojuje [Salvador](brazil/salvador) a São Luís za asi 2 hodiny 5 minut. Prosinec je nejdražším měsícem pro lety do Salvadoru a São Luís a u São Luís také červenec; São Luís je branou do [Lençóis Maranhenses](brazil/lencois-maranhenses)."
    ]
   },
   {
-   "title": "Volba vnitrostátního letu",
+   "title": "Letiště, zavazadla a přestupy",
    "paragraphs": [
-    "LATAM inzeruje trasu Rio–São Paulo. Porovnejte všechny podmínky letenky, zavazadla a skutečná letiště spolu s pozemní cestou k hotelu. Inzerovaná nejnižší cena „od“ je při porovnání letenek na konkrétní datum orientační. Ranní let mezi městy a následný dálkový odlet na samostatné letence mohou být oba ohroženy zpožděním.",
-    "V letištních tabulkách Embratur je Congonhas asi 10 km od São Paula a Guarulhos asi 25 km. Pro Rio jsou vzdálenosti přibližně 2 km u Santos Dumont a 20 km u Galeãa. Při porovnávání letů zohledněte skutečný transfer k hotelu."
+    "Rio i São Paulo mají každé dvě letiště, proto čtěte kód na každé letence. Dálkové lety využívají rijské letiště Galeão (GIG), asi 20 km od města, a letiště Guarulhos (GRU) v São Paulu, asi 25 km za městem; kyvadlová linka mezi oběma městy používá Santos Dumont (SDU), asi 2 km od centra Ria, a Congonhas (CGH), asi 10 km od centra, obě blízko hotelů z našeho [průvodce ubytováním](brazil/where-to-stay-brazil).",
+    "Podle pravidel ANAC pro cestující umožňuje každá vnitrostátní letenka vzít si zdarma alespoň 10 kg příručního zavazadla v rozměrech, které určí každá letecká společnost; odbavené zavazadlo je samostatná služba, za kterou si letecká společnost může účtovat poplatek, proto porovnávejte letenky se zavazadlem v ceně. Při zpoždění letu vám letecká společnost dluží prostředky ke komunikaci po 1 hodině, jídlo po 2 hodinách a po 4 hodinách hotel a odvoz, pokud musíte přenocovat.",
+    "Zavazadla přivezená z Německa nejsou odbavena přímo na vnitrostátní let: vyzvednete je na prvním brazilském letišti a odbavíte znovu. K vnitrostátnímu odbavení noste pas; po krádeži pasu můžete v Brazílii létat s jiným průkazem totožnosti s fotografií nebo s policejním protokolem."
    ]
   },
   {
-   "title": "Doprava v Riu podle vaší trasy",
+   "title": "Rio de Janeiro: Galeão, Santos Dumont a metro",
    "paragraphs": [
-    "Giro od MetrôRio je osobní dopravní karta. V metru v Riu označují růžové značky ve vlaku i na nástupišti vozy pouze pro ženy. Při vyzvednutí na Santos Dumont či Galeãu si místo srazu domluvte před odchodem z příletové haly. Před nástupem porovnejte značku i řidiče s rezervací. Británie nedoporučuje zastavovat taxi na ulici. Použijte autorizovanou přepážku taxi na letišti nebo si odvoz objednejte přes oficiální aplikaci.",
-    "Pro porovnání jízdného: BRT mezi Galeãem a Vicente de Carvalho stojí R$5. Ve Vicente de Carvalho navazuje metro linky 2. Jednotlivá jízda metrem stojí R$7,90. S černou kartou Jaé nebo aplikací Jaé činí kombinovaná cena s přestupem ve Vicente de Carvalho R$9,70. MetrôRio uvádí na přestup limit 120 minut."
+    "Pro cesty na letiště Galeão a z něj Kanada radí používat pouze licencovaná taxi, spolehlivé aplikace pro objednání jízdy nebo transfer zajištěný hotelem a vyhnout se veřejné dopravě, zejména autobusům. Vyberte předplacené taxi: poukaz si koupte u přepážky v příletové hale za cenu stanovenou městskou tabulkou pro rok 2026, plus případné mýtné. Vyšší tarif 2, uvedený v závorce, platí od 21:00 do 06:00 od pondělí do soboty a po celou neděli a ve svátky. Stejný systém mají Santos Dumont a autobusové nádraží Novo Rio:",
+    "| Do | Z letiště Galeão | Ze Santos Dumont | Z autobusového nádraží Novo Rio |\n| --- | ---: | ---: | ---: |\n| Botafogo | R$101 (R$120) | R$47 (R$56) | R$45 (R$53) |\n| Copacabana | R$122–124 (R$145–148) | R$54–56 (R$64–66) | R$60–63 (R$71–74) |\n| Ipanema | R$124 (R$148) | R$68 (R$80) | R$63 (R$74) |",
+    "V Copacabaně záleží cena na tom, na které straně ulice Rua República do Peru bydlíte. Z letiště Galeão stojí poukaz do Novo Rio, k autobusu do Paraty, R$81 (R$96).",
+    "Ve městě je metro nejsnazší způsob, jak se dostat podél pobřeží. Linka 1 vede z centra přes Botafogo do Copacabany a Ipanemy a linka 4 pokračuje do Leblonu, od 05:00 do půlnoci od pondělí do soboty a od 07:00 do 23:00 v neděli a ve svátky. Jízda stojí R$7,90: u turniketu přiložte bezkontaktní kartu Visa, Mastercard nebo Elo či telefon, nebo si kupte kartu Giro (R$11,90, s kaucí R$4). V každé soupravě je celý den vůz pouze pro ženy, označený růžově. Ze Santos Dumont jede do centra tramvaj VLT za R$5, tedy za jízdné městského autobusu. Autobusy využívejte střídmě: v rijských městských autobusech dochází ke krádežím a násilí, zvláště ve špičce."
    ]
   },
   {
-   "title": "Transfer do odlehlé oblasti rezervujte samostatně",
+   "title": "São Paulo: Guarulhos, Congonhas a metro",
    "paragraphs": [
-    "U lodže v Pantanalu zjistěte přesné letiště vyzvednutí, nejpozdější použitelný přílet, poslední úsek autem nebo lodí a zpáteční transfer. Pro plavbu z Manausu si vyžádejte názvy vodních toků i lodže. Na části amazonské říční sítě Británie doporučuje pouze nezbytné cesty. Označení trasy slovem Amazonas důležité podrobnosti neuvádí.",
-    "Paraty je po silnici asi 240 km z Ria a asi 300 km ze São Paula. Costa Verde obsluhuje trasu z Ria a Reunidas Paulista ze São Paula. Obě podle ICMBio nabízejí několik spojů denně. Reunidas uvádí nejnižší akční ceny „od“ zvlášť pro každý směr. Pro konkrétní spoj a dostupné jízdné vyberte datum na webu dopravce."
+    "Guarulhos má vlastní stanici Aeroporto–Guarulhos na lince 13-Jade společnosti CPTM. Bezplatné kyvadlové autobusy a bezplatný vláček AeroGRU ji spojují se třemi terminály, k terminálu 3 asi 10 minut. Vlaky jezdí od 04:00 do půlnoci a v sobotu do 01:00: Airport Express (Expresso Aeroporto) odjíždí každou hodinu od 05:00 do půlnoci, v neděli každou půlhodinu, do stanic Brás, Luz a Palmeiras-Barra Funda, zatímco běžné vlaky končí v Engenheiro Goulart, odkud se přestupuje na linku 12. V Luz přestupte na linku 1 metra uvnitř stanice, protože okolí stanice Luz, kde se nachází drogová scéna Cracolândia, patří k místům, kde jsou návštěvníci okrádáni nejčastěji. Jednotlivá QR jízdenka, **R$5,40** za jízdu metrem a vlakem CPTM, se prodává v pokladnách, v automatech, v aplikaci TOP a přes WhatsApp; pokladny vracejí drobné jen do R$20, proto noste drobné bankovky.",
+    "Autobusy Airport Bus Service odjíždějí z terminálů 2 a 3 na Congonhas, asi 1 hodinu 10 minut, a na Rua da Consolação a k hotelům kolem Avenida Paulista, asi 1 hodinu 20 minut; jízdné začíná na R$39,90 a u většiny uvedených odjezdů je R$50,75. Jízdenky koupíte u přepážky, online nebo u řidiče, klidně kartou. Taxi provozuje Guarucoop, družstvo, které má na letišti koncesi, za pevné ceny z přepážek v příletových halách všech tří terminálů, 24 hodin denně, s platbou kreditní nebo debetní kartou; na cenu do své cílové adresy se zeptejte u přepážky.",
+    "Lety z Ria přistávají na Congonhas, kde z terminálu vede tunel do stanice Aeroporto de Congonhas na lince monorailu 17-Ouro, otevřené od 06:00 do 22:00 od pondělí do soboty. Jeďte tři zastávky do Campo Belo, přestupte na linku 5-Lilás směrem Santa Cruz a pak jeďte linkou 1 na sever do Paraíso, základny v našem [průvodci São Paulem](brazil/sao-paulo). V neděli a pozdě večer jeďte taxíkem: taxametry v São Paulu začínají na R$6,55 a přičítají R$4,80 za kilometr a sazba za kilometr se od 20:00 do 06:00 od pondělí do soboty a po celou neděli a ve svátky zvyšuje o 30 %."
+   ]
+  },
+  {
+   "title": "Salvador, Manaus, Florianópolis a Iguaçu od letiště",
+   "paragraphs": [
+    "**Salvador.** Bezplatný kyvadlový autobus jezdí každých 10 až 15 minut od terminálu ke stanici metra Aeroporto, vzdálené 4 minuty, a jízda metrem stojí R$4,10. Barra, čtvrť, kde se vyplatí bydlet, nemá stanici, proto jeďte z letiště taxíkem: taxametr začíná na R$6,47 a přičítá R$3,23 za kilometr, nebo R$4,52 při vyšší sazbě bandeira 2.",
+    "**Manaus a Florianópolis.** Manaus nemá metro: z letiště Eduardo Gomes jeďte taxíkem nebo aplikací a říční lodge si zarezervujte před letem, protože dodávky a lodě lodgí vyjíždějí z centra Manausu ráno, jak vysvětluje [průvodce Manausem](brazil/manaus). Ve Florianópolis jede z letiště do TICEN, městského terminálu v centru, autobus 431, v pracovních dnech od 06:47 do 00:01, za R$7,70 s QR kódem nebo přes Pix (řidiči nepřijímají hotovost); je tu také stanoviště taxi otevřené 24 hodin a vyznačená místa vyzvednutí pro Uber.",
+    "**Foz do Iguaçu.** Městský autobus 120 jede od městského terminálu kolem letiště k brazilské bráně parku a most Tancredo Neves do Puerto Iguazú v Argentině je pro auta otevřen 24 hodin; zastavte na obou hraničních kontrolách. Kanada nedoporučuje zbytečné cesty do vzdálenosti 20 km od hranice s Paraguayí, kam Foz patří, proto náš [průvodce Foz do Iguaçu](brazil/foz-do-iguacu) plánuje brazilské vodopády jako jednodenní výlet z argentinské strany.",
+    "**Pantanal a duny.** Vyzvednutí určuje lodge: Jaguar Experience vyzvedává hosty na letišti v Cuiabá nebo v jejich hotelu a společný transfer Pantanal Discovery odjíždí z Campo Grande v 08:30, proto přistaňte den předem nebo si objednejte jeho soukromý transfer. Ze São Luís do Barreirinhas nebo Santo Amaro je to asi tři a půl hodiny po asfaltových silnicích, soukromým či společným transferem nebo linkovým autobusem."
+   ]
+  },
+  {
+   "title": "Dálkové autobusy: Paraty a São Paulo",
+   "paragraphs": [
+    "Paraty je jediná zastávka na našich trasách, kde je autobus zřejmou volbou: asi 240 km od Ria po pobřežní silnici BR-101 a 300 km od São Paula. Costa Verde jezdí dvanáct autobusů denně z rijského terminálu Novo Rio, v 04:00, 05:15, 07:00, 08:00, 09:00, 11:00, 12:00, 14:00, 16:00, 18:00, 20:00 a 21:00, a dvanáct zpět z Paraty mezi 02:20 a 21:30. Jednosměrná jízdenka stojí **R$79,20** s poplatkem za nástup a zpáteční jízdenka koupená v téže transakci R$143,45, na webu společnosti nebo na terminálech. Ze São Paula jezdí Reunidas Paulista několik autobusů denně, s cenami od R$104,94 do Paraty a od R$100,13 zpět.",
+    "[Průvodce Paraty](brazil/paraty) se věnuje samotnému městu. Mezi oběma městy jezdí autobusy společnosti 1001 mezi rijským terminálem Novo Rio a terminálem Tietê v São Paulu; na začátku prosince 2026 uváděl její vlastní web trasu Tietê–Novo Rio za R$129,99, nebo za R$89,99 v akci, ale rychlejší volbou zůstává let.",
+    "V dálkových autobusech mezi brazilskými státy vám ANTT, federální regulátor pozemní dopravy, umožňuje vézt zdarma až 30 kg zavazadel v zavazadlovém prostoru, nejvýše jeden metr na nejdelší straně, plus 5 kg v polici, s potvrzenkou za každé zavazadlo v zavazadlovém prostoru. Cizinci předkládají pas. Jízdenky se prodávají nejméně 30 pracovních dní předem, proto víkendy o svátcích rezervujte s předstihem."
+   ]
+  },
+  {
+   "title": "Taxi a aplikace pro objednání jízdy",
+   "paragraphs": [
+    "Aplikace pro objednání jízdy, například Uber, jsou v Brazílii široce dostupné a v noci jsou nejsnazším způsobem, jak se dostat domů. Británie varuje před expresními únosy, přepadeními a loupežemi v nelicencovaných taxících a ve vozech používajících podvodné účty aplikací a radí nikdy nezastavovat taxi na ulici; většina letišť má autorizovaná stanoviště taxi. Na letištích ignorujte řidiče, kteří vás oslovují jako řidiči aplikací.",
+    "Registrovaná taxi mají červené registrační značky a taxametr; v Riu je většina žlutých s modrým pruhem. Za taxi raději neplaťte kartou: částka zadaná do platebního terminálu taxi je někdy chybná, zřídka ve prospěch cestujícího, proto plaťte hotově nebo zkontrolujte displej, než kartu přiložíte. Motocyklovým taxi je lepší se kvůli riziku nehody vyhnout. Naše [příručka o penězích](brazil/money-brazil) se platebním terminálům věnuje."
+   ]
+  },
+  {
+   "title": "Řízení: řidičské průkazy, alkohol a silnice",
+   "paragraphs": [
+    "Půjčené auto se hodí na Costa Verde nebo na farmářskou cestu v Pantanalu lépe než ve městech, kde doprava a parkování usnadňují taxi a metro. Pravidla pro váš řidičský průkaz závisejí na vašem pasu: britští řidiči mohou používat britský průkaz s fotografií (starý papírový průkaz vyžaduje Mezinárodní řidičské oprávnění z roku 1968, zakoupené před odjezdem z Británie); Kanaďané smějí řídit na svůj průkaz až 180 dní a měli by mít Mezinárodní řidičský průkaz; Německo uvádí, že stačí německý průkaz spolu s pasem, a doporučuje také Mezinárodní řidičský průkaz nebo ověřený portugalský překlad. Po 180 dnech je třeba brazilský řidičský průkaz.",
+    "Brazílie netoleruje alkohol za volantem. Podle dopravního zákona stojí řízení pod vlivem u nejzávažnějších přestupků pokutu desetinásobku sazby R$293,47, tedy R$2 934,70, a zákaz řízení na 12 měsíců, a Británie upozorňuje, že řízení pod vlivem alkoholu může vést také až ke třem letům vězení. Policejní kontroly jsou běžné, ve dne i v noci. Na některých dálnicích se platí mýtné, které lze zaplatit hotově v budkách.",
+    "Kanada popisuje silnice jako obecně dobré ve velkých městech a na federálních dálnicích, které je spojují, a často špatně udržované ve venkovských oblastech, s výmoly, nezpevněnými úseky, špatným osvětlením a sesuvy půdy. Cestujte po silnici, autem či autobusem, ve dne: Francie nedoporučuje cestovat po silnicích v noci, včetně dlouhých silnic do Paraty, a Německo nedoporučuje pozemní cesty a noční autobusy na severovýchodě. Ve městech dochází k loupežím aut u semaforů a v tunelech; držte se hlavních silnic a zkontrolujte, zda vás navigační aplikace nevede favelou. Po nehodě ihned volejte policii na 190 a nechte auto stát, dokud nehodu nezaznamenají."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Je železniční stanice v Guarulhosu uvnitř terminálu 3?",
-   "a": "Stanice je u parkoviště terminálu 1. Z terminálu 3 jeďte k železnici letištním vláčkem nebo kyvadlovým autobusem."
+   "q": "Jak se dostanu z letiště Galeão do Copacabany?",
+   "a": "Koupte si předplacený poukaz na taxi u přepážky v příletové hale. Podle městské tabulky pro rok 2026 stojí R$122–124, nebo R$145–148 od 21:00 do 06:00 a v neděli a ve svátky. Kanada nedoporučuje na cestu z letiště Galeão a na letiště veřejnou dopravu, zejména autobusy."
   },
   {
-   "q": "Mohu předpokládat, že oba lety v São Paulu používají Guarulhos?",
-   "a": "Přečtěte si letiště na každé letence. Congonhas a Guarulhos jsou odlišná letiště."
+   "q": "Mám mezi Riem a São Paulem letět, nebo jet autobusem?",
+   "a": "Leťte. Ze Santos Dumont na Congonhas to s GOL, LATAM nebo Azul trvá asi 1 hodinu 10 minut, obvykle za R$274–654 jedním směrem, a obě letiště jsou blízko center měst. Autobusy 1001 mezi Novo Rio a terminálem Tietê stojí na jejím vlastním webu R$129,99, nebo R$89,99 v akci."
   },
   {
-   "q": "Stihnu dopolední prohlídku před přesunem do druhého města?",
-   "a": "Jen pokud započítáte odhlášení z hotelu, obě letištní cesty, zavazadla a skutečný odlet. Časované vstupy nechte na celý den ve městě."
+   "q": "Jak se dostanu z letiště Guarulhos do São Paula?",
+   "a": "Použijte bezplatný kyvadlový autobus nebo vláček AeroGRU ke stanici Aeroporto–Guarulhos a vlak CPTM do Luz, pak metro, vše na jednu jízdenku za R$5,40 QR. Autobusy Airport Bus Service jezdí na Congonhas a k hotelům na Avenida Paulista od R$39,90 a taxi Guarucoop mají přepážky v příletových halách."
   },
   {
-   "q": "Jak zvolit říční transfer z Manausu?",
-   "a": "Vyžádejte si názvy všech vodních cest a před zaplacením porovnejte dodanou trasu s regionálním cestovním doporučením své vlády."
+   "q": "Dá se v Brazílii používat Uber?",
+   "a": "Ano, aplikace pro objednání jízdy, například Uber, jsou široce dostupné. Objednávejte v oficiální aplikaci, zkontrolujte, zda vůz a řidič odpovídají objednávce, a nikdy nezastavujte taxi na ulici."
+  },
+  {
+   "q": "Jsou dálkové autobusy v Brazílii bezpečné?",
+   "a": "Kanada označuje meziměstské autobusy za obecně spolehlivé, pokud použijete renomovanou společnost, i když k nehodám autobusů dochází pravidelně."
+  },
+  {
+   "q": "Mohu v Brazílii řídit se zahraničním řidičským průkazem?",
+   "a": "Po dobu až 180 dní. Britský průkaz s fotografií je uznáván, Kanada doporučuje mít Mezinárodní řidičský průkaz a Německo doporučuje průkaz nebo ověřený překlad. Alkohol za volantem se netoleruje."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Letiště GRU",
-   "supports": "Poloha letištní stanice a spoje k jednotlivým terminálům v Guarulhosu."
+   "label": "KAYAK Brazil: ze Santos Dumont na Congonhas",
+   "supports": "Typické ceny jedním směrem R$274-654 (údaj z 2. prosince 2026, společný s ostatními brazilskými průvodci); přímé lety s GOL, LATAM a Azul; průměrná doba letu 1 h 09 min."
   },
   {
-   "label": "LATAM Airlines",
-   "supports": "LATAM inzeruje spojení z Ria de Janeiro do São Paula a nejnižší cenu „od“."
+   "label": "KAYAK Brazil: z Congonhas do Salvadoru",
+   "supports": "Přímý let s LATAM, GOL a Azul; průměrně 2 h 25 min; typické zpáteční ceny R$970-1 530."
   },
   {
-   "label": "MetrôRio",
-   "supports": "Provoz metra, karty Giro a vozy pouze pro ženy."
+   "label": "KAYAK Brazil: ze Santos Dumont do Salvadoru",
+   "supports": "Přímý let s LATAM; průměrně 2 h; typické zpáteční ceny R$995-1 710."
   },
   {
-   "label": "Kanadské ministerstvo zahraničí",
-   "supports": "Bezpečnost a doprava: doporučení pro cestu na mezinárodní letiště v Riu a z něj."
+   "label": "KAYAK Brazil: ze São Paula do Salvadoru",
+   "supports": "Prosinec je na trase nejdražším měsícem."
   },
   {
-   "label": "Britské ministerstvo zahraničí (FCDO)",
-   "supports": "Konkrétní říční úseky s doporučením cestovat jen v nezbytných případech a místa hlášených krádeží ve městě."
+   "label": "KAYAK Brazil: ze São Paula do Foz do Iguaçu",
+   "supports": "Typické zpáteční ceny R$799-1 494; přímo s LATAM, Azul a GOL; průměrná doba přímého letu 1 h 45 min."
   },
   {
-   "label": "Embratur",
-   "supports": "MASP, Ibirapuera, Liberdade, městská tržnice, letiště uvedená v průvodci a sezona v São Paulu."
+   "label": "KAYAK Brazil: z Ria de Janeira do Foz do Iguaçu",
+   "supports": "Přímé lety s GOL a LATAM; průměrná doba přímého letu 2 h 15 min."
   },
   {
-   "label": "Embratur",
-   "supports": "Krajina Ria, pobřežní čtvrti, muzea, pouliční občerstvení a letiště."
+   "label": "KAYAK Brazil: ze São Paula do Manausu",
+   "supports": "Zpáteční lety obvykle R$1 446–2 440; přímo s LATAM, Azul a GOL z letiště Guarulhos; průměrná doba 3 h 53 min."
   },
   {
-   "label": "Embratur",
-   "supports": "Výlety v mokřadech, zvířata, jídla a možnosti ubytování."
+   "label": "KAYAK Brazil: z Ria de Janeira do Manausu",
+   "supports": "Přímé lety z letiště Galeão s GOL a LATAM; průměrná doba 4 h 05 min."
   },
   {
-   "label": "Metrô de São Paulo",
-   "supports": "Jednotlivá QR jízdenka platná v metru a příměstských vlacích São Paula."
+   "label": "KAYAK Brazil: ze São Paula do Cuiabá",
+   "supports": "Zpáteční lety obvykle R$732–1 322; přímo s Azul, LATAM a GOL; průměrná doba 2 h 18 min."
   },
   {
-   "label": "RIOgaleão",
-   "supports": "Cena BRT z Galeãa a přestup ve Vicente de Carvalho."
+   "label": "KAYAK Brazil: ze São Paula do Campo Grande",
+   "supports": "Zpáteční lety obvykle R$700–1 314; přímo s LATAM, GOL a Azul; průměrná doba 1 h 46 min."
   },
   {
-   "label": "MetrôRio a AGETRANSP",
-   "supports": "Jednotlivé jízdné v metru a kombinované s BRT, platební podmínky a čas na přestup."
+   "label": "KAYAK Brazil: ze São Paula do São Luís",
+   "supports": "Zpáteční cesty obvykle R$1 100-1 926; přímo s LATAM, Azul a jednou další společností; průměrně 3 h 25 min; nejdražší měsíce jsou prosinec a červenec."
   },
   {
-   "label": "ICMBio",
-   "supports": "Přibližné vzdálenosti a pravidelné dálkové autobusy z Ria a São Paula do Paraty."
+   "label": "KAYAK Brazil: z Ria de Janeira do São Luís",
+   "supports": "Zpáteční cesty obvykle R$1 092-1 809; přímo s GOL a LATAM; průměrně 3 h 17 min; nejdražší měsíce jsou prosinec a červenec."
   },
   {
-   "label": "Aerom",
-   "supports": "Provozní zpráva z 24. listopadu 2026: bezplatný letištní vláček AeroGRU mezi třemi terminály a železniční stanicí a přibližná doba jízdy k terminálu 3."
+   "label": "KAYAK Brazil: ze Salvadoru do São Luís",
+   "supports": "Přímo s GOL; průměrně 2 h 05 min."
   },
   {
-   "label": "Companhia Paulista de Trens Metropolitanos",
-   "supports": "Zveřejněné zastávky Expresso Aeroporto v každém směru a návaznosti na letištní autobus a vláček."
+   "label": "KAYAK Brazil: ze São Paula do Florianópolis",
+   "supports": "Zpáteční lety obvykle R$528–1 129; přímo s LATAM, GOL a Azul; průměrná doba 1 h 14 min."
   },
   {
-   "label": "Jaé",
-   "supports": "Pro slevu při přestupu je nutná černá karta nebo aplikace Jaé. Karta pro příležitostnou jízdu neumožňuje integrované městské jízdné."
+   "label": "KAYAK Brazil: z Ria de Janeira do Florianópolis",
+   "supports": "Přímé lety z letiště Galeão s GOL a LATAM; průměrná doba 1 h 40 min."
+  },
+  {
+   "label": "France Diplomatie: bezpečnostní doporučení pro Brazílii",
+   "supports": "Silnice: necestujte v noci ani za špatného počasí, na dlouhé vzdálenosti dejte přednost letecké dopravě; rijské metro je bezpečné, autobusy méně; taxi: zkontrolujte částku na platebním terminálu; motocyklová taxi se nedoporučují; Paraty má přijatelnou bezpečnost, ale dlouhé cesty a nebezpečnou silniční síť, vyhněte se jízdě autem v noci; po nehodě volejte 190, aniž byste vozidlo přemístili."
+  },
+  {
+   "label": "Agência Gov (zpravodajská agentura federální vlády): pravidla ANAC pro příruční zavazadla",
+   "supports": "Rezoluce ANAC č. 400 z roku 2016: až 10 kg příručního zavazadla bez příplatku; rozměry určují letecké společnosti a za nadlimitní zavazadlo mohou účtovat poplatek; letecké společnosti obvykle povolují také osobní předmět."
+  },
+  {
+   "label": "Rezoluce ANAC č. 400 (kopie zveřejněná Procon Goiás)",
+   "supports": "Čl. 13: odbavené zavazadlo je doplňková smlouva nabízená leteckou společností; čl. 14: minimálně 10 kg příručního zavazadla; čl. 27: pomoc po 1 hodině (komunikace), 2 hodinách (jídlo) a 4 hodinách (ubytování, pokud je nutné přenocovat, a odvoz)."
+  },
+  {
+   "label": "Německý spolkový úřad zahraničí: cestovní a bezpečnostní doporučení pro Brazílii",
+   "supports": "Zavazadla z Německa je třeba vyzvednout na prvním brazilském letišti a pro vnitrostátní let znovu odbavit; mýtné lze platit hotově"
+  },
+  {
+   "label": "Britské FCDO: bezpečnost",
+   "supports": "Aplikace pro objednání jízdy, například Uber, jsou široce dostupné; nezastavujte taxi na ulici; autorizovaná stanoviště taxi na většině letišť; podvodní řidiči aplikací, zvláště na letištích; objednávejte v oficiální aplikaci, čekejte na bezpečném místě, zkontrolujte poznávací značku a řidiče; vnitrostátní lety možné s průkazem totožnosti s fotografií nebo policejním protokolem po krádeži pasu; britský průkaz s fotografií, Mezinárodní řidičské oprávnění z roku 1968 pro papírové průkazy, brazilský řidičský průkaz po 180 dnech; tresty za řízení pod vlivem alkoholu až 3 roky vězení; loupeže aut u semaforů a v tunelech; trasy z GPS a favely."
+  },
+  {
+   "label": "Britské FCDO: regionální rizika",
+   "supports": "Krádeže v São Paulu v okolí stanice Luz, kde je Cracolândia."
+  },
+  {
+   "label": "Global Affairs Canada: Brazílie",
+   "supports": "Mezinárodní letiště v Riu: autorizovaná taxi, spolehlivé sdílené jízdy nebo hotelové transfery, vyhněte se veřejné dopravě, zejména autobusům; drobné krádeže v metru; krádeže a násilí v rijských městských autobusech; meziměstské autobusy obecně spolehlivé u renomované společnosti, nehody autobusů se vyskytují pravidelně; registrovaná taxi s červenými značkami a taxametrem, rijská taxi žlutá s modrým pruhem; neplaťte kartou; kanadský řidičský průkaz platí 180 dní, mějte Mezinárodní řidičský průkaz; nulová tolerance k alkoholu za volantem, policejní kontroly ve dne i v noci; stav silnic; doporučení k hranici s Paraguayí 20 km."
+  },
+  {
+   "label": "Dopravní sekretariát města Rio de Janeiro: rezoluce 3898 (kopie Normas Brasil)",
+   "supports": "Tabulky předplacených taxi od 11. ledna 2026 v lokalitách Galeão, Santos Dumont, Jacarepaguá, Novo Rio a Píer Mauá, poukaz koupený u přepážky, mýtné navíc. Z Galeão: Botafogo R$101/120, Copacabana R$124/148 a R$122/145, Ipanema R$124/148, Novo Rio R$81/96, Santos Dumont R$90/106. Ze Santos Dumont: Botafogo R$47/56, Copacabana R$56/66 a R$54/64, Ipanema R$68/80. Z Novo Rio: Botafogo R$45/53, Copacabana R$60/71 a R$63/74, Ipanema R$63/74."
+  },
+  {
+   "label": "Dopravní sekretariát města Rio de Janeiro: rezoluce 3893 (kopie Normas Brasil)",
+   "supports": "Taxi tarif II od 21:00 do 06:00 od pondělí do soboty a v neděli a ve svátky kdykoli."
+  },
+  {
+   "label": "MetrôRio: jízdné a platba",
+   "supports": "Jednotlivé jízdné R$7,90 na linkách 1, 2 a 4 (dekret 50.208 ho ponechává od 12. dubna 2026); bezkontaktní karty Visa, Mastercard a Elo a zařízení NFC u turniketů; karta Giro R$11,90 (kauce R$4, kredit R$7,90); QR jízdenky."
+  },
+  {
+   "label": "MetrôRio: často kladené otázky",
+   "supports": "Linky 1, 2 a 4 jezdí od pondělí do soboty 05:00-00:00, v neděli a ve svátky 07:00-23:00; vozy pouze pro ženy celý den podle státního zákona 11 143 z 23. března 2026, označené růžově, druhý vůz ve směru Zona Sul."
+  },
+  {
+   "label": "MetrôRio: linky a stanice",
+   "supports": "Linka 1 z centra přes Largo do Machado a Botafogo do Copacabany a General Osório; linka 4 do Leblonu."
+  },
+  {
+   "label": "VLT Carioca",
+   "supports": "Jednotlivé jízdné R$5,00; linky ze Santos Dumont do centra."
+  },
+  {
+   "label": "Rio Ônibus (sdružení rijských autobusových dopravců): jízdné",
+   "supports": "Jízdné městského autobusu R$5,00."
+  },
+  {
+   "label": "Letiště GRU: vlak",
+   "supports": "Stanice Aeroporto–Guarulhos na lince 13-Jade společnosti CPTM, v Engenheiro Goulart napojená na linku 12 (Tatuapé, Brás) a na letištní expres do Luz; od neděle do pátku 04:00-00:00, v sobotu 04:00-01:00; přístup poblíž parkoviště terminálu 1; bezplatné spojení CPTM–T1–T3 a CPTM–T2."
+  },
+  {
+   "label": "Letiště GRU: autobusy",
+   "supports": "Linky Airport Bus Service na Congonhas, Barra Funda, Tietê a okruh hotelů na Avenida Paulista, z autobusového terminálu terminálu 2; přepážky a samoobslužné automaty."
+  },
+  {
+   "label": "Letiště GRU: taxi",
+   "supports": "Guarucoop, taxi družstvo z Guarulhos s výhradní koncesí na letišti; pevné ceny, dvojjazyčný personál, přepážky v příletových halách, 24 hodin."
+  },
+  {
+   "label": "Airport Bus Service: otázky",
+   "supports": "Linky Guarulhos–okruh hotelů na Avenida Paulista přes República, Congonhas, Tietê, Barra Funda a Tatuapé; jízdenky online, u přepážek nebo u řidiče; kreditní a debetní karty na každé lince."
+  },
+  {
+   "label": "Aerom: aktuální informace o AeroGRU",
+   "supports": "Bezplatný vláček spojující stanici Aeroporto-Guarulhos se všemi třemi terminály; asi 10 minut od stanice k terminálu 3."
+  },
+  {
+   "label": "Companhia Paulista de Trens Metropolitanos: zastávky Expresso Aeroporto",
+   "supports": "Expresso Aeroporto ze stanice Aeroporto-Guarulhos se zastávkami Guarulhos-CECAP, Brás, Luz a Palmeiras-Barra Funda: každou hodinu 05:00-00:00 v pracovní dny, soboty a svátky, každých 30 minut v neděli."
+  },
+  {
+   "label": "Metrô de São Paulo: jízdenky",
+   "supports": "Jednotlivá QR jízdenka R$5,40, jedna jízda, metro a CPTM; prodává se v pokladnách, automatech, aplikaci TOP, přes WhatsApp, Google Wallet a v obchodech; drobné vracejí do R$20 v pokladnách a do R$10 v automatech."
+  },
+  {
+   "label": "Metrô São Paulo: stanice Paraíso",
+   "supports": "Přestupní stanice linek 1 a 2; otevřeno 04:40-00:00."
+  },
+  {
+   "label": "Metrô São Paulo: stanice Aeroporto de Congonhas",
+   "supports": "Stanice linky 17-Ouro spojená s letištěm tunelem; 06:00-22:00 od pondělí do soboty; další stanice Campo Belo."
+  },
+  {
+   "label": "Metrô São Paulo: linka 17-Ouro",
+   "supports": "Monorail v přechodném provozu od pondělí do soboty 06:00-22:00; stanice v pořadí Morumbi, Chucri Zaidan, Vila Cordeiro, Campo Belo, Vereador José Diniz, Brooklin Paulista, Aeroporto de Congonhas, Washington Luís."
+  },
+  {
+   "label": "Metrô São Paulo: stanice Campo Belo",
+   "supports": "Stanice linky 17-Ouro s přestupem na linku 5-Lilás."
+  },
+  {
+   "label": "Metrô São Paulo: stanice Santa Cruz",
+   "supports": "Stanice linky 1-Azul s bezplatným přestupem na linku 5-Lilás."
+  },
+  {
+   "label": "Radnice São Paula: sazby taxi",
+   "supports": "Od 11. srpna 2025: základní sazba R$6,55, R$4,80 za km; bandeira 2 přidává 30 % od 20:00 do 06:00 od pondělí do soboty a po celou neděli a ve svátky."
+  },
+  {
+   "label": "Metrô Bahia: stanice Aeroporto",
+   "supports": "Bezplatný kyvadlový autobus mezi letištěm a stanicí Aeroporto každých 10 minut ve špičce a jinak každých 15, 4 minuty ke stanici; jízdné metrem R$4,10 se platí na stanici."
+  },
+  {
+   "label": "A Tarde: sazby taxi v Salvadoru (leden 2026)",
+   "supports": "Základní sazba R$6,47, bandeira 1 R$3,23 za km, bandeira 2 R$4,52 za km."
+  },
+  {
+   "label": "Anavilhanas Jungle Lodge: ceník na rok 2027 (PDF)",
+   "supports": "Vyzvednutí v 08:30 v hotelech v centru; žádné odjezdy z Manausu po 16:00."
+  },
+  {
+   "label": "Amazon Brasil: Adventure Tour 3 dny, 2 noci",
+   "supports": "V 07:45 transfer do přístavu Ceasa a rychlým člunem přes Setkání vod."
+  },
+  {
+   "label": "Consórcio Fênix: letištní autobus 431",
+   "supports": "Letiště–TICEN; R$7,70 s QR kódem nebo přes Pix, R$7,20 s turistickou kartou; odjezdy z letiště v pracovní dny 06:47 až 00:01."
+  },
+  {
+   "label": "Consórcio Fênix: placení jízdného",
+   "supports": "Hotovost se v městských autobusech již nepřijímá."
+  },
+  {
+   "label": "Floripa Airport: jak se tam dostat",
+   "supports": "Stanoviště taxi otevřené 24 hodin; vyznačená místa vyzvednutí pro Uber."
+  },
+  {
+   "label": "Urbia+Cataratas: obecné informace",
+   "supports": "Autobusová linka 120 Parque Nacional–Aeroporto z městského terminálu (TTU) do parku."
+  },
+  {
+   "label": "Argentinská vláda: hraniční centrum Iguazú",
+   "supports": "Most Tancredo Neves mezi Puerto Iguazú a Foz do Iguaçu; soukromá vozidla 24 hodin; dálkové autobusy."
+  },
+  {
+   "label": "Jaguar Experience: často kladené otázky",
+   "supports": "Let do Cuiabá (CGB); vyzvednutí na letišti nebo v hotelu v Cuiabá."
+  },
+  {
+   "label": "Pantanal Discovery: tour Jungle Lodge",
+   "supports": "Denní společné vyzvednutí v 08:30 v Campo Grande; soukromý transfer doporučen pro příjezdy po 09:00."
+  },
+  {
+   "label": "ICMBio: Plán veřejného využití, PARNA dos Lençóis Maranhenses (2022)",
+   "supports": "São Luís nejbližší komerční letiště, asi 3:30 h po asfaltových silnicích podle výchozího místa."
+  },
+  {
+   "label": "Enjoy Maranhão: jak se dostat do Atins",
+   "supports": "São Luís–Barreirinhas soukromým transferem, společným transferem nebo linkovým autobusem."
+  },
+  {
+   "label": "ICMBio: jak se dostat do Paraty",
+   "supports": "Asi 240 km od Ria po BR-101 přes Mangaratibu a Angra dos Reis a 300 km od São Paula; pravidelné autobusy z obou měst."
+  },
+  {
+   "label": "Costa Verde Transportes: linky a časy",
+   "supports": "Odjezdy Rio–Paraty z Ria v 04:00, 05:15, 07:00, 08:00, 09:00, 11:00, 12:00, 14:00, 16:00, 18:00, 20:00 a 21:00; z Paraty dvanáct denně, 02:20 až 21:30."
+  },
+  {
+   "label": "Costa Verde Transportes: jízdné",
+   "supports": "Rio x Parati R$79,20 s poplatkem za nástup; R$143,45 zpáteční v téže transakci; prodej na terminálech a na webu."
   },
   {
    "label": "Reunidas Paulista",
-   "supports": "Nejnižší akční ceny „od“ na trase São Paulo–Paraty uvedené zvlášť pro každý směr a rezervace na konkrétní den."
+   "supports": "Jízdné od R$104,94 ze São Paula do Paraty a od R$100,13 zpět."
   },
   {
-   "label": "GOV.UK — bezpečnost v Brazílii",
-   "supports": "Bezpečná jízda taxíkem a přes aplikace: nezastavovat vůz na ulici, autorizované přepážky na letišti, oficiální aplikace a shoda značky a řidiče."
+   "label": "ANTT: práva a povinnosti cestujících (brožura z roku 2021)",
+   "supports": "Mezistátní autobusy: až 30 kg zdarma v zavazadlovém prostoru (300 dm³, největší rozměr 1 m), až 5 kg v polici, potvrzenky za odbavená zavazadla; cizinci se prokazují pasem; jízdenky v prodeji nejméně 30 pracovních dní před cestou."
+  },
+  {
+   "label": "Brazilský dopravní zákon (zákon 9 503), Planalto",
+   "supports": "Čl. 165: řízení pod vlivem alkoholu, velmi závažný přestupek, pokuta násobená deseti a 12měsíční pozastavení; čl. 258: velmi závažný přestupek R$293,47."
+  },
+  {
+   "label": "Embratur: Rio de Janeiro",
+   "supports": "Letiště: Santos Dumont asi 2 km a Galeão asi 20 km od města."
+  },
+  {
+   "label": "Embratur: São Paulo",
+   "supports": "Letiště: Congonhas asi 10 km a Guarulhos asi 25 km od města."
+  },
+  {
+   "label": "Airport Bus Service: z Guarulhos na Congonhas",
+   "supports": "Denní odjezdy s nástupem na terminálech 2 a 3; průměrně 1 h 10 min; jízdné od R$39,90; uvedené odjezdy od R$50,75."
+  },
+  {
+   "label": "Airport Bus Service: z Guarulhos na Rua da Consolação",
+   "supports": "Denní odjezdy s nástupem na terminálech 2 a 3; průměrně 1 h 20 min; jízdné od R$39,90."
+  },
+  {
+   "label": "Guarucoop",
+   "supports": "Oficiální taxi služba letiště Guarulhos, 24 hodin, přepážky v příletových halách terminálů 1, 2 a 3; přijímá se kreditní nebo debetní karta; pevné ceny, žádná zveřejněná tabulka cen."
+  },
+  {
+   "label": "Viação 1001",
+   "supports": "Nabídka São Paulo (Tietê) – Rio de Janeiro (Novo Rio): R$129,99 přeškrtnuto, R$89,99 v akci (5. prosince 2026)."
   }
  ],
  "airport": {
@@ -146,23 +391,21 @@
    "caption": "Vlak u nástupiště stanice Aeroporto–Guarulhos."
   },
   "transport-brazil-2": {
-   "alt": "Letištní autobus před stanicí Aeroporto–Guarulhos",
-   "caption": "Letištní autobus před stanicí Aeroporto–Guarulhos."
+   "alt": "Autobus mezi terminály letiště před stanicí Aeroporto–Guarulhos",
+   "caption": "Autobus mezi terminály letiště před stanicí Aeroporto–Guarulhos."
   },
   "transport-brazil-3": {
-   "alt": "Vlaky pod klenutou střechou stanice Luz",
-   "caption": "Vlaky pod klenutou střechou stanice Luz."
+   "alt": "Vlaky pod obloukovou střechou stanice Luz",
+   "caption": "Vlaky pod obloukovou střechou stanice Luz."
   },
   "transport-brazil-4": {
-   "alt": "Zastřešená hala stanice metra v Riu",
-   "caption": "Zastřešená hala stanice metra v Riu."
+   "alt": "Zastřešená hala stanice rijského metra",
+   "caption": "Zastřešená hala stanice rijského metra."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5"
  }
 }

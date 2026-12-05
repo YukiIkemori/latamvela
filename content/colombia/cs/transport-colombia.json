@@ -1,141 +1,301 @@
 {
  "lang": "cs",
  "source": "transport-colombia",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Doprava po Kolumbii",
  "province": "Kolumbie",
- "title": "Doprava po Kolumbii: letištní autobus, vnitrostátní lety a vstupy do parku",
- "description": "Najděte autobusové spojení s letištěm v Bogotě, rozlišujte Medellín a Rionegro a před rezervací transferu si vyberte správný vstup do Tayrony.",
- "searchIntent": "Najděte autobusové spojení s letištěm v Bogotě, rozlišujte Medellín a Rionegro a před rezervací transferu si vyberte správný vstup do Tayrony.",
- "intro": "I po dosažení cíle na jízdence může zbývat nezanedbatelný úsek. Letištní autobus v Bogotě se napojuje na městskou dopravu přes přestupní uzel, mezinárodní letiště Medellínu je v Rionegru a jízdenka do Santa Marty vás doveze do města, nikoli na pěší stezku v Tayroně.",
- "answer": "Při příletu ve dne se zvládnutelnými zavazadly použijte v Bogotě veřejnou dopravu nebo si předem objednejte auto ke dveřím. Na trase třemi městy leťte Bogotá–Medellín a Medellín–Cartagena. Ze Santa Marty dejte řidiči název vstupu do parku.",
- "duration": "Při každé změně základny počítejte s dnem na přesun",
+ "title": "Doprava po Kolumbii: lety, letištní autobusy, dodávky na pobřeží a taxi",
+ "description": "Jak létat mezi Bogotou, Medellínem a Cartagenou, dostat se z každého letiště do města, jet dodávkami do Santa Marty a Tayrony a bezpečně objednávat taxi.",
+ "searchIntent": "Jak létat mezi Bogotou, Medellínem a Cartagenou, dostat se z každého letiště do města, jet dodávkami do Santa Marty a Tayrony a bezpečně objednávat taxi.",
+ "intro": "Hlavní města Kolumbie leží daleko od sebe: Cartagena je vzdušnou čarou asi 650 km od Bogoty a samotná silnice z Bogoty do Armenie, do kávového kraje, měří 316 km a zabere asi šest hodin. Klasická trasa proto létá a autobusy a dodávky mají své místo na kratších úsecích, podél karibského pobřeží a z Medellínu. Tento průvodce uvádí vnitrostátní lety a jejich ceny, cestu do města z každého letiště na trase, dodávky na pobřeží, brány do Tayrony, autobusy v kávovém kraji a jak bezpečně objednávat taxi a cestovat po silnici.",
+ "answer": "Mezi regiony létejte a tyto lety rezervujte jako první: přímý let Wingo z Bogoty do Medellínu trvá asi hodinu a na polovinu prosince 2026 stál asi **167 000 COP**, zavazadla za příplatek. Z bogotského letiště El Dorado jede autobus M86 od dveří 1 a 8 k Museo Nacional a do La Candelarie; z letiště Medellínu v Rionegru jezdí COMBUSES každých 15 minut nepřetržitě do centra města, od **20 000 COP**. Podél pobřeží spojují Cartagenu, Barranquillu a Santa Martu dodávky Berlinastur. Taxi objednávejte přes aplikaci nebo přes hotel a nikdy je nezastavujte na ulici.",
+ "duration": "Při každé změně základny počítejte s dopoledne na přesun",
  "base": "El Dorado, Rionegro, Cartagena a Santa Marta",
- "season": "Než stanovíte transfery na pobřeží, ověřte uzavírky a oznámení parku.",
+ "season": "Ceny vnitrostátních letenek se mění podle sezony a o Vánocích a na Silvestra prudce stoupají.",
  "keywords": [
   "Doprava po Kolumbii",
-  "Cestování po Kolumbii",
-  "Doprava po Kolumbii"
+  "Vnitrostátní lety v Kolumbii",
+  "Z letiště v Bogotě do města",
+  "Autobus z letiště v Medellínu",
+  "Z Cartageny do Santa Marty"
  ],
  "sections": [
   {
-   "title": "Bogotá: najděte první přestup",
+   "title": "Mezi regiony létejte",
    "paragraphs": [
-    "El Dorado navádí cestující do sítě TransMilenio přes Portal El Dorado. Dobíjecí kartu TuLlave kupte v kiosku terminálu jedna na prvním podlaží proti dveřím jedna. Před nastoupením zjistěte navazující spoj do své čtvrti. Se zavazadly či při pozdním příjezdu použijte předem objednané auto a ověřte shodu s rezervací nebo si u terminálu vezměte pouze autorizované taxi. Ve městech objednávejte taxi aplikací, telefonicky nebo přes hotel, nezastavujte je na ulici.",
-    "V roce 2026 stojí běžný nástup v Bogotě COP 3 550 a základní karta TuLlave COP 8 000. Anonymní karta neposkytuje přestupní výhodu personalizované karty."
+    "Kolumbie je hornatá a rozlehlá, proto se tu létá: vnitrostátní síť pokrývají Avianca, LATAM, Wingo a SATENA a do kávového kraje létají také JetSMART a Clic. Na klasické trase z našeho [průvodce první cestou](colombia/first-trip-colombia) spojují Bogotu, Medellín a Cartagenu dva krátké lety a každá další zastávka v tomto průvodci je let nebo pozemní úsek z některého z těchto měst. Doby letu a jednosměrné ceny Wingo v polovině prosince 2026 byly tyto:",
+    "| Trasa | Doba letu | Cena Wingo, jedna cesta |\n| --- | --- | --- |\n| Bogotá–Medellín | Asi 1 hodina | Asi 167 000 COP na 12. prosince 2026 |\n| Medellín–Cartagena | Asi 1 hodina 15 minut | Asi 198 000 COP na 15. prosince 2026 |\n| Bogotá–Cartagena | Asi 1 hodina 30 minut | Asi 230 000–375 000 COP na 12.–17. prosince 2026 |\n| Bogotá–Santa Marta | Asi 1 hodina 30 minut | Od asi 213 000 COP v prosinci 2026 |\n| Bogotá–Armenia | 1 hodina 6 minut | Od asi 123 000 COP v prosinci 2026 |",
+    "Ceny Wingo platí jen za samotné sedadlo: zavazadla a další volitelné služby stojí navíc. O Vánocích a na Silvestra ceny prudce rostou: Medellín–Cartagena dosáhl 28. a 31. prosince 2026 asi 718 000 COP. Na svátky rezervujte o jeden až dva měsíce dříve, a pokud vaše mezinárodní letenka končí v Bogotě, přidejte zpáteční let z Cartageny, asi 231 000 COP u Wingo na 18. prosince 2026. [Průvodce náklady na cestu](colombia/colombia-trip-cost) oceňuje celou trasu.",
+    "Autobusem stejné úseky zaberou většinu dne. Autobusy Rápido Ochoa z terminálu Terminal del Norte v Medellínu jedou do Bogoty 10 až 11 hodin, od 130 000 COP, a do Cartageny 12 hodin 10 minut až 15 hodin 40 minut, od 162 000 COP; i první ranní spoj dorazí do Cartageny až po setmění, a proto se na této trase létá."
    ]
   },
   {
-   "title": "Medellín: poznamenejte si Rionegro",
+   "title": "Bogotá: z El Dorado do města",
    "paragraphs": [
-    "José María Córdova obsluhuje Medellín z Rionegra. S městem je spojují autobusy a taxíky. Má-li vás hotel vyzvednout, sdělte mu číslo letu. Při návratu odlišujte letištní transfer od jízdy metrem po Medellínu. Jízdní řád metra v centru mnoho neřekne o posledním úseku k letadlu.",
-    "Jízdné COMBUSES mezi letištěm Rionegro a San Diegem začíná na COP 20 000 na osobu v každém směru. Ukázkové spoje počítají se 45 minutami v každém směru. Přidejte čas na provoz a samostatnou cestu mezi San Diegem a hotelem.",
-    "Cívica Eventual na příležitostné jízdy v Medellínu stojí COP 12 100 bez kreditu. Provozovatel metra uvádí jízdné COP 4 400 za jízdu s anonymní či příležitostnou kartou v integračních skupinách 1–4, v jiných skupinách je jízdné vyšší. Pro Hotel Villa Real slouží stanice Estadio na lince B. Francie doporučuje vyhnout se ve dnech fotbalových zápasů okolí stadionu Atanasio Girardot u metra Estadio. V tyto dny použijte jinou stanici a zdržujte se mimo okolí stadionu."
+    "Autobus M86 odjíždí ze zastávek označených „Bus satélite aeroportuario“ před dveřmi 1 a 8 a jede po Calle 26 do zastávky Museo Nacional, nejbližší k La Candelarii, a pak po Carreře 7: 3 550 COP za jízdu, ve všední dny každých 7 minut od 04:30 do 22:00 (v sobotu od 05:00 do 22:00, v neděli a ve svátky od 06:00 do 21:00). Platí se kartou TuLlave, za 8 000 COP v prodejním místě TuLlave u vchodu 4 v prvním patře letiště nebo na kterékoli stanici TransMilenio. Návštěvníkovi stačí anonymní karta.",
+    "Se zavazadly nebo po setmění jeďte vozem objednaným přes hotel nebo žlutým taxi z oficiálního stanoviště: u terminálů El Dorado smějí nabírat cestující jen povolená taxi, žlutá s bílými značkami a s číslem značky na dveřích a na střeše. Taxametr začíná na 4 500 COP a přidává 159 COP za každých 100 metrů, k tomu letištní příplatek 8 000 COP a v noci (od 19:00 do 06:00), v neděli a ve svátky dalších 3 800 COP. Ve městě jezdí autobusy TransMilenio ve vlastních pruzích na stejnou kartu a za stejné jízdné.",
+    "Dálkové autobusy využívají tři terminály: Salitre na Diagonal 23 č. 69-11, hlavní, a dále Terminal Sur a Terminal Norte. Autobusy do Solné katedrály v Zipaquiře odjíždějí ze Salitre nebo z Portal Norte za 10 500 COP jedním směrem; náš [průvodce Bogotou](colombia/bogota) popisuje i víkendový turistický vlak."
    ]
   },
   {
-   "title": "Vyberte vnitrostátní lety před hotely",
+   "title": "Medellín: letiště Rionegro, metro a lanovky",
    "paragraphs": [
-    "LATAM nabízí Bogotá–Medellín, Bogotá–Cartagena a Medellín–Cartagena. Wingo uvádí pro přímý let Bogotá–Medellín přibližně jednu hodinu. LATAM pro přímý let Medellín–Cartagena uvádí asi jednu hodinu a 28 minut. Připočtěte čas na letištích a silniční transfer mezi Medellínem a Rionegrem. Přečtěte si zavazadlové podmínky zvoleného tarifu. U samostatných letenek před volbou přestupu zjistěte, zda musíte zavazadlo vyzvednout a znovu odbavit. Pokud by zpoždění zmařilo předplacený výlet, nechte večer po příletu volný."
+    "Letiště Medellínu José María Córdova vůbec není v Medellínu, ale v Rionegru, asi 35 km daleko přes hory. COMBUSES jezdí mezi letištěm a třemi zastávkami ve městě: Paradero San Diego každých 15 minut nepřetržitě; zastávka na Carreře 50A u Plaza Botero každých 15 minut; a severní vchod stanice metra Exposiciones každých 20 minut od 04:00 do 18:00. Firma uvádí 35 minut ze San Diega a její jízdní řád počítá se 45. Sedadlo stojí od 20 000 COP, digitální jízdenka platí 30 dní na stejné trase a jedno příruční zavazadlo a jedno zavazadlo do 23 kg se vezou zdarma. Ze San Diega je to taxametrovým taxi do El Poblada kousek: nástupní sazba 5 900 COP, 200 COP každých 82 metrů a minimum 8 300 COP.",
+    "Taxi z města na letiště stojí pevných 132 000 COP za vůz, stanovených městem na rok 2026. Metro na letiště nejezdí, proto nechte rezervu na horskou silnici.",
+    "Ve městě je nejrychlejším způsobem, jak se dostat k pamětihodnostem, metro. Karta Cívica Eventual stojí 12 100 COP na kterékoli stanici a jízda 4 400 COP; linky A a B jezdí od pondělí do soboty od 04:30 do 23:00 a v neděli a ve svátky od 05:00 do 22:00. Lanovky Metrocable stoupají z metra do čtvrtí na svazích a linka L pokračuje do parku Arví za 26 700 COP za jízdu pro zahraniční návštěvníky, každý den kromě úterý. Francie radí vyhýbat se čtvrtím kolem stadionu Atanasio Girardot, u stanice Estadio, v dny fotbalových zápasů.",
+    "Na jednodenní výlety má Medellín dva autobusové terminály. Terminal del Norte u stanice metra Caribe obsluhuje Guatapé: Sotrapeñol jezdí každých 30 minut od 05:00 do 20:00 za 20 000 COP. Terminal del Sur obsluhuje kávový kraj, viz níže. Náš [průvodce Medellínem](colombia/medellin) plánuje dny podle úterního uzavření lanovky do Arví."
    ]
   },
   {
-   "title": "Santa Marta: uveďte vstup jménem",
+   "title": "Cartagena a pobřežní silnice",
    "paragraphs": [
-    "K východním plážím Tayrony se dostanete přes Zaino. Calabazo slouží jiné pěší trase a Bahía Concha má samostatný přístup. Sdělte dopravci požadovaný vstup pro každý směr. Před objednáním odvozu zjistěte pro svou sezonu otevírací i nejzazší výstupní čas brány.",
-    "V Cartageně uvádí soukromý dopravce COP 50 000 za vozidlo pro jednu až čtyři osoby z letiště do městského hotelu a dobu jízdy 15–30 minut. Pro vyzvednutí zpět potřebujete samostatnou potvrzenou cenu.",
-    "Silniční cesty plánujte za světla. Británie hlásí ozbrojená přepadení v autobusech a nedoporučuje cestovat v noci. Pro výstrahy u jednotlivých hranic viz [regionální bezpečnostní doporučení](colombia/health-and-safety-colombia)."
+    "Letiště Rafaela Núñeze je od starého města Cartageny po silnici 15 až 30 minut a soukromé auto dopravní firmy do hotelu ve starém městě nebo v Bocagrande stojí 50 000 COP až pro čtyři osoby. Uvnitř hradeb a v Getsemaní se všude chodí pěšky. Dálkové autobusy využívají Terminal de Transporte, od historického centra asi 45 minut po silnici, takže na pobřeží jsou jednodušší dodávky uvedené níže.",
+    "Dodávky Berlinastur jezdí po karibské silnici mezi třemi pobřežními městy, v jízdném je jedno příruční a jedno odbavené zavazadlo; sesterská značka Berlitur provozuje až 23 přímých spojů denně mezi Barranquillou a Cartagenou v 16místných dodávkách:",
+    "| Trasa dodávky (Berlinastur) | Jízdné jedním směrem |\n| --- | --- |\n| Cartagena–Barranquilla | Od 45 000 COP |\n| Barranquilla–Santa Marta | Od 45 000 COP |\n| Cartagena–Santa Marta | Od 90 000 COP |",
+    "Po silnici tyto cesty trvají dvě až čtyři hodiny. Mezi Barranquillou a Cartagenou jezdí každou hodinu od 05:00 do 18:00 po pobřežní silnici také minibusy Línea Mar společnosti Expreso Brasilia, za 40 000 COP.",
+    "Z Cartageny odjíždějí lodě na Rosarijské ostrovy od Muelle Turístico La Bodeguita na Avenida Blas de Lezo, kde působí povolení provozovatelé, mezi 08:00 a 10:00, na plavbu trvající jednu až dvě hodiny; kromě balíčku provozovatele platíte poplatek za vstup do parku 13 500 COP a potřebujete úrazové pojištění, které park radí koupit u svých schválených pojišťoven. Kanada hlásí nehody nelicencovaných turistických lodí u Cartageny, San Andrés a Santa Marty, proto nastupujte jen u povoleného mola. Náš [průvodce Cartagenou](colombia/cartagena) popisuje den na ostrovech."
+   ]
+  },
+  {
+   "title": "Santa Marta a brány do Tayrony",
+   "paragraphs": [
+    "Letiště Simóna Bolívara je asi 15 minut od historického centra Santa Marty a taxi stojí asi 40 000 COP podle pevné městské sazby na rok 2026. Ve městě je taxametr povinný od ledna 2026, s minimálním jízdným 8 600 COP, a řidič, který ho odmítne použít, smí účtovat jen toto minimum. Městský autobus stojí 2 950 COP, nebo 3 050 COP s klimatizací.",
+    "[Národní park Tayrona](colombia/tayrona) začíná na okraji města a jeho pozemní vstupy leží v různých bodech podél silnice Troncal del Caribe směrem k Riohache. Vyberte bránu podle pláže, kterou chcete navštívit, a řidiči řekněte její název; městský autobus dojede do Calabaza za městské jízdné:",
+    "| Brána | Kde | Jak se tam dostat ze Santa Marty | K čemu |\n| --- | --- | --- | --- |\n| Bahía Concha | Přes čtvrti Bastidas a Altos de Bahía Concha | Asi 15 minut po silnici, pak asi 20 minut pěšky; taxi asi 97 000 COP | Pláž v zátoce a lodě na Waikiki a Bonito Gordo |\n| Palangana | Kilometr 5 silnice Troncal, před mýtnicí | O 5 minut dál po silnici k pokladně | Gayraca a Neguanje, jen jednodenní návštěvy |\n| Calabazo | Kilometr 20 silnice Troncal | Asi 35 minut autem nebo městským autobusem | Cesta na Playa Brava a Cabo San Juan |\n| Zaino | 32 km po silnici Troncal | Asi 45 minut autem; taxi ke vchodu do parku asi 138 000 COP | Cañaveral, Arrecifes a Cabo San Juan del Guía |",
+    "Vstupenky se prodávají jen u brány v daný den, bez rezervací, a vstupní doba je krátká: Zaino pouští návštěvníky od 07:00 do 15:00 ve vysoké sezoně a od 08:00 v nízké sezoně, Calabazo od 06:00 do 13:00. Od znovuotevření parku v březnu 2026 je silnice do Bahía Concha až do opravy otevřená jen chodcům a lehkým elektrickým vozíkům. Lodě odjíždějí také ze Santa Marty, El Rodadero a Tagangy do Bahía Concha, Neguanje, Cinto a Cabo San Juan; při cestě po moři si před nástupem kupte úrazové pojištění návštěvníka a zaplaťte poplatek za park. Park je zavřený od 1. do 15. února, od 1. do 15. června a od 19. října do 2. listopadu. Blokády silnic v minulosti uzavřely Troncal del Caribe, upozorňuje Kanada; v den výletu ráno zavolejte z mobilu na číslo 767, informační linku dopravní policie (ve španělštině)."
+   ]
+  },
+  {
+   "title": "Kávový kraj a San Andrés",
+   "paragraphs": [
+    "Do [Salenta a údolí Cocora](colombia/salento-and-cocora) letěte do Armenie: přímý let Wingo z Bogoty trvá 1 hodinu 6 minut, zatímco 316 km po silnici zabere asi šest hodin. Letiště El Edén v Armenii leží 15 km jižně od města, u La Tebaidy, a Salento je po silnici 25 km, asi 25 minut, za Armenií; jeďte taxíkem nebo hotelovým transferem a cenu předem domluvte. Letiště Matecaña v Pereiře, hodinu severně od Armenie, se po zemětřesení 10. srpna postupně znovu otevírá od chvíle, kdy ho 22. srpna 2026 schválil úřad civilního letectví. V Salentu odjíždějí z hlavního náměstí džípy Willys do údolí Cocora.",
+    "Z Medellínu je kávový kraj výlet po silnici. Flota Occidental u pokladny 13 na Terminal del Sur prodává místa do Pereiry od 60 000 COP, do Armenie od 72 000 COP a do Salenta za 78 000 COP. Horská silnice do Pereiry trvá asi tři a půl hodiny a Armenia je o hodinu dál na jih.",
+    "[San Andrés](colombia/san-andres) je let z pevniny; náš průvodce San Andrés uvádí trasy. Každý turista potřebuje ostrovní turistickou kartu, v roce 2026 za 153 000 COP včetně příspěvku na turistickou infrastrukturu; může být zahrnuta v letence nebo balíčku, a pokud není, zaplatíte ji v hotovosti u přepážky na letišti v den letu. SATENA létá do Providencie každý den."
+   ]
+  },
+  {
+   "title": "Taxi, aplikace a silnice přes den",
+   "paragraphs": [
+    "Nikdy nezastavujte taxi na ulici: Británie hlásí expresní únosy, napadení a loupeže v nelicencovaných taxících a Německo hlásí loupeže i v běžných žlutých taxících na letišti v Bogotě. Povolené taxi objednejte telefonicky nebo přes aplikaci, případně přes hotel; mnoho restaurací vám nějaké zavolá. Aplikacemi pro jízdy jsou Uber, Cabify, DiDi a Taxis Libres. Kanada radí svým občanům vyhýbat se veřejné dopravě úplně; pro ně nahrazuje autobus jízda objednaná přes aplikaci nebo vůz objednaný přes hotel.",
+    "Mezi městy cestujte jen přes den a držte se hlavních silnic. Británie hlásí několik nedávných ozbrojených loupeží v autobusech a Německo odrazuje od nočních cest, včetně dálkových autobusů, i od zastavování na mýtných stanicích, kde od října 2026 zasáhly meziměstské silnice výbušné útoky. V dálkovém autobuse mějte tašku u sebe, ne v zavazadlovém prostoru nad hlavou, jak radí Kanada, a od spolucestujících nepřijímejte jídlo ani pití.",
+    "Pronajaté auto se nejlépe hodí do kávového kraje. Britský řidičský průkaz s fotografií platí a Kanada uznává kanadský řidičský průkaz po dobu povoleného pobytu, ale půjčovny často žádají mezinárodní řidičský průkaz, pas a kreditní kartu. Kanada upozorňuje, že období dešťů, od dubna do května a od října do listopadu, činí silnice mimořádně nebezpečnými. Po nehodě zůstaňte na místě: odjezd z místa může být považován za přiznání viny. Na venkově mimo hlavní silnice zůstávají nebezpečím nášlapné miny, proto se držte asfaltu. Náš [průvodce zdravím a bezpečností](colombia/health-and-safety-colombia) uvádí doporučení jednotlivých vlád podle regionů."
+   ]
+  },
+  {
+   "title": "Co rezervovat a v jakém pořadí",
+   "paragraphs": [
+    "Lety rezervujte jako první: určují dny a jejich ceny rostou nejrychleji. Pokud přistáváte po setmění, nechte hotel objednat odvoz z letiště na první noc. Jízdenka COMBUSES, dodávka na pobřeží a doprava do Tayrony mohou počkat na den či dva předem, protože den v parku závisí na počasí. Plánujte s ohledem na úterní uzavření lanovky do Arví a na období uzavření Tayrony."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Mohu si na bogotském letišti koupit kartu TuLlave?",
-   "a": "Letiště uvádí kiosek v terminálu 1, podlaží 1, naproti dveřím 1."
+   "q": "Jak se dostanu z letiště v Bogotě do La Candelarie?",
+   "a": "Jeďte autobusem M86 ze zastávek před dveřmi 1 a 8 po Calle 26 do zastávky Museo Nacional, za 3 550 COP za jízdu na kartu TuLlave za 8 000 COP, a pak kousek taxíkem; nebo jeďte povoleným žlutým taxi z oficiálního stanoviště, na taxametr plus letištní příplatek 8 000 COP."
   },
   {
-   "q": "Je mezinárodní letiště Medellínu v centru?",
-   "a": "Ne. José María Córdova leží v Rionegru."
+   "q": "Jak se dostanu z letiště v Medellínu do El Poblada?",
+   "a": "COMBUSES jezdí nepřetržitě každých 15 minut do Paradero San Diego, od 20 000 COP, za 35 až 45 minut; odtud je to taxametrovým taxi do El Poblada kousek. Taxi na letiště stojí pevných 132 000 COP za vůz podle městské sazby."
   },
   {
-   "q": "Je Cartagena na letu Bogotá–Medellín?",
-   "a": "Jde o samostatný úsek. LATAM nabízí lety do Cartageny z obou měst."
+   "q": "Mám mezi Bogotou, Medellínem a Cartagenou létat, nebo jet autobusem?",
+   "a": "Létejte. Bogotá–Medellín trvá asi hodinu a Medellín–Cartagena asi hodinu a čtvrt, zatímco autobusem přes hory to je 10 hodin i víc."
   },
   {
-   "q": "Kterou bránu mám uvést u transferu do Tayrony?",
-   "a": "Zvolte ji podle stezky nebo zátoky, kterou chcete navštívit. Zaino a Bahía Concha slouží rozdílným výletům."
+   "q": "Jak se dostanu z Cartageny do Santa Marty?",
+   "a": "Jeďte dodávkou Berlinastur, od 90 000 COP za osobu; po silnici cesta trvá dvě až čtyři hodiny."
+  },
+  {
+   "q": "Mohu v Kolumbii používat Uber?",
+   "a": "Ano. Aplikacemi pro jízdy jsou Uber, Cabify, DiDi a Taxis Libres a jízda objednaná přes aplikaci je bezpečnější než taxi zastavené na ulici."
+  },
+  {
+   "q": "Který vstup do Tayrony mám zvolit?",
+   "a": "Zaino, 32 km od Santa Marty, pro Cañaveral, Arrecifes a Cabo San Juan; Calabazo, na kilometru 20, pro cestu přes Playa Brava; Palangana pro Gayraca a Neguanje; Bahía Concha pro její vlastní zátoku."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Mezinárodní letiště El Dorado, veřejná doprava",
-   "supports": "Portal El Dorado, dobíjecí karta a prodejní místo v terminálu 1."
+   "label": "ProColombia, doprava a mobilita",
+   "supports": "El Dorado největší a nejrušnější letiště; Avianca, LATAM Airlines a SATENA mezi vnitrostátními aerolinkami; rezervovat o jeden až dva měsíce dříve; karta TuLlave pro TransMilenio; karta Cívica pro metro v Medellínu; Uber a Cabify; povolená stanoviště taxi na letištích a terminálech."
   },
   {
-   "label": "ProColombia, Bogotá",
-   "supports": "La Candelaria, Plaza de Bolívar, svatyně na kopcích, nadmořská výška, muzea, příjezd a regionální jídla."
+   "label": "ProColombia, Cartagena (španělsky)",
+   "supports": "Cartagena asi 650 km od Bogoty vzdušnou čarou; přímé lety asi 1 hodina 30 minut z Bogoty a asi 1 hodina 15 minut z Medellínu; po silnici z Barranquilly a Santa Marty cesty trvající 2 až 4 hodiny."
   },
   {
-   "label": "ProColombia, Medellín",
-   "supports": "Museo de Antioquia a muzeum moderního umění, Parque Explora, období květinových slavností, místní jídla, El Poblado a letiště Rionegro."
+   "label": "ProColombia, Salento a voskové palmy",
+   "supports": "Po silnici 316 km z Bogoty do Armenie, asi 6 hodin; z Armenie do Salenta 25 km, asi 25 minut; džípy Willys z náměstí v Salentu do údolí Cocora."
   },
   {
-   "label": "ProColombia, Cartagena",
-   "supports": "Opevnění, staré město, pobřeží, letecká i silniční doprava a místní kuchyně."
+   "label": "ProColombia, Armenia",
+   "supports": "Letiště 15 km jižně od města u La Tebaidy, s přímými lety do Bogoty; Pereira o hodinu severněji."
   },
   {
-   "label": "LATAM, Bogotá–Medellín",
-   "supports": "Letecká společnost nabízí spojení těchto měst."
+   "label": "MinCIT, znovuotevření letiště Matecaña (29. srpna 2026)",
+   "supports": "Postupné znovuotevření Matecañy po zemětřesení z 10. srpna, schválené úřadem civilního letectví 22. srpna."
   },
   {
-   "label": "LATAM, Medellín–Cartagena",
-   "supports": "Letecká společnost nabízí spojení těchto měst."
+   "label": "Wingo, Bogotá – Medellín",
+   "supports": "Přímý let asi 1 hodina; 166 999 COP na 12. prosince 2026; zavazadla za příplatek."
   },
   {
-   "label": "LATAM, Bogotá–Cartagena",
-   "supports": "Letecká společnost nabízí spojení těchto měst."
+   "label": "Wingo, Medellín – Cartagena",
+   "supports": "Jízdné od 197 703 COP na 15. prosince 2026; denní prosincové jízdné až 717 733 COP."
   },
   {
-   "label": "Parques Nacionales Naturales, Tayrona",
-   "supports": "Přístupové sektory, sazby, uzavírky, pojištění, místa pro koupání a vstupní podmínky."
+   "label": "Wingo, Bogotá – Cartagena",
+   "supports": "230 128–375 651 COP na 12.–17. prosince 2026; zavazadla a volitelné služby za příplatek."
   },
   {
-   "label": "Britské ministerstvo zahraničí (FCDO), bezpečnost",
-   "supports": "Doporučení pro taxi, autorizované taxi na El Doradu, ozbrojená přepadení v autobusech a noční cesty po silnici."
+   "label": "Wingo, Bogotá – Santa Marta",
+   "supports": "Přímý let asi hodinu a půl; jednosměrné jízdné od 212 553 COP v prosinci 2026."
   },
   {
-   "label": "COMBUSES, letištní spoj San Diego",
-   "supports": "Letištní spoj San Diego, nejnižší uváděná jednosměrná cena a příklady jízdních dob v obou směrech."
+   "label": "Wingo, Bogotá – Armenia",
+   "supports": "Přímý let 1 hodina 6 minut; jízdné v prosinci 2026 od 122 733 COP."
   },
   {
-   "label": "TransMilenio, tarif 2026",
-   "supports": "Běžný nástup do městské dopravy stojí COP 3 550."
+   "label": "Wingo, Cartagena – Bogotá",
+   "supports": "Jízdné 231 128 COP na 18. prosince 2026."
+  },
+  {
+   "label": "Radnice Bogoty, linky SITP na El Dorado",
+   "supports": "Linka M86 po Calle 26 se zastávkou u Museo Nacional a po Carreře 7; každých 7 minut od pondělí do pátku; M86 z letiště od pondělí do pátku 04:30–22:00, v sobotu 05:00–22:00, v neděli a ve svátky 06:00–21:00."
+  },
+  {
+   "label": "Radnice Bogoty, TransMilenio pro návštěvníky poprvé",
+   "supports": "Zastávky letištních autobusů označené „Bus satélite aeroportuario“ u vchodů 1 a 8; místo personalizace TuLlave, které prodává základní kartu, u vchodu 4 v prvním patře El Dorado."
+  },
+  {
+   "label": "TransMilenio, jízdné 2026",
+   "supports": "Jednotné jízdné 2026 ve výši 3 550 COP pro hlavní, zónové a lanové služby TransMilenio."
   },
   {
    "label": "TuLlave, druhy karet",
-   "supports": "Cena anonymní karty COP 8 000 a omezení při přestupech."
+   "supports": "Anonymní karta 8 000 COP, prodává se na stanicích TransMilenio, bez přestupů; personalizovaná karta 8 000 COP s přestupy."
   },
   {
-   "label": "Cartagena Indias, soukromý letištní transfer",
-   "supports": "Soukromý odvoz z letiště pro jednoho až čtyři cestující a rozmezí jízdní doby podle dopravce."
+   "label": "Právní registr Bogoty, vyhláška 042 z roku 2026",
+   "supports": "Taxametr začíná na 4 500 COP a 159 COP za jednotku 100 metrů; letištní příplatek 8 000 COP; noční (19:00–06:00), nedělní a sváteční příplatek 3 800 COP."
   },
   {
-   "label": "Metro de Medellín, jízdné",
-   "supports": "Cívica Eventual stojí COP 12 100. Jízdné u anonymních a příležitostných karet se liší podle integrace. Pro skupiny 1–4 činí COP 4 400."
+   "label": "Terminal de Transporte de Bogotá",
+   "supports": "Terminál Salitre na Diagonal 23 č. 69-11, Terminal Sur na Calle 57Q č. 75F-82, Terminal Norte na Calle 192 č. 19-43."
   },
   {
-   "label": "Hotel Villa Real, poloha",
-   "supports": "Adresa, blízká stanice Estadio a 24hodinová recepce."
+   "label": "Noticias Caracol, meziměstské jízdné v Cundinamarce pro rok 2026",
+   "supports": "Bogotá – Zipaquirá 10 500 COP od ledna 2026."
   },
   {
-   "label": "France Diplomatie, bezpečnost v Medellínu",
-   "supports": "Ve dnech fotbalových zápasů se vyhněte okolí stadionu Atanasio Girardot u metra Estadio."
+   "label": "Catedral de Sal de Zipaquirá, tarify",
+   "supports": "Autobusy z terminálu Salitre nebo z Portal Norte."
   },
   {
-   "label": "Wingo, Bogotá–Medellín",
-   "supports": "Přibližná doba ve vzduchu u přímého letu."
+   "label": "COMBUSES, letištní spoj Medellín",
+   "supports": "Letiště v Rionegru asi 35 km od Medellínu; Paradero San Diego každých 15 minut, 24 hodin; zastávka na Carreře 50A u Plaza Botero každých 15 minut; Metro Exposiciones severní vchod každých 20 minut, 04:00–18:00; 35 minut podle reklamy, ukázkový jízdní řád 45 minut; od 20 000 COP; jízdenky platí 30 dní; jedno příruční zavazadlo a jedno odbavené zavazadlo 23 kg v ceně."
+  },
+  {
+   "label": "Alcaldía de Medellín, sazby taxi 2026",
+   "supports": "Základní taxi 5 900 COP nástupní sazba, 200 COP každých 82 metrů, minimální jízdné 8 300 COP; jízdné na letiště José María Córdova 132 000 COP."
+  },
+  {
+   "label": "Metro de Medellín, tarify pro uživatele",
+   "supports": "Cívica Eventual 12 100 COP; jízdné na doručitele a občasné jízdné 4 400 COP; linka L jízdné pro cizince a běžné 26 700 COP; linky A a B 04:30–23:00."
+  },
+  {
+   "label": "France Diplomatie, bezpečnost v Kolumbii",
+   "supports": "Vyhýbat se čtvrtím kolem stadionu Atanasio Girardot (Metro Estadio) v dny zápasů; řídit jen přes den a po hlavních silnicích; taxi objednávat přes aplikaci (Uber, Cabify, Taxis Libres, DiDi). Uvedené aplikace: Cabify, Uber, DiDi; Uber, Cabify, Taxis Libres."
+  },
+  {
+   "label": "Terminales Medellín, Guatapé",
+   "supports": "Sotrapeñol do Guatapé 05:00–20:00 každých 30 minut, 20 000 COP, z Terminal del Norte."
+  },
+  {
+   "label": "Terminales Medellín, Pereira a Armenia",
+   "supports": "Flota Occidental na Terminal del Sur, pokladna 13: Medellín–Pereira od 60 000 COP, Medellín–Armenia od 72 000 COP, Medellín–Salento 78 000 COP."
+  },
+  {
+   "label": "Turistický portál Cartageny de Indias, přeprava z letiště",
+   "supports": "Soukromá přeprava z letiště pro jednu až čtyři osoby 50 000 COP; 15–30 minut."
+  },
+  {
+   "label": "Fortificaciones de Cartagena, hradby Cartageny",
+   "supports": "Historické centrum 45 minut od autobusového terminálu."
+  },
+  {
+   "label": "Berlinas del Fonce, dodávky Berlinastur",
+   "supports": "Cartagena–Barranquilla a Barranquilla–Santa Marta 45 000 COP; Cartagena–Santa Marta 90 000 COP; jedno příruční a jedno odbavené zavazadlo na cestujícího; Berlitur až 23 denních spojů Barranquilla–Cartagena v 16místných dodávkách."
+  },
+  {
+   "label": "Parques Nacionales Naturales, Corales del Rosario y de San Bernardo",
+   "supports": "Lodě od Muelle La Bodeguita na Avenida Blas de Lezo, kde jsou povolení provozovatelé, odjezdy 08:00–10:00, 1–2 hodiny; úrazové pojištění od spolupracujících pojišťoven parku."
+  },
+  {
+   "label": "Parques Nacionales Naturales, rozhodnutí 551 z roku 2025 (vstupné 2026)",
+   "supports": "Corales del Rosario y San Bernardo: vstupné 13 500 COP."
+  },
+  {
+   "label": "El Espectador, jízdné autobusem a taxi v Santa Martě 2026 (28. ledna 2026)",
+   "supports": "Autobus COP 2 950, COP 3 050 s klimatizací; minimum taxi 8 600 COP; pevné sazby na letiště 40 136 COP, do Bahía Concha 96 930 COP a ke vchodu do Tayrony 138 408 COP."
+  },
+  {
+   "label": "Radio Nacional de Colombia, vyhlášky o taxi v Santa Martě (27. ledna 2026)",
+   "supports": "Taxametr povinný; řidič, který ho odmítne použít, smí účtovat jen minimální jízdné."
+  },
+  {
+   "label": "ProColombia, Santa Marta",
+   "supports": "Letiště Simóna Bolívara 15 minut od historického centra."
+  },
+  {
+   "label": "Parques Nacionales Naturales, Tayrona",
+   "supports": "Bahía Concha přes Bastidas a Altos de Bahía Concha, 15 minut po silnici k bráně a 20 minut pěšky; Palangana na km 5 před mýtnicí, o 5 minut dál k pokladně; Calabazo na km 20, 35 minut autem nebo městským autobusem; Zaino 32 km, 45 minut autem; lodě z Bahía Concha na Waikiki a Bonito Gordo; Palangana pro Gayraca a Neguanje (jednodenní návštěvy); Calabazo cesta na Playa Brava, Boca del Saco a Cabo San Juan; Zaino pro Cañaveral, Arrecifes a Cabo San Juan del Guía; lodě ze Santa Marty, El Rodadero a Tagangy, pojištění a poplatek před návštěvou; uzavření 1.–15. února, 1.–15. června, 19. října–2. listopadu. Tayrona bez rezervací: vstupenky se prodávají denně u pokladny; Calabazo 35 minut soukromým vozidlem nebo městským autobusem; vstup Zaino 07:00–15:00 (vysoká sezona), od 08:00 (nízká sezona); Calabazo 06:00–13:00."
+  },
+  {
+   "label": "Parques Nacionales Naturales, rozhodnutí 112 z roku 2026 (znovuotevření Tayrony)",
+   "supports": "Znovuotevření od 5. března 2026; přístup do Bahía Concha otevřený jen pro chodce a lehká elektrická vozidla do opravy silnice."
+  },
+  {
+   "label": "Guvernér souostroví, vyhláška 0010 z roku 2026",
+   "supports": "Turistická karta a příspěvek na infrastrukturu pro rok 2026, celkem 153 000 COP; zahrnuto v letence nebo lodní jízdence či balíčku."
+  },
+  {
+   "label": "ProColombia, ostrov San Andrés",
+   "supports": "Turisté kupují turistickou kartu u přepážky na letišti v den letu, platba v hotovosti."
+  },
+  {
+   "label": "Satena, lety do Providencie",
+   "supports": "Lety mezi San Andrés a Providencií každý den v týdnu."
+  },
+  {
+   "label": "Britské ministerstvo zahraničí (FCDO), bezpečnost",
+   "supports": "Expresní únosy a loupeže v nelicencovaných taxících; licencovaná taxi objednaná telefonicky nebo přes internet či přes hotel; restaurace objednávají taxi; nezastavovat na ulici; na El Dorado jen povolená taxi, žlutá s bílými značkami; Uber a Cabify; ozbrojené loupeže v autobusech; necestovat v noci; britský řidičský průkaz s fotografií; požadavky půjčoven (mezinárodní řidičský průkaz, roční praxe, pas, kreditní karta); nášlapné miny na venkově; dopravní policie 767."
+  },
+  {
+   "label": "Vláda Kanady, cestovní doporučení pro Kolumbii",
+   "supports": "Vyhýbat se veřejné dopravě; neukládat zavazadla do prostoru nad hlavou; důvěryhodná taxi přes hotely nebo aplikaci pro sdílené jízdy; nehody lodí u nelicencovaných turistických lodí v Cartageně, na San Andrés a u Santa Marty; blokády silnice č. 90; volat 767; agresivní řidiči; období dešťů duben–květen a říjen–listopad; kanadský řidičský průkaz uznáván; zůstat na místě nehody."
+  },
+  {
+   "label": "Německé spolkové ministerstvo zahraničí, Kolumbie",
+   "supports": "Loupeže i v běžných žlutých taxících na letišti v Bogotě; jízdy objednané přes aplikaci bezpečnější; vyhýbat se nočním cestám, včetně autobusů; od října 2026 výbušné útoky na mýtné stanice na meziměstských silnicích; nezastavovat na mýtných stanicích."
+  },
+  {
+   "label": "Rápido Ochoa, Medellín – Bogotá",
+   "supports": "Z Terminal Norte, 10 až 11 hodin podle odjezdu; od 130 000 COP jedním směrem (jízdné zjištěno 4. prosince 2026 na následující týden)."
+  },
+  {
+   "label": "Rápido Ochoa, Medellín – Cartagena",
+   "supports": "Z Terminal Norte, 12 h 10 min až 15 h 40 min podle odjezdu; první odjezd v 05:30 s příjezdem v 18:30; od 162 000 COP jedním směrem."
+  },
+  {
+   "label": "ProColombia, Pereira",
+   "supports": "Z Medellínu po horské trase asi za tři a půl hodiny."
+  },
+  {
+   "label": "Expreso Brasilia, Línea Mar (13. listopadu 2026)",
+   "supports": "Přímé minibusy mezi Barranquillou a Cartagenou po Vía al Mar: 15 denních spojů, první v 05:00 a 05:30, pak každou hodinu do 18:00; jízdné 40 000 COP."
   }
  ],
  "airport": {
@@ -143,27 +303,25 @@
  },
  "photos": {
   "transport-colombia-1": {
-   "alt": "Autobus TransMilenio u zastávky na Avenida Caracas v Bogotě",
-   "caption": "Autobus TransMilenio u zastávky na Avenida Caracas v Bogotě."
+   "alt": "Autobus TransMilenio na zastávce na Avenida Caracas v Bogotě",
+   "caption": "Autobus TransMilenio na zastávce na Avenida Caracas v Bogotě."
   },
   "transport-colombia-2": {
-   "alt": "Kabina lanovky se blíží ke stanici Santo Domingo v Medellínu",
-   "caption": "Kabina lanovky se blíží ke stanici Santo Domingo v Medellínu."
+   "alt": "Kabinová lanovka přijíždějící ke stanici Santo Domingo v Medellínu",
+   "caption": "Kabinová lanovka přijíždějící ke stanici Santo Domingo v Medellínu."
   },
   "transport-colombia-3": {
-   "alt": "Autobusy míjejí budovy v La Alpujarra v Medellínu",
-   "caption": "Autobusy míjejí budovy v La Alpujarra v Medellínu."
+   "alt": "Autobusy projíždějící kolem budov v La Alpujarra v Medellínu",
+   "caption": "Autobusy projíždějící kolem budov v La Alpujarra v Medellínu."
   },
   "transport-colombia-4": {
-   "alt": "Autobus na Carrera Quinta vedle katedrály v Santa Martě",
-   "caption": "Autobus na Carrera Quinta vedle katedrály v Santa Martě."
+   "alt": "Autobus na Carreře Quinta vedle katedrály v Santa Martě",
+   "caption": "Autobus na Carreře Quinta vedle katedrály v Santa Martě."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5"
  }
 }

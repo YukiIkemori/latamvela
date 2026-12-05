@@ -1,115 +1,270 @@
 {
  "lang": "cs",
  "source": "money-chile",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Peníze v Chile",
  "province": "Chile",
- "title": "Chilská pesa, karty a hotovost: platby na cestě po Chile",
- "description": "Naučte se číst chilské ceny, odlište dolarový referenční kurz od kurzu u karty a mějte po ruce dost peněz na další přesun.",
- "searchIntent": "Naučte se číst chilské ceny, odlište dolarový referenční kurz od kurzu u karty a mějte po ruce dost peněz na další přesun.",
- "intro": "Letištní transfer v Santiagu a jízdy po městě plánujte zvlášť. Na zbytek cesty si vezměte druhý platební prostředek.",
- "answer": "Ceny níže jsou v chilských pesech (CLP). Banco Central de Chile zaznamenala k 27. listopadu 2026 kurz CLP 1 037,91 za americký dolar. Obchod nebo směnárna mohou uvádět jiný kurz.",
+ "title": "Peníze v Chile: pesa, karty, bankomaty a za co platíte v hotovosti",
+ "description": "Jak platit v Chile: peso a jeho kurz, kde fungují karty, bankomaty a směna, osvobození hotelu od DPH, kolik co stojí, spropitné a podvody s kartami.",
+ "searchIntent": "Pochopte chilské ceny, platte kartou a hotovostí na správných místech, vyhněte se podvodům s kartami a ušetřete DPH na hotelových pokojích.",
+ "intro": "Chile patří mezi dražší země Jižní Ameriky a většina věcí tu funguje na karty: santiagské metro přijímá u turniketu bezkontaktní bankovní kartu a hotely, lety, výlety i vstupenky do parků lze zaplatit online. Hotovost stále záleží na lanovkách ve Valparaísu, v malých místech mimo Santiago a všude tam, kde vypadne mobilní signál. Tento průvodce vysvětluje, jak číst chilskou cenu, kde vybírat a měnit peníze, jak se u pokoje vyhnout 19% DPH a kolik stojí jeden den.",
+ "answer": "Měnou Chile je peso, zapisované se znakem **$**. Podle kurzu Banco Central z 1. prosince 2026 je **USD 1 = CLP 1 034,97**. Platte kartou téměř všude, u turniketů metra přiložte bezkontaktní Visa nebo Mastercard a pesa vybírejte z bankomatu uvnitř banky v otevírací době. Nějakou hotovost mějte pro malé obchody mimo Santiago a pro místa bez mobilního signálu a hotel zaplaťte v amerických dolarech se svou turistickou kartou, abyste ušetřili DPH. Na trase Santiago a Atacama stojí cesta ve střední třídě asi **CLP 125 000** na osobu a den s pokojem.",
  "duration": "Před cestou a během ní",
  "base": "Santiago a další základny",
- "season": "Po celý rok",
+ "season": "Celoročně",
  "keywords": [
-  "Peníze v Chile",
-  "Cestování po Chile",
-  "Santiago a další základny"
+  "peníze v Chile",
+  "chilské peso",
+  "bankomaty v Chile",
+  "spropitné v Chile",
+  "DPH v Chile pro turisty"
  ],
  "sections": [
   {
-   "title": "Nejdřív si přečtěte částku v pesech",
+   "title": "Peso: bankovky, mince a kurz",
    "paragraphs": [
-    "V chilských cenách se pro CLP používá znak pesa. Než porovnáte dvě nabídky, zkontrolujte měnu, zvlášť pokud je jedna uvedena v amerických dolarech. Dvě jednosměrné jízdenky Centropuerto po CLP 2 500 stojí dohromady CLP 5 000; zpáteční jízdenka za CLP 4 300 ušetří CLP 700, pokud ji využijete v rámci její 90denní platnosti. Hotely registrované u chilského daňového úřadu mohou ubytování placené v cizí měně zahraničními turisty bez bydliště v Chile považovat za export, bez DPH. Před rezervací se objektu zeptejte, zda to uplatňuje a jaký vstupní doklad vyžaduje."
+    "Chilské peso (CLP) existuje v bankovkách po 1 000, 2 000, 5 000, 10 000 a 20 000 a v mincích po 10, 50, 100 a 500. Ceny nesou znak dolaru, který v Chile znamená pesa, s tečkou mezi tisíci: lanovky ve Valparaísu uvádějí jízdné pro zahraniční turisty jako $1.000, což je CLP 1 000. Když je nabídka uvedena v amerických dolarech, jako ceny hotelů a některé výlety, hledejte před porovnáním s cenou v pesech označení US nebo USD. Tento průvodce i ostatní naše průvodce Chile píšou CLP 1 000.",
+    "Přepočty zde používají referenční kurzy Banco Central de Chile, stejné jako v našem [průvodci cenou cesty](chile/chile-trip-cost): USD 1 = CLP 1 034,97, EUR 1 = CLP 1 125,21 a GBP 1 = CLP 1 348,32. Jsou to referenční kurzy: směnárny a obchody používají vlastní kurz, který se může lišit. Pro rychlé výpočty:",
+    "| Pesa | Americké dolary | Eura | Libry |\n| ---: | ---: | ---: | ---: |\n| CLP 1 000 | USD 0,97 | EUR 0,89 | GBP 0,74 |\n| CLP 10 000 | USD 9,66 | EUR 8,89 | GBP 7,42 |\n| CLP 50 000 | USD 48,31 | EUR 44,44 | GBP 37,08 |\n| CLP 100 000 | USD 96,62 | EUR 88,87 | GBP 74,17 |",
+    "Hrubé pravidlo: odeberte z ceny v pesech tři nuly a dostanete přibližně cenu v amerických dolarech, o něco méně v eurech a asi tři čtvrtiny v librách."
    ]
   },
   {
-   "title": "Referenční kurz použijte ke srovnání",
+   "title": "Karty: kde fungují a kde ne",
    "paragraphs": [
-    "Referenční kurz dolaru, který zveřejňuje centrální banka (dólar observado), je tržní údaj platný k určitému datu. Při nákupu porovnejte aktuální přepočet vašeho poskytovatele karty plus případné poplatky se skutečnou částkou, kterou nabízí přepážka. Přepočítávejte podle počtu pes, která skutečně dostanete, ne podle kurzu napsaného největším písmem.",
-    "Pro představu: CLP 50 000 děleno 1 037,91 je při tomto referenčním kurzu asi USD 48,17. Porovnávejte konečné částky v pesech po poplatcích."
+    "V Chile můžete bezhotovostně platit téměř všude, kromě oblastí bez mobilního signálu, a kreditní karty narážejí na omezení jen v menších místech: některé malé restaurace a obchody mimo Santiago je nemusí přijímat.",
+    "V Santiagu přijímají turnikety metra bezkontaktní Visa nebo Mastercard, včetně karet vydaných v zahraničí, a účtují jízdné podle denní doby: CLP 735, CLP 815 nebo CLP 895. Červené autobusy bankovní karty nepřijímají; potřebují kartu bip! nebo kód QR z aplikace Red a karta bip! se dobíjí v pokladnách metra. [Průvodce dopravou](chile/transport-chile) pokrývá jízdné a letištní autobus, který stojí CLP 2 500 jedním směrem.",
+    "Většina toho, co si rezervujete předem, se platí online kartou: vnitrostátní lety, výlety a vstupenka do národního parku Rapa Nui. V restauracích a malých obchodech mějte kartu při placení na očích."
    ]
   },
   {
-   "title": "Oddělte jízdné z letiště od kreditu na městskou dopravu",
+   "title": "Bankomaty a směna peněz",
    "paragraphs": [
-    "Centropuerto uvádí CLP 2 500 jedním směrem mezi letištěm v Santiagu a svými zastávkami ve městě. Red Movilidad používá v integrovaném systému bip! nebo přijímaný QR kód. V metru mohou dospělí také přiložit bezkontaktní kartu Visa nebo Mastercard ke čtečce, včetně karet vydaných v zahraničí."
+    "Většina bankomatů v Chile vyplácí hotovost na zahraniční kreditní nebo debetní kartu. Z bezpečnostních důvodů použijte bankomat v otevírací době, na veřejném místě nebo uvnitř banky či obchodu: tedy přístroj uvnitř pobočky banky nebo nákupního centra, přes den, a ne na prázdné ulici v noci.",
+    "Od přístroje odcházejte s hotovostí už uschovanou: lupiči se zaměřují na lidi s většími částkami, když vycházejí z bankomatů a směnáren.",
+    "Americké dolary se snadno směňují v bankách a oficiálních směnárnách po celé zemi, i když nákupy v dolarech lze provést jen v některých obchodech v Santiagu. Měňte v bance nebo v oficiální směnárně a porovnávejte pesa, která dostanete po poplatcích, a ne kurz na tabuli. Pokud přijíždíte s hotovostí nebo cennými papíry v hodnotě přes USD 10 000, deklarujte je při příjezdu u celní správy a totéž udělejte při odjezdu; [průvodce vstupem](chile/entry-chile) pokrývá celní formulář."
    ]
   },
   {
-   "title": "Vybírejte z bankomatu uvnitř budovy a během otevírací doby",
+   "title": "Kde hotovost stále potřebujete",
    "paragraphs": [
-    "Německé ministerstvo zahraničí doporučuje používat bankomaty během otevírací doby bank a obchodů. Kanadská vláda doporučuje bankomaty na veřejných místech nebo uvnitř banky či obchodu. Zakryjte klávesnici a hotovost si uschovejte, než vyjdete ven. Záložní platební kartu mějte uloženou zvlášť."
+    "Valparaíso je místo, kde mít pesa po ruce: Chile Travel radí vzít hotovost na lanovky, protože mnohé karty nepřijímají, a každá jízda stojí zahraniční turisty CLP 1 000, tedy bankovku, ne minci. Santiagská lanovka San Cristóbal naopak přijímá kreditní a debetní karty v pokladně i online.",
+    "Platba kartou také potřebuje signál a nejdivočejší místa Chile ho mají málo. V Torres del Paine je jediný mobilní signál ve Villa Monzino, správním středisku parku, a to jen u operátora Movistar; všude jinde v parku se čtečka karet nemusí připojit, proto noste dost pes na celý den. Trajekt Chacao na Chiloé přijímá v Pargua hotovost i karty.",
+    "Rapa Nui funguje opačně: rezervujte předem online. Mahinatur například přijímá platbu za pronájem auta přes Webpay, PayPal nebo bankovním převodem a vstupenka do národního parku se prodává online.",
+    "Jeden poplatek na trase Jezerní oblastí vyžaduje argentinské peníze: při přeplavbě Cruce Andino do Bariloche se vstup do parku Nahuel Huapi (ARS 35 000 pro cizince) a poplatek za nástup (ARS 7 600) platí jen v Puerto Pañuelo, mimo jízdné; [průvodce Puerto Varas](chile/puerto-varas-and-frutillar) pokrývá tuto přeplavbu."
+   ]
+  },
+  {
+   "title": "Zaplaťte hotel v dolarech a ušetřete 19% DPH",
+   "paragraphs": [
+    "Chilské DPH činí 19 %. Podle pravidla daňové správy (SII) se ubytování placené v cizí měně zahraničními turisty, kteří nemají v Chile bydliště ani pobyt, považuje za export, takže hotel registrovaný k tomuto účelu neúčtuje za pokoj žádné DPH. Zaplatíte-li tímto způsobem, pokoj, jehož cena je uvedena s DPH, vyjde asi o 16 % levněji.",
+    "Chcete-li nárok uplatnit, zaplaťte v amerických dolarech a předložte svou Tarjeta Única Migratoria (TUM), turistickou kartu, kterou vám PDI vydá při imigrační kontrole; hotel, který osvobození uplatňuje, si ji vyžádá jako doklad, že jste turista, který v Chile nebydlí. Uplatňují ho jen hotely registrované u SII; [průvodce ubytováním](chile/where-to-stay-chile) uvádí hotely podle oblastí.",
+    "TUM mějte u pasu po celou cestu: hotely ji vyžadují a při odjezdu ji musíte předložit u imigrační kontroly. Pokud ji ztratíte, vydá PDI bezplatný duplikát online, jak vysvětluje [průvodce vstupem](chile/entry-chile)."
+   ]
+  },
+  {
+   "title": "Kolik co stojí v Chile",
+   "paragraphs": [
+    "Toto jsou zveřejněné ceny věcí, které většina prvních cest zahrnuje, v pesech:",
+    "| Položka | Cena | Poznámky |\n| --- | ---: | --- |\n| Letištní autobus Centropuerto | CLP 2 500 | Jedním směrem; CLP 4 300 tam a zpět |\n| Jízda santiagským metrem | CLP 735 až 895 | Podle denní doby |\n| FlixBus ze Santiaga do Valparaísa | Od CLP 3 999 | Jedním směrem |\n| Lanovka ve Valparaísu (ascensor) | CLP 1 000 | Zahraniční turisté; místní CLP 200 |\n| Museo Chileno de Arte Precolombino | CLP 12 000 | Zahraniční turisté |\n| Vyhlídková plošina Sky Costanera | CLP 25 000 | Dospělý; sazba za západu slunce CLP 30 000 |\n| SKY Santiago-Calama, zpáteční | CLP 83 980 | Tarif Basic, 16. až 20. prosince 2026 |\n| Dodávka z letiště Calama do San Pedra | CLP 17 900 | Jedním směrem; CLP 34 000 tam a zpět |\n| Vstup do Valle de la Luna | CLP 10 800 | Vybírá se spolu s výletem Sincro za CLP 40 000 |\n| Národní park Rapa Nui | CLP 95 000 | Zahraniční dospělý |\n| Předplacený balíček SIM Entel | CLP 5 000 | 10 GB a 250 minut |",
+    "Stravování mimo domov závisí na regionu: oblíbená jídla a nápoje stojí asi CLP 5 000 až 15 000 v Centrálním údolí, hlavní chod CLP 12 000 až 20 000 na severu, jídla CLP 10 000 až 25 000 na jihu a CLP 25 000 až 50 000 i více na Rapa Nui, kde logistika ostrova zvyšuje každou cenu.",
+    "Pro celou cestu náš [průvodce cenou cesty](chile/chile-trip-cost) oceňuje deset dní v Santiagu a v Atacamě pro dvě osoby sdílející pokoj: asi CLP 89 000 na osobu a den nejlevněji, CLP 125 000 ve střední třídě a CLP 297 000 v komfortu, s pokojem, nebo CLP 64 000, 84 000 a 98 000 bez něj. Mezinárodní lety jsou navíc; vnitrostátní let do Calamy je zahrnut."
+   ]
+  },
+  {
+   "title": "Spropitné: doporučených 10 %",
+   "paragraphs": [
+    "V Chile je spropitné vytištěno na účtu. Podle zákona 20.729 z roku 2014 musí každá restaurace, bar, hospoda, kavárna a podobné místo s obsluhou u stolu navrhnout spropitné nejméně 10 % z každého účtu, zapsané jako přesná částka na dokladu odděleném od daňového dokladu (boleta). Zákazník ho zaplatí, pokud neřekne, že nechce.",
+    "Hledejte proto na účtu navrhovanou částku dřív, než přidáte něco vlastního. Ze zákona je dobrovolné: chcete-li ho vynechat, řekněte to při placení."
+   ]
+  },
+  {
+   "title": "Podvody, podvody s kartami a kam je hlásit",
+   "paragraphs": [
+    "Podvody s kartami, podvody u bankomatů a telefonické podvody jsou v Chile časté, stejně jako krádeže odvedením pozornosti, při nichž se na oběť vylije tekutina. Nikdy neodpovídejte na textovou zprávu z neznámého čísla ani neotvírejte její odkazy.",
+    "Nejdražší podvod postihuje cestovatele na santiagském letišti, kde nelicencovaní řidiči naúčtovali CLP 5 000 000 místo CLP 50 000 na čtečkách karet, jejichž displej nebylo možné přečíst. Oficiální taxi si zaplaťte u přepážky uvnitř terminálu, jak vysvětluje [průvodce dopravou](chile/transport-chile), a kdekoli jinde si před přiložením karty nebo zadáním PIN přečtěte částku na displeji, včetně nul.",
+    "Ztracenou kartu nebo krádež nahlaste Carabineros, národní policii, na čísle 133 nebo na nejbližší policejní stanici; PDI na čísle 134 řeší podvody."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Jaká je měna v Chile?",
-   "a": "Chilské peso, zkratka CLP."
+   "q": "Mohu v Chile platit v amerických dolarech?",
+   "a": "Většinou ne: nákupy v dolarech lze provést jen v některých obchodech v Santiagu, i když dolary se snadno směňují v bankách a oficiálních směnárnách. Výjimkou, která se vyplatí, je váš hotel: registrovaný hotel neúčtuje 19% DPH za pokoj placený v cizí měně zahraničním turistou, který předloží TUM."
   },
   {
-   "q": "K čemu mi je referenční kurz dolaru (dólar observado)?",
-   "a": "Je to srovnávací měřítko. Podmínky transakce určuje vaše banka nebo směnárna."
+   "q": "Přijímají se karty v Chile všude?",
+   "a": "Téměř. Bezhotovostně můžete platit téměř všude kromě míst bez mobilního signálu, i když některé malé restaurace a obchody mimo Santiago kreditní karty nemusí přijímat. Santiagské metro přijímá bezkontaktní karty Visa a Mastercard, včetně zahraničních."
   },
   {
-   "q": "Je letištní autobus zahrnut v jízdném metra?",
-   "a": "Centropuerto vydává vlastní jízdenku. Městská doprava používá tarifní systém Red."
+   "q": "Co znamená $12.000 na chilské cenovce?",
+   "a": "Dvanáct tisíc chilských pes, CLP 12 000: znak dolaru znamená pesa a tečka odděluje tisíce. Při kurzu z 1. prosince 2026 to je asi USD 11,59."
   },
   {
-   "q": "Kde mám vybírat hotovost?",
-   "a": "Dejte přednost bankomatu uvnitř otevřené banky nebo obchodu a zakryjte PIN."
+   "q": "Přijímají bankomaty v Chile zahraniční karty?",
+   "a": "Ano: většina bankomatů vyplácí pesa na zahraniční kreditní nebo debetní kartu. Vyberte bankomat uvnitř banky nebo obchodu, v otevírací době."
+  },
+  {
+   "q": "Kolik mám dát spropitné v chilské restauraci?",
+   "a": "Účet navrhuje nejméně 10 %, protože zákon to restauracím, barům a kavárnám ukládá. Zaplatíte ho, pokud neřeknete, že nechcete."
+  },
+  {
+   "q": "Kolik peněz potřebuji na den v Chile?",
+   "a": "Na naší desetidenní trase Santiago a Atacama asi CLP 89 000 na osobu a den nejlevněji, CLP 125 000 ve střední třídě a CLP 297 000 v komfortu, se sdíleným pokojem a vnitrostátním letem. [Průvodce cenou cesty](chile/chile-trip-cost) je rozpisuje po položkách."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Banco Central de Chile · Řada tržního referenčního kurzu pesa k dolaru (dólar observado)",
-   "supports": "Řada tržního referenčního kurzu pesa k dolaru (dólar observado)."
+   "label": "Banco Central de Chile · Denní ukazatele",
+   "supports": "Sledovaný dolar CLP 1 034,97 a euro CLP 1 125,21 k 1. prosinci 2026 (údaje použité v průvodci cenou cesty)."
   },
   {
-   "label": "Chile Travel · Oficiální měna a rozdíl mezi referenčním kurzem a kurzem na přepážce",
-   "supports": "Oficiální měna a rozdíl mezi referenčním kurzem a kurzem na přepážce."
+   "label": "Banco Central de Chile · Cizí měny v pesech",
+   "supports": "Libra šterlinků za CLP 1 348,32 v denním seznamu cizích měn."
   },
   {
-   "label": "Centropuerto · Zastávky letištního autobusu",
-   "supports": "Zastávky letištního autobusu, četnost spojů, odhady doby jízdy podle směru a ceny otevřených jízdenek."
+   "label": "Chile Travel · Měna a ceny",
+   "supports": "Chilské peso (CLP); bankovky po 1 000, 2 000, 5 000, 10 000 a 20 000; mince po 10, 50, 100 a 500; směnárny a obchody mohou používat jiný kurz než referenční kurz Banco Central."
   },
   {
-   "label": "Red Movilidad · Ceny autobusu pro dospělé a metra/Tren Nos podle denní doby a pravidla přestupů (integrace jízdného)",
-   "supports": "Ceny autobusu pro dospělé a metra/Tren Nos podle denní doby a pravidla přestupů (integrace jízdného)."
+   "label": "Ascensores de Valparaíso · El Peral",
+   "supports": "Jízdné $200, zahraniční turisté platí $1.000 za jízdu."
   },
   {
-   "label": "Německé spolkové ministerstvo zahraničí · Bezpečnost karet a bankomatů",
-   "supports": "Bezpečnost karet a bankomatů, kriminalita a nebezpečí min v označených oblastech."
+   "label": "Spolkový úřad zahraničí Německa · Cestovní a bezpečnostní doporučení pro Chile",
+   "supports": "Bezhotovostní platba téměř všude kromě oblastí bez mobilního signálu; kreditní karty omezené jen v menších místech; hotovost z většiny bankomatů na kreditní nebo debetní kartu; bankomaty používejte jen v otevírací době; noste jen hotovost potřebnou na den a žádné velké částky; časté podvody s kartami, telefonické podvody a triky s odvedením pozornosti; relativně vysoká cenová hladina; hotovost nad USD 10 000 se deklaruje u celní správy."
   },
   {
-   "label": "Vláda Kanady · Úroveň rizika pro celou zemi",
-   "supports": "Úroveň rizika pro celou zemi, regionální bezpečnost, peníze, doprava a environmentální rizika."
+   "label": "Vláda Kanady · Cestovní doporučení pro Chile",
+   "supports": "Některé malé restaurace a obchody mimo Santiago nemusí přijímat kreditní karty; americké dolary se snadno směňují v bankách a oficiálních směnárnách, nákupy v dolarech jen v některých obchodech v Santiagu; podvody s kartami a u bankomatů; bankomaty na veřejných místech nebo uvnitř banky či obchodu; kontrolujte částku na čtečce karet; vyhýbejte se nestandardním čtečkám karet; časté telefonické podvody. Turistickou kartu je nutné uschovat a předložit u imigrační kontroly při odjezdu. Nikdy neodpovídejte na textové zprávy z neznámých čísel ani neklikejte na odkazy v nich."
   },
   {
-   "label": "Servicio de Impuestos Internos · Osvobození ubytování zahraničních turistů od DPH",
-   "supports": "Podmínky, za nichž registrované hotely považují ubytování placené v cizí měně zahraničními turisty bez bydliště v zemi za export osvobozený od DPH."
+   "label": "France Diplomatie · Bezpečnostní doporučení pro Chile",
+   "supports": "Karty, hotovost, doklady totožnosti a letenky nechávejte v hotelovém trezoru; nikdy nespouštějte z očí svou bankovní kartu v restauracích a malých obchodech; zvláštní ostražitost při odchodu ze směnáren a bankomatů."
   },
   {
-   "label": "Red Movilidad · Bezkontaktní karty pro jízdné dospělých ve vlacích a metru",
-   "supports": "Platba kartou Visa nebo Mastercard v metru v Santiagu a ve vlaku Tren Nos, včetně karet vydaných v zahraničí."
+   "label": "UK FCDO · Bezpečnost",
+   "supports": "Lupiči se zaměřují na lidi s většími částkami, například při odchodu z bankomatů nebo směnáren; nelicencovaní taxikáři na letišti účtují CLP 5 000 000 místo CLP 50 000 na nečitelných čtečkách karet; platte u oficiálních taxi přepážek."
+  },
+  {
+   "label": "Red Movilidad · Jízdné",
+   "supports": "Jízdné v metru CLP 735, 815 a 895 podle časového pásma; autobusy s kartou bip! nebo kódem QR z aplikace Red."
+  },
+  {
+   "label": "Red Movilidad · Bezkontaktní karty v metru",
+   "supports": "Bezkontaktní platba kartou Visa a Mastercard u turniketů metra a Tren Nos, včetně karet vydaných v zahraničí."
+  },
+  {
+   "label": "Red Movilidad · Karta bip!",
+   "supports": "Karty bip! se prodávají a dobíjejí v pokladnách metra."
+  },
+  {
+   "label": "Centropuerto · Jízdní řád a jízdné letištního autobusu",
+   "supports": "CLP 2 500 jedním směrem a CLP 4 300 tam a zpět."
+  },
+  {
+   "label": "Národní celní správa · Cestující",
+   "supports": "Deklarace hotovosti nebo cenných papírů přes USD 10 000 při vstupu do Chile nebo výstupu z něj."
+  },
+  {
+   "label": "CONAF · Národní park Torres del Paine",
+   "supports": "Mobilní signál jen ve Villa Monzino (Movistar); veřejný telefon s pevnou linkou ve Villa Monzino."
+  },
+  {
+   "label": "Turisur · Tarify a poplatky v Puerto Pañuelo",
+   "supports": "Vstup do národního parku Nahuel Huapi ARS 35 000 pro cizince; poplatek za nástup ARS 7 600; oba se platí jen v Puerto Pañuelo."
+  },
+  {
+   "label": "SII · DPH a hotelové služby pro zahraniční turisty",
+   "supports": "Hotely, které za služby pro zahraniční turisty bez bydliště nebo pobytu v Chile dostávají cizí měnu, je mohou považovat za export, osvobozený od DPH."
+  },
+  {
+   "label": "Hostal Forestal (Santiago) · Jak hotel uplatňuje osvobození od DPH",
+   "supports": "Zahraniční turisté, kteří platí v dolarech, jsou osvobozeni od 19% DPH; jen pro cizince bez bydliště v Chile, po předložení Tarjeta Única Migratoria (TUM)."
+  },
+  {
+   "label": "SERMIG · Dočasný pobyt a TUM vydávaná PDI",
+   "supports": "Tarjeta Única Migratoria (TUM) vydává Policía de Investigaciones (PDI) při vstupu a zaznamenává povolenou dobu pobytu."
+  },
+  {
+   "label": "PDI přes ChileAtiende · Duplikát turistické karty",
+   "supports": "Bezplatný duplikát turistické karty vyžádaný online."
+  },
+  {
+   "label": "FlixBus Chile · Ze Santiaga do Valparaísa",
+   "supports": "Od CLP 3 999 jedním směrem (5. prosince 2026)."
+  },
+  {
+   "label": "Museo Chileno de Arte Precolombino · Vstupenky",
+   "supports": "Zahraniční turisté CLP 12 000."
+  },
+  {
+   "label": "Sky Costanera · Ceny",
+   "supports": "Dospělý (13+) CLP 25 000; sazba za západu slunce CLP 30 000."
+  },
+  {
+   "label": "SKY Airline · Santiago-Calama",
+   "supports": "Zpáteční letenka v tarifu Basic CLP 83 980 pro 16. až 20. prosince 2026 (2. prosince 2026), cena, kterou používá náš průvodce cenou cesty."
+  },
+  {
+   "label": "Transfer Pampa · Transfery Calama-San Pedro",
+   "supports": "CLP 17 900 jedním směrem a CLP 34 000 tam a zpět na osobu."
+  },
+  {
+   "label": "Sincro Atacama · Výlet do Valle de la Luna",
+   "supports": "Výlet CLP 40 000 plus CLP 10 800 vstup vybíraný spolu s výletem."
+  },
+  {
+   "label": "Prodejna vstupenek do národního parku Rapa Nui (tur.com) · Ceny pro cizince",
+   "supports": "Vstupenka pro zahraničního dospělého CLP 95 000 podle dat na stránce."
+  },
+  {
+   "label": "Entel Chile · Předplacené nabídky",
+   "supports": "10 GB a 250 minut za CLP 5 000."
+  },
+  {
+   "label": "Chile Travel · Typická kuchyně podle regionů",
+   "supports": "Odhadované ceny: hlavní chody na severu CLP 12 000 až 20 000; oblíbená jídla a nápoje v Centrálním údolí CLP 5 000 až 15 000; jídla na jihu CLP 10 000 až 25 000; jídla na Rapa Nui CLP 25 000 až 50 000 a více kvůli logistice ostrova."
+  },
+  {
+   "label": "Dirección del Trabajo · Spropitné v restauracích",
+   "supports": "Zákon 20.729 ze 4. března 2014: podniky s obsluhou číšníků (restaurace, hospody, bary, kavárny, diskotéky, fondas a podobné) musí navrhnout spropitné nejméně 10 % z každého účtu jako přesnou částku na dokladu odděleném od daňového dokladu; zákazník ho zaplatí, pokud neuvede jinak."
+  },
+  {
+   "label": "Chile Travel · Bezpečnostní opatření",
+   "supports": "133 pro Carabineros de Chile při jakékoli nouzi na veřejném místě, nebo nejbližší policejní stanice; 134 pro PDI, pro podvody a jiné konkrétní trestné činy."
+  },
+  {
+   "label": "Chile Travel · Trasa lanovek ve Valparaísu",
+   "supports": "Vezměte hotovost na zaplacení lanovek, protože mnohé karty nepřijímají."
+  },
+  {
+   "label": "Funicular Santiago · Platba",
+   "supports": "Vstupenky online kreditní nebo debetní kartou, nebo v pokladně kreditní kartou, debetní kartou nebo hotovostí v chilských pesech."
+  },
+  {
+   "label": "Naviera Cruz del Sur · Přeplavba Pargua-Chacao",
+   "supports": "Způsoby platby: hotovost a karty."
+  },
+  {
+   "label": "Mahinatur · Pronájem aut na Rapa Nui",
+   "supports": "Platba přes Webpay, PayPal nebo elektronický převod; k vjezdu do národního parku je nutná vstupenka do parku."
   }
  ],
  "airport": {
   "name": "Mezinárodní letiště Arturo Merino Benítez",
-  "onward": "Centropuerto spojuje letiště se stanicemi Pajaritos a República."
+  "onward": "Autobus Centropuerto spojuje letiště s Pajaritos a República."
  },
  "photos": {
   "money-chile-1": {
-   "alt": "Obloukové průčelí Mercado Central v Santiagu",
-   "caption": "Obloukové průčelí Mercado Central v Santiagu."
+   "alt": "Obloukové průčelí tržnice Mercado Central v Santiagu",
+   "caption": "Obloukové průčelí tržnice Mercado Central v Santiagu."
   },
   "money-chile-2": {
-   "alt": "Nástupiště na stanici metra Villa Frei v Santiagu",
-   "caption": "Nástupiště na stanici metra Villa Frei v Santiagu."
+   "alt": "Nástupiště na santiagské stanici metra Villa Frei",
+   "caption": "Nástupiště na santiagské stanici metra Villa Frei."
   },
   "money-chile-3": {
    "alt": "Nárožní dům na Cerro Alegre ve Valparaísu",
@@ -121,10 +276,8 @@
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5"
  }
 }

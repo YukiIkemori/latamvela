@@ -1,132 +1,365 @@
 {
  "lang": "cs",
  "source": "transport-argentina",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Doprava v Argentině",
  "province": "Buenos Aires",
- "title": "Argentina autobusem, vlakem a letadlem: na které přípoje si nechat čas",
- "description": "Naplánujte spojení přes letiště Ezeiza či Aeroparque, porovnejte autobus do Mendozy s letem a nechte si čas na překročení hranice do Chile.",
+ "title": "Argentina autobusem, vlakem a letadlem: spoje, na které si nechat čas",
+ "description": "Doprava po Argentině: letiště v Buenos Aires, jízdné bezkontaktní kartou, vnitrostátní lety, dálkové autobusy, lodě do Uruguaye a přechody do Chile a Brazílie.",
  "searchIntent": "Průvodce dopravou v Argentině",
- "intro": "Název města na jízdence nemusí být přesným místem setkání. V Buenos Aires jezdí transfer mezi letišti, autobusy do Mendozy nabízejí různé třídy sedadel a cesta přes Andy závisí na stavu průsmyku. Začněte porovnáním místa příjezdu a odjezdu, teprve potom porovnejte ceny.",
- "answer": "V krátkém itineráři vyhraďte pro cesty autobusem mezi Buenos Aires a Mendozou samostatné dny. Dopravce odhaduje úsek tam na přibližně 14 hodin. V Buenos Aires počítá Tienda León jen na silniční transfer Ezeiza–Aeroparque s 1 hodinou 20 minutami.",
- "duration": "Na autobus z Buenos Aires do Mendozy si vyhraďte cestovní den",
- "base": "Buenos Aires, Mendoza a severní Patagonie",
- "season": "Před cestou z Mendozy do Chile ověřte stav průsmyku Cristo Redentor.",
+ "intro": "Argentina je příliš dlouhá na to, abyste ji na krátké cestě projížděli po silnici: Mendoza leží 1,050 km od Buenos Aires, Salta 1,510 km a Ushuaia 3,228 km. Většina návštěvníků létá mezi oblastmi a dálkové autobusy si nechává na kratší úseky, například z El Calafate do El Chaltén. ",
+ "answer": "Mezi oblastmi létejte z letiště Aeroparque ve středu Buenos Aires: do Mendozy to trvá asi dvě hodiny, do Iguazú 1 hodinu 55 minut, do Salty 2 hodiny 15 minut a do El Calafate 3 hodiny 20 minut, bez mezipřistání s Aerolíneas Argentinas a JetSMART. Rezervujte nejdřív tyto lety, potom pokoje. Dálkové lety z ciziny přistávají v Ezeize, 22 km za městem: autobus Tienda León do svého městského terminálu jede asi hodinu a online stojí **ARS 16,500**, jeho spoj mezi letišti trvá 1 hodinu 20 minut, proto mezi mezinárodním a vnitrostátním letem přenocujte ve městě. V hlavním městě platte v autobusech a u turniketů metra (subte) bezkontaktní kartou Visa nebo Mastercard. V Patagonii spojují El Calafate a El Chaltén autobusy za zhruba tři hodiny za **ARS 70,000** jedním směrem.",
+ "duration": "Mezi oblastmi létejte; mezi mezinárodním a vnitrostátním letem si nechte noc v Buenos Aires",
+ "base": "Buenos Aires (Ezeiza a Aeroparque), s lety do Mendozy, Iguazú, Salty, Bariloche a do Patagonie",
+ "season": "Sníh mezi květnem a zářím často uzavírá andské průsmyky do Chile; autobus po Route 40 mezi El Chaltén a Bariloche jezdí od října do dubna.",
  "keywords": [
   "Doprava v Argentině",
-  "cestování po Argentině",
-  "autobus mezi Ezeizou a Aeroparque"
+  "cestování po Argentině"
  ],
  "sections": [
   {
-   "title": "Ezeiza, nebo Aeroparque?",
+   "title": "Ezeiza, nebo Aeroparque: příjezd a přestup mezi letišti",
    "paragraphs": [
-    "Změní-li se kód dalšího letiště z EZE na AEP, letiště musí změnit cestující i zavazadla. Cestující se musí hlásit 15 minut před odjezdem zvoleného autobusu Tienda León mezi letišti. V Ezeize Kanada doporučuje používat pouze oficiálně označená taxi z oficiálního stanoviště v příletové části. Ve městě Spojené království doporučuje podle možností rezervovat taxi předem, a pokud ho zastavujete na ulici, zvolit jen radiotaxi s logem na dveřích. Transfer si rezervujte pro směr, kterým skutečně pojedete.",
-    "Pro pobyt ve městě uvádí Tienda León mezi Ezeizou a Terminal Pellegrini jednu hodinu a 20 000 ARS za osobu v každém směru před internetovými akcemi. Pro Aeroparque–Terminal Pellegrini uvádí 30 minut a 9 000 ARS v každém směru. Zohledněte provoz i zbývající cestu do hotelu. Dopravce rovněž propaguje internetové ceny 16 500 ARS a 7 500 ARS pro jednotlivé uvedené trasy."
+    "Buenos Aires má dvě letiště a kód na vaší letence vám řekne, které z nich. Ezeiza (EZE), 22 km od centra, přijímá dálkové lety. Aeroparque Jorge Newbery (AEP), na Avenida Rafael Obligado u Río de la Plata a 2 km od centra, obsluhuje vnitrostátní lety a lety do Uruguaye. Navázat zámořský přílet letem do Mendozy nebo do Iguazú obvykle znamená přejíždět mezi letišti a noc ve městě mezi nimi je lepší než přestup téhož dne, protože zpoždění letů a stávky jsou běžné.",
+    "Autobusy z letišť provozuje Tienda León z terminálu Terminal Pellegrini na adrese Pellegrini 971; online jízdné je nižší než ceníkové:",
+    "| Autobus | Doba | Ceníkové jízdné | Online jízdné |\n| --- | --- | ---: | ---: |\n| Z Ezeizy do Terminal Pellegrini | asi 1 h | ARS 20,000 | ARS 16,500 |\n| Z Aeroparque do Terminal Pellegrini | asi 30 min | ARS 9,000 | ARS 7,500 |\n| Z Ezeizy do Aeroparque | asi 1 h 20 min | ARS 22,000 | ARS 17,000 |",
+    "Uvedené doby platí jen pro samotnou jízdu; z Pellegrini vás do pokoje dostane krátká jízda taxíkem. Ezeiza má v příletové hale také oficiální stanoviště taxíků a z obou letišť jezdí Uber a Cabify."
    ]
   },
   {
-   "title": "Městské autobusy a jízdné s kartou SUBE",
+   "title": "V okolí Buenos Aires: SUBE, bezkontaktní karty, metro subte a taxíky",
    "paragraphs": [
-    "Městské, provinční a celostátní autobusové linky v Buenos Aires mají různé tabulky jízdného. Podle městského tarifu stojí cesta do 3 km s registrovanou kartou SUBE 920,48 ARS, neregistrovaná sazba pro stejné pásmo je 1 463,56 ARS. Při celodenní prohlídce města přes hranice správních území může platit i jiný tarif."
+    "Metro subte, městské autobusy (colectivos) a příměstské vlaky jezdí na SUBE, dobíjecí kartu, která stojí ARS 1,500 v kioscích Punto SUBE (nejbližší najdete v aplikaci SUBE), ve střediscích služeb a online. Obejdete se však i bez ní. Každý autobus v metropolitní oblasti a každý autobus jinde, který SUBE používá, přijímá bezkontaktní kartu Visa nebo Mastercard, i vydanou v zahraničí, nebo telefon s NFC: řekněte řidiči cíl a poté přiložte kartu ke čtečce. Bezkontaktní karta platí jízdné pro registrovanou kartu SUBE, tedy nižší sazbu, bez jakékoli registrace a jízdy za celý den se objeví jako jedna platba. Metro subte má ve všech stanicích označené turnikety pro bezkontaktní karty.",
+    "Jízdné závisí na tom, kdo linku provozuje, a u autobusů i na tom, jak daleko jedete. Metropolitní tarify pro nejkratší jízdy:",
+    "| Jízda | Registrovaná SUBE | Neregistrovaná SUBE |\n| --- | ---: | ---: |\n| Městský autobus, do 3 km | ARS 996.60 | ARS 1,584.59 |\n| Provinční autobus, do 3 km | ARS 1,348.71 | ARS 2,697.42 |\n| Celostátní autobus, do 3 km | ARS 742.81 | ARS 1,485.62 |\n| Příměstský vlak, 1. úsek | ARS 450 | ARS 900 |\n| Metro subte, 1. až 20. jízda v měsíci | ARS 1,966 | ARS 2,536.14 |",
+    "Metro subte se v pracovní dny otevírá v 05:30, v sobotu v 06:00 a v neděli a ve svátky v 08:00; poslední vlaky odjíždějí podle linky a dne mezi zhruba 22:00 a 00:20, nejdřív v neděli a ve svátky.",
+    "Černožluté taxíky můžete zastavit na ulici a město má vlastní aplikaci pro taxi. Taxíky jezdí podle taxametru: ARS 2,550 základní sazba a ARS 255 za každých 200 m, od 1. února 2027 pak ARS 3,100 a ARS 310, s příplatkem 20 % od 22:00 do 06:00. Taxi nebo auto objednávejte telefonem či aplikací, kdykoli to jde, zvlášť po setmění; na ulici nastupujte jen do rádiotaxi s logem společnosti na dveřích a platte přesnou částkou, protože někteří řidiči vyměňují dobrou bankovku za padělek."
    ]
   },
   {
-   "title": "Přes pláně do Mendozy",
+   "title": "Vnitrostátní lety a první jízda na druhém konci",
    "paragraphs": [
-    "Na prodejní stránce Andesmar pro Buenos Aires–Mendoza zahrnují možnosti podle konkrétního dopravce třídy Semi Cama, Salón Cama a Premium 180°. Předpoklad plně sklopného sedadla si ověřte u vybraného spoje. Z Buenos Aires se odjíždí z Retira a Kanada řadí okolí tamního autobusového nádraží k místům s výskytem drobné kriminality. Na večerní autobus si objednejte taxi přes aplikaci k terminálu a zavazadla mějte u sebe. V nočním autobuse mějte u sebe cennosti. Kanada nedoporučuje ukládat tašky s cennostmi do polic nad hlavou. Denní cesta vám umožní nepočítat nejistý příjezd jako hotelovou noc.",
-    "V příkladu tarifu Economy Base u Aerolíneas Argentinas v [rozpočtu cesty](argentina/argentina-trip-cost) trval podle letového řádu lednový let z Aeroparque do Mendozy dvě hodiny a únorový návrat hodinu a čtyřicet minut. Cena zahrnovala daně a poplatky aerolinky. Kabinový kufr i odbavené zavazadlo se připlácejí. Wolcen Viajes uvádí soukromé auto mezi letištěm v Mendoze a hotelem v centru od 34 900 ARS v každém směru až pro tři osoby."
+    "Aerolíneas Argentinas a JetSMART létají z Buenos Aires bez mezipřistání do oblastí, které zahrnuje většina prvních cest, a většina vnitrostátních letů využívá Aeroparque. Od 4. května 2026 zahrnují tarify Promo a Base společnosti Aerolíneas Argentinas jen osobní zavazadlo do 3 kg, zatímco vyšší tarify přidávají kabinové zavazadlo do 8 kg, proto tarify porovnávejte podle zavazadel, která potřebujete.",
+    "Průměrné doby letů bez mezipřistání z Buenos Aires, typické zpáteční ceny podle KAYAK při našem odečtu z 2. prosince 2026 a první jízda na druhém konci:",
+    "| Let do | Let bez mezipřistání | Typická zpáteční cena | Z letiště |\n| --- | --- | ---: | --- |\n| Mendoza (MDZ) | asi 2 h | USD 87-181 | soukromé auto do hotelu v centru od ARS 34,900 až pro tři osoby |\n| Puerto Iguazú (IGR) | asi 1 h 55 min | USD 94-183 | taxíky, remises a transferové agentury; autobusy Río Uruguay jezdí z terminálu ve městě k vodopádům každých 20 minut |\n| Salta (SLA) | asi 2 h 15 min | USD 100-212 | autobusy Balut ze Salty do Jujuy, Purmamarcy, Tilcary a Humahuacy |\n| Bariloche (BRC) | asi 2 h 24 min | USD 110-215 | linka 72 společnosti Mi Bus do centra, ARS 7,144.09 |\n| El Calafate (FTE) | asi 3 h 20 min | USD 195-389 | letiště 22 km od města; transfer společnosti Chaltén Travel do hotelu ARS 14,000 na osobu |\n| Ushuaia (USH) | asi 3 h 40 min | USD 184-346 | letiště 5 km od města, bez veřejné dopravy: vezměte si taxi nebo remís |",
+    "El Calafate a Ushuaiu spojuje let bez mezipřistání trvající asi 1 hodinu 20 minut, typicky za USD 206-361 tam a zpět; autobus vyjíždí z Ushuaie ve 03:00 a do El Calafate dorazí až následujícího dne, přes Chile a Río Gallegos. Náš [průvodce náklady na cestu](argentina/argentina-trip-cost) uvádí cenu datované zpáteční cesty do Mendozy včetně daní."
    ]
   },
   {
-   "title": "Železnice a horské průsmyky",
+   "title": "Dálkové autobusy: Retiro, třídy sedadel a noční jízdy",
    "paragraphs": [
-    "Tren Patagónico uvádí železniční trasu Viedma–San Carlos de Bariloche. Vypočtěte cenu konkrétního spoje spolu s cestou do Viedmy. Při jízdě z Mendozy na západ k Santiagu využijte před odjezdem oficiální hlášení Sistema Cristo Redentor. Otevřený průsmyk v den nákupu nezaručuje průjezd v den cesty."
+    "Argentinské dálkové autobusy jsou klimatizované a pohodlné a v Buenos Aires odjíždějí z autobusového terminálu Retiro. V nočním autobusu na třídě sedadla záleží: sedadla semi-cama společnosti Andesmar se sklápějí do 140° a sedadla ejecutivo do 160°, proto si před koupí ověřte třídu u každého spoje.",
+    "Z Buenos Aires do Mendozy, 1,050 km po silnici, to trvá asi 14 hodin a autobusy Vía Bariloche z Retiro ujedou 1,580 km do Bariloche podle odhadu za 24 hodin. Do autobusového terminálu v Puerto Iguazú přijíždějí autobusy z celé země. Na severozápadě spojuje Balut Saltu se San Salvador de Jujuy a s kaňonem Quebrada de Humahuaca až po La Quiaca; náš [průvodce Saltou a Jujuy](argentina/salta-and-jujuy) popisuje trasu údolím nahoru.",
+    "Cennosti mějte u sebe, ne v poličkách nad hlavou. V Retiro je třeba opatrnosti: v okolí autobusového terminálu je běžná drobná kriminalita a Francie důrazně nedoporučuje pobyt v okolí nádraží Retiro v noci, proto jeďte k bráně terminálu taxíkem nebo autem z aplikace a vyhněte se odjezdu, kvůli kterému tam budete čekat pozdě. Kapsáři jsou také časté na autobusovém terminálu v Mendoze."
+   ]
+  },
+  {
+   "title": "Patagonie: autobusy k ledovcům, Route 40 a cesta do Ushuaie",
+   "paragraphs": [
+    "El Calafate a El Chaltén dělí 220 km po asfaltové silnici a mezi nimi jezdí autobusy tří společností za ARS 70,000 jedním směrem, asi tři hodiny. Z El Calafate vyjíždí Chaltén Travel v 08:00, 11:00, 15:00 a 18:00 a o 20 minut později staví u letiště; Cal-Tur jezdí v 08:00 a 18:00 přes letiště a Taqsa v 08:00, 10:00, 12:30, 16:30 a 18:00. Taqsa dává slevu za platbu hotově u svého okénka. Naši [průvodce El Chaltén](argentina/el-chalten) popisuje stezky.",
+    "Taqsa také jezdí z El Calafate do Río Gallegos každý den ve 03:00, 11:30 a 15:00 (ARS 55,000) a do chilského Puerto Natales, výchozího místa pro Torres del Paine, každý den v 11:45 (ARS 75,000). Od října do dubna jezdí autobusy na sever po Route 40 do Bariloche, vzdáleného 1,392 km; autobus Taqsa vyjíždí z El Chaltén v pátek ve 13:00 za ARS 320,000.",
+    "Ushuaia leží na Ohňové zemi a silnice tam opouští Argentinu dvakrát: asi 60 km od Río Gallegos k hraničnímu přechodu Integración Austral, asi 100 km přes Chile k půlhodinovému přívozu v Punta Delgada, asi 120 km k hranici San Sebastián a dalších 293 km do Ushuaie. Migraciones nechává oba hraniční přechody otevřené od 08:00 do 22:00 a na hranici je zakázáno vozit rychle se kazící potraviny. Páteční autobus Taqsa z Río Gallegos odjíždí v 08:00 (ARS 130,000); z Ushuaie jezdí Taqsa a Marga od úterý do soboty ve 03:00 do El Calafate přes Río Gallegos za ARS 175,000."
+   ]
+  },
+  {
+   "title": "Vlaky: jedna dálková linka a vyhlídkové železnice",
+   "paragraphs": [
+    "Těch několik zbývajících argentinských dálkových železničních tratí je zastaralých a hodí se jen pro cestovatele s dostatkem času. Jedinou, kterou může návštěvník využít, je týdenní Tren Patagónico mezi Viedmou, ležící na pobřeží Atlantiku 960 km od Buenos Aires, a Bariloche: z Viedmy odjíždí v pátek v 17:00 a do Bariloche přijíždí v sobotu v 12:10, zpět jede v neděli v 17:00 a do Viedmy dorazí v pondělí ve 12:20. Sedadlo Pullman pro nerezidenty stojí podle tarifu pro leden a únor ARS 138,820.",
+    "Ostatní železnice jsou výlety. Tren a las Nubes je den autobusem, vlakem a zase autobusem ze Salty: autobus vystoupá do San Antonio de los Cobres ve výšce 3,775 m a vlak pokračuje k viaduktu La Polvorilla ve výšce přes 4,200 m nad mořem, za ARS 267,000 pro zahraniční návštěvníky od ledna do března 2027. Tren del Fin del Mundo připomíná poslední úsek železnice, která obsluhovala věznici v Ushuaii, a vede 7 km do Národního parku Ohňová země, jehož vstupenku potřebujete také, ze stanice 8 km za městem, asi 1 hodinu 45 minut tam a zpět, s odjezdy v 09:30, 12:00 a 15:00 od září do dubna. V Iguazú je lesní vláček zahrnut ve vstupence do parku; viz náš [průvodce Puerto Iguazú](argentina/puerto-iguazu)."
+   ]
+  },
+  {
+   "title": "Přes hranice do Uruguaye, Brazílie a Chile",
+   "paragraphs": [
+    "**Uruguay lodí.** Colonia del Sacramento na druhém břehu Río de la Plata je výlet na jeden den kvůli svému Barrio Histórico, starému dlážděnému městu, o které kdysi bojovalo Španělsko s Portugalskem a které je od roku 1995 na seznamu světového dědictví UNESCO. Colonia Express vyplouvá z Avenida Elvira Rawson de Dellepiane 155 v Puerto Madero Sur do Colonie za 1 hodinu 15 minut, pětkrát až sedmkrát denně, obvykle od 07:30 nebo 08:00 do 20:00, podle jízdního řádu od prosince 2026 do května 2027; poslední loď zpět obvykle odplouvá z Colonie ve 20:15. Jednodenní zpáteční jízdenky začínají na ARS 93,773 s občerstvením na palubě, tam ve 12:30 a zpět ve 20:15; do Montevidea je to loď plus navazující autobus, celkem 3 hodiny 30 minut. Buquebus vyplouvá z vlastního terminálu v přístavu do Colonie a prodává také cesty do Montevidea a Punta del Este. Argentinskou výstupní kontrolu provádí Migraciones v obou terminálech.",
+    "**Brazílie u Iguazú.** Most Tancredo Neves spojuje Puerto Iguazú s Foz do Iguaçu a Migraciones obsazuje argentinskou stranu 24 hodin denně; přejděte jej taxíkem, remísem nebo autem. Přecházejte za dne; v našem [průvodci zdravím a bezpečností](argentina/health-and-safety-argentina) najdete doporučení vlády ohledně nočních přechodů a Foz do Iguaçu.",
+    "**Chile z Mendozy.** Route 7 stoupá k tunelu Cristo Redentor ve výšce přes 3,000 m a v Chile pokračuje jako Route 60; Santiago leží zhruba tři hodiny za přechodem. Obě země kontrolují cestující společně v Los Horcones na argentinské straně. Chilský turistický úřad uvádí, že přechod je v létě otevřen 24 hodin, v zimě však jen od 08:00 do 20:00, tedy ve stejných hodinách, jaké pro svůj přechod uvádí Migraciones, proto počítejte s přechodem za dne; Andesmar prodává autobusy z Mendozy do Santiaga. Sníh tento průsmyk i ostatní do Chile od května do září často uzavírá: ráno v den cesty si přečtěte stránku se stavem a před letem ze Santiaga si nechte rezervní den.",
+    "**Chile ze severu a z jezer.** Andesmar prodává autobusy ze Salty a Jujuy do San Pedro de Atacama přes průsmyk Jama, s úředním provozem od 08:00 do 18:00. Z Bariloche přejíždí Cruce Andino do Puerto Varas celoročně autobusem a lodí přes jezera Nahuel Huapi, Frías a Todos los Santos, přes národní parky na obou stranách: asi 12 hodin jedním směrem za USD 355 podle tarifu provozovatele pro ostatní národnosti, nebo s nocí v Peulla či Puerto Blest od USD 439 na osobu při sdílení dvoulůžkového pokoje. Auto půjčené v Argentině smí do Chile vjet jen s povolením půjčovny; [průvodce vstupem](argentina/entry-argentina) obsahuje to i pravidla vstupu do jednotlivých zemí."
+   ]
+  },
+  {
+   "title": "Řízení: doklady, noční silnice a velké vzdálenosti",
+   "paragraphs": [
+    "Půjčené auto se vyplatí tam, kde autobusů ubývá, například v kaňonu Quebrada de Humahuaca. Vezměte si s sebou mezinárodní řidičský průkaz spolu s vaším řidičským průkazem; britští řidiči potřebují verzi z roku 1949, zakoupenou ve Spojeném království před odjezdem. Auto musí vozit výstražný trojúhelník, hasicí přístroj, reflexní vestu a lékárničku, policejní kontroly jsou časté a v odlehlých oblastech může občas docházet pohonné hmoty. Vialidad Nacional zveřejňuje stav silnic.",
+    "Jezděte za denního světla. Dopravní nehody jsou v Argentině nebezpečím číslo jedna a země patří k těm s nejvyšším počtem obětí na silnicích na světě; Francie nedoporučuje jízdu v noci kdekoli v zemi. Po nehodě se na místě nevyplňuje žádný protokol: řidiči si vymění údaje o pojišťovnách. Krádeže z půjčených aut jsou časté, zejména v Bariloche.",
+    "Pokud jedete na jih do Patagonie, projedete kontrolními stanovišti SENASA, která zabavují čerstvé ovoce a živočišné produkty bez osvědčení; [průvodce vstupem](argentina/entry-argentina) uvádí, co je zakázáno."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Je uvedená doba jízdy po silnici pravidlem minimální přestupní doby?",
-   "a": "Ne. Odhad dopravce pokrývá pouze jeho vlastní silniční trasu."
+   "q": "Které letiště v Buenos Aires využívají vnitrostátní lety?",
+   "a": "Aeroparque Jorge Newbery, 2 km od centra; dálkové lety přistávají v Ezeize, 22 km za městem. Autobus Tienda León mezi nimi jede asi 1 hodinu 20 minut (ARS 17,000 online)."
   },
   {
-   "q": "Budou stát všechny autobusy v oblasti města stejně?",
-   "a": "Jízdné mění příslušnost linky, vzdálenost a registrace karty."
+   "q": "Mohu v Buenos Aires platit v autobusech vlastní bankovní kartou?",
+   "a": "Ano. Každý metropolitní autobus přijímá bezkontaktní karty Visa a Mastercard, i zahraniční, za jízdné registrované karty SUBE, a metro subte pro ně má označené turnikety. Karta SUBE stojí ARS 1,500."
   },
   {
-   "q": "Mohu předpokládat, že každé sedadlo jde sklopit do vodorovné polohy?",
-   "a": "Vyberte si konkrétní třídu sedadla u spoje, který kupujete."
+   "q": "Jak dlouho trvá autobus z Buenos Aires do Mendozy?",
+   "a": "Asi 14 hodin na 1,050 km, oproti zhruba dvěma hodinám letadlem při typické zpáteční ceně USD 87-181. Třídu sedadla si vyberte u spoje, který kupujete."
   },
   {
-   "q": "Které informace jsou důležité pro autobus Mendoza–Santiago?",
-   "a": "Řiďte se zprávou o stavu průsmyku v den cesty a oznámením dopravce o odjezdu."
+   "q": "Jak se dostanu z El Calafate do El Chaltén?",
+   "a": "Autobusem z autobusového terminálu v El Calafate se společností Chaltén Travel, Cal-Tur nebo Taqsa: asi tři hodiny a ARS 70,000 jedním směrem. Chaltén Travel a Cal-Tur staví u letiště."
+  },
+  {
+   "q": "Jak se dostanu z Buenos Aires do Uruguaye?",
+   "a": "Lodí: Colonia Express dopluje do Colonia del Sacramento za 1 hodinu 15 minut, s jednodenními zpátečními jízdenkami od ARS 93,773, a prodává i cestu do Montevidea s navazujícím autobusem, celkem 3 hodiny 30 minut; Buquebus vyplouvá z vlastního terminálu. Argentinská výstupní kontrola probíhá v terminálu."
+  },
+  {
+   "q": "Dostanu se autobusem z Mendozy do Santiaga de Chile?",
+   "a": "Ano, Andesmar prodává autobusy přes průsmyk Cristo Redentor, kde obě země kontrolují cestující společně v Los Horcones. Sníh průsmyk mezi květnem a zářím často uzavírá."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Andesmar · Z Buenos Aires do Mendozy",
-   "supports": "Prodej jízdenek několika dopravců, přibližně 14hodinová cesta a dostupné kategorie sedadel."
+   "label": "Tienda León — autobusy z letišť",
+   "supports": "Online a ceníkové jízdné a doby jízdy: Ezeiza–Terminal Pellegrini ARS 16,500 / 20,000, 1 h; Aeroparque–Pellegrini ARS 7,500 / 9,000, 30 min; Ezeiza–Aeroparque ARS 17,000 / 22,000, 1 h 20 min; Terminal Pellegrini na adrese Pellegrini 971; soukromá služba remís k dispozici 24 hodin; rezervační aplikace."
   },
   {
-   "label": "Argentina · Sistema Cristo Redentor",
-   "supports": "Stav mezinárodního silničního spojení mezi Mendozou a Chile a čas zveřejnění dopravních informací."
+   "label": "Vláda Argentiny — cesta do Buenos Aires",
+   "supports": "Aeroparque 2 km od centra na Avenida Rafael Obligado, obsluhuje vnitrostátní lety a lety do Uruguaye a z Uruguaye; Ezeiza 22 km od centra; silniční vzdálenosti z Buenos Aires do Mendozy 1,050 km, Salty 1,510 km, Ushuaie 3,228 km a Viedmy 960 km; dálkové spoje Trenes Argentinos a šest příměstských linek; přívozy z Uruguaye jako obvykle."
   },
   {
-   "label": "Argentina · Jízdné ve veřejné dopravě v metropolitní oblasti Buenos Aires",
-   "supports": "Jízdné na krátké městské autobusové trasy podle registrace karty, samostatné městské, provinční a celostátní tabulky."
+   "label": "Argentina — veřejné jízdné v metropolitní oblasti Buenos Aires",
+   "supports": "Městské, provinční a celostátní autobusové jízdné podle vzdálenosti a registrace karty (město 0–3 km ARS 996.60 registrovaná, ARS 1,584.59 neregistrovaná; provincie ARS 1,348.71 / 2,697.42; celostátní ARS 742.81 / 1,485.62); vlak, 1. úsek ARS 450 / 900; metro subte ARS 1,966 registrovaná pro jízdy 1 až 20 a ARS 2,536.14 neregistrovaná."
   },
   {
-   "label": "Manuel Tienda León · Transfer Ezeiza–Aeroparque",
-   "supports": "Transfer mezi letišti, odhad 1 hodina 20 minut a požadovaný příchod 15 minut předem."
+   "label": "Argentina — jak získat kartu SUBE",
+   "supports": "Karty SUBE se prodávají v prodejnách Punto SUBE (najdete je v aplikaci SUBE), ve střediscích služeb a online; karta stojí ARS 1,500."
   },
   {
-   "label": "Kanadská vláda · Cestovní doporučení pro Argentinu",
-   "supports": "Běžná obezřetnost v zemi, zvýšená opatrnost ve Velkém Buenos Aires a Rosariu, drobná kriminalita a krádeže vytržením i v okolí autobusového nádraží Retiro, aplikace pro taxi, chůze po setmění, bankomaty a směnárny, taxi v Ezeize, cennosti v dálkových autobusech, přechod trojmezí před setměním, odjezd nezletilých z Argentiny a doložení navazující cesty a finančních prostředků."
+   "label": "Argentina — otevřené platby SUBE",
+   "supports": "Bezkontaktní kreditní, debetní a předplacené karty Visa a Mastercard, telefony a hodinky s NFC a kódy QR se přijímají ve všech autobusech v oblasti AMBA a ve všech autobusech ve vnitrozemí, které používají SUBE; přijímají se i karty vydané v zahraničí; nejprve řekněte řidiči cíl; jízdné shodné s jízdným registrovaného uživatele; bez předchozí registrace; jízdy za den se seskupí do jedné platby."
   },
   {
-   "label": "Andesmar · Z Mendozy do Buenos Aires",
-   "supports": "Zpáteční autobusová trasa a směr rezervace."
+   "label": "Emova — způsoby platby v metru subte",
+   "supports": "Čtečky přijímající kreditní, debetní a předplacené karty, zařízení NFC a QR ve všech stanicích na označených turniketech; Visa a Mastercard od kterékoli banky, včetně karet vydaných mimo Argentinu; registrace není nutná."
   },
   {
-   "label": "Tren Patagónico · Trasy",
-   "supports": "Tradiční železniční spoj mezi Viedmou a San Carlos de Bariloche."
+   "label": "Emova — provozní doba metra subte",
+   "supports": "Provoz od 05:30 od pondělí do pátku, od 06:00 v sobotu a od 08:00 v neděli a ve svátky; poslední odjezdy podle linky zhruba od 20:47 do 00:20; páteční a sobotní noční provoz do 01:30 z osmi stanic včetně Carlos Pellegrini a Leandro N. Alem."
   },
   {
-   "label": "Tienda León · Letištní autobusy",
-   "supports": "Trasy, ceníkové a internetové ceny a odhadované jízdní doby z letišť Ezeiza a Aeroparque na Terminal Pellegrini."
+   "label": "Vláda Kanady — cestovní doporučení pro Argentinu",
+   "supports": "Jen oficiálně označené taxíky z oficiálního stanoviště v příletové hale v Ezeize; černožluté taxíky zastavované na ulici; taxi aplikace v Buenos Aires; poznamenejte si jméno řidiče na visačce; platte přesnou částkou kvůli výměnám za padělky; k dispozici sdílená jízda; cennosti ne v zavazadlových prostorech nad hlavou v dálkových autobusech; drobná kriminalita v okolí autobusového nádraží Retiro; trojmezí přejděte před setměním; mějte mezinárodní řidičský průkaz."
   },
   {
-   "label": "Wolcen Viajes · Z letiště Mendoza do městských hotelů",
-   "supports": "Přímý soukromý transfer mezi letištěm a hotelem v centru, výchozí cena za auto a počet cestujících."
+   "label": "Město Buenos Aires — vyhláška 373/2026, příloha I (PDF)",
+   "supports": "Od 1. listopadu 2026: denní tarif ARS 2,550 základní sazba (10 fichas) a ARS 255 za 200 m nebo minutu čekání; noční tarif od 22:00 do 06:00, o 20 % vyšší než denní."
   },
   {
-   "label": "Aerolíneas Argentinas · Zpáteční let Aeroparque–Mendoza pro dva",
-   "supports": "Lety v tarifu Economy Base pro dva dospělé 30. ledna a 3. února 2027 včetně rozpisu ceny před nákupem a podmínek zavazadel."
+   "label": "Město Buenos Aires — vyhláška 373/2026, příloha II (PDF)",
+   "supports": "Od 1. února 2027: denní tarif ARS 3,100 základní sazba a ARS 310 za 200 m nebo minutu čekání; noční ARS 3,720 a ARS 372."
   },
   {
-   "label": "Britské ministerstvo zahraničí · Bezpečnost v Argentině",
-   "supports": "Rezervace taxi předem a výhradně radiotaxi při zastavování na ulici."
+   "label": "Britské ministerstvo zahraničí — bezpečnost v Argentině",
+   "supports": "Taxíky objednávejte předem a při zastavování na ulici používejte jen rádiotaxi s logem na dveřích; lety z Argentiny mohou být nespolehlivé; opatrnost na autobusovém terminálu Retiro; mezinárodní řidičský průkaz z roku 1949 spolu s britským řidičským průkazem, zakoupený před odjezdem z Velké Británie; krádeže z půjčených aut, často v Bariloche; opatrnost při řízení v provincii Misiones poblíž paraguayských a brazilských hranic kvůli pašování."
+  },
+  {
+   "label": "Spolkové ministerstvo zahraničí SRN — Argentina",
+   "supports": "Vnitrostátní lety a dobré klimatizované autobusy; těch několik zbývajících železničních tratí se hodí jen pro cestovatele s dostatkem času; zpoždění letů a stávky jsou běžné a je třeba s nimi u návazností počítat; Cristo Redentor a další průsmyky do Chile jsou od května do září často uzavřeny kvůli sněhu; výmoly, toulavá zvířata a špatně označené zpomalovací prahy; výstražný trojúhelník, hasicí přístroj, vesta a lékárnička povinné; nedostatek paliva ve venkovských oblastech; časté policejní kontroly; po setmění taxíky telefonem nebo aplikací; z letišť Uber nebo Cabify, stanoviště remís v příletové hale v Ezeize a autobusy Tienda León; mezinárodní řidičský průkaz doporučen."
+  },
+  {
+   "label": "France Diplomatie — bezpečnostní doporučení pro Argentinu",
+   "supports": "V noci důrazně nedoporučeno okolí nádraží Retiro a Constitución; časté kapesní krádeže na autobusovém terminálu v Mendoze; násilí na silnicích je prvním zdrojem nebezpečí a nejezdit v noci nikde v zemi; na místě se nevyplňuje protokol o nehodě, vymění se údaje o pojišťovnách; žádné noční přechody z oblasti Iguazú do Brazílie nebo Paraguaye místním taxíkem či remísem."
+  },
+  {
+   "label": "La Nación — zavazadla v tarifu Base společnosti Aerolíneas Argentinas",
+   "supports": "Od 4. května 2026 zahrnuje každý vnitrostátní tarif Aerolíneas Argentinas osobní zavazadlo do 3 kg; tarify Promo a Base nezahrnují žádné kabinové zavazadlo, vyšší tarify příruční zavazadlo do 8 kg."
+  },
+  {
+   "label": "KAYAK — lety z Buenos Aires do Mendozy",
+   "supports": "Lety bez mezipřistání společností Aerolíneas Argentinas a JetSMART; průměrná doba 1 h 59 min; typické zpáteční ceny USD 87-181 podle odečtu z 2. prosince 2026 použitého ve všech průvodcích po Argentině."
+  },
+  {
+   "label": "KAYAK — lety z Buenos Aires do Puerto Iguazú",
+   "supports": "Lety bez mezipřistání společností Aerolíneas Argentinas a JetSMART; průměrná doba 1 h 55 min; typické zpáteční ceny USD 94-183 podle odečtu z 2. prosince 2026 použitého ve všech průvodcích po Argentině."
+  },
+  {
+   "label": "KAYAK — lety z Buenos Aires do Salty",
+   "supports": "Lety bez mezipřistání společností Aerolíneas Argentinas a JetSMART; průměrná doba 2 h 15 min; typické zpáteční ceny USD 100-212 podle odečtu z 2. prosince 2026 použitého ve všech průvodcích po Argentině."
+  },
+  {
+   "label": "KAYAK — lety z Buenos Aires do Bariloche",
+   "supports": "Lety bez mezipřistání společností Aerolíneas Argentinas a JetSMART; průměrná doba 2 h 24 min; typické zpáteční ceny USD 110-215 podle odečtu z 2. prosince 2026 použitého ve všech průvodcích po Argentině."
+  },
+  {
+   "label": "KAYAK — lety z Buenos Aires do El Calafate",
+   "supports": "Lety bez mezipřistání společností Aerolíneas Argentinas a JetSMART; průměrná doba 3 h 20 min; typické zpáteční ceny USD 195-389 podle odečtu z 2. prosince 2026 použitého ve všech průvodcích po Argentině."
+  },
+  {
+   "label": "KAYAK — lety z Buenos Aires do Ushuaie",
+   "supports": "Lety bez mezipřistání společností Aerolíneas Argentinas a JetSMART; průměrná doba 3 h 41 min; typické zpáteční ceny USD 184-346 podle odečtu z 2. prosince 2026 použitého ve všech průvodcích po Argentině."
+  },
+  {
+   "label": "KAYAK — lety z El Calafate do Ushuaie",
+   "supports": "Lety bez mezipřistání; průměrná doba 1 h 20 min; typické zpáteční ceny USD 206-361 podle odečtu z 2. prosince 2026 použitého ve všech průvodcích po Argentině."
+  },
+  {
+   "label": "Wolcen Viajes — z letiště v Mendoze do hotelů ve městě",
+   "supports": "Soukromé auto mezi letištěm Francisco Gabrielli a hotelem v centru Mendozy od ARS 34,900 za vozidlo pro až tři cestující."
+  },
+  {
+   "label": "Parque Nacional Iguazú — otevírací doba a přístup",
+   "supports": "Puerto Iguazú leží 18 km od parku; taxíky, remises, transferové a výletní agentury a veřejná doprava z letiště; městský autobusový terminál přijímá spoje z celé země."
+  },
+  {
+   "label": "Koncesionář parku Iguazú Argentina — dotazy návštěvníků",
+   "supports": "Autobusy Río Uruguay z autobusového terminálu v Puerto Iguazú k vodopádům každých 20 minut."
+  },
+  {
+   "label": "Balut — trasy",
+   "supports": "Severní cíle včetně San Salvador de Jujuy, Humahuaca, La Quiaca, Tilcara, Purmamarca a Salty."
+  },
+  {
+   "label": "Obec San Carlos de Bariloche — usnesení 2283-I-2026",
+   "supports": "Od 8. července 2026 stojí linka 72 z centra města na mezinárodní letiště ARS 7,144.09."
+  },
+  {
+   "label": "Chaltén Travel — služby a ceny",
+   "supports": "Transfery z letiště do hotelu a z hotelu na letiště v El Calafate za ARS 14,000 na osobu jedním směrem."
+  },
+  {
+   "label": "Národní parky — přístup do Los Glaciares",
+   "supports": "220 km, celé po asfaltu, mezi El Calafate a El Chaltén."
+  },
+  {
+   "label": "Obec El Chaltén — pravidelné autobusy (PDF)",
+   "supports": "Jízdní řády Chaltén Travel, Cal-Tur a Taqsa mezi El Calafate, letištěm a El Chaltén za ARS 70,000; sleva Taqsa za platbu hotově u okénka; Taqsa El Calafate–Río Gallegos ve 03:00, 11:30 a 15:00 (ARS 55,000), Río Gallegos–Ushuaia v pátek v 08:00 (ARS 130,000), El Calafate–Puerto Natales denně v 11:45 (ARS 75,000) a El Chaltén–Bariloche v pátek ve 13:00 (ARS 320,000)."
+  },
+  {
+   "label": "Turistické informace obce El Chaltén — autobusem",
+   "supports": "Z Bariloche po Route 40, 1,392 km do El Chaltén, se spoji od října do dubna."
+  },
+  {
+   "label": "Sekretariát cestovního ruchu Ushuaie — jak se tam dostat",
+   "supports": "Z Río Gallegos asi 60 km k Integración Austral, asi 100 km k přívozu v Punta Delgada, přeprava trvá půl hodiny, asi 120 km k San Sebastián a 293 km do Ushuaie; letiště 5 km od města."
+  },
+  {
+   "label": "Sekretariát cestovního ruchu Ushuaie — dopravní spojení",
+   "supports": "Taxíky s taxametrem a remises s pevnou cenou objednávané telefonem; autobus Taqsa a Marga vyjíždějící z Ushuaie od úterý do soboty ve 03:00, z Río Gallegos pokračující do El Calafate ve 20:30 a přijíždějící následujícího dne, ARS 175,000."
+  },
+  {
+   "label": "Migraciones — mezinárodní přechody a jejich hodiny",
+   "supports": "Úřední hodiny Migraciones: přístav Buenos Aires 24 hodin; přístavní terminály Buquebus a Colonia Express; most Iguazú–Tancredo Neves 24 hodin; Cristo Redentor od 08:00 do 20:00; Jama–San Pedro de Atacama od 08:00 do 18:00; Integración Austral a San Sebastián od 08:00 do 22:00."
+  },
+  {
+   "label": "Tren Patagónico — trasy a jízdné",
+   "supports": "Viedma–Bariloche v pátek v 17:00, příjezd v 12:10; Bariloche–Viedma v neděli v 17:00, příjezd v 12:20; jízdné Pullman pro nerezidenty v lednu a únoru ARS 138,820."
+  },
+  {
+   "label": "Tren a las Nubes — jízdné",
+   "supports": "Jízdné autobus–vlak–autobus pro cizince ARS 267,000 od ledna do března 2027."
+  },
+  {
+   "label": "Tren del Fin del Mundo — časté dotazy",
+   "supports": "Hlavní stanice 8 km od centra Ushuaie na Route 3; trasa 7 km, asi 1 h 45 min tam a zpět; odjezdy v 09:30, 12:00 a 15:00 od 1. září do 30. dubna; trasa 7 km, asi 1 h 45 min tam a zpět; hlavní stanice 8 km od Ushuaie, 1 km před vstupem do národního parku."
+  },
+  {
+   "label": "Andesmar — autobusy",
+   "supports": "Sedadla semi-cama sklopná do 140° a sedadla ejecutivo do 160°; mezinárodní autobusy Mendoza–Santiago, Bariloche–Santiago, Salta–San Pedro de Atacama a Jujuy–San Pedro de Atacama."
+  },
+  {
+   "label": "Andesmar — z Buenos Aires do Mendozy",
+   "supports": "Prodej jízdenek několika společností na trase Buenos Aires–Mendoza; přibližně 14hodinová cesta."
+  },
+  {
+   "label": "Vía Bariloche — autobusy do Bariloche",
+   "supports": "Autobusy z terminálu Retiro v Buenos Aires do Bariloche; odhadovaná doba jízdy 24 hodin na zhruba 1,580 km."
+  },
+  {
+   "label": "Colonia Express — jízdní řády a trasy",
+   "supports": "Jízdní řád od 1. prosince 2026 do 31. května 2027: Buenos Aires–Colonia 1 h 15 min, obvykle pět až sedm plaveb denně od 07:30 nebo 08:00 do 20:00 (v některých dnech pozdější lodě); poslední plavba Colonia–Buenos Aires obvykle ve 20:15; tři plavby v každém směru 24. a 31. prosince; Montevideo lodí a autobusem 3 h 30 min."
+  },
+  {
+   "label": "Colonia Express — terminály",
+   "supports": "Terminál v Buenos Aires na adrese Av. Elvira Rawson de Dellepiane 155, Puerto Madero Sur."
+  },
+  {
+   "label": "Buquebus — Argentina",
+   "supports": "Jízdenky na lodě do Colonie, Montevidea a Punta del Este."
+  },
+  {
+   "label": "Vláda Argentiny — hraniční středisko Cristo Redentor",
+   "supports": "Tunel Cristo Redentor ve výšce přes 3,000 m spojující Mendozu s Valparaísem po RN 7 a chilské Route 60; společné turistické kontroly v komplexu Los Horcones; hraniční středisko v provozu 24 hodin."
+  },
+  {
+   "label": "Argentina — Sistema Cristo Redentor",
+   "supports": "Stránka se stavem přechodu Mendoza–Chile (Villa Las Cuevas–Los Andes)."
+  },
+  {
+   "label": "Chile Travel — hraniční přechod Los Libertadores",
+   "supports": "Přechod otevřen v létě 24 hodin a v zimě od 08:00 do 20:00; Santiago zhruba tři hodiny od přechodu."
+  },
+  {
+   "label": "Cruce Andino",
+   "supports": "Přejezd celoročně, 365 dní, přes jezera Todos los Santos, Frías a Nahuel Huapi a národní parky Vicente Pérez Rosales a Nahuel Huapi; z Bariloche do Puerto Varas s nocí v Peulla nebo Puerto Blest od USD 439 na osobu ve dvoulůžkovém pokoji; z Puerto Varas do Bariloche autobusem a lodí za 12 hodin."
+  },
+  {
+   "label": "Cruce Andino — aktuální tarify",
+   "supports": "Ceníkové tarify od 1. dubna 2026 do 31. března 2028: ostatní národnosti USD 355 jedním směrem a USD 533 tam a zpět pro dospělé od 12 let (USD 178 a USD 267 pro děti 2-11); rezidenti Chile a Argentiny USD 277; odjezdy z Mitre 150 v Bariloche a Del Salvador 72 v Puerto Varas; v provozu každý den kromě 1. května a dnů povinných voleb v Chile."
+  },
+  {
+   "label": "ARCA — cesta do Chile",
+   "supports": "Půjčená auta: povolení k oběhu v Mercosuru od půjčovny registrované u celní správy a oprávněné pro zvolený přechod."
+  },
+  {
+   "label": "SENASA — patagonská bariéra",
+   "supports": "Vnitřní kontrolní stanoviště při vjezdu do Patagonie; živočišné produkty bez osvědčení omezeny; čerstvé ovoce omezeno; zabavení."
+  },
+  {
+   "label": "Cal-Tur — pravidelný autobus do El Chaltén",
+   "supports": "Každodenní ranní a odpolední odjezdy z autobusového terminálu v El Calafate; cesta asi 3 hodiny; některé spoje staví u letiště."
+  },
+  {
+   "label": "Cestovní ruch Bariloche — veřejná doprava",
+   "supports": "Městské autobusy provozuje Mi Bus a platí se v nich kartou SUBE; linka 72 centrum–autobusové nádraží–letiště."
+  },
+  {
+   "label": "Obec El Chaltén — letecky",
+   "supports": "Letiště El Calafate (FTE) 22 km od El Calafate."
+  },
+  {
+   "label": "Ministerstvo cestovního ruchu Salty — silniční mapa Puny a And (PDF)",
+   "supports": "San Antonio de los Cobres ve výšce 3,775 m."
+  },
+  {
+   "label": "Colonia Express — jednodenní výlety do Colonie",
+   "supports": "Jednodenní výlety se zpáteční jízdenkou na loď od ARS 93,773 (Vianda a bordo, tam ve 12:30, zpět ve 20:15, občerstvení na palubě) až do ARS 141,750."
+  },
+  {
+   "label": "Uruguay Natural (ministerstvo cestovního ruchu) — Colonia",
+   "supports": "Barrio Histórico v Colonia del Sacramento, od roku 1995 památka světového dědictví UNESCO; historie sporu mezi španělskou a portugalskou korunou; dlážděné uličky."
+  },
+  {
+   "label": "Tren a las Nubes — úvodní stránka",
+   "supports": "Trasa vystoupá přes 4,200 m nad mořem u viaduktu La Polvorilla."
+  },
+  {
+   "label": "Tren del Fin del Mundo — úvodní stránka",
+   "supports": "Připomíná poslední kilometry historického vězeňského vlaku v Ushuaii přes Národní park Ohňová země; vstup do parku není v ceně jízdného vlaku a je povinný."
   }
  ],
  "airport": {
   "name": "Mezinárodní letiště Ministro Pistarini",
-  "onward": "Další cestu do Buenos Aires plánujte podle příletového letiště uvedeného na letence."
+  "onward": "Další cestu do Buenos Aires si naplánujte podle letiště příletu uvedeného na vaší letence."
  },
  "photos": {
   "transport-argentina-1": {
-   "alt": "Schody do metra Subte na Avenida 9 de Julio a Avenida Corrientes v Buenos Aires",
-   "caption": "Schody do metra Subte na Avenida 9 de Julio a Avenida Corrientes v Buenos Aires."
+   "alt": "Schody metra subte na Avenida 9 de Julio a Avenida Corrientes, Buenos Aires",
+   "caption": "Schody metra subte na Avenida 9 de Julio a Avenida Corrientes, Buenos Aires."
   },
   "transport-argentina-2": {
-   "alt": "Železniční příjezd k nádraží Federico Lacroze v Buenos Aires",
-   "caption": "Železniční příjezd k nádraží Federico Lacroze v Buenos Aires."
+   "alt": "Železniční příjezd u Federico Lacroze v Buenos Aires",
+   "caption": "Železniční příjezd u Federico Lacroze v Buenos Aires."
   },
   "transport-argentina-3": {
-   "alt": "Cestující a informační tabule v terminálu Aeroparque v Buenos Aires",
-   "caption": "Cestující a informační tabule v terminálu Aeroparque v Buenos Aires."
+   "alt": "Cestující a informační tabule v terminálu Aeroparque, Buenos Aires",
+   "caption": "Cestující a informační tabule v terminálu Aeroparque, Buenos Aires."
   },
   "transport-argentina-4": {
    "alt": "Budovy a silnice u nábřeží Puerto Madero v Buenos Aires",
@@ -134,10 +367,8 @@
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5"
  }
 }
