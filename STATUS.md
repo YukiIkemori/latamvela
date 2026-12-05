@@ -114,7 +114,9 @@ food and solo female travel), went from a median of about 700 to about 2,200 wor
 written, claims-checked, editor-scored, fixed and re-checked by separate agents (edition logs; working files in
 `docs/wave3-state/`). The wave-1 and wave-2 guides were then brought in line with them and re-checked. Every claims
 ledger reports 0 problems, `article_check` and `edition_lint` 0 errors; `factCheckedOn` 2026-12-05. 2027 dates for
-Candelaria, Oruro, Gran Poder and Parintins are in `site/calendar.json`. All 219 English guides are now expanded, and the
-14 overlays of every one are stale, so all their language URLs serve English, noindex (3,066 URLs); Yuki decided on
-5 December to keep it that way for now. Next: re-translation by country when Yuki decides; the dated items to re-read
+Candelaria, Oruro, Gran Poder and Parintins are in `site/calendar.json`. All 219 English guides are now expanded. The 97 wave-3 guides keep their reviewed
+translations live and indexed (Yuki, 5 December): their earlier English is kept in `content/_frozen/<country>/` (with
+its route map), and `generate.py` builds each translated page from that copy until a new overlay of the current English
+is published, which then takes over by itself. The wave-1 and wave-2 guides still serve English, noindex (1,708 URLs).
+Next: re-translation of all 219 guides, one thread per language (Yuki, 5 December); the dated items to re-read
 are under "Freshness" in `docs/expansion-2026-12-followups.md`.

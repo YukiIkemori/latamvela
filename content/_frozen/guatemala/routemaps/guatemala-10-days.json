@@ -1,0 +1,205 @@
+{
+ "stops": [
+  {
+   "id": "antigua",
+   "name": "Antigua",
+   "at": [
+    -90.73373,
+    14.55678
+   ],
+   "label": "sw",
+   "guide": "antigua-guatemala",
+   "nights": 3
+  },
+  {
+   "id": "pana",
+   "name": "Panajachel",
+   "at": [
+    -91.15598,
+    14.74217
+   ],
+   "label": "nw",
+   "guide": "lake-atitlan",
+   "nights": 3
+  },
+  {
+   "id": "gua",
+   "name": "La Aurora (GUA)",
+   "at": [
+    -90.52747,
+    14.58327
+   ],
+   "label": "e",
+   "nights": 1
+  },
+  {
+   "id": "flores",
+   "name": "Flores",
+   "at": [
+    -89.89148,
+    16.92985
+   ],
+   "label": "w",
+   "guide": "flores-and-tikal",
+   "nights": 2
+  }
+ ],
+ "via": [
+  {
+   "id": "pacaya",
+   "name": "Pacaya park office",
+   "at": [
+    -90.60557,
+    14.40425
+   ],
+   "label": "s",
+   "guide": "volcano-hikes-near-antigua"
+  },
+  {
+   "id": "sj",
+   "name": "San Juan La Laguna",
+   "at": [
+    -91.28668,
+    14.6945
+   ],
+   "label": "w",
+   "guide": "lake-atitlan"
+  },
+  {
+   "id": "chichi",
+   "name": "Chichicastenango",
+   "at": [
+    -91.11166,
+    14.94287
+   ],
+   "label": "ne",
+   "guide": "chichicastenango"
+  },
+  {
+   "id": "tikal",
+   "name": "Tikal",
+   "at": [
+    -89.6223,
+    17.2208
+   ],
+   "label": "e",
+   "guide": "flores-and-tikal"
+  }
+ ],
+ "legs": [
+  {
+   "mode": "road",
+   "path": [
+    "gua",
+    "antigua"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "antigua",
+    "pacaya"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "antigua",
+    [
+     -90.8193,
+     14.6613
+    ],
+    [
+     -91.14798,
+     14.85404
+    ],
+    [
+     -91.18332,
+     14.77224
+    ],
+    "pana"
+   ]
+  },
+  {
+   "mode": "ferry",
+   "path": [
+    "pana",
+    [
+     -91.2072,
+     14.7444
+    ],
+    [
+     -91.2589,
+     14.7245
+    ],
+    "sj"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "road",
+   "path": [
+    "pana",
+    [
+     -91.18332,
+     14.77224
+    ],
+    [
+     -91.14798,
+     14.85404
+    ],
+    "chichi"
+   ],
+   "daytrip": true
+  },
+  {
+   "mode": "flight",
+   "path": [
+    "gua",
+    [
+     -89.86638,
+     16.91382
+    ]
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    [
+     -89.86638,
+     16.91382
+    ],
+    "flores"
+   ]
+  },
+  {
+   "mode": "road",
+   "path": [
+    "flores",
+    [
+     -89.89573,
+     16.91308
+    ],
+    [
+     -89.68387,
+     16.97437
+    ],
+    [
+     -89.6904,
+     16.9931
+    ],
+    "tikal"
+   ],
+   "daytrip": true
+  }
+ ],
+ "legend": "ne",
+ "bbox": [
+  -91.8,
+  14.15,
+  -89.0,
+  17.47
+ ],
+ "width": 820
+}

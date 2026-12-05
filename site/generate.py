@@ -285,6 +285,20 @@ def tr_ready(en, tr):
     return r.get('status') == 'published' and tr.get('sourceModifiedAt') == en['modifiedAt']
 
 
+def frozen_english(country, slug, tr):
+    """The English version a published overlay was translated from, kept in content/_frozen/<country>/ when the
+    English was rewritten later (Yuki, 2026-12-05: the wave-3 rewrites keep their reviewed translations live until
+    re-translation). Returns (article, routemap or None), or None when no frozen copy matches the overlay."""
+    f = CONTENT / '_frozen' / country / f'{slug}.json'
+    if not f.exists() or tr.get('review', {}).get('status') != 'published':
+        return None
+    en = json.loads(f.read_text())
+    if tr.get('sourceModifiedAt') != en.get('modifiedAt'):
+        return None
+    rm = CONTENT / '_frozen' / country / 'routemaps' / f'{slug}.json'
+    return en, (json.loads(rm.read_text()) if rm.exists() else None)
+
+
 def load_country(slug):
     folder = CONTENT / slug
     if not (folder / 'registry.json').exists():
@@ -322,6 +336,10 @@ def load_country(slug):
                 # stale translated list items with different facts or sources.
                 elif slug in HIDDEN_SLUGS:
                     rows[a['slug']] = merge(a, {}, lang)
+                # A reviewed translation of an earlier English version whose English source is frozen: the translated
+                # page stays live and indexable with the facts of that version (map and layout included).
+                elif fz := frozen_english(slug, a['slug'], tr):
+                    rows[a['slug']] = dict(merge(fz[0], tr, lang), _en=fz[0], _route=fz[1])
                 # A public guide whose English changed after it was translated keeps its URL in this
                 # language with the current English text, noindex, out of hreflang, listings and search,
                 # until the translation is updated. An English-only fix (a safety one, too) can then
@@ -1320,7 +1338,7 @@ def route_links(lang, data, a):
 
 
 def route_map(lang, data, a):
-    route = data['routemaps'].get(a['slug'])
+    route = a['_route'] if '_en' in a else data['routemaps'].get(a['slug'])
     if not route:
         return ''
 
@@ -1587,10 +1605,10 @@ def route_stays(route):
 def trip_summary(lang, data, a, info):
     """The facts block of an itinerary: suggested time, route with nights (or where to stay), all-in total, season and
     links to the day sections."""
-    u = UI[lang]; en = data['bySlug'].get(a['slug']) or a
+    u = UI[lang]; en = a.get('_en') or data['bySlug'].get(a['slug']) or a
     tables, move, span, cost, para = info
     rows = [(u['recommendedTime'], e(a['duration']))]
-    route = data['routemaps'].get(a['slug'])
+    route = a['_route'] if '_en' in a else data['routemaps'].get(a['slug'])
     stops = route_stays(route)
     if stops:
         def name_of(ref, code):
@@ -1707,7 +1725,7 @@ def article_page(lang, data, a):
         return (f'<section id="food" class="food-section"><h2>{e(u["foodHeading"])}</h2>'
                 + (figure(country, food_photo, lang=lang) if food_photo else '') + f'<div class="food-list">{items}</div></section>')
 
-    en_guide = data['bySlug'].get(a['slug']) or a
+    en_guide = a.get('_en') or data['bySlug'].get(a['slug']) or a
 
     def travel_note():
         # A contributor's first-hand note (experience.by; the founder's diary by default), with their own photo when there is one.

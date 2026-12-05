@@ -1,0 +1,42 @@
+{
+ "stops": [
+  {
+   "id": "bogota",
+   "guide": "bogota",
+   "name": "Bogotá",
+   "at": [
+    -74.08,
+    4.62
+   ],
+   "label": "e",
+   "nights": 3
+  },
+  {
+   "id": "medellin",
+   "guide": "medellin",
+   "name": "Medellín",
+   "at": [
+    -75.58,
+    6.23
+   ],
+   "label": "w",
+   "nights": 3
+  }
+ ],
+ "legs": [
+  {
+   "mode": "flight",
+   "path": [
+    "bogota",
+    "medellin"
+   ]
+  }
+ ],
+ "legend": "se",
+ "bbox": [
+  -77.2,
+  3.75,
+  -72.8,
+  7.15
+ ]
+}
