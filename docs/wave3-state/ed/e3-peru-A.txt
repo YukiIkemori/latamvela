@@ -1,0 +1,45 @@
+Blind editor findings, Peru group A (2026-12-05).
+
+peru-10-days.json — 8.0/10
+- Places first mostly (Pachacamac, Santa Catalina, Museo Larco good). Order exceptions: day 1 opens with airport buses, day 4 with "Airport Express runs from its Miraflores stops…", day 7 with "Have breakfast at Santa Marta at 07:00".
+- Nights/hotels/budget agree (9 nights 3+3+1+1+1; Miraflores City Hotel S/300, Santa Marta S/190; Colca USD 80; flights USD 104-156; subtotals = S/6,800 = trip-cost Arequipa route S/3,330 ... plus S/70).
+- Not all-in: getting around covers only flights, airport rides, Metropolitano; app taxis to Museo Larco ("35 to 50 minutes"), historic centre and Yanahuara unpriced; section 10 "Not in the total: the ride to Pachacamac" counts a priceable ride as zero.
+- Altitude: Chivay's sleeping height (~3,600 m) never given though the plan's altitude reasoning rests on it.
+- Length over: ~3,970 words vs 3,000-3,800. Section 8 "Ceviche, picanterías…" (~300 words) repeats the six-dish food box.
+- Repeated reason: why fly rather than overnight coach explained three times (section 0, section 9, FAQ 1).
+- Food box: "Chupe de camarones … La Nueva Palomino … A long lunch on day 5" — Yanahuara is day 6.
+- Minor: "22 rooms in a building of colonial architecture" reads like hotel copy.
+Edits: 1) price the taxis (Larco, centre, Pachacamac return, Yanahuara) as "about" estimates from a local/official source, add to getting around and buffer, delete "the ride to Pachacamac" from not-included; 2) cut section 8 to ~120 words on picanterías, let the food box carry dishes (brings it under 3,800); 3) Chivay's height on day 7 in one clause; 4) overnight-coach reason in section 9 only, section 0 just "flies both ways"; 5) chupe to day 6; open day 4 with Arequipa and day 7 with the road, logistics second.
+
+transport-peru.json — 7.5/10
+- Names hotels: Airport Express stops "the Marriott opposite Larcomar … the Hotel Boulevard on Avenida José Pardo".
+- Cautions repeat: taxis three times (section 1, section 2 "the UK advises against hailing taxis in the street", section 7 "as in Lima, book taxis through your hotel or an app"); original-passport rule twice (sections 0 and 3); night travel in sections 3, 4, 7 + answer + FAQ; hedges "check with the operator the day before" (6), "ask the operator where its service is running" (8).
+- Advisories stacked in every section (UK, France, Germany, Canada several times each) — defensive.
+- Disagrees with peru-10-days on Colca→Puno: here 4M Express USD 54 13:00 from Chivay; 10-day FAQ says Puno Tours ends in Puno "for USD 30 more, arriving at about 19:00".
+- Table: Arequipa–Cusco row (19:00 to 22:30) not marked "all overnight" while the answer says coaches by day only.
+- Missing: Amazon access (Iquitos air/river only, flights to Puerto Maldonado); reaching Chivay without a tour; the Machu Picchu train ride never described (Urubamba gorge, Vistadome windows).
+- Generic lines: "On any coach, keep your passport, cards and money on you"; "Never try to pass a blockade"; "Canada advises buying insurance with a hire car".
+Edits: 1) taxi caution once in section 1; merge passport sentences; night travel in section 3 only; 2) short Amazon section (flights to Iquitos and Puerto Maldonado, airlines, times, river-only Iquitos); 3) one wording for Colca–Puno shared with the 10-day FAQ (coordinate: report the exact sentence for peru-10-days); mark Arequipa–Cusco overnight; 4) Airport Express stops by street/landmark (Larcomar / Malecón de la Reserva, Avenida José Pardo); 5) two sentences on what the Machu Picchu train shows; cut generic lines; each government only for the rule that changes a booking.
+
+money-peru.json — 7.0/10
+- Tipping promised in the description but missing (only tip-surcharge legality): restaurants, guides, Colca/Machu Picchu tours, Inca Trail porters.
+- ATM costs missing: no fees/limits by bank; nothing on declining home-currency conversion at a terminal.
+- Card advice leads with a German detail ("Girocard and V-Pay debit cards rarely or never work") in answer and FAQ 1.
+- Fake notes: "Count and check your notes at the counter" doesn't say what to check.
+- Generic paragraphs: section 2 skimming ("cover the keypad… check your statements"); section 3 "Withdraw by day, put the money away before you step outside, never accept help from a stranger".
+- Repeats: "Change only at banks or exchange houses" (answer, twice in section 4, FAQ); safe-ATM advice (answer, section 3, FAQ 2).
+- Minor: rate "of 26 November" vs trip-cost rateCheckedOn 2026-11-30.
+Edits: 1) short tipping section with customary amounts from official/operator pages; 2) ATM fees and per-withdrawal limits of BCP, BBVA, Interbank, Scotiabank + one line on declining home-currency conversion; 3) BCRP security checks for soles instead of "count and check"; 4) delete skimming paragraph and generic ATM lines; bank/exchange-house rule once in section 4; 5) Girocard/V-Pay out of the answer, one clause; lead with which networks work; align the rate date with trip-cost.
+
+health-and-safety-peru.json — 7.5/10
+- Altitude gap: rule "above 3,000 m, raising sleeping height by no more than 500 m a day" but Chivay's sleeping height never given; doesn't address the Arequipa (2,335 m) → Chivay night in peru-10-days.
+- Generic: "Keep valuables out of sight"; "hand everything over without resistance"; "Buy your own drinks and keep them in sight"; "Diarrhoea from contaminated food or water is common"; "find the safe areas marked in your lodging"; "Bring your regular medicines"; "agree a check-in routine with home".
+- Missing: tap water safety, strong sun at altitude, cold nights on the Inca Trail.
+- Hedges: "check with your tour operator" (7); "check with your operator that it is open" (8); "settle it with your clinic"; "discuss it at your travel-health appointment"; "ask your clinic about a pre-exposure course".
+- Airport warning twice (section 0 France, section 6) + answer + airport.onward.
+- US row possibly inverted: table lists "the cities of Abancay, Ayacucho, Huancavelica and Huancayo" as US Level 4 — these are often the cities the US allows its staff to visit. Re-read (the US page is blocked here; use the OSAC/state.gov mirror or another official copy if possible; otherwise drop the city list and give only what can be supported).
+- Missing advisory sentence: readers' own government may draw a wider line (rules §8).
+- Hedge: "Sabancaya … though travel there has not been restricted so far."
+Edits: 1) replace generic lines with Peru facts (tap water, UV at altitude, Inca Trail cold); 2) Chivay's height + one sentence reconciling the Colca night with the 500 m rule, matching peru-10-days; 3) fix the US row; add the "check your own government" line; 4) hedges to one clinic and one operator reference; airport warning once in section 6; 5) drop "so far" from Sabancaya.
+
+Cross-guide (report only, do not edit): peru-trip-cost contradicts itself on the Andes route (intro/duration/hotelBases say two Lima nights at the start; section 0 says three and prices three at La Casa del Viajero; first-trip says two).

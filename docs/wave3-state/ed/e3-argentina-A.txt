@@ -1,0 +1,55 @@
+Blind editor findings, Argentina group A (2026-12-05). All five within length (10d ~3,790, 7d ~3,440 — little room; transport ~2,580, money ~2,340, health ~2,530); no banned words or research narration; practical guides name no hotel.
+
+ORCHESTRATOR NOTES
+- Itinerary writer: you MAY edit content/argentina/en/argentina-trip-cost.json for one item only: its winery "November 2026 tariffs" -> "December 2026" (the tariff page shows December; the checker confirmed). For meals, either use trip-cost's mid-level choices in the itinerary text or give the itinerary its own itemised mid level; do not say "as our trip cost guide prices it" unless the figures are identical. Report every changed number.
+- Taxi prices: "about" estimates from the official Buenos Aires taxi tariff (buenosaires.gob.ar) or another official/operator page, dated; add them to getting around and the totals. Keep inside 3,800 / the 7-day range: cut filler to make room.
+- Horcones: the ARS 15,000 of Decree 2596/2026 is the general-public rate (Mendoza residents pay less). Say "ARS 15,000 (general rate)", not "for foreign visitors". mendoza.json's ARS 10,000 will be fixed in the alignment pass; do not edit it.
+- Practical writer: flight fares in transport must be the same figures first-trip-argentina gives (2 December readings); do not take new readings. Coach and ferry fares from the operator's own page, dated.
+- Altitude: both itineraries and health-and-safety should carry the same one-sentence rule for the Mendoza high-mountain day (Mendoza ~750 m to Cristo Redentor >3,800 m in one day; the TravelHealthPro rule the health guide cites). Use the figures as the sources give them.
+
+argentina-10-days — 8.0/10
+- Strong answer box; nine nights; weekdays line up with opening days. Sights described well.
+- Contradiction: day 3 says "stay on Caminito itself" after sending readers to Colón Fábrica at Pedro de Mendoza 2163, a few blocks off Caminito (health guide quotes France: "very strongly advises against straying from Caminito").
+- Taxis priced at zero: "Getting around ARS 730,000" = flights, coaches, SUBE, Wolcen car, wine bus; prescribed taxis left out (terminal to hotel x2, Pellegrini x2, La Boca both ways, Felisa).
+- Drift from trip-cost ("this same route"): Felisa bife de chorizo ARS 90,000 vs trip-cost two Felisa chicken dinners at ARS 45,000; Saigón ARS 17,000 set = trip-cost budget level (mid 19,000); winery "December 2026" vs "November 2026"; answer borrows trip-cost's total (rule 14).
+- Pulpería twice: day 2 dinner "(day 3 describes it)", day 3 evening goes again with no dish.
+- Estación 83 cannot fit (only Mendoza Saturday begins with a 20:20 landing; closes 19:00).
+- Altitude: day 6 Mendoza (~750 m) to Cristo Redentor (>3,800 m) with only "learn the symptoms".
+- ESMA directions use the Mitre line from Retiro (France: extreme vigilance there by day too).
+Edits: 1) taxi from Colón Fábrica to Caminito (or move Colón Fábrica into the taxi plan), resolve the contradiction; 2) price about 8 taxi rides (see notes); 3) meals and tariff month in line with trip-cost or own itemised mid level (see notes); 4) describe the Pulpería at its first visit, a different dish for the second dinner; 5) cut Estación 83; 6) one altitude sentence on day 6; 7) bus 130 or taxi to ESMA.
+
+argentina-7-days — 8.2/10
+- Good one-way logic; six nights; own itemised budget adds up (3,180,000 for two); two prices in the answer.
+- Same Caminito contradiction on day 3.
+- Taxis counted as zero (day 1, day 3 La Boca, day 4, to and from Felisa in Colegiales; Colegiales has no transfer advice).
+- Pulpería board price: day 1 "board … with chorizo and bondiola (ARS 60,000)"; S8 "picada pulpera … (ARS 45,000)"; food box "the Pulpería's larger one … from ARS 45,000".
+- Day 4 detour: "taxi to Terminal Pellegrini … coach to Aeroparque" for an airport 2 km from the centre.
+- Thin: Vía Civit lomito has no address or price; "Spend the morning on whatever day 4 missed" filler; only "learn the symptoms" for the altitude jump.
+- Winery tariff month differs from trip-cost.
+Edits: 1) fix the La Boca order (taxi between Colón Fábrica and Caminito); 2) taxi fares in the budget, taxi to and from Felisa; 3) one Pulpería board and one price everywhere; 4) direct taxi to Aeroparque; 5) Vía Civit address and price; replace day-7 filler with a named sight; 6) one altitude sentence; align tariff month.
+
+transport-argentina — 7.5/10
+- Strong: airport coach table, SUBE/contactless fares, arrival-ride table, Patagonia timetables, Ushuaia road legs and border hours.
+- Booking gaps: no domestic airfares ("each destination guide gives its route's typical fare"); no coach fare/operator for Buenos Aires–Mendoza, –Iguazú (–Bariloche), no booking channel; no Colonia Express / Buquebus fares; no total time/fare Mendoza–Santiago.
+- Places not described: Colonia del Sacramento; Tren a las Nubes "a bus-train-bus day" (no La Polvorilla viaduct); Tren del Fin del Mundo and Cruce Andino lakes only named.
+- Too many cautions (~12): valuables in S3 and FAQ; two taxi rules side by side (S0 "officially marked", S1 "only a radio taxi"); night crossings twice in S6; "Read the status page on the morning" repeated in FAQ.
+- Generic: "Potholes, stray animals and poorly marked speed bumps", "leave nothing inside and use guarded car parks", "customs officials can advise before you drive there".
+Edits: 1) fare column in the flight table (first-trip's figures, see notes); 2) one coach fare + operator line each for Buenos Aires–Mendoza, –Iguazú, –Bariloche; 3) Colonia ferry fares; Mendoza–Santiago coach time and fare; 4) one descriptive sentence each for Colonia, La Polvorilla, Fin del Mundo railway, Cruce Andino lakes; 5) one taxi rule; cut repeated valuables and status-page lines; 6) cut the Misiones "customs can advise" sentence.
+
+money-argentina — 7.0/10
+- Useful: $20.000 explainer, Los 36 Billares tax example, rate table, class T VAT rule, cash-discount examples, price table.
+- Central question unanswered: "slightly below the MEP dollar" four times, never a dated MEP or card rate beside Banco Nación's 1,595.
+- ATMs unquantified: "Low limits … substantial fees" five times (intro, answer, S4, two FAQs); "Online money-transfer services can be a cheaper way" names none.
+- No tipping/service section (Jordan has one); cubierto only in passing.
+- Defensive ask/check lines: "ask how many pesos you will receive", "check your card's terms", "For other card networks, ask your issuer" (Mastercard unanswered; transport says Mastercard contactless works), "ask whether a quote includes VAT", "ask for the refund cheque".
+- Generic: "Keep your card in sight", "Carry only the cash you need for the day, in a simple second purse…", "watch your surroundings".
+Edits: 1) dated MEP or card rate in the rate table, one line on what USD 100 gets by card vs a note at Banco Nación; 2) ATM limit and fee per withdrawal from one bank's page; name the money-transfer option (official page); 3) short tipping section (restaurants, cubierto, guides, taxis), sourced; 4) state the Mastercard rate rule; 5) cut generic security lines, ATM caution once in the body.
+
+health-and-safety-argentina — 7.5/10
+- Strong: four-government table with scope, named Buenos Aires areas and scams, city cautions, hospital and numbers tables, yellow fever and dengue by province, hantavirus steps.
+- Altitude section covers only Salta/Jujuy; both itineraries do the Mendoza high-mountain day (~750 m to >3,800 m) though the guide cites "avoiding going from below 1,200 m to above 3,500 m in a single day".
+- Repeats: "Retiro and Constitución at night" x3 (answer, S1, FAQ); "stay on Caminito" x3.
+- Generic: "hand over your cash and valuables without resistance", "never leave a drink unattended", "meet new acquaintances in a public place", "Avoid demonstrations", "At the beaches, watch for riptides" (no beach on any route), "use strong sun cream", "hire an experienced guide from a reputable company".
+- Missing: tap water; Iguazú health points beyond yellow fever thin.
+- Insurance FAQ "Is travel insurance compulsory? Yes." vs first-trip (declaration not yet requested until the decree's rules are issued).
+Edits: 1) Mendoza/Aconcagua altitude paragraph (the day trip, the 3,800 m point, what to do; see notes); 2) cut the generic lines listed; 3) one paragraph on tap water and food hygiene by region (sourced); 4) La Boca and Retiro advice once in the body, shorter answer and FAQ; 5) insurance FAQ worded to agree with first-trip and entry-argentina.
