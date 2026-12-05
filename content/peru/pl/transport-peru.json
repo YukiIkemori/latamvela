@@ -1,163 +1,402 @@
 {
  "lang": "pl",
  "source": "transport-peru",
- "sourceModifiedAt": "2026-11-29",
- "name": "Jak podróżować po Peru",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Jak poruszać się po Peru",
  "province": "Lima",
  "title": "Transport w Peru: lotnisko w Limie, nocne autokary i pociąg z Cusco",
- "description": "Porównaj lot z autokarem na trasie Lima–Arequipa i znajdź właściwe miejsce odjazdu autobusu lub pociągu podczas podróży z Cusco do Machu Picchu.",
- "searchIntent": "Porównaj lot z autokarem na trasie Lima–Arequipa i znajdź właściwe miejsce odjazdu autobusu lub pociągu podczas podróży z Cusco do Machu Picchu.",
- "intro": "Przed wyceną podróży Lima–Arequipa wybierz kierunek przejazdu autokarem. W przypadku Machu Picchu zacznij od godziny wejścia i cofaj się w planie przez autobus pod górę, pociąg i ewentualny odcinek drogowy z Cusco.",
- "answer": "Cruz del Sur podaje od 17 godzin 15 minut do 20 godzin z Limy do Arequipy, od 142 PEN. Z Arequipy do Limy podaje od 16 godzin 35 minut do 18 godzin 50 minut, od 132 PEN. Przy podróży do Machu Picchu wyjazd z Cusco może rozpocząć się autobusem do pociągu.",
- "duration": "Na trasę autokarową na południu zarezerwuj całą noc i czas na obu końcach przejazdu",
- "base": "Lima i Arequipa na trasę południową, Cusco lub Ollantaytambo na podróż koleją",
- "season": "Od stycznia do kwietnia PeruRail zmienia sposób obsługi Cusco.",
+ "description": "Podróżowanie po Peru: loty krajowe, autobus z lotniska w Limie i taksówki, dzienne autokary, pociągi do Machu Picchu, Święta Dolina i Puno, z cenami i czasem przejazdu.",
+ "searchIntent": "Jak poruszać się po Peru: loty krajowe, autobus z lotniska w Limie i taksówki, dzienne autokary Cruz del Sur, pociągi do Machu Picchu, Święta Dolina i droga do Puno, z cenami i czasem przejazdu.",
+ "intro": "Peru to długi kraj postawiony na sztorc. Lima leży nad Pacyfikiem, Cusco na wysokości 3399 m, a Puno powyżej 3800 m, i drogi między nimi wspinają się przez przełęcze wyższe niż 4300 m. Większość podróżnych pokonuje długie odcinki samolotem, jedzie pociągiem do Machu Picchu, a autokary zostawia na krótkie przejazdy za dnia.",
+ "answer": "Między Limą, Cusco i Arequipą leć samolotem: LATAM, SKY i JetSMART lecą około 1 godziny 15 minut, a nocą autokarem jedzie się od 17 do 24 godzin. Z lotniska w Limie Airport Express odjeżdża co godzinę od 07:00 do 22:00 i staje na czterech przystankach w Miraflores, **15 S/** od osoby przy dwóch lub więcej osobach; o innych porach weź taksówkę z oficjalnych stanowisk w hali przylotów. Do Machu Picchu kup najpierw bilet wstępu, potem pociąg: Inca Rail z Ollantaytambo zaczyna się od **62 USD** w jedną stronę. Autokary z dużych firm zostaw na przejazdy za dnia i przed lotem międzynarodowym zostaw sobie zapasową noc.",
+ "duration": "Długie odcinki pokonuj samolotem; na dzienny autokar lub przejazd z Cusco do Puno zarezerwuj cały dzień",
+ "base": "Lima dla lotów i autokarów na południowe wybrzeże; Cusco lub Ollantaytambo dla pociągów do Machu Picchu",
+ "season": "Od stycznia do kwietnia każdy kurs PeruRail do Cusco i z Cusco zaczyna się lub kończy przejazdem autobusem; Wielka Brytania wyznacza porę deszczową od listopada do maja.",
  "keywords": [
-  "Jak podróżować po Peru",
-  "podróż do Peru",
-  "transport w Peru"
+  "Jak poruszać się po Peru",
+  "podróż po Peru",
+  "transport Peru"
  ],
  "sections": [
   {
-   "title": "Jak znaleźć transport na lotnisku w Limie",
+   "title": "Loty na długich trasach",
    "paragraphs": [
-    "Airport Express Lima obsługuje cztery przystanki w Miraflores, w tym Marriott naprzeciw Larcomar i Parque Kennedy. Lima Airport Partners podaje 20 PEN za pojedynczego pasażera lub 15 PEN za osobę w ofercie dla grup od dwóch osób. Rezerwuj przez odsyłacz lotniska do Airport Express dla swojego kierunku. AeroDirecto to osobna publiczna linia autobusowa. Jeśli nocujesz poza zasięgiem przystanków, uwzględnij ostatni odcinek przy porównaniu autobusu z taksówką.",
-    "Przy późnym przylocie skorzystaj z licencjonowanej taksówki ze stanowiska za salą odbioru bagażu lub zamów odbiór przez hotel. Wielka Brytania ostrzega przed przestępcami podającymi się za taksówkarzy na lotnisku Jorge Chávez i dworcach autobusowych. qp Hotels Lima szacuje, że taksówka z lotniska do jego obiektu w Miraflores kosztuje około 45 PEN."
+    "LATAM, SKY i JetSMART latają na trasach Lima–Cusco i Lima–Arequipa, każda trwa w powietrzu około 1 godziny 15 minut; lot Lima–Juliaca, na lotnisko dla Puno i jeziora Titicaca, trwa około 1 godziny 40 minut.",
+    "Oto typowe ceny biletów w KAYAK na dwóch głównych trasach, w dolarach amerykańskich:",
+    "| Trasa | W powietrzu | Typowa cena | Linie lotnicze |\n|---|---|---|---|\n| Lima–Cusco | około 1 godz. 15 min | 89-128 USD w obie strony | LATAM, SKY, JetSMART |\n| Lima–Arequipa | około 1 godz. 15 min | 104-156 USD w obie strony, 63-114 USD w jedną stronę | LATAM, SKY, JetSMART |",
+    "Podstawowa taryfa SKY obejmuje tylko bagaż podręczny, więc zanim porównasz linie, dolicz bagaż rejestrowany. Loty do Cusco rezerwuj, gdy data wizyty w Machu Picchu jest już ustalona, i zabierz paszport: w lotach krajowych i autobusach dalekobieżnych przewożeni są tylko pasażerowie, którzy mogą go okazać; policyjne zaświadczenie o zgubionym paszporcie się nie liczy, a Cruz del Sur wpuszcza cudzoziemców na pokład wyłącznie z oryginałem, nie z kopią ani zdjęciem w telefonie. Na lotnisku w Limie do terminala mogą wejść tylko pasażerowie z biletem. Na lotnisku w Arequipie, 8 km od centrum, w głównej hali czeka ponad 80 kierowców z trzech autoryzowanych stowarzyszeń. Loty do Juliaca opisuje nasz [przewodnik po Puno](peru/puno-and-lake-titicaca)."
    ]
   },
   {
-   "title": "Wybierz kierunek przejazdu autokarem na południu",
+   "title": "Lotnisko w Limie: autobus, stanowiska taksówek i późne lądowanie",
    "paragraphs": [
-    "Strony tras Cruz del Sur podają poniższe ceny i czasy przejazdu. Cena końcowa zależy od terminu i dostępności. Autokar Cruz del Sur z Limy do Arequipy ma trzy przystanki pośrednie i kosztuje od 142 PEN. W drodze powrotnej są dwa przystanki i ceny od 132 PEN. W obu kierunkach dostępne są miejsca Evolution i Suite. W Limie skorzystaj z Terminal Javier Prado przy Avenida Javier Prado Este 1109 w La Victoria. W Arequipie jedź do Terrapuerto przy Avenida Arturo Ibáñez, pawilon B, lokale 23–27. Sprzedaż online kończy się godzinę przed odjazdem. Przyjdź na dworzec 30 minut przed odjazdem.",
-    "LATAM reklamuje lot Lima–Arequipa od 69,24 USD. Zanim porównasz go z autokarem, dolicz bagaż i dojazd na obu końcach. Lot w pierwszą stronę pozostawia pierwszy dzień na Arequipę, a autokar powrotny zastępuje jeden nocleg w hotelu. Każdy kurs autokarowy na tej trasie jedzie przez noc. Kanada zaleca unikać autobusów i autokarów nocą, Wielka Brytania w miarę możliwości unikać nocnych podróży, a Niemcy informują o sporadycznych nocnych napadach na autobusy międzymiastowe w okolicach Iki i Arequipy. Jeśli stosujesz się do tych zaleceń, wybierz lot."
+    "Lotnisko Jorge Chávez znajduje się w Callao, od 50 do 70 minut drogą od Miraflores. Airport Express Lima, oficjalny autobus lotniska, odjeżdża co godzinę od 07:00 do 22:00 i zatrzymuje się naprzeciw Larcomar przy Malecón de la Reserva, przy punkcie informacji turystycznej na Avenida José Larco przy San Martín, przy Parque Kennedy (Diagonal i Berlín) oraz na Avenida José Pardo przy Jorge Chávez. Miejsce kosztuje 20 S/ dla jednej osoby lub 15 S/ od osoby przy dwóch lub więcej osobach, z bagażem, w kasach przy wyjściach 2 i 3 albo online. W drodze powrotnej firma radzi stawić się cztery godziny przed lotem krajowym i sześć przed międzynarodowym.",
+    "O innych porach weź taksówkę z oficjalnych stanowisk w halach przylotów, prowadzonych przez Taxi Green, Taxi Directo i Taxi 365: obsługa odprowadza cię do samochodów na prywatnym parkingu, a Taxi Green liczy około 60 S/ do Miraflores. Wielka Brytania ostrzega, że na lotnisku i na dworcach autobusowych przestępcy podszywają się pod taksówkarzy i organizatorów wycieczek, i odradza łapanie taksówek na ulicy: tutaj i w każdym mieście załatwiaj sprawy wyłącznie na oficjalnych stanowiskach, przez aplikację do zamawiania przejazdów albo samochodem, który zamówi hotel. Stanowisko iPerú przy odbiorze bagażu powie ci, które firmy są bezpieczne i ile powinien kosztować kurs.",
+    "Jeśli lądujesz po 22:00 albo wylatujesz o świcie, noc przy terminalu oszczędza dwukrotne przejeżdżanie przez miasto; nasz [przewodnik po noclegach w Limie](peru/where-to-stay-lima) wymienia tamtejsze hotele."
    ]
   },
   {
-   "title": "Z Cusco sprawdź odcinek autobusowy na bilecie kolejowym",
+   "title": "Poruszanie się po Limie: Metropolitano, aplikacje i taksówki",
    "paragraphs": [
-    "W połączeniach łączonych PeruRail Expedition, Vistadome i Vistadome Observatory autobus jedzie z Wanchaq w Cusco do pociągu w Ollantaytambo lub Pachar. Od stycznia do kwietnia wszystkie połączenia PeruRail do Machu Picchu z Cusco lub do Cusco obejmują autobus i pociąg. Niektóre kursy łączą oba środki transportu przez cały rok.",
-    "Autobus Inca Rail z Cusco do Ollantaytambo odjeżdża z Avenida El Sol 843. Drugie biuro sprzedaży przewoźnika w Cusco przy Plaza de Armas sprzedaje bilety, ale nie ma tam odjazdów."
+    "Metropolitano, szybka linia autobusowa Limy, jeździ własnymi pasami od stacji Bulevar w Barranco i stacji Ricardo Palma w Miraflores do Jirón de la Unión na skraju historycznego centrum. Płać doładowywalną kartą Metropolitano albo Lima Pass; przejazd linią główną kosztuje 3,20 S/. Nasz [przewodnik po Limie](peru/lima) opisuje atrakcje na obu końcach trasy.",
+    "Taksówki nie mają taksometrów: umów cenę, zanim wsiądziesz, miej przy sobie drobne banknoty, bo kierowcy często nie mają wydać reszty, i zapłać na miejscu. Legalna taksówka ma numer rejestracyjny namalowany z przodu, z tyłu i na obu bokach, a w środku akredytację kierowcy ze zdjęciem."
    ]
   },
   {
-   "title": "Zostaw zapas między Machu Picchu Pueblo a wejściem",
+   "title": "Autokary: przejazdy za dnia z dużymi firmami",
    "paragraphs": [
-    "Pociągi kończą bieg w Machu Picchu Pueblo. PeruRail wskazuje kasę CONSETTUR przy Avenida Hermanos Ayar przed Puente Ruinas. W przewodniku podaje cenę CONSETTUR dla dorosłego z zagranicy: 12 USD w jedną stronę lub 24 USD w obie strony. Przewiduj około 30 minut na przejazd w każdym kierunku. PROMPERÚ zaleca stawić się na dworcu godzinę przed wejściem na stanowisko przy podróży z CONSETTUR lub San Antonio de Torontoy. Jeśli idziesz pieszo pod górę, zaleca wyruszyć dwie godziny przed wejściem.",
-    "PeruRail sprzedaje przejazd koleją. Bilety Expedition i Vistadome nie obejmują autobusu pod górę ani wstępu na stanowisko archeologiczne. Zabierz oddzielne potwierdzenia i rozplanuj drogę, cofając się od godziny wejścia."
+    "Niemcy radzą podróżować autobusem za dnia, jeśli to możliwe, i tylko z większymi krajowymi firmami, takimi jak Cruz del Sur, Peru Hop, Oltursa i Excluciva. Terminal Cruz del Sur w Limie znajduje się przy Avenida Javier Prado Este 1109 w La Victoria i jest czynny 24 godziny na dobę; w Arequipie firma korzysta z Terrapuerto przy Avenida Arturo Ibáñez, a w Cusco z Terminal Terrestre. Sprzedaż online kończy się godzinę przed odjazdem, a firma prosi, by stawić się 30 minut wcześniej.",
+    "Główne trasy Cruz del Sur dla podróżnych, z cenami wyjściowymi w solach:",
+    "| Trasa | Czas przejazdu | Od | Odjazdy |\n|---|---|---:|---|\n| Lima–Paracas | od 3 godz. do 4 godz. 45 min | 60 S/ | od 04:00 do 13:30 |\n| Lima–Ica | od 3 godz. 40 min do 6 godz. 5 min | 60 S/ | od 02:00 do 23:30 |\n| Lima–Arequipa | od 17 godz. 15 min do 20 godz. | 142 S/ | od 06:55 do 19:30, wszystkie nocne |\n| Arequipa–Lima | od 16 godz. 35 min do 18 godz. 50 min | 132 S/ | od 11:00 do 22:45, wszystkie nocne |\n| Arequipa–Cusco | od 10 godz. do 10 godz. 40 min | 90 S/ | od 19:00 do 22:30, wszystkie nocne |\n| Lima–Cusco | od 21 godz. 30 min do 23 godz. 45 min | 190 S/ | od 12:45 do 16:45, wszystkie nocne |",
+    "Tylko kursy na południowym wybrzeżu, do Paracas i Ica, sprawdzają się jako przejazdy dzienne. Na długich trasach, jak podaje Wielka Brytania, wypadki autobusów są częste, zwłaszcza nocą, i radzi ona unikać podróży w nocy, jeśli to możliwe, a Niemcy donoszą o nocnych napadach na autobusy międzymiastowe w okolicach Ica, Arequipy i Puno. Dlatego na trasach Lima–Arequipa, Lima–Cusco i Arequipa–Cusco leć samolotem, a do Puno dojedź za dnia, jak opisuje sekcja poniżej."
    ]
   },
   {
-   "title": "Zabezpiecz czas na ostatnią przesiadkę",
+   "title": "Z Cusco do Machu Picchu: pociągi, miejsca wsiadania i autobus pod górę",
    "paragraphs": [
-    "Blokady dróg i demonstracje mogą zakłócić podróż. Po długim przejeździe autokarem zaplanuj ostatnią noc w Limie. Po utrudnieniach potwierdź kurs u przewoźnika i nie uzależniaj dalszego lotu od optymistycznej godziny przyjazdu tego samego dnia."
+    "Żadna droga nie dochodzi do Machu Picchu Pueblo, kolejowego miasteczka pod cytadelą. Inca Rail uruchamia do sześciu pociągów dziennie z Ollantaytambo w Świętej Dolinie, pierwszy o 06:40, a przejazd trwa od 1 godziny 20 minut do 1 godziny 45 minut; ceny od 62 USD w jedną stronę w The Voyager, 79 USD w The 360° lub The Prime i 292 USD w First Class, jedynej klasie, która obejmuje autobus pod górę. Jego usługa autobusowo-kolejowa z Cusco rusza z Avenida El Sol 843 i trwa od 3 godzin 50 minut do 5 godzin 25 minut, od 75 USD. PeruRail uruchamia 15 pociągów dziennie z Ollantaytambo między 05:05 a 21:00 według rozkładu na okres od maja do grudnia 2026, w klasach Expedition, Vistadome i Vistadome Observatory, w cenach zmieniających się zależnie od daty i liczby pozostałych miejsc. Jego kursy z Cusco odjeżdżają ze stacji San Pedro naprzeciw targu, z Poroy, 20 minut stąd samochodem, albo autobusem ze stacji Wanchaq przy Avenida Pachacútec; od stycznia do kwietnia każdy kurs PeruRail do Cusco i z Cusco zaczyna się lub kończy tym autobusem.",
+    "Machu Picchu Pueblo leży nad rzeką Urubamba, tam gdzie wysokie Andy przechodzą w las amazoński, a linia kolejowa schodzi do niego Świętą Doliną: The Voyager Inca Rail i Vistadome PeruRail mają okna panoramiczne, a The 360° Inca Rail dodaje wagon obserwacyjny na wolnym powietrzu. Obie firmy pozwalają zabrać na pokład jedną torbę do 8 kg, a PeruRail ogranicza ją do 55 x 35 x 25 cm; Inca Rail przechowuje walizki na stacji Ollantaytambo, a PeruRail na swoich stacjach, bezpłatnie. Bilet zawiera numer twojego paszportu, a paszport okazujesz przy wsiadaniu; PeruRail radzi kupować bilet z miesięcznym wyprzedzeniem od kwietnia do listopada. Z centrum Cusco PeruRail podaje ceny taksówek: 5-8 S/ do San Pedro, 7-10 S/ do Wanchaq i 25-30 S/ do Poroy, zaznacza, że w Cusco działają InDriver i Uber, i prosi, by być na stacji 30 minut przed odjazdem.",
+    "Standardowe bilety kolejowe nie obejmują ani autobusu pod górę, ani wstępu. Stanowisko CONSETTUR znajduje się przy Avenida Hermanos Ayar, dwie minuty pieszo od stacji, a dorosły cudzoziemiec płaci 12 USD w jedną stronę lub 24 USD w obie za przejazd trwający od 25 do 30 minut. Stań na przystanku godzinę przed godziną wejścia albo wyrusz pieszo dwie godziny wcześniej. Pomiń drogę przez elektrownię wodną Santa Teresa: Niemcy donoszą o częstych wypadkach autobusów na jej nieutwardzonych górskich drogach i nazywają pociąg bezpieczniejszym sposobem. Nasz [przewodnik po Machu Picchu](peru/machu-picchu) opisuje bilet wstępu i trasy zwiedzania."
+   ]
+  },
+  {
+   "title": "Święta Dolina: samochód, pociąg lub colectivo",
+   "paragraphs": [
+    "Pisac leży 32 km od Cusco, Urubamba 62 km drogą przez Chinchero, około godziny jazdy, a Ollantaytambo 82 km, około 1 godziny 45 minut. Taksówka lub kierowca zamówiony przez hotel kosztuje około 50 S/ do Pisac, 50-65 S/ do Urubamby i 70-85 S/ do Ollantaytambo.",
+    "PeruRail uruchamia też pociągi z Cusco do Ollantaytambo, które kończą tam bieg i nie jadą dalej do Machu Picchu: autobus odjeżdża z Wanchaq o 05:40 na pociąg z Poroy o 06:40, który przyjeżdża o 08:22, a pociąg odjeżdża ze San Pedro o 07:30 i przyjeżdża o 10:22; wieczorny pociąg odjeżdża z Ollantaytambo o 19:08 i dociera do San Pedro o 21:52.",
+    "Colectivos, autobusy i minibusy do Pisac odjeżdżają z Calle Puputi, 15 minut od centrum Cusco, za 4-7 S/, a wspólne vany do Urubamby, Pachar i Ollantaytambo odjeżdżają z Avenida Grau. Francja odradza transport nieformalny, wymieniając taksówki współdzielone i przeładowane minibusy w złym stanie, więc wybierz taksówkę lub pociąg. Nasz [przewodnik po Świętej Dolinie](peru/sacred-valley) planuje dni i dojazd."
+   ]
+  },
+  {
+   "title": "Puno, jezioro i Boliwia za dnia",
+   "paragraphs": [
+    "Lotnisko w Juliaca leży około godziny drogi od Puno. Autoryzowane taksówki czekają przed wejściem, a prywatny transfer Puno Tours do centrum Puno kosztuje 37 USD za samochód dla maksymalnie trzech osób albo 45 USD za van dla maksymalnie sześciu.",
+    "Z Cusco, oddalonego o 389 km, dwa dzienne połączenia zamieniają przejazd w dzień zwiedzania. Autobus Ruta del Sol firmy Turismo Mer kursuje codziennie w obu kierunkach od 07:00 do 17:30, od 49 USD, z dwujęzycznym przewodnikiem, postojami przy muzeum w Pukara, na przełęczy La Raya na wysokości 4335 m, w Raqchi i Andahuaylillas oraz z lunchem w formie bufetu. Pociąg Titicaca PeruRail jedzie około 10 godzin 30 minut z posiłkami na pokładzie i przyjmuje walizkę do 23 kg; według rozkładu na okres od maja do grudnia 2026 odjeżdża ze stacji Wanchaq w Cusco w środę, piątek i niedzielę, a z Puno w poniedziałek, czwartek i sobotę, wyrusza o 07:50 i przyjeżdża o 18:20. Z Arequipy, oddalonej o 325 km, jedź przez Kanion Colca: do Chivay jest 151 km i około 3 godzin drogi z Arequipy. Dwudniowa wycieczka Puno Tours do Colca (od 80 USD) może zakończyć się w Puno zamiast w Arequipie za 30 USD więcej od osoby, wyjeżdżając z Chivay po lunchu w drugim dniu i docierając na dworzec autobusowy w Puno około 19:00; albo, po każdej wizycie w Colca, autobus turystyczny 4M Express odjeżdża z Chivay o 13:00 i dociera do centrum Puno między 19:00 a 19:45, za 54 USD.",
+    "Boliwia jest o godzinę przed Peru, a poranne autobusy Puno Tours przekraczają granicę za dnia: do Copacabana przez przejście Kasani, odjazd o 07:00 i przyjazd o 12:00 czasu boliwijskiego, za 15 USD, oraz do La Paz przez Desaguadero, odjazd o 06:00 i przyjazd o 13:00, za 40 USD. Niemcy donoszą, że strajk transportowy w Boliwii częściowo odciął autobusy z Cusco i Puno do Boliwii. Nasz [przewodnik po wjeździe](peru/entry-peru) opisuje pieczątkę wyjazdową, a [przewodnik po Puno](peru/puno-and-lake-titicaca) przejścia graniczne."
+   ]
+  },
+  {
+   "title": "Amazonia drogą powietrzną",
+   "paragraphs": [
+    "Do peruwiańskiej Amazonii dostaje się samolotem, nie samochodem. Puerto Maldonado, baza rezerwatu Tambopata, leży około 1 godziny 40 minut lotu z Limy, wobec około 36 godzin drogą lądową, a SKY lata tam zarówno z Limy, jak i z Cusco. Iquitos, nad Amazonką w regionie Loreto, to także około 1 godziny 40 minut lotu z Limy, a loty z Tarapoto i Pucallpy trwają około 50 minut; SKY lata na trasie Lima–Iquitos. Oba regiony zmieniają zalecenia zdrowotne, od żółtej febry po malarię: zanim zarezerwujesz, zajrzyj do naszego [przewodnika po zdrowiu i bezpieczeństwie](peru/health-and-safety-peru)."
+   ]
+  },
+  {
+   "title": "Jazda samochodem i gdy protest, strajk lub osuwisko zamyka drogę",
+   "paragraphs": [
+    "Twoje ważne zagraniczne prawo jazdy pozwala prowadzić do sześciu miesięcy od wjazdu, jeśli masz je przy sobie razem z paszportem, a w wynajętym aucie także kopię umowy najmu; Niemcy sugerują tłumaczenie na hiszpański, a międzynarodowe prawo jazdy liczy się tylko razem z krajowym. Mandat drogowy przychodzi jako pisemne wezwanie do zapłaty w urzędzie podatkowym SAT albo w oddziale Banco de la Nación, nigdy gotówką dla funkcjonariusza. Zachowuj każdy bilet z punktu poboru opłat: uprawnia do bezpłatnej pomocy drogowej po awarii lub wypadku. Zaplanuj każdy odcinek tak, by kończył się za dnia: Niemcy odradzają jazdę po zmroku.",
+    "Protesty mogą wybuchnąć szybko, zablokować drogi, zatrzymać pociągi, także te do Machu Picchu, i wstrzymać odprawę imigracyjną na lądowych przejściach granicznych, często bez informacji, kiedy się skończą. Niemcy zaznaczają, że strajki transportowe ogłaszane są z krótkim wyprzedzeniem.",
+    "Wielka Brytania wyznacza porę deszczową od listopada do maja, kiedy osuwiska skalne mogą odcinać drogi, szlaki piesze i linie kolejowe w regionie Cusco, w tym drogę do Santa Teresa i szlak Salkantay, i przewiduje, że El Niño przyniesie obfite deszcze i osuwiska do kwietnia 2027, głównie na północnym i środkowym wybrzeżu. SUTRAN, urząd regulujący transport drogowy, publikuje mapę zamkniętych dróg i alertów, a iPerú, oficjalna informacja turystyczna, odpowiada na pytania przez WhatsApp pod numerem +51 944 492 314. Między długim przejazdem lądowym a lotem międzynarodowym zostaw zapasową noc."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Czy autokar powrotny kosztuje tyle samo co kurs w pierwszą stronę?",
-   "a": "Przewoźnik reklamuje różne ceny początkowe dla obu kierunków. O kwocie decydują wybrane miejsce i kurs."
+   "q": "Jak dostać się z lotniska w Limie do Miraflores?",
+   "a": "Wsiądź do Airport Express Lima, który odjeżdża co godzinę od 07:00 do 22:00 i staje na czterech przystankach w Miraflores, 50 do 70 minut stąd, za 15 S/ od osoby przy dwóch lub więcej osobach albo 20 S/ dla jednej osoby. O innych porach weź taksówkę z oficjalnych stanowisk w hali przylotów; Taxi Green liczy około 60 S/."
   },
   {
-   "q": "Dokąd iść na odjazd połączenia autobusowo-kolejowego z Cusco?",
-   "a": "W przypadku Inca Rail udaj się do miejsca odjazdu przy Avenida El Sol. W PeruRail kieruj się stacją odjazdu swojego połączenia. W miasteczku zostaw czas na końcowy odcinek autobusem do stanowiska archeologicznego."
+   "q": "Lecieć czy jechać autobusem między Limą, Arequipą i Cusco?",
+   "a": "Leć. Loty trwają około 1 godziny 15 minut, a autokary Cruz del Sur jadą do Arequipy od 17 do 20 godzin, a do Cusco do 23 godzin 45 minut, wszystkie nocą. Typowy bilet w obie strony Lima–Arequipa kosztuje w KAYAK 104-156 USD, wobec 142 S/ w jedną stronę autokarem."
   },
   {
-   "q": "Czy pociąg zawiezie mnie wprost na teren Machu Picchu?",
-   "a": "Dowiezie cię do Machu Picchu Pueblo. Dalszą drogę i wstęp na stanowisko zorganizuj oddzielnie."
+   "q": "Jak dostać się z Cusco do Machu Picchu?",
+   "a": "Autobusem i pociągiem Inca Rail z Avenida El Sol 843, od 75 USD, pociągiem PeruRail ze San Pedro, Poroy lub Wanchaq albo drogą do Ollantaytambo i stamtąd pociągiem Inca Rail, od 62 USD. Autobus CONSETTUR z Machu Picchu Pueblo pod cytadelę kosztuje dorosłego cudzoziemca 12 USD w jedną stronę."
   },
   {
-   "q": "Gdzie najbezpieczniej znaleźć kierowcę?",
-   "a": "Skorzystaj z autoryzowanego stanowiska lub odbioru umówionego przed przyjazdem. Unikaj przejazdów proponowanych przez przypadkowe osoby w ogólnodostępnej hali przylotów."
+   "q": "Jak dostać się z Cusco do Puno za dnia?",
+   "a": "Autobusem Ruta del Sol firmy Turismo Mer, od 07:00 do 17:30, z postojami z przewodnikiem i lunchem, od 49 USD, albo pociągiem Titicaca PeruRail, który odjeżdża z Cusco w środę, piątek i niedzielę o 07:50 i przyjeżdża o 18:20."
+  },
+  {
+   "q": "Czy mogę prowadzić samochód w Peru na własnym prawie jazdy?",
+   "a": "Tak, do sześciu miesięcy od wjazdu, mając je przy sobie razem z paszportem. Międzynarodowe prawo jazdy liczy się tylko razem z krajowym."
+  },
+  {
+   "q": "Czy z Kanionu Colca można jechać do Puno bez wracania do Arequipy?",
+   "a": "Tak. Dwudniowa wycieczka Puno Tours do Colca może zakończyć się w Puno za 30 USD więcej od osoby, z przyjazdem około 19:00, a autobus turystyczny 4M Express odjeżdża z Chivay o 13:00 i dociera do centrum Puno między 19:00 a 19:45, za 54 USD."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Cruz del Sur · Z Limy do Arequipy",
-   "supports": "Cena początkowa na południe, przystanki, dworce, czas podróży i termin zakończenia rezerwacji według danych z 20 listopada 2026 roku."
+   "label": "Cruz del Sur · z Limy do Arequipy",
+   "supports": "Od 142 S/; od 17 godz. 15 min do 20 godz.; odjazdy od 06:55 do 19:30; trzy przystanki pośrednie; Terminal Javier Prado czynny 24 godziny na dobę; Terrapuerto Arequipa przy Av. Arturo Ibáñez, pawilon B, stanowiska 23-27; sprzedaż online kończy się godzinę przed odjazdem; stawić się na terminalu 30 minut wcześniej; zmiana kierowcy co cztery godziny."
   },
   {
-   "label": "Cruz del Sur · Z Arequipy do Limy",
-   "supports": "Cena początkowa na północ, przystanki, dworce, czas podróży i termin zakończenia rezerwacji według danych z 20 listopada 2026 roku."
+   "label": "Cruz del Sur · z Arequipy do Limy",
+   "supports": "Od 132 S/; od 16 godz. 35 min do 18 godz. 50 min; odjazdy od 11:00 do 22:45; dwa przystanki."
   },
   {
-   "label": "LATAM · Z Limy do Arequipy",
-   "supports": "Reklamowana cena początkowa w tytule strony linii na trasie Lima–Arequipa. Brak dostępności na konkretny dzień i warunków przewozu bagażu."
+   "label": "Cruz del Sur · z Arequipy do Cusco",
+   "supports": "Od 90 S/; od 10 godz. do 10 godz. 40 min; odjazdy od 19:00 do 22:30; przyjazd na Terminal Terrestre w Cusco."
   },
   {
-   "label": "PeruRail · Przejazd autobusem i pociągiem",
-   "supports": "Zasady przesiadek przy połączeniach z Cusco, sezonowość kursów i stacje, na których wsiada się do pociągu."
+   "label": "Cruz del Sur · z Limy do Cusco",
+   "supports": "Od 190 S/; od 21 godz. 30 min do 23 godz. 45 min; odjazdy od 12:45 do 16:45; trzy przystanki."
   },
   {
-   "label": "Inca Rail · Miejsca odjazdu",
-   "supports": "Początek przejazdów łączonych i różnica między biurem sprzedaży a miejscem odjazdu."
+   "label": "Cruz del Sur · z Limy do Paracas",
+   "supports": "Od 60 S/; od 3 godz. do 4 godz. 45 min; odjazdy od 04:00 do 13:30 z terminala Javier Prado."
   },
   {
-   "label": "Machu Picchu · Oficjalne obwody i trasy",
-   "supports": "Trzy obwody, dziesięć tras oraz ograniczenia dotyczące wybranych tras w wysokim sezonie."
+   "label": "Cruz del Sur · z Limy do Ica",
+   "supports": "Od 60 S/; od 3 godz. 40 min do 6 godz. 5 min; odjazdy od 02:00 do 23:30."
   },
   {
-   "label": "Brytyjskie FCDO · Bezpieczeństwo",
-   "supports": "Kradzieże uliczne, fałszywe banknoty, ryzyko związane z taksówkami i bankomatami, napaści seksualne i utrudnienia. Zalecenie unikania nocnych przejazdów autobusem w miarę możliwości."
+   "label": "Cruz del Sur · dokumenty potrzebne w podróży autobusem",
+   "supports": "Pasażerowie z zagranicy wsiadają z biletem i fizycznym oryginałem paszportu, wizy, karty cudzoziemca lub dowodu tożsamości; kopie, zdjęcia i zaświadczenia policyjne nie są przyjmowane."
   },
   {
-   "label": "qp Hotels Lima · Transfery",
-   "supports": "Szacunkowy koszt taksówki między lotniskiem a tym konkretnym hotelem."
+   "label": "Cruz del Sur · usługi i siedziba główna",
+   "supports": "Av. Javier Prado 1109, La Victoria, Lima; usługi Suite, Evolution, Confort, Confort Suite i Ica Express."
   },
   {
-   "label": "Lima Airport Partners · Autobusy lotniskowe",
-   "supports": "Przystanki w Miraflores, zwykłe i grupowe ceny Airport Express Lima oraz osobna publiczna linia autobusowa na lotnisko."
+   "label": "KAYAK · loty z Limy do Cusco",
+   "supports": "Typowe ceny biletów w obie strony 89-128 USD."
   },
   {
-   "label": "PeruRail · Pytania o pociąg i autobus do cytadeli",
-   "supports": "Zakup biletu CONSETTUR w miasteczku, orientacyjny czas podjazdu, wariant pieszy oraz wyłączenia w taryfach Expedition i Vistadome."
+   "label": "KAYAK · loty z Limy do Arequipy",
+   "supports": "Typowe ceny biletów w obie strony 104-156 USD; typowe ceny w jedną stronę 63-114 USD."
   },
   {
-   "label": "PeruRail · Przewodnik po autobusach CONSETTUR",
-   "supports": "Kasa w miasteczku i podawane przez przewoźnika kolejowego ceny autobusu dla dorosłych z zagranicy według kierunku."
+   "label": "SKY Airline · z Limy do Cusco",
+   "supports": "SKY lata na trasie Lima–Cusco; podane ceny to taryfa Basic, która obejmuje tylko bagaż podręczny."
   },
   {
-   "label": "PROMPERÚ · Dojście i dojazd do wejścia do Machu Picchu",
-   "supports": "Nazwy obu firm autobusowych i zalecany zapas czasu na autobus lub podejście piesze."
+   "label": "SKY Airline · z Limy do Arequipy",
+   "supports": "SKY lata na trasie Lima–Arequipa."
   },
   {
-   "label": "Rząd Kanady · Zalecenia dotyczące transportu w Peru",
-   "supports": "Zalecenie unikania autobusów i autokarów nocą oraz ryzyko napadu z bronią w autobusach międzymiastowych."
+   "label": "JetSMART · z Limy do Cusco",
+   "supports": "JetSMART lata na trasie Lima–Cusco."
   },
   {
-   "label": "Federalne Ministerstwo Spraw Zagranicznych Niemiec · Peru",
-   "supports": "Sporadyczne nocne napady na autobusy międzymiastowe, zwłaszcza w okolicach Iki, Arequipy i Puno."
+   "label": "JetSMART · z Limy do Arequipy",
+   "supports": "JetSMART lata na trasie Lima–Arequipa."
+  },
+  {
+   "label": "LATAM · z Limy do Arequipy",
+   "supports": "LATAM sprzedaje loty na trasie Lima–Arequipa."
+  },
+  {
+   "label": "CORPAC · godziny pracy lotniska w Cusco (27 listopada 2025)",
+   "supports": "LATAM Airlines Perú obsługuje loty na lotnisko w Cusco i z niego."
+  },
+  {
+   "label": "PROMPERÚ · przewodnik po Cusco",
+   "supports": "Lot Lima–Cusco około 1 godz. 15 min; Pisac 32 km od Cusco; Urubamba 62,3 km przez Chinchero (1 godz.); Ollantaytambo 82,2 km przez Chinchero (1 godz. 45 min)."
+  },
+  {
+   "label": "PROMPERÚ · przewodnik po Arequipie",
+   "supports": "Lot Lima–Arequipa 1 godz. 15 min."
+  },
+  {
+   "label": "PROMPERÚ · przewodnik po Puno",
+   "supports": "Puno na wysokości 3827 m; Cusco–Juliaca–Puno 389 km; Arequipa–Puno 325 km; lot Lima–Juliaca 1 godz. 40 min."
+  },
+  {
+   "label": "Lima Airport Partners · autobusy lotniskowe",
+   "supports": "Airport Express Lima to oficjalny autobus lotniska; przystanki naprzeciw Larcomar przy Malecón de la Reserva, w centrum informacji turystycznej przy Av. José Larco i San Martín, w Parku Kennedy przy Diagonal i Berlín oraz na Av. José Pardo przy Jorge Chávez; 20 S/ dla jednego pasażera, 15 S/ od osoby przy dwóch lub więcej pasażerach."
+  },
+  {
+   "label": "Airport Express Lima · rozkłady jazdy",
+   "supports": "Odjazdy z lotniska co godzinę od 07:00 do 22:00; bagaż wliczony w cenę; stawić się co najmniej cztery godziny przed lotem krajowym i sześć godzin przed lotem międzynarodowym."
+  },
+  {
+   "label": "Airport Express Lima · najczęściej zadawane pytania",
+   "supports": "Od 50 do 70 minut do Miraflores; kasy biletowe przy wyjściach 2 i 3; bilety online."
+  },
+  {
+   "label": "Lima Airport Partners · taksówki",
+   "supports": "Oficjalne stanowiska taksówek w halach przylotów krajowych i międzynarodowych; obsługa odprowadza pasażerów do kierowcy na wydzielonym parkingu na terenie lotniska; Taxi Green, Taxi Directo i Taxi 365."
+  },
+  {
+   "label": "PUCP · nota o transporcie dla Kongresu (maj 2026)",
+   "supports": "Taxi Green liczy około 60 S/ za kurs z lotniska do Miraflores."
+  },
+  {
+   "label": "ATU · opłaty za Metropolitano i kursy nocne",
+   "supports": "Opłaty za Metropolitano płacone kartą Metropolitano lub Lima Pass."
+  },
+  {
+   "label": "Líbero · opłaty za Metropolitano (maj 2026)",
+   "supports": "Opłaty ATU od 30 maja 2026: sam autobus linii głównej 3,20 S/."
+  },
+  {
+   "label": "Gmina Miraflores · Visit Miraflores",
+   "supports": "Stacje Metropolitano w Miraflores z połączeniem do centrum."
+  },
+  {
+   "label": "PROMPERÚ · transport w Peru",
+   "supports": "Taksówki w Peru nie mają taksometrów; korzystaj z bezpiecznych firm taksówkowych zamawianych telefonicznie lub przez aplikację; zagraniczne prawo jazdy ważne do sześciu miesięcy od wjazdu, wożone razem z paszportem, a w wynajętym samochodzie także z kopią umowy najmu; pociągi turystyczne Ollantaytambo–Machu Picchu (PeruRail i Inca Rail) oraz Puno–Cusco (PeruRail)."
+  },
+  {
+   "label": "Inca Rail · pociągi do Machu Picchu",
+   "supports": "Z Ollantaytambo 62 USD (The Voyager), 79 USD (The 360°, The Prime), 292 USD (First Class, która obejmuje autobus); połączenie dwuśrodkowe z Cusco od 75 USD, z Av. El Sol 843, od 3 godz. 50 min do 5 godz. 25 min; brak odjazdów z Poroy ani San Pedro; pociąg o 06:40 przyjeżdża o 08:01; autobus 25-30 minut, pieszo od 1 do 1,5 godziny; CONSETTUR około 24 USD w obie strony dla cudzoziemców. The Voyager ma okna panoramiczne; The 360° ma wagon obserwacyjny na wolnym powietrzu i bardzo szerokie okna panoramiczne."
+  },
+  {
+   "label": "Inca Rail · miejsca wsiadania",
+   "supports": "Połączenie autobusowe z Cusco z pociągiem w Ollantaytambo; punkt sprzedaży przy Plaza de Armas nie jest miejscem wsiadania."
+  },
+  {
+   "label": "PeruRail · rozkład jazdy maj-grudzień 2026",
+   "supports": "Pociągi Ollantaytambo–Machu Picchu Pueblo od 05:05; pociąg Titicaca z Cusco (Wanchaq) do Puno w środę, piątek i niedzielę oraz z Puno do Cusco w poniedziałek, czwartek i sobotę, od 07:50 do 18:20."
+  },
+  {
+   "label": "PeruRail · usługa autobusowo-kolejowa",
+   "supports": "Prywatny autobus ze stacji Wanchaq do Ollantaytambo lub Pachar, potem pociąg; niektóre kursy przez cały rok, wszystkie kursy do Cusco i z Cusco od stycznia do kwietnia."
+  },
+  {
+   "label": "PeruRail · stacje w Cusco",
+   "supports": "Stacja Wanchaq przy Av. Pachacútec; stacja San Pedro naprzeciw targu San Pedro; stacja Poroy 20 minut samochodem od Plaza de Armas."
+  },
+  {
+   "label": "PeruRail · najczęściej zadawane pytania",
+   "supports": "Bilet powiązany z paszportem lub DNI; kupować co najmniej miesiąc wcześniej od kwietnia do listopada; jedna torba do 8 kg i 115 cm sumy wymiarów (55 x 35 x 25 cm) w pociągach do Machu Picchu; jedna torba do 23 kg w PeruRail Titicaca; bezpłatne przechowalnie bagażu na stacjach; bilety Expedition i Vistadome nie obejmują autobusu pod górę ani wstępu."
+  },
+  {
+   "label": "PeruRail · samodzielne planowanie Machu Picchu",
+   "supports": "Taksówka z centrum Cusco: San Pedro 5-8 S/, Wanchaq 7-10 S/, Poroy 25-30 S/, Urubamba 50-65 S/, Ollantaytambo 70-85 S/; aplikacje takie jak InDriver lub Uber; być na stacji 30 minut przed odjazdem; stanowisko CONSETTUR przy Av. Hermanos Ayar, dwie minuty pieszo od stacji; dorosły cudzoziemiec 12 USD w jedną stronę, 24 USD w obie."
+  },
+  {
+   "label": "PeruRail · Ollantaytambo",
+   "supports": "Pociągi Cusco–Ollantaytambo: autobus z Wanchaq o 05:40, pociąg z Poroy o 06:40, przyjazd o 08:22; San Pedro o 07:30, przyjazd o 10:22; Ollantaytambo o 19:08 do San Pedro o 21:52."
+  },
+  {
+   "label": "PeruRail · Święta Dolina",
+   "supports": "Wspólne vany i autobusy z Av. Grau w Cusco do Pisac, Urubamby, Pachar i Ollantaytambo."
+  },
+  {
+   "label": "PROMPERÚ · targ w Pisac",
+   "supports": "Colectivos, autobusy i minibusy do Pisac z Calle Puputi, 15 minut od centrum Cusco, 4-7 S/; taksówka około 50 S/."
+  },
+  {
+   "label": "PROMPERÚ · dojście do wejścia na Machu Picchu",
+   "supports": "Być na przystanku autobusowym CONSETTUR lub San Antonio de Torontoy godzinę przed wejściem albo wyruszyć pieszo dwie godziny wcześniej."
+  },
+  {
+   "label": "Puno Tours · transfer z lotniska w Juliaca",
+   "supports": "Około 1 godziny do centrum Puno; 37 USD dla maksymalnie trzech osób, 45 USD dla maksymalnie sześciu."
+  },
+  {
+   "label": "Aeropuertos Andinos del Perú · lotnisko w Juliaca",
+   "supports": "Juliaca godzinę od Puno; autoryzowane taksówki na lotnisku; vany Rossy Tours między Juliaca a Puno."
+  },
+  {
+   "label": "Turismo Mer · Ruta del Sol, z Puno do Cusco",
+   "supports": "Od 49 USD; od 07:00 do 17:30 za dnia; zwiedzanie z przewodnikiem w muzeum w Pukara, na La Raya, w Raqchi i Andahuaylillas; lunch w formie bufetu."
+  },
+  {
+   "label": "PeruRail · PeruRail Titicaca",
+   "supports": "Około 10 godz. 30 min między Cusco a Puno; posiłki na pokładzie; La Raya na wysokości 4335 m."
+  },
+  {
+   "label": "4M Express · autobusy z Colca do Puno",
+   "supports": "Autobus turystyczny z Chivay o 13:00, przyjazd do centrum Puno 19:00-19:45, 54 USD."
+  },
+  {
+   "label": "Puno Tours · autobus do Copacabana",
+   "supports": "15 USD; odjazd o 07:00; około 2 godz. 45 min do Kasani; przyjazd o 12:00 czasu boliwijskiego."
+  },
+  {
+   "label": "Puno Tours · autobus bezpośredni do La Paz",
+   "supports": "40 USD; odjazd o 06:00 przez Desaguadero; przyjazd do La Paz o 13:00 czasu boliwijskiego; Boliwia jest o godzinę do przodu."
+  },
+  {
+   "label": "Aeropuertos Andinos del Perú · lotnisko w Arequipie",
+   "supports": "Lotnisko Rodríguez Ballón 8 km od centrum miasta; ponad 80 taksówkarzy z trzech stowarzyszeń w głównej hali."
+  },
+  {
+   "label": "UK FCDO · bezpieczeństwo w Peru",
+   "supports": "Fałszywi taksówkarze i organizatorzy wycieczek na lotnisku Jorge Chávez i dworcach autobusowych; nie łapać taksówek na ulicy; wypadki autobusów częste, zwłaszcza nocą, unikać podróży nocnych, jeśli to możliwe, zwłaszcza w regionach górskich i odległych; protesty zatrzymują pociągi, także do Machu Picchu, i wstrzymują odprawę imigracyjną na lądowych przejściach granicznych; niedawne protesty w Arequipie, Cusco, Puno, Madre de Dios i w historycznym centrum Limy; pora deszczowa od listopada do maja z osuwiskami skalnymi na trasach Santa Teresa i Salkantay; obfite deszcze El Niño do kwietnia 2027, zwłaszcza na północnym i środkowym wybrzeżu."
+  },
+  {
+   "label": "Rząd Kanady · zalecenia podróżne dla Peru",
+   "supports": "Unikać autobusów i autokarów w nocy; taksówki nie mają taksometrów, a kierowcy czasem nie mają wydać reszty, więc najpierw potwierdź cenę i zapłać na miejscu; pisemne mandaty drogowe płaci się w SAT lub Banco de la Nación, nie funkcjonariuszowi."
+  },
+  {
+   "label": "Niemiecki Urząd Spraw Zagranicznych · Peru",
+   "supports": "Podróże autobusem po kraju za dnia, jeśli to możliwe, z większymi krajowymi firmami autobusowymi (Cruz del Sur, Peru Hop, Oltursa, Excluciva); nocne napady na autobusy międzymiastowe w okolicach Ica, Arequipy, Puno oraz między Puerto Maldonado a Cusco; częste wypadki autobusów na drodze Santa Teresa–Hidroeléctrica, pociąg bezpieczniejszy; paszport potrzebny w lotach krajowych; terminal na lotnisku w Limie tylko z biletem; zachowywać bilety z punktów poboru opłat dla bezpłatnej pomocy; nie jeździć nocą; zalecane tłumaczenie prawa jazdy na hiszpański, międzynarodowe prawo jazdy tylko z krajowym; strajki transportowe z krótkim wyprzedzeniem; boliwijski strajk transportowy częściowo ogranicza autobusy z Cusco i Puno do Boliwii."
+  },
+  {
+   "label": "France Diplomatie · zalecenia dotyczące bezpieczeństwa w Peru",
+   "supports": "Nie spacerować wokół lotniska ani nie opuszczać jego terenu bez bezpiecznego transportu; biuro iPerú przy odbiorze bagażu doradza w sprawie bezpiecznych firm i cen; tylko oficjalne firmy taksówkowe lub aplikacje, numer rejestracyjny z przodu, z tyłu i na bokach oraz akredytacja kierowcy ze zdjęciem w środku; nie łapać taksówek na ulicy; unikać transportu nieformalnego, takiego jak taksówki współdzielone i przeładowane minibusy."
+  },
+  {
+   "label": "SUTRAN · mapa alertów drogowych",
+   "supports": "Interaktywna mapa alertów drogowych."
+  },
+  {
+   "label": "PROMPERÚ · informacja turystyczna iPerú",
+   "supports": "iPerú to bezpłatna oficjalna informacja turystyczna i usługa pomocy PROMPERÚ; WhatsApp 944 492 314."
+  },
+  {
+   "label": "Puno Tours · Kanion Colca w dwa dni",
+   "supports": "Od 80 USD od osoby; w dniu 2, po lunchu w Chivay, wycieczka może jechać dalej do Puno zamiast do Arequipy, z przyjazdem około 19:00 na dworzec autobusowy w Puno, za 30 USD więcej od osoby."
+  },
+  {
+   "label": "MINCETUR · inwentarz turystyczny, Sangalle (Colca)",
+   "supports": "Z Arequipy do Chivay 151 km, 3 godziny."
+  },
+  {
+   "label": "Puno Tours · Kanion Colca w jeden dzień",
+   "supports": "Z Arequipy do Chivay po 3 godzinach drogi."
+  },
+  {
+   "label": "PROMPERÚ · Machu Picchu",
+   "supports": "Machu Picchu leży w strefie przejściowej między wysokimi Andami a Amazonią, nad rzeką Urubamba."
+  },
+  {
+   "label": "PeruRail · Vistadome",
+   "supports": "Vistadome: w pełni panoramiczny widok."
+  },
+  {
+   "label": "PROMPERÚ · Madre de Dios",
+   "supports": "Lima–Madre de Dios samolotem około 1 godz. 40 min, autobusem lub samochodem około 36 godz.; Puerto Maldonado stolicą regionu; Rezerwat Narodowy Tambopata."
+  },
+  {
+   "label": "PROMPERÚ · Loreto",
+   "supports": "Lima–Iquitos samolotem około 1 godz. 40 min; Tarapoto–Iquitos i Pucallpa–Iquitos około 50 min samolotem; rzeka Amazonka."
+  },
+  {
+   "label": "SKY Airline · z Limy do Iquitos",
+   "supports": "SKY lata na trasie Lima–Iquitos."
+  },
+  {
+   "label": "SKY Airline · z Limy do Puerto Maldonado",
+   "supports": "SKY lata na trasie Lima–Puerto Maldonado."
+  },
+  {
+   "label": "SKY Airline · z Cusco do Puerto Maldonado",
+   "supports": "SKY lata na trasie Cusco–Puerto Maldonado."
   }
  ],
  "airport": {
-  "name": "Międzynarodowy port lotniczy Jorge Chávez",
-  "onward": "Przed wyjściem z terminalu zamów zarejestrowaną taksówkę lub umów odbiór z miejscem noclegu."
+  "name": "Międzynarodowy Port Lotniczy Jorge Chávez",
+  "onward": "Wsiądź do Airport Express Lima do Miraflores (15 S/ od osoby przy dwóch lub więcej osobach) albo weź taksówkę z oficjalnych stanowisk w hali przylotów."
  },
  "photos": {
   "transport-peru-1": {
-   "alt": "Niebieskie wagony kolejowe przy peronie w Ollantaytambo",
-   "caption": "Za peronami w Ollantaytambo wznoszą się górskie zbocza."
+   "alt": "Niebieskie wagony kolejowe obok peronu w Ollantaytambo",
+   "caption": "Za peronami w Ollantaytambo wznoszą się górskie stoki."
   },
   "transport-peru-2": {
    "alt": "Autobus Metropolitano na zadaszonej stacji w Limie",
    "caption": "Autobus Metropolitano wjeżdża na stację w Limie."
   },
   "transport-peru-3": {
-   "alt": "Długa fasada dworca kolejowego w Arequipie z arkadami",
+   "alt": "Długa fasada z arkadami dworca kolejowego w Arequipie",
    "caption": "Arkady ciągną się wzdłuż całego dworca kolejowego w Arequipie."
   },
   "transport-peru-4": {
-   "alt": "Wnętrze autobusu Metropolitano w Limie z poręczami pod sufitem i pionowymi uchwytami",
-   "caption": "Przejście w autobusie Metropolitano w Limie."
+   "alt": "Wnętrze autobusu Metropolitano w Limie z poręczami pod sufitem i słupkami",
+   "caption": "Przejście we wnętrzu autobusu Metropolitano w Limie."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet)"
  }
 }

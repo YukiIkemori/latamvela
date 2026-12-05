@@ -1,119 +1,266 @@
 {
  "lang": "pl",
  "source": "entry-peru",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-02",
  "name": "Wjazd do Peru",
  "province": "Lima",
- "title": "Wjazd do Peru: zwolnienia wizowe, ważność paszportu i granice lądowe",
- "description": "Sprawdź peruwiańską tabelę paszportów według obywatelstwa, policz dozwolony pobyt i dowiedz się, co zachować po przylocie lub przekroczeniu granicy lądowej.",
- "searchIntent": "Sprawdź peruwiańską tabelę paszportów według obywatelstwa, policz dozwolony pobyt i dowiedz się, co zachować po przylocie lub przekroczeniu granicy lądowej.",
- "intro": "Po przylocie do Limy i po przekroczeniu granicy lądowej autobusem otrzymujesz różne potwierdzenia wjazdu. Oba mają znaczenie przy wyjeździe. Przed rezerwacją sprawdź kolumnę turystyczną dla paszportu, którego użyjesz, oraz przypis przy liczbie dni.",
- "answer": "Jeśli wjeżdżasz do Peru z zagranicznym paszportem, musi on być ważny co najmniej sześć miesięcy od dnia przyjazdu. O tym, czy potrzebujesz wizy turystycznej, decyduje obywatelstwo. Po przylocie na lotnisko międzynarodowe sprawdź przyznany czas pobytu w cyfrowym rejestrze migracyjnym. Na granicy lądowej uzyskaj pieczątkę wjazdową przed opuszczeniem punktu kontroli.",
- "duration": "Przed zakupem biletu, ponownie po przyjeździe i przed upływem dozwolonego pobytu",
- "base": "Przyloty międzynarodowe do Limy lub uprawnione lądowe przejście graniczne",
- "season": "Zasady dotyczą wjazdu turystycznego przez cały rok.",
+ "title": "Wjazd do Peru: zwolnienia z wiz, ważność paszportu i przejścia lądowe",
+ "description": "Kto wjeżdża do Peru bez wizy i na jak długo, wirtualna karta TAM zamiast pieczątki, odprawa w Limie, granice lądowe i czego nie zabierzesz ze sobą.",
+ "searchIntent": "Przeczytaj tabelę paszportową Peru według obywatelstwa, policz dozwolony pobyt i dowiedz się, który dokument zachować po przylocie lub przekroczeniu granicy lądowej.",
+ "intro": "Większość odwiedzających ląduje bez wizy na Międzynarodowym porcie lotniczym Jorge Chávez w Limie i wyjeżdża bez jednej pieczątki w paszporcie. Dlatego łatwo przeoczyć dwie rzeczy: ile dni faktycznie przyznał ci funkcjonariusz imigracyjny i co należy wpisać do deklaracji celnej. Ten przewodnik opisuje, kto może przyjechać bez wizy i na jak długo, przylot na lotnisko w Limie, wirtualną Andyjską Kartę Migracyjną (TAM), która zastępuje pieczątkę, co celnicy i inspektorzy rolni wpuszczają, przejścia lądowe z Chile, Boliwii i Ekwadoru oraz czego nie możesz zabrać do domu.",
+ "answer": "Posiadacze paszportów brytyjskich, irlandzkich, państw UE, amerykańskich, kanadyjskich, australijskich i nowozelandzkich nie potrzebują wizy na wizytę turystyczną, a paszport musi być ważny co najmniej sześć miesięcy od dnia przyjazdu. Ministerstwo spraw zagranicznych Peru podaje dla wszystkich 90 dni, liczonych inaczej zależnie od paszportu. Faktyczny pobyt wyznacza funkcjonariusz, a lotniska nie stemplują już paszportów, więc po wylądowaniu pobierz swoją wirtualną kartę TAM z Migraciones i zapisz ostatni dzień pobytu. Każdy dzień przekroczenia pobytu kosztuje 0,1% peruwiańskiej jednostki podatkowej, czyli S/5,50 według wartości z 2026 roku, płatne przy wyjeździe. Na granicy lądowej zdobądź pieczątkę wjazdową, zanim pójdziesz dalej. Zgłoś gotówkę powyżej 10 000 USD (nie możesz wwozić ani wywozić więcej niż 30 000 USD) i zostaw w domu szynkę i inne produkty wieprzowe: Peru ich zakazuje.",
+ "duration": "Przed rezerwacją, przy przyjeździe i ponownie przed końcem przyznanego pobytu",
+ "base": "Międzynarodowy port lotniczy Jorge Chávez w Limie albo oficjalne lądowe przejście graniczne",
+ "season": "Dotyczy wjazdu turystycznego przez cały rok.",
  "keywords": [
   "Wjazd do Peru",
-  "podróż do Peru",
-  "wjazd do Peru"
+  "Podróż do Peru",
+  "wjazd do peru"
  ],
  "sections": [
   {
-   "title": "Przeczytaj przypis przy swoim paszporcie",
+   "title": "Kto może przyjechać bez wizy",
    "paragraphs": [
-    "Tabela MSZ dla paszportów zwykłych podaje osobno zwolnienia wizowe dla turystów, podróży tranzytowych i służbowych. Poniższe przykłady pochodzą z kolumny turystycznej. Jeśli masz inny paszport, znajdź odpowiedni wiersz i przeczytaj przypis dla danego regionu.",
-    "| Zwykłe paszporty przy podróży turystycznej | Oznaczenie pobytu bezwizowego w Peru |\n|---|---|\n| Australia, Brazylia, Kanada, Irlandia, Japonia, Nowa Zelandia, Wielka Brytania, Stany Zjednoczone | 90 dni, jedna gwiazdka |\n| Austria, Belgia, Czechy, Dania, Finlandia, Francja, Niemcy, Węgry, Włochy, Niderlandy, Norwegia, Polska, Portugalia, Rumunia, Hiszpania, Szwecja, Szwajcaria | 90 dni, trzy gwiazdki |",
-    "Jedna gwiazdka oznacza, że pobyt 90-dniowy można przedłużyć raz o taki sam okres w ciągu 365 dni od pierwszego wjazdu. Trzy gwiazdki oznaczają 90 dni w każdym okresie 180 dni liczonym od pierwszego wjazdu.",
-    "Jeśli w kolumnie turystycznej widnieje „No”, złóż wniosek o wizę w peruwiańskiej placówce konsularnej w kraju, w którym przebywasz. Na stronie wniosków MSZ wybierz placówkę, aby poznać listę dokumentów. Konsul rozpatruje każdy wniosek indywidualnie."
+    "Ministerstwo spraw zagranicznych Peru publikuje jedną tabelę zwolnień z wiz dla paszportów zwykłych. Każdy wiersz podaje liczbę dni i kod, który decyduje o sposobie ich liczenia. Dla paszportów, jakie posiada większość czytelników tego przewodnika, odpowiedź dla turystów brzmi tak:",
+    "| Paszport zwykły | Pobyt turystyczny bez wizy | Jak liczy się dni |\n|---|---|---|\n| Wielka Brytania, Irlandia, Stany Zjednoczone, Kanada, Australia, Nowa Zelandia, Japonia | 90 dni (kod 90*) | Można raz przedłużyć o taki sam okres, w ciągu 365 dni od pierwszego wjazdu |\n| Austria, Belgia, Czechy, Dania, Finlandia, Francja, Niemcy, Węgry, Włochy, Holandia, Norwegia, Polska, Portugalia, Rumunia, Hiszpania, Szwecja, Szwajcaria | 90 dni (kod 90***) | 90 dni w każdym okresie 180 dni od pierwszego wjazdu |\n| Argentyna, Boliwia, Brazylia, Chile, Kolumbia, Ekwador, Paragwaj, Urugwaj | 90 dni (kod 90*) | Można raz przedłużyć o taki sam okres, w ciągu 365 dni od pierwszego wjazdu |\n| Meksyk | 183 dni (kod 183**) | Bez możliwości przedłużenia, w ciągu 365 dni od pierwszego wjazdu |",
+    "Obywatele Chin i Indii to wyjątek, o który pytają najczęściej. Nie potrzebują wizy turystycznej, jeśli mają wizę Stanów Zjednoczonych, Kanady, Wielkiej Brytanii, Australii lub państwa strefy Schengen, ważną jeszcze co najmniej sześć miesięcy, albo stały pobyt w jednym z tych miejsc; pobyt wynosi wtedy 180 dni, bez możliwości przedłużenia. Obywatele państw Wspólnoty Andyjskiej i Mercosur mogą wjechać na dowód osobisty zamiast paszportu.",
+    "Tam, gdzie w kolumnie turystycznej widnieje „nie”, jak w przypadku Wietnamu, Pakistanu i Sri Lanki, między innymi, złóż wniosek o wizę turystyczną w peruwiańskim konsulacie w kraju, w którym przebywasz. Każdy konsulat ustala własną listę dokumentów, a komplet dokumentów nie gwarantuje wizy. Wiza turystyczna pozwala na pobyt do 183 dni w ciągu 12 miesięcy od jej wydania; mimo to funkcjonariusz imigracyjny ustala pobyt przy przyjeździe."
    ]
   },
   {
-   "title": "Sprawdź, ile dni pobytu faktycznie ci przyznano",
+   "title": "Jak długo możesz zostać i jak to sprawdzić",
    "paragraphs": [
-    "W przypadku pełnego paszportu obywatela brytyjskiego brytyjskie wytyczne podają, że zwykle przyznaje się do 90 dni w ciągu 180 dni od pierwszego wjazdu. Według tych samych wytycznych urzędnik migracyjny może przyznać do 183 dni w ciągu 365 dni. Kanada informuje posiadaczy zwykłych paszportów kanadyjskich, że bezwizowy pobyt turystyczny musi być krótszy niż 90 dni w okresie 365 dni. Wytyczne żadnego z tych państw nie gwarantują przedłużenia wspomnianego w peruwiańskiej tabeli.",
-    "Jeśli masz brytyjski paszport i planujesz pobyt na 100 dni, zapytaj Migraciones o swój plan podróży przed zakupem bezzwrotnego biletu powrotnego. Po przyjeździe sprawdź przyznany czas pobytu w wirtualnej Tarjeta Andina de Migración (TAM) w systemie Migraciones. Zaplanuj wyjazd z uwzględnieniem tej daty. Za każdy dodatkowy dzień grozi grzywna, a brytyjskie wytyczne ostrzegają również przed możliwością zatrzymania."
+    "Paszport musi być ważny co najmniej sześć miesięcy od dnia przyjazdu; przy krótszej ważności Migraciones, peruwiański urząd imigracyjny, może odmówić wjazdu i odesłać cię samolotem. Tabela podaje górną granicę. Migraciones przyznaje turystom do 183 dni, a liczbę dni ustala funkcjonariusz przy okienku. Porady brytyjskie i kanadyjskie liczą ściślej: do 90 dni w ciągu 180 dla Wielkiej Brytanii i poniżej 90 w ciągu 365 dla Kanady, więc przy długiej podróży licz dni według ostrzejszej interpretacji.",
+    "Peru przestało stemplować paszporty na lotach międzynarodowych w maju 2023 roku. Funkcjonariusz zapisuje twój wjazd cyfrowo, a Migraciones wystawia bezpłatną wirtualną Andyjską Kartę Migracyjną (Tarjeta Andina de Migración, TAM). Wyszukaj numer swojego paszportu na stronie Migraciones, wpisując tylko litery i cyfry, i pobierz kartę: pokazuje datę, godzinę i punkt twojego wjazdu oraz liczbę przyznanych dni. Trzymaj ją w telefonie razem z paszportem jako dowód legalnego wjazdu.",
+    "Jeśli potrzebujesz więcej czasu, poproś Migraciones, zanim skończy się przyznany pobyt. Kod 90* pozwala na jedno przedłużenie o taką samą długość w ciągu 365 dni od pierwszego wjazdu; kod 90*** dla paszportów UE, norweskich i szwajcarskich nie przewiduje w tabeli przedłużenia. Przekroczenie pobytu kosztuje karę w wysokości 0,1% UIT, peruwiańskiej jednostki podatkowej, za każdy dodatkowy dzień: S/5,50 dziennie według wartości z 2026 roku, S/5500, płatne przy wyjeździe. Kanada nazywa przekroczenie pobytu przestępstwem, Wielka Brytania ostrzega, że można zostać zatrzymanym, a Migraciones może nakazać ci opuszczenie kraju albo cię wydalić."
    ]
   },
   {
-   "title": "Nie odchodź z granicy lądowej bez pieczątki",
+   "title": "Lądowanie w Jorge Chávez: odprawa imigracyjna, bagaż i wyjście",
    "paragraphs": [
-    "Na granicy lądowej podejdź do kontroli migracyjnej i poproś o pieczątkę w paszporcie. Jeśli opuścisz przejście bez pieczątki, złóż przez internet wniosek o uzupełnienie wpisu. Według brytyjskich wytycznych potrzebne są dane paszportowe, dowód wjazdu, np. imienny bilet autobusowy, i pieczątka wyjazdowa z poprzedniego kraju. Bez nich, według tych wytycznych, trzeba osobiście wystąpić w Limie o nakaz wyjazdu lub wydalenia, co może uniemożliwić ponowny wjazd do Peru na lata. Zachowaj dokumenty do chwili opuszczenia Peru."
+    "Większość odwiedzających przylatuje na Międzynarodowy port lotniczy Jorge Chávez w Callao, mieście portowym Limy. Podczas odprawy imigracyjnej zagraniczni turyści ustawiają się w kolejce do okienek z obsługą: bramki elektroniczne po stronie przylotów są dla Peruwiańczyków i cudzoziemców z prawem pobytu, którzy mają paszport elektroniczny, a każdy, kto podróżuje z dziećmi, również idzie do okienka. Miej w telefonie bilet powrotny lub dalszy, pierwszą rezerwację noclegu i dowód posiadania środków: funkcjonariusze mogą o nie poprosić.",
+    "Po hali bagażowej następuje kontrola celna. Jeśli wwozisz tylko towary zwolnione z cła (wymienione niżej) i nie więcej niż 10 000 USD w gotówce, wychodzisz bez wypełniania czegokolwiek. W przeciwnym razie wypełnij cyfrową deklarację bagażową SUNAT (Declaración Jurada de Equipaje) w aplikacji Bienvenido al Perú przed kontrolą celną, a mięso, ser i inne produkty zwierzęce zanieś do biura rolniczego SENASA w hali przylotów.",
+    "Przesiadasz się w Limie między dwoma lotami międzynarodowymi? Od 7 grudnia 2025 roku obowiązuje opłata tranzytowa, TUUA de transferencia, w maksymalnej wysokości 10,05 USD za pasażera, ustalona przez OSITRAN, regulatora lotnisk. Nie jest wliczona w bilety lotnicze, więc zapłać ją na internetowej platformie Lima Airport albo w punktach płatności w terminalu. Podróże wyłącznie krajowe są z niej zwolnione.",
+    "Z lotniska wyjedziesz taksówką z oficjalnych stanowisk w hali przylotów, transferem hotelowym lub autobusem Airport Express Lima do Miraflores (S/20 dla jednej osoby, S/15 od osoby dla dwóch lub więcej); Wielka Brytania ostrzega przed fałszywymi taksówkarzami na lotnisku. Nasz [przewodnik po transporcie](peru/transport-peru) opisuje dojazd do miasta."
    ]
   },
   {
-   "title": "Osobno zgłoś pieniądze i towary",
+   "title": "Co celnicy wpuszczają bez cła",
    "paragraphs": [
-    "Przy wjeździe zgłoś gotówkę lub objęte przepisami zbywalne instrumenty finansowe o równowartości powyżej 10 000 USD. Nie wolno wwozić równowartości ponad 30 000 USD. Przy kwocie równej dokładnie 30 000 USD zgłoszenie jest obowiązkowe. Produkty roślinne i zwierzęce, takie jak mięso, kiełbasy i jajka, zgłoś przed kontrolą celną. Świeże owoce i rośliny wymagają uprzedniej zgody SENASA. Wwóz ziemi jest zabroniony."
+    "Ubrania, kosmetyki, leki i książki do własnego użytku nie wymagają zgłoszenia, a SUNAT wpuszcza bez podatku następujące rzeczy na podróżnego i na podróż:",
+    "| Przedmiot | Limit wolny od cła |\n|---|---|\n| Laptop | 1 (podróżni powyżej 7 lat) |\n| Telefony komórkowe | 2 dla dorosłych; 1 dla dzieci powyżej 7 lat |\n| Aparaty fotograficzne | 2 |\n| Tablet lub organizer elektroniczny | 1 |\n| Zewnętrzne dyski twarde | 2 |\n| Pamięci USB | 4 |\n| Napoje alkoholowe (tylko dorośli) | 3 litry |\n| Papierosy (tylko dorośli) | 20 paczek |\n| Cygara lub tytoń luzem (tylko dorośli) | 50 cygar lub 250 g |\n| Inne towary i prezenty, nie na sprzedaż | Łącznie do 500 USD |",
+    "Towary ponad ten wykaz trzeba zgłosić. Do 1000 USD płaci się stałą stawkę 12%; powyżej tej kwoty obowiązują zwykłe podatki importowe. Niezgłoszone towary są zajmowane, a odzyskasz je tylko po zapłaceniu podatku oraz kary w wysokości połowy ich wartości celnej. Odwiedzający niebędący rezydentem może przywieźć sprzęt sportowy na wyprawę przygodową bez kaucji, jakiej wymagają inne czasowe wwozy.",
+    "Zgłoś gotówkę i instrumenty na okaziciela, takie jak czeki podróżne i czeki na okaziciela, gdy razem przekraczają 10 000 USD lub równowartość w innych walutach. Nie wolno ci wwozić ani wywozić z Peru więcej niż 30 000 USD; większe kwoty muszą przejść przez bank lub inną regulowaną firmę finansową. Niezgłoszona gotówka jest zatrzymywana, z karą w wysokości 30% kwoty, a te same limity obowiązują przy wyjeździe."
    ]
   },
   {
-   "title": "Sprawdź także zasady na następnej granicy",
+   "title": "Jedzenie, rośliny i wszystko, co wyrosło",
    "paragraphs": [
-    "Przy wyjeździe z Peru wywóz bez zezwolenia rękodzieła wykonanego z części dzikich zwierząt, np. piór kondora, lub znalezisk archeologicznych może skutkować postępowaniem karnym. Jeśli wracasz do Wielkiej Brytanii, zostaw w Peru liście koki i herbatę z koki. Ich wwóz do Wielkiej Brytanii jest nielegalny. W przypadku innego celu podróży sprawdź osobno tamtejsze przepisy celne. Wymogi zdrowotne przy wjeździe także zależą od dalszego celu i miejsc odwiedzonych wcześniej."
+    "Peru chroni swoje uprawy surowymi zasadami dotyczącymi żywności w bagażu, egzekwowanymi przez SENASA, służbę zdrowia roślin i zwierząt. Można wwieźć do 1 kg przemysłowo suszonych ziół, owoców i warzyw, mielonych przypraw, zbóż i mąki każdego rodzaju. Świeże owoce i kwiaty, produkty suszone naturalnie, drewno, rośliny i żywe owady wymagają wcześniejszego zezwolenia SENASA, którego turysta rzadko ma, a gleby nie wolno wwozić w ogóle.",
+    "Każdy produkt zwierzęcy trzeba zgłosić. W opakowaniu i z etykietą możesz wwieźć do 5 kg pasteryzowanych produktów mlecznych albo jeden ser do 10 kg, do 10 kg kiełbas, do 2 kg gotowych dań w puszkach i do 1 kg miodu. Żadnego produktu wieprzowego nie wolno wwozić; zakaz ma chronić kraj przed afrykańskim pomorem świń, więc szynka, salami i chorizo zostają w domu. Dokończ posiłek z samolotu na pokładzie: SENASA konfiskuje jedzenie linii lotniczych wyniesione z samolotu."
+   ]
+  },
+  {
+   "title": "Przejście lądowe, punkt po punkcie",
+   "paragraphs": [
+    "Granice lądowe nadal stemplują paszporty, a każde przekroczenie, w obu kierunkach, odbywa się przez oficjalny punkt kontroli: niezarejestrowanego wyjazdu może się później nie udać odnotować. Sprawdź potem każde przekroczenie w wyszukiwarce TAM. Jeśli twój wjazd nie został zarejestrowany, złóż w internecie wniosek do Migraciones o uregulowanie go, z kopią biletu autobusowego lub innym dowodem podróży oraz potwierdzeniem opłaty S/35 wniesionej w Banco de la Nación (kod 07562); zapis przyjdzie e-mailem po 10 dniach roboczych. Bez dowodu, jak ostrzega Wielka Brytania, możesz potrzebować nakazu wyjazdu lub wydalenia w Limie, co może zamknąć ci wjazd do Peru na lata.",
+    "Z Chile przejście prowadzi z Arica do Tacny, 65 km i około 1 godz. 30 min drogą przez chilijską Ruta 5. Chile odprawia cię przy wyjeździe w kompleksie Chacalluta, a Peru przy wjeździe w kompleksie Santa Rosa po stronie Tacny. Sprawdź ich godziny otwarcia przed przekroczeniem w nocy.",
+    "Z Boliwii ważne są dwa przejścia. Punkt Kasani w dystrykcie Yunguyo łączy Peru z Copacabaną nad jeziorem Titicaca; Yunguyo leży 128 km od Puno, około 2 godz. 30 min drogą. Desaguadero, na południe od jeziora, to główne przejście z Boliwią, z pięcioma okienkami imigracyjnymi i dwoma kolejnymi w drodze.",
+    "Z Ekwadoru droga nadmorska przekracza międzynarodowy most z Huaquillas do Aguas Verdes, 27 km i około 30 minut na północ od Tumbes; Machala po stronie ekwadorskiej leży 97 km i około 1 godz. 30 min od Tumbes. Kontrola Peru mieści się w binarodowym centrum CEBAF Tumbes, czynnym 24 godziny na dobę; Macará, Zapotillo i Lalamor to punkty kontrolne w głębi kraju. Przekraczaj granicę tylko w oficjalnym punkcie kontrolnym: inne odcinki tej granicy mogą wciąż skrywać miny lądowe, a fałszywi taksówkarze okradali tu turystów. Ekwador żąda od podróżnych wjeżdżających z Peru drogą lądową lub rzeczną apostilowanego zaświadczenia o niekaralności z ostatnich pięciu lat, z tłumaczeniem na hiszpański; nieletni podróżujący z rodziną są zwykle zwolnieni.",
+    "Po stronie kolumbijskiej Wielka Brytania odradza wszelkie podróże poza niezbędnymi w pasie 20 km na południe od rzeki Putumayo, z wyjątkiem Amazonki i okolic trójstyku granic. Protesty w Peru mogą zamknąć drogi i bez ostrzeżenia zawiesić odprawę imigracyjną na granicach lądowych, więc zostaw zapasowy dzień przed lotem dalej z Boliwii lub Chile."
+   ]
+  },
+  {
+   "title": "W Peru paszport jedzie z tobą",
+   "paragraphs": [
+    "Noś przy sobie paszport, a przynajmniej dokument tożsamości, zawsze: policja może go zażądać i może zabrać cię na najbliższy komisariat, jeśli go nie okażesz. Loty krajowe, w tym małe samoloty nad Liniami Nazca, sprawdzają go tak jak międzynarodowe, więc zabieraj go na każdą odprawę i miej go przy sobie w autobusach.",
+    "Numer paszportu podąża za tobą także do Machu Picchu. Bilety wstępu sprzedaje się na nazwisko i numer paszportu zwiedzającego, oryginał paszportu okazuje się przy wejściu, a poprawić można, raz, tylko oczywistą literówkę w numerze paszportu; daty ani nazwiska nie można zmienić. Inca Rail prosi przy wsiadaniu o paszport lub dokument tożsamości oprócz biletu. [Przewodnik po Machu Picchu](peru/machu-picchu) wyjaśnia obwody i wejście o wyznaczonej godzinie.",
+    "Jeśli paszport zostanie zgubiony lub skradziony, twój konsulat wyda nowy albo tymczasowy dokument podróży; niektóre linie lotnicze i firmy autobusowe nie przewiozą pasażera, który ma tylko zgłoszenie na policji."
+   ]
+  },
+  {
+   "title": "Zasady zdrowotne na granicy",
+   "paragraphs": [
+    "Peru nie żąda świadectwa szczepienia przeciw żółtej febrze przy przyjeździe, ale twoja trasa może wciąż wymagać szczepionki. Amerykańskie Centra Kontroli i Zapobiegania Chorobom (CDC) zalecają ją podróżnym od dziewiątego miesiąca życia, jadącym poniżej 2300 m n.p.m. w dziesięciu regionach, wśród nich Loreto, Madre de Dios, Cusco i Puno, oraz w częściach siedmiu innych, ale nie przy podróżach ograniczonych do Limy, miasta Cusco, Szlaku Inków i Machu Picchu. Wyprawa do dżungli zmienia zalecenia, więc zgłoś się do poradni medycyny podróży z dużym wyprzedzeniem przed lotem; nasz [przewodnik po zdrowiu i bezpieczeństwie](peru/health-and-safety-peru) opisuje chorobę wysokościową."
+   ]
+  },
+  {
+   "title": "Wyjazd z Peru: bramki i to, co zostaje",
+   "paragraphs": [
+    "Dorośli z paszportem elektronicznym, którzy wjechali przez Jorge Chávez, mogą korzystać z bramek elektronicznych przy wyjeździe po wstępnej rejestracji na stronie lub w aplikacji MigraCheck Migraciones, w ciągu 48 godzin przed lotem; formularz pyta o numer lotu, następny cel podróży i powód podróży. Wszyscy inni idą do okienka z obsługą. Dzieci o statusie turystów zwykle nie potrzebują zezwolenia na podróż, ale te mieszkające w Peru potrzebują poświadczonego notarialnie upoważnienia od rodzica, który z nimi nie podróżuje.",
+    "Niektórych pamiątek nie można wywieźć. Wielka Brytania ostrzega, że możesz zostać zatrzymany i ścigany za wywóz wyrobów rękodzielniczych z piór kondora lub innych dzikich ptaków, skorup żółwi, skór zwierzęcych, kości oraz konserwowanych owadów i zwierząt morskich; sprzedaż jest nielegalna, ale takie towary trafiają na targi turystyczne w Cusco i Iquitos. Zabytków archeologicznych nie wolno wywozić z Peru bez zezwolenia. Liście koki i herbata z koki są sprzedawane w Andach wszędzie, ale ich wwóz do Wielkiej Brytanii jest nielegalny, więc dopij herbatę w Peru i sprawdź przepisy następnego kraju w sprawie wszystkiego, co kupisz."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "O jakie dokumenty można mnie poprosić po przyjeździe?",
-   "a": "Według władz Kanady celnicy mogą poprosić kanadyjskich podróżnych o bilet powrotny lub na dalszą podróż, potwierdzenie noclegu i dowód posiadania środków na pobyt."
+   "q": "Czy potrzebuję wizy do Peru jako obywatel Wielkiej Brytanii, USA lub UE?",
+   "a": "Nie. Posiadacze paszportów brytyjskich, irlandzkich, amerykańskich, kanadyjskich, australijskich, nowozelandzkich i państw UE mogą przyjechać jako turyści bez wizy, z paszportem ważnym co najmniej sześć miesięcy od przyjazdu. Tabela ministerstwa spraw zagranicznych podaje 90 dni; faktyczny pobyt ustala funkcjonariusz, a pokazuje go twoja wirtualna karta TAM."
   },
   {
-   "q": "Czy kompletny wniosek o wizę turystyczną gwarantuje jej otrzymanie?",
-   "a": "Nie. Konsul może zażądać dodatkowych dokumentów. Jeśli otrzymasz odmowę, opłata za wniosek nie podlega zwrotowi."
+   "q": "Czy na lotnisku w Limie dostanę pieczątkę w paszporcie?",
+   "a": "Nie. Przyloty i odloty drogą lotniczą są rejestrowane cyfrowo; pobierz wirtualną kartę TAM z Migraciones, aby zobaczyć datę wjazdu i przyznane dni. Granice lądowe nadal stemplują paszporty."
   },
   {
-   "q": "Co zawiera elektroniczne potwierdzenie wjazdu na lotnisku?",
-   "a": "Wirtualna karta TAM podaje dozwolony czas pobytu i potwierdza legalny wjazd. Pobierz kopię, kiedy masz jeszcze pod ręką dane przylotu."
+   "q": "Co się stanie, jeśli zostanę dłużej, niż mi pozwolono?",
+   "a": "Płacisz karę w wysokości 0,1% UIT za każdy dodatkowy dzień, S/5,50 dziennie według wartości z 2026 roku, przy wyjeździe. Kanada nazywa przekroczenie pobytu przestępstwem, a Wielka Brytania ostrzega, że można zostać zatrzymanym, więc poproś Migraciones o przedłużenie, zanim pobyt się skończy."
   },
   {
-   "q": "Kto może potwierdzić możliwość dłuższego pobytu?",
-   "a": "Zapytaj Migraciones przed końcem przyznanego pobytu. Dostępna procedura zależy od obywatelstwa i warunków, na jakich zezwolono ci na wjazd."
+   "q": "Czy muszę wypełniać formularz celny?",
+   "a": "Tylko jeśli wwozisz towary ponad limit wolny od cła, towary ograniczone, takie jak żywność, albo więcej niż 10 000 USD w gotówce. Wtedy skorzystaj z cyfrowej deklaracji bagażowej SUNAT w aplikacji Bienvenido al Perú przed kontrolą celną."
+  },
+  {
+   "q": "Czy mogę wwieźć jedzenie do Peru?",
+   "a": "Trochę. Można wwieźć do 1 kg suszonych ziół, przypraw, zbóż i suszonych owoców każdego rodzaju oraz zapakowany ser, kiełbasy i miód w granicach limitów, jeśli je zgłosisz. Produkty wieprzowe, świeże owoce bez zezwolenia SENASA i gleba są zakazane."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Migraciones · Sprawdź wirtualną kartę TAM",
-   "supports": "Oficjalna wyszukiwarka pozwalająca sprawdzić dozwolony czas pobytu i uzyskać potwierdzenie legalnego wjazdu."
+   "label": "Migraciones · sprawdź swoją wirtualną kartę TAM",
+   "supports": "Oficjalna wyszukiwarka wirtualnej karty TAM: dozwolony pobyt i dowód legalnego wjazdu."
   },
   {
-   "label": "Ministerstwo Spraw Zagranicznych Peru · Paszporty zwykłe",
-   "supports": "Zwolnienia turystyczne w tabeli paszportów zwykłych, w tym sposób liczenia dni według obywatelstwa przy oznaczeniach 90* i 90***."
+   "label": "Ministerstwo Spraw Zagranicznych Peru · paszporty zwykłe",
+   "supports": "Zwolnienia turystyczne i kody pobytu według obywatelstwa (90*, 90***, 183**, 180**), w tym warunkowe zwolnienie dla paszportów chińskich i indyjskich oraz wiersze wymagające wizy."
   },
   {
-   "label": "Migraciones · Dokumenty wymagane przy wjeździe do Peru",
-   "supports": "Minimalny pozostały okres ważności paszportu oraz wiza, gdy jest wymagana."
+   "label": "Migraciones · porady dla zagranicznych turystów przyjeżdżających do Peru",
+   "supports": "Sześć miesięcy ważności paszportu oraz odmowa wjazdu i odesłanie bez niej; wjazd na dowód osobisty dla obywateli Wspólnoty Andyjskiej i Mercosur; pobyty turystyczne do 183 dni; kara za przekroczenie pobytu 0,1% UIT dziennie; zgubione paszporty załatwia konsulat."
   },
   {
-   "label": "Brytyjskie FCDO · Wymogi wjazdowe Peru",
-   "supports": "Ważność brytyjskiego paszportu, zwykle przyznawany pobyt, cyfrowy wpis na lotnisku, pieczątka na granicy lądowej, kary za przekroczenie pobytu i towary, których nie wolno wywozić z Peru."
+   "label": "Brytyjskie MSZ (FCDO) · wymogi wjazdowe do Peru",
+   "supports": "Sześć miesięcy ważności paszportu; zwykle przyznawane 90 dni w ciągu 180 i najwyżej 183 w ciągu 365; zatrzymanie za przekroczenie pobytu; cyfrowa karta TAM na lotniskach; opłata tranzytowa w Limie nieujęta w biletach; pieczątka wjazdowa na lądzie; nakaz wyjazdu lub wydalenia w Limie i możliwy zakaz ponownego wjazdu bez dowodu wjazdu; zgubione paszporty i podróże krajowe; dzieci z peruwiańskim pobytem; limit laptopów i telefonów; towary z dzikich zwierząt i zabytki archeologiczne."
   },
   {
-   "label": "SUNAT · Gotówka i zbywalne instrumenty finansowe",
-   "supports": "Trzeba zgłosić równowartość ponad 10 000 USD. Nie wolno wwozić równowartości ponad 30 000 USD."
+   "label": "El Peruano · Migraciones o cudzoziemcach w sytuacji nieuregulowanej (12 marca 2026)",
+   "supports": "Wyszukiwarka TAM jest dostępna 24 godziny na dobę; naruszenia przepisów migracyjnych prowadzą do grzywien, przymusowego wyjazdu lub wydalenia."
   },
   {
-   "label": "SENASA · Produkty roślinne w bagażu",
-   "supports": "Produkty roślinne i zwierzęce trzeba zgłosić. O dopuszczeniu decyduje inspektor. Wwóz ziemi jest zabroniony."
+   "label": "SUNAT · gotówka i instrumenty zbywalne",
+   "supports": "Cyfrowa deklaracja bagażowa w aplikacji Bienvenido al Perú; 12% od towarów do 1000 USD; towary ograniczone; czasowy wwóz i sprzęt do sportów przygodowych; gotówka powyżej 10 000 USD zgłaszana, powyżej 30 000 USD niedozwolona."
   },
   {
-   "label": "Brytyjskie FCDO · Bezpieczeństwo",
-   "supports": "Kradzieże uliczne, fałszywe banknoty, zagrożenia przy korzystaniu z taksówek i bankomatów, napaści seksualne oraz zakłócenia podróży."
+   "label": "SENASA · produkty roślinne w bagażu",
+   "supports": "Suszone produkty roślinne do 1 kg; świeże produkty, drewno i rośliny wymagają wcześniejszego zezwolenia; gleba zakazana; produkty zwierzęce zgłaszane w biurze SENASA; limity dla zapakowanych produktów mlecznych, kiełbas, konserw i miodu; produkty wieprzowe zakazane; jedzenie z linii lotniczych konfiskowane."
   },
   {
-   "label": "Ministerstwo Spraw Zagranicznych · Wniosek o wizę turystyczną",
-   "supports": "Peruwiańskie placówki konsularne według lokalizacji, rozpatrywanie wniosków i różnica między maksymalnym pobytem na wizie a pobytem faktycznie przyznanym."
+   "label": "Brytyjskie MSZ (FCDO) · bezpieczeństwo",
+   "supports": "Noś dokument tożsamości; fałszywi taksówkarze i organizatorzy wycieczek na lotnisku oraz oficjalne stanowiska taksówek; paszport przy sobie w podróży autobusem; protesty zawieszające odprawę imigracyjną na granicach lądowych; liście koki i herbata z koki nielegalne do wwozu do Wielkiej Brytanii."
   },
   {
-   "label": "Rząd Kanady · Wjazd do Peru i wyjazd",
-   "supports": "Kanadyjskie wytyczne dotyczące ważności paszportu, zwolnienia wizowego dla turystów oraz biletu powrotnego, noclegu i środków finansowych, o które mogą pytać celnicy."
+   "label": "Ministerstwo Spraw Zagranicznych · wniosek o wizę turystyczną",
+   "supports": "Wizy turystyczne w peruwiańskim konsulacie w miejscu pobytu wnioskodawcy; indywidualna ocena i możliwe dodatkowe dokumenty; do 183 dni w ciągu 12 miesięcy od wydania; pobyt ustala urząd imigracyjny."
+  },
+  {
+   "label": "Rząd Kanady · wjazd do Peru i wyjazd",
+   "supports": "Ważność sześć miesięcy; wizyty turystyczne poniżej 90 dni na 365; można zażądać biletu powrotnego, noclegu i środków; brak pieczątek na lotniskach; pieczątka wjazdowa na lądzie; oficjalne punkty kontrolne i godziny otwarcia; przekroczenie pobytu to przestępstwo; paszport przy lotach krajowych, w tym nad Nazcą; osoby z podwójnym obywatelstwem; wymóg zaświadczenia o niekaralności w Ekwadorze przy wjeździe lądowym z Peru; świadectwo szczepienia przeciw żółtej febrze niewymagane."
+  },
+  {
+   "label": "Migraciones · pobierz swoją wirtualną kartę TAM",
+   "supports": "Stemplowanie paszportów zakończono na lotach międzynarodowych (powiązany komunikat z 26 maja 2023); wirtualna karta TAM pokazuje dane osobowe, datę, godzinę i punkt wjazdu oraz dozwolony pobyt i dowodzi legalnego wjazdu; wpisuj tylko litery i cyfry."
+  },
+  {
+   "label": "Migraciones · wstępna rejestracja i bramki elektroniczne w nowym terminalu Jorge Chávez",
+   "supports": "Wstępna rejestracja MigraCheck w ciągu 48 godzin przed lotem; bramki elektroniczne dla Peruwiańczyków i cudzoziemców z prawem pobytu z paszportem elektronicznym; podróżni z nieletnimi i cudzoziemcy bez prawa pobytu korzystają z okienek z obsługą."
+  },
+  {
+   "label": "El Peruano · bramki elektroniczne otwarte dla zagranicznych turystów przy wyjeździe (3 grudnia 2025)",
+   "supports": "Dorośli zagraniczni turyści, którzy wjechali przez Jorge Chávez z paszportem elektronicznym, mogą korzystać z bramek elektronicznych przy wyjeździe po obowiązkowej wstępnej rejestracji MigraCheck w ciągu 48 godzin, w internecie lub w aplikacji; formularz pyta o numer lotu, cel podróży i jej powód."
+  },
+  {
+   "label": "El Peruano · opłata tranzytowa w Limie za połączenia międzynarodowe (7 grudnia 2025)",
+   "supports": "Opłata tranzytowa TUUA pobierana od 7 grudnia tylko od pasażerów przesiadających się między lotami międzynarodowymi bez opuszczania terminalu; brak opłaty tranzytowej dla podróży wyłącznie krajowych; płatność w internecie i w terminalu."
+  },
+  {
+   "label": "El Peruano · wartość UIT na 2026 rok",
+   "supports": "UIT wynosi S/5500 od 1 stycznia 2026 roku (dekret najwyższy 301-2025-EF)."
+  },
+  {
+   "label": "SUNAT · deklaracja bagażowa i gotówka",
+   "supports": "Kiedy potrzebna jest deklaracja bagażowa; brak deklaracji dla towarów wolnych od podatku; gotówka powyżej 30 000 USD nie może wjechać ani wyjechać i musi przejść przez regulowane firmy; czasowe zatrzymanie i kara 30% za niezgłoszoną gotówkę."
+  },
+  {
+   "label": "SUNAT na gob.pe · towary, które możesz wwieźć bez podatku",
+   "supports": "Rzeczy osobiste; jeden laptop, dwa telefony (jeden dla osób w wieku 7–17 lat), dwa aparaty, jeden tablet, dwa dyski zewnętrzne, cztery pamięci USB; 3 litry alkoholu, 20 paczek papierosów, 50 cygar lub 250 g tytoniu dla dorosłych; inne towary i prezenty do 500 USD; niezgłoszone towary zajmowane z karą w wysokości 50% wartości celnej."
+  },
+  {
+   "label": "Brytyjskie MSZ (FCDO) · ryzyka regionalne w Peru",
+   "supports": "Zalecenia dla granicy z Kolumbią w pasie 20 km na południe od Putumayo z wyjątkami dla Amazonki i trójstyku granic; granica z Ekwadorem: tylko oficjalne punkty kontrolne, miny lądowe, fałszywi taksówkarze okradający turystów."
+  },
+  {
+   "label": "Amerykańskie CDC · zdrowie podróżnych w Peru",
+   "supports": "Szczepionka przeciw żółtej febrze niewymagana przy wjeździe; zalecana na obszarach poniżej 2300 m n.p.m. w wymienionych regionach; niezalecana w Limie, mieście Cusco, na Szlaku Inków i w Machu Picchu."
+  },
+  {
+   "label": "Ministerstwo Kultury · zasady zwiedzania Machu Picchu (RM 334-2026-MC)",
+   "supports": "Bilety na nazwisko i numer dokumentu zwiedzającego; oryginał paszportu okazywany przy zakupie i wejściu; bez zmiany daty ani posiadacza; jedna poprawka numeru paszportu przy oczywistym błędzie."
+  },
+  {
+   "label": "Inca Rail · Pytania o pociągi do Machu Picchu",
+   "supports": "Bilet i paszport lub dokument tożsamości okazywane przy wsiadaniu."
+  },
+  {
+   "label": "Lima Airport · Airport Express Lima",
+   "supports": "Cztery przystanki w Miraflores; S/20 dla jednego pasażera, S/15 od osoby dla dwóch lub więcej."
+  },
+  {
+   "label": "Lima Airport · taksówki",
+   "supports": "Stanowiska obsługi taksówek w halach przylotów krajowych i międzynarodowych."
+  },
+  {
+   "label": "Uchwała OSITRAN · opłata tranzytowa TUUA w Jorge Chávez (El Peruano, 23 listopada 2025)",
+   "supports": "Maksymalna opłata tranzytowa TUUA dla połączeń międzynarodowych: 10,05 USD za pasażera."
+  },
+  {
+   "label": "Migraciones · uregulowanie zapisu migracyjnego",
+   "supports": "Niezarejestrowany wjazd lub wyjazd regulowany na wniosek z dowodem, takim jak bilet przewozowy; opłata S/35 w Banco de la Nación, kod 07562; składanie w internecie; zapis wysyłany e-mailem po 10 dniach roboczych."
+  },
+  {
+   "label": "Migraciones · zarejestruj swój wjazd i wyjazd (8 września 2026)",
+   "supports": "Kontrola wjazdu i wyjazdu w autoryzowanych punktach jest obowiązkowa; wyjazd bez niej może uniemożliwić późniejsze zarejestrowanie wyjazdu; sprawdzaj ruchy w wyszukiwarce wirtualnej karty TAM."
+  },
+  {
+   "label": "PROMPERÚ · przewodnik turystyczny po Tacnie",
+   "supports": "Arica–Tacna: 65 km, 1 godz. 30 min."
+  },
+  {
+   "label": "Jednostka przejść granicznych Chile · kompleks Chacalluta",
+   "supports": "Kompleks Chacalluta: najbliższe miasto Tacna (Peru), dojazd chilijską Ruta 5."
+  },
+  {
+   "label": "Migraciones · godziny Santa Rosa i Chacalluta (15 marca 2024)",
+   "supports": "Kompleksy graniczne Santa Rosa (Tacna) i Chacalluta (Arica); ich godziny ustalane umownie i zmieniane z czasem."
+  },
+  {
+   "label": "Migraciones · punkt Kasani ponownie otwarty (4 sierpnia 2024)",
+   "supports": "Punkt Kasani w dystrykcie Yunguyo łączy Peru z Copacabaną; Migraciones kontroluje także w CEBAF Desaguadero oraz w punktach Desaguadero, Tilali i Carancas."
+  },
+  {
+   "label": "PROMPERÚ · przewodnik turystyczny po Puno",
+   "supports": "Puno–Yunguyo: 128 km, 2 godz. 30 min."
+  },
+  {
+   "label": "El Peruano · Migraciones w Desaguadero (30 marca 2026)",
+   "supports": "Desaguadero to główne przejście graniczne z Boliwią; pięć okienek w punkcie Desaguadero, dwa kolejne w trakcie dodawania."
+  },
+  {
+   "label": "PROMPERÚ · przewodnik turystyczny po Tumbes",
+   "supports": "Aguas Verdes 27 km (30 min) na północ od Tumbes, połączone z Huaquillas (Ekwador) międzynarodowym mostem; Machala–Tumbes 97,1 km, 1 godz. 30 min."
+  },
+  {
+   "label": "Migraciones · oświadczenie 009-2026 w sprawie CEBAF Tumbes (16 września 2026)",
+   "supports": "Kontrola migracyjna w binarodowym centrum CEBAF Tumbes działa 24 godziny na dobę."
+  },
+  {
+   "label": "Brytyjskie MSZ (FCDO) · wymogi wjazdowe do Ekwadoru",
+   "supports": "Punkty kontrolne Huaquillas, Macará, Zapotillo i Lalamor na granicy z Peru otwarte dla podróżnych międzynarodowych."
   }
  ],
  "airport": {
   "name": "Międzynarodowy port lotniczy Jorge Chávez",
-  "onward": "Przed wyjściem z terminalu zamów zarejestrowaną taksówkę lub umów odbiór z miejscem noclegu."
+  "onward": "Weź taksówkę z oficjalnych stanowisk w hali przylotów, transfer hotelowy lub autobus Airport Express Lima do Miraflores."
  },
  "photos": {
   "entry-peru-1": {
@@ -121,23 +268,21 @@
    "caption": "Tablica powitalna po peruwiańskiej stronie Desaguadero."
   },
   "entry-peru-2": {
-   "alt": "Samochody przed nowym terminalem międzynarodowego portu lotniczego Jorge Chávez",
-   "caption": "Front terminalu międzynarodowego portu lotniczego Jorge Chávez."
+   "alt": "Samochody przed nowym terminalem Międzynarodowego portu lotniczego Jorge Chávez",
+   "caption": "Front terminalu Międzynarodowego portu lotniczego Jorge Chávez."
   },
   "entry-peru-3": {
-   "alt": "Stanowiska odprawy i barierki wyznaczające kolejkę na lotnisku w Cusco",
-   "caption": "Odprawa w międzynarodowym porcie lotniczym Alejandro Velasco Astete w Cusco."
+   "alt": "Stanowiska odprawy i barierki kolejkowe na lotnisku w Cusco",
+   "caption": "Odprawa na Międzynarodowym porcie lotniczym Alejandro Velasco Astete w Cusco."
   },
   "entry-peru-4": {
    "alt": "Żurawie portowe i stosy kontenerów w porcie Callao",
-   "caption": "Port kontenerowy w Callao na peruwiańskim wybrzeżu Pacyfiku."
+   "caption": "Port kontenerowy w Callao na pacyficznym wybrzeżu Peru."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet)"
  }
 }
