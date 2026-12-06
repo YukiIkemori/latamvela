@@ -1,143 +1,290 @@
 {
  "lang": "es",
  "source": "entry-peru",
- "sourceModifiedAt": "2026-11-29",
- "name": "Entrada a Perú",
+ "sourceModifiedAt": "2026-12-02",
+ "name": "Entrar en Perú",
  "province": "Lima",
  "title": "Entrada a Perú: exención de visado, vigencia del pasaporte y pasos fronterizos",
- "description": "Consulta la tabla de pasaportes por nacionalidad, calcula tu estancia autorizada y comprueba qué justificante guardar si llegas en avión o entras por tierra.",
- "searchIntent": "Consulta la tabla de pasaportes por nacionalidad, calcula tu estancia autorizada y comprueba qué justificante guardar si llegas en avión o entras por tierra.",
- "intro": "Un vuelo a Lima y un autobús que cruza una frontera terrestre dejan constancias distintas de tu llegada. Ambas son importantes a la salida. Antes de reservar, lee la columna de turismo correspondiente al pasaporte que vas a usar y la nota que acompaña al número de días.",
- "answer": "Si entras a Perú con un pasaporte extranjero, debe tener una vigencia mínima de seis meses desde tu llegada. La obligación de obtener un visado de turismo depende de tu nacionalidad. Si llegas a un aeropuerto internacional, consulta en tu registro migratorio digital la estancia que te han concedido. Si entras por tierra, pide el sello de entrada antes de abandonar el puesto fronterizo.",
- "duration": "Antes de comprar los billetes, de nuevo al llegar y antes de que venza la estancia autorizada",
- "base": "Llegadas internacionales a Lima o un puesto fronterizo terrestre autorizado",
- "season": "Se aplica a las entradas por turismo durante todo el año.",
+ "description": "Quién entra en Perú sin visado y por cuántos días, la TAM virtual que sustituye al sello, la aduana del aeropuerto de Lima, las fronteras terrestres y qué dejar atrás.",
+ "searchIntent": "Consulta la tabla de pasaportes de Perú por nacionalidad, cuenta la estancia permitida y sabe qué justificante guardar si llegas en avión o cruzas una frontera terrestre.",
+ "intro": "La mayoría de los visitantes aterriza en el Aeropuerto Internacional Jorge Chávez de Lima sin visado y vuelve a salir sin un solo sello en el pasaporte. Eso hace que sea fácil pasar por alto dos cosas: cuántos días te concedió realmente el oficial de inmigración y qué debe ir en la declaración de aduanas. Esta guía explica quién puede visitar el país sin visado y por cuánto tiempo, la llegada al aeropuerto de Lima, la Tarjeta Andina de Migración (TAM) virtual que sustituye al sello, qué dejan pasar la aduana y los inspectores agrarios, los pasos terrestres desde Chile, Bolivia y Ecuador, y qué no puedes llevarte a casa.",
+ "answer": "Los titulares de pasaportes británicos, irlandeses, de la UE, estadounidenses, canadienses, australianos y neozelandeses no necesitan visado para una visita turística, y el pasaporte debe tener una vigencia de al menos seis meses desde el día de tu llegada. El Ministerio de Relaciones Exteriores de Perú indica 90 días para todos ellos, contados de forma distinta según el pasaporte. El oficial fija la estancia que realmente recibes y los aeropuertos ya no sellan los pasaportes, así que descarga tu TAM virtual de Migraciones después de aterrizar y anota el último día. Cada día de exceso cuesta el 0,1% de la unidad impositiva de Perú, S/5,50 al valor de 2026, que se paga al salir. En una frontera terrestre, consigue el sello de entrada antes de seguir caminando. Declara el efectivo superior a US$10 000 (no puedes llevar más de US$30 000 al entrar ni al salir) y deja en casa el jamón y otros productos de cerdo: Perú los prohíbe.",
+ "duration": "Antes de reservar, a la llegada y de nuevo antes de que termine tu estancia autorizada",
+ "base": "Aeropuerto Internacional Jorge Chávez de Lima, o un puesto fronterizo terrestre oficial",
+ "season": "Se aplica a la entrada turística durante todo el año.",
  "keywords": [
-  "Entrada a Perú",
+  "entrar en Perú",
   "viajar a Perú",
-  "requisitos de entrada a Perú"
+  "entrada a Perú"
  ],
  "sections": [
   {
-   "title": "Lee la nota al pie que corresponde a tu pasaporte",
+   "title": "Quién puede visitar el país sin visado",
    "paragraphs": [
-    "La tabla de pasaportes ordinarios del Ministerio de Relaciones Exteriores distingue entre exenciones por turismo, tránsito y negocios. Los siguientes ejemplos corresponden a la columna de turismo. Si tienes otro pasaporte, busca su fila y lee la nota al pie para esa región.",
-    "| País del pasaporte ordinario para turismo | Clave de estancia sin visado en Perú |\n|---|---|\n| Australia, Brasil, Canadá, Irlanda, Japón, Nueva Zelanda, Reino Unido y Estados Unidos | 90 días, un asterisco |\n| Alemania, Austria, Bélgica, Chequia, Dinamarca, España, Finlandia, Francia, Hungría, Italia, Noruega, Países Bajos, Polonia, Portugal, Rumanía, Suecia y Suiza | 90 días, tres asteriscos |",
-    "Un asterisco significa que los 90 días pueden prorrogarse una sola vez por otro periodo igual, dentro de los 365 días siguientes a la primera entrada. Tres asteriscos significan 90 días en cada periodo de 180 días a partir de la primera entrada.",
-    "Si en la columna de turismo figura «No», solicita un visado en una oficina consular peruana del país donde te encuentres. Selecciona la oficina en la página de solicitudes del ministerio para ver la lista de documentos. El cónsul decide sobre cada solicitud individualmente."
+    "El Ministerio de Relaciones Exteriores de Perú publica una única tabla de exenciones de visado para los pasaportes ordinarios. Cada fila indica un número de días y un código que decide cómo se cuentan. Para los pasaportes que lleva la mayoría de los lectores de esta guía, la respuesta turística es sí:",
+    "| Pasaporte ordinario | Estancia turística sin visado | Cómo se cuentan los días |\n|---|---|---|\n| Reino Unido, Irlanda, Estados Unidos, Canadá, Australia, Nueva Zelanda, Japón | 90 días (código 90*) | Prorrogable una vez por el mismo periodo, dentro de los 365 días desde la primera entrada |\n| Alemania, Austria, Bélgica, Chequia, Dinamarca, España, Finlandia, Francia, Hungría, Italia, Noruega, los Países Bajos, Polonia, Portugal, Rumanía, Suecia, Suiza | 90 días (código 90***) | 90 días en cada periodo de 180 días desde la primera entrada |\n| Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Uruguay | 90 días (código 90*) | Prorrogable una vez por el mismo periodo, dentro de los 365 días desde la primera entrada |\n| México | 183 días (código 183**) | No prorrogable, dentro de los 365 días desde la primera entrada |",
+    "Los ciudadanos chinos e indios son la excepción por la que más se pregunta. No necesitan visado de turismo si tienen un visado de Estados Unidos, Canadá, el Reino Unido, Australia o un Estado Schengen con al menos seis meses de vigencia restante, o la residencia permanente en uno de esos lugares; la estancia es entonces de 180 días, no prorrogables. Los ciudadanos de los países de la Comunidad Andina y del Mercosur pueden entrar con su documento nacional de identidad en lugar de un pasaporte.",
+    "Donde la columna de turismo dice que no, como ocurre con Vietnam, Pakistán y Sri Lanka, entre otros, solicita un visado de turismo en el consulado de Perú del país donde te encuentres. Cada consulado fija su propia lista de documentos, y un expediente completo no garantiza el visado. Un visado de turismo permite hasta 183 días dentro de los 12 meses posteriores a su emisión; el oficial de inmigración sigue fijando la estancia a la llegada."
    ]
   },
   {
-   "title": "Comprueba la estancia que te han concedido",
+   "title": "Cuánto tiempo puedes quedarte y cómo comprobarlo",
    "paragraphs": [
-    "Para el pasaporte de ciudadano británico de pleno derecho, las autoridades británicas indican que lo habitual es una autorización de hasta 90 días en un periodo de 180, contado desde la primera entrada. Según el Reino Unido, los funcionarios de inmigración pueden conceder hasta 183 días en un periodo de 365. Canadá indica a los titulares de pasaportes canadienses ordinarios que sus visitas turísticas sin visado deben durar menos de 90 días por periodo de 365 días. Ninguno de los dos países garantiza la prórroga que menciona la tabla peruana.",
-    "Si viajas con pasaporte británico y prevés quedarte 100 días, consulta tu itinerario con Migraciones antes de pagar un billete de vuelta no reembolsable. Al llegar, comprueba cuánto tiempo puedes quedarte en la Tarjeta Andina de Migración (TAM) virtual de Migraciones. Organiza la salida en función de esa fecha. Por cada día de exceso se cobra una multa, y las autoridades británicas advierten que podrían detenerte."
+    "Tu pasaporte debe tener una vigencia de al menos seis meses desde el día de tu llegada; con menos, Migraciones, la autoridad de inmigración de Perú, puede denegarte la entrada y devolverte en un avión. La tabla es un tope. Migraciones concede a los turistas hasta 183 días, y el oficial decide el número en el mostrador. Los consejos británicos y canadienses cuentan de forma más estricta, hasta 90 días en 180 para el Reino Unido y menos de 90 en 365 para Canadá, así que en un viaje largo cuenta tus días según la lectura más estricta.",
+    "Perú dejó de sellar los pasaportes en los vuelos internacionales en mayo de 2023. En su lugar, el oficial registra tu entrada de forma digital y Migraciones emite una Tarjeta Andina de Migración (TAM) virtual gratuita. Busca tu número de pasaporte en el sitio web de Migraciones, solo con letras y cifras, y descarga la tarjeta: muestra la fecha, la hora y el puesto de tu entrada y el número de días que te concedieron. Guárdala en el teléfono junto con el pasaporte como prueba de entrada legal.",
+    "Si necesitas más tiempo, pídelo a Migraciones antes de que termine la estancia concedida. El código 90* permite una prórroga de la misma duración dentro de los 365 días desde la primera entrada; el código 90*** de los pasaportes de la UE, noruegos y suizos no tiene prórroga en la tabla. Quedarse más tiempo cuesta una multa del 0,1% de la UIT, la unidad impositiva de Perú, por cada día de más: S/5,50 al día al valor de 2026 de S/5500, que se paga al salir. Canadá considera el exceso de estancia un delito, el Reino Unido dice que podrías ser detenido, y Migraciones puede ordenarte salir del país o expulsarte."
    ]
   },
   {
-   "title": "Sal del paso fronterizo con el sello de entrada",
+   "title": "Aterrizar en el Jorge Chávez: inmigración, equipaje y la salida",
    "paragraphs": [
-    "Si entras por tierra, acude al puesto de control migratorio para que te sellen el pasaporte. Si sales del puesto sin el sello, solicita por internet el registro de entrada que falta. Las autoridades británicas enumeran los datos del pasaporte, una prueba de entrada como un billete de autobús a tu nombre y el sello de salida del país anterior. Según el Reino Unido, si no tienes esos documentos deberás solicitar en persona en Lima una orden de salida o expulsión, que podría impedirte volver a entrar a Perú durante años. Conserva esos comprobantes hasta que hayas salido del país."
+    "La mayoría de los visitantes llega al Aeropuerto Internacional Jorge Chávez, en el Callao, la ciudad portuaria de Lima. En inmigración, los turistas extranjeros hacen cola en los mostradores atendidos por personal: las puertas electrónicas del lado de llegadas son para peruanos y residentes extranjeros con pasaporte electrónico, y quien viaje con niños también va a un mostrador. Ten en el teléfono un billete de vuelta o de continuación del viaje, tu primera reserva y una prueba de fondos: los oficiales pueden pedirlos.",
+    "Después de la sala de equipajes viene la aduana. Si solo llevas artículos libres de impuestos (indicados más abajo) y no más de US$10 000 en efectivo, sales sin rellenar nada. En caso contrario, completa la declaración digital de equipaje de la SUNAT (Declaración Jurada de Equipaje) en la aplicación Bienvenido al Perú antes del control de aduanas, y lleva la carne, el queso u otros productos de origen animal a la oficina agraria del SENASA en la sala de llegadas.",
+    "¿Haces escala en Lima entre dos vuelos internacionales? Desde el 7 de diciembre de 2025 se aplica una tarifa de transferencia, la TUUA de transferencia, de un máximo de USD 10,05 por pasajero fijado por OSITRAN, el regulador de los aeropuertos. No está incluida en los billetes de avión, así que págala en la plataforma en línea del Aeropuerto de Lima o en los puntos de pago de la terminal. Los viajes exclusivamente nacionales están exentos.",
+    "Sal en un taxi de los mostradores oficiales de la sala de llegadas, con el traslado de tu hotel o en el autobús Airport Express Lima a Miraflores (S/20 si viajas solo, S/15 por persona si son dos o más); el Reino Unido advierte de falsos taxistas en el aeropuerto. Nuestra [guía de transporte](peru/transport-peru) explica el trayecto hasta la ciudad."
    ]
   },
   {
-   "title": "Distingue entre dinero y mercancías en la declaración",
+   "title": "Qué deja pasar la aduana sin pagar derechos",
    "paragraphs": [
-    "Al llegar, declara el efectivo o los instrumentos negociables sujetos a declaración si superan el equivalente a US$10.000. No puedes ingresar más del equivalente a US$30.000. Si llevas exactamente US$30.000, debes declararlos. Declara los productos de origen vegetal y animal, como carne, embutidos y huevos, antes de la inspección aduanera. La fruta fresca y las plantas requieren autorización previa de SENASA. No se permite ingresar tierra."
+    "La ropa, los artículos de aseo, los medicamentos y los libros para uso propio no necesitan declaración, y la SUNAT deja entrar sin impuestos lo siguiente por viajero y viaje:",
+    "| Artículo | Cantidad libre de derechos |\n|---|---|\n| Portátil | 1 (viajeros mayores de 7 años) |\n| Teléfonos móviles | 2 para adultos; 1 para niños mayores de 7 años |\n| Cámaras | 2 |\n| Tableta o agenda electrónica | 1 |\n| Discos duros externos | 2 |\n| Memorias USB | 4 |\n| Bebidas alcohólicas (solo adultos) | 3 litros |\n| Cigarrillos (solo adultos) | 20 cajetillas |\n| Puros o tabaco suelto (solo adultos) | 50 puros o 250 g |\n| Otros bienes y regalos, no destinados a la venta | Hasta US$500 en total |",
+    "Los bienes que superen esa lista deben declararse. Hasta US$1000 pagan un 12% fijo; por encima de esa cifra se aplican los impuestos de importación normales. Los bienes no declarados se incautan, y solo los recuperas pagando el impuesto más una multa equivalente a la mitad de su valor en aduana. Un visitante no residente puede traer equipo deportivo para viajes de aventura sin el depósito que exigen otras importaciones temporales.",
+    "Declara el efectivo y los instrumentos al portador, como los cheques de viajero y los cheques al portador, cuando sumen más de US$10 000 o el equivalente en otras monedas. No puedes llevar más de US$30 000 al entrar en Perú ni al salir; las sumas mayores deben pasar por un banco u otra empresa financiera regulada. El efectivo no declarado se retiene, con una sanción del 30% del importe, y los mismos límites se aplican al salir."
    ]
   },
   {
-   "title": "Consulta también las normas de la próxima frontera",
+   "title": "Alimentos, plantas y todo lo que haya crecido",
    "paragraphs": [
-    "Al salir de Perú, pueden procesarte si llevas sin autorización artesanías elaboradas con partes de animales silvestres, como plumas de cóndor, o piezas arqueológicas. Si regresas al Reino Unido, deja en Perú las hojas de coca y el mate de coca: es ilegal importarlos al Reino Unido. Si vas a otro destino, consulta sus normas aduaneras por separado. Los requisitos sanitarios de entrada también varían según el destino y los lugares por los que hayas viajado."
+    "Perú protege sus cultivos con normas estrictas sobre los alimentos en el equipaje, que aplica el SENASA, el servicio de sanidad agraria. Puede entrar hasta 1 kg de cada uno de estos productos: hierbas secadas industrialmente, frutas y verduras, especias molidas, cereales y harinas. La fruta fresca y las flores, los productos secados de forma natural, la madera, las plantas y los insectos vivos necesitan una autorización previa del SENASA, que un visitante rara vez tiene, y la tierra no puede entrar en absoluto.",
+    "Todo producto de origen animal debe declararse. Envasados y etiquetados, puedes traer hasta 5 kg de lácteos pasteurizados o un único queso de hasta 10 kg, hasta 10 kg de embutidos, hasta 2 kg de platos preparados en conserva y hasta 1 kg de miel. No puede entrar ningún producto de cerdo de ningún tipo, una prohibición destinada a mantener fuera la peste porcina africana, así que el jamón, el salami y el chorizo se quedan en casa. Termina la comida del vuelo a bordo: el SENASA confisca la comida de la aerolínea que se saque del avión."
+   ]
+  },
+  {
+   "title": "Cruzar una frontera terrestre, puesto por puesto",
+   "paragraphs": [
+    "Las fronteras terrestres siguen sellando los pasaportes, y todo cruce, de entrada o de salida, pasa por un puesto de control oficial: una salida que nunca se registró puede no poder registrarse después. Comprueba cada cruce más tarde en la consulta de la TAM. Si tu entrada nunca se registró, solicita en línea a Migraciones su regularización, con una copia de tu billete de autobús u otra prueba del viaje y el recibo de la tasa de S/35 pagada en el Banco de la Nación (código 07562); el registro llega por correo electrónico después de 10 días hábiles. Sin pruebas, el Reino Unido dice que podrías necesitar una orden de salida o de expulsión en Lima, que puede prohibirte la entrada a Perú durante años.",
+    "Desde Chile, el cruce es de Arica a Tacna, a 65 km y unas 1 h 30 por carretera por la Ruta 5 de Chile. Chile te da la salida en su complejo de Chacalluta y Perú te registra la entrada en el complejo de Santa Rosa, en el lado de Tacna. Comprueba sus horarios antes de un cruce nocturno.",
+    "Desde Bolivia importan dos cruces. El puesto de Kasani, en el distrito de Yunguyo, une Perú con Copacabana, en el lago Titicaca; Yunguyo está a 128 km de Puno, a unas 2 h 30 por carretera. Desaguadero, al sur del lago, es el principal cruce con Bolivia, con cinco mostradores de inmigración y dos más en camino.",
+    "Desde Ecuador, la carretera de la costa cruza el puente internacional de Huaquillas a Aguas Verdes, a 27 km y unos 30 minutos al norte de Tumbes; Machala, en el lado ecuatoriano, está a 97 km y unas 1 h 30 de Tumbes. El control de Perú está en el centro binacional CEBAF Tumbes, abierto las 24 horas del día; Macará, Zapotillo y Lalamor son los puestos de control del interior. Cruza solo por un puesto de control oficial: otros tramos de esta frontera pueden tener aún minas terrestres, y falsos taxistas han robado a turistas aquí. Ecuador pide a los viajeros que entran desde Perú por tierra o por río un certificado de antecedentes penales apostillado de los últimos cinco años, con traducción al español; los menores que viajan con su familia suelen estar exentos.",
+    "En el lado colombiano, el Reino Unido desaconseja todos los viajes salvo los esenciales a menos de 20 km al sur del río Putumayo, excepto por el río Amazonas y en torno a la triple frontera. Las protestas en Perú pueden cerrar carreteras y suspender la inmigración en las fronteras terrestres sin previo aviso, así que deja un día de margen antes de un vuelo de continuación desde Bolivia o Chile."
+   ]
+  },
+  {
+   "title": "Dentro de Perú, el pasaporte te acompaña",
+   "paragraphs": [
+    "Lleva siempre contigo el pasaporte, o al menos un documento de identidad: la policía puede pedirlo y puede llevarte a la comisaría más cercana si no puedes mostrarlo. Los vuelos nacionales, incluida la avioneta sobre las Líneas de Nazca, lo revisan igual que los internacionales, así que llévalo a cada facturación y no te separes de él en los autobuses.",
+    "El número de pasaporte te sigue también hasta Machu Picchu. Las entradas se venden a nombre del visitante y con su número de pasaporte, el pasaporte original se muestra en la puerta, y solo un error evidente de mecanografía en el número de pasaporte puede corregirse, una vez; la fecha y el nombre no pueden cambiarse. Inca Rail pide el pasaporte o el documento de identidad además del billete al embarcar. La [guía de Machu Picchu](peru/machu-picchu) explica los circuitos y la entrada con hora asignada.",
+    "Si el pasaporte se pierde o te lo roban, tu consulado te expide uno nuevo o un documento de viaje de emergencia; algunas aerolíneas y empresas de autobuses no transportan a un pasajero que solo tenga una denuncia policial."
+   ]
+  },
+  {
+   "title": "Normas sanitarias en la frontera",
+   "paragraphs": [
+    "Perú no pide certificado de fiebre amarilla a la llegada, pero tu ruta puede requerir igualmente la vacuna. Los Centros para el Control y la Prevención de Enfermedades de Estados Unidos (CDC) la recomiendan a los viajeros de nueve meses o más que vayan por debajo de los 2300 m en diez regiones, entre ellas Loreto, Madre de Dios, Cusco y Puno, y en partes de otras siete, pero no para viajes limitados a Lima, la ciudad de Cusco, el Camino Inca y Machu Picchu. Una ampliación a la selva cambia el consejo, así que acude a un centro de medicina del viajero con mucha antelación antes de volar; nuestra [guía de salud y seguridad](peru/health-and-safety-peru) trata el mal de altura."
+   ]
+  },
+  {
+   "title": "Salir de Perú: las puertas y lo que se queda atrás",
+   "paragraphs": [
+    "Los adultos con pasaporte electrónico que entraron por el Jorge Chávez pueden usar las puertas electrónicas de salida tras registrarse previamente en el sitio web o la aplicación MigraCheck de Migraciones, en las 48 horas anteriores al vuelo; el formulario pide el número de vuelo, el siguiente destino y el motivo del viaje. Todos los demás van a un mostrador atendido por personal. Los niños con condición de turistas normalmente no necesitan permiso de viaje, pero los que viven en Perú necesitan una autorización notarial de cualquier progenitor que no viaje con ellos.",
+    "Algunos recuerdos no pueden salir del país. El Reino Unido advierte de que pueden detenerte y procesarte por llevar artesanías hechas con plumas de cóndor o de otras aves silvestres, caparazón de tortuga, pieles de animales, huesos o insectos y criaturas marinas conservados; es ilegal venderlos, pero aparecen en los mercados turísticos de Cusco e Iquitos. Los objetos arqueológicos no pueden salir de Perú sin autorización. Las hojas de coca y el mate de coca se venden por todos los Andes, pero es ilegal llevarlos al Reino Unido, así que termina el té en Perú y consulta las normas de tu próximo país para cualquier otra cosa que compres."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "¿Qué documentos pueden pedirme al llegar?",
-   "a": "Canadá advierte que los agentes de aduanas pueden pedir a los viajeros canadienses un billete de vuelta o de continuación del viaje, una prueba de alojamiento y un justificante de fondos para la estancia."
+   "q": "¿Necesito visado para Perú como ciudadano británico, estadounidense o de la UE?",
+   "a": "No. Los titulares de pasaportes británicos, irlandeses, estadounidenses, canadienses, australianos, neozelandeses y de la UE pueden visitar el país como turistas sin visado, con un pasaporte que tenga una vigencia de al menos seis meses desde la llegada. La tabla del Ministerio de Relaciones Exteriores indica 90 días; el oficial fija la estancia real, que muestra tu TAM virtual."
   },
   {
-   "q": "¿Una solicitud completa de visado de turismo garantiza que me lo concedan?",
-   "a": "No. El cónsul puede pedir documentos adicionales. Si te deniegan el visado, no se devuelve la tasa de solicitud."
+   "q": "¿Me sellarán el pasaporte en el aeropuerto de Lima?",
+   "a": "No. Las llegadas y salidas por aire se registran de forma digital; descarga la TAM virtual de Migraciones para ver tu fecha de entrada y los días concedidos. Las fronteras terrestres siguen sellando los pasaportes."
   },
   {
-   "q": "¿Qué datos figuran en el registro del aeropuerto?",
-   "a": "La TAM virtual indica la duración de tu estancia autorizada y acredita que entraste regularmente. Descarga una copia mientras tengas a mano los datos de tu llegada."
+   "q": "¿Qué pasa si me quedo más tiempo del permitido?",
+   "a": "Pagas una multa del 0,1% de la UIT por cada día de más, S/5,50 al día al valor de 2026, al salir. Canadá considera el exceso de estancia un delito y el Reino Unido dice que podrías ser detenido, así que pide una prórroga a Migraciones antes de que se agote la estancia."
   },
   {
-   "q": "¿Quién puede confirmar una estancia más larga?",
-   "a": "Consulta a Migraciones antes de que venza tu estancia autorizada. El trámite disponible depende de tu nacionalidad y de las condiciones de entrada que te hayan concedido."
+   "q": "¿Tengo que rellenar un formulario de aduanas?",
+   "a": "Solo si llevas bienes que superen la cantidad libre de derechos, artículos restringidos como alimentos, o más de US$10 000 en efectivo. En ese caso, usa la declaración digital de equipaje de la SUNAT en la aplicación Bienvenido al Perú antes de pasar por la aduana."
+  },
+  {
+   "q": "¿Puedo traer comida a Perú?",
+   "a": "Algunos productos. Se permite hasta 1 kg de cada uno de estos: hierbas secas, especias, cereales y fruta seca, y queso envasado, embutidos y miel dentro de los límites si se declaran. No se permiten los productos de cerdo, la fruta fresca sin permiso del SENASA ni la tierra."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Migraciones · Consulta de la TAM virtual",
-   "supports": "Consulta oficial de la estancia autorizada del viajero y de la constancia de ingreso regular."
+   "label": "Migraciones · Consulta tu TAM virtual",
+   "supports": "Consulta oficial de la TAM virtual: estancia autorizada y prueba de entrada regular."
   },
   {
    "label": "Ministerio de Relaciones Exteriores del Perú · Pasaportes ordinarios",
-   "supports": "Exenciones de turismo en la tabla de pasaportes ordinarios, incluidas las reglas de cómputo 90* y 90*** según la nacionalidad."
+   "supports": "Exenciones de turismo y códigos de estancia por nacionalidad (90*, 90***, 183**, 180**), incluida la exención condicionada para los pasaportes chinos e indios y las filas que requieren visado."
   },
   {
-   "label": "Migraciones · Documentos para entrar a Perú",
-   "supports": "Vigencia mínima que debe quedar en el pasaporte y visado cuando se exija."
+   "label": "Migraciones · Recomendaciones para turistas extranjeros que llegan a Perú",
+   "supports": "Vigencia del pasaporte de seis meses y denegación de entrada y reembarque sin ella; entrada con documento nacional de identidad para ciudadanos de la Comunidad Andina y del Mercosur; estancias turísticas de hasta 183 días; multa por exceso de estancia del 0,1% de la UIT por día; pasaportes perdidos tramitados por el consulado."
   },
   {
-   "label": "Ministerio de Asuntos Exteriores del Reino Unido (FCDO) · Requisitos de entrada a Perú",
-   "supports": "Vigencia del pasaporte británico, estancia habitual, registro digital en el aeropuerto, sello de entrada terrestre, sanciones por exceder la estancia y artículos que no puedes sacar de Perú."
+   "label": "FCDO del Reino Unido · Requisitos de entrada a Perú",
+   "supports": "Vigencia del pasaporte de seis meses; concesión habitual de 90 días en 180 y máximo de 183 en 365; detención por exceso de estancia; TAM digital en los aeropuertos; tarifa de transferencia de Lima no incluida en los billetes; sello de entrada terrestre; orden de salida o de expulsión en Lima y posible prohibición de reingreso sin prueba de entrada; pasaportes perdidos y viajes nacionales; niños con residencia peruana; franquicia de portátiles y teléfonos; bienes elaborados con animales silvestres y objetos arqueológicos."
+  },
+  {
+   "label": "El Peruano · Migraciones sobre extranjeros en situación irregular (12 de marzo de 2026)",
+   "supports": "La consulta de la TAM está disponible las 24 horas del día; las infracciones de las normas migratorias conllevan multas, salida obligatoria o expulsión."
   },
   {
    "label": "SUNAT · Efectivo e instrumentos negociables",
-   "supports": "Debes declarar los importes superiores al equivalente a US$10.000. No pueden ingresar cantidades superiores a US$30.000."
+   "supports": "Declaración digital de equipaje en la aplicación Bienvenido al Perú; 12% sobre bienes de hasta US$1000; bienes restringidos; importación temporal y equipo de deportes de aventura; efectivo superior a US$10 000 declarado, superior a US$30 000 no permitido."
   },
   {
    "label": "SENASA · Productos vegetales en el equipaje",
-   "supports": "Hay que declarar los productos de origen vegetal y animal. El inspector determina si se admite su ingreso. No se permite ingresar tierra."
+   "supports": "Productos vegetales secos de hasta 1 kg; productos frescos, madera y plantas necesitan autorización previa; tierra prohibida; productos animales declarados en la oficina del SENASA; límites de lácteos envasados, embutidos, conservas y miel; productos de cerdo prohibidos; comida de aerolínea confiscada."
   },
   {
-   "label": "Ministerio de Asuntos Exteriores del Reino Unido (FCDO) · Seguridad",
-   "supports": "Robos en la calle, billetes falsos, riesgos en taxis y cajeros, agresiones sexuales e interrupciones de los desplazamientos."
+   "label": "FCDO del Reino Unido · Seguridad en Perú",
+   "supports": "Llevar documento de identidad; falsos taxistas y operadores turísticos en el aeropuerto y mostradores oficiales de taxi; pasaporte guardado en los viajes en autobús; protestas que suspenden la inmigración en las fronteras terrestres; hojas de coca y té de coca ilegales de importar al Reino Unido."
   },
   {
    "label": "Ministerio de Relaciones Exteriores · Solicitar un visado de turismo",
-   "supports": "Oficinas consulares peruanas por ubicación, evaluación de solicitudes y diferencia entre el máximo que permite el visado y la estancia efectivamente concedida."
+   "supports": "Visados de turismo en el consulado de Perú donde se encuentra el solicitante; evaluación individual y posibles documentos adicionales; hasta 183 días dentro de los 12 meses posteriores a la emisión; estancia fijada por la autoridad de inmigración."
   },
   {
    "label": "Gobierno de Canadá · Entrada y salida de Perú",
-   "supports": "Indicaciones para pasaportes canadienses sobre vigencia, exención turística y billete de vuelta, alojamiento y fondos que podría pedir la aduana."
+   "supports": "Vigencia de seis meses; visitas turísticas de menos de 90 días por 365; pueden pedirse billete de vuelta, alojamiento y fondos; sin sellos en los aeropuertos; sello de entrada terrestre; puestos de control oficiales y horarios; exceso de estancia como delito; pasaporte en los vuelos nacionales, incluido Nazca; personas con doble nacionalidad; requisito de antecedentes penales de Ecuador para la entrada terrestre desde Perú; certificado de fiebre amarilla no exigido."
+  },
+  {
+   "label": "Migraciones · Descarga tu TAM virtual",
+   "supports": "Fin del sellado de pasaportes en los vuelos internacionales (aviso enlazado del 26 de mayo de 2023); la TAM virtual muestra los datos personales, la fecha, la hora y el puesto de entrada y la estancia autorizada, y prueba la entrada regular; introducir solo letras y cifras."
+  },
+  {
+   "label": "Migraciones · Prerregistro y puertas electrónicas en la nueva terminal del Jorge Chávez",
+   "supports": "Prerregistro en MigraCheck dentro de las 48 horas previas al vuelo; puertas electrónicas para peruanos y residentes extranjeros con pasaporte electrónico; los viajeros con menores y los extranjeros no residentes usan los mostradores atendidos por personal."
+  },
+  {
+   "label": "El Peruano · Puertas electrónicas abiertas a los turistas extranjeros en la salida (3 de diciembre de 2025)",
+   "supports": "Los turistas extranjeros adultos que entraron por el Jorge Chávez con pasaporte electrónico pueden usar las puertas electrónicas de salida tras el prerregistro obligatorio en MigraCheck dentro de las 48 horas, en la web o en la aplicación; el formulario pide el número de vuelo, el destino y el motivo del viaje."
+  },
+  {
+   "label": "El Peruano · Tarifa de transferencia de Lima para conexiones internacionales (7 de diciembre de 2025)",
+   "supports": "TUUA de transferencia cobrada desde el 7 de diciembre solo a los pasajeros que conectan entre vuelos internacionales sin salir de la terminal; sin tarifa de transferencia para itinerarios exclusivamente nacionales; pago en línea y en la terminal."
+  },
+  {
+   "label": "El Peruano · Valor de la UIT para 2026",
+   "supports": "La UIT es de S/5500 desde el 1 de enero de 2026 (Decreto Supremo 301-2025-EF)."
+  },
+  {
+   "label": "SUNAT · Declaración de equipaje y efectivo",
+   "supports": "Cuándo se necesita la declaración de equipaje; sin declaración cuando los bienes están libres de impuestos; el efectivo superior a US$30 000 no puede entrar ni salir y debe pasar por empresas reguladas; retención temporal y sanción del 30% sobre el efectivo no declarado."
+  },
+  {
+   "label": "SUNAT en gob.pe · Bienes que puedes traer libres de impuestos",
+   "supports": "Efectos personales; un portátil, dos teléfonos (uno para edades de 7 a 17 años), dos cámaras, una tableta, dos discos externos, cuatro memorias USB; 3 litros de licor, 20 cajetillas de cigarrillos, 50 puros o 250 g de tabaco para adultos; otros bienes y regalos de hasta US$500; bienes no declarados incautados con una multa del 50% del valor en aduana."
+  },
+  {
+   "label": "FCDO del Reino Unido · Riesgos regionales en Perú",
+   "supports": "Consejos para la frontera con Colombia a menos de 20 km al sur del Putumayo con sus excepciones del río Amazonas y la triple frontera; frontera con Ecuador: solo puestos de control oficiales, minas terrestres, falsos taxistas que roban a turistas."
+  },
+  {
+   "label": "CDC de EE. UU. · Salud del viajero en Perú",
+   "supports": "Vacuna de la fiebre amarilla no exigida para entrar; recomendada para zonas por debajo de los 2300 m en regiones nombradas; no recomendada para Lima, la ciudad de Cusco, el Camino Inca y Machu Picchu."
+  },
+  {
+   "label": "Ministerio de Cultura · Reglas de visita a Machu Picchu (RM 334-2026-MC)",
+   "supports": "Entradas a nombre del visitante y con su número de documento; pasaporte original mostrado para comprar y entrar; sin cambio de fecha ni de titular; una corrección del número de pasaporte por error evidente."
+  },
+  {
+   "label": "Inca Rail · Preguntas sobre el tren a Machu Picchu",
+   "supports": "Billete y pasaporte o documento de identidad mostrados para embarcar."
+  },
+  {
+   "label": "Aeropuerto de Lima · Airport Express Lima",
+   "supports": "Cuatro paradas en Miraflores; S/20 para un pasajero, S/15 por persona para dos o más."
+  },
+  {
+   "label": "Aeropuerto de Lima · Taxis",
+   "supports": "Mostradores del servicio de taxi en las salas de llegadas nacionales e internacionales."
+  },
+  {
+   "label": "Resolución del OSITRAN · TUUA de transferencia en el Jorge Chávez (El Peruano, 23 de noviembre de 2025)",
+   "supports": "TUUA de transferencia máxima para conexiones de internacional a internacional: USD 10,05 por pasajero."
+  },
+  {
+   "label": "Migraciones · Regulariza tu registro migratorio",
+   "supports": "Entrada o salida no registrada regularizada previa solicitud con una prueba como un billete de transporte; tasa de S/35 en el Banco de la Nación, código 07562; tramitación en línea; registro enviado por correo electrónico después de 10 días hábiles."
+  },
+  {
+   "label": "Migraciones · Registra tu entrada y salida (8 de septiembre de 2026)",
+   "supports": "El control de entrada y salida en los puestos autorizados es obligatorio; salir sin él puede impedir que la salida se registre después; comprueba los movimientos en la consulta de la TAM virtual."
+  },
+  {
+   "label": "PROMPERÚ · Guía de viaje de Tacna",
+   "supports": "De Arica a Tacna: 65 km, 1 h 30."
+  },
+  {
+   "label": "Unidad de pasos fronterizos de Chile · Complejo Chacalluta",
+   "supports": "Complejo Chacalluta: población más cercana Tacna (Perú), acceso por la Ruta 5 de Chile."
+  },
+  {
+   "label": "Migraciones · Horarios de Santa Rosa y Chacalluta (15 de marzo de 2024)",
+   "supports": "Complejos fronterizos de Santa Rosa (Tacna) y Chacalluta (Arica); sus horarios se fijan por acuerdo y han cambiado con el tiempo."
+  },
+  {
+   "label": "Migraciones · Puesto fronterizo de Kasani reabierto (4 de agosto de 2024)",
+   "supports": "El puesto de Kasani, en el distrito de Yunguyo, conecta Perú con Copacabana; Migraciones también controla en el CEBAF de Desaguadero y en los puestos de Desaguadero, Tilali y Carancas."
+  },
+  {
+   "label": "PROMPERÚ · Guía de viaje de Puno",
+   "supports": "De Puno a Yunguyo: 128 km, 2 h 30."
+  },
+  {
+   "label": "El Peruano · Migraciones en Desaguadero (30 de marzo de 2026)",
+   "supports": "Desaguadero es el principal cruce fronterizo con Bolivia; cinco mostradores en el puesto de Desaguadero, con dos más en ampliación."
+  },
+  {
+   "label": "PROMPERÚ · Guía de viaje de Tumbes",
+   "supports": "Aguas Verdes a 27 km (30 min) al norte de Tumbes, unida a Huaquillas (Ecuador) por el puente internacional; de Machala a Tumbes 97,1 km, 1 h 30."
+  },
+  {
+   "label": "Migraciones · Comunicado 009-2026 sobre el CEBAF Tumbes (16 de septiembre de 2026)",
+   "supports": "El control migratorio en el centro binacional CEBAF Tumbes funciona las 24 horas del día."
+  },
+  {
+   "label": "FCDO del Reino Unido · Requisitos de entrada a Ecuador",
+   "supports": "Puestos de control de Huaquillas, Macará, Zapotillo y Lalamor en la frontera con Perú abiertos a los viajeros internacionales."
   }
  ],
  "airport": {
   "name": "Aeropuerto Internacional Jorge Chávez",
-  "onward": "Antes de salir de la terminal, contrata un taxi registrado o acuerda la recogida con tu alojamiento."
+  "onward": "Toma un taxi en los mostradores oficiales de la sala de llegadas, el traslado de tu hotel o el autobús Airport Express Lima a Miraflores."
  },
  "photos": {
   "entry-peru-1": {
-   "alt": "Cartel de bienvenida junto a una carretera de Desaguadero, Perú",
+   "alt": "Cartel de bienvenida junto a una carretera en Desaguadero, Perú",
    "caption": "El cartel de bienvenida en el lado peruano de Desaguadero."
   },
   "entry-peru-2": {
-   "alt": "Autos frente a la nueva terminal del Aeropuerto Internacional Jorge Chávez",
+   "alt": "Coches frente a la nueva terminal del Aeropuerto Internacional Jorge Chávez",
    "caption": "La fachada de la terminal del Aeropuerto Internacional Jorge Chávez."
   },
   "entry-peru-3": {
-   "alt": "Mostradores de facturación y separadores de fila en el aeropuerto de Cusco",
-   "caption": "Zona de facturación del Aeropuerto Internacional Alejandro Velasco Astete de Cusco."
+   "alt": "Mostradores de facturación y barreras de cola en el aeropuerto de Cusco",
+   "caption": "Facturación en el Aeropuerto Internacional Alejandro Velasco Astete de Cusco."
   },
   "entry-peru-4": {
-   "alt": "Grúas y contenedores apilados en el puerto del Callao",
-   "caption": "El puerto de contenedores del Callao, en la costa peruana del Pacífico."
+   "alt": "Grúas portuarias y pilas de contenedores en el puerto del Callao",
+   "caption": "El puerto de contenedores del Callao, en la costa pacífica de Perú."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Codex",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

@@ -1,170 +1,341 @@
 {
  "lang": "hu",
  "source": "transport-chile",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Közlekedés Chilében",
  "province": "Chile",
- "title": "Közlekedés Chilében: a santiagói repülőtér, Calama és Patagónia",
- "description": "Válasszon santiagói repülőtéri buszmegállót, nézze meg egy metrócsatlakozás árát, és számoljon az úttal, miután Calamába, Puerto Natalesbe vagy Punta Arenasba repült.",
- "searchIntent": "Válasszon santiagói repülőtéri buszmegállót, nézze meg egy metrócsatlakozás árát, és számoljon az úttal, miután Calamába, Puerto Natalesbe vagy Punta Arenasba repült.",
- "intro": "A térképen legközelebbi repülőtér más városhoz tartozhat, mint amelyik a szállodai visszaigazoláson szerepel. Calama a San Pedro-i oázist szolgálja ki. Punta Arenas kiszolgálhat egy Puerto Natalesben induló utat. A közúti továbbutazás árát is nézze meg, ne csak a járatét.",
- "answer": "A santiagói repülőtérről a Centropuerto egy útra CLP 2500-at, oda-vissza CLP 4300-at hirdet. Rövidebb repülőtéri szakaszhoz Pajaritost, a városban beljebb lévő megállóhoz Repúblicát válassza. San Pedróba Calamába repüljön, és számoljon egy 100 km-es közúti transzferrel. Torres del Painéhoz egyeztesse a park dátumait azokkal a napokkal, amikor a repülőtér nyitva van.",
- "duration": "A városi transzfertől a teljes távolsági utazási napig",
- "base": "Santiago, Calama és Puerto Natales",
- "season": "Egy Puerto Natalesen át vezető úthoz ellenőrizze a kifutópálya-naptárat.",
+ "title": "Közlekedés Chilében: santiagói repülőtér, buszok, repülőjáratok és autóvezetés",
+ "description": "Chilei közlekedés: a santiagói repülőtéri busz és metró, buszok Valparaísóba, járatok Calamába, Puerto Monttba és Punta Arenasba díjakkal, poggyászszal, autóvezetés.",
+ "searchIntent": "Chilei közlekedés: a santiagói repülőtéri busz és a metró, távolsági buszok Valparaísóba, járatok Calamába, Puerto Monttba és Punta Arenasba díjaikkal és poggyászszabályaikkal, valamint az autóvezetés szabályai.",
+ "intro": "Chile hosszú és keskeny ország: közúton Santiagótól Puerto Montt körülbelül 1039 km, Calama pedig körülbelül 1560 km. A fővárosban és a tengerpart felé a metró és a távolsági buszok olcsón elvégzik a munkát; a sivatagba, a tavakhoz, Patagóniába és Rapa Nuira repülővel megy az ember, az utolsó szakaszt pedig transzferrel, busszal vagy bérautóval teszi meg.",
+ "answer": "A santiagói repülőtérről a Centropuerto busszal juthat el a metró 1-es vonalának egyik megállójához **2500 CLP**-ért egy útra, vagy előre kifizethet egy hivatalos taxit a csomagkiadó utáni pultoknál. Valparaísóba távolsági busszal menjen, ez nagyjából két óra; minden távolabbi célhoz repüljön: Calamába San Pedro de Atacama miatt, onnan a Transfer Pampa közös furgonjával **17 900 CLP**-ért egy útra; Puerto Monttba a tavakhoz és Chiloéra; Punta Arenasba, vagy a nyitvatartási napjain Puerto Natalesba a Torres del Painéhoz. Előbb foglalja le a repülőjegyeket, azután a tőlük függő transzfereket.",
+ "duration": "A városi transzfertől a teljes utazónapig",
+ "base": "Santiago, Calama, Puerto Montt és Punta Arenas",
+ "season": "Egész évben; Puerto Natales repülőtere 2027 januárjától márciusáig csak meghatározott napokon tart nyitva.",
  "keywords": [
-  "Közlekedés Chilében",
-  "Chilei utazás",
-  "Santiago, Calama és Puerto Natales"
+  "közlekedés Chilében",
+  "santiagói repülőtéri busz",
+  "belföldi járatok Chile",
+  "Calama San Pedro de Atacama",
+  "Punta Arenas Puerto Natales busz"
  ],
  "sections": [
   {
-   "title": "Az irány szerint válassza ki a repülőtéri megállót",
+   "title": "A hosszú szakaszokat repülővel, a rövideket távolsági busszal tegye meg",
    "paragraphs": [
-    "A T2 nemzetközi terminálról a Centropuerto 16 percet becsül Pajaritosig és 48 percet Repúblicáig. A repülőtér felé körülbelül 26 percet ad meg Pajaritosról, illetve 45-öt Repúblicáról a T2-ig. A városi indulási pont a Repúblicánál lévő Echaurren 16, amely a korábbi Los Héroes-i indulási pontot váltja fel."
+    "A távolság dönt a közlekedési eszközről. A FlixBus leggyorsabb buszai 13 óra 20 perc alatt érnek Santiagóból Puerto Monttba, és 21 óra 40 perc alatt Calamába; a repülőjáratok körülbelül 1 óra 45 percet, illetve 2 órát vesznek igénybe. Valparaísóba tehát menjen busszal, a sivatagba és délre repüljön, az utolsó szakaszra pedig válasszon transzfert, helyi buszt vagy bérautót.",
+    "Egy első utazás fő szakaszai a leggyorsabb menetrend szerinti idővel és a szolgáltató saját oldalán közölt díjjal:",
+    "| Szakasz | Hogyan | Idő | Díj |\n| --- | --- | --- | --- |\n| Santiago repülőtere és a belváros | Centropuerto busz | 16–48 perc | 2500 CLP egy útra |\n| Santiago–Valparaíso | Távolsági busz a Pajaritos vagy az Alameda terminálról | 1 óra 29 perctől körülbelül 2 óráig | 3999 CLP egy útra (FlixBus) |\n| Santiago–Calama | Repülőjárat a LATAM, a SKY vagy a JetSMART járatán | Körülbelül 2 óra | 83 980 CLP oda-vissza (SKY Basic, 2026. december 16–20.) |\n| Calama repülőtere és San Pedro de Atacama | Transfer Pampa közös furgon | Körülbelül 1 óra 15 perc | 17 900 CLP egy útra |\n| Punta Arenas repülőtere és Puerto Natales | Bus-Sur távolsági busz | 3 óra 15 perc | 11 000 CLP egy útra |"
    ]
   },
   {
-   "title": "Metróátszállások Santiagóban",
+   "title": "Érkezés Santiago repülőterére: a busz, a hivatalos taxik és a közös furgonok",
    "paragraphs": [
-    "A metró és a Tren Nos felnőtt viteldíja CLP 735 az alacsony sávban, CLP 815 csúcsidőn kívül és CLP 895 csúcsidőben. A rendes felnőtt városi buszjegy CLP 795. Használjon bip! kártyát vagy elfogadott QR-kódot. A Red az első utazástól számított két órán belül legfeljebb két átszállást enged, azonos irányban, ugyanarra a buszjáratra való ismételt felszállás nélkül. A repülőtéri buszra külön jegyet kell venni."
+    "Az Arturo Merino Benítez repülőtér 17 km-re van Santiago központjától. A nemzetközi járatok a 2-es terminált (T2), a belföldiek az 1-es terminált (T1) használják. A csomagkiadó után az engedélyezett közlekedési pultok a T2 kijáratánál állnak: az ott árusított buszjegyeket, közös furgonokat és taxikat a repülőtér szabályozza és felügyeli.",
+    "A legolcsóbb út a városba a Centropuerto, a hivatalos repülőtéri busz. Nappal mindkét terminálról 7–8 percenként indul Pajaritosba, ami a T2-ről körülbelül 16 perc, és 10 percenként az USACH felé a Terminal Alamedán át (körülbelül 34 perc), az Estación Centralhoz (körülbelül 40) és a Metro Repúblicához (körülbelül 48). Minden megálló a metró 1-es vonala mellett van, éjszaka is közlekednek buszok, de ritkábban. A nyitott jegy 90 napig érvényes: 2500 CLP egy útra vagy 4300 CLP oda-vissza. A repülőtérre visszafelé az Echaurren 16. alól szálljon fel a Metro República mellett, ez körülbelül 45 perc a T2-ig, vagy Pajaritosnál. A másik hivatalos buszt a TurBus Aeropuerto üzemelteti, a Terminal Alamedáról.",
+    "Taxihoz a repülőtér két hivatalos kategóriáját használja, a Taxi Básico Oficialt és a Taxi Turismo Oficialt: az utazás előtt a terminálon belül egy pultnál fizet, az autóban semmi többet nem számolnak fel, és a bejegyzett járművek számára fenntartott területen száll be. A hivatalos megbízottnak öltözött emberek, hivatalosnak látszó nyakbaakasztós kártyákkal és árlistákkal, az érkezési csarnokban dolgoznak, és engedély nélküli sofőrök 50 000 CLP helyett 5 000 000 CLP-t terheltek meg olyan kártyaolvasókon, amelyek kijelzőjét nem lehetett elolvasni: soha ne szálljon be olyan autóba, amelyért nem fizetett az épületen belül. A hivatalos minibuszokat, közöseket és privátokat, a Transvip, a Cabify és a WeTransport árulja."
    ]
   },
   {
-   "title": "Santiagóból Valparaíso kikötőjébe",
+   "title": "Közlekedés Santiagóban: a metró, a buszok és a taxik",
    "paragraphs": [
-    "A FlixBus a santiagói Pajaritos megállót és a valparaísói Terminal Rodoviariót szolgálja ki. A Santiago–Valparaíso viszonylat viteldíjai CLP 4199-től indulnak. A leggyorsabb meghirdetett út 1 óra 29 perc, a legrövidebb útvonal pedig 113 km. A Transantin átlagos menetidőként nagyjából két órát ad meg. A jegyén szereplő megállót használja."
+    "A metró a leggyorsabb módja a főváros bejárásának. Hétköznap 06:00-tól 23:00-ig jár, szombaton 06:30-tól, vasárnap és ünnepnapokon 07:30-tól, a viteldíj pedig az órától függ: 895 CLP a hétköznapi csúcsidőkben (07:00-tól 08:59-ig és 18:00-tól 19:59-ig), 815 CLP napközben (09:00-tól 17:59-ig és 20:00-tól 20:44-ig), valamint hétvégén egész nap, és 735 CLP hétköznap kora reggel és késő este (06:00-tól 06:59-ig és 20:45-től 23:00-ig). A piros busz bármely órában 795 CLP. Egy viteldíj legfeljebb két átszállást fedez az első utazástól számított 120 percen belül, ugyanabban az irányban és anélkül, hogy ugyanazt a buszjáratot megismételné.",
+    "A metró kapuinál érintés nélküli Visa vagy Mastercard kártyát érinthet a leolvasóhoz, külföldön kiadottat is, rövid tartózkodás esetén ez a legegyszerűbb fizetési mód. A buszokon a bip! kártya vagy a Red alkalmazás QR-kódja használható. A bip! kártyát a metró jegypénztáraiban vásárolhatja és töltheti fel, egyszerre 1000 CLP-től 25 500 CLP-ig.",
+    "A zsebtolvajok a metróban és a buszpályaudvarokon dolgoznak, gyakran párban, az egyik elterelve a figyelmet. Sötétedés után egy megrendelt autó jobb, mint az utcán leintett taxi: Kanada megbízható taxitársaságokat vagy telefonos fuvarmegosztó alkalmazásokat javasol, a Cabify santiagói alkalmazásában pedig van Cabify Taxi kategória, amelyet a Közlekedési Minisztérium által szabályozott alapdíjakon számláznak."
    ]
   },
   {
-   "title": "A calamai repülőtértől San Pedróig",
+   "title": "Távolsági buszok városok között, Mendozába, és az egyetlen déli vonat",
    "paragraphs": [
-    "A LATAM Santiago–Calama és Calama–Santiago járatokat értékesít. A két járatszakaszt külön ellenőrizze, és a calamai felvételt igazítsa a tényleges érkezéshez. Az El Loa repülőtérről a 23-as út vezet San Pedróba. Visszafelé olyan korán induljon az oázisból, hogy elég idő legyen a közúti útra és a repülőtéri ügyintézésre.",
-    "A Transfer Pampa a Calama repülőtér és San Pedro közötti megosztott transzferéért személyenként CLP 17 900-at számít egy útra, vagy CLP 34 000-et oda-vissza. A 21:15-kor vagy később, de még 06:25 előtt érkező járatokra az üzemeltető csak magántranszfert kínál, a szabad helyek függvényében. A kérésével együtt küldje el a járat adatait, és várja meg, hogy az üzemeltető megerősítsen egy helyet."
+    "Santiago távolsági buszpályaudvarai az Alameda (Avenida Libertador Bernardo O'Higgins) mentén sorakoznak: a Terminal Alameda a 3570-es szám alatt az ország nagy részére, a Santiago terminál (korábban Terminal Sur) délre és a tengerpartra, a San Borja (korábban Terminal Norte) és a Los Héroes északra. A Cruz del Sur, amely 1958 óta köti össze Santiagót Chiloéval, emeletes buszokat indít saját peronjáról a Los Héroesnél Puerto Montt, Ancud és Castro felé, és a szigeten saját termináljain árul jegyet. A FlixBus Pajaritosnál is megáll, az Avenida Los Pajaritos 3820. alatt, a metróállomás és egy Centropuerto-megálló mellett, ez a könnyű kiindulópont Valparaísóba közvetlenül a repülőtérről.",
+    "A Valparaísóba tartó buszok egész nap indulnak Pajaritosról és az Alamedáról. A FlixBus Pajaritosról a valparaísói Terminal Rodoviariójába jár 3999 CLP-től, a legjobb esetben 1 óra 29 perc alatt; számoljon majdnem két órával. Vegye meg a jegyet a szolgáltató weboldalán vagy alkalmazásában, illetve a termináljának pultjánál. A [Valparaíso útmutató](chile/valparaiso) a másik végponton a felvonókról és a dombokról szól.",
+    "Az éjszakai buszok egy éjszakába és egy nap nagy részébe kerülnek: a FlixBus leggyorsabb Santiago–Puerto Varas járata 12 óra 50 percig tart, 26 299 CLP-től, a Santiago–Calama pedig legalább 21 óra 40 percig, 37 099 CLP-től. Az alvó utasokat kirabolják a városok közötti buszokon, különösen a Calamából induló járatokon, ezért a kézipoggyászt ne tegye a felső csomagtartóra, ahogy Németország is tanácsolja.",
+    "Távolsági buszok az Andokon át Argentínában lévő Mendozába is közlekednek, a Los Libertadores-hágón át, 3220 méter magasan, a 60-as úton. A járatot az Andesmar és a Buses Ahumada üzemelteti; az Andesmar semi-cama ülései 140°-ig, az ejecutivo ülései 160°-ig dönthetők, a Buses Ahumada pedig két 23 kg-os csomagot enged a csomagtérbe, és a jegyet legkésőbb az indulás előtt 4 órával 10% levonással visszatéríti. Télen a havazás bezárhatja a hágót úgy, hogy nincs kitűzött újranyitási dátum; a [beutazási útmutató](chile/entry-chile) a határátlépésről szól.",
+    "Chile egyetlen távolsági vonata az Estación Centralról indul, a metró 1-es vonala mellett, Chillánba, körülbelül 400 km-re délre, nagyjából 4 óra 40 perc alatt, Rancaguában, Talcában és Linaresben megállva: a középső völgyekhez hasznos, de nem az útmutatóinkban szereplő útvonalakhoz. Valparaíso környékén a Limache–Puerto vonat köti össze a kikötőt Viña del Marral. A jegyeket az EFE, az állami vasút árulja."
    ]
   },
   {
-   "title": "Érkezési repülőterek délen",
+   "title": "Belföldi járatok: díjak, poggyász és Rapa Nui",
    "paragraphs": [
-    "A Puerto Montt-i repülőtér közúton szolgálja ki Puerto Varast és Frutillart. A SKY 2026 novemberétől 2027 júliusáig minden hónapra hirdet Santiago–Puerto Natales viteldíjat. Ellenkező esetben repüljön Punta Arenasba, és a 9-es úton induljon Natales felé. Chiloé esetében különböztesse meg a Castróba repülést attól, hogy Puerto Monttban száll le, és onnan közúton és komppal megy tovább.",
-    "A fenntartási és fejlesztési munkálatok miatt a Puerto Natales-i járatokra 2027. január 1-jétől március 31-ig korlátozások vonatkoznak. A repülőtér január 1-jétől 10-ig naponta nyitva áll, azt követően csak kijelölt péntektől vasárnapig vagy szombattól vasárnapig tartó időszakokban. Például március 29-től 31-ig zárva tart. Zárás napján Punta Arenason keresztül repüljön. Egy légitársaság foglalási oldala zárt napon is mutathat járatokat, ezért minden Natalesbe tartó járatot egyeztessen a közzétett nyitvatartási napokkal."
+    "A LATAM, a SKY és a JetSMART repüli a Santiagóból induló fő útvonalakat, mindhárman Calamába is. A SKY minden útvonalhoz közöl díjnaptárt, és minden dátumpárt külön árazza: az [utazási költség útmutatónk](chile/chile-trip-cost) egy Calamába szóló Basic oda-vissza jegyet árazza be, oda és vissza 2026. december 16–20-ra, 83 980 CLP-ért. A célállomás-útmutatók megadják a díjakat Puerto Montt, Castro és Punta Arenas esetében.",
+    "A Basic díj csak egy kis személyes táskát tartalmaz. A belföldi járatokon a legfeljebb 25 x 35 x 55 cm-es kabinbőrönd foglaláskor hozzáadva 16 USD-től, az első 23 kg-os feladott csomag pedig foglaláskor 22 USD-től vagy a repülőtéren 39 USD-től kapható. Decembertől februárig a repülőjegyeket a szobák és a tőlük függő transzferek előtt foglalja le.",
+    "Puerto Natales repülőtere, amely 15 percre van a várostól és a legközelebbi a Torres del Painéhoz, 2027. január 1-től március 31-ig csak részlegesen üzemel. Január 1-től 10-ig normálisan működik, utána főként hétvégén, a többi napon pedig be van zárva a kereskedelmi járatok elől; a [Torres del Paine útmutató](chile/puerto-natales-and-torres-del-paine) közli a naptárt. A légitársaság foglalási oldala még mutathat járatot zárt napra, ezért mindkét utat vesse össze a naptárral, vagy repüljön Punta Arenasba, amely egész évben normálisan működik.",
+    "Rapa Nuira csak közvetlen járattal lehet eljutni Santiagóból a Mataveri repülőtérre, 5 óra 30 perces úton. Töltse ki a szigeti belépési űrlapot (FUI) a járat előtti 48 órában, és vigyen magával 30 napon belüli visszajegyet és regisztrált szobafoglalást; a [beutazási útmutató](chile/entry-chile) felsorolja az iratokat. A szigeten túrával vagy bérautóval utazik: a Mahinatur Suzuki Jimny 4x4-ese 24 óránként 80 000 CLP-be kerül, és Rapa Nuin nem kapható autóbiztosítás, így minden kárt Ön fizet."
+   ]
+  },
+  {
+   "title": "San Pedro de Atacama: a calamai út és egy sivatagi autó",
+   "paragraphs": [
+    "San Pedrónak nincs saját repülőtere. Repüljön a calamai El Loa repülőtérre, amely 100 km-re van a 23-as úton. A Transfer Pampa közös furgonjai a csomagkiadó után várják az érkezőket, ahol a foglalást a pultjánál kell megmutatni, és körülbelül 1 óra 15 perc alatt a szálláshelyén tesznek ki, személyenként 17 900 CLP-ért egy útra vagy 34 000 CLP-ért oda-vissza, fejenként egy kézipoggyásszal és egy másik csomaggal. A 21:15-től 06:25 előtti időpontig érkezőknek a közös szolgáltatás nem közlekedik, csak kérésre magánszállítás, ezért olyan járatot válasszon, amely az időablakon belül ér földet. Visszafelé a furgon belföldi járat előtt 3 óra 30 perccel, nemzetközi előtt 5 órával indul San Pedróból.",
+    "A calamai repülőtéren és buszpályaudvaron a lopások erősen megszaporodtak: tartsa kézben a csomagjait, amíg be nem kerülnek a furgonba.",
+    "Egy autóval a sivatagot a saját időbeosztása szerint járhatja be: a Valle de la Luna 15 km-re van a falutól, az El Tatio gejzírek pedig 80 km-re a kavicsos B-245-ös úton, körülbelül 1 óra 30 perc alatt. A KAYAK szerint a calamai repülőtéren a kisautók átlagosan körülbelül 31 USD-be kerülnek naponta, a SUV-k körülbelül 46 USD-be. A heveny hegyibetegség miatt a vezető hirtelen elvesztheti az uralmat a jármű felett, ezért töltsön egy-két napot San Pedróban, mielőtt autóval felmenne a gejzírekhez. A [San Pedro útmutató](chile/san-pedro-de-atacama) felsorolja az előre megveendő parkjegyeket."
+   ]
+  },
+  {
+   "title": "A tavak, Chiloé és Patagónia",
+   "paragraphs": [
+    "A puerto monttí El Tepual repülőtér (PMC) a Tóvidék és Chiloé belépési pontja. Puerto Varas 22 km-re van, busszal vagy autóval körülbelül 30 percre, Frutillar pedig 40 km-re; a [tavak útmutatója](chile/puerto-varas-and-frutillar) a hajókról és a Bariloche-ba vezető átkelésről szól.",
+    "Chiloéra repüljön közvetlenül a castrói Mocopulli repülőtérre, Santiagóból körülbelül 2 óra alatt, vagy szálljon le Puerto Monttban, és folytassa az útját közúton Parguáig, ahonnan a kompok a Chacao-csatornán át a szigetre visznek éjjel-nappal, az év minden napján; egy autó átkelése 16 000 CLP. Bérautóval a fatemplomok és a nemzeti park sokkal könnyebben megközelíthetők; a [Chiloé útmutató](chile/chiloe) megadja a sziget buszait és túráit. A szigeten túl a Naviera Austral kompjai indulnak Puerto Monttból, Castróból és Quellónból Chaiténbe, a Carretera Austral kezdőpontjára.",
+    "A Torres del Painéhoz a Punta Arenas-i repülőtérről (PUQ), amely 20 km-re van a várostól, közvetlen járatok indulnak Santiagóból. A Bus-Sur Puerto Natalesba tartó buszai minden indulásnál megállnak a repülőtéren: 3 óra 15 perc, 11 000 CLP-től. Szeptembertől áprilisig Punta Arenasból 07:00-tól 21:00-ig indulnak (a 21:00-s októbertől), májustól augusztusig pedig 19:00-ig; ha az utolsó után száll le, egy éjszakát Punta Arenasban kell töltenie, amihez a [hol szálljon meg útmutatónk](chile/where-to-stay-chile) három szállodát nevez meg.",
+    "Puerto Natalesből a Bus-Sur parkbuszai szeptembertől áprilisig közlekednek: a 07:00-s körülbelül 09:00-ra ér a Laguna Amargához, a fő bejárathoz, és körülbelül 10:00-ra a Pudeto katamarán-mólóhoz, az utolsó visszainduló pedig 20:15-kor hagyja el a Laguna Amargát. Egy szakasz 18 000 CLP, a Grey szektorba vagy onnan 30 000 CLP."
+   ]
+  },
+  {
+   "title": "Autóvezetés Chilében: jogosítványok, szabályok és az úti veszélyek",
+   "paragraphs": [
+    "A bérautó sokkal inkább való a sivatagba, a tavakhoz és Chiloéra, mint Santiagóba, ahol a repülőtéren a kisautók a KAYAK szerint átlagosan körülbelül 25 USD-be kerülnek naponta. Az Egyesült Királyság fényképes jogosítványa 3 hónapig, a kanadai jogosítvány legfeljebb 90 napig érvényes, bár Kanada nemzetközi vezetői engedélyt is tanácsol. A vezetőnek magánál kell tartania az útlevelet és a turistakártyát vagy a beutazási bélyegzőt.",
+    "Chilében zéró tolerancia van az ittas vezetéssel szemben, amit jogosítvány-felfüggesztéssel, bírsággal és őrizetbe vétellel büntetnek, a piros lámpánál jobbra fordulás pedig tilos, hacsak egy tábla nem engedi. A gyorshajtás és a fáradt vezetők súlyos autó- és buszbalesetek okozói, különösen az északi hosszú utakon.",
+    "A bérautók célpontok Santiagóban és Valparaísóban: a tolvajok kidurrantják a gumit, gyakran forgalmi lámpáknál, és kirabolják a megnézni kiszálló utasokat, a kilátóknál és benzinkutaknál parkoló autókba pedig betörnek. Defekt után Franciaország azt tanácsolja, hogy maradjon az autóban, hívja a bérbeadó céget, és utasítsa vissza az idegenek segítségét.",
+    "Peruval, Bolíviával és Argentínával határos területeken maradjon a kijelölt utakon: a legtöbb aknamező be van kerítve és jelzett, de egyes táblák régiek. Az Argentínába vezető andoki átkelők télen, júniustól szeptemberig az időjárás miatt zárva vannak, és a bérautónak a bérbeadó írásbeli engedélye kell az átlépéshez, amelynek kérését Kanada három-öt nappal korábban tanácsolja; a [beutazási útmutatónk](chile/entry-chile) felsorolja az átkelőket."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Ugyanaz a repülőtéri busz megáll mindkét santiagói terminálnál?",
-   "a": "Igen. A Centropuerto a belföldi (T1) és a nemzetközi (T2) terminált is kiszolgálja. A fenti időpontok a T2-re vonatkoznak."
+   "q": "Hogyan jutok el Santiago repülőteréről a városközpontba?",
+   "a": "Vegye a Centropuerto buszt, 2500 CLP egy útra: körülbelül 16 perc Pajaritosig vagy 48 a Metro Repúblicáig, mindkettő az 1-es vonalon. Taxihoz fizessen egy hivatalos pultnál a terminálon belül."
   },
   {
-   "q": "Közvetlenül a terminálról felszállhatok a santiagói metróra?",
-   "a": "Ezek a repülőtéri utak külön buszt használnak, mielőtt egy városi megállónál az 1-es vonalhoz csatlakoznának."
+   "q": "Fizethetek a santiagói metróért bankkártyával?",
+   "a": "Igen. A metró kapui elfogadják az érintés nélküli Visa és Mastercard kártyákat, a külföldön kiadottakat is. A buszokhoz bip! kártya vagy a Red alkalmazás QR-kódja kell."
   },
   {
-   "q": "Calama a bázis a sivatagi kirándulásokhoz?",
-   "a": "Foglaljon közúti transzfert San Pedróba, ha a kirándulása az oázisból indul."
+   "q": "Busszal menjek vagy repüljek San Pedro de Atacamába?",
+   "a": "Repüljön. A Santiago–Calama út körülbelül 2 óra, utána a Transfer Pampa furgonja körülbelül 1 óra 15 perc; a leggyorsabb távolsági busz 21 óra 40 percig megy."
   },
   {
-   "q": "Kell autó, hogy Punta Arenasból eljussak Natalesbe?",
-   "a": "Távolsági buszok is összekötik a városokat. Foglalás előtt egyeztesse a tényleges menetrendet az érkezésével."
+   "q": "Hogyan jutok el a Torres del Painéhoz 2027 januárjától márciusáig?",
+   "a": "Puerto Natalesba csak a nyitvatartási napjain repüljön, január 1-től 10-ig, utána főként hétvégén. Egyébként repüljön Punta Arenasba, és vegye a Bus-Sur buszát a repülőtérről, 3 óra 15 perc, majd a 07:00-s parkbuszt."
+  },
+  {
+   "q": "Van vonat Santiagóból Chile déli részére?",
+   "a": "Csak Chillánig, az Estación Centraltól körülbelül 4 óra 40 perc. A tavakhoz, Chiloéra és Patagóniába repüljön."
+  },
+  {
+   "q": "Kell nemzetközi vezetői engedély Chilében?",
+   "a": "Rövid tartózkodásra az otthoni jogosítványa elfogadott: 3 hónapig az Egyesült Királyság fényképes jogosítványa, 90 napig a kanadai. Kanada ennek ellenére azt tanácsolja, hogy vigyen magával nemzetközi vezetői engedélyt."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Centropuerto · A reptéri busz megállói",
-   "supports": "A reptéri busz megállói, gyakoriság, irányonkénti utazási időbecslések és nyitott jegyek árai."
+   "label": "FlixBus Chile · Santiago–Puerto Montt",
+   "supports": "Körülbelül 1039 km, legalább 13 óra 20 perc, 22 599 CLP-től; indulások a San Borja és a Sur terminálról."
   },
   {
-   "label": "Centropuerto · A Los Héroes indulási pont lecserélése Repúblicára",
-   "supports": "A Los Héroes indulási pont lecserélése Repúblicára."
+   "label": "FlixBus Chile · Santiago–Puerto Varas",
+   "supports": "Körülbelül 1021 km, legalább 12 óra 50 perc, 26 299 CLP-től, a legkorábbi indulás általában 18:20 körül."
   },
   {
-   "label": "Red Movilidad · Felnőtt buszjegy, valamint időfüggő metró- és Tren Nos-árak és az átszállási feltételek",
-   "supports": "Felnőtt buszjegy, valamint időfüggő metró- és Tren Nos-árak és az átszállási feltételek."
+   "label": "FlixBus Chile · Santiago–Calama",
+   "supports": "Körülbelül 1560 km, legalább 21 óra 40 perc, 37 099 CLP-től."
   },
   {
-   "label": "LATAM Chile · Santiago–Calama kiinduló viteldíj chilei pesóban",
-   "supports": "Santiago–Calama kiinduló viteldíj chilei pesóban."
+   "label": "FlixBus Chile · Santiago–Valparaíso",
+   "supports": "Santiago (Pajaritos, Av. Los Pajaritos 3820, Maipú, a metróállomás mellett) és a valparaísói Terminal Rodoviario között; legalább 1 óra 29 perc; 3999 CLP-től (2026. december 5.); jegyek a weboldalon, az alkalmazásban vagy hivatalos értékesítési pontokon."
   },
   {
-   "label": "LATAM Chile · Calama–Santiago kiinduló viteldíj chilei pesóban",
-   "supports": "Calama–Santiago kiinduló viteldíj chilei pesóban."
+   "label": "Chile Travel · Valparaíso",
+   "supports": "Buszok az Alameda és a Pajaritos terminálról, majdnem 2 órás úttal."
   },
   {
-   "label": "Chile Travel · Dombok",
-   "supports": "Dombok, negyedek, a Mercado Central és a santiagói repülőtér."
+   "label": "Centropuerto · Repülőtéri busz menetrendje és díjai",
+   "supports": "A nyitott jegy 90 napig érvényes, 2500 CLP egy útra és 4300 CLP oda-vissza; megállók: Pajaritos, USACH · Terminal Alameda, Estación Central és Metro República az 1-es vonal mellett; nappal 7–8 percenként Pajaritosba (a T2-ről körülbelül 16 perc) és 10 percenként az USACH-hoz (34), az Estación Centralhoz (40) és a Repúblicához (48); a Repúblicától a T2-ig körülbelül 45 perc, Pajaritostól a T2-ig körülbelül 26; a T1-ről (belföldi járatok) körülbelül 5 perccel több; éjszaka kevesebb busz."
   },
   {
-   "label": "Chile Travel · Kikötői kilátópontok",
-   "supports": "Kikötői kilátópontok, ascensorok, domboldali negyedek és a megközelítés Santiagóból."
+   "label": "Centropuerto · A República felváltja a Los Héroest",
+   "supports": "A városi indulás a Los Héroesről a Metro Repúblicára, Echaurren 16. alá költözött."
   },
   {
-   "label": "Chile Travel · San Pedro",
-   "supports": "San Pedro, sósíkságok, gejzírek és a Calama felé vezető közúti kapcsolat."
+   "label": "Nuevo Pudahuel (a repülőtér üzemeltetője) · Hivatalos taxik",
+   "supports": "Taxi Básico Oficial és Taxi Turismo Oficial, szabályozott, 24 órás; fizetés a repülőtéren belüli pultoknál az út előtt, a járműben nincs pótdíj; beszállás a bejegyzett járművek számára fenntartott, korlátozott területen."
   },
   {
-   "label": "Chile Travel · Puerto Natales-i vízpart",
-   "supports": "A Puerto Natales-i vízpart, a Mylodon-barlang, a szezonális repülőtér és a közúti megközelítés."
+   "label": "Nuevo Pudahuel (a repülőtér üzemeltetője) · Hivatalos buszok",
+   "supports": "A hivatalos Centropuerto és TurBus Aeropuerto buszok, utóbbi a Terminal Alamedához és onnan."
   },
   {
-   "label": "Chile Travel · Grey-gleccser",
-   "supports": "A Grey-gleccser, a W és az O útvonal, valamint a megközelítés Natalesből és Punta Arenasból."
+   "label": "Nuevo Pudahuel (a repülőtér üzemeltetője) · Hivatalos minibuszok",
+   "supports": "A hivatalos minibusz-üzemeltetők: Cabify (közös vagy kizárólagos furgonok, pultok a repülőtéren), Transvip és WeTransport."
   },
   {
-   "label": "Chile Travel · Llanquihue-i városok",
-   "supports": "A Llanquihue-tó menti városok, a Teatro del Lago és a megközelítés Puerto Montt repülőteréről."
+   "label": "Chile Travel · Közlekedés Chilében",
+   "supports": "Engedélyezett közlekedési pultok a T2 kijáratánál a csomagkiadó után; santiagói terminálok: Alameda (Av. Libertador Bernardo O'Higgins 3570.), Los Héroes, San Borja (korábban Terminal Norte) és Santiago (korábban Terminal Sur) úticéljaikkal; az Estación Central az Av. Libertador Bernardo O'Higgins 3170. alatt az 1-es vonalon; Chillán–Estación Central vonat, körülbelül 400 km, körülbelül 4 óra 40 perc, megáll Rancaguában, Talcában és Linaresben; Limache–Puerto vonat; bip! kártya vagy a Red alkalmazás QR-kódja."
   },
   {
-   "label": "Chile Travel · Chiloé cölöpházai",
-   "supports": "Chiloé cölöpházai, templomai, parkjai és a megközelítés kompon vagy repülővel."
+   "label": "Chile Travel · Santiago",
+   "supports": "A repülőtér 17 km-re van a központtól."
   },
   {
-   "label": "Transfer Pampa · Calama–San Pedro megosztott transzfer egyirányú és oda-vissza árai személyenként",
-   "supports": "Calama–San Pedro megosztott transzfer egyirányú és oda-vissza árai személyenként."
+   "label": "Egyesült Királyság FCDO · Biztonság",
+   "supports": "Megbízottnak kiadó csalók az érkezési csarnokban nyakbaakasztós kártyákkal, kabátokkal és árlistákkal; engedély nélküli sofőrök, akik 50 000 helyett 5 000 000 CLP-t terhelnek olvashatatlan kártyaolvasókon; fizetés a két hivatalos pultnál a vámellenőrzés után; taxik előzetes foglalása; fuvarmegosztó alkalmazásokon át foglalható taxitársaságok; ne tartson értéktárgyat a busz csomagtereiben; bérautók defektjei és lopások kilátóknál és benzinkutaknál; az Egyesült Királyság fényképes jogosítványa 3 hónapig érvényes; útlevél és turistakártya a járműben; burkolt főutak; a fizetős utak egyre gyakoribbak; aknamezők a perui, bolíviai és argentin határ közelében, némelyik az autópályák széléig; téli határzárak júniustól szeptemberig; nincs autóbiztosítás Rapa Nuin."
   },
   {
-   "label": "CONAF · Valle de la Luna elővételes jegy",
-   "supports": "Valle de la Luna elővételes jegy, az általános díj és a Los Flamencos rezervátum szektorai."
+   "label": "Kanada kormánya · Utazási tanács Chiléről",
+   "supports": "Zsebtolvajok a santiagói metróban és a buszmegállókban, figyelemelterelést alkalmazva; megbízható taxitársaságok vagy fuvarmegosztó alkalmazások; alvó utasok kirablása a városok közötti buszokon, különösen Calamától Antofagastába, San Pedro de Atacamába vagy Santiagóba; gumidurrantásos lopások bérautókból Valparaísóban és Santiagóban; kanadai jogosítvány legfeljebb 90 napig, nemzetközi vezetői engedély ajánlott; zéró tolerancia az ittas vezetéssel szemben; piros lámpánál nem szabad jobbra fordulni, hacsak tábla nem engedi; írásbeli engedély a külföldre vitt bérautóhoz 3–5 nappal előbb; nincs autóbiztosítás a Húsvét-szigeten; másodlagos és hegyi utak veszélyei; az Argentínával közös határátkelők télen, júniustól szeptemberig zárva."
   },
   {
-   "label": "FlixBus Chile · A Santiago–Valparaíso útvonal üzemeltetői minimális menetideje",
-   "supports": "A Santiago–Valparaíso útvonal üzemeltetői minimális menetideje, távolsága, kiinduló ára és a terminálok címe."
+   "label": "Német Szövetségi Külügyi Hivatal · Chilei utazási és biztonsági tanácsok",
+   "supports": "Soha ne tegyen kézipoggyászt a távolsági buszok felső csomagtartójára; defekt (feltételezett defekt) után hajtson tovább egy benzinkútig; vonatok Santiagóból csak délre, Chillánig; súlyos autó- és buszbalesetek, különösen északon; a német jogosítvány legfeljebb 90 napig elismert, spanyol fordítás vagy nemzetközi jogosítvány ajánlott. Súlyos autó- és buszbalesetek, különösen északon, a gyorshajtás és a vezetők fáradtsága miatt."
   },
   {
-   "label": "Buses Transantin · A Santiago–Valparaíso útvonal közzétett átlagos menetideje",
-   "supports": "A Santiago–Valparaíso útvonal közzétett átlagos menetideje."
+   "label": "France Diplomatie · Conseils aux voyageurs, Chili",
+   "supports": "A lopások erős emelkedése a calamai repülőtéren és buszpályaudvaron, rendkívüli éberség ott és a buszokon; bérautók defektje: maradjon a járműben, hívja a bérbeadó céget, utasítsa vissza az idegenek segítségét; a heveny hegyibetegség a jármű feletti uralom hirtelen elvesztését okozhatja."
   },
   {
-   "label": "Chile Travel · A Puerto Natales-i kifutópálya dátumhoz kötött elérhetősége és korlátozási időszakai 2027 januárja és márciusa között",
-   "supports": "A Puerto Natales-i kifutópálya dátumhoz kötött elérhetősége és korlátozási időszakai 2027 januárja és márciusa között."
+   "label": "Metro de Santiago · Nyitvatartás és díjak",
+   "supports": "Hétfőtől péntekig 06:00–23:00, szombaton 06:30–23:00, vasárnap és ünnepnapokon 07:30–23:00; díjak 895, 815 és 735 CLP idősávonként."
   },
   {
-   "label": "SKY Airline · Santiagóból Puerto Natalesbe",
-   "supports": "Havi viteldíjnaptár, 2027 júniusát és júliusát is beleértve. A viteldíjak friss keresések eredményei, a szabad helyek a járat dátumától függenek."
+   "label": "Red Movilidad · Díjak",
+   "supports": "Metró és Tren Nos 735 CLP (06:00–06:59, 20:45–23:00), 815 CLP (hétköznap 09:00–17:59 és 20:00–20:44, hétvégén és ünnepnapokon), 895 CLP (07:00–08:59, 18:00–19:59); busz 795 CLP; bip! kártya vagy QR-kód a Red vagy a BancoEstado alkalmazásból; legfeljebb két átszállás 120 percen belül, ugyanabban az irányban, buszjáratok ismétlése nélkül."
   },
   {
-   "label": "LATAM · Santiagóból Puerto Natalesbe",
-   "supports": "Meghirdetett közvetlen Santiago–Puerto Natales járatok, köztük a közzétett repülőtéri zárásba eső dátumok."
+   "label": "Red Movilidad · bip! kártya",
+   "supports": "Feltöltés 1000 CLP-től 25 500 CLP-ig; a metró és a Tren Nos jegypénztáraiban, a Centro bip!-nél és a Puntos bip!-nél árulják és töltik; a távoli feltöltéseket egy totemnél érvényesítik."
+  },
+  {
+   "label": "Red Movilidad · Érintés nélküli kártyák a metróban",
+   "supports": "Visa és Mastercard érintéses fizetés a metró és a Tren Nos kapuinál, a külföldön kiadott kártyákkal is."
+  },
+  {
+   "label": "Chile Travel · Történelmi városközpont",
+   "supports": "A Plaza de Armas (3-as és 5-ös vonal) és a Bellas Artes (5-ös vonal) állomások."
+  },
+  {
+   "label": "Chile Travel · Lastarria és Bellas Artes",
+   "supports": "A Universidad Católica (1-es vonal) és a Bellas Artes (5-ös vonal) állomások."
+  },
+  {
+   "label": "Chile Travel · Sky Costanera",
+   "supports": "A Tobalaba állomás az 1-es és a 4-es vonalon."
+  },
+  {
+   "label": "Geysers del Tatio · Megközelítés",
+   "supports": "Santiago–Calama járat körülbelül 2 óra a LATAM, a Sky Airline és a JetSMART járatán."
+  },
+  {
+   "label": "SKY Airline · Santiago–Calama díjak",
+   "supports": "Basic díjú oda-vissza jegy 83 980 CLP 2026. december 16–20-ra (2026. december 2-i leolvasás, az utazási költség útmutatóval közös); minden dátumpár külön árazva; a Basic díj csak kézitáskával."
+  },
+  {
+   "label": "SKY Airline · Termék-árlista",
+   "supports": "Belföldi járatok: legfeljebb 25x35x55 cm-es kabinbőrönd 16 USD-től (32 USD a másik oszlopban); az első 23 kg-os feladott csomag 22 USD-től foglaláskor és 39 USD."
+  },
+  {
+   "label": "Chile Travel · A Natales repülőtér 2027 januárjától márciusáig",
+   "supports": "Részleges üzem 2027. január 1.–március 31., normál üzem január 1–10., utána főként péntektől vasárnapig vagy szombattól vasárnapig; a nyitott és zárt napok felsorolva, zárva március 29–31.; a Punta Arenas-i repülőtér egész évben normálisan működik napi járatokkal Santiagóból."
+  },
+  {
+   "label": "Chile Travel · Puerto Natales",
+   "supports": "A repülőtér 15 percre van a központtól, szezonális járatokkal Santiagóból."
+  },
+  {
+   "label": "Chile Travel · Rapa Nui",
+   "supports": "Az egyetlen megközelítés a Mataveri repülőtéren át, kizárólag Santiagóból induló közvetlen járattal, 5 óra 30 perc, 3700 km."
+  },
+  {
+   "label": "Chile Travel · Beutazási feltételek és vízum",
+   "supports": "A Rapa Nui FUI a járat előtti 48 órán belül és egy 30 napon belüli visszajegy."
+  },
+  {
+   "label": "Mahinatur · Autóbérlés Rapa Nuin",
+   "supports": "Suzuki Jimny 4x4 24 óránként 80 000 CLP, teli tankkal szállítva."
+  },
+  {
+   "label": "Chile Travel · San Pedro de Atacama",
+   "supports": "A calamai repülőtér 100 km-re a 23-as úton; az antofagastai repülőtér 315 km, 4 óra."
+  },
+  {
+   "label": "Transfer Pampa · Calama–San Pedro transzferek",
+   "supports": "17 900 CLP egy útra és 34 000 CLP oda-vissza személyenként; egy kézipoggyász és egy extra csomag; találkozó a csomagkiadó után, a foglalás érvényesítése a pultnál; körülbelül 1 óra 15 perc; nincs rendszeres szolgáltatás a 21:15-től 06:25 előtt érkezőknek, csak magán; a visszaút belföldi járat előtt 3 óra 30 perccel, nemzetközi előtt 5 órával indul San Pedróból."
+  },
+  {
+   "label": "Chile Travel · Valle de la Luna",
+   "supports": "15 km-re San Pedrótól a 23-as úton."
+  },
+  {
+   "label": "Chile Travel · Tatio gejzírek",
+   "supports": "80 km és 1 óra 30 perc a B-245-ös úton, kavicsos úton."
+  },
+  {
+   "label": "KAYAK · Autóbérlés a calamai El Loa repülőtéren",
+   "supports": "A kisautók jellemzően körülbelül 31 USD naponta; a SUV-k a legnépszerűbb kategória, átlagosan 46 USD naponta."
+  },
+  {
+   "label": "KAYAK · Autóbérlés Santiago repülőterén",
+   "supports": "A kisautók jellemzően körülbelül 25 USD naponta."
+  },
+  {
+   "label": "Chile Travel · Puerto Varas és Frutillar",
+   "supports": "El Tepual járatok Santiagóból 1 óra 45 perc; Puerto Varas 22 km és 30 perc, Frutillar 40 km és 50 perc."
+  },
+  {
+   "label": "Chile Travel · Chiloé",
+   "supports": "Járatok Santiagóból a castrói Mocopulliba, 2 óra; alternatíva az El Tepualon és a Pargua komppal; busszal Castróba körülbelül 14 óra az átkeléssel együtt."
+  },
+  {
+   "label": "Naviera Cruz del Sur · Pargua–Chacao átkelés",
+   "supports": "Pargua–Chacao kompok 24 órában, évi 365 napon; autó, SUV vagy kombi 16 000 CLP."
+  },
+  {
+   "label": "Chile Travel · Punta Arenas",
+   "supports": "A Presidente Carlos Ibáñez del Campo repülőtér közvetlen járatokkal Santiagóból, 20 km-re a központtól."
+  },
+  {
+   "label": "Bus-Sur · Útvonalak és menetrendek",
+   "supports": "Punta Arenas–Puerto Natales naponta, 3 óra 15 perc, 11 000 CLP-től, csatlakozás a Punta Arenas-i repülőtérhez minden indulásnál; főszezon (szeptember–április) indulások 07:00-tól 21:00-ig (a 21:00-s októbertől), holtszezon (május–augusztus) 07:00-tól 19:00-ig; Natales–Torres del Paine szeptembertől áprilisig, szakaszonként 18 000 CLP, a Greyhez vagy onnan 30 000 CLP, belső transzferek 5000 vagy 10 000 CLP, irodákban árulják, online nem; visszaindulások a Laguna Amargától 11:00 (novembertől), 15:00 és 20:15, érkezés Natalesbe körülbelül 17:05 vagy 21:30; Natales–El Calafate egész évben, körülbelül 6 óra, 40 000 CLP-től, az érkezés a határformaságok miatt változhat."
+  },
+  {
+   "label": "Chile Travel · Torres del Paine",
+   "supports": "A Grey-gleccser, a W és az O túraútvonal, és a megközelítések Natalesből és Punta Arenasból."
+  },
+  {
+   "label": "A Belügyminisztérium Határátkelő Egysége · Los Libertadores átkelő",
+   "supports": "A Los Libertadores komplexum: minden jármű, 3220 m tengerszint feletti magasságban, 60-as CH út, legközelebbi város Los Andes."
+  },
+  {
+   "label": "Cabify · Santiagói díjak",
+   "supports": "A Santiagóban elérhető kategóriák között van a Cabify Taxi; az alapdíjak a Közlekedési és Távközlési Minisztérium által szabályozottak."
+  },
+  {
+   "label": "Buses Cruz del Sur · Kezdőlap",
+   "supports": "Santiagói indulások saját peronról a Terminal Los Héroesnél; útvonalak Temucóba, Valdiviába, Osornóba, Puerto Monttba, Ancudba és Castróba; saját terminálok és jegypénztárak Ancudban, Castróban és Quellónban; emeletes buszok. 1958 óta köti össze Santiagót és Chiloét."
+  },
+  {
+   "label": "Andesmar · Távolsági buszok",
+   "supports": "Mendoza–Santiago és más útvonalak Santiago de Chilébe; semi-cama ülések 140°-ig, ejecutivo ülések 160°-ig dönthetők."
+  },
+  {
+   "label": "Buses Ahumada · Nemzetközi járat",
+   "supports": "Santiago–Mendoza nemzetközi járat; érvényes útlevél szükséges; legfeljebb 2 db 23 kg-os csomag a csomagtérben és 1 kézipoggyász; visszatérítés az indulás előtt legfeljebb 4 órával, 10% levonással."
+  },
+  {
+   "label": "A Belügyminisztérium Határátkelő Egysége · Los Libertadores lezárás",
+   "supports": "A Cristo Redentor rendszert a Los Libertadoresnél felhalmozódott hó lezárta, újranyitási dátum kitűzése nélkül; a Jama, a Pino Hachado és a Cardenal Antonio Samoré üzemel."
+  },
+  {
+   "label": "Naviera Austral · Útvonalak",
+   "supports": "Puerto Montt–Chaitén, Castro–Chaitén és Quellón–Chaitén útvonalak Chile déli részének hét útvonala és 18 kikötője között."
   }
  ],
  "airport": {
   "name": "Arturo Merino Benítez nemzetközi repülőtér",
-  "onward": "A Centropuerto összeköti a repülőteret Pajaritosszal és Repúblicával."
+  "onward": "A Centropuerto mindkét terminált összeköti a metró 1-es vonalával Pajaritosnál, az USACH-nál, az Estación Centralnál és a Repúblicánál."
  },
  "photos": {
   "transport-chile-1": {
-   "alt": "Egy személyvonat a valparaísói Puerto állomás közelében",
-   "caption": "Egy személyvonat a valparaísói Puerto állomás közelében."
+   "alt": "Személyvonat a valparaísói Puerto állomás közelében",
+   "caption": "Személyvonat a valparaísói Puerto állomás közelében."
   },
   "transport-chile-2": {
    "alt": "A buszperonok a santiagói Lo Ovallénál",
    "caption": "A buszperonok a santiagói Lo Ovallénál."
   },
   "transport-chile-3": {
-   "alt": "Az utascsarnok a santiagói repülőtéren",
-   "caption": "Az utascsarnok a santiagói repülőtéren."
+   "alt": "Az utascsarnok Santiago repülőterén",
+   "caption": "Az utascsarnok Santiago repülőterén."
   },
   "transport-chile-4": {
    "alt": "A valparaísói Puerto vasútállomás külseje",
@@ -173,9 +344,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
