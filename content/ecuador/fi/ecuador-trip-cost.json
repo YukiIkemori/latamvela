@@ -1,248 +1,453 @@
 {
  "lang": "fi",
  "source": "ecuador-trip-cost",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Ecuadorin matkan hinta",
  "province": "Ecuador",
- "title": "Mitä kymmenen yötä Ecuadorissa maksaa: Quito, Otavalo ja Santa Cruz",
- "description": "Laske kahden aikuisen yhdentoista päivän matkan hinta: kuusi yötä Quitossa, Otavalon retki, neljä yötä Puerto Ayorassa, Galápagosin pääsymaksu ja lennot saarille.",
- "searchIntent": "Laske kahden aikuisen yhdentoista päivän matkan hinta: kuusi yötä Quitossa, retki Otavaloon ja neljä yötä Puerto Ayorassa, mukana Galápagosin pääsymaksu ja lennot saarille.",
- "intro": "Viisi yötä Quitossa jättää aikaa vanhalle kaupungille ja Otavalon toripäivälle. Lennä Baltralle neljäksi yöksi Santa Cruzille ja nuku sitten vielä yksi yö Quitossa ennen kansainvälistä lentoa. Tähän matkaan kuuluu kymmenen hotelliyötä. Erillisessä [kymmenen päivän reitissä](ecuador/ecuador-10-days) on yhdeksän yötä, ja siihen kuuluu toinenkin saari.",
- "answer": "Keskitasolla varaa noin 1 420 USD henkeä kohti tai 2 830 USD kahdelta ilman lentoja, 10 %:n puskuri mukaan lukien. Pyydä Quito–Baltra-meno-paluulennosta tarjous molemmille matkustajille niin, että siinä ovat mukana matkatavarat ja kummankin matkustajan asuinpaikan mukainen hintaluokka. Lisää tämä tarjoushinta 10 %:lla korotettuna kohteen kulujen budjettiin. Kansainvälinen lento tulee erikseen.",
- "duration": "11 päivää (10 yötä)",
- "base": "Quito 5 yötä, Puerto Ayora 4, Quito 1",
- "season": "Sovita Otavalon päivä tiistaille tai lauantaille. Tarkista kaikkien lentojen ja molempien hotellien hinnat uudelleen yhdessä oman matkakuukautesi mukaan.",
- "stayText": "Varaa viisi ensimmäistä yötä ja viimeinen yö mantereella erikseen, ja niiden väliin neljä yötä Santa Cruzilla.",
+ "title": "Kymmenen päivää Ecuadorissa: Quito ja kaksi Galápagosin saarta kahdelle",
+ "description": "Quito, Santa Cruz ja San Cristóbal 10 päivässä, huoneet, saarilennot ja puistomaksut mukana: noin USD 1 390 edullisesti, USD 2 120 keskitasolla, USD 3 460 mukavasti.",
+ "searchIntent": "Paljonko kymmenen päivää Ecuadorissa maksaa: kokonaisbudjetti Quitoon ja Galápagosille (Santa Cruz ja San Cristóbal) edulliselle, keskitason ja mukavuustason matkalle, hotellihuoneineen, ruokineen, saarilentoineen, puistomaksuineen, lauttoineen, retkineen, SIM-korttineen ja lentoineen Lontoosta.",
+ "intro": "Klassinen ensimmäinen Ecuadorin-matka yhdistää kolme yötä Quitossa ja kuusi Galápagosilla: neljä Puerto Ayorassa Santa Cruzilla ja kaksi Puerto Baquerizo Morenossa San Cristóbalilla, niin että lennät saarille Baltraan ja pois San Cristóbalilta. Tämä opas hinnoittelee matkan kolmella tasolla kahdelle huonetta jakavalle matkailijalle [kymmenen päivän reittimme](ecuador/ecuador-10-days) öiden mukaan, ja kaikki ateriat, saarilennot, puistomaksut, lautta ja venepäivä ovat summissa mukana. Sen jälkeen opas hinnoittelee mannermaan viikon; lopuksi lisätään vain lento kotoa.",
+ "answer": "Kymmenen päivää Ecuadorissa Quiton ja Galápagosin reitillämme maksaa noin **USD 1 390 hengeltä edullisesti**, **USD 2 120 keskitasolla** tai **USD 3 460 mukavasti**, kun kaksi ihmistä jakaa huoneen, ennen lentoa kotoa. Summaan sisältyvät yhdeksän hotelliyötä, kaikki ateriat, molemmat saarilennot, lautta, North Seymourin venepäivä ja 10 %:n varaus. Kaksi hintaa on kaikilla tasoilla sama: **USD 200** hengeltä Galápagosin kansallispuiston sisäänpääsystä ja **USD 240** North Seymourin päivästä. Varaa ensin molemmat saarilennot ja sitten neljä yötä Puerto Ayorassa. Viikko mantereella, eli Quito, Cotopaxi ja Baños, maksaa sen sijaan noin USD 560, 850 tai 1 280 hengeltä. Meno-paluulento Lontoosta lisää noin GBP 900–1 330 hengeltä.",
+ "duration": "10 päivää, 9 yötä: 3 Quitossa, 4 Puerto Ayorassa (Santa Cruz) ja 2 Puerto Baquerizo Morenossa (San Cristóbal).",
+ "base": "Quito, Puerto Ayora ja Puerto Baquerizo Moreno, North Seymourin venepäivä ja Santa Cruzin ylänkö mukana.",
+ "season": "Hinnat on laskettu tavallisille arki-illoille joulun, karnevaalin ja pääsiäisviikon ulkopuolella.",
+ "stayText": "Varaa nämä huoneet kohteissa {places} omille päivämäärillesi; yllä olevat summat perustuvat niiden hintoihin.",
  "keywords": [
   "Ecuadorin matkan hinta",
-  "Ecuadorin-matka",
-  "Quito 5 yötä, Puerto Ayora 4, Quito 1"
+  "Ecuadorin budjetti",
+  "paljonko Ecuador maksaa",
+  "Galápagosin matkan hinta",
+  "Ecuador 10 päivää hinta",
+  "Ecuadorin matkabudjetti päivässä"
  ],
  "sections": [
   {
-   "title": "Kolme budjettia kahdelle aikuiselle",
+   "title": "Kokonaishinnat",
    "paragraphs": [
-    "| Matka | Kohteen kulut henkeä kohti | Kohteen kulut kahdelta | Kahdelta, jos kotimaanlennot maksavat yhteensä 540,94 USD |\n| --- | ---: | ---: | ---: |\n| Edullinen | 1 050 USD | 2 090 USD | 2 690 USD |\n| Keskitaso | 1 420 USD | 2 830 USD | 3 430 USD |\n| Mukavuustaso | 1 890 USD | 3 780 USD | 4 380 USD |",
-    "Hinnat ovat Yhdysvaltain dollareina kahdelle samaa huonetta jakavalle brittiläiselle aikuiselle, jotka eivät asu Ecuadorissa. Saavu Quitoon ensimmäisenä päivänä ajoissa illalliselle ja lähde yhdentenätoista päivänä aamiaisen jälkeen. Viiden ensimmäisen yön jälkeen kaikki neljä saariyötä vietetään Puerto Ayorassa. Viimeinen yö Quitossa antaa mantereella yhden päivän jatkoyhteyksiä varten. Loppusummat on pyöristetty lähimpään kymmeneen dollariin. Kumpikin kahden hengen sarake sisältää 10 %:n puskurin niistä kuluista, jotka se kattaa. Viimeinen sarake havainnollistaa julkaistuja lähtöhintoja; kaksi ensimmäistä eivät sisällä lentoja lainkaan."
+    "Kymmenen päivää kahdelle huonetta jakavalle maksaa suunnilleen näin, ennen lentoa kotoa:",
+    "| Taso | Hengeltä, noin | Kahdelle, noin | Huoneet, kahdelle |\n| --- | ---: | ---: | ---: |\n| Edullinen | USD 1 390 (GBP 1 060) | USD 2 780 (GBP 2 130) | USD 440 |\n| Keskitaso | USD 2 120 (GBP 1 620) | USD 4 230 (GBP 3 240) | USD 1 480 |\n| Mukava | USD 3 460 (GBP 2 650) | USD 6 910 (GBP 5 290) | USD 3 220 |",
+    "Summiin sisältyvät yhdeksän hotelliyötä, kaikki ateriat, molemmat saarilennot, puistomaksut, kaikki kuljetukset ja lautta, retket, eSIM jokaiselle sekä 10 %:n varaus kaikkeen paitsi huoneisiin, lentoihin ja maksuihin. Se on noin USD 140, 210 tai 350 hengeltä päivässä; ilman huoneita noin USD 1 170, 1 370 tai 1 840 hengeltä. Punta on laskettu Euroopan keskuspankin ristikurssilla, noin USD 1,31 punnalta."
    ]
   },
   {
-   "title": "Mitä huoneita hinnalla saa",
+   "title": "Matka, jonka budjetti kattaa",
    "paragraphs": [
-    "Kaikissa kolmessa vaihtoehdossa Quiton majoituksena on Hotel Seis de Diciembren 65 USD:n kahden hengen huone, jonka hintaan aamiainen sisältyy. Santa Cruzilla edullinen vaihtoehto on Costa del Sol Guest House, 50 USD huoneelta ja lisäksi 12 USD kahdesta aamiaisesta. Keskitasolla saa Hotel Mainaon 159,99 USD:n kahden hengen huoneen; mukavuustasolla saman hotellin superior-huoneen, jossa on king size -vuode ja oma parveke, hintaan 292,99 USD. Kumpaankin Mainaon hintaan sisältyvät verot ja aamiainen.",
-    "Kymmenelle yölle huoneiden ja aamiaisten kulut ovat siten kahdelta 638 USD, 1 029,96 USD tai 1 561,96 USD. Seis de Diciembre ja Costa del Sol eivät erittele veroja näillä hinnastosivuillaan. Pyydä lopullinen huonelasku omille päivillesi; mahdolliset muut hotellimaksut eivät sisälly näihin lukuihin."
+    "Kaksi aikuista seuraa [Ecuador 10 päivässä](ecuador/ecuador-10-days) -reittimme öitä: kolme yötä Quiton vanhassakaupungissa, lento Baltraan päivänä 4, neljä yötä Puerto Ayorassa North Seymourin ja ylängön kera, lautta San Cristóbalille päivänä 8, kaksi yötä Puerto Baquerizo Morenossa ja lento takaisin Quitoon päivänä 10, ilman reitin TelefériQo-kyytiä (USD 18 kahdelle). Hinnat ovat tavallisille arki-illoille marraskuun lopussa 2026, joulun, karnevaalin ja pääsiäisviikon ulkopuolella. Mihin kukin rivi perustuu:"
+   ],
+   "bullets": [
+    "**Huoneet:** [majoitusoppaamme](ecuador/where-to-stay-ecuador) hotellit joko omilla hinnoillaan tai KAYAKin keskimääräisellä arki-illan hinnalla. Aamiainen sisältyy hintaan tai on laskettu mukaan, paitsi Plaza Grande Hotelissa, Golden Bay Galápagosissa ja mannerviikolla kaikissa paitsi Cotopaxin lähellä sijaitsevassa Los Mortiñosissa: kysy aamiaisesta varatessasi.",
+    "**Ateriat:** kaksi lounasta ja kolme illallista Quitossa, kolme lounasta ja neljä illallista Santa Cruzilla sekä kolme lounasta ja kaksi illallista San Cristóbalilla; North Seymourin ja Kicker Rockin veneillä tarjotaan lounas. Quiton hinnat ovat kahden ravintolan ruokalistoilta; saarten ateriat ovat suunnilleen paikallisen yrittäjän vuoden 2026 hintahaarukoiden puolivälissä: USD 6,50 päivän lounaasta, USD 10 kalasta tai cevichestä paikallisessa ravintolassa, USD 23 turistiravintolassa ja USD 3,25 paikallisesta oluesta (USD 6 turistiravintolassa).",
+    "**Saarilennot:** KAYAKin tyypilliset meno-paluuhinnat puolitettuina (USD 309–439 Quito–Baltra, USD 325–391 San Cristóbal–Quito), tasosta riippuen alin, keskimmäinen ja ylin.",
+    "**Maksut, kuljetukset ja retket:** viralliset maksut ja yrittäjien omat hinnat; viisumimaksua ei ole, koska muun muassa brittipassin haltijat eivät tarvitse viisumia ([maahantulo-opas](ecuador/entry-ecuador))."
    ]
   },
   {
-   "title": "Neljä lentoasemakyytiä Quitossa",
+   "title": "Edullinen: noin USD 2 780 kahdelle",
    "paragraphs": [
-    "Varaa neljä kuljetusta: saapuminen kansainvälisellä lennolla, lähtö Baltralle, paluu Baltralta ja lähtö kansainväliselle lennolle. Ruta Shuttle mainostaa lentoaseman ja kaupungin välistä kyytiä alkaen 35 USD ajoneuvolta enintään kolmelle hengelle. Tällä lähtöhinnalla neljä kyytiä maksavat parilta 140 USD. Lisää kaupunkipäiville kuusi metromatkaa henkeä kohti tavalliseen 0,45 USD:n hintaan.",
-    "LATAMin Ecuadorin reittisivuilla näkyi yhdensuuntaisia lähtöhintoja: 122,79 USD Quitosta Baltralle ja 147,68 USD päinvastaiseen suuntaan. Kahdelta se tekisi 540,94 USD ilman matkatavaroita. Mainostetuista hinnoista ei näe, voivatko kaksi Ecuadorissa asumatonta matkustajaa ostaa näitä hintoja toisiaan vastaaville päiville. Kohteen kulujen budjetti ei sisällä lentoja."
+    "Yksinkertaisia hotelleja ja majataloja, keittoja ja päivän lounaita, yleinen bussi Baltrasta ja puistohintainen vene saarten välillä."
+   ],
+   "bullets": [
+    "**Huoneet, noin USD 440.** Hostal Viena Internacional, Flores 600 Quitossa (noin USD 42 aamiaisen kanssa), Costa del Sol Guest House Puerto Ayorassa (USD 50, plus USD 12 kahden hengen aamiaisesta) ja Casa de Jeimy, Colón ja Avenida 12 de Febrero, Puerto Baquerizo Moreno (noin USD 35).",
+    "**Saarilennot, noin USD 630.** Noin USD 317 hengeltä molemmista yhteensä.",
+    "**Puiston sisäänpääsy ja kauttakulkukortti, USD 440.** USD 200 ja USD 20 kummaltakin.",
+    "**Ruoka, noin USD 370.** Quitossa noin USD 23 päivässä hengeltä Hasta la Vuelta, Señor -ravintolassa: lounaaksi humita ja tamal de gallina mehun kanssa sekä illalliseksi locro quiteño, peruna-juustokeitto (USD 6,99), ja empanadas de verde (USD 5,99). Puerto Ayorassa noin USD 18 päivässä: päivän lounas Mercado Municipalissa kalasataman vieressä (noin USD 6,50) ja päivän grillattu kala vesipullon kanssa Calle Charles Binfordin kioskeilla, jotka valtaavat kadun iltaisin (noin USD 11,50). San Cristóbalilla noin USD 25 päivässä: encebollado, tonnikala-yuccakeitto (noin USD 3,50), tai bolón de verde aamiaiseksi, päivän lounas ja grillattua kalaa riisin ja papujen kera El Sabor Costeñossa (noin USD 10).",
+    "**Liikkuminen, noin USD 240.** Ruta Shuttlen lentokenttäauto kaksi kertaa (USD 35 autolta); Lobito-bussi (USD 5), Itabaca-proomu (USD 1) ja bussi Puerto Ayoraan (noin USD 5) kummallekin; puistohintainen vene San Cristóbalille (USD 30, plus USD 0,80 vesitaksi); ja Taxi Expressin kolmen tunnin ylängön retki (USD 84 autolta). Varaus kattaa bussin tai taksin San Cristóbalin lentokentälle (USD 2–3).",
+    "**Nähtävyydet ja retket, noin USD 490.** La Compañían kirkko (USD 6 ulkomaalaiselta aikuiselta) ja Feeling Galápagosin North Seymourin päivä (USD 240) kummallekin.",
+    "**SIM-kortit, noin USD 50.** 15 päivän Airalo-eSIM kummallekin (USD 23).",
+    "**Varaus, noin USD 110.**"
    ]
   },
   {
-   "title": "Baltralta majapaikkaan ja takaisin",
+   "title": "Keskitaso: noin USD 4 230 kahdelle",
    "paragraphs": [
-    "Lentoaseman ylläpitäjä arvioi Lobito-bussin hinnaksi 5 USD, kanavan ylittävän proomun hinnaksi 1 USD ja Puerto Ayoraan vievän maantiebussin hinnaksi 2,50 USD. Edullinen taso ja keskitaso käyttävät tätä 8,50 USD:n menomatkan vertailuhintaa aikuista kohti. Mukavuustaso käyttää samaa bussia ja proomua, mutta kanavalta eteenpäin parille Taxi Expressin 42 USD:n ajoneuvoa.",
-    "Paluumatkalla käytetään eri palvelua. Ecuador Trails ilmoittaa hotellilta Baltralle vievän kuljetuksen hinnaksi alkaen 60 USD henkeä kohti ja kertoo, että sen kuljettaja hoitaa kuljetusmaksut, myös lautan. Varaa tähän suuntaan 120 USD kahdelta. Santa Cruzin tulvien aiheuttaman hätätilan jälkeen Britannia raportoi tiesulkuja ja häiriöitä matkoissa Baltran lentoasemalle. Ennen kuin ostat kumpaakaan lentoa, jota ei voi palauttaa, kysy saaren matkanjärjestäjältäsi, toimivatko tie-, proomu- ja lentoasemayhteydet molempiin suuntiin. Jos matkanjärjestäjä ei pysty takaamaan, että pääset perille, siirrä [Santa Cruzin oleskelua](ecuador/galapagos) myöhemmäksi."
+    "Boutique-hotelli La Ronda -kadulla, istumaan tarjoillut ateriat, lautta hotellinoudolla ja lahtiristeily."
+   ],
+   "bullets": [
+    "**Huoneet, noin USD 1 480.** La Casona de la Ronda Calle Moralesilla (noin USD 132), Hotel Mainao Puerto Ayorassa (USD 159,99 veroineen) ja Casa Opuntia Playa de Oron vieressä (noin USD 224), kaikissa aamiainen.",
+    "**Saarilennot, noin USD 730.** Noin USD 366 hengeltä.",
+    "**Puistomaksut, USD 440.**",
+    "**Ruoka, noin USD 490.** Quitossa noin USD 27 päivässä hengeltä: lounaaksi llapingachos, juustotäytteisiä perunapiirakoita (USD 7,99), ja illaksi seco de pollo (USD 11,99) tai fritada chichan kera Hasta la Vuelta, Señorissa, sekä yksi illallinen, hornado Cantuña, paahdettua porsasta (USD 16,09), La Capillassa. Puerto Ayorassa noin USD 27 päivässä: lounaaksi ceviche ja paikallinen olut paikallisessa ravintolassa ja illaksi päivän saalis oluen kera Charles Binfordin kioskeilla (noin USD 13 kummallekin). San Cristóbalilla noin USD 36 päivässä: päivän lounas sekä päivän saalis oluen kera El Descanso Marinerossa (pääruoat noin USD 15–25).",
+    "**Liikkuminen, noin USD 290.** Kuten edullisella tasolla, mutta GPS Ferryn veneellä (USD 55, nouto hotellilta).",
+    "**Nähtävyydet ja retket, noin USD 610.** La Compañía, Museo de la Ciudad (USD 8), North Seymour ja Feeling Galápagosin lahtiristeily (USD 50) Playa de los Perrosille, Tintoreras-näköalapaikalle ja Las Grietasin snorklausaltaalle.",
+    "**SIM-kortit, noin USD 50.**",
+    "**Varaus, noin USD 140.**"
    ]
   },
   {
-   "title": "Mitä museo, tori ja saaret lisäävät",
+   "title": "Mukava: noin USD 6 910 kahdelle",
    "paragraphs": [
-    "Galápagossaarten kansallispuiston pääsymaksu on 200 USD jokaiselta tämän kävijäluokan aikuiselta, ja sähköinen kauttakulkukortti maksaa lisäksi 20 USD henkeä kohti. Quitossa Museo de la Ciudad perii 8 USD aikuiselta kävijältä, joka tulee Latinalaisen Amerikan ulkopuolelta.",
-    "Kaikkiin kolmeen versioon kuuluu Day Tours Ecuadorin tiistaisin tai lauantaisin Quitosta lähtevä Otavalon retki hintaan 55 USD henkeä kohti. Lounas ja sertifioitu opas sisältyvät hintaan. Ota mukaan 5 USD käteistä aikuista kohti Quitsaton aurinkokellon pääsymaksuun.",
-    "Edullisella tasolla Santa Cruzin päivät jäävät kaupungissa ja rannoilla käymiseen. Keskitasolle lisätään Feeling Galapagosin opastettu lahtiretki alkaen 50 USD hengeltä. Se käy Las Grietasissa, jonne rekisteröidyn Galápagosin matkatoimiston on varattava käyntiaika ennen kuin oppaasi voi viedä sinut sisään. Pyydä vahvistettu käyntiaika, kun varaat retken. Mukavuustasolle lisätään tämä retki sekä Taxi Expressin Los Gemelos -meno-paluu hintaan 56 USD ajoneuvolta enintään neljälle. Jälkimmäinen on pelkkä kuljetus; erikseen vaadittava opas tai kohteen maksu tulisi lisäksi."
+    "Suurhotelli Quiton pääaukiolla, rantamajatalo Puerto Ayorassa, ravintola-ateriat veden äärellä, taksi Itabacan salmelta ja venepäivä Kicker Rockille. Huoneet ovat lähes puolet laskusta."
+   ],
+   "bullets": [
+    "**Huoneet, noin USD 3 220.** Plaza Grande Hotel Plaza de la Independencialla (noin USD 329), Angermeyer Waterfront Inn Punta Estradalla, jonne pääsee vesitaksilla (noin USD 364 aamiaisen kanssa), ja Golden Bay Galápagos Calle Charles Darwinilla (noin USD 391).",
+    "**Saarilennot, noin USD 830.** Noin USD 415 hengeltä.",
+    "**Puistomaksut, USD 440.**",
+    "**Ruoka, noin USD 810.** Quitossa noin USD 42 päivässä hengeltä: lounaaksi Jipijapan kalaceviche pähkinällä (USD 13,99) tai hornado La Capillassa, ja illaksi seco de chivo, lampaanliha-muhennos uvilla-kastikkeessa (USD 16,99), tai meribassia katkarapukastikkeessa käsityöoluen ja jälkiruoan kera Hasta la Vuelta, Señorissa. Puerto Ayorassa noin USD 51 päivässä: Ceviche Lab kalasta, mustekalasta ja katkarapuista (USD 17,99) mehun kera 1835 Restaurant & Coffeessa lounaaksi, ja grillattua kalaa oluen kera ravintolassa Avenida Charles Darwinin rantakadulla (noin USD 29). San Cristóbalilla cevichelounas The Pierissä Jesús de los Mares -laiturin vieressä (noin USD 18,50) ja grillattua kalaa oluen kera rantakadulla (noin USD 29).",
+    "**Liikkuminen, noin USD 320.** Kuten keskitasolla, plus taksi Itabacan salmelta (USD 30 autolta) ja vesitaksit Angermeyerille (USD 0,80 ylitykseltä).",
+    "**Nähtävyydet ja retket, noin USD 1 020.** Kuten keskitasolla, plus Perfect Destinyn seitsemän tunnin Kicker Rockin snorklauspäivä hintaan USD 208 hengeltä, lounas ja välineet mukana (märkäpuku erikseen).",
+    "**SIM-kortit, noin USD 50.**",
+    "**Varaus, noin USD 220.**"
    ]
   },
   {
-   "title": "Yhdeksäntoista lounasta ja illallista sekä aamiainen",
+   "title": "Yksi päivä kullakin tasolla",
    "paragraphs": [
-    "Jokaiselle matkustajalle tulee yhdeksän lounasta ja kymmenen illallista. Neljä lounasta ja neljä illallista syödään Santa Cruzilla. Yksi viidestä mantereen lounaasta sisältyy jo Otavalon retken hintaan. Kaikki kymmenen aamiaista ovat mukana huonelaskelmissa. Valitse alla olevien hintojen avulla muita ruokia, jotka maksavat suunnilleen saman verran.",
-    "Quiton Hasta la Vuelta, Señor -ravintolassa edullisen tason ateriapari on locro-keitto 6,99 USD:lla ja llapingachos kananmunan ja chorizon kera 7,99 USD:lla. Keskitaso käyttää kanavoileipää 8,99 USD:lla ja seco de polloa 11,99 USD:lla. Mukavuustaso käyttää fritadaa 14,99 USD:lla ja seco de chivoa 16,99 USD:lla. Laske ensimmäinen summa neljälle maksulliselle mantereen lounaalle ja toinen kuudelle illalliselle.",
-    "Puerto Ayoran 1835 Restaurant & Coffeessa kevyemmän päivän hinnaksi lasketaan 8,99 USD:n aamiaisvoileipä ja 12,99 USD:n kasvisparmigiana. Keskitaso yhdistää 15,99 USD:n Bahía Gardner -hampurilaisen ja 17,99 USD:n puttanescan. Mukavuustaso yhdistää 17,99 USD:n cevichen ja keskikokoisen brujo-kalan 31,99 USD:lla. Ateria-arviot käyttävät kunkin ruokalistan hintoja paikallisina vertailukohtina, eikä niissä luvata, että jokaista ruokaa tarjoillaan kaikkina kellonaikoina.",
-    "Lisäjuomiksi laske henkeä kohti kuusi kahvia Quitossa 2,05 USD:lla ja neljä kahvia saarella 3,75 USD:lla. Lisää 23 USD 15 päivän ja 5 Gt:n Ecuadorin eSIM-liittymästä yhteen yhteensopivaan puhelimeen edullisella matkalla tai jokaiselle matkustajalle omansa muilla tasoilla. Lataa kartat ennen saarilentoa; datan hinta ei riipu yksittäisen vierailukohteen kuuluvuudesta."
+    "Päivä 7 on ylängön päivä: aamulla taksilla El Chaton kilpikonnien luo ja Los Gemelosin Scalesia-metsään, sitten ilmainen Charles Darwin -tutkimusasema. Hengeltä, puolella taksista (USD 42) ja puolella huoneesta, varaus mukana:"
+   ],
+   "bullets": [
+    "**Edullinen, noin USD 100:** torilounas ja kioskin illallinen (noin USD 18), Costa del Sol (USD 31).",
+    "**Keskitaso, noin USD 160:** cevichelounas ja kioskin illallinen (noin USD 27), Hotel Mainao (USD 80).",
+    "**Mukava, noin USD 290:** lounas 1835:ssä ja illallinen rantakadulla (noin USD 51), kaksi vesitaksia, Angermeyer (noin USD 182)."
    ]
   },
   {
-   "title": "Miten laskut kertyvät",
+   "title": "Seitsemän päivää mantereella",
    "paragraphs": [
-    "| Kahdelta, USD | Edullinen | Keskitaso | Mukavuustaso |\n| --- | ---: | ---: | ---: |\n| Huoneet ja aamiaiset | 638,00 | 1 029,96 | 1 561,96 |\n| Lounaat ja illalliset | 327,64 | 487,64 | 723,64 |\n| Liikkuminen kohteessa | 282,40 | 282,40 | 319,40 |\n| Käynnit ja saarten maksut | 576,00 | 676,00 | 732,00 |\n| Juomat ja mobiilidata | 77,60 | 100,60 | 100,60 |\n| Kohteen kulut yhteensä | 1 901,64 | 2 576,60 | 3 437,60 |\n| 10 % välipaloihin, juomarahoihin ja muutoksiin | 190,16 | 257,66 | 343,76 |",
-    "Keskitason kulut kohteessa ovat kahdelta 2 576,60 USD ilman 10 %:n puskuria. Kerro näiden kulujen ja saarille menevien lentojesi todellisten hintojen summa luvulla 1,10, niin saat uuden loppusumman. Lisää henkilökohtainen matkavakuutus ja varaukseesi mahdollisesti tuleva ylimääräinen hotellivero."
+    "[Seitsemän päivän reittimme](ecuador/ecuador-7-days) ohittaa saaret: kolme yötä Quitossa ja päivä Otavalossa, yksi yö majatalossa Cotopaxin lähellä ja kaksi yötä Bañosissa, ja jokaiselle osuudelle varattu auto. Kahdelle huonetta jakavalle, ilman Cotopaxin majatalon illallista:",
+    "| Taso | Hengeltä, noin | Kahdelle, noin | Huoneet, kahdelle |\n| --- | ---: | ---: | ---: |\n| Edullinen | USD 560 (GBP 430) | USD 1 130 | USD 280 |\n| Keskitaso | USD 850 (GBP 650) | USD 1 690 | USD 740 |\n| Mukava | USD 1 280 (GBP 980) | USD 2 550 | USD 1 450 |",
+    "Quito on kuten yllä. Cotopaxin lähellä: Chuquiragua Lodge (noin USD 102), Hacienda Los Mortiños (noin USD 152 aamiaisen kanssa) tai Hacienda El Porvenir (noin USD 175); Bañosissa Hostal Timara (noin USD 24), La Floresta Hotel (noin USD 95) tai Sangay Spa Hotel (noin USD 143), KAYAKin keskimääräisellä arki-illan hinnalla. Neljä autoa maksaa USD 35, 110, 140 ja 110 ajoneuvolta: lentokentältä Quitoon, sieltä majatalolle, Bañosiin ja takaisin lentokentälle; kun reitin USD 170:n kokopäiväauto kansallispuiston läpi korvaa USD 140:n siirtymän, keskitason viikko nousee noin USD 1 730:een kahdelle.",
+    "Jokaiselle tasolle lisätään Day Tours Ecuadorin Otavalo-päivä (USD 55 hengeltä lounaan kanssa, plus USD 5 käteisenä Quitsaton aurinkokellolla), La Compañía, Termas de la Virgen (USD 4), Pailón del Diablo (USD 3), eSIM ja 10 %:n varaus, joka kattaa kyydin Río Verdeen. Bañosin lounaat ovat torilla hornado- tai llapingachos-annoksia (noin USD 3) tai vesiputouspäivänä Llanganatesissa Río Verdessä (päivän menu USD 17,50, taimen USD 18,50, mehu USD 4). Illalliset ja mukavan tason muut lounaat maksavat noin USD 8, 12 tai 15, hinnoiteltuna kuten llapingachos, seco de pollo tai fritada Hasta la Vuelta, Señorissa Quitossa. Majatalon illallinen on lisämaksullinen eikä sisälly näihin summiin."
    ]
   },
   {
-   "title": "Lisää lento kotoa",
+   "title": "Lennot ja kokonaishinta lennon kanssa",
    "paragraphs": [
-    "Iberialla näkyi Lontoo–Quito-meno-paluu alkaen 1 015 GBP matkalle, joka alkaa 23. toukokuuta 2027 ja päättyy 14. kesäkuuta 2027, eli pidemmälle matkalle. Kaksi lippua tähän hintaan lisäisi Ecuadorin matkan kuluihin 2 030 GBP. Jos myös kotimaanlennot vastaisivat mainostettuja lähtöhintoja, keskitason esimerkki olisi kahdelta yhteensä noin 3 430 USD ja 2 030 GBP. Selvitä kansainvälisen meno-paluulennon hinta omille kymmenelle yöllesi, matkustusluokallesi ja matkatavaroillesi."
+    "Varaa saarilennot ensin, sillä ne lukitsevat koko reitin päivämäärät. Avianca ja LATAM lentävät suoraan Quitosta Baltraan noin 2 tunnissa 15 minuutissa; vaihda Quitossa, älä Guayaquilissa ([Galápagos-opas](ecuador/galapagos)). Maksa puiston sisäänpääsy käteisellä dollareina Baltrassa. Santa Cruzin tulvien jälkeen julistettiin hätätila 31. lokakuuta 2026, ja Britannia ilmoitti tiesulkuja ja häiriöitä matkustamisessa Baltran lentokentälle, joten tarkista ennen lentoa, että Itabaca–Puerto Ayora -tie on auki.",
+    "Lontoosta KAYAK näyttää yhden vaihdon yhteydet Bogotán, Madridin tai Amsterdamin kautta hintaan GBP 902–1 333 meno-paluu viime vuoden ajalta, joten varaa noin **GBP 900–1 330 hengeltä**. Kymmenen päivän summien kanssa:",
+    "| Taso | Hengeltä, GBP | Kahdelle, GBP |\n| --- | ---: | ---: |\n| Edullinen | 1 970–2 400 | 3 930–4 790 |\n| Keskitaso | 2 520–2 950 | 5 040–5 910 |\n| Mukava | 3 550–3 980 | 7 100–7 960 |",
+    "Päivänä 10 San Cristóbalin lento laskeutuu Quiton lentokentälle, josta kotimatkan lento lähtee. Varaa molemmat yhdellä lipulla, jos voit; erillisillä lipuilla lisää yksi yö Quitoon ja lennä kotiin seuraavana päivänä."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Jakautuvatko neljä saariyötä eri saarille?",
-   "a": "Eivät. Kaikki neljä yötä vietetään Puerto Ayorassa Santa Cruzilla. Tässä budjetissa ei ole saarten välisiä pikavenelippuja."
+   "q": "Paljonko kymmenen päivän matka Ecuadoriin maksaa?",
+   "a": "Quiton ja Galápagosin reitillämme noin USD 1 390 hengeltä edullisesti, USD 2 120 keskitasolla tai USD 3 460 mukavasti, kun kaksi jakaa huoneen, kaikki yöt, ateriat, saarilennot ja puistomaksut mukana. Meno-paluulento Lontoosta lisää noin GBP 900–1 330 hengeltä."
   },
   {
-   "q": "Kuinka suuri osa saarten kuluista on tälle parille pakollista?",
-   "a": "Kansallispuiston pääsymaksu ja kauttakulkukortit maksavat yhteensä 440 USD kahdelta brittiläiseltä aikuiselta, jotka eivät asu Ecuadorissa. Muut kävijäluokat maksavat eri suuruisia puistomaksuja."
+   "q": "Paljonko minun kannattaa budjetoida päivässä Ecuadorissa?",
+   "a": "Noin USD 140 hengeltä päivässä edullisesti, USD 210 keskitasolla ja USD 350 mukavasti, huone mukana, keskiarvona kymmenen päivän ajalta, joista kuusi on Galápagosilla. Mannerviikko tulee noin USD 80, 120 tai 180 päivässä."
   },
   {
-   "q": "Voinko puolittaa jokaisen rivin, jos matkustan yksin?",
-   "a": "Et. Yksin matkustava ei voi jakaa huoneen hintaa, ja Quiton lentoasemakuljetus on hinnoiteltu ajoneuvoa kohti."
+   "q": "Kuinka suuri osa kuluista on Galápagosia?",
+   "a": "Suurin osa. Hengeltä puiston sisäänpääsy ja kauttakulkukortti (USD 220), kaksi saarilentoa (noin USD 317–415 tasosta riippuen), North Seymourin päivä (USD 240), vene saarten välillä (USD 30–55, plus vesitaksit hintaan USD 0,80) sekä Baltran bussi, proomu ja bussi tai taksi tekevät yhteensä noin USD 820–960 ennen saarten huoneita; saarten ateriat lisäävät kuuden päivän aikana noin USD 120–280."
   },
   {
-   "q": "Miksi paluusuunnan kuljetus on kalliimpi?",
-   "a": "Menomatkan budjetti käyttää julkista liikennettä. Paluumatkalla ostetaan nimetty, etukäteen järjestetty kuljetus hotellilta lentoasemalle."
+   "q": "Sisältyvätkö Galápagosin lennot kokonaishintoihin?",
+   "a": "Kyllä. Lennot Quitosta Baltraan ja San Cristóbalilta takaisin Quitoon on hinnoiteltu KAYAKin tyypillisillä hinnoilla kummallekin reitille: noin USD 317, 366 tai 415 hengeltä molemmista yhteensä, tasosta riippuen. Vain lento kotoa on erikseen."
+  },
+  {
+   "q": "Voinko puolittaa summat yksin matkustaessa?",
+   "a": "Et. Yksin matkustava maksaa koko huoneen, lentokenttäauton (USD 35 kyydiltä) ja ylängön taksin (USD 84)."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "Hotel Seis de Diciembre",
-   "note": "Viisi yötä ennen lentoa Baltralle."
+   "name": "Quiton historiallinen keskusta",
+   "note": "Yöt 1–3, ennen lentoa Baltraan.",
+   "hotels": [
+    {
+     "note": "Kolme edullisen tason yötä Quitossa, kolmen tähden hotelli muutaman korttelin päässä Santo Domingon kirkosta.",
+     "rate": "Noin USD 42 yöltä aamiaisen kanssa, KAYAKin keskimääräinen arki-illan hinta, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Kolme keskitason yötä Quitossa, La Ronda -kadun mukulakivikadulla.",
+     "rate": "Noin USD 132 yöltä noutopöytäaamiaisen kanssa, KAYAKin keskimääräinen arki-illan hinta, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Kolme mukavan tason yötä Quitossa, pääaukiolla.",
+     "rate": "Noin USD 329 yöltä, KAYAKin keskimääräinen arki-illan hinta, 2. joulukuuta 2026; kysy, sisältyykö aamiainen hintaan"
+    }
+   ]
   },
   {
-   "name": "Hotel Mainao",
-   "note": "Keskitason kahden hengen huone ja mukavuustason king-huone ovat tässä hotellissa."
+   "name": "Puerto Ayora",
+   "note": "Yöt 4–7, tutkimusasemaa, North Seymouria ja ylänköä varten.",
+   "hotels": [
+    {
+     "note": "Neljä edullisen tason yötä saarella, paikassa, jota pitää Santa Cruzille vuonna 1940 asettunut perhe.",
+     "rate": "USD 50 yöltä kahden hengen huoneesta plus USD 12 kahden hengen aamiaisesta, hotellin omilla sivuilla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Neljä keskitason yötä saarella, hiljaisella kadulla pääravintoloiden lähellä.",
+     "rate": "USD 159,99 yöltä kahden hengen huoneesta aamiaisen ja verojen kanssa, hotellin omilla sivuilla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Neljä mukavan tason yötä saarella, jonne pääsee vain vesitaksilla.",
+     "rate": "Noin USD 364 yöltä aamiaisen kanssa, KAYAKin keskimääräinen arki-illan hinta, 2. joulukuuta 2026"
+    }
+   ]
   },
   {
-   "name": "Hotel Seis de Diciembre",
-   "note": "Yksi erillinen yö ennen lähtöä kansainväliselle lennolle."
+   "name": "Puerto Baquerizo Moreno",
+   "note": "Yöt 8–9, ennen lentoa San Cristóbalilta Quitoon.",
+   "hotels": [
+    {
+     "note": "Kaksi edullisen tason yötä San Cristóbalilla, kolmen tähden majatalo kaupungissa; aamiainen ei sisälly hintaan.",
+     "rate": "Noin USD 35 yöltä, KAYAKin keskimääräinen arki-illan hinta, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Kaksi keskitason yötä San Cristóbalilla, Playa de Oron vieressä.",
+     "rate": "Noin USD 224 yöltä aamiaisen kanssa, KAYAKin keskimääräinen arki-illan hinta, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Kaksi mukavan tason yötä San Cristóbalilla, neljän tähden hotelli Calle Charles Darwinilla.",
+     "rate": "Noin USD 391 yöltä, KAYAKin keskimääräinen arki-illan hinta, 2. joulukuuta 2026; kysy, sisältyykö aamiainen hintaan"
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Registro Oficial · Galápagosin kävijäsäännöt, 6 artikla",
-   "supports": "Rekisteröity Galápagosin matkatoimisto tekee ennakkovaraukset Las Grietasiin, ja luonto-opas esittää varauksen ennen sisäänpääsyä."
+   "label": "KAYAK · lennot Quitosta Baltraan",
+   "supports": "Tyypilliset meno-paluuhinnat USD 309–439; suorat lennot Aviancalla ja LATAMilla; keskimääräinen kesto 2 h 14 min."
   },
   {
-   "label": "Hotel Seis de Diciembre · Hinnat",
-   "supports": "Kahden hengen huoneen hinta, aamiainen ja osoite Quitossa."
+   "label": "KAYAK · lennot San Cristóbalilta Quitoon",
+   "supports": "Meno-paluulennot San Cristóbal–Quito tyypillisesti USD 325–391."
+  },
+  {
+   "label": "KAYAK · lennot Lontoosta Quitoon",
+   "supports": "Meno-paluulennot Lontoo–Quito vaihtelevat GBP 902:sta GBP 1 333:een viimeisten 12 kuukauden aikana; yhteydet muun muassa Madridin, Amsterdamin ja Bogotán kautta."
+  },
+  {
+   "label": "Euroopan keskuspankki · Yhdysvaltain dollarin viitekurssi",
+   "supports": "USD 1,0907 euroa kohden 1. joulukuuta 2026."
+  },
+  {
+   "label": "Euroopan keskuspankki · Englannin punnan viitekurssi",
+   "supports": "GBP 0,83543 euroa kohden 1. joulukuuta 2026 (noin USD 1,31 punnalta, ristikurssina)."
+  },
+  {
+   "label": "KAYAK · Hostal Viena Internacional",
+   "supports": "Keskimääräinen arki-illan hinta USD 42; 3 tähteä; Flores 600, Esq. Chile; aamiainen kuuluu hintaan; Santo Domingon kirkko lähin maamerkki."
+  },
+  {
+   "label": "KAYAK · La Casona de la Ronda",
+   "supports": "Keskimääräinen arki-illan hinta USD 132; osoite La Ronda, Calle Morales OE1-160."
+  },
+  {
+   "label": "La Casona de la Ronda · Huoneet",
+   "supports": "Huoneiden hintaan sisältyy noutopöytäaamiainen."
+  },
+  {
+   "label": "KAYAK · Plaza Grande Hotel",
+   "supports": "Keskimääräinen arki-illan hinta USD 329; osoite García Moreno N5-16 y Chile."
   },
   {
    "label": "Costa del Sol Guest House · Huoneet",
-   "supports": "Kahden hengen huoneen yöhinta ja kahden hengen aamiaislisä Puerto Ayorassa."
+   "supports": "Kahden hengen huone USD 50 yöltä ilman aamiaista, aamiainen kahdelle USD 12; Islas Plaza, Puerto Ayora."
   },
   {
    "label": "Hotel Mainao · Huonehinnat",
-   "supports": "Kahden hengen huoneen ja superior-huoneen hinnat veroineen ja aamiaisineen."
+   "supports": "Kahden hengen huone tai parivuodehuone USD 159,99 veroineen ja aamiaisineen."
   },
   {
-   "label": "Hotel Mainao · Superior-huone",
-   "supports": "King size -vuode, oma parveke ja hinta."
+   "label": "Hotel Mainao · Osoite",
+   "supports": "Calle Matazarnos e Indefatigable, Puerto Ayora."
   },
   {
-   "label": "Ruta Shuttle · Quiton lentoasemakuljetus",
-   "supports": "Ajoneuvokohtainen lähtöhinta, matkustajamäärä sekä lentoaseman ja kaupungin päätepisteet."
+   "label": "KAYAK · Angermeyer Waterfront Inn",
+   "supports": "Keskimääräinen arki-illan hinta USD 364; sijaitsee Punta Estradalla, Puerto Ayorassa; maksuton tilauksesta valmistettu aamiainen."
   },
   {
-   "label": "Visit Quito · Liikkuminen",
-   "supports": "Aikuisen tavallinen metrolipun hinta ja QR-lippuvaihtoehdot."
+   "label": "KAYAK · Casa de Jeimy",
+   "supports": "Keskimääräinen arki-illan hinta USD 35; 3 tähteä; Colón y Av. 12 de Febrero."
   },
   {
-   "label": "LATAM Ecuador · Quitosta Baltralle",
-   "supports": "Mainostettu yhdensuuntainen lähtöhinta Quitosta Baltralle."
+   "label": "KAYAK · Golden Bay Galápagos",
+   "supports": "Keskimääräinen arki-illan hinta USD 391; 4 tähteä; Calle Charles Darwin, Lote 3."
   },
   {
-   "label": "LATAM Ecuador · Baltralta Quitoon",
-   "supports": "Erillinen yhdensuuntainen lähtöhinta Baltralta Quitoon."
+   "label": "KAYAK · Casa Opuntia",
+   "supports": "Keskimääräinen arki-illan hinta USD 224; sijaitsee Avenida Charles Darwinilla, Puerto Baquerizo Moreno."
   },
   {
-   "label": "Ecogal · Baltralta Puerto Ayoraan",
-   "supports": "Arvioidut menosuunnan bussin, proomun ja Santa Cruzin pääsaaren maantiekuljetuksen hinnat."
+   "label": "Casa Opuntia · San Cristóbal",
+   "supports": "Rantahotelli Playa de Oron vieressä; aamiainen sisältyy hintaan."
   },
   {
-   "label": "Ecuador Trails · Puerto Ayorasta Baltralle",
-   "supports": "Paluusuunnan lentoasemakuljetuksen lähtöhinta matkustajaa kohti, lautta ja kuljetusmaksut."
+   "label": "Hasta la Vuelta, Señor · Ruokalista",
+   "supports": "Ravintola historiallisessa keskustassa, auki maanantaista lauantaihin klo 12.00–22.00 ja sunnuntaisin klo 12.00–21.00; veroa sisältävät hinnat: locro quiteño, locro de quinua, empanadas, humita, tamal, llapingachos, seco de pollo, fritada, seco de chivo, ceviche Jipijapa, corvina ja jälkiruoat. Seitsemän päivän osuudessa Bañosin illalliset on hinnoiteltu sen llapingachosin (USD 7,99), seco de pollon (11,99) ja fritadan (14,99) mukaan."
+  },
+  {
+   "label": "Hasta la Vuelta, Señor · Ruokalista 2026 (PDF)",
+   "supports": "Juomien hinnat: vesi USD 2,50, tuoremehu 3,50, minttulimonadi 3,80, chicha 2,99, Pilsener 3,99, käsityöolut 5,99."
+  },
+  {
+   "label": "La Capilla · Ravintola",
+   "supports": "Ravintola San Franciscon kirkon vastapäätä; hornado Cantuña hintaan USD 16,09."
+  },
+  {
+   "label": "1835 Restaurant & Coffee · Aamiais- ja lounaslista",
+   "supports": "Puerto Ayoran hinnat: Bahía Gardner -hampurilainen USD 15,99, Ceviche Lab 17,99."
+  },
+  {
+   "label": "1835 Restaurant & Coffee · Juomalista",
+   "supports": "Päivän mehu USD 4,50, vesi 3,50."
+  },
+  {
+   "label": "Ruta Shuttle · Kuljetus Quiton lentokentälle",
+   "supports": "Yksityinen kuljetus lentokentän ja kaupungin välillä alkaen USD 35 ajoneuvolta, sedan tai maastoauto enintään kolmelle matkustajalle."
+  },
+  {
+   "label": "Galápagosin kansallispuisto · Saarille saapuminen",
+   "supports": "Puiston sisäänpääsy USD 200 ulkomaalaisilta aikuisilta; kauttakulkukortti USD 20; Baltra–Itabaca-bussi USD 5, proomu USD 1, bussi Puerto Ayoraan noin USD 5 tai valkoinen lava-autotaksi USD 30 enintään neljälle; San Cristóbalin lentokenttä on 10 minuutin matkan päässä kaupungista. San Cristóbalin lentokentältä kaupunkiin bussilla tai taksilla noin USD 2–3."
+  },
+  {
+   "label": "Galápagosin kansallispuisto · Sisäänpääsymaksu",
+   "supports": "Luonnonsuojelun sisäänpääsymaksut kävijäryhmittäin."
+  },
+  {
+   "label": "Galápagosin hallintoneuvosto · Digitaalinen kauttakulkukortti",
+   "supports": "Verkkorekisteröinti TCT:tä varten, USD 20 maksu luottokortilla ja QR-koodin tarkistus mantereen lähtölentokentällä."
+  },
+  {
+   "label": "Galápagosin kansallispuisto · Saarten väliset veneet",
+   "supports": "Matkustajaveneet asuttujen saarten välillä, noin 2–3 tuntia, USD 30 henkilöltä reittiä kohden laiturin lähellä olevista toimistoista."
+  },
+  {
+   "label": "GPS Ferry Transfers · Hinnat",
+   "supports": "Paikka Santa Cruz–San Cristóbal USD 55 henkilöltä."
+  },
+  {
+   "label": "GPS Ferry Transfers · Matkustajien UKK",
+   "supports": "Nouto hotellilta 60 minuuttia ennen lähtöä sisältyy hintaan; vesitaksi veneelle Santa Cruzilla USD 0,80, maksetaan käteisellä."
+  },
+  {
+   "label": "Ecogal · Kuljetus Baltran lentokentällä",
+   "supports": "Lobito-bussi lentokentältä Itabacan salmelle noin USD 5 ja 10 minuuttia; proomu USD 1 ja 10 minuuttia."
   },
   {
    "label": "Taxi Express Galápagos · Santa Cruzin kuljetukset",
-   "supports": "Ajoneuvokohtainen hinta Itabacan maantiekuljetukselle ja Los Gemelos -retkelle."
+   "supports": "Matka hotellista El Chaton suojelualueelle ja takaisin hotellille Los Gemelosin ja laavatunnelien kanssa, USD 84 yhdelle–neljälle henkilölle, noin 3 tuntia."
   },
   {
-   "label": "Galápagossaarten hallintoneuvosto · Digitaalinen kauttakulkukortti",
-   "supports": "20 USD:n kauttakulkukortti ja sen vahvistaminen lentoasemalla."
+   "label": "Feeling Galápagos · North Seymour",
+   "supports": "Päiväretki alkaen USD 240 henkilöltä: nouto klo 8.00, noin 7 tuntia, kaksikielinen opas, lounas, snorklausvälineet, North Seymour ja Bachas."
   },
   {
-   "label": "Galápagossaarten kansallispuisto · Kävijämaksut",
-   "supports": "Ulkomaisen aikuisen yleinen kävijämaksu ja muut kävijäluokat."
+   "label": "Feeling Galápagos · Lahtiristeily",
+   "supports": "Lahtiristeily USD 50, noin 3 tuntia 30 minuuttia, kaksikielinen opas; suolakaivokset, Playa de los Perros, Tintoreras-näköalapaikka, Canal del Amor ja Las Grietas."
+  },
+  {
+   "label": "Perfect Destiny Salvatravel · Kicker Rock koko päivä",
+   "supports": "Seitsemän tunnin Kicker Rockin (León Dormido) snorklausretki San Cristóbalilta hintaan USD 208, lounas ja snorklausvälineet sisältyvät hintaan, märkäpuku ei sisälly."
+  },
+  {
+   "label": "Fundación Iglesia de la Compañía · Kävijätiedot",
+   "supports": "Ulkomaalaiset aikuiset USD 6 (ecuadorilaiset aikuiset USD 3)."
   },
   {
    "label": "Quiton museojärjestelmä · Museo de la Ciudad",
-   "supports": "Pääsymaksu Latinalaisen Amerikan ulkopuolelta tuleville aikuisille kävijöille."
+   "supports": "Pääsymaksu USD 8 Latinalaisen Amerikan ulkopuolelta tuleville ulkomaalaisille kävijöille."
   },
   {
-   "label": "Day Tours Ecuador · Otavalo",
-   "supports": "Lähtöpäivät, hinta henkeä kohti, opas, kuljetus, hintaan sisältyvä lounas ja erikseen maksettava aurinkokellon pääsymaksu."
+   "label": "Charles Darwin -säätiö · Vierailu saarilla",
+   "supports": "Ilmainen sisäänpääsy tutkimusasemalle, auki päivittäin klo 8.00–18.00; jättiläiskilpikonnat El Chatolla ja Rancho Manzanillossa; Scalesia-metsä Los Gemelosissa."
   },
   {
-   "label": "Feeling Galapagos · Tour de Bahía",
-   "supports": "Lahtiretken lähtöhinta matkustajaa kohti, opas ja reitti."
+   "label": "Airalo · Ecuadorin eSIMit",
+   "supports": "15 päivän, 5 Gt:n Ecuadorin eSIM hintaan USD 23."
   },
   {
-   "label": "Hasta la Vuelta, Señor · Quiton ruokalista",
-   "supports": "Quiton lounas- ja illallishinnat veroineen."
+   "label": "Britannian ulkoministeriö (FCDO) · Ecuadorin maahantulovaatimukset",
+   "supports": "Viisumivapaat vierailut enintään 90 päivää minä tahansa 12 kuukauden jaksona; Galápagosin kävijöiltä vaaditaan todiste majoituksesta, paluulennosta ja sairausvakuutuksesta."
   },
   {
-   "label": "Italo Café · Quiton ruokalista",
-   "supports": "Americanon hinta Quitossa."
+   "label": "Britannian ulkoministeriö (FCDO) · Santa Cruzin tulvat",
+   "supports": "Hätätila julistettiin 31. lokakuuta Santa Cruzin tulvien jälkeen; tiesulkuja, sähkökatkoja ja häiriöitä matkustamisessa Baltran lentokentälle."
   },
   {
-   "label": "1835 Restaurant & Coffee · Lounas",
-   "supports": "Voileivän, hampurilaisen ja cevichen hinnat Puerto Ayorassa."
+   "label": "Galápagos Land Tours · Galápagosin ruoka ja hinnat",
+   "supports": "Tyypilliset vuoden 2026 hintahaarukat asutuilla saarilla: päivän lounas USD 5–8; paikallinen aamiainen, bolón tai munia ja kahvi 3–6; ceviche 8–12 paikallisessa ravintolassa; grillattu kalannoski 8–12 paikallisessa, 18–28 turistiravintolassa; paikallinen olut 2,50–4 paikallisessa, 5–7 turistiravintolassa; pullovesi 1–2; encebollado noin 3,50; Calle Charles Binfordin kioskit, jotka sulkevat kadun iltaisin, ja Mercado Municipalin almuerzo Puerto Ayorassa; El Sabor Costeño, El Descanso Marinero (pääruoat 15–25) ja The Pier Puerto Baquerizo Morenossa."
   },
   {
-   "label": "1835 Restaurant & Coffee · Illallinen",
-   "supports": "Kasvisparmigianan, puttanescan ja keskikokoisen brujo-kalan hinnat."
+   "label": "KAYAK · Chuquiragua Lodge & Spa",
+   "supports": "Keskimääräinen arki-illan hinta USD 102; Calle Principal Vía al Pucará, lähellä Machachia."
   },
   {
-   "label": "1835 Restaurant & Coffee · Juomat",
-   "supports": "Americanon hinta Puerto Ayorassa."
+   "label": "KAYAK · Hacienda Los Mortiños",
+   "supports": "Keskimääräinen arki-illan hinta USD 152; Santa Ana del Pedregal; maksuton runsas aamiainen."
   },
   {
-   "label": "Airalo · Ecuadorin datapaketit",
-   "supports": "15 päivän ja 5 Gt:n Ecuadorin datapaketti Yhdysvaltain dollareina."
+   "label": "KAYAK · Hacienda El Porvenir",
+   "supports": "Keskimääräinen arki-illan hinta USD 175; 4 km Cotopaxin kansallispuiston pohjoisesta sisäänkäynnistä."
   },
   {
-   "label": "Iberia · Lontoosta Quitoon",
-   "supports": "Päivätty puntamääräinen meno-paluuesimerkki pidemmälle matkalle."
+   "label": "KAYAK · Hostal Timara",
+   "supports": "Keskimääräinen arki-illan hinta USD 24; Pedro Vicente Maldonado y Luis A. Martínez, Baños."
   },
   {
-   "label": "Euroopan keskuspankki · Dollarin viitekurssi",
-   "supports": "Yhdysvaltain dollarin määrä euroa kohti 27. marraskuuta 2026 valuuttavertailua varten."
+   "label": "KAYAK · La Floresta Hotel",
+   "supports": "Keskimääräinen arki-illan hinta USD 95; Montalvo y Thomás Halflants, Baños."
   },
   {
-   "label": "Britannian ulkoministeriö · Santa Cruzin tulvat",
-   "supports": "Santa Cruzin tulvien aiheuttama hätätila, tiesulut ja häiriöt matkoissa Baltran lentoasemalle."
+   "label": "KAYAK · Sangay Spa Hotel",
+   "supports": "Keskimääräinen arki-illan hinta USD 143; Plaza Isidro Ayora 100, Baños."
+  },
+  {
+   "label": "Ruta Shuttle · Quitosta Cotopaxille",
+   "supports": "Yksityinen auto Quiton hotellilta tai lentokentältä Cotopaxin kansallispuistoon tai läheiselle haciendalle alkaen USD 110 ajoneuvolta."
+  },
+  {
+   "label": "TelefériQo · Usein kysytyt kysymykset",
+   "supports": "Aikuisen lippu USD 9 ilman ecuadorilaista henkilökorttia (kymmenen päivän reitin kyyti, joka on jätetty pois näistä summista)."
+  },
+  {
+   "label": "Discover Baños · Yksityiset kuljetukset",
+   "supports": "Sedan Cotopaxin majoitusalueelta Bañosiin USD 140, noin 3 tuntia; Bañosista Quiton lentokentälle USD 110, noin 3½ tuntia; muut kaupungit tai reitit (seitsemän päivän reitin kokopäiväkyyti puiston läpi) sedan USD 170."
+  },
+  {
+   "label": "Day Tours Ecuador · Otavalon päiväretki",
+   "supports": "USD 55 henkilöltä, 12 tunnin ryhmäretki Quitosta tiistaisin ja lauantaisin; Otavalon tori, Cuicochan kraatterijärvi ja lounas sisältyvät. Quitsaton aurinkokellon sisäänpääsy USD 5, maksetaan käteisellä, ei sisälly hintaan."
+  },
+  {
+   "label": "Discover Baños · Kuumat lähteet",
+   "supports": "Termas de la Virgen, perinteiset kylpylät keskustassa: aikuiset USD 4."
+  },
+  {
+   "label": "Cascada El Pailón · Vierailu",
+   "supports": "Sisäänkäynti Río Verdessä, noin 20 minuuttia Baños–Puyo-tietä; aikuiset USD 3 päiväsaikaan."
+  },
+  {
+   "label": "Hotel Spa Miramelindo · Restaurante Llanganates",
+   "supports": "Río Verden ravintola, vuoden 2026 ruokalista veroineen: menú del día USD 17,50, trucha a la plancha 18,50, tuore mehu lasillinen 4,00."
+  },
+  {
+   "label": "Quito Trips · Bañosin tekemistä",
+   "supports": "Paikallinen yrittäjä, päivitetty 27. lokakuuta 2026: keskustorilla llapingachos tai hornado-annos kahdella tai kolmella dollarilla."
   }
  ],
  "airport": {
-  "name": "Mariscal Sucren kansainvälinen lentoasema"
+  "name": "Mariscal Sucren kansainvälinen lentokenttä",
+  "onward": "Budjetoitu matka alkaa Quiton lentokentältä ja päättyy sinne päivänä 10 San Cristóbalilta saapuvan lennon jälkeen. [Liikenneopas](ecuador/transport-ecuador) kertoo lentokentän kyydistä ja saarten välisistä yhteyksistä."
  },
  "photos": {
   "ecuador-trip-cost-1": {
-   "alt": "Kirkon torni ja laaja kivetty aukio sinisen taivaan alla",
+   "alt": "Kirkontorni ja leveä kivetty aukio sinisen taivaan alla",
    "caption": "Plaza de Santo Domingo Quitossa."
   },
   "ecuador-trip-cost-2": {
-   "alt": "Nouto- ja jättöalue Quiton lentoaseman terminaalin edessä",
-   "caption": "Tulotie Mariscal Sucren lentoasemalle."
+   "alt": "Jalkakäytävän reuna Quiton lentoaseman terminaalin edessä",
+   "caption": "Lähestymistie Mariscal Sucren lentokentälle."
   },
   "ecuador-trip-cost-3": {
    "alt": "Merileijona Puerto Ayoran kalatorin märällä lattialla",
    "caption": "Kalatori Santa Cruzin rantakadulla."
   },
   "ecuador-trip-cost-4": {
-   "alt": "Maaleguaani kaktuksen vieressä Baltralla",
-   "caption": "Galápagosin maaleguaani Seymourin lentoasemalla."
+   "alt": "Maaiguaani kaktuksen vieressä Baltralla",
+   "caption": "Galápagosin maaiguaani Seymourin lentokentällä."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

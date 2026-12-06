@@ -1,230 +1,376 @@
 {
  "lang": "fi",
  "source": "chile-trip-cost",
- "sourceModifiedAt": "2026-11-29",
- "name": "Chilen matkan kustannukset",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Chilen matkakustannukset",
  "province": "Chile",
- "title": "Paljonko 10 päivän Chilen matka maksaa? Santiagon ja Atacaman hinnat",
- "description": "Laadi kahden hengen yhdeksän yön budjetti Santiagoon ja San Pedroon paikallisten hintojen pohjalta niin, että hinnoittelemattomat erät näkyvät.",
- "searchIntent": "Laadi kahden hengen yhdeksän yön budjetti Santiagoon ja San Pedroon paikallisten hintojen pohjalta niin, että hinnoittelemattomat erät näkyvät.",
- "intro": "Budjetoi viisi yötä Santiagossa ja neljä San Pedrossa. Matkustat Santiagon lentokentän ja kaupungin välillä neljä kertaa ja Calaman lentokentän ja San Pedron välillä kaksi kertaa.",
- "answer": "Kymmenen päivän matkaan budjetoi keskitasolla noin CLP 932 000 henkilöä kohden eli CLP 1 864 000 kahdelle. Kahdelle huonetta jakavalle edullinen versio maksaa noin CLP 1 577 000 ja mukavuusversio noin CLP 3 104 000. Jokaiseen malliin sisältyy kaksi kotimaanlentoa ja 10 %:n varaus. Lisää omille päivämäärillesi kansainvälinen menopaluulento.",
- "duration": "10 päivää (9 yötä)",
- "base": "Santiago 4 yötä, San Pedro 4, Santiago 1",
- "season": "Valitse päivämäärät ennen lentojen hinnoittelua",
- "stayText": "Huonejako noudattaa yhdeksää yötä Santiagosta San Pedroon ja takaisin. Mukavuustaso muuttaa aavikkomajoituksen.",
+ "title": "Paljonko 10 päivän Chilen-matka maksaa? Santiago ja Atacama kahdelle",
+ "description": "Santiago ja San Pedro de Atacama kahdelle, huoneet, lennot ja autiomaaretket mukana: noin CLP 890 000 henkilöltä edullisesti, 1 250 000 keskitasolla, 2 970 000 mukavasti.",
+ "searchIntent": "Paljonko 10 päivän Chilen-matka maksaa: kokonaisbudjetti Santiagolle ja San Pedro de Atacamalle edullisella, keskitason ja mukavalla tasolla, hotellihuoneineen, kotimaanlentoineen, autiomaaretkineen, ruokineen, SIM-kortteineen ja lentoineen Lontoosta.",
+ "intro": "Klassinen ensimmäinen matka Chileen, [kymmenen päivän matkaohjelmamme](chile/chile-10-days), yhdistää pääkaupungin ja autiomaan: neljä yötä Santiagossa, lento pohjoiseen Calamaan, neljä yötä San Pedro de Atacaman keidaskaupungissa ja viimeinen yö Santiagossa ennen kotimatkan lentoa. Tässä oppaassa tämä reitti hinnoitellaan kolmella tasolla kahdelle jaetulla huoneella, arkiyön hinnoilla joulukuulle 2026, eteläisen kesän alkuun, ja lento Lontoosta lopussa.",
+ "answer": "Kymmenen päivää Chilessä maksaa noin **CLP 890 000 henkilöltä edullisesti**, **CLP 1 250 000 keskitasolla** tai **CLP 2 970 000 mukavasti**, kun kaksi henkilöä jakaa huoneen, ennen kansainvälistä lentoa. Siihen kuuluvat yhdeksän yötä (neljä Santiagon Lastarriassa, neljä San Pedro de Atacamassa, yksi lisäyö Santiagossa), kaikki ateriat, Calaman lennot laukun kanssa, kolme–viisi autiomaaretkeä puiston pääsymaksuineen ja 10 prosentin puskuri. Ilman huoneita summa on noin CLP 640 000, 840 000 tai 980 000 henkilöltä. Kaksi hintaa muokkaa autiomaapäiviä: Calaman ja San Pedron välinen yhteiskuljetus maksaa CLP 34 000 meno-paluulta henkilöltä ja El Tation geysiriretki CLP 45 000 sekä CLP 15 000 pääsymaksu. Varaa ensin Calaman lennot ja neljä San Pedron yötä ja sitten kuljetus. Lontoon meno-paluulento lisää noin GBP 900-1 300 henkilöltä.",
+ "duration": "10 päivää, 9 yötä: 4 Santiagossa, 4 San Pedro de Atacamassa ja 1 lisäyö Santiagossa.",
+ "base": "Santiago (Lastarria ja Bellas Artes, Cerro Santa Lucían vieressä) ja San Pedro de Atacama, meno-paluulennoin Santiagon ja Calaman välillä.",
+ "season": "Hinnoiteltu arkiöille joulukuussa 2026, eteläisen kesän alkaessa.",
+ "cta": "Valitse tasosi, varaa sitten Santiago–Calama-lennot ja neljä San Pedron yötä yhdessä, ja sen jälkeen Calaman kuljetus.",
+ "stayText": "Varaa nämä huoneet kohteessa {places} omille päivämäärillesi; yllä olevat kokonaishinnat perustuvat niiden hintoihin.",
  "keywords": [
-  "Chilen matkan kustannukset",
-  "Chilen matkailu",
-  "Santiago 4 yötä, San Pedro 4, Santiago 1"
+  "Chilen matkakustannukset",
+  "Chilen budjetti",
+  "paljonko Chile maksaa",
+  "Chile 10 päivää kustannukset",
+  "San Pedro de Atacaman budjetti",
+  "Santiagon matkabudjetti päivää kohti"
  ],
  "sections": [
   {
-   "title": "Viisi yötä Santiagossa, neljä San Pedrossa",
+   "title": "Kokonaishinnat",
    "paragraphs": [
-    "Kaksi aikuista jakaa yhden huoneen. Santiagossa yövytään neljä yötä alussa ja yksi lopussa. Hostal Forestal ilmoittaa alkuhintansa henkilöä kohden: CLP 25 000 henkilöltä kahden hengen huoneessa yhteisellä kylpyhuoneella tai CLP 32 000 henkilöltä omalla kylpyhuoneella, aamiainen sisältyy. Hostelli myöntää 19 %:n arvonlisäverovapautuksen maassa asumattomille ulkomaisille turisteille, jotka maksavat Yhdysvaltain dollareilla ja näyttävät Tarjeta Única Migratorian. Nämä huonekustannukset koskevat kahta vierasta, jotka täyttävät ehdot.",
-    "San Pedrossa Terracotan kahden hengen huone maksaa CLP 60 000 huoneelta veroineen ja aamiaisineen. Hotel Cumbres ilmoittaa superior-huoneensa, jossa on kaksi erillistä sänkyä, hinnaksi alkaen USD 280 huoneelta yöltä, aamiainen sisältyy. Sen dollarihinta on arvonlisäverosta vapaa maassa asumattomille ulkomaisille vieraille, jotka esittävät maahantuloasiakirjan, joka on alle 60 päivää vanha. Keskuspankin 27. marraskuuta 2026 viitekurssilla CLP 1 037,91 dollarilta se on noin CLP 290 615 huoneelta yöltä. Sinun maksukurssisi voi poiketa tästä. Valitse huoneelle ja molemmille lennoille samat neljä päivämäärää, ennen kuin luotat näihin alkuhintoihin.",
-    "[Kymmenen päivän reitti](chile/chile-10-days) kertoo, mitkä yöt kannattaa varata Calaman kummallakin puolella."
+    "Jokainen taso sisältää kaiken kymmenelle päivälle maissa, kahdelle henkilölle, jotka jakavat kahden hengen huoneen:",
+    "| Taso | Henkilöltä, noin | Kahdelle, noin | Huoneet siinä, kahdelle |\n| --- | ---: | ---: | ---: |\n| Edullinen | CLP 890 000 (GBP 660) | CLP 1 770 000 (GBP 1 310) | CLP 490 000 |\n| Keskitaso | CLP 1 250 000 (GBP 930) | CLP 2 510 000 (GBP 1 860) | CLP 837 000 |\n| Mukava | CLP 2 970 000 (GBP 2 210) | CLP 5 950 000 (GBP 4 410) | CLP 3 984 000 |",
+    "Kokonaishinnat kattavat yhdeksän yötä, kolme ateriaa päivässä, Calaman lennot laukun kanssa kummallekin, lentokenttäbussit ja Metro-matkat, Calaman kuljetuksen, esikolumbiaanisen museon ja Nerudan talon La Chascona, kunkin tason autiomaaretket puiston pääsymaksuineen, Entel-paketin kummallekin sekä 10 prosentin puskurin välipaloille, tipeille, ilta-takseille ja pienille pääsymaksuille, lisättynä kaikkeen paitsi huoneisiin.",
+    "Muunnamme hinnat Banco Central de Chilen 1. joulukuuta 2026 kursseilla (USD 1 = CLP 1 034,97, GBP 1 = CLP 1 348,32) ja pyöristämme kokonaishinnat CLP 10 000:een ja GBP 10:een. Kymmenelle päivälle jaettuna se on noin CLP 89 000, 125 000 tai 297 000 päivässä henkilöltä huoneen kanssa tai CLP 64 000, 84 000 tai 98 000 ilman sitä. Huoneet ovat suurin kuluerä jokaisella tasolla, ja San Pedron huone maksaa yöltä 10–55 prosenttia enemmän kuin Santiagon huone samalla tasolla; huoneiden jälkeen eniten maksavat ruoka ja autiomaaretket.",
+    "[Seitsemän päivän reitti](chile/chile-7-days), neljä yötä Santiagossa kahden Valparaíson yön ympärillä ja FlixBus CLP 3 999:stä kumpaankin suuntaan, maksaa noin CLP 360 000 henkilöltä edullisesti, CLP 570 000 keskitasolla tai CLP 1 300 000 mukavasti. Siihen kuuluvat samat Santiagon huoneet; kaksi yötä Hotel Ecomusicissa (CLP 57 000 hotellin omalla sivustolla), Gran Hotel Gervasonissa (noin CLP 87 000) tai Hotel Casa Higuerasissa (noin CLP 215 000); kunkin tason Santiagon ruokabudjetti viidelle Santiagon päivälle; kaksi museota ja Nerudan Valparaíson-talo La Sebastiana (CLP 11 000); sekä SIM-kortti ja puskuri. Kahdelle Valparaíson päivälle ruoka on hinnoiteltu sataman omilla ruokalistoilla, merenelävälounas Restaurant Caleta Portalesissa ja illallinen Café Turrissa Cerro Concepciónilla: noin CLP 21 400 henkilöltä päivässä edullisesti (paistettu kummeliturska, CLP 11 400, ja päivän keitto, CLP 10 000), CLP 44 650 keskitasolla (machas a la parmesana, CLP 18 150, sitten pastel de jaiba, CLP 19 500, sekä pisco sour, CLP 7 000) tai CLP 56 950 mukavasti, kun lounaalle lisätään olut ja illalliselle lasi Sauvignon Blancia."
    ]
   },
   {
-   "title": "Malleille yhteiset matka- ja pääsymaksut",
+   "title": "Matka, jota nämä budjetit kattavat",
    "paragraphs": [
-    "LATAM ilmoittaa Santiagosta Calamaan hinnaksi alkaen CLP 45 980. Calamasta Santiagoon hinnat alkavat CLP 22 990. Jaettu Transfer Pampa -menopaluukuljetus maksaa CLP 34 000 henkilöltä. Saat tämän hinnan, kun laskeudut Calamaan kello 06:25:stä alkaen mutta ennen kello 21:15:tä. Jokainen matkustaja ostaa kaksi Centropuerton lentokenttäbussin menopaluulippua hintaan CLP 4 300 kappaleelta. Kuusi ruuhka-ajan metromatkaa maksaa CLP 895 kappaleelta. Jokainen aikuinen voi pitää lähimaksuun kelpaavaa Visa- tai Mastercard-korttia metron lukijaa vasten. Liikenne maksaa yhteensä CLP 116 940 henkilöä kohden ilman matkatavaramaksuja ja yksityistä kuljetusta.",
-    "Esikolumbiaanisen museon tavallinen ulkomaisen aikuisen pääsymaksu on CLP 12 000. Atacama Salt Flat ilmoittaa Valle de la Luna -retkensä hinnaksi CLP 35 000. Varaa lisäksi CLP 10 800 CONAFin yleistä pääsymaksua varten. Jätä tämä kustannus pois, jos retkesi hintaan sisältyy pääsymaksu. Sincro Atacama ilmoittaa Laguna Cejarin hinnaksi CLP 40 000 sekä CLP 21 000 pääsymaksun. Nämä kolme käyntiä maksavat yhteensä CLP 118 800 henkilöltä."
+    "Kaksi aikuista noudattaa [Chile 10 päivässä](chile/chile-10-days) -reittiä. Päivät 1–4 vietetään Santiagossa, yöpyen Lastarriassa ja Bellas Artesissa, ja niihin kuuluvat Museo Chileno de Arte Precolombino, Cerro San Cristóbal ja La Chascona. Kanada kehottaa välttämään kävelemistä pimeän jälkeen Lastarriassa ja Bellavistassa, joten ota taksi tai sovelluskyyti takaisin illallisen jälkeen. Päivänä 5 lennät Calamaan ja ajat noin 1 tunnin 15 minuuttia San Pedroon. Päivä 6 on Valle de la Luna, iltapäiväretki klo 14.30–18.30, ja mukavalla tasolla sen jälkeen on vielä tähtitaivasilta. Päivä 7 on Laguna Cejar edullisella tasolla tai koko päivän Piedras Rojas- ja korkeiden laguunien retki, klo 7.00–16.00, kahdella muulla tasolla. Päivä 8 on El Tatio aamunkoitteessa, klo 4.30–11.00; keskitasolla ja mukavalla tasolla Laguna Cejar täyttää saman päivän iltapäivän, klo 14.00–18.30. Päivänä 9 lennät takaisin Santiagoon viimeiseksi yöksi, ja päivä 10 on kotimatkan lento.",
+    "Huoneet ovat [majoitusoppaamme](chile/where-to-stay-chile) valinnat, yksi kutakin tasoa kohti: Hostal Forestal ja Hostal Terracota omilla hinnoillaan, loput neljä KAYAKin keskimääräisellä arkiyön hinnalla, muunnettuna kurssilla USD 1 = CLP 1 034,97. Aamiainen sisältyy muissa viidessä; The Singularissa kysy, sisältyykö aamiainen hintaasi.",
+    "Hostal Terracotan hintaan sisältyy vero, ja KAYAKin kokonaishinnat sisältävät arvioidut paikalliset verot ja maksut, joten sen keskihinnat ovat Chilen 19 prosentin arvonlisäveron sisältäviä hintoja. Veroviranomaisen (SII) säännön mukaan ulkomainen turisti, joka asuu Chilen ulkopuolella ja maksaa rekisteröidyn hotellin ulkomaan valuutalla, ei maksa huoneesta arvonlisäveroa, ja Forestal soveltaa sitä vieraisiin, jotka maksavat Yhdysvaltain dollareilla ja esittävät Tarjeta Única Migratorian (TUM), turistikortin, jonka PDI antaa sinulle maahantulotarkastuksessa. Näin maksettuna tässä arvonlisäverollisena hinnoiteltu huone maksaa noin 16 prosenttia vähemmän. [Raha-opas](chile/money-chile) käsittelee kortit ja käteisen.",
+    "Santiago–Calama-lennot on hinnoiteltu SKY Airlinen hintakalenterista sen Basic-hinnalle. Jokaisella päivämääräparilla on oma hintansa. Budjetti käyttää hintaa CLP 83 980 henkilöltä, SKYn meno-paluu keskiviikkona 16. menolennolla ja sunnuntaina 20. joulukuuta paluulennolla, neljän yön päässä toisistaan kuten tässä reitissä. Basic-hintaan kuuluu vain pieni käsimatkatavara; ensimmäinen 23 kilon laukku maksaa USD 22:sta lentoa kohti, kun se lisätään varauksen yhteydessä. LATAM lentää myös reitin."
    ]
   },
   {
-   "title": "Ateriat ja pienet menot",
+   "title": "Edullinen: noin CLP 1 770 000 kahdelle",
    "paragraphs": [
-    "Saapumispäivä alkaa lounaalla. Hotellin aamiainen sisältyy vasta ensimmäisen hotelliyön jälkeisenä aamuna. Varaa kaksi ostettua ateriaa päivässä: kuusi päivää hinnoiteltuna Santiagossa ja neljä San Pedrossa. Providencian Gennarosissa pieni chorrillana maksaa CLP 9 900, lomito italiano CLP 9 990, kana lisukkeella CLP 12 700 ja lomo a lo pobre CLP 15 950. San Pedron Restaurante Licancaburissa voileipä tai spagetti maksaa CLP 9 500, kana kasviksilla CLP 13 500 ja lomo a lo pobre CLP 17 500. Nämä ovat esimerkkejä päivittäisistä menoista; valitse matkan varrella muita annoksia.",
-    "Varaa jokaista matkustajaa kohden CLP 4 700 päivässä Santiagossa, mikä vastaa Gennarosin pullo-oluen hintaa, sekä CLP 2 500 päivässä San Pedrossa, mikä vastaa Licancaburin 500 ml:n vesipullon hintaa: yhteensä CLP 38 200 matkan aikana. Budjetoi yksi Entelin CLP 5 000 ennakkomaksupaketti kahden jaettavaksi edullisella reitillä tai yksi henkilöä kohden muissa budjettimalleissa. Se kattaa puheajan ja datan. Jos tarvitset Entelin SIM-kortin, lisää sen ostohinta erikseen. Aktivointi edellyttää henkilöllisyyden varmentamista; ulkomaiset kävijät voivat käyttää passia tai kansallista henkilöllisyysasiakirjaa."
+    "Tämä taso tarkoittaa Lastarriassa sijaitsevaa hostalia yhteisellä kylpyhuoneella, yksinkertaista majataloa San Pedrossa, lounasmenuja ja baarien annoksia sekä kolmea yhteistä autiomaaretkeä."
+   ],
+   "bullets": [
+    "**Huoneet, CLP 490 000.** Viisi yötä Hostal Forestalissa, Coronel Santiago Bueras 122 Lastarriassa, kahden hengen huoneessa yhteisellä kylpyhuoneella hintaan CLP 25 000 henkilöltä yöltä (CLP 50 000 kahdelle) aamiaisen kanssa, hostalin omalla sivustolla. Neljä yötä Hostal Terracotassa, Tocopilla 517 San Pedrossa, jossa kahden hengen huone maksaa CLP 60 000 veron ja aamiaisen kanssa.",
+    "**Ruoka, noin CLP 406 000.** Santiagossa noin CLP 16 600 päivässä henkilöltä: arkipäivän kotiruokalautanen, kuten pollo al mango (CLP 6 700), La Table de Romussa, Avenida Providencia 2550, muutaman pysäkin päässä Lastarriasta itään Metron linjan 1 varrella, ja pieni chorrillana, ranskalaisia perunoita naudanlihan, sipulin ja paistettujen kananmunien alla (CLP 9 900), Gennarosissa, Dr. Pedro Lautaro Ferrer 3181. San Pedrossa noin CLP 25 900 päivässä: Barros Luco -voileipä (CLP 9 500) ja 500 ml:n vesi (CLP 2 500) Restaurante Licancaburissa, Hotel Diego de Almagrossa osoitteessa Toconao 460, sekä cazuela, chileläinen liha-kasviskeitto (CLP 13 900), La Casonassa, Caracoles 195.",
+    "**Liikkuminen, noin CLP 359 000.** SKYn meno-paluulento Calamaan hintaan CLP 83 980 henkilöltä ja 23 kilon laukku kumpaankin suuntaan (USD 44 henkilöltä, noin CLP 45 500), kaksi Centropuerto-lentokenttäbussin meno-paluumatkaa kummallekin hintaan CLP 4 300, kahdeksan Metro-matkaa kummallekin ruuhka-ajan hintaan CLP 895 ja Transfer Pampan meno-paluu hintaan CLP 34 000 henkilöltä.",
+    "**Nähtävyydet ja retket, noin CLP 390 000.** Esikolumbiaaninen museo (CLP 12 000) ja La Chascona (CLP 11 000) kummallekin sekä Sincro Atacaman retket Valle de la Lunalle (CLP 40 000 plus CLP 10 800 pääsymaksu), Laguna Cejarille (CLP 40 000 plus CLP 21 000 pääsymaksu) ja El Tatiolle (CLP 45 000 plus CLP 15 000 pääsymaksu).",
+    "**SIM-kortti, CLP 10 000.** Entelin prepaid-paketti, 10 Gt ja 250 minuuttia, CLP 5 000 per kappale.",
+    "**Puskuri, noin CLP 116 000.**"
    ]
   },
   {
-   "title": "Edullinen · CLP 788 458 henkilöä kohden kymmeneltä päivältä",
+   "title": "Keskitaso: noin CLP 2 510 000 kahdelle",
    "paragraphs": [
-    "Yhteinen kylpyhuone Santiagossa, oma kahden hengen huone San Pedrossa. Syö pieni chorrillana ja lomitoa vastaava ateria Santiagossa ja kaksi CLP 9 500 ateriaa San Pedrossa. Tee kaksi aavikkoretkeä ja pidä toinen päivä joustavana.",
-    "Kahdelle: huoneet CLP 490 000, ateriat CLP 390 680, liikenne CLP 233 880, museo ja retket CLP 237 600, juomat ja matkapuhelin CLP 81 400. Välisumma CLP 1 433 560. 10 %:n varaus lisää CLP 143 356, jolloin kokonaissumma on CLP 1 576 916 kahdelle eli CLP 788 458 henkilöä kohden."
+    "Tämä taso tarkoittaa kolmen tähden hotelleja aamiaisella, uima-allasta San Pedrossa, istuvaa illallista ja juomaa kullekin joka ilta sekä neljättä autiomaaretkeä korkeille laguuneille."
+   ],
+   "bullets": [
+    "**Huoneet, CLP 837 000.** Viisi yötä Altiplanico Bellas Artesissa, kolmen tähden hotellissa osoitteessa Santo Domingo 526 noutopöytäaamiaisen kanssa, noin CLP 89 000 (USD 86) yöltä. Neljä yötä Hotel Casa Algarrobossa, Calle Algarrobos 225, noin 800 metrin päässä San Pedron aukiosta, ulkouima-altaalla ja aamiaisella, noin CLP 98 000 (USD 95).",
+    "**Ruoka, noin CLP 554 000.** Santiagossa noin CLP 25 800 päivässä henkilöltä: uuni-ribsit (CLP 7 200) La Table de Romussa lounaalla ja sitten grillattu kananrinta lisukkeella (CLP 12 700) ja pisco sour (CLP 5 900) Gennarosissa. San Pedrossa noin CLP 32 900 päivässä: voileipä Licancaburissa lounaalla ja sitten kana-supreme lisukkeella (CLP 17 900) ja Kunstmann Torobayo -olut (CLP 5 500) La Casonassa. Lounas Piedras Rojas -päivänä sisältyy retkeen.",
+    "**Liikkuminen, noin CLP 359 000.** Samat lennot, laukut, bussit ja kuljetus.",
+    "**Nähtävyydet ja retket, noin CLP 597 000.** Samat museot ja kolme retkeä, joiden lisäksi Laguna Cejar El Tation jälkeisenä iltapäivänä sekä Sincro Atacaman koko päivän Piedras Rojas- ja altiplanon laguunien retki päivänä 7 (CLP 75 000 plus CLP 28 800 pääsymaksu, aamiainen ja lounas mukaan lukien).",
+    "**SIM-kortti, CLP 10 000.**",
+    "**Puskuri, noin CLP 152 000.**"
    ]
   },
   {
-   "title": "Keskitaso · CLP 931 788 henkilöä kohden kymmeneltä päivältä",
+   "title": "Mukava: noin CLP 5 950 000 kahdelle",
    "paragraphs": [
-    "Oma kylpyhuone molemmissa tukikohdissa. Hinnoittele joka päivälle yksi voileipä ja yksi kana-annos henkilöä kohden. Lisää El Tatio hintaan CLP 45 000 sekä CLP 15 000 pääsymaksu, jos siedät korkeuden.",
-    "Kahdelle: huoneet CLP 560 000, ateriat CLP 456 280, liikenne CLP 233 880, museo ja retket CLP 357 600, juomat ja matkapuhelin CLP 86 400. Välisumma CLP 1 694 160. 10 %:n varaus lisää CLP 169 416, jolloin kokonaissumma on CLP 1 863 576 kahdelle eli CLP 931 788 henkilöä kohden."
+    "Tämä taso tarkoittaa viiden tähden hotellia Lastarriassa, 21 huoneen hotellia San Pedron aukion vieressä, grillattua pihviä viinin kanssa ja tähtitaivasiltaa autiomaan taivaan alla."
+   ],
+   "bullets": [
+    "**Huoneet, CLP 3 984 000.** Viisi yötä The Singular Santiagossa, Merced 294, viiden tähden hotellissa, jossa on ulkouima-allas, sauna ja kattoterassi, noin CLP 356 000 (USD 344) yöltä. Neljä yötä Hotel Terrantaissa, Tocopilla 411, uima-altaalla ja noutopöytäaamiaisella, noin CLP 551 000 (USD 532).",
+    "**Ruoka, noin CLP 749 000.** Santiagossa noin CLP 34 300 päivässä henkilöltä: lounasmenu La Table de Romussa, sitten lomo a lo pobre ranskalaisilla perunoilla ja paistetuilla kananmunilla (CLP 15 950), pisco sour ja puoli pulloa Frida Kahlo -carmenèrea (CLP 10 500 pullo) Gennarosissa. San Pedrossa noin CLP 46 400 päivässä: lomo saltado (CLP 17 000) Licancaburissa lounaalla, sitten grillattu entrecôte, lomo vetado (CLP 22 900), pisco sourin (CLP 6 500) kanssa La Casonassa.",
+    "**Liikkuminen, noin CLP 359 000.** Samat lennot, laukut, bussit ja kuljetus.",
+    "**Nähtävyydet ja retket, noin CLP 667 000.** Keskitason neljä retkeä ja Atacama Salt Flatin tähtitaivasilta päivänä 6 (CLP 35 000 henkilöltä, kuljetus, opas ja kaukoputket mukaan lukien).",
+    "**SIM-kortti, CLP 10 000.**",
+    "**Puskuri, noin CLP 178 000.**"
    ]
   },
   {
-   "title": "Mukavuus · CLP 1 552 177 henkilöä kohden kymmeneltä päivältä",
+   "title": "Yksi päivä kullakin tasolla",
    "paragraphs": [
-    "Pidä Santiagossa kahden hengen huone omalla kylpyhuoneella ja päivitä San Pedron huone Cumbresiin. Hinnoittele kana- ja pihviannokset kummassakin kaupungissa. Aamiainen sisältyy Cumbresissa ja Sincron El Tatio -retkellä. Sisällytä El Tatio ja CLP 35 000 maksava oppaan vetämä tähtitieteellinen ilta.",
-    "Kahdelle: huoneet CLP 1 482 460, ateriat CLP 591 800, liikenne CLP 233 880, museo ja retket CLP 427 600, juomat ja matkapuhelin CLP 86 400. Välisumma CLP 2 822 140. 10 %:n varaus lisää CLP 282 214, jolloin kokonaissumma on CLP 3 104 354 kahdelle eli CLP 1 552 177 henkilöä kohden.",
-    "Cumbres veloittaa oleskelun 14 päivää ennen saapumista. Sisäänkirjautumisessa varaa USD 200 neljän yön takuumaksua varten, joka palautetaan uloskirjautumisessa, kun siitä on vähennetty mahdolliset lisäpalvelut."
+    "Päivä 7 henkilöltä, puolet sen yön huoneesta ja puskuri kaiken muun päälle: Laguna Cejar edullisella tasolla, Piedras Rojas -retki kahdella muulla."
+   ],
+   "bullets": [
+    "**Edullinen, noin CLP 126 000.** Laguna Cejarin retki pääsymaksuineen (CLP 61 000) ja päivän ruoka Licancaburissa ja La Casonassa (CLP 25 900) tekevät yhteensä CLP 86 900, noin CLP 95 600 puskurin kanssa; puolet Terracotan huoneesta (CLP 30 000) nostaa summan noin CLP 126 000:een.",
+    "**Keskitaso, noin CLP 189 000.** Piedras Rojas- ja laguunien retki pääsymaksuineen (CLP 103 800) ja illallinen oluen kera La Casonassa (CLP 23 400) tekevät yhteensä CLP 127 200, noin CLP 139 900 puskurin kanssa; puolet Casa Algarrobon huoneesta (noin CLP 49 000) nostaa summan noin CLP 189 000:een.",
+    "**Mukava, noin CLP 422 000.** Sama retki ja pihviillallinen pisco sourin kanssa La Casonassa (CLP 29 400) tekevät yhteensä CLP 133 200, noin CLP 146 500 puskurin kanssa; puolet Terrantain huoneesta (noin CLP 275 500) nostaa summan noin CLP 422 000:een."
    ]
   },
   {
-   "title": "Kansainvälinen lentohinta ja henkilökohtaiset lisämenot",
+   "title": "Lennot ja kokonaishinta lennon kanssa",
    "paragraphs": [
-    "Summat kattavat yhdeksän yötä ja kymmenen matkapäivää Chilessä. Iberia näytti Lontoo–Santiago-menopaluulennon hintaan alkaen GBP 852 ajalle 10.–26. maaliskuuta 2027, joka on pidempi matka. Tällä alkuhinnalla keskitason matka kahdelle maksaisi Chilessä noin CLP 1 864 000 ja lisäksi GBP 1 704 Lontoosta lähteviin lentoihin. Hinnoittele yhdeksän yön menopaluulento erikseen, mukaan lukien haluamasi matkustusluokka, vaihdot ja matkatavarat. Matkavakuutus, viisumi tarvittaessa, maksujen palkkiot, mahdolliset lisäverot ja varattuun hintaan kuulumattomat matkatavarat ovat henkilökohtaisia lisämenoja."
+    "KAYAKissa meno-paluulento Lontoosta Santiagoon maksaa tyypillisesti GBP 904-1 276, ja viimeaikaisia meno-paluulentoja on hinnasta GBP 829 alkaen Aviancalla, Air Canadalla, LATAMilla ja Iberialla, yleensä yhdellä välilaskulla. British Airways lentää suoraan Heathrow'lta noin 14 tunnissa 35 minuutissa. Varaa noin **GBP 900-1 300 henkilöltä**. Kokonaishintoihin lisättynä matka maksaa:",
+    "| Taso | Henkilöltä, GBP | Kahdelle, GBP |\n| --- | ---: | ---: |\n| Edullinen | 1 560-1 960 | 3 110-3 910 |\n| Keskitaso | 1 830-2 230 | 3 660-4 460 |\n| Mukava | 3 110-3 510 | 6 210-7 010 |",
+    "Varaa Calaman lennot ja San Pedron huoneet yhdessä, koska autiomaayöt riippuvat lentoajoista. Transfer Pampan yhteiskuljetusautot ottavat saapuvat vastaan klo 6.25:stä aina ennen klo 21.15:tä; näiden aikojen ulkopuolella kulkee vain yksityiskuljetus. [Liikenneopas](chile/transport-chile) kattaa lentokenttäbussin pysäkit ja Calaman tien."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Mitä keskitason kokonaissumma sisältää?",
-   "a": "Yhdeksän huoneyötä, ruoan, kotimaan lennot ja maakuljetukset, museon ja kolme aavikkoretkeä, juomat, matkapuhelindatan ja 10 %:n varauksen. Kansainväliset lennot ja henkilökohtaiset lisämenot ovat erikseen."
+   "q": "Paljonko 10 päivän matka Chileen maksaa?",
+   "a": "Kahdelle huonetta jakavalle henkilölle noin CLP 890 000 henkilöltä edullisesti (GBP 660), CLP 1 250 000 keskitasolla (GBP 930) tai CLP 2 970 000 mukavasti (GBP 2 210), kaikki mukaan lukien kymmeneltä päivältä. Lontoon meno-paluulento lisää noin GBP 900-1 300 henkilöltä."
   },
   {
-   "q": "Miksi Santiagon lentokenttämatkoja on neljä?",
-   "a": "Saavut ulkomailta, lähdet Calamaan, palaat Calamasta ja lähdet Chilestä."
+   "q": "Paljonko pitäisi budjetoida päivää kohti Chilessä?",
+   "a": "Santiagon ja Atacaman reitillä noin CLP 89 000 henkilöltä päivässä edullisesti, CLP 125 000 keskitasolla ja CLP 297 000 mukavasti huoneen kanssa, tai CLP 64 000, 84 000 ja 98 000 ilman sitä."
   },
   {
-   "q": "Veloittaako Santiagon hostelli huoneesta?",
-   "a": "Sen hinnasto sanoo nimenomaisesti, että hinnat ovat henkilöä kohden. Molemmat majoittujat lasketaan, toisin kuin Terracotan huonehinnassa."
+   "q": "Ovatko hotellihuoneet kokonaishinnoissa?",
+   "a": "Kyllä. Yhdeksän yötä on hinnoiteltu majoitusoppaan valintojen mukaan Lastarriassa ja San Pedrossa: CLP 490 000 kahdelle edullisesti, CLP 837 000 keskitasolla ja CLP 3 984 000 mukavasti. Chilen ulkopuolella asuvat turistit, jotka maksavat rekisteröidyn hotellin Yhdysvaltain dollareilla, eivät maksa siitä arvonlisäveroa."
   },
   {
-   "q": "Kattaako Lontoon hinta yhdeksän yötä Chilessä?",
-   "a": "Esimerkki koskee ajanjaksoa 10.–26. maaliskuuta 2027. Hinnoittele oman matkasi päivämäärät erikseen."
+   "q": "Sisältävätkö San Pedron retkien hinnat puiston pääsymaksut?",
+   "a": "Eivät otsikkohinnassa. Sincro Atacama perii jokaisen pääsymaksun retken yhteydessä: CLP 10 800 Valle de la Lunalta, CLP 21 000 Laguna Cejarilta, CLP 15 000 El Tatiolta ja CLP 28 800 Piedras Rojasilta ja laguuneilta. Tässä olevat kokonaishinnat sisältävät ne."
+  },
+  {
+   "q": "Paljonko lento Santiagosta Calamaan maksaa?",
+   "a": "Se riippuu päivämääristä: SKY hinnoittelee jokaisen päivämääräparin erikseen. Budjetti käyttää sen Basic-meno-paluuta hintaan CLP 83 980, menolento 16. ja paluu 20. joulukuuta 2026, sekä USD 22 lentoa kohti 23 kilon laukusta."
+  },
+  {
+   "q": "Onko San Pedro de Atacama kallis?",
+   "a": "Kalliimpi kuin Santiago. Keskitason huone siellä maksaa noin CLP 98 000 yöltä, kun Santiagossa noin CLP 89 000, ja mukavan tason huone noin CLP 551 000 verrattuna CLP 356 000:een; retki pääsymaksuineen maksaa CLP 50 800–103 800. [San Pedro -opas](chile/san-pedro-de-atacama) auttaa valitsemaan, mitkä retket kannattaa pitää."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "Hostal Forestal",
-   "note": "Valitse kahden hengen huone sillä kylpyhuoneratkaisulla, jonka haluat. Hostelli ilmoittaa aamiaisen ja 24 tuntia auki olevan vastaanoton."
+   "name": "Santiago (Lastarria ja Bellas Artes)",
+   "note": "Yöt 1–4 ja 9.",
+   "hotels": [
+    {
+     "note": "Edullisen tason Santiagon yöt. Lastarrian hostal, jossa on vastaanotto 24 tuntia vuorokaudessa ja vieraiden yhteiskeittiö.",
+     "rate": "CLP 50 000 yöltä kahdelle kahden hengen huoneessa yhteisellä kylpyhuoneella (CLP 25 000 henkilöltä), aamiainen sisältyy, hostalin omalla sivustolla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskitason Santiagon yöt. Kolmen tähden hotelli Bellas Artesin kaduilla lähellä Cerro Santa Lucíaa.",
+     "rate": "Noin CLP 89 000 (USD 86) arkiyöltä, KAYAKin keskimääräinen arkiyön hinta tälle hotellille, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Mukavan tason Santiagon yöt. Viiden tähden hotelli Lastarriassa, jossa on ulkouima-allas, sauna ja kattoterassi.",
+     "rate": "Noin CLP 356 000 (USD 344) arkiyöltä, KAYAKin keskimääräinen arkiyön hinta tälle hotellille, 2. joulukuuta 2026"
+    }
+   ]
   },
   {
-   "name": "Hostal Terracota",
-   "note": "Aamiainen ja vero sisältyvät ilmoitettuun kahden hengen huoneen hintaan."
-  },
-  {
-   "name": "Hostal Forestal",
-   "note": "Valitse kahden hengen huone sillä kylpyhuoneratkaisulla, jonka haluat. Hostelli ilmoittaa aamiaisen ja 24 tuntia auki olevan vastaanoton."
+   "name": "San Pedro de Atacama",
+   "note": "Yöt 5–8.",
+   "hotels": [
+    {
+     "note": "Edullisen tason autiomaayöt. Yksinkertainen hostal, jonka julkaistuun kahden hengen huoneen hintaan sisältyvät vero ja aamiainen.",
+     "rate": "CLP 60 000 (USD 58) yöltä kahden hengen huoneesta, vero ja aamiainen mukaan lukien, hostalin omalla sivustolla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskitason autiomaayöt. Noin 800 metrin päässä aukiosta, ulkouima-allas ja vastaanotto 24 tuntia vuorokaudessa.",
+     "rate": "Noin CLP 98 000 (USD 95) arkiyöltä, KAYAKin keskimääräinen arkiyön hinta tälle hotellille, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Mukavan tason autiomaayöt. 21 huoneen hotelli aukion lähellä, uima-allas, noutopöytäaamiainen ja apua retkien kanssa.",
+     "rate": "Noin CLP 551 000 (USD 532) arkiyöltä, KAYAKin keskimääräinen arkiyön hinta tälle hotellille, 2. joulukuuta 2026"
+    }
+   ]
   }
  ],
  "sources": [
   {
    "label": "Hostal Terracota · Huonehinnat ja aamiainen",
-   "supports": "Kahden hengen huone CLP 60 000, vuodeasettelu, verot ja aamiainen."
+   "supports": "Kahden hengen huone CLP 60 000 vero mukaan lukien; aamiainen, siivous ja wifi sisältyvät; osoite Tocopilla 517."
   },
   {
-   "label": "Centropuerto · Lentokenttäbussin pysäkit",
-   "supports": "Lentokenttäbussin pysäkit, vuorovälit, suuntakohtaiset matka-aika-arviot ja avoimen lipun hinnat."
+   "label": "Centropuerto · Lentokentän pysäkit",
+   "supports": "CLP 2 500 yhteen suuntaan ja CLP 4 300 meno-paluu, lähtöjä 7–10 minuutin välein päiväsaikaan, 90 päivän avoin lippu, pysäkit Metron linjan 1 varrella."
   },
   {
-   "label": "Red Movilidad · Aikuisten bussi- ja ajankohdasta riippuvat Metro/Tren Nos -hinnat sekä vaihtojen ehdot",
-   "supports": "Aikuisten bussi- ja ajankohdasta riippuvat Metro/Tren Nos -hinnat sekä vaihtojen ehdot."
+   "label": "Red Movilidad · Aikuisten bussi- sekä aikasidonnaiset Metro- ja Tren Nos -hinnat ja yhdistämisehdot",
+   "supports": "Aikuisten bussi- sekä aikasidonnaiset Metro- ja Tren Nos -hinnat ja yhdistämisehdot."
   },
   {
-   "label": "LATAM Chile · Santiago–Calama-reitin alkuhinta Chilen pesoina",
-   "supports": "Santiago–Calama-reitin alkuhinta Chilen pesoina."
-  },
-  {
-   "label": "LATAM Chile · Calama–Santiago-reitin alkuhinta Chilen pesoina",
-   "supports": "Calama–Santiago-reitin alkuhinta Chilen pesoina."
-  },
-  {
-   "label": "Banco Central de Chile · Havaittu peson ja dollarin markkinaviitesarja",
-   "supports": "Havaittu peson ja dollarin markkinaviitesarja."
-  },
-  {
-   "label": "Iberia · Suuntaa antavat Lontoo–Santiago-menopaluutarjoukset ja niiden matkapäivät",
-   "supports": "Suuntaa antavat Lontoo–Santiago-menopaluutarjoukset ja niiden matkapäivät."
+   "label": "Banco Central de Chile · Havaittu peso–dollari-markkinakurssisarja",
+   "supports": "Havaittu peso–dollari-markkinakurssisarja."
   },
   {
    "label": "Museo Chileno de Arte Precolombino · Ulkomaisen aikuisen pääsymaksu ja alennukset",
-   "supports": "Ulkomaisen aikuisen pääsymaksu ja alennukset."
+   "supports": "CLP 12 000 ulkomaisille turisteille, tiistaista sunnuntaihin; suljettu maanantaisin ja pakollisina yleisinä vapaapäivinä."
   },
   {
-   "label": "Entel Chile · Ennakkomaksulliset matkapuhelintarjoukset",
-   "supports": "Ennakkomaksulliset matkapuhelintarjoukset."
+   "label": "Entel Chile · Prepaid-matkapuhelintarjoukset",
+   "supports": "Prepaid-paketti 10 Gt ja 250 minuuttia hintaan CLP 5 000."
   },
   {
    "label": "Gennaros · Providencian ruokalista",
-   "supports": "Providencian ruokalista, vakioannokset ja ilmoitetut hinnat."
+   "supports": "Ruokalistan hinnat arvonlisäveron kanssa: pieni chorrillana CLP 9 900, kananrinta lisukkeella CLP 12 700, lomo a lo pobre CLP 15 950, pisco sour CLP 5 900, Frida Kahlo -carmenère CLP 10 500 pullo; Dr. Pedro Lautaro Ferrer 3181, Providencia."
   },
   {
    "label": "Chile Travel · San Pedro",
-   "supports": "San Pedro, suola-aavikot, geysirit ja tieyhteys Calamasta."
+   "supports": "San Pedro, suola-aavikot, geysirit ja tieyhteys Calamaan."
   },
   {
-   "label": "Hostal Forestal · Osoite Coronel Santiago Bueras ja 24 tuntia auki oleva monikielinen vastaanotto",
-   "supports": "Osoite Coronel Santiago Bueras ja 24 tuntia auki oleva monikielinen vastaanotto."
-  },
-  {
-   "label": "Hostal Forestal · Yöhinnat henkilöltä alkaen",
-   "supports": "Yöhinnat henkilöltä alkaen, aamiainen, yhteinen tai oma kylpyhuone ja verojen ehdot."
-  },
-  {
-   "label": "Transfer Pampa · Calaman ja San Pedron välisen jaetun kuljetuksen hinnat henkilöltä yhteen suuntaan ja menopaluuna",
-   "supports": "Calaman ja San Pedron välisen jaetun kuljetuksen hinnat henkilöltä yhteen suuntaan ja menopaluuna."
+   "label": "Transfer Pampa · Calama–San Pedro-yhteiskuljetuksen yhden suunnan ja meno-paluun hinnat henkilöltä",
+   "supports": "CLP 17 900 yhteen suuntaan ja CLP 34 000 meno-paluu henkilöltä; noin 1 tunti 15 minuuttia; yhteiskuljetus saapuville klo 6.25:stä ennen klo 21.15:tä, sen ulkopuolella vain yksityiskuljetus; varaus vahvistetaan lennon tarkistuksen jälkeen."
   },
   {
    "label": "CONAF · Valle de la Lunan ennakkolippu",
-   "supports": "Valle de la Lunan ennakkolippu, yleinen hinta ja Los Flamencosin suojelualueen sektorit."
+   "supports": "Valle de la Lunan ennakkolippu, yleinen hinta ja Los Flamencosin luonnonsuojelualueen sektorit."
   },
   {
-   "label": "DA Hoteles · Restaurante Licancabur · Julkaistu San Pedron ravintolan ruokalista yksittäisten voileipien ja pääruokien hintoineen",
-   "supports": "Julkaistu San Pedron ravintolan ruokalista yksittäisten voileipien ja pääruokien hintoineen."
-  },
-  {
-   "label": "Hotel Cumbres San Pedro · Superior-huone kahdella erillisellä sängyllä ja omalla terassilla alkaen USD 280",
-   "supports": "Superior-huone kahdella erillisellä sängyllä ja omalla terassilla alkaen USD 280."
-  },
-  {
-   "label": "Atacama Salt Flat · Julkaistu Valle de la Lunan retken hinta ja reitti",
-   "supports": "Julkaistu Valle de la Lunan retken hinta ja reitti."
+   "label": "DA Hoteles · Restaurante Licancabur · Julkaistu San Pedron ravintolan ruokalista yksittäisine voileipä- ja pääruokahintoineen",
+   "supports": "Restaurante Licancabur Hotel Diego de Almagro San Pedro de Atacamassa: Barros Luco CLP 9 500, lomo saltado CLP 17 000, 500 ml:n vesi CLP 2 500."
   },
   {
    "label": "Sincro Atacama · Retken hinta ja erikseen veloitettava El Tation pääsymaksu",
-   "supports": "Retken hinta ja erikseen veloitettava El Tation pääsymaksu."
+   "supports": "El Tation retki CLP 45 000 plus CLP 15 000 pääsymaksu, joka peritään retken yhteydessä; noin 6 tuntia 30 minuuttia; kuljetus, opas ja aamiainen; lähtö ja paluu klo 4.30–11.00."
   },
   {
-   "label": "Atacama Salt Flat · Tähtitieteellinen retki",
-   "supports": "Tähtitieteellinen retki, hinta, kesto ja hintaan sisältyvät palvelut."
+   "label": "Atacama Salt Flat · Tähtitaivasretki",
+   "supports": "Tähtitaivasretki CLP 35 000, noin 2,5–3 tuntia, kuljetus, opas, kaukoputket ja kahvitauko; säästä ja kuunvalosta riippuen."
   },
   {
-   "label": "Sincro Atacama · Laguna Cejarin retken maksu",
-   "supports": "Laguna Cejarin retken maksu, erikseen perittävä pääsymaksu ja likimääräinen kesto."
+   "label": "Sincro Atacama · Laguna Cejarin retkimaksu",
+   "supports": "Laguna Cejarin retki CLP 40 000 plus CLP 21 000 pääsymaksu, joka peritään retken yhteydessä; noin 4 tuntia 30 minuuttia; lähtö ja paluu klo 14.00–18.30."
   },
   {
-   "label": "Red Movilidad · Lähimaksukortit aikuisten raideliikenteen lipuissa",
-   "supports": "Maksaminen Visa- tai Mastercard-kortilla Santiagon metrossa ja Tren Nosissa, myös ulkomailla myönnetyillä korteilla."
+   "label": "Red Movilidad · Kontaktittomat kortit aikuisten raideliikenteen hinnoille",
+   "supports": "Maksu Visa- tai Mastercard-kortilla Santiagon Metrossa ja Tren Nosissa, myös ulkomailla myönnetyillä korteilla."
   },
   {
-   "label": "Hoteles Cumbres · Huonehinnat, aamiainen ja arvonlisävero",
-   "supports": "Hinta huoneelta ja yöltä aamiaisineen, maassa asumattomien USD-hinta ja arvonlisäveron ehdot sekä San Pedron varausehdot."
+   "label": "Entel · Prepaid-SIM-kortin aktivointi",
+   "supports": "Fyysisen SIM-kortin numero, biometrinen henkilöllisyystarkistus sekä passi tai kansallinen henkilökortti ulkomaisille kävijöille."
   },
   {
-   "label": "Cumbres San Pedro · Maksu ja takuu",
-   "supports": "Kortin veloituspäivä ja palautettava sisäänkirjautumistakuu huonetta ja yötä kohden."
+   "label": "Hostal Terracota · Yksityiset kylpyhuoneet",
+   "supports": "Hostal kuvailee huoneissaan olevan yksityiset kylpyhuoneet."
   },
   {
-   "label": "Entel · Ennakkomaksullisen SIM-kortin aktivointi",
-   "supports": "Fyysisen SIM-kortin numero, biometrinen henkilöllisyyden tarkistus ja passi tai kansallinen henkilöllisyysasiakirja ulkomaisille kävijöille."
+   "label": "Banco Central de Chile · Päivittäiset indikaattorit",
+   "supports": "Havaittu dollarin kurssi CLP 1 034,97 ja euro CLP 1 125,21."
   },
   {
-   "label": "Hostal Terracota · Omat kylpyhuoneet",
-   "supports": "Hostelli kertoo huoneidensa kylpyhuoneiden olevan omia."
+   "label": "SKY Airline · Santiago–Calama-hinnat",
+   "supports": "Basic-hintainen meno-paluu CLP 83 980 ajalle 16.–20. joulukuuta 2026 (luku 2. joulukuuta 2026); jokainen päivämääräpari hinnoitellaan erikseen; Basic-hintaan kuuluu vain käsimatkatavara; hinnat kerätty edeltävien 48 tunnin aikana."
+  },
+  {
+   "label": "SKY Airline · Tuotehinnasto",
+   "supports": "Kotimaanlennon ensimmäinen 23 kilon ruumaan menevä laukku USD 22:sta varauksen yhteydessä ja USD 39 lentokentällä."
+  },
+  {
+   "label": "SII · Arvonlisävero ja hotellipalvelut ulkomaisille turisteille",
+   "supports": "Majoitus, jonka ulkomaiset turistit ilman kotipaikkaa tai asuinpaikkaa Chilessä maksavat ulkomaan valuutalla SII:ssä rekisteröidyissä hotelleissa, katsotaan vientinä."
+  },
+  {
+   "label": "La Table de Romu · Arkipäivän ruokalista",
+   "supports": "Avenida Providencia 2550, lounas maanantaista perjantaihin, päivän annokset CLP 6 700 (pollo al mango) ja CLP 7 200 (costillar al horno)."
+  },
+  {
+   "label": "La Casona · Ruokalista",
+   "supports": "San Pedro de Atacama: cazuela CLP 13 900, kana-supreme lisukkeella CLP 17 900, lomo vetado CLP 22 900, Kunstmann Torobayo CLP 5 500, pisco sour CLP 6 500."
+  },
+  {
+   "label": "La Casona · Osoite",
+   "supports": "Caracoles 195, San Pedro de Atacama."
+  },
+  {
+   "label": "Sincro Atacama · Valle de la Lunan retki",
+   "supports": "Retki CLP 40 000 plus CLP 10 800 pääsymaksu, joka peritään retken yhteydessä; noin 4 tuntia; lähtö ja paluu klo 14.30–18.30."
+  },
+  {
+   "label": "Sincro Atacama · Piedras Rojas ja altiplanon laguunit",
+   "supports": "Koko päivän retki CLP 75 000 plus CLP 28 800 pääsymaksu, joka peritään retken yhteydessä; noin 9 tuntia; kuljetus, opas, aamiainen ja lounas; lähtö ja paluu klo 7.00–16.00."
+  },
+  {
+   "label": "Fundación Pablo Neruda · Kävijätiedot",
+   "supports": "Yleinen pääsymaksu CLP 11 000 talomuseoihin, La Chascona Santiagossa ja La Sebastiana Valparaísossa."
+  },
+  {
+   "label": "KAYAK · Lontoo–Santiago-lennot",
+   "supports": "Tyypillinen meno-paluu GBP 904-1 276, edullisin meno-paluu GBP 829, viimeaikaiset meno-paluulennot Aviancalla, Air Canadalla, LATAMilla ja Iberialla, välilaskut Madridissa, Bogotássa ja São Paulossa, British Airways suoraan noin 14 tunnissa 35 minuutissa."
+  },
+  {
+   "label": "Banco Central de Chile · Ulkomaiset valuutat pesoina",
+   "supports": "Englannin punta CLP 1 348,32 päivittäisessä ulkomaisten valuuttojen luettelossa."
+  },
+  {
+   "label": "Hostal Forestal · Huonehinnat, aamiainen ja arvonlisäveron vapautus",
+   "supports": "Kahden hengen huone yhteisellä kylpyhuoneella CLP 25 000:sta, hinnat henkilöltä, aamiainen sisältyy, arvonlisäveron vapautus Chilen ulkopuolella asuville ulkomaisille turisteille, jotka maksavat Yhdysvaltain dollareilla ja esittävät TUM:in."
+  },
+  {
+   "label": "Hostal Forestal · Osoite",
+   "supports": "Coronel Santiago Bueras 122, Lastarria."
+  },
+  {
+   "label": "KAYAK · Altiplanico Bellas Artes",
+   "supports": "Santo Domingo 526, kolme tähteä, ilmainen noutopöytäaamiainen, keskimääräinen arkiyön hinta USD 86; kokonaishinnat sisältävät arvioidut paikalliset verot ja maksut."
+  },
+  {
+   "label": "KAYAK · The Singular Santiago",
+   "supports": "Merced 294, viisi tähteä, ulkouima-allas, sauna, kattoterassi, keskimääräinen arkiyön hinta USD 344."
+  },
+  {
+   "label": "KAYAK · Hotel Casa Algarrobo",
+   "supports": "Calle Algarrobos 225, maksuton aamiainen, ulkouima-allas, keskimääräinen arkiyön hinta USD 95."
+  },
+  {
+   "label": "Hotel Casa Algarrobo · Sijainti",
+   "supports": "800 metrin päässä San Pedro de Atacaman pääaukiosta ja kirkosta."
+  },
+  {
+   "label": "KAYAK · Hotel Terrantai",
+   "supports": "Calle Tocopilla 411, 21 huonetta, ulkouima-allas, ilmainen noutopöytäaamiainen, keskimääräinen arkiyön hinta USD 532."
+  },
+  {
+   "label": "DA Hoteles · Hotel Diego de Almagro San Pedro de Atacama",
+   "supports": "Toconao 460, San Pedro de Atacama; hotellin ravintola ja sen ruokalista."
+  },
+  {
+   "label": "Kanadan hallitus · Chilen matkustusvaroitukset",
+   "supports": "Vältä kävelemistä pimeän jälkeen Bellavistan ja Barrio Lastarrian kaupunginosissa."
+  },
+  {
+   "label": "FlixBus · Santiago–Valparaíso",
+   "supports": "Hinnat CLP 3 999:stä."
+  },
+  {
+   "label": "FlixBus · Valparaíso–Santiago",
+   "supports": "Hinnat CLP 3 999:stä."
+  },
+  {
+   "label": "Hotel Ecomusic · Hinnat",
+   "supports": "Standard-huone CLP 57 000."
+  },
+  {
+   "label": "KAYAK · Gran Hotel Gervasoni",
+   "supports": "Keskimääräinen arkiyön hinta USD 84."
+  },
+  {
+   "label": "KAYAK · Hotel Casa Higueras",
+   "supports": "Keskimääräinen arkiyön hinta USD 208."
+  },
+  {
+   "label": "SERMIG · Tilapäinen oleskelu ja PDI:n myöntämä TUM",
+   "supports": "Tarjeta Única Migratoria (TUM) annetaan Policía de Investigacionesin (PDI) toimesta maahantulossa, ja se kirjaa sallitun oleskelun."
+  },
+  {
+   "label": "Restaurant Caleta Portales · Ruokalista",
+   "supports": "Machas a la parmesana CLP 18 150; paistettu merluza austral CLP 11 400; Kunstmann CLP 6 500."
+  },
+  {
+   "label": "Café Turri · Ruokalista",
+   "supports": "Templeman 147, Cerro Concepción; pastel de jaiba CLP 19 500; päivän keitto CLP 10 000; perinteinen pisco sour CLP 7 000; lasillinen Sauvignon Blancia CLP 5 800."
   }
  ],
  "airport": {
-  "name": "Arturo Merino Benítezin kansainvälinen lentoasema",
-  "onward": "Centropuerto yhdistää lentoaseman Pajaritosin ja Repúblican asemiin."
+  "name": "Arturo Merino Benítezin kansainvälinen lentokenttä",
+  "onward": "Centropuerto yhdistää lentokentän Pajaritosiin ja Repúblicaan."
  },
  "photos": {
   "chile-trip-cost-1": {
-   "alt": "Vaaleita mineraalimuodostelmia Valle de la Lunassa",
-   "caption": "Vaaleita mineraalimuodostelmia Valle de la Lunassa."
+   "alt": "Vaaleita mineraalimuodostelmia Valle de la Lunalla",
+   "caption": "Vaaleita mineraalimuodostelmia Valle de la Lunalla."
   },
   "chile-trip-cost-2": {
-   "alt": "Santiagon esikolumbiaanisen taiteen museon ulkopuoli",
-   "caption": "Santiagon esikolumbiaanisen taiteen museon ulkopuoli."
+   "alt": "Santiagon esikolumbiaanisen taiteen museon julkisivu",
+   "caption": "Santiagon esikolumbiaanisen taiteen museon julkisivu."
   },
   "chile-trip-cost-3": {
-   "alt": "Katu Santiagon Mercado Centralin ulkopuolella",
-   "caption": "Katu Santiagon Mercado Centralin ulkopuolella."
+   "alt": "Katu Santiagon Mercado Centralin edessä",
+   "caption": "Katu Santiagon Mercado Centralin edessä."
   },
   "chile-trip-cost-4": {
    "alt": "Puita varjostamassa Plaza de Armasia San Pedro de Atacamassa",
@@ -233,9 +379,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
