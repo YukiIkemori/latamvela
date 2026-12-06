@@ -360,7 +360,7 @@ def _non_money(number, text, lang):
         if not currency or re.match(r'[\s*+]*\d', following[currency.end():]):
             return True
     # "ARS 80,000 over 13, ARS 40,000 ages 4-12": the 13 is an age limit when another priced item follows.
-    if re.search(r'\b(?:up\s+to|at\s+most|maximum|max\.?|bis\s+zu|fino\s+a|massimo\s+di|over|under|above|below|über|unter|ab|powyżej|poniżej|od|acima\s+de|abaixo\s+de|a\s+partir\s+de|'
+    if re.search(r'\b(?:opptil|inntil|op\s+til|upp\s+till|até|máximo\s+de|hasta|jusqu[’\']à|höchstens|maximal|maksymalnie|nejvýše|legfeljebb|până\s+la|up\s+to|at\s+most|maximum|max\.?|bis\s+zu|fino\s+a|massimo\s+di|over|under|above|below|über|unter|ab|powyżej|poniżej|od|acima\s+de|abaixo\s+de|a\s+partir\s+de|'
                  r'mais\s+de|menos\s+de|oltre|sopra|sotto|più\s+di|meno\s+di|plus\s+de|moins\s+de|boven|onder|'
                  r'yli|alle|över|under|over|nad|pod|felett|alatt|peste|sub|más\s+de|menos\s+de)\s*\Z', before, re.I):
         following = re.match(r'\s*[,;]?\s*(?:(?:and|or|und|oder|e|o|y|et|ou|og|och|en|ja|a)\s+)?', after)
