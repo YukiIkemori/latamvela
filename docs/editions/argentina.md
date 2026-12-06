@@ -366,6 +366,10 @@ Czech (cs) was retranslated from the current wave 1-3 English, read in full agai
 
 The fi overlays held at `translated` (retranslated from the current English) were read by an independent reviewer (not the translator): checker warnings and flagged strings read in full against the English, plus a 150-row random pool sample across the 45 held guides weighted to trip-cost, where-to-stay and itineraries (seed 20261206). Result: 3 minor real errors, 0 booking-critical (pass); fixed (a typo, a trajinera-fare phrase, one search description); `translation_check` 0 errors; marked reviewed then published with `--mark`. Post-merge fresh-seed sample follows.
 
+
+## Hungarian (hu) held overlays, 2026-12-06
+
+8 Hungarian overlays of the current English (argentina-10-days, argentina-7-days, argentina-trip-cost, bariloche, entry-argentina, festivals-and-events-argentina, money-argentina, solo-female-travel-argentina) were read by an independent reviewer (not the translator): all `translation_check` ERROR-free, warnings triaged against the English, plus a 80-row fidelity sample over the held guides (0 real errors). Marked reviewed and published (one Bacalar Sailing Colibrí price phrase reworded).
 ## Spanish (es) wave-2 overlays published, 2026-12-06 (branch claude/es-wave2)
 
 Independent review (not the translator): checker round 4 clean (0 ERROR), automated number/weekday/negation/qualifier parity over every string, plus a 170-row fidelity read across the 27 held overlays (1 minor fix: Bariloche Turisur age boundary "13 or over"; 0 booking-critical). Marked reviewed then published via `--mark`: argentina-10-days, argentina-7-days, bariloche, transport-argentina, ushuaia.

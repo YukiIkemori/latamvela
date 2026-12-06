@@ -241,3 +241,7 @@ Czech (cs) was retranslated from the current wave 1-3 English, read in full agai
 ## Finnish (fi) held overlays re-reviewed and published, 2026-12-06
 
 The fi overlays held at `translated` (retranslated from the current English) were read by an independent reviewer (not the translator): checker warnings and flagged strings read in full against the English, plus a 150-row random pool sample across the 45 held guides weighted to trip-cost, where-to-stay and itineraries (seed 20261206). Result: 3 minor real errors, 0 booking-critical (pass); fixed (a typo, a trajinera-fare phrase, one search description); `translation_check` 0 errors; marked reviewed then published with `--mark`. Post-merge fresh-seed sample follows.
+
+## Hungarian (hu) held overlays, 2026-12-06
+
+2 Hungarian overlays of the current English (best-time-peru, puno-and-lake-titicaca) were read by an independent reviewer (not the translator): all `translation_check` ERROR-free, warnings triaged against the English, plus a 80-row fidelity sample over the held guides (0 real errors). Marked reviewed and published (one Bacalar Sailing Colibrí price phrase reworded).
