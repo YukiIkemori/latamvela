@@ -354,6 +354,9 @@ The editor scores are from the blind read before the writers' fix round; every f
 
 **Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): Pulpería board priced as the picada del piojo, ARS 60,000, so the ten-day totals are ARS 1,200,000 / 3,420,000 a person budget / comfort (trip-cost, first-trip, buenos-aires); December 2026 Bus Vitivinícola tariffs and the extras the ten-day itinerary adds (trip-cost, first-trip); Horcones ARS 15,000 and Confluencia ARS 66,000 under Decree 2596/2026 (mendoza); Cruce Andino at the operator's fares, USD 355 / 439 (bariloche); Tren a las Nubes altitude as in health-and-safety (salta-and-jujuy); an unsourced cash line cut (el-chalten).
 
+## Italian (it) re-translation, 2026-12-06
+
+Re-translated from the expanded English (wave 1-3) in six chunks by Sonnet 5.5 workers, then checked by separate workers: full fidelity read of every guide (two groups per country), checker triage, and two residual samples (seeds 7391 and 4417, 14 rows per country). Samples: 2/154 and 5/154 rows with a real error, 0 booking-critical (pass). Overlays that pass `translation_check` are `published`; the rest stay `translated` (checker false positives on Italian number format, or English-side "fewer than 3 keywords").
 
 ## Czech retranslation (2026-12-06, PR #82)
 

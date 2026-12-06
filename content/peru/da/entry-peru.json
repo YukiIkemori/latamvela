@@ -1,16 +1,16 @@
 {
  "lang": "da",
  "source": "entry-peru",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-02",
  "name": "Indrejse i Peru",
  "province": "Lima",
  "title": "Indrejse i Peru: visumfrihed, passets gyldighed og landegrænser",
- "description": "Find dit land i Perus pastabel, beregn opholdets længde, og se, hvad du skal gemme som bevis for indrejse med fly eller over en landegrænse.",
- "searchIntent": "Find dit land i Perus pastabel, beregn opholdets længde, og se, hvad du skal gemme som bevis for indrejse med fly eller over en landegrænse.",
- "intro": "En flyrejse til Lima og en bustur over en landegrænse giver forskellig dokumentation for din ankomst. I begge tilfælde får dokumentationen betydning ved udrejse. Læs turistkolonnen for det pas, du rejser på, og fodnoten ved dagtallet, før du bestiller.",
- "answer": "Rejser du ind i Peru på et udenlandsk pas, skal det være gyldigt i mindst seks måneder fra ankomsten. Din nationalitet afgør, om du skal have turistvisum. I en international lufthavn skal du tjekke det bevilgede ophold i din digitale indrejseregistrering. Ved en landegrænse skal du få et indrejsestempel, før du forlader kontrolstedet.",
- "duration": "Før billetkøb, igen ved ankomst og før det tilladte ophold udløber",
- "base": "International ankomst i Lima eller en godkendt grænsepost på land",
+ "description": "Hvem der kan rejse ind i Peru uden visum og hvor længe, det virtuelle TAM i stedet for stemplet, told i Limas lufthavn, landegrænserne og hvad der skal blive hjemme.",
+ "searchIntent": "Læs Perus pastabel efter nationalitet, tæl det tilladte ophold, og vid, hvilken registrering du skal gemme, når du ankommer med fly eller krydser en landegrænse.",
+ "intro": "De fleste besøgende lander i Jorge Chávez Internationale Lufthavn i Lima uden visum og rejser igen uden et eneste stempel i passet. Det gør, at to ting let overses: hvor mange dage paskontrollen faktisk gav dig, og hvad der hører hjemme på toldangivelsen. Denne guide gennemgår, hvem der kan rejse ind uden visum, og i hvor lang tid, ankomsten i Limas lufthavn, det virtuelle Andean Migration Card (TAM), som afløser stemplet, hvad told og landbrugsinspektørerne lader komme ind, landegrænserne fra Chile, Bolivia og Ecuador, og hvad du ikke må tage med hjem.",
+ "answer": "Indehavere af britiske, irske, EU-, amerikanske, canadiske, australske og newzealandske pas behøver intet visum til et turistbesøg, og passet skal være gyldigt i mindst seks måneder fra den dag, du ankommer. Perus udenrigsministerium angiver 90 dage for dem alle, talt forskelligt efter pas. Betjenten fastsætter det ophold, du faktisk får, og lufthavnene stempler ikke længere pas, så download dit virtuelle TAM fra Migraciones efter landing, og notér den sidste dag. Hver dags overskridelse koster 0,1 % af Perus skatteenhed, S/5,50 med værdien for 2026, betalt når du rejser ud. Ved en landegrænse skal du have indrejsestemplet, før du går videre. Angiv kontanter over 10.000 US$ (du må ikke bære mere end 30.000 US$ ind eller ud), og lad skinke og andre svinekødsprodukter blive hjemme: Peru forbyder dem.",
+ "duration": "Før du booker, ved ankomsten og igen, før det tildelte ophold udløber",
+ "base": "Jorge Chávez Internationale Lufthavn i Lima eller en officiel grænsepost ved en landegrænse",
  "season": "Gælder for turisters indrejse hele året.",
  "keywords": [
   "indrejse i Peru",
@@ -19,125 +19,272 @@
  ],
  "sections": [
   {
-   "title": "Læs fodnoten for dit pas",
+   "title": "Hvem der kan rejse ind uden visum",
    "paragraphs": [
-    "Udenrigsministeriets tabel for almindelige pas angiver særskilt visumfrihed for turister, transitrejsende og forretningsrejsende. Eksemplerne nedenfor bruger turistkolonnen. Har du et andet pas, skal du finde landets række og læse fodnoten for regionen.",
-    "| Almindelige pas ved turistrejser | Perus kode for visumfrit ophold |\n|---|---|\n| Australien, Brasilien, Canada, Irland, Japan, New Zealand, Storbritannien, USA | 90 dage, én stjerne |\n| Østrig, Belgien, Tjekkiet, Danmark, Finland, Frankrig, Tyskland, Ungarn, Italien, Nederlandene, Norge, Polen, Portugal, Rumænien, Spanien, Sverige, Schweiz | 90 dage, tre stjerner |",
-    "Én stjerne betyder, at de 90 dage kan forlænges én gang med samme periode inden for 365 dage fra første indrejse. Tre stjerner betyder 90 dage i hver periode på 180 dage fra første indrejse.",
-    "Står der nej i turistkolonnen, skal du søge visum på et peruansk konsulat i det land, hvor du opholder dig. Vælg konsulatet på udenrigsministeriets ansøgningsside for at finde dokumentlisten. Konsulen afgør hver ansøgning individuelt."
+    "Perus udenrigsministerium offentliggør én tabel over visumfritagelser for almindelige pas. Hver række angiver et antal dage og en kode, der afgør, hvordan de tælles. For de pas, som de fleste læsere af denne guide har, er svaret for turister ja:",
+    "| Almindeligt pas | Turistophold uden visum | Sådan tælles dagene |\n|---|---|---|\n| Storbritannien, Irland, USA, Canada, Australien, New Zealand, Japan | 90 dage (kode 90*) | Kan forlænges én gang med samme periode, inden for 365 dage fra første indrejse |\n| Belgien, Danmark, Finland, Frankrig, Italien, Nederlandene, Norge, Polen, Portugal, Rumænien, Schweiz, Spanien, Sverige, Tjekkiet, Tyskland, Ungarn, Østrig | 90 dage (kode 90***) | 90 dage i hver periode på 180 dage fra første indrejse |\n| Argentina, Bolivia, Brasilien, Chile, Colombia, Ecuador, Paraguay, Uruguay | 90 dage (kode 90*) | Kan forlænges én gang med samme periode, inden for 365 dage fra første indrejse |\n| Mexico | 183 dage (kode 183**) | Kan ikke forlænges, inden for 365 dage fra første indrejse |",
+    "Kinesiske og indiske statsborgere er den undtagelse, som folk oftest spørger om. De behøver intet turistvisum, hvis de har et visum til USA, Canada, Storbritannien, Australien eller en Schengenstat med mindst seks måneder tilbage, eller permanent opholdstilladelse et af disse steder; opholdet er da 180 dage og kan ikke forlænges. Borgere fra Andessamfundets og Mercosurs lande kan rejse ind på deres nationale id-kort i stedet for et pas.",
+    "Hvor turistkolonnen siger nej, som for blandt andre Vietnam, Pakistan og Sri Lanka, skal du søge om turistvisum på Perus konsulat i det land, hvor du befinder dig. Hvert konsulat fastsætter sin egen dokumentliste, og en fuldstændig ansøgning er ingen garanti for visum. Et turistvisum giver op til 183 dage inden for 12 måneder efter udstedelsen; paskontrollen fastsætter stadig opholdet ved ankomsten."
    ]
   },
   {
-   "title": "Tjek det ophold, du faktisk har fået bevilget",
+   "title": "Hvor længe du kan blive, og hvordan du ser det",
    "paragraphs": [
-    "For indehavere af almindeligt pas med fuldt britisk statsborgerskab angiver britiske myndigheder det sædvanlige ophold som op til 90 dage ud af 180 regnet fra første indrejse. Ifølge vejledningen kan immigrationsmyndighederne bevilge op til 183 dage ud af 365. Canada oplyser indehavere af almindelige canadiske pas om, at visumfrie turistophold skal være kortere end 90 dage pr. periode på 365 dage. Ingen af landenes vejledninger lover den forlængelse, som Perus tabel omtaler.",
-    "Planlægger du som britisk statsborger et ophold på 100 dage, så spørg Migraciones om din rejseplan, før du køber en returbillet uden refusionsret. Ved ankomst kan du se opholdets længde på Migraciones' digitale Tarjeta Andina de Migración (TAM). Planlæg din udrejse efter datoen dér. Overskrider du fristen, udløser hver ekstra dag en bøde, og de britiske myndigheder advarer om, at du kan blive tilbageholdt."
+    "Dit pas skal være gyldigt i mindst seks måneder fra den dag, du ankommer; med mindre kan Migraciones, Perus indvandringsmyndighed, nægte dig indrejse og sætte dig på et fly tilbage. Tabellen er et loft. Migraciones giver turister op til 183 dage, og betjenten fastsætter antallet ved skranken. Britiske og canadiske råd tæller strammere, op til 90 dage inden for 180 for Storbritannien og under 90 inden for 365 for Canada, så på en lang rejse bør du tælle dine dage efter den strengeste læsning.",
+    "Peru stoppede med at stemple pas på internationale flyvninger i maj 2023. Betjenten registrerer i stedet din indrejse digitalt, og Migraciones udsteder et gratis virtuelt Andean Migration Card (Tarjeta Andina de Migración, TAM). Slå dit pasnummer op på Migraciones' hjemmeside, kun med bogstaver og cifre, og download kortet: det viser dato, tidspunkt og post for din indrejse og antallet af dage, du fik. Gem det på din telefon sammen med passet som bevis på lovlig indrejse.",
+    "Hvis du har brug for længere tid, skal du spørge Migraciones, før det tildelte ophold udløber. Koden 90* tillader én forlængelse af samme længde inden for 365 dage fra første indrejse; koden 90*** for EU-, norske og schweiziske pas har ingen forlængelse i tabellen. Overskridelse koster en bøde på 0,1 % af UIT, Perus skatteenhed, for hver ekstra dag: S/5,50 om dagen med værdien for 2026 på S/5.500, betalt når du rejser ud. Canada kalder overskridelse en strafbar handling, Storbritannien siger, at du kan blive tilbageholdt, og Migraciones kan beordre dig til at forlade landet eller udvise dig."
    ]
   },
   {
-   "title": "Få stemplet, før du forlader landegrænsen",
+   "title": "Landing i Jorge Chávez: paskontrol, bagage og vejen ud",
    "paragraphs": [
-    "Gå til paskontrollen ved en landegrænse, og få stemplet dit pas. Forlader du kontrolstedet uden stempel, skal du ansøge online om den manglende indrejseregistrering. Britiske myndigheder nævner pasoplysninger, dokumentation for indrejse, eksempelvis en busbillet i dit navn, og et udrejsestempel fra det foregående land. Uden disse skal du ifølge britisk vejledning møde personligt i Lima og søge om en udrejse- eller udvisningskendelse, som kan forhindre dig i at rejse tilbage til Peru i årevis. Gem dokumentationen, indtil du har forladt Peru."
+    "De fleste besøgende ankommer til Jorge Chávez Internationale Lufthavn i Callao, Limas havneby. Ved paskontrollen stiller udenlandske turister sig i kø ved de bemandede skranker: de elektroniske porte på ankomstsiden er til peruanere og udenlandske beboere med et elektronisk pas, og alle, der rejser med børn, går også til en skranke. Hav en retur- eller vidererejsebillet, din første booking og bevis for, at du har penge nok, på din telefon: betjentene kan bede om dem.",
+    "Efter bagagehallen kommer tolden. Har du kun afgiftsfrie varer (opført nedenfor) og højst 10.000 US$ i kontanter, går du ud uden at udfylde noget. Ellers skal du udfylde SUNATs digitale bagageangivelse (Declaración Jurada de Equipaje) i appen Bienvenido al Perú før toldkontrollen, og tage kød, ost eller andre animalske produkter med til SENASAs landbrugskontor i ankomsthallen.",
+    "Skifter du fly i Lima mellem to internationale flyvninger? Siden den 7. december 2025 gælder et transitgebyr, TUUA de transferencia, på højst 10,05 USD pr. passager fastsat af OSITRAN, lufthavnsregulatoren. Det er ikke med i flybilletter, så betal det på Lima Airports onlineplatform eller ved terminalens betalingssteder. Rejser udelukkende inden for landet er undtaget.",
+    "Forlad lufthavnen med en taxa fra de officielle skranker i ankomsthallen, en hotelafhentning eller bussen Airport Express Lima til Miraflores (S/20 alene, S/15 pr. person for to eller flere); Storbritannien advarer om falske taxachauffører i lufthavnen. Vores [transportguide](peru/transport-peru) dækker turen ind til byen."
    ]
   },
   {
-   "title": "Angiv kontanter og varer hver for sig",
+   "title": "Hvad tolden lader komme ind afgiftsfrit",
    "paragraphs": [
-    "Ved ankomst skal du deklarere kontanter eller omfattede omsættelige betalingsmidler til en værdi over US$10.000. Du må ikke indføre mere end, hvad der svarer til US$30.000. Ved præcis US$30.000 er deklaration påkrævet. Deklarér plante- og animalske produkter som kød, pølser og æg før toldkontrollen. Frisk frugt og planter kræver forhåndsgodkendelse fra SENASA. Jord er forbudt."
+    "Tøj, toiletartikler, medicin og bøger til eget brug behøver ingen angivelse, og SUNAT lader følgende komme ind afgiftsfrit pr. rejsende og rejse:",
+    "| Genstand | Afgiftsfri kvote |\n|---|---|\n| Bærbar computer | 1 (rejsende over 7 år) |\n| Mobiltelefoner | 2 for voksne; 1 for børn over 7 år |\n| Kameraer | 2 |\n| Tablet eller elektronisk organizer | 1 |\n| Eksterne harddiske | 2 |\n| USB-stik | 4 |\n| Alkoholiske drikke (kun voksne) | 3 liter |\n| Cigaretter (kun voksne) | 20 pakker |\n| Cigarer eller løs tobak (kun voksne) | 50 cigarer eller 250 g |\n| Andre varer og gaver, ikke til salg | Op til 500 US$ i alt |",
+    "Varer ud over den liste skal angives. Op til 1.000 US$ betaler de en fast afgift på 12 %; over det gælder de almindelige importafgifter. Uangivne varer beslaglægges, og du får dem kun tilbage ved at betale afgiften plus en bøde på halvdelen af deres toldværdi. En udenlandsk besøgende uden bopæl i landet må medbringe sportsudstyr til eventyrrejser uden det depositum, som anden midlertidig indførsel kræver.",
+    "Angiv kontanter og ihændehaverinstrumenter, såsom rejsechecks og ihændehaverchecks, når de tilsammen overstiger 10.000 US$ eller svarende beløb i andre valutaer. Du må ikke bære mere end 30.000 US$ ind i eller ud af Peru; større beløb skal gå gennem en bank eller et andet reguleret finansielt selskab. Uangivne kontanter tilbageholdes med en bøde på 30 % af beløbet, og de samme grænser gælder, når du rejser ud."
    ]
   },
   {
-   "title": "Undersøg også reglerne ved næste grænse",
+   "title": "Mad, planter og alt, hvad der har vokset",
    "paragraphs": [
-    "Når du forlader Peru, kan du blive retsforfulgt for uden tilladelse at medbringe kunsthåndværk lavet af dele fra vilde dyr, eksempelvis kondorfjer, eller arkæologiske genstande. Rejser du tilbage til Storbritannien, så lad kokablade og kokate blive i Peru. Det er ulovligt at indføre dem i Storbritannien. Undersøg toldreglerne særskilt for andre destinationer. Sundhedskrav ved indrejse afhænger også af næste destination og af, hvor du har rejst."
+    "Peru beskytter sit landbrug med strenge regler for mad i bagagen, som håndhæves af SENASA, den landbrugsfaglige sundhedstjeneste. Op til 1 kg af hver af industrielt tørrede urter, frugt og grøntsager, malede krydderier, korn og mel må komme ind. Frisk frugt og blomster, naturligt tørrede afgrøder, træ, planter og levende insekter kræver SENASAs forhåndsgodkendelse, som en besøgende sjældent har, og jord må slet ikke komme ind.",
+    "Alle animalske produkter skal angives. Pakket og mærket må du medbringe op til 5 kg pasteuriserede mejeriprodukter eller én ost på op til 10 kg, op til 10 kg pølser, op til 2 kg konserverede færdigretter og op til 1 kg honning. Ingen svinekødsprodukter af nogen art må komme ind, et forbud, der skal holde afrikansk svinepest ude, så skinke, salami og chorizo bliver hjemme. Spis måltidet i flyet op om bord: SENASA konfiskerer flymad, der bæres ud af flyet."
+   ]
+  },
+  {
+   "title": "Krydsning af en landegrænse, post for post",
+   "paragraphs": [
+    "Landegrænser stempler stadig pas, og hver krydsning, ind eller ud, går gennem en officiel kontrolpost: en udrejse, der aldrig blev registreret, kan måske ikke registreres senere. Tjek hver krydsning bagefter i TAM-opslaget. Hvis din indrejse aldrig blev registreret, skal du ansøge Migraciones online om at få det bragt i orden, med en kopi af din busbillet eller et andet rejsebevis og kvitteringen for gebyret på S/35 betalt i Banco de la Nación (kode 07562); registreringen kommer pr. e-mail efter 10 arbejdsdage. Uden bevis siger Storbritannien, at du kan få brug for en udrejse- eller udvisningsordre i Lima, som kan udelukke dig fra Peru i flere år.",
+    "Fra Chile er krydsningen Arica til Tacna, 65 km og omkring 1 time og 30 minutter ad vej på Chiles Ruta 5. Chile checker dig ud ved sit Chacalluta-kompleks, og Peru checker dig ind ved Santa Rosa-komplekset på Tacna-siden. Tjek deres åbningstider, før du krydser om natten.",
+    "Fra Bolivia er der to krydsninger, der betyder noget. Posten Kasani i distriktet Yunguyo forbinder Peru med Copacabana ved Titicacasøen; Yunguyo ligger 128 km fra Puno, omkring 2 timer og 30 minutter ad vej. Desaguadero, syd for søen, er den vigtigste krydsning til Bolivia, med fem paskontrolskranker og to flere på vej.",
+    "Fra Ecuador krydser kystvejen den internationale bro fra Huaquillas til Aguas Verdes, 27 km og omkring 30 minutter nord for Tumbes; Machala på den ecuadorianske side ligger 97 km og omkring 1 time og 30 minutter fra Tumbes. Perus kontrol ligger i det binationale center CEBAF Tumbes, som har åbent 24 timer i døgnet; Macará, Zapotillo og Lalamor er kontrolposterne inde i landet. Kryds kun ved en officiel kontrolpost: andre strækninger af denne grænse kan stadig rumme landminer, og falske taxachauffører har bestjålet turister her. Ecuador beder rejsende, der kommer fra Peru ad landvejen eller floden, om en apostilleret straffeattest for de seneste fem år med en spansk oversættelse; mindreårige, der rejser med familie, er som regel undtaget.",
+    "På den colombianske side fraråder Storbritannien alle rejser undtagen nødvendige inden for 20 km syd for floden Putumayo, bortset fra på Amazonfloden og omkring trelandsgrænsen. Protester i Peru kan lukke veje og suspendere paskontrollen ved landegrænser uden varsel, så læg en ekstra dag ind før et videre fly fra Bolivia eller Chile."
+   ]
+  },
+  {
+   "title": "I Peru følger passet med dig",
+   "paragraphs": [
+    "Hav dit pas, eller i det mindste id, på dig til enhver tid: politiet kan bede om det og kan tage dig med til nærmeste politistation, hvis du ikke kan vise det. Indenrigsfly, også de små fly over Nazca-linjerne, tjekker det ligesom internationale, så tag det med til hver check-in, og hav det på dig i busserne.",
+    "Pasnummeret følger også med dig til Machu Picchu. Adgangsbilletter sælges i den besøgendes navn og pasnummer, det originale pas vises ved porten, og kun en åbenlys tastefejl i pasnummeret kan rettes, én gang; datoen og navnet kan ikke ændres. Inca Rail beder om passet eller id sammen med billetten, når du stiger ombord. [Guiden til Machu Picchu](peru/machu-picchu) forklarer rutene og den tidsbestemte adgang.",
+    "Hvis passet bliver væk eller stjålet, udsteder dit konsulat et nyt pas eller et nødrejsebevis; nogle flyselskaber og busselskaber vil ikke tage en passager med, der kun har en politirapport."
+   ]
+  },
+  {
+   "title": "Sundhedsregler ved grænsen",
+   "paragraphs": [
+    "Peru kræver intet gul feber-certifikat ved ankomsten, men din rute kan alligevel kræve vaccinen. Det amerikanske Centers for Disease Control and Prevention (CDC) anbefaler den til rejsende på ni måneder eller derover, der skal under 2.300 m i ti regioner, blandt dem Loreto, Madre de Dios, Cusco og Puno, og i dele af syv andre, men ikke til rejser, der er begrænset til Lima, byen Cusco, Inkastien og Machu Picchu. En udvidelse til junglen ændrer rådet, så tal med en rejseklinik i god tid, før du flyver; vores [guide til sundhed og sikkerhed](peru/health-and-safety-peru) dækker højdesyge."
+   ]
+  },
+  {
+   "title": "Når du forlader Peru: portene og det, der bliver tilbage",
+   "paragraphs": [
+    "Voksne med et elektronisk pas, som rejste ind gennem Jorge Chávez, kan bruge e-portene ved udrejse efter forhåndsregistrering på Migraciones' hjemmeside eller app MigraCheck inden for de 48 timer før flyet; formularen beder om dit flynummer, næste destination og formålet med rejsen. Alle andre går til en bemandet skranke. Børn med turiststatus behøver normalt ingen rejsetilladelse, men børn, der bor i Peru, har brug for en notarbekræftet tilladelse fra enhver forælder, der ikke rejser med dem.",
+    "Nogle souvenirs må ikke forlade landet. Storbritannien advarer om, at du kan blive stoppet og retsforfulgt for at medbringe kunsthåndværk lavet af kondor- eller andre vilde fuglefjer, skildpaddeskjold, dyreskind, knogler eller konserverede insekter og havdyr; de er ulovlige at sælge, men dukker op på turistmarkeder i Cusco og Iquitos. Arkæologiske genstande må ikke forlade Peru uden tilladelse. Cocablade og cocate sælges overalt i Andesbjergene, men er ulovlige at indføre i Storbritannien, så drik teen op i Peru, og tjek reglerne i dit næste land for alt andet, du køber."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Hvilke dokumenter kan jeg blive bedt om ved ankomst?",
-   "a": "Canada oplyser, at toldmyndighederne kan bede canadiske rejsende om en retur- eller viderebillet, dokumentation for overnatning og bevis for midler til opholdet."
+   "q": "Skal jeg have visum til Peru som britisk, amerikansk eller EU-borger?",
+   "a": "Nej. Indehavere af britiske, irske, amerikanske, canadiske, australske, newzealandske og EU-pas kan rejse ind som turister uden visum, med et pas, der er gyldigt i mindst seks måneder fra ankomsten. Udenrigsministeriets tabel angiver 90 dage; betjenten fastsætter det faktiske ophold, som dit virtuelle TAM viser."
   },
   {
-   "q": "Giver en fuldstændig ansøgning om turistvisum sikkerhed for godkendelse?",
-   "a": "Nej. Konsulen kan bede om yderligere dokumenter. Ansøgningsgebyret tilbagebetales ikke ved afslag."
+   "q": "Bliver mit pas stemplet i Limas lufthavn?",
+   "a": "Nej. Ankomster og afrejser med fly registreres digitalt; download det virtuelle TAM fra Migraciones for at se din indrejsedato og de tildelte dage. Landegrænser stempler stadig pas."
   },
   {
-   "q": "Hvad viser lufthavnens registrering?",
-   "a": "Det digitale TAM viser dit tilladte ophold og dokumenterer lovlig indrejse. Download en kopi, mens du stadig har dine ankomstoplysninger ved hånden."
+   "q": "Hvad sker der, hvis jeg bliver længere, end jeg fik lov til?",
+   "a": "Du betaler en bøde på 0,1 % af UIT for hver ekstra dag, S/5,50 om dagen med værdien for 2026, når du rejser ud. Canada kalder overskridelse en strafbar handling, og Storbritannien siger, at du kan blive tilbageholdt, så bed Migraciones om en forlængelse, før opholdet udløber."
   },
   {
-   "q": "Hvem kan bekræfte et længere ophold?",
-   "a": "Spørg Migraciones, før dit tilladte ophold udløber. Fremgangsmåden afhænger af din nationalitet og de vilkår, du fik ved indrejse."
+   "q": "Skal jeg udfylde en toldblanket?",
+   "a": "Kun hvis du medbringer varer ud over den afgiftsfrie kvote, begrænsede varer som mad eller mere end 10.000 US$ i kontanter. Brug da SUNATs digitale bagageangivelse i appen Bienvenido al Perú før tolden."
+  },
+  {
+   "q": "Kan jeg tage mad med ind i Peru?",
+   "a": "Noget. Op til 1 kg af hver af tørrede urter, krydderier, korn og tørret frugt er tilladt, og pakket ost, pølser og honning inden for grænser, hvis det angives. Svinekødsprodukter, frisk frugt uden SENASA-tilladelse og jord er ikke tilladt."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Migraciones · Se dit digitale TAM",
-   "supports": "Officielt opslag til kontrol af opholdets tilladte længde og dokumentation for lovlig indrejse."
+   "label": "Migraciones · slå dit virtuelle TAM op",
+   "supports": "Officielt opslag for det virtuelle TAM: tilladt ophold og bevis for lovlig indrejse."
   },
   {
-   "label": "Perus udenrigsministerium · Almindelige pas",
-   "supports": "Visumfritagelser for turister i tabellen for almindelige pas, herunder landespecifikke optællingsregler for 90* og 90***."
+   "label": "Perus udenrigsministerium · almindelige pas",
+   "supports": "Turistfritagelser og opholdskoder efter nationalitet (90*, 90***, 183**, 180**), herunder den betingede fritagelse for kinesiske og indiske pas og de rækker, der kræver visum."
   },
   {
-   "label": "Migraciones · Dokumenter til indrejse i Peru",
-   "supports": "Krav om resterende gyldighed på passet og om visum, hvor det kræves."
+   "label": "Migraciones · råd til udenlandske turister, der ankommer til Peru",
+   "supports": "Passets gyldighed på seks måneder og afvisning af indrejse og tilbagesendelse uden den; indrejse på nationalt id for borgere fra Andessamfundet og Mercosur; turistophold op til 183 dage; bøde for overskridelse på 0,1 % af UIT pr. dag; tabte pas håndteres af konsulatet."
   },
   {
-   "label": "Britiske FCDO · Indrejsekrav i Peru",
-   "supports": "Britiske pas' gyldighed, sædvanlig opholdslængde, digital registrering i lufthavnen, stempel ved landegrænsen, sanktioner for overskredet ophold og varer, der ikke må føres ud af Peru."
+   "label": "Det britiske udenrigsministerium (FCDO) · Perus indrejsekrav",
+   "supports": "Passets gyldighed på seks måneder; sædvanlig tildeling på 90 dage inden for 180 og maksimum på 183 inden for 365; tilbageholdelse ved overskridelse; digitalt TAM i lufthavne; Limas transitgebyr er ikke med i billetter; indrejsestempel ved landegrænse; udrejse- eller udvisningsordre i Lima og mulig indrejseforbud uden bevis for indrejse; tabte pas og indenrigsrejser; børn med peruviansk opholdstilladelse; kvote for bærbar computer og telefon; varer lavet af vilde dyr og arkæologiske genstande."
   },
   {
-   "label": "SUNAT · Kontanter og omsættelige betalingsmidler",
-   "supports": "Beløb svarende til over US$10.000 skal deklareres. Beløb over US$30.000 må ikke indføres."
+   "label": "El Peruano · Migraciones om udlændinge med uregelmæssig status (12. marts 2026)",
+   "supports": "TAM-opslaget er tilgængeligt 24 timer i døgnet; overtrædelser af migrationsreglerne fører til bøder, tvungen udrejse eller udvisning."
   },
   {
-   "label": "SENASA · Planteprodukter i bagagen",
-   "supports": "Plante- og animalske produkter skal deklareres. Kontrolløren afgør, om de kan indføres. Jord må ikke indføres."
+   "label": "SUNAT · kontanter og omsættelige instrumenter",
+   "supports": "Digital bagageangivelse i appen Bienvenido al Perú; 12 % på varer op til 1.000 US$; begrænsede varer; midlertidig indførsel og udstyr til eventyrsport; kontanter over 10.000 US$ angives, over 30.000 US$ er ikke tilladt."
   },
   {
-   "label": "Britiske FCDO · Sikkerhed",
-   "supports": "Gadetyveri, falske pengesedler, risici ved taxaer og hæveautomater, seksuelle overgreb og trafikforstyrrelser."
+   "label": "SENASA · planteprodukter i bagagen",
+   "supports": "Tørrede planteprodukter op til 1 kg; friske afgrøder, træ og planter kræver forhåndsgodkendelse; jord forbudt; animalske produkter angives på SENASA-kontoret; grænser for pakkede mejeriprodukter, pølser, konserves og honning; svinekødsprodukter forbudt; flymad konfiskeres."
   },
   {
-   "label": "Udenrigsministeriet · Ansøgning om turistvisum",
-   "supports": "Peruanske konsulater efter sted, vurdering af ansøgninger og forskellen mellem visummets maksimum og det bevilgede ophold."
+   "label": "Det britiske udenrigsministerium (FCDO) · sikkerhed og tryghed",
+   "supports": "Hav id på dig; falske taxachauffører og turoperatører i lufthavnen og officielle taxaskranker; passet på dig under busrejser; protester, der suspenderer paskontrollen ved landegrænser; cocablade og cocate er ulovlige at indføre i Storbritannien."
   },
   {
-   "label": "Canadas regering · Ind- og udrejse i Peru",
-   "supports": "Vejledning om canadiske pas' gyldighed, visumfrihed for turister og de returbilletter, overnatningsoplysninger og økonomiske midler, toldmyndighederne kan bede om at se."
+   "label": "Udenrigsministeriet · ansøg om turistvisum",
+   "supports": "Turistvisum på Perus konsulat dér, hvor ansøgeren befinder sig; individuel vurdering og mulige ekstra dokumenter; op til 183 dage inden for 12 måneder fra udstedelsen; opholdet fastsættes af indvandringsmyndigheden."
+  },
+  {
+   "label": "Canadas regering · indrejse og udrejse i Peru",
+   "supports": "Seks måneders gyldighed; turistbesøg under 90 dage pr. 365; retur- eller vidererejsebillet, indkvartering og midler kan blive forlangt; ingen stempler i lufthavne; indrejsestempel ved landegrænse; officielle kontrolposter og åbningstider; overskridelse er en strafbar handling; pas på indenrigsfly, også ved Nazca; dobbelte statsborgere; Ecuadors krav om straffeattest ved indrejse ad landvejen fra Peru; gul feber-certifikat ikke påkrævet."
+  },
+  {
+   "label": "Migraciones · download dit virtuelle TAM",
+   "supports": "Stempling af pas ophørte på internationale flyvninger (tilknyttet meddelelse af 26. maj 2023); det virtuelle TAM viser personlige oplysninger, dato, tidspunkt og post for indrejse samt det tilladte ophold og beviser lovlig indrejse; skriv kun bogstaver og cifre."
+  },
+  {
+   "label": "Migraciones · forhåndsregistrering og e-porte i den nye terminal i Jorge Chávez",
+   "supports": "Forhåndsregistrering i MigraCheck inden for 48 timer før flyet; e-porte for peruanere og udenlandske beboere med elektronisk pas; rejsende med mindreårige og udlændinge uden bopæl bruger de bemandede skranker."
+  },
+  {
+   "label": "El Peruano · e-porte åbnet for udenlandske turister ved udrejse (3. december 2025)",
+   "supports": "Voksne udenlandske turister, der rejste ind gennem Jorge Chávez med et elektronisk pas, kan bruge e-portene ved udrejse efter obligatorisk forhåndsregistrering i MigraCheck inden for 48 timer, på nettet eller i appen; formularen beder om flynummer, destination og formålet med rejsen."
+  },
+  {
+   "label": "El Peruano · Limas transitgebyr for internationale forbindelser (7. december 2025)",
+   "supports": "Transit-TUUA opkræves fra den 7. december kun af passagerer, der skifter mellem internationale fly uden at forlade terminalen; intet transitgebyr for rejser udelukkende inden for landet; betaling online og i terminalen."
+  },
+  {
+   "label": "El Peruano · værdien af UIT for 2026",
+   "supports": "UIT er S/5.500 fra den 1. januar 2026 (Supreme Decree 301-2025-EF)."
+  },
+  {
+   "label": "SUNAT · bagageangivelse og kontanter",
+   "supports": "Hvornår bagageangivelsen er nødvendig; ingen angivelse, når varer er afgiftsfrie; kontanter over 30.000 US$ må ikke komme ind eller ud og skal gå gennem regulerede selskaber; midlertidig tilbageholdelse og en bøde på 30 % på uangivne kontanter."
+  },
+  {
+   "label": "SUNAT på gob.pe · varer, du må tage med ind afgiftsfrit",
+   "supports": "Personlige genstande; én bærbar computer, to telefoner (én for alderen 7 til 17), to kameraer, én tablet, to eksterne harddiske, fire USB-stik; 3 liter spiritus, 20 pakker cigaretter, 50 cigarer eller 250 g tobak for voksne; andre varer og gaver op til 500 US$; uangivne varer beslaglægges med en bøde på 50 % af toldværdien."
+  },
+  {
+   "label": "Det britiske udenrigsministerium (FCDO) · regionale risici i Peru",
+   "supports": "Råd om den colombianske grænse inden for 20 km syd for Putumayo med undtagelserne Amazonfloden og trelandsgrænsen; grænsen til Ecuador: kun officielle kontrolposter, landminer, falske taxachauffører, der frastjæler turister."
+  },
+  {
+   "label": "US CDC · rejsendes sundhed i Peru",
+   "supports": "Gul feber-vaccine ikke påkrævet ved indrejse; anbefalet til områder under 2.300 m i navngivne regioner; ikke anbefalet til Lima, byen Cusco, Inkastien og Machu Picchu."
+  },
+  {
+   "label": "Kulturministeriet · regler for besøg på Machu Picchu (RM 334-2026-MC)",
+   "supports": "Billetter i den besøgendes navn og dokumentnummer; originalt pas vises ved køb og adgang; ingen ændring af dato eller indehaver; én rettelse af pasnummeret ved en åbenlys fejl."
+  },
+  {
+   "label": "Inca Rail · spørgsmål om toget til Machu Picchu",
+   "supports": "Billet og pas eller id vises ved ombordstigning."
+  },
+  {
+   "label": "Lima Airport · Airport Express Lima",
+   "supports": "Fire stop i Miraflores; S/20 for én passager, S/15 pr. person for to eller flere."
+  },
+  {
+   "label": "Lima Airport · taxaer",
+   "supports": "Taxaskranker i ankomsthallerne for indenrigs- og udenrigsfly."
+  },
+  {
+   "label": "OSITRAN-resolution · transit-TUUA i Jorge Chávez (El Peruano, 23. november 2025)",
+   "supports": "Højeste transit-TUUA for forbindelser mellem internationale fly: 10,05 USD pr. passager."
+  },
+  {
+   "label": "Migraciones · bring din migrationsregistrering i orden",
+   "supports": "Uregistreret indrejse eller udrejse bringes i orden efter ansøgning med bevis såsom en transportbillet; gebyr på S/35 i Banco de la Nación, kode 07562; indgivelse online; registrering sendt pr. e-mail efter 10 arbejdsdage."
+  },
+  {
+   "label": "Migraciones · registrér din indrejse og udrejse (8. september 2026)",
+   "supports": "Kontrol ved ind- og udrejse ved godkendte poster er obligatorisk; udrejse uden den kan forhindre, at udrejsen registreres senere; tjek bevægelser i det virtuelle TAM-opslag."
+  },
+  {
+   "label": "PROMPERÚ · rejseguide til Tacna",
+   "supports": "Arica til Tacna: 65 km, 1 t. 30 min."
+  },
+  {
+   "label": "Chiles enhed for grænseovergange · Chacalluta-komplekset",
+   "supports": "Chacalluta-komplekset: nærmeste by Tacna (Peru), adgang ad Chiles Ruta 5."
+  },
+  {
+   "label": "Migraciones · åbningstider ved Santa Rosa og Chacalluta (15. marts 2024)",
+   "supports": "Grænsekompleksene Santa Rosa (Tacna) og Chacalluta (Arica); deres åbningstider fastsættes ved aftale og har ændret sig over tid."
+  },
+  {
+   "label": "Migraciones · grænseposten Kasani genåbnet (4. august 2024)",
+   "supports": "Posten Kasani i distriktet Yunguyo forbinder Peru med Copacabana; Migraciones kontrollerer også ved CEBAF Desaguadero og posterne Desaguadero, Tilali og Carancas."
+  },
+  {
+   "label": "PROMPERÚ · rejseguide til Puno",
+   "supports": "Puno til Yunguyo: 128 km, 2 t. 30 min."
+  },
+  {
+   "label": "El Peruano · Migraciones ved Desaguadero (30. marts 2026)",
+   "supports": "Desaguadero er den vigtigste grænseovergang til Bolivia; fem skranker ved posten Desaguadero, to flere er ved at blive tilføjet."
+  },
+  {
+   "label": "PROMPERÚ · rejseguide til Tumbes",
+   "supports": "Aguas Verdes 27 km (30 min.) nord for Tumbes, forbundet med Huaquillas (Ecuador) af den internationale bro; Machala til Tumbes 97,1 km, 1 t. 30 min."
+  },
+  {
+   "label": "Migraciones · erklæring 009-2026 om CEBAF Tumbes (16. september 2026)",
+   "supports": "Migrationskontrollen ved det binationale center CEBAF Tumbes er i drift 24 timer i døgnet."
+  },
+  {
+   "label": "Det britiske udenrigsministerium (FCDO) · Ecuadors indrejsekrav",
+   "supports": "Kontrolposterne Huaquillas, Macará, Zapotillo og Lalamor på grænsen til Peru er åbne for internationale rejsende."
   }
  ],
  "airport": {
   "name": "Jorge Chávez Internationale Lufthavn",
-  "onward": "Aftal kørsel med en registreret taxa eller afhentning gennem dit overnatningssted, før du forlader terminalen."
+  "onward": "Tag en taxa fra de officielle skranker i ankomsthallen, en hotelafhentning eller bussen Airport Express Lima til Miraflores."
  },
  "photos": {
   "entry-peru-1": {
-   "alt": "Velkomstskilt ved en vej i Desaguadero i Peru",
-   "caption": "Velkomstskiltet på den peruanske side af Desaguadero."
+   "alt": "Velkomstskilt ved en vej i Desaguadero, Peru",
+   "caption": "Velkomstskiltet på den peruvianske side af Desaguadero."
   },
   "entry-peru-2": {
    "alt": "Biler uden for den nye terminal i Jorge Chávez Internationale Lufthavn",
-   "caption": "Facaden på terminalen i Jorge Chávez Internationale Lufthavn."
+   "caption": "Terminalens facade ved Jorge Chávez Internationale Lufthavn."
   },
   "entry-peru-3": {
-   "alt": "Indtjekningsskranker og køafspærringer i Cuscos lufthavn",
-   "caption": "Indtjekning i Alejandro Velasco Astete Internationale Lufthavn i Cusco."
+   "alt": "Check-in-skranker og køafspærringer i lufthavnen i Cusco",
+   "caption": "Check-in i Alejandro Velasco Astete Internationale Lufthavn i Cusco."
   },
   "entry-peru-4": {
-   "alt": "Havnekraner og stakke af containere i Callaos havn",
-   "caption": "Callaos containerhavn på Perus stillehavskyst."
+   "alt": "Havnekraner og containerstakke i havnen i Callao",
+   "caption": "Callaos containerhavn ved Perus Stillehavskyst."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

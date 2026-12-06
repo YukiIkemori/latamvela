@@ -1,131 +1,228 @@
 {
  "lang": "sv",
  "source": "entry-bolivia",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Inresa till Bolivia",
  "province": "Bolivia",
  "title": "Inresa till Bolivia: passgrupper, gränsstämplar och gula febern",
- "description": "Kontrollera Bolivias turistvisumgrupp för ditt vanliga pass, registrera ditt boende och se vilka regler om gula febern som gäller på din rutt.",
- "searchIntent": "Kontrollera Bolivias turistvisumgrupp för ditt vanliga pass, registrera ditt boende och se vilka regler om gula febern som gäller på din rutt.",
- "intro": "En brittisk resenär som flyger direkt till La Paz och en indisk resenär som kommer landvägen från Peru behöver olika handlingar. Utgå från ditt pass för att avgöra visumfrågan. Gå sedan igenom vilka länder och låglandsområden du besöker för att reda ut vad som gäller för vaccinationsintyget.",
- "answer": "Med ett vanligt brittiskt, amerikanskt, kanadensiskt, australiskt eller japanskt pass kan du göra korta turistbesök utan visum. Ett indiskt pass tillhör grupp II, som kräver visum eller inresetillstånd. Ett nigerianskt pass tillhör grupp III, som kräver förhandsgodkännande från migrationsmyndigheten. Handlingarna för gula febern beror också på var du har rest och vilka stopp du gör i låglandet. Visa konsulatet hela resrutten om du ska resa utan vaccinationsintyg.",
- "duration": "Före avresa och vid gränsen",
- "base": "Konsulatet för din bostadsort och den första passkontrollen",
- "season": "Kontrollera vilken grupp ditt pass tillhör när du ska resa.",
+ "description": "Ta reda på vilken av Bolivias tre visumgrupper ditt pass tillhör och följ stämpeln, tullblanketten, landgränserna från Peru, Chile och Argentina samt gula febern.",
+ "searchIntent": "Resenärer som vill veta om deras pass kräver visum till Bolivia, hur länge inresestämpeln gäller, vad man ska deklarera i tullen och hur man tar sig över gränsen från Peru, Chile eller Argentina.",
+ "intro": "Bolivia delar in besökare i tre passgrupper, och gruppen avgör nästan allt annat: om du bara visar upp passet, ansöker hos ett konsulat innan du flyger eller väntar medan migrationsmyndigheten godkänner ditt ärende. Den här guiden går igenom grupperna, stämpeln och hur länge den låter dig stanna, vad passkontrollen och tullen frågar efter på El Alto och Viru Viru, landgränserna från Peru, Chile och Argentina samt regeln om gula febern i låglandet.",
+ "answer": "Alla EU-pass utom det cypriotiska, liksom pass från Storbritannien, USA, Kanada, Australien, Nya Zeeland, Japan, Sydkorea och de flesta länder i Sydamerika samt Mexiko, tillhör grupp I och kräver inget visum. Indien, Kina och Ryssland tillhör grupp II, som kräver ett konsulärt visum. Grupp III, en kort lista som bland annat omfattar Pakistan, Indonesien och Nigeria, kräver migrationsmyndighetens godkännande innan ett konsulat utfärdar visumet. Ha med ett pass som är giltigt i sex månader, adressen till din första övernattning och en returbiljett. Stämpeln ger **30 dagar**, som migrationsmyndigheten förlänger kostnadsfritt, två gånger, upp till 90 dagar per kalenderår. Fyll i den digitala tullblanketten Form 250 vid ankomst och avresa: nya varor är tullfria upp till **USD 1 000**, och kontanter från **USD 10 000** måste deklareras.",
+ "duration": "Före avresan och vid gränsen",
+ "base": "Konsulatet som ansvarar för din hemort och den första passkontrollen",
+ "season": "Använd den passgrupp som gäller på resdagen.",
  "keywords": [
   "Inresa till Bolivia",
-  "Resa i Bolivia",
-  "Visum till Bolivia"
+  "Visum Bolivia",
+  "Visumgrupper Bolivia",
+  "Inreseregler Bolivia"
  ],
  "sections": [
   {
-   "title": "Vilket pass reser du med?",
+   "title": "Ta reda på din passgrupp",
    "paragraphs": [
-    "| Exempel på vanliga pass vid turistresor | Vad du behöver ordna |\n|---|---|\n| Storbritannien, Kanada, Australien, Japan, Frankrike, Tyskland | Visumfritt vid korta turistbesök. Tillåten vistelsetid och möjlig förlängning beror på ditt pass. |\n| USA, Israel, Sydkorea, Sydafrika, Bulgarien, Malta, Rumänien, Förenade Arabemiraten | Genom dekret 5497 flyttades dessa åtta länder till den visumfria gruppen I. I äldre konsulära tabeller står vissa fortfarande i en avgiftsbelagd grupp. |\n| Indien | Grupp II. Skaffa turistvisum genom konsulatet eller få bekräftat av Migración att du kan få inresetillstånd vid just din gränsövergång. |\n| Nigeria | Grupp III. Ansök på ett konsulat före resan. Konsulatet måste få klartecken från Bolivias migrationsmyndighet. |",
-    "Om ditt pass inte finns bland exemplen, läs den bolivianska ambassadens landtabell tillsammans med ändringarna i det officiella dekretet. På konsulatets lista för grupperna II och III finns pass med minst sex månaders giltighetstid, visumansökan på heder och samvete, resplan eller returbiljetter, bevis på tillräckliga medel, hotellbokning eller godkänd inbjudan och ett aktuellt foto på 4 x 4 cm med röd bakgrund. Ska du besöka områden med hög risk för gula febern behöver du också vaccinationsintyget. Grupp III behöver dessutom beslutet från Migración som ger rätt till inresa. Fråga konsulatet som handlägger ansökan om avgift, betalningssätt och eventuella krav på utdrag ur belastningsregistret innan du köper en biljett som inte kan återbetalas."
+    "Bolivias visumlista har tre grupper. Utrikesministeriet för listan, och högsta dekret 5497 av den 1 december 2025 ändrade den senast: Sydkorea, Sydafrika, Bulgarien, Malta, Rumänien och Förenade Arabemiraten flyttades från grupp II, och Israel och USA från grupp III, till grupp I. Grupp I behöver inget turistvisum: ett giltigt pass räcker. Grupp II behöver ett turistvisum. Grupp III behöver ett turistvisum som ett konsulat bara kan utfärda sedan Dirección General de Migración (DIGEMIG), Bolivias migrationsmyndighet, har granskat ärendet och godkänt inresan.",
+    "Grupp I omfattar dessa pass: Andorra, Argentina, Australien, Österrike, Belgien, Brasilien, Bulgarien, Kanada, Chile, Colombia, Costa Rica, Kroatien, Tjeckien, Danmark, Dominikanska republiken, Ecuador, Estland, Finland, Frankrike, Tyskland, Grekland, Ungern, Island, Irland, Israel, Italien, Japan, Lettland, Liechtenstein, Litauen, Luxemburg, Malta, Mexiko, Monaco, Nederländerna, Nya Zeeland, Norge, Palestina, Panama, Paraguay, Peru, Filippinerna, Polen, Portugal, Rumänien, Slovakien, Slovenien, Sydafrika, Sydkorea, Spanien, Sverige, Schweiz, Turkiet, Förenade Arabemiraten, Storbritannien, USA, Uruguay, Vatikanstaten och Venezuela.",
+    "Grupp II är den långa listan, med mer än hundra länder. Hit hör Kina (med Hongkong, Macao och Taiwan), Indien, Ryssland, Ukraina, Thailand, Malaysia, Singapore, Vietnam, Saudiarabien, Qatar, Egypten, Marocko, Kuba, Guatemala, Honduras, El Salvador och Nicaragua samt Cypern, den enda EU-medlemsstaten utanför grupp I. Grupp III är kort: Afghanistan, Angola, Bhutan, Kambodja, Tchad, Demokratiska republiken Kongo, Indonesien, Irak, Laos, Libyen, Nigeria, Nordkorea, Pakistan, Rwanda, Somalia, Syrien, Timor-Leste och Jemen."
    ]
   },
   {
-   "title": "Inresestämpeln och returflyget",
+   "title": "Ansöka om visum i grupp II eller III",
    "paragraphs": [
-    "För pass som utfärdats till brittiska medborgare med full medborgarstatus anger Storbritannien minst sex månaders giltighetstid vid ankomst och två tomma sidor. Enligt de brittiska råden kan den första stämpeln ange 30 dagar, samtidigt som vistelsen får omfatta upp till 90 visumfria dagar under en ettårsperiod utan ytterligare stämpel. Genom dekret 5497 flyttades USA till grupp I, så amerikanska medborgare behöver inte längre turistvisum. Kontrollera den tillåtna vistelsetiden med Migración vid inresan.",
-    "Kanada ger andra instruktioner för kanadensiska besökare. Enligt landets råd får man först 30 dagar och bör ansöka hos Migración innan perioden löper ut. Två förlängningar om vardera 30 dagar kan beviljas kostnadsfritt, upp till sammanlagt 90 dagar per kalenderår. Om stämpeln eller beskedet du får säger något annat, klarlägg med Migración vilken som är din sista tillåtna dag innan den kortare perioden löper ut. För den som är under 18 år gäller stränga dokumentkrav vid in- och utresa. Kanada råder föräldrar till barn som reser ensamma, med en förälder eller med en annan vuxen att kontrollera aktuella krav med en boliviansk ambassad eller ett konsulat före avresa. Tyskland rekommenderar att man har med sig den andra förälderns tillstånd översatt till spanska. Enligt Storbritannien behöver ett barn som stannar längre än 90 dagar med bara en förälder tillstånd från en domstol för att lämna Bolivia."
+    "Ansök hos det bolivianska konsulat som ansvarar för den ort där du bor, och börja med onlineansökan på utrikesministeriets visumportal. Ministeriets checklista är densamma för båda grupperna: ett pass som är giltigt i minst sex månader, den edsvurna visumansökan, en resplan eller returbiljetter, en hotellbokning eller en inbjudan från någon som är lagligen bosatt i Bolivia och registrerad hos DIGEMIG, bevis på tillräckliga medel genom kontoutdrag eller kreditkort, ett nytt foto på 4 x 4 cm mot röd bakgrund och, om du ska besöka högriskområdena för gula febern, vaccinationsintyget. Grupp III kräver dessutom DIGEMIG:s beslut som godkänner din inresa.",
+    "Konsulavgiften för ett turistvisum är USD 50, med förbehåll för reciprocitet, och ambassaden i London tar ut den i pund efter konsulär växelkurs, tar emot handlingarna som PDF-filer via e-post för att boka tid, begär kontoutdrag för tre månader och kräver dessutom ett utdrag ur belastningsregistret för grupp III. Ett ärende i grupp III skickas till Bolivia för DIGEMIG:s godkännande, vilket tar ungefär 30 arbetsdagar vid ambassaden i Ottawa, så ansök i god tid och ha flygbiljetten återbetalningsbar tills visumet sitter i passet. Migrationsföreskrifterna tillåter att DIGEMIG utfärdar ett 30-dagars visum i grupp II vid flygplatser och landgränsstationer bara åt en resenär som inte kunde ta sig till ett konsulat, så räkna inte med det."
    ]
   },
   {
-   "title": "Registrering av boende och gränspassage på land",
+   "title": "Inresestämpeln och hur länge du får stanna",
    "paragraphs": [
-    "Spara det första boendets namn, adress och bokningsbekräftelse så att du når dem utan internet. Enligt Kanada måste alla turister före ankomst fylla i nätregistreringen SIGEMIG med boenden för hela vistelsen. Om du kommer utan registrering registrerar migrationspersonalen dig vid inresan och ger dig vidare instruktioner. Om du inte följer dem kan du få böter när du lämnar landet. Ha en bokning för retur- eller vidareresa och bevis på tillräckliga medel till hands. Tyskland tillägger att utlänningar som inte är bosatta i Bolivia måste visa att de har sjukförsäkring vid inresan.",
-    "Avsätt tid för utresa från Peru och inresa i Bolivia när du reser från Puno till Copacabana. Passera när båda gränsstationerna är bemannade och kontrollera stämpeln innan du kliver på bussen igen. Utan boliviansk inresestämpel får du böter när du lämnar landet. Vid gränsen mot Argentina stämplar Bolivia inte passen. Registrera därför din utresa hos den argentinska migrationsmyndigheten, som vidarebefordrar uppgiften till Bolivia. En biljett till sjön ersätter inte gränsregistreringen. Enligt Kanada ska du på en internationell flygplats fylla i tulldeklarationen på nätet innan bagaget kontrolleras och ha dess QR-kod till hands."
+    "Passkontrollen stämplar passet med inresedatumet, och en turistvistelse beviljas för 30 dagar. Innan de löper ut förlänger DIGEMIG vistelsen två gånger med 30 dagar, kostnadsfritt, upp till 90 dagar per kalenderår. Den som vistas utan tillstånd efter att tiden gått ut kan få böter vid utresan. Brittiska besökare får stanna 90 dagar på en 30-dagarsstämpel, och Tyskland påpekar att stämplar på flygplatser ofta saknar utgångsdatum. Om stämpeln visar färre dagar än din resa, gå till DIGEMIG innan den löper ut.",
+    "Passet ska vara giltigt i minst sex månader från ankomstdagen och ha två tomma sidor. Förvara kopior av passet och av sidan med inresestämpeln skilt från passet: polisen och passkontrollanter gör ibland identitetskontroller, och hotell kan be om passet vid incheckningen."
    ]
   },
   {
-   "title": "Intyg vid gränsen och skydd i låglandet",
+   "title": "Ankomst till El Alto eller Viru Viru",
    "paragraphs": [
-    "Bolivias hälsoministerium kräver att utländska besökare i de högriskområden som ministeriet anger har med sig vaccinationsintyg för gula febern eller vaccineras tio dagar före inresan i dessa områden. Listan omfattar hela Beni och Pando, Santa Cruz med undantag för tre provinser samt namngivna kommuner i Chuquisaca, La Paz, Cochabamba och Tarija. För personligt skydd rekommenderar amerikanska CDC vaccination från nio månaders ålder för områden öster om Anderna under 2 300 meter: hela departementen Beni, Pando och Santa Cruz samt angivna delar av Chuquisaca, Cochabamba, La Paz och Tarija. Rekommendationen gäller inte en resa som enbart går till områden över 2 300 meter, däribland städerna La Paz och Sucre.",
-    "Råden om gränskontrollen går isär. Storbritannien och Kanada beskriver ett krav på intyg om du kommer från ett land med risk för smittspridning. Amerikanska CDC anger intyg för alla ankommande resenärer som är ett år eller äldre. Uppge avreseland, mellanlandningsflygplatser, ålder och övernattningsorter för det bolivianska konsulatet före avresan. Om du av medicinska skäl inte kan vaccineras, ta med konsulatets anvisningar om handlingar till en resemedicinsk mottagning. Att bara vistas i höglandet avgör inte vad som krävs vid gränsen."
+    "Internationella flyg landar på El Alto (LPB) ovanför La Paz, på Viru Viru (VVI) i Santa Cruz och i Cochabamba. Ha adressen till din första övernattning redo vid passkontrollen: du kan få visa en hotell- eller vandrarhemsbokning, en retur- eller vidareresebiljett och bevis på tillräckligt med pengar för vistelsen, och utlänningar utan boliviansk bosättning måste vid inresan visa att de har sjukförsäkring, så ta med försäkringsbrevet. Kanada säger också att varje turist före ankomsten måste fylla i SIGEMIG, DIGEMIG:s nätregistrering, med boende för hela vistelsen. Om du kommer utan den registrerar tjänstemännen dig vid inresan och ger dig vidare instruktioner, och om du inte följer dem kan du få böter när du lämnar landet.",
+    "Därefter kommer tullen. Varje resenär, boliviansk eller utländsk, lämnar in Form 250, den edsvurna deklarationen av bagage och kontanter, vid både inresa och utresa, även vid landgränserna. Den fylls i digitalt: skanna QR-koden som finns uppsatt på de internationella flygplatserna och vid de integrerade gränsstationerna, eller använd tullens webbplats eller dess app AN Viajero, och spara den QR-kod som blanketten skapar. Visa den före bagagekontrollen, eftersom allt bagage röntgas vid ankomsten. En förälder eller vårdnadshavare svarar för deklarationen för ett barn under 18 år, och varje vuxen lämnar in sin egen. När du flyger ut ska du fylla i blanketten innan du går in i området för kontrollen före ombordstigning. Resan in till La Paz och de första dagarna på hög höjd beskrivs i vår [guide för den första resan](bolivia/first-trip-bolivia)."
    ]
   },
   {
-   "title": "Kontanter i tullen",
+   "title": "Vad du får ta med, och vad du ska lämna hemma",
    "paragraphs": [
-    "Vuxna resenärer fyller i blankett 250 vid både in- och utresa, även vid landgränser och även om kontantbeloppet ligger under deklarationsgränsen. En förälder eller vårdnadshavare ansvarar för en minderårigs deklaration. Deklarera kontanter från och med motsvarande 10 000 USD till och med 50 000 USD vid inresa, eller från och med 10 000 USD till och med 20 000 USD vid utresa. Uppge belopp samt varifrån pengarna kommer och vart de ska. Större belopp ska föras över via ett auktoriserat finansinstitut eller ett företag med tillstånd för penningöverföringar. Gränserna är olika beroende på riktning även när du reser tur och retur."
+    "Begagnade kläder, personliga tillhörigheter, böcker och din egen elektronik och sportutrustning förs in tullfritt. Nya föremål för personligt bruk, gåvor inräknade, är tullfria upp till ett värde av USD 1 000 per resenär, inom gränserna 3 liter alkohol, 400 cigaretter samt 50 cigarrer eller 500 g lös tobak. Tobak över dessa mängder får inte föras in som bagage. Tullfriheten är personlig och kan inte slås ihop inom en familj. Nya varor till ett värde av ytterligare upp till USD 1 000 beläggs med tull i ett förenklat förfarande, och över USD 2 000 gäller de vanliga importreglerna. Spara kvittona, eftersom tullen värderar det du bär med dig utifrån dem.",
+    "Läkemedel för eget bruk, receptbelagda eller receptfria, tas emot upp till tre enheter (askar eller flaskor), utom sådana som innehåller kontrollerade ämnen. Färsk mat, växter, frön, animaliska produkter och drycker kontrolleras av SENASAG, myndigheten för jordbrukets djur- och växthälsa. Upp till två husdjur, hundar eller katter, får föras in per resenär eller familj med ett hälsointyg från ursprungslandet och SENASAG:s intyg.",
+    "Kontanter har olika gränser beroende på riktning. Vid ankomst ska du deklarera belopp från USD 10 000 upp till USD 50 000, eller motsvarande i andra valutor, på Form 250. Vid avresa gäller från USD 10 000 upp till USD 20 000. Ange beloppet samt pengarnas ursprung och destination. Större summor måste föras över via en bank eller ett licensierat penningöverföringsföretag.",
+    "Tänk på hemresan innan du packar souvenirer. Cocablad och cocate är lagliga i Bolivia, men Tyskland varnar för att det är brott mot den tyska narkotikalagen att föra in mate de coca i Tyskland, så kontrollera reglerna i ditt eget land innan du packar något. Tullen anmäler den som påträffas med vilda djur, in eller ut, till miljömyndigheten, och transportföretag måste varna den för föremål som ingår i Bolivias arkeologiska, historiska eller kulturella arv."
+   ]
+  },
+  {
+   "title": "Från Peru: Kasani och Desaguadero",
+   "paragraphs": [
+    "Två övergångar vid Titicacasjön är viktiga. Kasani, i Perus distrikt Yunguyo, är övergången till Copacabana. Perus Migraciones bemannar den i roterande skift och kontrollerar resenärer i båda riktningarna varje dag. Bolivia Hops genomgående buss lämnar Puno klockan 08:00 och ska vara i Copacabana klockan 13:30, med en värd som hjälper till vid gränsen, vilket lämnar eftermiddagen fri för båten i vår [guide till Copacabana och Isla del Sol](bolivia/copacabana-and-isla-del-sol). Desaguadero, vid sjöns södra ände, är den direkta vägövergången mot La Paz, med ett binationellt gränscenter (CEBAF) och dessutom en separat peruansk station.",
+    "Vid båda övergångarna ska du först få den peruanska utresestämpeln, sedan gå till den bolivianska stationen för inresestämpeln och titta på den innan du går ombord på bussen igen. Gränsstationer är ibland obemannade eller nattbussar kör rakt igenom, och en saknad inresestämpel leder till böter när du försöker lämna landet. Om det händer, gå genast till DIGEMIG för att få stämpeln införd. Kanada avråder från att korsa gränsen på natten, när tjänstemän och poliser kanske inte är på plats. Perus sida av övergången finns i vår [guide till inresa i Peru](peru/entry-peru)."
+   ]
+  },
+  {
+   "title": "Från Chile, Argentina eller Brasilien",
+   "paragraphs": [
+    "Från Chile finns två anläggningar för resenärer. Hito Cajón, på 4 549 m höjd ovanför San Pedro de Atacama vid Chiles väg CH-27, är öppen bara för bilar och minibussar. Saltöknsturer som slutar i Chile korsar gränsen här, så ordna den avslutningen med arrangören när du bokar och ha passet till hands på sista morgonen. Chungará, på 4 678 m höjd nära Putre vid Chiles Ruta CH-11, tar emot alla typer av fordon. Planera att korsa gränsen i dagsljus: Frankrike avråder från att resa på natten i Sud Lípez, särskilt nära den chilenska gränsen, om du inte är med en vederbörligen auktoriserad byrå. Chiles egna ankomstregler finns i vår [guide till inresa i Chile](chile/entry-chile).",
+    "Från Argentina är övergången som flest resenärer använder La Quiaca–Villazón, där den argentinska passkontrollen har öppet från 07:00 till 24:00. Salvador Mazza, längre österut, har öppet 24 timmar om dygnet, medan Aguas Blancas–Bermejo är begränsad till lokal trafik, godstransporter och humanitära fall. Bolivia stämplar inte pass vid den argentinska gränsen: registrera din utresa hos den argentinska passkontrollen, som för vidare uppgiften till Bolivia. I Villazón är den argentinska utresestämpeln ditt bevis på inresa i Bolivia och den argentinska inresestämpeln ditt bevis på att du lämnat landet, så håll den sidan ren.",
+    "Från Brasilien avråder Frankrike från att resa till eller vistas i gränszonen utan tvingande skäl, och från att dröja kvar vid landgränserna, och nämner Guayaramerín i Beni. Om du kör ett eget fordon in från något grannland lämnar du in blanketten SIVETUR vid in- och utresa. Gränsen avgör hur länge fordonet får stanna, och det kan beslagtas om tiden går ut."
+   ]
+  },
+  {
+   "title": "Gula febern: gränsregeln och låglandet",
+   "paragraphs": [
+    "Två regler gäller. Enligt Internationella hälsoreglementet behöver resenärer som är ett år eller äldre och kommer från ett land med risk för gula febern, till exempel Peru, Brasilien eller Argentina, vaccinationsintyget. Dessutom kräver Bolivias hälsoministerium att utländska besökare i landets högriskområden har med sig intyget eller vaccineras tio dagar innan de reser in i dem: hela Beni och Pando, Santa Cruz med undantag för tre provinser (Andrés Ibáñez, som omfattar staden, Warnes och Florida) samt namngivna kommuner i Chuquisaca, La Paz, Cochabamba och Tarija. La Paz, sjön, Uyuni, Potosí och Sucre hör inte dit.",
+    "För ditt eget skydd rekommenderar amerikanska CDC vaccinet från nio månaders ålder för områden öster om Anderna under 2 300 meter, men inte för en resväg som håller sig på högre höjd, till exempel staden La Paz och Sucre. Fråga en resemedicinsk mottagning om ett undantagsdokument om vaccinet inte passar dig."
+   ]
+  },
+  {
+   "title": "Resa med barn",
+   "paragraphs": [
+    "Bolivia har strikta regler om handlingar för personer under 18 år som reser in och ut, så kontrollera de aktuella kraven med ett bolivianskt konsulat före avresan när ett barn reser ensamt, med en förälder eller med en annan vuxen. När bara en förälder reser ska du ha med den andra förälderns skriftliga tillstånd, översatt till spanska. Ett barn som stannar mer än 90 dagar med bara en förälder, eller reser ensamt så länge, behöver en boliviansk domares tillstånd för att lämna landet."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Krävs det gamla turistvisumet fortfarande för ett amerikanskt pass?",
-   "a": "Nej. Genom dekret 5497 flyttades USA från grupp III till grupp I, som inte behöver turistvisum. Kontrollera den tillåtna vistelsetiden med Migración eller ett bolivianskt konsulat."
+   "q": "Behöver ett amerikanskt pass fortfarande ett bolivianskt turistvisum?",
+   "a": "Nej. Högsta dekret 5497 av den 1 december 2025 flyttade USA från grupp III till grupp I, som inte behöver turistvisum. Israel flyttades samtidigt."
   },
   {
-   "q": "Får en kanadensisk turist automatiskt 90 dagar?",
-   "a": "Kanada råder sina medborgare att ordna förlängning hos Migración innan de första 30 dagarna löper ut. Spara inresebeviset och datumen för alla godkända förlängningar."
+   "q": "Kan jag få visum vid ankomsten med ett indiskt eller kinesiskt pass?",
+   "a": "Båda tillhör grupp II. Ansök hos det bolivianska konsulatet för din hemort via utrikesministeriets onlineformulär för visum. Turistvisumet kostar USD 50, med förbehåll för reciprocitet. DIGEMIG utfärdar ett vid gränsen bara åt resenärer som inte kunde ta sig till ett konsulat."
   },
   {
-   "q": "Vilken blankett gäller min hotelladress?",
-   "a": "SIGEMIG är migrationsmyndighetens registrering av boende. Blankett 250 är tulldeklarationen för bagage och kontanter."
+   "q": "Får en kanadensisk eller brittisk turist automatiskt 90 dagar?",
+   "a": "Inte automatiskt. Stämpeln gäller 30 dagar, och DIGEMIG förlänger den två gånger med 30 dagar, kostnadsfritt, upp till 90 dagar per kalenderår. Brittiska besökare får stanna 90 dagar på en 30-dagarsstämpel. Spara inresebeviset och eventuell förlängning."
   },
   {
-   "q": "Vad gäller om jag reser in i Bolivia två gånger?",
-   "a": "Räkna med båda besöken när du kontrollerar hur länge du får stanna med ditt pass. Spara stämplarna från varje övergång och avsätt tid för den andra gränskontrollen."
+   "q": "Vilken blankett gäller min hotelladress, och vilken mitt bagage?",
+   "a": "SIGEMIG är DIGEMIG:s nätregistrering, med ditt boende för hela vistelsen. Form 250 är tulldeklarationen för bagage och kontanter, som fylls i digitalt vid inresa och på nytt vid utresa."
+  },
+  {
+   "q": "Får jag en boliviansk stämpel i Villazón?",
+   "a": "Nej. Bolivia stämplar inte pass vid den argentinska gränsen. Den argentinska passkontrollen registrerar din utresa eller inresa och för vidare uppgiften till Bolivia, och den argentinska stämpeln är ditt bevis."
+  },
+  {
+   "q": "Behöver jag gulfebersintyg om jag bara ska till La Paz, Uyuni och Sucre?",
+   "a": "Inte för de platserna: ingen av dem är ett listat riskområde, och amerikanska CDC rekommenderar inte vaccinet över 2 300 meter. Du behöver intyget vid gränsen bara om du kommer från ett land med risk för gula febern."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Bolivia – högsta dekret 5497",
-   "supports": "Artikel 2 flyttar åtta nationaliteter till grupp I, däribland amerikanska och israeliska medborgare. I ingressen görs skillnad mellan inresetillstånd i grupp II och förhandsgodkännande i grupp III."
+   "label": "Högsta dekret 5497 av den 1 december 2025",
+   "supports": "Högsta dekret 5497 av den 1 december 2025 (visumlistan förs av utrikesministeriet enligt lag 370): artikel 2 flyttar Sydkorea, Sydafrika, Bulgarien, Malta, Rumänien och Förenade Arabemiraten från grupp II till grupp I samt Israel och USA från grupp III till grupp I. Skälen anger de tre grupperna: grupp I inget visum, grupp II visum eller inreseauktorisering, grupp III visum sedan DIGEMIG har granskat och godkänt inresan."
   },
   {
-   "label": "Bolivias ambassad i London – visumgrupper",
-   "supports": "Exempel på vanliga pass i de tre grupperna och handlingar för visumansökan. Dekretet från 2025 ersätter tidigare grupptillhörigheter på denna sida. Landtabellen anger Indien i grupp II och Nigeria i grupp III. Inget av dessa länder byter grupp genom dekret 5497."
+   "label": "Bolivias ambassad i London, visumgrupperna 1-2-3",
+   "supports": "Ländertabellerna för grupp I, II och III (grupp I som den var uppställd före dekretet 2025, Kina uppfört med Hongkong, Taiwan och Macao, Cypern i grupp II). Handlingar för grupp II och III: onlineformulär på utrikesministeriets portal, biljetter, hotellbokning eller inbjudan, kontoutdrag för de senaste tre månaderna, två foton mot vit bakgrund, utdrag ur belastningsregistret för grupp III. Handlingarna skickas via e-post för att boka tid. Avgiften betalas i pund efter konsulär växelkurs. Vistelse på 30 dagar i tabellen för grupp III."
   },
   {
-   "label": "Bolivias utrikesministerium – konsulära ärenden",
-   "supports": "Turistvisum för grupperna II och III: pass med sex månaders giltighetstid, ansökan på heder och samvete, resplan, inbjudan eller hotellbokning, bevis på ekonomiska medel, foto på 4 x 4 cm med röd bakgrund, vaccinationsintyg för högriskområden för gula febern samt för grupp III beslut från Migración."
+   "label": "Brittiska utrikesdepartementet (FCDO), inreseregler för Bolivia",
+   "supports": "Brittiska pass: sex månaders giltighet från ankomsten och två tomma sidor. Bevis på boende första natten. Inresestämpel krävs, annars böter vid utresan. Stämplar på båda sidor av en landgräns. Ingen boliviansk stämpel vid den argentinska gränsen, utresan registreras hos Argentina. 30-dagarsstämplar, 90 dagar utan ny stämpel, 90 dagar under en ettårsperiod. Barn som stannar mer än 90 dagar med en förälder behöver domstolstillstånd. Gulfebersintyg om man kommer från ett land med smittrisk. Form 250."
   },
   {
-   "label": "Brittiska utrikesdepartementet (FCDO) – inresekrav för Bolivia",
-   "supports": "Giltighetstid för brittiska pass, tomma sidor, tillåten vistelsetid under ett år, passstämplar och böter för utebliven inresestämpel, ingen boliviansk stämpel vid gränsen till Argentina, första nattens adress, domstolstillstånd för barn som stannar över 90 dagar med en förälder samt intyg om gula febern beroende på avreseland."
+   "label": "Kanadas regering, reseråd för Bolivia",
+   "supports": "Kanadensiska pass giltiga sex månader från ankomsten. Turistvisum krävs inte för upp till 30 dagar. Förlängning hos migrationsmyndigheten innan de 30 dagarna löper ut, 30 dagar två gånger, kostnadsfritt, högst 90 dagar per kalenderår, böter vid överskriden tid. Nätregistreringen SIGEMIG med boende för hela vistelsen, registrering vid inreseorten och böter. Returbiljett och tillräckliga medel. Stämplar vid landgränser, undvik nattliga gränsövergångar. Deklaration på nätet med QR-kod före bagagekontrollen, bagaget röntgas. Strikta regler för personer under 18 år. Identitetskontroller och pass vid hotellets incheckning. Gulfebersbevis om man kommer från ett land där sjukdomen förekommer."
   },
   {
-   "label": "Kanadas regering – reseråd för Bolivia",
-   "supports": "Nationella reseråd och råd för Chapare, regionala vägblockader, anvisningar om kanadensiska pass och förlängning, obligatorisk SIGEMIG-registrering och böter, tulldeklaration med QR-kod på flygplatsen, stränga dokumentkrav för resenärer under 18 år, kvinnors säkerhet, vård, små sedlar och kort utanför städerna."
+   "label": "Bolivias hälsoministerium, resolution 0028",
+   "supports": "Artikel 1: utlänningar som besöker högriskområden för gula febern måste ha med sig intyget eller vara vaccinerade 10 dagar innan de reser in i dem. Listan över kommuner, Santa Cruz (alla provinser utom Andrés Ibáñez, Warnes och Florida), Beni och Pando."
   },
   {
-   "label": "Bolivias hälsoministerium – resolution 0028",
-   "supports": "Artikel 1 med tabeller anger högriskområden, intyg om vaccination och tidsfristen på tio dagar före besök i dessa områden."
+   "label": "Amerikanska CDC, Centers for Disease Control and Prevention, Bolivia",
+   "supports": "Vaccination mot gula febern rekommenderas från nio månaders ålder för områden under 2 300 m öster om Anderna (hela Beni, Pando och Santa Cruz, angivna områden i Chuquisaca, Cochabamba, La Paz och Tarija), inte för staden La Paz eller Sucre. Rapporterat krav på intyg för alla ankommande som är ett år eller äldre."
   },
   {
-   "label": "Amerikanska CDC, Centers for Disease Control and Prevention – Bolivia",
-   "supports": "Vaccination mot gula febern rekommenderas från nio månaders ålder för områden under 2 300 meter öster om Anderna (hela Beni, Pando och Santa Cruz samt angivna delar av Chuquisaca, Cochabamba, La Paz och Tarija), men inte för städerna La Paz eller Sucre. Intyg anges som krav för alla som anländer från ett års ålder."
+   "label": "Aduana Nacional, reglering av resenärer och valuta (2025)",
+   "supports": "Form 250 för varje resenär vid in- och utresa, digitalt via QR-kod på internationella flygplatser och integrerade gränsstationer, tullens webbplats eller appen AN Viajero, före kontrollen före ombordstigning vid flygavresa. Föräldrar ansvarar för minderåriga, vuxna lämnar in var för sig. Tullfria begagnade personliga tillhörigheter, böcker, elektronik. Nya personliga föremål upp till USD 1 000 med 3 liter alkohol, 400 cigaretter, 50 cigarrer eller 500 g tobak. Tullfriheten är individuell. Förenklad tull upp till USD 1 000 över tullfriheten, normal import över USD 2 000. Kvitton. Läkemedel upp till tre enheter utom kontrollerade ämnen. SENASAG:s kontroller av mat, växter och animaliska produkter. Två husdjur med intyg. Vilda djur anmäls till miljömyndigheten. Transportföretag anmäler föremål av kulturarvet. Kontantdeklaration USD 10 000-50 000 vid inresa och USD 10 000-20 000 vid utresa, större summor via finansinstitut."
   },
   {
-   "label": "Aduana Nacional – regler för resenärer och valuta, artiklarna 10, 11 och 55",
-   "supports": "Blankett 250 för vuxna resenärer vid in- och utresa, föräldrars ansvar för minderåriga, beloppsgränser för deklaration av kontanter, pengarnas ursprung och destination samt godkända finansiella kanaler för belopp över gränserna."
+   "label": "Tysklands utrikesministerium: rese- och säkerhetsråd för Bolivia",
+   "supports": "Internationella flygplatser i La Paz, Santa Cruz och Cochabamba. Sjukförsäkring krävs vid inresan för utlänningar utan bosättning. Tyska turister 90 dagar per kalenderår, flygplatsstämplar ofta utan utgångsdatum, nya 90 dagar förutsätter en utresa. Stämpel vid landgräns är nödvändig, obemannade stationer och nattbussar, böter och DIGEMIG vid saknad stämpel. Villazón/La Quiaca: argentinska stämplar gäller som bevis på boliviansk in- och utresa. Den andra förälderns tillstånd översatt till spanska. Tillstånd från ungdomsdomstol för ensamma minderåriga som stannar mer än 90 dagar. Det är olagligt att föra in mate de coca i Tyskland. Blanketten SIVETUR för fordon, beslag efter den tillåtna tiden. Vaccination mot gula febern är obligatorisk bara för Bolivias gulfeberområden, giltig från den tionde dagen."
   },
   {
-   "label": "Tyska utrikesdepartementet – rese- och säkerhetsråd för Bolivia",
-   "supports": "Krav på sjukförsäkring vid inresa för utlänningar som inte är bosatta i landet. För minderåriga som reser med en förälder anges den andra förälderns tillstånd översatt till spanska."
+   "label": "Bolivias utrikesministerium, konsulat, visum",
+   "supports": "Grupperna I, II och III definierade. Visum för grupp III efter samråd med DIGEMIG. Krav för turistvisum i grupp II och III: pass giltigt sex månader, edsvuren ansökan, gulfebersintyg för högriskområden, resplan eller returbiljetter, inbjudan från en bosatt registrerad hos DIGEMIG eller hotellbokning, medel genom kontoutdrag eller kreditkort, foto på 4 x 4 cm mot röd bakgrund, DIGEMIG:s beslut för grupp III."
+  },
+  {
+   "label": "Argentina, Dirección Nacional de Migraciones: internationella gränsövergångar",
+   "supports": "Öppettider för de argentinska migrationskontoren: La Quiaca–Villazón 07:00–24:00. Salvador Mazza 24 timmar om dygnet. Aguas Blancas–Bermejo för transit mellan länderna, gods och humanitära fall."
+  },
+  {
+   "label": "Chile, enheten för gränsövergångar: Hito Cajón",
+   "supports": "Anläggningen Hito Cajón vid gränsen mot Bolivia: endast bilar och minibussar, 4 549 m, närmaste stad San Pedro de Atacama, väg CH-27."
+  },
+  {
+   "label": "Chile, enheten för gränsövergångar: Chungará",
+   "supports": "Anläggningen Chungará vid gränsen mot Bolivia: alla fordon, 4 678 m, närmaste stad Putre, Ruta CH-11."
+  },
+  {
+   "label": "Peru, Migraciones: gränsstationen Kasani",
+   "supports": "Stationen Kasani i distriktet Yunguyo förbinder Peru med Copacabana. Dagliga in- och utresekontroller med inspektörer i roterande skift. Migraciones kontrollerar också vid CEBAF i Desaguadero och vid stationen i Desaguadero."
+  },
+  {
+   "label": "Bolivia Hop, Puno–Copacabana–La Paz",
+   "supports": "Busstidtabell: 08:00 från Puno via gränsen mellan Peru och Bolivia till Copacabana klockan 13:30. Värden hjälper till vid gränsövergången."
+  },
+  {
+   "label": "Posada Rossy, turer till Uyuni",
+   "supports": "Packlista: pass om du korsar gränsen till Chile."
+  },
+  {
+   "label": "France Diplomatie, säkerhetsråd för Bolivia",
+   "supports": "Gränszonen mot Brasilien avråds från utan tvingande skäl. Dröj inte kvar vid landgränserna mot Brasilien, bland annat Guayaramerín (Beni). Nattresor i Sud Lípez, särskilt vid den chilenska gränsen, utesluts om man inte är med en vederbörligen auktoriserad byrå."
+  },
+  {
+   "label": "Bolivia, högsta dekret 1923 (föreskrifter till migrationslag 370)",
+   "supports": "Grupp I utan turistvisum. Grupp II turistvisum. Grupp III efter DIGEMIG:s kontroll. Turistvisum för 30 dagar, kan förlängas hos DIGEMIG med två likadana perioder, högst 90 dagar per år. Artikel 10: DIGEMIG får utfärda 30-dagarsvisumet vid land- och flygplatsstationer åt resenärer i grupp II som inte kunde nå ett konsulat (grupp III bara undantagsvis)."
+  },
+  {
+   "label": "Bolivias konsulat i La Quiaca, konsulär avgiftstabell",
+   "supports": "Turistvisum USD 50, med förbehåll för gällande föreskrifter och reciprocitet."
+  },
+  {
+   "label": "Bolivias ambassad i Kanada, visumgodkännande",
+   "supports": "Ansökningar i grupp III går till utrikesministeriet för DIGEMIG:s godkännande. Ungefär 30 arbetsdagar."
+  },
+  {
+   "label": "NaTHNaC TravelHealthPro: Bolivia",
+   "supports": "Enligt Internationella hälsoreglementet krävs bevis på vaccination mot gula febern för resenärer som är ett år eller äldre och kommer från länder med smittrisk. Hälsoministeriet ber besökare i riskområden att ha med sig kortet."
+  },
+  {
+   "label": "NaTHNaC TravelHealthPro: Argentina",
+   "supports": "Det finns risk för smitta av gula febern i delar av Argentina."
+  },
+  {
+   "label": "NaTHNaC TravelHealthPro: Brasilien",
+   "supports": "Det finns risk för smitta av gula febern i delar av Brasilien."
+  },
+  {
+   "label": "NaTHNaC TravelHealthPro: Peru",
+   "supports": "Det finns risk för smitta av gula febern i delar av Peru."
   }
  ],
  "airport": {
-  "name": "El Altos internationella flygplats"
+  "name": "El Alto internationella flygplats"
  },
  "photos": {
   "entry-bolivia-3": {
-   "alt": "Högplatån och bergen under inflygningen mot El Altos flygplats",
-   "caption": "Högplatån och bergen under inflygningen mot El Altos flygplats."
+   "alt": "Högplatån och bergen vid inflygningen till flygplatsen El Alto",
+   "caption": "Högplatån och bergen vid inflygningen till flygplatsen El Alto."
   },
   "entry-bolivia-1": {
-   "alt": "Terminalen med glasfasad på El Altos internationella flygplats",
-   "caption": "Terminalen med glasfasad på El Altos internationella flygplats."
+   "alt": "Terminalen med glasfasad på El Alto International Airport",
+   "caption": "Terminalen med glasfasad på El Alto International Airport."
   },
   "entry-bolivia-2": {
-   "alt": "Incheckningsdiskar på flygplatsen Viru Viru i Santa Cruz",
-   "caption": "Incheckningsdiskar på flygplatsen Viru Viru i Santa Cruz."
+   "alt": "Incheckningsdiskar inne på flygplatsen Viru Viru i Santa Cruz",
+   "caption": "Incheckningsdiskar inne på flygplatsen Viru Viru i Santa Cruz."
   },
   "entry-bolivia-4": {
    "alt": "Den bolivianska staden Copacabana sedd från Titicacasjön",
@@ -134,9 +231,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-12-01",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
