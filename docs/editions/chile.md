@@ -231,3 +231,6 @@ Czech (cs) was retranslated from the current wave 1-3 English, read in full agai
 ## French wave 2 (2026-12-06, claude/fr-wave2)
 
 2 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check chile fr` 0 errors; marked reviewed, then published.
+- `chile/puerto-varas-and-frutillar` (cs): the new translation of the current English was read in full against the English by an independent reviewer on 2026-12-06 (2 wording fixes: "ručně dělané dorty", sailing on yachts), `translation_check chile cs` 0 errors, marked reviewed and published through `--mark`. `docs/handover-cs-held-overlays.md` is closed.
+
+Czech post-publish sample (2026-12-06, seed 88213, 150 rows from all 11 countries, 85 from trip-cost, where-to-stay, itinerary and first-trip guides): 3 rows with a real error, 0 booking-critical (pass). Fixed: brazil/pantanal "skotskými farmami" (Scottish) to "farmami na chov skotu", two case/agreement slips in colombia/first-trip-colombia and mexico/cancun.
