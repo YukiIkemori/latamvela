@@ -1,17 +1,17 @@
 {
  "lang": "fr",
  "source": "transport-brazil",
- "sourceModifiedAt": "2026-12-05",
+ "sourceModifiedAt": "2026-11-30",
  "name": "Les transports au Brésil",
  "province": "Brésil",
- "title": "Se déplacer au Brésil : vols, transferts depuis l’aéroport, autocars et taxis",
- "description": "Les vols intérieurs entre les régions du Brésil, l’accès au centre depuis chaque aéroport, l’autocar pour Paraty, et les taxis, VTC et voitures de location en sécurité.",
+ "title": "Se déplacer au Brésil : Rio, São Paulo et le train de Guarulhos",
+ "description": "Choisissez vos aéroports à Rio et à São Paulo, rejoignez la gare de Guarulhos et prévoyez votre vol intérieur sans compromettre la correspondance internationale.",
  "searchIntent": "Les transports lors d’un voyage en indépendant au Brésil",
- "intro": "Le Brésil est un pays où l’on prend l’avion. Rio et São Paulo ne sont qu’à une heure de vol l’une de l’autre, tandis que Salvador, Manaus, le Pantanal et les dunes des Lençóis Maranhenses sont chacun à deux à quatre heures de vol, et les routes qui les relient sont longues. L’autocar ne se justifie que sur la route côtière de Paraty. Ce guide donne les liaisons intérieures et leurs tarifs, le trajet vers le centre depuis chaque aéroport, les autocars, les taxis et les applications, ainsi que les règles de conduite.",
- "answer": "Prenez l’avion d’une région à l’autre et gardez l’autocar pour la route côtière de Paraty. Réservez d’abord le vol Rio–São Paulo : de Santos Dumont à Congonhas, il dure environ 1 h 10 et coûte en général de **R$274 à R$654** l’aller simple. À l’aéroport de Galeão à Rio, achetez un bon au comptoir des taxis prépayés (**R$101** jusqu’à Botafogo de jour) plutôt que de prendre le bus ; à São Paulo, le train CPTM relie l’aéroport de Guarulhos à la ville avec un billet de métro. Prenez le métro de jour et une application de VTC la nuit.",
- "duration": "Avant la réservation, puis de nouveau avant le départ",
+ "intro": "Dans une recherche de vols, São Paulo peut désigner Guarulhos ou Congonhas, Rio peut désigner Galeão ou Santos Dumont. Les détails sous le nom de ville comptent surtout lorsque le premier billet se termine dans un aéroport et qu’une réservation distincte commence dans un autre.",
+ "answer": "Choisissez les aéroports avant de comparer les tarifs. À l’aéroport international de Galeão à Rio, le Canada recommande uniquement un taxi agréé, un service réputé de voiture avec chauffeur ou un transfert organisé par l’hôtel ou un autre organisme de confiance. Il conseille d’éviter les transports en commun, en particulier les bus, dans les deux sens. À l’aéroport de Guarulhos à São Paulo, la navette automatique gratuite AeroGRU relie les trois terminaux à la gare.",
+ "duration": "Avant de réserver, puis de nouveau avant le départ",
  "base": "Brésil",
- "season": "Toute l’année ; réservez tôt les vols pour le Carnaval, Noël, le Nouvel An et juillet.",
+ "season": "Toute l’année. Vérifiez les dates propres au parcours choisi.",
  "keywords": [
   "Les transports au Brésil",
   "Voyage au Brésil",
@@ -19,367 +19,122 @@
  ],
  "sections": [
   {
-   "title": "Prendre l’avion d’une région à l’autre : les liaisons intérieures",
+   "title": "Repérer les terminaux à Guarulhos",
    "paragraphs": [
-    "Salvador, Manaus, Iguaçu et le Pantanal se trouvent chacun à une journée de route ou plus de Rio et de São Paulo. GOL, LATAM et Azul assurent les liaisons que nos guides utilisent, la plupart en vol direct depuis São Paulo. KAYAK Brésil donne ces durées de vol moyennes et ces tarifs habituels, en aller simple pour la navette Rio–São Paulo que prennent nos itinéraires, et en aller-retour pour les autres liaisons :",
-    "| Liaison | Vol direct avec | Durée du vol | Tarif habituel |\n| --- | --- | --- | ---: |\n| Rio (Santos Dumont) – São Paulo (Congonhas) | GOL, LATAM, Azul | environ 1 h 10 min | R$274 à R$654 l’aller simple |\n| São Paulo (Congonhas) – Salvador | LATAM, GOL, Azul | environ 2 h 25 min | R$970 à R$1 530 |\n| Rio (Santos Dumont) – Salvador | LATAM | environ 2 h | R$995 à R$1 710 |\n| São Paulo – Foz do Iguaçu | LATAM, Azul, GOL | environ 1 h 45 min | R$799 à R$1 494 |\n| São Paulo (Guarulhos) – Manaus | LATAM, GOL, Azul | un peu moins de 4 h | R$1 446 à R$2 440 |\n| São Paulo – Cuiabá | Azul, LATAM, GOL | environ 2 h 20 min | R$732 à R$1 322 |\n| São Paulo – Campo Grande | LATAM, GOL, Azul | environ 1 h 45 min | R$700 à R$1 314 |\n| São Paulo – São Luís | LATAM, Azul, GOL | environ 3 h 25 min | R$1 100 à R$1 926 |\n| São Paulo – Florianópolis | LATAM, GOL, Azul | environ 1 h 15 min | R$528 à R$1 129 |",
-    "Depuis Rio, GOL et LATAM assurent aussi des vols directs vers Foz do Iguaçu (environ 2 h 15), São Luís (environ 3 h 17) et, depuis Galeão, vers Manaus (environ 4 h) et Florianópolis (environ 1 h 40) ; GOL relie [Salvador](brazil/salvador) à São Luís en environ 2 h 05. Décembre est le mois le plus cher pour aller à Salvador et à São Luís, et juillet l’est aussi pour São Luís, la porte d’entrée des [Lençóis Maranhenses](brazil/lencois-maranhenses)."
+    "Le trajet en AeroGRU entre la gare et le terminal 3 dure environ dix minutes. L’aéroport assure aussi des navettes de bus gratuites : un circuit relie la gare aux terminaux 1 et 3, l’autre dessert le terminal 2. Prévoyez l’attente et la marche jusqu’à la porte d’embarquement.",
+    "Depuis Aeroporto–Guarulhos, l’Expresso Aeroporto dessert selon l’horaire Guarulhos–CECAP, Brás et Luz avant de rejoindre Palmeiras–Barra Funda. Sur la ligne ordinaire 13-Jade, changez à Engenheiro Goulart pour la ligne 12-Safira. Le métro et les trains CPTM de São Paulo acceptent le billet simple à code QR à 5,40 R$. Comparez votre correspondance avec les avis de circulation du jour."
    ]
   },
   {
-   "title": "Aéroports, bagages et correspondances",
+   "title": "Choisir un vol intérieur",
    "paragraphs": [
-    "Rio et São Paulo ont chacune deux aéroports : lisez donc le code sur chaque billet. Les vols long-courriers utilisent Galeão (GIG) à Rio, à environ 20 km de la ville, et Guarulhos (GRU) à São Paulo, à environ 25 km ; la navette entre les deux villes utilise Santos Dumont (SDU), à environ 2 km du centre de Rio, et Congonhas (CGH), à environ 10 km de São Paulo, tous deux proches des hôtels de notre [guide où loger](brazil/where-to-stay-brazil).",
-    "Selon le règlement de l’ANAC sur les passagers, chaque tarif intérieur permet d’emporter gratuitement au moins 10 kg de bagage à main, dans les dimensions que fixe chaque compagnie ; le bagage en soute est un service distinct que la compagnie peut facturer, donc comparez les tarifs bagage inclus. Si un vol est retardé, la compagnie vous doit des moyens de communication au bout d’1 heure, un repas au bout de 2 heures, et au bout de 4 heures un hôtel et le transfert si vous devez passer la nuit sur place.",
-    "Les bagages venant d’Allemagne ne sont pas enregistrés jusqu’au vol intérieur : vous les récupérez au premier aéroport brésilien et les enregistrez de nouveau. Gardez votre passeport pour l’enregistrement des vols intérieurs ; après un vol de passeport, vous pouvez voyager au Brésil avec une autre pièce d’identité avec photo ou un procès-verbal de police."
+    "LATAM commercialise la liaison Rio–São Paulo. Comparez les conditions complètes du billet, les bagages et les aéroports précis avec le trajet terrestre jusqu’à votre hôtel. Le prix d’appel annoncé pour une liaison sert de repère pour comparer les billets à vos dates. Un vol intérieur le matin suivi d’un vol long-courrier sur un billet distinct expose les deux trajets aux conséquences d’un retard.",
+    "Dans les tableaux d’Embratur, Congonhas se trouve à environ 10 km de São Paulo et Guarulhos à environ 25 km. Pour Rio, les distances sont d’environ 2 km pour Santos Dumont et 20 km pour Galeão. Comparez les vols en tenant compte du transfert réel jusqu’à votre hôtel."
    ]
   },
   {
-   "title": "Rio de Janeiro : Galeão, Santos Dumont et le métro",
+   "title": "À Rio, adapter le transport au trajet",
    "paragraphs": [
-    "Pour les trajets depuis et vers Galeão, le Canada conseille de n’utiliser que des taxis agréés, des services de VTC réputés ou un transfert organisé par votre hôtel, et d’éviter les transports en commun, surtout les bus. Prenez le taxi prépayé : achetez un bon au comptoir du hall des arrivées, au tarif fixé par le barème 2026 de la ville, péage en sus. Le tarif 2, plus élevé, entre parenthèses, s’applique de 21 h à 6 h du lundi au samedi et toute la journée les dimanches et jours fériés. Santos Dumont et la gare routière Novo Rio ont le même système :",
-    "| Vers | Depuis Galeão | Depuis Santos Dumont | Depuis la gare routière Novo Rio |\n| --- | ---: | ---: | ---: |\n| Botafogo | R$101 (R$120) | R$47 (R$56) | R$45 (R$53) |\n| Copacabana | R$122 à R$124 (R$145 à R$148) | R$54 à R$56 (R$64 à R$66) | R$60 à R$63 (R$71 à R$74) |\n| Ipanema | R$124 (R$148) | R$68 (R$80) | R$63 (R$74) |",
-    "À Copacabana, le tarif dépend du côté de la rua República do Peru où vous dormez. Depuis Galeão, le bon pour Novo Rio, d’où part l’autocar pour Paraty, coûte R$81 (R$96).",
-    "En ville, le métro est le moyen le plus simple de longer le littoral. La ligne 1 va du centre à Copacabana et Ipanema en passant par Botafogo, et la ligne 4 se prolonge jusqu’à Leblon, de 5 h à minuit du lundi au samedi et de 7 h à 23 h les dimanches et jours fériés. Un trajet coûte R$7,90 : présentez une carte ou un téléphone Visa, Mastercard ou Elo sans contact au portillon, ou achetez une carte Giro (R$11,90, dont R$4 de consigne). Chaque train a toute la journée une voiture réservée aux femmes, signalée en rose. Depuis Santos Dumont, le tramway VLT rejoint le centre pour R$5, le prix du bus urbain. Utilisez les bus avec modération : vols et violences sont fréquents dans les bus urbains de Rio, surtout aux heures de pointe."
+    "Giro est la carte de transport personnelle de MetrôRio. Sur les rames et les quais, des panneaux roses signalent les voitures accessibles uniquement aux femmes. Pour une prise en charge à Santos Dumont ou Galeão, fixez le rendez-vous avant de quitter les arrivées. Vérifiez l’immatriculation et le chauffeur par rapport à la réservation avant de monter. Le Royaume-Uni déconseille de héler les taxis dans la rue. Prenez un taxi au guichet agréé de l’aéroport ou réservez via l’application officielle.",
+    "À titre de comparaison des tarifs publics, le BRT entre Galeão et Vicente de Carvalho coûte 5 R$. Vicente de Carvalho permet de prendre la ligne 2 du métro. Le billet simple de métro coûte 7,90 R$. Avec la carte noire Jaé ou l’application Jaé, le tarif combiné avec correspondance à Vicente de Carvalho est de 9,70 R$. MetrôRio fixe une limite de 120 minutes pour la correspondance."
    ]
   },
   {
-   "title": "São Paulo : Guarulhos, Congonhas et le métro",
+   "title": "Réserver séparément les transferts vers les sites isolés",
    "paragraphs": [
-    "Guarulhos a sa propre gare, Aeroporto–Guarulhos, sur la ligne 13-Jade de la CPTM. Des navettes gratuites et le people mover gratuit AeroGRU la relient aux trois terminaux, à environ 10 minutes du terminal 3. Les trains circulent de 4 h à minuit, et jusqu’à 1 h le samedi : l’Airport Express (Expresso Aeroporto) part toutes les heures de 5 h à minuit, toutes les demi-heures le dimanche, vers Brás, Luz et Palmeiras-Barra Funda, tandis que les trains ordinaires s’arrêtent à Engenheiro Goulart pour la ligne 12. À Luz, changez pour la ligne 1 du métro à l’intérieur de la gare, car le quartier de Luz, où se tient la scène de la drogue de Cracolândia, fait partie des endroits où les visiteurs sont le plus souvent volés. Le billet unique à QR code, à **R$5,40** le trajet sur le métro et la CPTM, se vend aux guichets, aux distributeurs, dans l’application TOP et par WhatsApp ; les guichets ne rendent la monnaie que jusqu’à R$20, alors munissez-vous de petites coupures.",
-    "Les autocars d’Airport Bus Service partent des terminaux 2 et 3 vers Congonhas, à environ 1 h 10 de trajet, et vers la rua da Consolação et les hôtels de l’avenida Paulista, à environ 1 h 20 ; les tarifs commencent à R$39,90, et à R$50,75 sur la plupart des départs affichés. Achetez au comptoir, en ligne ou auprès du chauffeur, par carte si vous le souhaitez. Les taxis sont gérés par Guarucoop, la coopérative qui détient la concession de l’aéroport, à tarifs fixes, depuis des comptoirs situés dans les halls d’arrivée des trois terminaux, 24 h sur 24, et se règlent par carte de crédit ou de débit ; demandez au comptoir le prix jusqu’à votre adresse.",
-    "Les vols de Rio atterrissent à Congonhas, où un tunnel mène du terminal à la station Aeroporto de Congonhas sur la ligne 17-Ouro du monorail, ouverte de 6 h à 22 h du lundi au samedi. Faites trois arrêts jusqu’à Campo Belo, changez pour la ligne 5-Lilás vers Santa Cruz, puis prenez la ligne 1 vers le nord jusqu’à Paraíso, le quartier de base de notre [guide de São Paulo](brazil/sao-paulo). Le dimanche et tard le soir, prenez un taxi : les compteurs de São Paulo démarrent à R$6,55 et ajoutent R$4,80 par kilomètre, et le tarif au kilomètre augmente de 30 % de 20 h à 6 h du lundi au samedi et toute la journée les dimanches et jours fériés."
-   ]
-  },
-  {
-   "title": "Salvador, Manaus, Florianópolis et Iguaçu depuis l’aéroport",
-   "paragraphs": [
-    "**Salvador.** Une navette gratuite circule toutes les 10 à 15 minutes entre le terminal et la station de métro Aeroporto, à 4 minutes, et un trajet en métro coûte R$4,10. Barra, le quartier où dormir, n’a pas de station : prenez donc un taxi depuis l’aéroport, dont le compteur démarre à R$6,47 et ajoute R$3,23 par kilomètre, ou R$4,52 au tarif plus élevé de la bandeira 2.",
-    "**Manaus et Florianópolis.** Manaus n’a pas de métro : prenez un taxi ou une course en application depuis l’aéroport Eduardo Gomes, et réservez un lodge fluvial avant le vol, car les fourgons et les bateaux des lodges quittent le centre de Manaus le matin, comme l’explique le [guide de Manaus](brazil/manaus). À Florianópolis, le bus 431 relie l’aéroport au TICEN, le terminal du centre-ville, de 6 h 47 à 0 h 01 en semaine, pour R$7,70 par QR code ou Pix (les chauffeurs n’acceptent pas d’espèces) ; il y a aussi une station de taxis ouverte 24 h sur 24 et des points de prise en charge Uber signalisés.",
-    "**Foz do Iguaçu.** Le bus urbain 120 va du terminal urbain à l’entrée brésilienne du parc en passant par l’aéroport, et le pont Tancredo Neves vers Puerto Iguazú, en Argentine, est ouvert aux voitures 24 h sur 24 ; arrêtez-vous aux deux postes-frontières. Le Canada déconseille les voyages non essentiels dans un rayon de 20 km autour de la frontière avec le Paraguay, ce qui inclut Foz ; notre [guide de Foz do Iguaçu](brazil/foz-do-iguacu) prévoit donc de voir les chutes brésiliennes en une journée depuis le côté argentin.",
-    "**Le Pantanal et les dunes.** Le lodge fixe la prise en charge : Jaguar Experience accueille ses clients à l’aéroport de Cuiabá ou à leur hôtel, et le transfert partagé de Pantanal Discovery quitte Campo Grande à 8 h 30 ; arrivez donc la veille ou réservez son transfert privé. De São Luís à Barreirinhas ou à Santo Amaro, comptez environ trois heures et demie sur routes goudronnées, en transfert privé ou partagé ou en bus régulier."
-   ]
-  },
-  {
-   "title": "Autocars : Paraty et São Paulo",
-   "paragraphs": [
-    "Paraty est la seule étape de nos itinéraires où l’autocar s’impose : environ 240 km de Rio par la route côtière BR-101 et 300 km de São Paulo. Costa Verde assure douze autocars par jour depuis la gare routière Novo Rio de Rio, à 4 h, 5 h 15, 7 h, 8 h, 9 h, 11 h, 12 h, 14 h, 16 h, 18 h, 20 h et 21 h, et douze dans l’autre sens depuis Paraty entre 2 h 20 et 21 h 30. Un aller simple coûte **R$79,20** avec la taxe d’embarquement, et un aller-retour acheté en une seule transaction R$143,45, sur le site de la compagnie ou aux gares routières. Depuis São Paulo, Reunidas Paulista assure plusieurs autocars par jour, avec des tarifs à partir de R$104,94 vers Paraty et de R$100,13 au retour.",
-    "Le [guide de Paraty](brazil/paraty) présente la ville elle-même. Entre les deux grandes villes, 1001 assure des autocars entre la gare routière Novo Rio de Rio et Tietê à São Paulo ; début décembre 2026, son propre site affichait Tietê – Novo Rio à R$129,99, ou R$89,99 en promotion, mais l’avion reste le choix le plus rapide.",
-    "Sur les autocars interétatiques, l’ANTT, l’autorité fédérale de régulation du transport terrestre, autorise jusqu’à 30 kg de bagages gratuits en soute, avec au plus un mètre sur le côté le plus long, plus 5 kg sur la galerie, avec un reçu pour chaque bagage en soute. Les passagers étrangers présentent leur passeport. Les billets sont mis en vente au moins 30 jours ouvrables à l’avance : réservez donc tôt pour les week-ends fériés."
-   ]
-  },
-  {
-   "title": "Taxis et applications de VTC",
-   "paragraphs": [
-    "Les applications de VTC comme Uber sont très répandues au Brésil et constituent le moyen le plus simple de rentrer la nuit. Le Royaume-Uni met en garde contre les enlèvements express, les agressions et les vols dans les taxis non autorisés et dans les voitures utilisant de faux comptes de VTC, et conseille de ne jamais héler un taxi dans la rue ; la plupart des aéroports ont des stands de taxis agréés. Dans les aéroports, ignorez les chauffeurs qui vous abordent en se présentant comme chauffeurs d’application.",
-    "Les taxis enregistrés ont des plaques d’immatriculation rouges et un compteur ; à Rio, la plupart sont jaunes avec une bande bleue. Évitez de payer les taxis par carte : le montant saisi sur le terminal de paiement d’un taxi est parfois erroné, rarement en faveur du passager ; payez donc en espèces ou vérifiez l’écran avant de valider. Mieux vaut éviter les mototaxis à cause du risque d’accident. Notre [guide de l’argent](brazil/money-brazil) traite des terminaux de paiement par carte."
-   ]
-  },
-  {
-   "title": "Conduire : permis, alcool et routes",
-   "paragraphs": [
-    "Une voiture de location convient mieux à la Costa Verde ou à une piste de ferme du Pantanal qu’aux villes, où la circulation et le stationnement rendent les taxis et le métro plus pratiques. Les règles concernant votre permis dépendent de votre passeport : les conducteurs britanniques peuvent utiliser un permis britannique de type carte avec photo (un ancien permis papier exige le permis de conduire international de 1968, à acheter avant de quitter le Royaume-Uni) ; les Canadiens peuvent conduire avec leur permis jusqu’à 180 jours et devraient avoir sur eux un permis de conduire international ; l’Allemagne indique qu’un permis allemand accompagné du passeport suffit, et recommande en outre un permis de conduire international ou une traduction portugaise certifiée. Au-delà de 180 jours, un permis brésilien est nécessaire.",
-    "Le Brésil ne tolère pas l’alcool au volant. Selon le code de la route, la conduite sous l’emprise de l’alcool entraîne, pour les infractions les plus graves, une amende de dix fois le taux de R$293,47, soit R$2 934,70, et une suspension du permis de 12 mois ; le Royaume-Uni avertit que l’alcool au volant peut aussi valoir jusqu’à trois ans de prison. Les contrôles de police sont fréquents, de jour comme de nuit. Certaines autoroutes sont à péage, que l’on peut payer en espèces aux guichets.",
-    "Le Canada décrit les routes comme généralement bonnes dans les grandes villes et sur les routes fédérales qui les relient, et souvent mal entretenues dans les zones rurales, avec des nids-de-poule, des tronçons non goudronnés, un mauvais éclairage et des glissements de terrain. Voyagez par la route, en voiture ou en autocar, de jour : la France déconseille les déplacements routiers de nuit, y compris sur les longues routes vers Paraty, et l’Allemagne déconseille les trajets par voie terrestre et les autocars de nuit dans le Nord-Est. En ville, les car-jackings ont lieu aux feux rouges et dans les tunnels ; restez sur les grands axes et vérifiez que votre application de navigation ne vous fait pas passer par une favela. Après un accident, appelez aussitôt la police au 190 et laissez le véhicule où il est jusqu’à ce qu’elle ait établi le constat."
+    "Pour un lodge du Pantanal, demandez l’aéroport exact de prise en charge, l’heure d’arrivée la plus tardive possible, le dernier tronçon routier ou fluvial et le transfert de retour. Pour une sortie fluviale depuis Manaus, demandez les noms des cours d’eau autant que celui du lodge. Certaines parties du réseau fluvial amazonien sont déconseillées par le Royaume-Uni sauf raison impérative. La simple mention « Amazonas » ne donne pas ce détail décisif.",
+    "Paraty se trouve à environ 240 km de Rio par la route et 300 km de São Paulo. Costa Verde dessert la liaison depuis Rio et Reunidas Paulista depuis São Paulo, avec plusieurs départs quotidiens chacune d’après l’ICMBio. Reunidas indique un prix d’appel promotionnel distinct pour chaque sens. Sélectionnez votre date sur le site de l’opérateur pour trouver un départ et un tarif réservable."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Comment aller de l’aéroport de Galeão à Copacabana ?",
-   "a": "Achetez un bon de taxi prépayé au comptoir du hall des arrivées : R$122 à R$124 selon le barème 2026 de la ville, ou R$145 à R$148 de 21 h à 6 h et les dimanches et jours fériés. Le Canada déconseille les transports en commun, surtout les bus, depuis et vers Galeão."
+   "q": "La gare se trouve-t-elle dans le terminal 3 de Guarulhos ?",
+   "a": "La gare se situe près du parking du terminal 1. Du terminal 3, prenez la navette automatique ou le bus de l’aéroport pour la rejoindre."
   },
   {
-   "q": "Vaut-il mieux prendre l’avion ou l’autocar entre Rio et São Paulo ?",
-   "a": "Prenez l’avion. De Santos Dumont à Congonhas, le vol dure environ 1 h 10 avec GOL, LATAM ou Azul, et coûte en général de R$274 à R$654 l’aller simple ; les deux aéroports sont proches des centres-villes. Les autocars de 1001 entre Novo Rio et la gare routière de Tietê coûtent R$129,99, ou R$89,99 en promotion, sur son propre site."
+   "q": "Puis-je supposer que mes deux vols à São Paulo utilisent Guarulhos ?",
+   "a": "Lisez le nom de l’aéroport sur chaque billet. Congonhas et Guarulhos sont deux aéroports distincts."
   },
   {
-   "q": "Comment aller de l’aéroport de Guarulhos au centre de São Paulo ?",
-   "a": "Prenez la navette gratuite ou le people mover AeroGRU jusqu’à la gare Aeroporto–Guarulhos, puis le train CPTM jusqu’à Luz, puis le métro, le tout avec un seul billet à QR code au prix de R$5,40. Les autocars d’Airport Bus Service desservent Congonhas et les hôtels de l’avenida Paulista à partir de R$39,90, et les taxis de Guarucoop ont des comptoirs dans les arrivées."
+   "q": "Puis-je visiter la ville le matin avant de changer de destination ?",
+   "a": "Seulement après avoir pris en compte la libération de la chambre, les deux trajets d’aéroport, les bagages et l’heure exacte du départ. Placez les visites horodatées lors d’une journée entière en ville."
   },
   {
-   "q": "Puis-je utiliser Uber au Brésil ?",
-   "a": "Oui, les applications de VTC comme Uber sont très répandues. Réservez dans l’application officielle, vérifiez que la voiture et le chauffeur correspondent à la réservation, et n’hélez jamais un taxi dans la rue."
-  },
-  {
-   "q": "Les bus longue distance sont-ils sûrs au Brésil ?",
-   "a": "Le Canada juge les bus interurbains généralement fiables si l’on choisit une compagnie réputée, même si des accidents de bus surviennent régulièrement."
-  },
-  {
-   "q": "Puis-je conduire au Brésil avec un permis étranger ?",
-   "a": "Pendant 180 jours au plus. Un permis britannique de type carte avec photo est accepté, le Canada recommande d’avoir sur soi un permis de conduire international, et l’Allemagne recommande un permis international ou une traduction certifiée. Il n’y a aucune tolérance pour l’alcool au volant."
+   "q": "Comment choisir un transfert fluvial depuis Manaus ?",
+   "a": "Demandez le nom de tous les cours d’eau et comparez le parcours communiqué avec les conseils régionaux de votre gouvernement avant de payer."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "KAYAK Brésil : Santos Dumont – Congonhas",
-   "supports": "Prix habituels de R$274 à R$654 l’aller simple (relevé du 2 décembre 2026, commun aux autres guides du Brésil) ; vols directs avec GOL, LATAM et Azul ; durée moyenne 1 h 09."
+   "label": "Aéroport de Guarulhos (GRU)",
+   "supports": "Emplacement de la gare de l’aéroport et navettes propres aux différents terminaux de Guarulhos."
   },
   {
-   "label": "KAYAK Brésil : Congonhas – Salvador",
-   "supports": "Vols sans escale avec LATAM, GOL et Azul ; durée moyenne 2 h 25 ; prix habituels de R$970 à R$1 530 l’aller-retour."
+   "label": "LATAM Airlines",
+   "supports": "LATAM présente la liaison Rio de Janeiro–São Paulo et un prix d’appel."
   },
   {
-   "label": "KAYAK Brésil : Santos Dumont – Salvador",
-   "supports": "Vols sans escale avec LATAM ; durée moyenne 2 h ; prix habituels de R$995 à R$1 710 l’aller-retour."
+   "label": "MetrôRio",
+   "supports": "Fonctionnement du métro, cartes Giro et voitures accessibles uniquement aux femmes."
   },
   {
-   "label": "KAYAK Brésil : São Paulo – Salvador",
-   "supports": "Décembre est le mois le plus cher sur cette liaison."
+   "label": "Affaires mondiales Canada",
+   "supports": "Sécurité et transports : recommandations pour les trajets vers et depuis l’aéroport international de Rio."
   },
   {
-   "label": "KAYAK Brésil : São Paulo – Foz do Iguaçu",
-   "supports": "Prix habituels de R$799 à R$1 494 l’aller-retour ; vols directs avec LATAM, Azul et GOL ; durée moyenne du vol direct 1 h 45."
+   "label": "Ministère britannique des Affaires étrangères, du Commonwealth et du Développement",
+   "supports": "Tronçons fluviaux déconseillés sauf raison impérative et lieux où des vols ont été signalés en ville."
   },
   {
-   "label": "KAYAK Brésil : Rio de Janeiro – Foz do Iguaçu",
-   "supports": "Vols directs avec GOL et LATAM ; durée moyenne du vol direct 2 h 15."
+   "label": "Embratur",
+   "supports": "MASP, Ibirapuera, Liberdade, marché municipal, aéroports indiqués et saison à São Paulo."
   },
   {
-   "label": "KAYAK Brésil : São Paulo – Manaus",
-   "supports": "Vols aller-retour généralement de R$1 446 à R$2 440 ; vols directs avec LATAM, Azul et GOL depuis Guarulhos ; durée moyenne 3 h 53."
+   "label": "Embratur",
+   "supports": "Paysages de Rio, quartiers du littoral, musées, en-cas de rue et aéroports."
   },
   {
-   "label": "KAYAK Brésil : Rio de Janeiro – Manaus",
-   "supports": "Vols directs depuis Galeão avec GOL et LATAM ; durée moyenne 4 h 05."
+   "label": "Embratur",
+   "supports": "Excursions dans les zones humides, faune, plats et possibilités d’hébergement."
   },
   {
-   "label": "KAYAK Brésil : São Paulo – Cuiabá",
-   "supports": "Vols aller-retour généralement de R$732 à R$1 322 ; vols directs avec Azul, LATAM et GOL ; durée moyenne 2 h 18."
+   "label": "Metrô de São Paulo",
+   "supports": "Billet simple à code QR valable dans le métro et le train de banlieue à São Paulo."
   },
   {
-   "label": "KAYAK Brésil : São Paulo – Campo Grande",
-   "supports": "Vols aller-retour généralement de R$700 à R$1 314 ; vols directs avec LATAM, GOL et Azul ; durée moyenne 1 h 46."
+   "label": "RIOgaleão",
+   "supports": "Tarif du BRT de Galeão et correspondance à Vicente de Carvalho."
   },
   {
-   "label": "KAYAK Brésil : São Paulo – São Luís",
-   "supports": "Allers-retours normalement de R$1 100 à R$1 926 ; LATAM, Azul et une autre compagnie sans escale ; durée moyenne 3 h 25 ; décembre et juillet sont les mois les plus chers."
+   "label": "MetrôRio et AGETRANSP",
+   "supports": "Tarifs du métro seul et de la combinaison avec le BRT, conditions de paiement et délai de correspondance."
   },
   {
-   "label": "KAYAK Brésil : Rio de Janeiro – São Luís",
-   "supports": "Allers-retours normalement de R$1 092 à R$1 809 ; GOL et LATAM sans escale ; durée moyenne 3 h 17 ; décembre et juillet sont les mois les plus chers."
+   "label": "ICMBio",
+   "supports": "Distances approximatives et lignes de car régulières depuis Rio et São Paulo vers Paraty."
   },
   {
-   "label": "KAYAK Brésil : Salvador – São Luís",
-   "supports": "GOL sans escale ; durée moyenne 2 h 05."
+   "label": "Aerom",
+   "supports": "Mise à jour du 24 novembre 2026 : navette automatique gratuite AeroGRU desservant les trois terminaux et la gare, durée approximative jusqu’au terminal 3."
   },
   {
-   "label": "KAYAK Brésil : São Paulo – Florianópolis",
-   "supports": "Vols aller-retour généralement de R$528 à R$1 129 ; vols directs avec LATAM, GOL et Azul ; durée moyenne 1 h 14."
+   "label": "Companhia Paulista de Trens Metropolitanos",
+   "supports": "Arrêts de l’Expresso Aeroporto par sens et correspondances avec les bus et la navette automatique de l’aéroport."
   },
   {
-   "label": "KAYAK Brésil : Rio de Janeiro – Florianópolis",
-   "supports": "Vols directs depuis Galeão avec GOL et LATAM ; durée moyenne 1 h 40."
-  },
-  {
-   "label": "France Diplomatie : conseils de sécurité pour le Brésil",
-   "supports": "Routes : ne pas voyager de nuit ni par mauvais temps, préférer l’avion pour les longues distances ; métro de Rio sûr, bus moins ; taxis : vérifier le montant sur le terminal de paiement ; mototaxis déconseillés ; Paraty : sécurité acceptable, mais trajets longs et réseau routier peu sûr, éviter la voiture de nuit ; après un accident, appeler le 190 sans déplacer le véhicule."
-  },
-  {
-   "label": "Agência Gov (agence de presse du gouvernement fédéral) : règles de l’ANAC sur le bagage à main",
-   "supports": "Résolution 400 de 2016 de l’ANAC : jusqu’à 10 kg de bagage à main sans supplément ; les compagnies fixent les dimensions et peuvent facturer l’excédent ; les compagnies autorisent généralement aussi un article personnel."
-  },
-  {
-   "label": "Résolution 400 de l’ANAC (copie publiée par Procon Goiás)",
-   "supports": "Art. 13 : le bagage en soute relève d’un contrat accessoire proposé par la compagnie ; art. 14 : bagage à main de 10 kg minimum ; art. 27 : assistance au bout d’1 heure (communication), de 2 heures (repas) et de 4 heures (hébergement en cas de nuit sur place, et transfert)."
-  },
-  {
-   "label": "Auswärtiges Amt (ministère fédéral allemand des Affaires étrangères) : conseils aux voyageurs et de sécurité pour le Brésil",
-   "supports": "Les bagages venant d’Allemagne doivent être récupérés au premier aéroport brésilien et enregistrés de nouveau pour un vol intérieur ; péages payables en espèces ; permis allemand plus passeport suffisants, permis international ou traduction portugaise certifiée recommandés ; pas de trajets par voie terrestre de nuit ; éviter les autocars de nuit dans le Nord-Est."
-  },
-  {
-   "label": "FCDO britannique : sûreté et sécurité",
-   "supports": "Applications de VTC comme Uber très répandues ; ne pas héler de taxis dans la rue ; stands de taxis agréés dans la plupart des aéroports ; faux chauffeurs de VTC, surtout dans les aéroports ; réserver dans l’application officielle, attendre dans un endroit sûr, vérifier l’immatriculation et le chauffeur ; vols intérieurs possibles avec une pièce d’identité avec photo ou un procès-verbal de police après un vol de passeport ; permis britannique de type carte, permis international de 1968 pour les permis papier, permis brésilien après 180 jours ; alcool au volant : jusqu’à 3 ans de prison ; car-jackings aux feux rouges et dans les tunnels ; itinéraires GPS et favelas."
-  },
-  {
-   "label": "FCDO britannique : risques régionaux",
-   "supports": "Vols à São Paulo autour de la gare de Luz, où se trouve la Cracolândia."
-  },
-  {
-   "label": "Affaires mondiales Canada : Brésil",
-   "supports": "Aéroport international de Rio : taxis agréés, VTC réputés ou transferts d’hôtel, éviter les transports en commun, surtout les bus ; vols à la tire dans le métro ; vols et violences dans les bus urbains de Rio ; bus interurbains généralement fiables avec une compagnie réputée, accidents de bus réguliers ; taxis enregistrés à plaques rouges et à compteur, taxis de Rio jaunes à bande bleue ; éviter de payer par carte ; permis canadien valable 180 jours, avoir sur soi un permis international ; tolérance zéro pour l’alcool au volant, contrôles de police de jour comme de nuit ; état des routes ; avis pour la frontière du Paraguay dans un rayon de 20 km."
-  },
-  {
-   "label": "Secrétariat municipal des transports de Rio de Janeiro : résolution 3898 (copie Normas Brasil)",
-   "supports": "Barèmes des taxis prépayés en vigueur depuis le 11 janvier 2026 à Galeão, Santos Dumont, Jacarepaguá, Novo Rio et Píer Mauá, bon acheté au comptoir, péages en sus. Depuis Galeão : Botafogo R$101/120, Copacabana R$124/148 et R$122/145, Ipanema R$124/148, Novo Rio R$81/96, Santos Dumont R$90/106. Depuis Santos Dumont : Botafogo R$47/56, Copacabana R$56/66 et R$54/64, Ipanema R$68/80. Depuis Novo Rio : Botafogo R$45/53, Copacabana R$60/71 et R$63/74, Ipanema R$63/74."
-  },
-  {
-   "label": "Secrétariat municipal des transports de Rio de Janeiro : résolution 3893 (copie Normas Brasil)",
-   "supports": "Tarif de taxi II de 21 h à 6 h du lundi au samedi, et à toute heure les dimanches et jours fériés."
-  },
-  {
-   "label": "MetrôRio : tarifs et paiement",
-   "supports": "Tarif unique de R$7,90 sur les lignes 1, 2 et 4 (le décret 50.208 le maintient à partir du 12 avril 2026) ; cartes Visa, Mastercard et Elo sans contact et appareils NFC aux portillons ; carte Giro R$11,90 (R$4 de consigne, R$7,90 de crédit) ; billets à QR code."
-  },
-  {
-   "label": "MetrôRio : questions fréquentes",
-   "supports": "Les lignes 1, 2 et 4 circulent du lundi au samedi de 5 h à 0 h, les dimanches et jours fériés de 7 h à 23 h ; voitures réservées aux femmes toute la journée en vertu de la loi d’État 11.143 du 23 mars 2026, signalées en rose, la deuxième voiture en direction de la Zona Sul."
-  },
-  {
-   "label": "MetrôRio : lignes et stations",
-   "supports": "Ligne 1 du centre à Copacabana et General Osório en passant par Largo do Machado et Botafogo ; ligne 4 vers Leblon."
-  },
-  {
-   "label": "VLT Carioca",
-   "supports": "Tarif unique de R$5,00 ; lignes de Santos Dumont au centre."
-  },
-  {
-   "label": "Rio Ônibus (association des opérateurs de bus de Rio de Janeiro) : tarif",
-   "supports": "Tarif des bus municipaux : R$5,00."
-  },
-  {
-   "label": "Aéroport GRU : train",
-   "supports": "Gare Aeroporto–Guarulhos sur la ligne 13-Jade de la CPTM, reliée à Engenheiro Goulart à la ligne 12 (Tatuapé, Brás) et à l’express aéroport vers Luz ; du dimanche au vendredi de 4 h à 0 h, le samedi de 4 h à 1 h ; accès près du parking du terminal 1 ; transfert gratuit CPTM–T1–T3 et CPTM–T2."
-  },
-  {
-   "label": "Aéroport GRU : bus",
-   "supports": "Lignes d’Airport Bus Service vers Congonhas, Barra Funda, Tietê et le circuit des hôtels de l’avenida Paulista, depuis le terminal de bus du terminal 2 ; comptoirs et distributeurs automatiques."
-  },
-  {
-   "label": "Aéroport GRU : taxi",
-   "supports": "Guarucoop, la coopérative de taxis de Guarulhos titulaire de la concession exclusive de l’aéroport ; tarifs fixes, personnel bilingue, comptoirs dans les halls d’arrivée, 24 h sur 24."
-  },
-  {
-   "label": "Airport Bus Service : questions",
-   "supports": "Lignes Guarulhos – circuit des hôtels de l’avenida Paulista via República, Congonhas, Tietê, Barra Funda et Tatuapé ; billets en ligne, aux comptoirs ou auprès du chauffeur ; cartes de crédit et de débit acceptées sur toutes les lignes."
-  },
-  {
-   "label": "Aerom : actualité d’AeroGRU",
-   "supports": "People mover gratuit reliant la gare Aeroporto-Guarulhos aux trois terminaux ; environ 10 minutes de la gare au terminal 3."
-  },
-  {
-   "label": "Companhia Paulista de Trens Metropolitanos : arrêts de l’Expresso Aeroporto",
-   "supports": "Expresso Aeroporto au départ d’Aeroporto-Guarulhos, avec arrêts à Guarulhos-CECAP, Brás, Luz et Palmeiras-Barra Funda : toutes les heures de 5 h à 0 h en semaine, le samedi et les jours fériés, toutes les 30 minutes le dimanche."
-  },
-  {
-   "label": "Métro de São Paulo : billets",
-   "supports": "Billet unique à QR code R$5,40, un trajet, métro et CPTM ; vendu aux guichets, aux distributeurs, dans l’application TOP, par WhatsApp, Google Wallet et dans des commerces ; monnaie rendue jusqu’à R$20 aux guichets et R$10 aux distributeurs."
-  },
-  {
-   "label": "Métro de São Paulo : station Paraíso",
-   "supports": "Correspondance des lignes 1 et 2 ; ouverte de 4 h 40 à 0 h."
-  },
-  {
-   "label": "Métro de São Paulo : station Aeroporto de Congonhas",
-   "supports": "Station de la ligne 17-Ouro reliée à l’aéroport par un tunnel ; de 6 h à 22 h du lundi au samedi ; station suivante : Campo Belo."
-  },
-  {
-   "label": "Métro de São Paulo : ligne 17-Ouro",
-   "supports": "Monorail en exploitation transitoire du lundi au samedi de 6 h à 22 h ; stations dans l’ordre : Morumbi, Chucri Zaidan, Vila Cordeiro, Campo Belo, Vereador José Diniz, Brooklin Paulista, Aeroporto de Congonhas, Washington Luís."
-  },
-  {
-   "label": "Métro de São Paulo : station Campo Belo",
-   "supports": "Station de la ligne 17-Ouro avec correspondance vers la ligne 5-Lilás."
-  },
-  {
-   "label": "Métro de São Paulo : station Santa Cruz",
-   "supports": "Station de la ligne 1-Azul avec correspondance gratuite vers la ligne 5-Lilás."
-  },
-  {
-   "label": "Mairie de São Paulo : tarifs des taxis",
-   "supports": "Depuis le 11 août 2025 : prise en charge R$6,55, R$4,80 le km ; la bandeira 2 ajoute 30 % de 20 h à 6 h du lundi au samedi et toute la journée les dimanches et jours fériés."
-  },
-  {
-   "label": "Metrô Bahia : station Aeroporto",
-   "supports": "Navette gratuite entre l’aéroport et la station Aeroporto toutes les 10 minutes aux heures de pointe et toutes les 15 minutes sinon, 4 minutes jusqu’à la station ; tarif du métro R$4,10 payé à la station."
-  },
-  {
-   "label": "A Tarde : tarifs des taxis de Salvador (janvier 2026)",
-   "supports": "Prise en charge R$6,47, bandeira 1 R$3,23 le km, bandeira 2 R$4,52 le km."
-  },
-  {
-   "label": "Anavilhanas Jungle Lodge : tarifs 2027 (PDF)",
-   "supports": "Prise en charge à 8 h 30 dans les hôtels du centre ; aucun départ de Manaus après 16 h."
-  },
-  {
-   "label": "Amazon Brasil : Adventure Tour 3 jours, 2 nuits",
-   "supports": "Transfert à 7 h 45 jusqu’au port de Ceasa et hors-bord à travers la Rencontre des eaux."
-  },
-  {
-   "label": "Consórcio Fênix : bus 431 de l’aéroport",
-   "supports": "Aéroport–TICEN ; R$7,70 par QR code ou Pix, R$7,20 avec une carte touristique ; départs de l’aéroport en semaine de 6 h 47 à 0 h 01."
-  },
-  {
-   "label": "Consórcio Fênix : paiement du tarif",
-   "supports": "Les espèces ne sont plus acceptées à bord des bus municipaux."
-  },
-  {
-   "label": "Floripa Airport : comment venir",
-   "supports": "Station de taxis ouverte 24 h sur 24 ; points de prise en charge Uber signalisés."
-  },
-  {
-   "label": "Urbia+Cataratas : informations générales",
-   "supports": "Ligne de bus 120 Parque Nacional–Aeroporto, du terminal urbain (TTU) au parc."
-  },
-  {
-   "label": "Gouvernement argentin : centre frontalier d’Iguazú",
-   "supports": "Pont Tancredo Neves entre Puerto Iguazú et Foz do Iguaçu ; véhicules particuliers 24 h sur 24 ; autocars longue distance."
-  },
-  {
-   "label": "Jaguar Experience : questions fréquentes",
-   "supports": "Vol vers Cuiabá (CGB) ; prise en charge à l’aéroport ou dans un hôtel de Cuiabá."
-  },
-  {
-   "label": "Pantanal Discovery : circuit Jungle Lodge",
-   "supports": "Prise en charge partagée quotidienne à 8 h 30 à Campo Grande ; transfert privé recommandé pour les arrivées après 9 h."
-  },
-  {
-   "label": "ICMBio : Plano de Uso Público, PARNA dos Lençóis Maranhenses (2022)",
-   "supports": "São Luís est l’aéroport commercial le plus proche, à environ 3 h 30 sur routes goudronnées selon la porte d’entrée."
-  },
-  {
-   "label": "Enjoy Maranhão : comment aller à Atins",
-   "supports": "São Luís–Barreirinhas en transfert privé, transfert partagé ou bus régulier."
-  },
-  {
-   "label": "ICMBio : comment aller à Paraty",
-   "supports": "Environ 240 km de Rio par la BR-101 via Mangaratiba et Angra dos Reis, et 300 km de São Paulo ; autocars réguliers depuis les deux villes."
-  },
-  {
-   "label": "Costa Verde Transportes : lignes et horaires",
-   "supports": "Rio–Paraty : départs de Rio à 4 h, 5 h 15, 7 h, 8 h, 9 h, 11 h, 12 h, 14 h, 16 h, 18 h, 20 h et 21 h ; de Paraty douze par jour, de 2 h 20 à 21 h 30."
-  },
-  {
-   "label": "Costa Verde Transportes : tarifs",
-   "supports": "Rio x Parati R$79,20 avec la taxe d’embarquement ; R$143,45 l’aller-retour dans la même transaction ; vente aux gares routières et sur le site."
+   "label": "Jaé",
+   "supports": "Les réductions en correspondance nécessitent la carte noire ou l’application Jaé. La carte occasionnelle ne donne pas accès à la tarification municipale combinée."
   },
   {
    "label": "Reunidas Paulista",
-   "supports": "Tarifs à partir de R$104,94 de São Paulo à Paraty et de R$100,13 au retour."
+   "supports": "Prix d’appel promotionnels São Paulo–Paraty distincts pour chaque sens et réservation selon la date."
   },
   {
-   "label": "ANTT : droits et devoirs des passagers (brochure 2021)",
-   "supports": "Autocars interétatiques : jusqu’à 30 kg gratuits en soute (300 dm³, dimension maximale 1 m), jusqu’à 5 kg sur la galerie, reçus pour les bagages enregistrés ; les étrangers s’identifient avec un passeport ; billets en vente au moins 30 jours ouvrables avant le voyage."
-  },
-  {
-   "label": "Code de la route brésilien (loi 9.503), Planalto",
-   "supports": "Art. 165 : conduite sous l’emprise de l’alcool, infraction très grave, amende multipliée par dix et suspension de 12 mois ; art. 258 : infraction très grave R$293,47."
-  },
-  {
-   "label": "Embratur : Rio de Janeiro",
-   "supports": "Aéroports : Santos Dumont à environ 2 km et Galeão à environ 20 km de la ville."
-  },
-  {
-   "label": "Embratur : São Paulo",
-   "supports": "Aéroports : Congonhas à environ 10 km et Guarulhos à environ 25 km de la ville."
-  },
-  {
-   "label": "Airport Bus Service : Guarulhos – Congonhas",
-   "supports": "Départs quotidiens avec embarquement aux terminaux 2 et 3 ; durée moyenne 1 h 10 ; tarifs à partir de R$39,90 ; départs affichés à partir de R$50,75."
-  },
-  {
-   "label": "Airport Bus Service : Guarulhos – rua da Consolação",
-   "supports": "Départs quotidiens avec embarquement aux terminaux 2 et 3 ; durée moyenne 1 h 20 ; tarifs à partir de R$39,90."
-  },
-  {
-   "label": "Guarucoop",
-   "supports": "Service officiel de taxis de l’aéroport de Guarulhos, 24 h sur 24, comptoirs dans les arrivées des terminaux 1, 2 et 3 ; paiement par carte de crédit ou de débit ; prix fixes, aucun barème publié."
-  },
-  {
-   "label": "Viação 1001",
-   "supports": "Offre São Paulo (Tietê) – Rio de Janeiro (Novo Rio) : R$129,99 barré, R$89,99 en promotion (5 décembre 2026)."
+   "label": "GOV.UK — sécurité au Brésil",
+   "supports": "Précautions en taxi et en voiture réservée par application : ne pas héler de taxi dans la rue, guichets agréés à l’aéroport, application officielle, vérification de l’immatriculation et du chauffeur."
   }
  ],
  "airport": {
@@ -387,16 +142,16 @@
  },
  "photos": {
   "transport-brazil-1": {
-   "alt": "Train le long du quai de la gare Aeroporto–Guarulhos",
-   "caption": "Train le long du quai de la gare Aeroporto–Guarulhos."
+   "alt": "Train à quai à la gare Aeroporto–Guarulhos",
+   "caption": "Train à quai à la gare Aeroporto–Guarulhos."
   },
   "transport-brazil-2": {
-   "alt": "Bus du terminal de l’aéroport devant la gare Aeroporto–Guarulhos",
-   "caption": "Bus du terminal de l’aéroport devant la gare Aeroporto–Guarulhos."
+   "alt": "Bus des terminaux de l’aéroport devant la gare Aeroporto–Guarulhos",
+   "caption": "Bus des terminaux de l’aéroport devant la gare Aeroporto–Guarulhos."
   },
   "transport-brazil-3": {
-   "alt": "Trains sous le toit voûté de la gare de Luz",
-   "caption": "Trains sous le toit voûté de la gare de Luz."
+   "alt": "Trains sous la toiture voûtée de la gare de Luz",
+   "caption": "Trains sous la toiture voûtée de la gare de Luz."
   },
   "transport-brazil-4": {
    "alt": "Hall couvert d’une station du métro de Rio",
@@ -404,8 +159,10 @@
   }
  },
  "review": {
-  "status": "translated",
-  "translatedAt": "2026-12-05",
-  "translator": "Claude (Sonnet 5.5)"
+  "status": "published",
+  "translatedAt": "2026-11-30",
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-11-30",
+  "publishedAt": "2026-11-30"
  }
 }
