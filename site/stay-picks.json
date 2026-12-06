@@ -1,0 +1,439 @@
+{
+  "_note": "Yuki, 6 December 2026: a destination guide also shows the named hotels that the country's where-to-stay guide picked for the same place, with Stay22 buttons, after its own stay box, and the first district's hotels become its Quick picks. Key: country/destination slug. Value: the slug of a guide with named hotels (a where-to-stay or trip-cost guide; country/slug for another country's) and the English names of its hotelBases districts (at most two). Read by site/generate.py; tools/test_hotel_links.py checks every entry resolves.",
+  "argentina/bariloche": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Central Bariloche"
+    ]
+  },
+  "argentina/buenos-aires": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Palermo",
+      "San Telmo"
+    ]
+  },
+  "argentina/el-calafate": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "El Calafate"
+    ]
+  },
+  "argentina/el-chalten": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "El Chaltén"
+    ]
+  },
+  "argentina/mendoza": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Central Mendoza"
+    ]
+  },
+  "argentina/puerto-iguazu": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Puerto Iguazú"
+    ]
+  },
+  "argentina/salta-and-jujuy": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Central Salta"
+    ]
+  },
+  "argentina/ushuaia": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Central Ushuaia"
+    ]
+  },
+  "bolivia/copacabana-and-isla-del-sol": {
+    "guide": "where-to-stay-bolivia",
+    "bases": [
+      "Copacabana"
+    ]
+  },
+  "bolivia/la-paz": {
+    "guide": "where-to-stay-bolivia",
+    "bases": [
+      "La Paz historic centre",
+      "Sopocachi and Plaza Isabel La Católica"
+    ]
+  },
+  "bolivia/potosi": {
+    "guide": "where-to-stay-bolivia",
+    "bases": [
+      "Potosí historic centre"
+    ]
+  },
+  "bolivia/salar-de-uyuni": {
+    "guide": "where-to-stay-bolivia",
+    "bases": [
+      "Uyuni town"
+    ]
+  },
+  "bolivia/sucre": {
+    "guide": "where-to-stay-bolivia",
+    "bases": [
+      "Sucre historic centre"
+    ]
+  },
+  "brazil/foz-do-iguacu": {
+    "guide": "argentina/where-to-stay-argentina",
+    "bases": [
+      "Puerto Iguazú"
+    ]
+  },
+  "brazil/manaus": {
+    "guide": "where-to-stay-brazil",
+    "bases": [
+      "Centro, Manaus"
+    ]
+  },
+  "brazil/paraty": {
+    "guide": "where-to-stay-brazil",
+    "bases": [
+      "Paraty historic centre"
+    ]
+  },
+  "brazil/rio-de-janeiro": {
+    "guide": "where-to-stay-brazil",
+    "bases": [
+      "Copacabana",
+      "Botafogo"
+    ]
+  },
+  "brazil/salvador": {
+    "guide": "where-to-stay-brazil",
+    "bases": [
+      "Barra, Salvador"
+    ]
+  },
+  "brazil/sao-paulo": {
+    "guide": "where-to-stay-brazil",
+    "bases": [
+      "Paraíso"
+    ]
+  },
+  "chile/chiloe": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Castro, Chiloé"
+    ]
+  },
+  "chile/puerto-natales-and-torres-del-paine": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Central Puerto Natales"
+    ]
+  },
+  "chile/puerto-varas-and-frutillar": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Puerto Varas"
+    ]
+  },
+  "chile/rapa-nui": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Hanga Roa, Rapa Nui"
+    ]
+  },
+  "chile/san-pedro-de-atacama": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "San Pedro de Atacama village"
+    ]
+  },
+  "chile/santiago": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Lastarria and Bellas Artes",
+      "Providencia"
+    ]
+  },
+  "chile/valparaiso": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Cerro Alegre and Cerro Concepción"
+    ]
+  },
+  "colombia/bogota": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "La Candelaria, Bogotá",
+      "Usaquén, Bogotá"
+    ]
+  },
+  "colombia/cartagena": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "Walled city, Cartagena",
+      "Getsemaní, Cartagena"
+    ]
+  },
+  "colombia/medellin": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "El Poblado, Medellín",
+      "Laureles, Medellín"
+    ]
+  },
+  "colombia/salento-and-cocora": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "Salento"
+    ]
+  },
+  "colombia/san-andres": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "Town centre, San Andrés"
+    ]
+  },
+  "colombia/santa-marta": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "Historic centre, Santa Marta"
+    ]
+  },
+  "colombia/tayrona": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "Historic centre, Santa Marta"
+    ]
+  },
+  "costa-rica/corcovado-and-drake-bay": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "Drake Bay (Agujitas)"
+    ]
+  },
+  "costa-rica/la-fortuna-and-arenal": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "La Fortuna"
+    ]
+  },
+  "costa-rica/manuel-antonio": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "Manuel Antonio road"
+    ]
+  },
+  "costa-rica/monteverde": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "Santa Elena (Monteverde)"
+    ]
+  },
+  "costa-rica/puerto-viejo-and-cahuita": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "Puerto Viejo de Talamanca"
+    ]
+  },
+  "costa-rica/san-jose": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "San José: Paseo Colón and La Sabana",
+      "Alajuela, by the airport"
+    ]
+  },
+  "costa-rica/tortuguero": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "Tortuguero"
+    ]
+  },
+  "ecuador/banos": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Central Baños"
+    ]
+  },
+  "ecuador/cotopaxi-and-quilotoa": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Near Cotopaxi",
+      "Quilotoa Loop villages"
+    ]
+  },
+  "ecuador/cuenca": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Historic Cuenca"
+    ]
+  },
+  "ecuador/galapagos": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Puerto Ayora, Santa Cruz",
+      "Puerto Baquerizo Moreno, San Cristóbal"
+    ]
+  },
+  "ecuador/otavalo": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Central Otavalo"
+    ]
+  },
+  "ecuador/quito": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Quito: historic centre",
+      "Quito: La Carolina"
+    ]
+  },
+  "guatemala/antigua-guatemala": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Antigua"
+    ]
+  },
+  "guatemala/chichicastenango": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Chichicastenango"
+    ]
+  },
+  "guatemala/flores-and-tikal": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Flores island",
+      "Tikal National Park"
+    ]
+  },
+  "guatemala/lake-atitlan": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Panajachel",
+      "San Pedro La Laguna"
+    ]
+  },
+  "guatemala/semuc-champey": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Lanquín"
+    ]
+  },
+  "guatemala/volcano-hikes-near-antigua": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Antigua"
+    ]
+  },
+  "mexico/bacalar": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Bacalar · town and lagoon shore"
+    ]
+  },
+  "mexico/cancun": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Cancún · Hotel Zone"
+    ]
+  },
+  "mexico/chichen-itza-and-valladolid": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Valladolid · Centro"
+    ]
+  },
+  "mexico/merida": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Mérida · Centro"
+    ]
+  },
+  "mexico/mexico-city": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Mexico City · Roma Norte and Condesa"
+    ]
+  },
+  "mexico/oaxaca": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Oaxaca · Centro"
+    ]
+  },
+  "mexico/playa-del-carmen": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Playa del Carmen · Centro"
+    ]
+  },
+  "mexico/tulum": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Tulum · Town and beach road"
+    ]
+  },
+  "panama/bocas-del-toro": {
+    "guide": "where-to-stay-panama",
+    "bases": [
+      "Bocas Town, Isla Colón"
+    ]
+  },
+  "panama/boquete": {
+    "guide": "where-to-stay-panama",
+    "bases": [
+      "Bajo Boquete"
+    ]
+  },
+  "panama/guna-yala-san-blas": {
+    "guide": "where-to-stay-panama",
+    "bases": [
+      "Guna Yala western islands"
+    ]
+  },
+  "panama/panama-canal": {
+    "guide": "where-to-stay-panama",
+    "bases": [
+      "Banking district, Panama City",
+      "El Cangrejo, Panama City"
+    ]
+  },
+  "panama/panama-city": {
+    "guide": "where-to-stay-panama",
+    "bases": [
+      "Banking district, Panama City",
+      "El Cangrejo, Panama City"
+    ]
+  },
+  "peru/arequipa": {
+    "guide": "peru-trip-cost",
+    "bases": [
+      "Arequipa"
+    ]
+  },
+  "peru/cusco": {
+    "guide": "peru-trip-cost",
+    "bases": [
+      "Cusco"
+    ]
+  },
+  "peru/lima": {
+    "guide": "where-to-stay-lima",
+    "bases": [
+      "Miraflores",
+      "Barranco"
+    ]
+  },
+  "peru/machu-picchu": {
+    "guide": "peru-trip-cost",
+    "bases": [
+      "Machu Picchu Pueblo"
+    ]
+  },
+  "peru/sacred-valley": {
+    "guide": "peru-trip-cost",
+    "bases": [
+      "Ollantaytambo"
+    ]
+  }
+}
