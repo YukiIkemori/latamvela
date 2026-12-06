@@ -1,114 +1,238 @@
 {
  "lang": "hu",
  "source": "money-costa-rica",
- "sourceModifiedAt": "2026-11-30",
- "name": "Pénzügyek Costa Ricában",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Pénz Costa Ricában",
  "province": "Costa Rica",
- "title": "Fizetés Costa Ricában: colón, dollár, parkjegyek és transzferek",
- "description": "Hasonlítsa össze a CRC- és USD-árakat, készüljön megfelelő fizetőeszközzel a parkba, ellenőrizze, mit fedez a transzferdíj, és ismerje a készpénz-bejelentés küszöbét.",
- "searchIntent": "Hasonlítsa össze a CRC- és USD-árakat, készüljön megfelelő fizetőeszközzel a parkba, ellenőrizze, mit fedez a transzferdíj, és ismerje a készpénz-bejelentés küszöbét.",
- "intro": "A nemzeti pénznem a Costa Rica-i colón. A ₡-jelű árak colónban, a US$-jelű viteldíjak amerikai dollárban értendők. A költségtervbe mindig az összeg mellé írja a pénznemet is. Könnyű összetéveszteni az egyszemélyes transzferdíjat az egész autóra vonatkozó taxiárral.",
- "answer": "Az idegenforgalmi központoktól távol étkezéshez és vásárláshoz legyen Önnél kis címletű colón. A nemzeti parkokhoz vigyen bankkártyát. A Manuel Antonióba látogató külföldi felnőtt **18,08 USD belépővel** számolhat, amelyet a SINAC hivatalos foglalási oldalán kártyával fizet ki. Az Arenal Vulkán Nemzeti Parkban a látogatás napján a jegypénztárnál kell a kártya.",
- "duration": "Előlegek fizetése előtt, a határon és a parklátogatások napján",
- "base": "Városok, üdülőhelyek, nemzeti parkok bejáratai és vidéki megállók",
- "season": "Minden megállóhoz az ott kért fizetőeszközt vigye.",
+ "title": "Pénz Costa Ricában: colónok, dollárok, kártyák és az árak",
+ "description": "A colón árfolyama, mely kártyák működnek a costa ricai ATM-eknél, ki fogad készpénzt vagy kártyát, busz- és parkárak, áfa és kiszolgálási díj, valamint a kiutazási adó.",
+ "searchIntent": "A colón árfolyama, mely kártyák működnek a costa ricai ATM-eknél, ki fogad készpénzt vagy kártyát, busz- és parkárak, áfa és kiszolgálási díj, valamint a kiutazási adó.",
+ "intro": "Costa Ricában egyszerre két pénznem járja. A colónban megadott árak ₡ jelet viselnek, a szállodák, transzferek és parki jegyek ára viszont gyakran amerikai dollárban szerepel, és dollárral az egész országban fizethet. Hogy mit adjon át, az attól függ, ki árul: a buszpénztár készpénzt kér, a nemzeti park kártyát, a transzfert pedig online kell kifizetni a nap előtt. Itt az árfolyam, a működő kártyák, hogy ki mit fogad el, és mennyibe kerülnek a dolgok a klasszikus útvonalon.",
+ "answer": "Vigyen magával egy Visa vagy Mastercard hitelkártyát és egy tartalékot, valamint némi amerikai dollárt, és colónt vegyen fel banki ATM-ből. A nemzeti parkokban kártyával fizessen: az Arenal a bejáratnál **US$16,95**-öt kér, és készpénzt nem fogad, a Manuel Antonio pedig csak online árul jegyet. Buszra és kis kávézókra vigyen colónt: a Tracopa viteldíja San Joséból Manuel Antonióba a 27-es úton **₡6160**. A klasszikus útvonalon számoljon körülbelül US$130-ral naponta és fejenként, középkategóriában US$190-nel, kényelmes szinten US$310-nel.",
+ "duration": "Indulás előtt rendezze a kártyákat és szerezzen némi amerikai dollárt; a transzfereket és a Manuel Antonio-i jegyeket a nap előtt foglalja online",
+ "base": "Városok és üdülővárosok, nemzeti parkok bejáratai és vidéki megállók",
+ "season": "A nemzeti parkok augusztus 24-én, a Nemzeti Parkok Napján mindenkinek ingyenesek; a Manuel Antonio minden kedden zárva tart.",
  "keywords": [
-  "Pénzügyek Costa Ricában",
-  "Costa Rica-i utazás",
+  "Pénz Costa Ricában",
+  "Costa Rica utazás",
   "Fizetés Costa Ricában"
  ],
  "sections": [
   {
-   "title": "Dollár- és colónár összehasonlítása",
+   "title": "A colón, a bankjegyei és az árfolyam",
    "paragraphs": [
-    "Egy konkrét példához a Banco General táblázatában a Costa Rica-i jegybank 2026. november 29-i referenciaárfolyama dolláronként vételre 440,18 ₡, eladásra 447,41 ₡. Így 100 USD eladásáért 44 018 ₡ járna, míg 100 USD vásárlása 44 741 ₡-ba kerülne. A bank vagy pénzváltó saját ügyleti árfolyamot ad. Készpénzfelvételnél kérdezze meg a kibocsátó bank külföldi díját, és nézze meg, jelez-e helyi díjat az automata. A colón beszerzési költségéhez ezeket is adja hozzá.",
-    "Dollárban hirdetett szobánál vagy transzfernél az eredeti dollárösszeget tartsa nyilván, amíg megkapja a szolgáltató végleges árát. Colónos fizetésnél vesse össze a kártyaterminál összegét a számlával. Az [utazási költségterv](costa-rica/costa-rica-trip-cost) egy útvonalon árazza a szállást és a közlekedést."
+    "A colónt ₡-nak írják. A Banco Central de Costa Rica (BCCR) ₡1000, ₡2000, ₡5000, ₡10 000 és ₡20 000 értékű bankjegyeket, valamint ₡10, ₡25, ₡50, ₡100 és ₡500 értékű érméket bocsát ki. Az árak ezrekben járnak: a La Fortuna-i La Casona Los Rodríguez casadója, vagyis rizs, bab, főzőbanán, saláta és egy főétel gyümölcsitallal, ₡5500, ami egy ₡5000-es bankjegy és egy ₡500-as érme.",
+    "A BCCR minden nap közzétesz egy referencia-árfolyamot. 2026. december 1-jén ez dollaronként ₡439,39 vétel és ₡445,39 eladás volt, ezt használja a [költségkalauzunk](costa-rica/costa-rica-trip-cost); december 5-én ₡438,12 és ₡445,26 volt. Így ₡1000 valamivel kevesebb mint US$2,30, az US$100 pedig körülbelül ₡44 000. A bankja, az ATM és a kártyahálózat a saját árfolyamán vált át, és a saját díjait is hozzáadja.",
+    "A dollár a colón mellett kering: az amerikai dollárt és a nagy hitelkártyákat széles körben elfogadják, a transzfercégek pedig dollárban árazzák magukat: az Easy Ride viteldíjai amerikai dollárban vannak, ahogy a Volcano Travelé és a Green Roadé is. A buszok, taxik és a legtöbb étterem colónban árazza magát; a La Casona étlapja dollárértéket is feltüntet, ₡440-es árfolyamon számolva."
    ]
   },
   {
-   "title": "Készpénz és kártya más-más alkalomra",
+   "title": "Pénzváltás: bankok és engedélyezett irodák",
    "paragraphs": [
-    "Bankot vagy engedélyezett pénzváltót válasszon. Bankfióki ügyintézéshez eredeti, érvényes útlevelet vigyen. Vidéki megállóhoz az étkezésen túl a visszaútra is legyen elég colónja. Még este előtt vegyen fel pénzt, mert egyes automaták éjjel zárva vannak.",
-    "Bankban vagy jól megvilágított üzletben lévő automatát használjon. Takarja el a billentyűzetet, vizsgálja meg a kártyaolvasót, és a kasszánál tartsa szemmel a kártyáját. Kanada kártyás és ATM-es csalásokat jelez. A napi pénztárcától külön tartott tartalék kártyával szükség esetén kifizetheti a következő szállást vagy transzfert."
+    "Pénzt csak bankban és engedélyezett váltóirodában váltson, és vigye magával az útlevelét: a banki ügylethez az eredeti, érvényes útlevél kell, nem másolat vagy fénykép róla. Amerikai dollárt hozzon, ne más pénznemet: a kanadai dollárt például Costa Ricában rendkívül nehéz beváltani, az amerikai dollár viszont könnyen váltható.",
+    "A costa ricaiak a SINPE Móvillal fizetnek egymásnak, ami egy mobilszámhoz kapcsolt számlára küldött átutalás. Ahhoz abban a costa ricai bankban csatlakozik, ahol a számlája van, ezért a helyi számla nélküli látogató ugyanazt a számlát készpénzzel fizeti."
    ]
   },
   {
-   "title": "A parkba megfelelő kártyát vigyen",
+   "title": "Kártyák és ATM-ek: melyik kártya, melyik automata",
    "paragraphs": [
-    "Az Arenal Vulkán Nemzeti Park látogatóit a turisztikai hivatal az aznapi jegypénztárhoz irányítja, hitel- vagy betéti kártyával. Ott készpénzt nem fogadnak el. Manuel Antonio és Tortuguero a SINAC online foglalási rendszerét használja. Készítse elő a dátumot, időpontot vagy szektort, minden utas nevét és okmányát, a lakóhely vagy életkor szerinti kategóriát és a fizetőkártyát.",
-    "A SINAC szerint a parkjegy csak a belépést fedezi. Vezetőre, közlekedésre, felszerelésre vagy étkezésre külön számoljon. A foglalást a kártyás bizonylattal együtt őrizze meg. Kétszeri terhelés vagy foglalás nélkül terhelt kártya esetén a SINAC a kibocsátó bankhoz irányítja a kártyabirtokost a terhelés visszafordításáért."
+    "A hitelkártyákat általában elfogadják, az ATM-ből való felvételhez pedig négyjegyű PIN-kód kell. Egy hitelkártyával a costa ricai ATM-ből általában naponta legfeljebb körülbelül ₡200 000 vehető fel, vagy a bankjával megállapodott limit. A legtöbb costa ricai bank felmondta a Maestróval kötött szerződését, ezért egy Maestro bankkártyával általában nem vehető fel semmi. Hozzon egy Visa vagy Mastercard hitelkártyát, egy második kártyát, amelyet a napi pénztárcájától elkülönítve tart, valamint tartalékot colónban vagy dollárban.",
+    "Az ATM-ek az egész országban megtalálhatók, de némelyik 23:00-tól 05:00-ig zárva van, ezért nappal vegyen fel készpénzt, egy bankon vagy üzleten belüli automatánál. Étteremben a kártyájával menjen a pénztárhoz, és nézze végig a terhelést. A hitelkártyával a bankpénztárnál felvett készpénz-előleg automatikus tiltást válthat ki a kártyán, amelyet csak egy bankjának címzett telefonhívás old fel.",
+    "A Központi-völgyben egy érintésmentes Visa vagy Mastercard, a külföldi kártyák is, kifizeti a viteldíjat minden INCOFER elővárosi vonaton és egyre több városi buszon a központi bank SINPE-TP rendszerén keresztül. A [közlekedési útmutatónk](costa-rica/transport-costa-rica) felsorolja a távolsági buszpályaudvarokat."
    ]
   },
   {
-   "title": "A transzfer árát irányonként értelmezze",
+   "title": "Ki fogad készpénzt, és ki kártyát",
    "paragraphs": [
-    "Az Interbus közös transzfereit utasonként árazza. Feltételei szerint az adott szakasz díja egyirányú és tartalmazza az adót. Két fő oda-vissza útjához irányonként két ülés kell. Online fizetés előtt minden szakasznál ellenőrizze a tényleges szálláscímet.",
-    "Ha változik a terv, olvassa el az adott foglaláshoz tartozó lemondási feltételeket. Az Interbus a visszatéríthető kártyás összeget ugyanarra a kártyaszámlára utalja vissza. A visszaigazolás és az eredeti fizetőeszköz az út végéig maradjon elérhető."
+    "A transzfereket a nap előtt online kell kifizetni. Az Interbus nem fogad készpénzt, és minden foglalás kifizetését a szolgáltatás napja előtt megköveteli; a visszatérítés csak a fizető kártyára megy vissza, nagyjából 22–30 munkanappal azután, hogy a cég megkapja a visszatérítési adatokat. A Green Road a fizetés előtt megmutatja a területén kívüli címre vonatkozó pótdíjat, és időben történő lemondáskor 7% adminisztrációs díjat tart meg.",
+    "A távolsági buszok készpénzt kérnek. A Tracopa, amely Quepos és Manuel Antonio felé közlekedik, a pénztárainál csak készpénzt fogad, colónban vagy dollárban, és az első után minden további bőröndért ₡2000-et számol; a PASSER alkalmazása szolgáltatási díjjal árul helyeket. A városi buszra is tartson aprót: a Quepostól a Manuel Antonio-i strandokhoz közlekedő 653-as járat ₡420.",
+    "A nemzeti parkok kártyát kérnek. Az Arenal Vulkán Nemzeti Park a bejáratnál csak hitel- vagy bankkártyával árul jegyet. A Manuel Antonio csak online árul jegyet a SINAC-on, a parkszolgálaton keresztül, ahol egy felhasználó naponta egy tranzakciót indíthat legfeljebb hat jegyre; készítse elő a dátumot és a belépési időpontot, minden látogató nevét és útlevélszámát, valamint a kártyát. Az online rendszeren kívüli parkok a jegypénztárukban hitel- vagy bankkártyát fogadnak, banki átutalást nem, kivéve a Corcovado Nemzeti Parkot és az Isla del Caño-t, amelyeket e-mailben foglal a SINAC-nál, majd banki befizetési igazolással fizet.",
+    "A parki jegy csak a belépést fedezi; a vezetőket, a közlekedést, a felszerelést és az ételt külön kell megvenni. A SINAC felhőzetért vagy esőért semmit nem térít vissza, és ha a kártyáját kétszer vagy foglalás nélkül terhelték, kérjen visszaterhelést a kártyát kibocsátó banktól. Augusztus 24-én, a Nemzeti Parkok Napján minden látogató ingyen léphet be.",
+    "A magánrezervátumok maguk szabják meg a feltételeiket. A Monteverde Conservation League, amely a Bajo del Tigrét működteti, az irodáiban készpénzt, Visát vagy Mastercardot fogad, online pedig Visát vagy Mastercardot, és áfa nélkül adja meg a díjait."
    ]
   },
   {
-   "title": "Mennyit hagyjon az étteremben?",
+   "title": "Mennyibe kerülnek a dolgok a klasszikus útvonalon",
    "paragraphs": [
-    "Az éttermi számlákon 13% áfa és 10% felszolgálási díj szerepel. Mielőtt pénzt hagy az asztalon, nézze meg a végösszeget. A további borravaló az Ön döntése."
+    "A San Joséból La Fortunába, Monteverdébe és Manuel Antonióba vezető útvonal főbb tételeinek ára:",
+    "| Tétel | Ár | Megjegyzés |\n|---|---|---|\n| Narancssárga repülőtéri taxi | ₡750, majd km-enként ₡750 | ARESEP-tarifa 2026. október 27-től |\n| Piros városi taxi | ₡870, majd km-enként ₡870 | ARESEP-tarifa 2026. október 27-től |\n| Közös transzfer, San José–La Fortuna | US$44-től | Volcano Travel, egy irányban |\n| Arenal-tavi kisbusz, hajó és kisbusz Monteverdébe | US$45 08:00-kor, US$50 14:00-kor | Green Road, díjakkal együtt |\n| Busz, San José–Manuel Antonio | ₡6160 | Tracopa, a 27-es úton |\n| Busz, Quepos–Manuel Antonio strandjai | ₡420 | 653-as járat |\n| 27-es út útdíja, autó | ₡190-től ₡750-ig fizetőkapunként | Globalvia, 2026. októberi tarifák |\n| Arenal Vulkán Nemzeti Park | US$16,95 | US$15 plusz 13% áfa, csak kártya |\n| La Fortuna-i vízesés | US$20 | ADIFORT, külföldi látogatók |\n| Bajo del Tigre éjszakai séta, Monteverde | US$30 plusz adó | Monteverde Conservation League |\n| Manuel Antonio Nemzeti Park | US$18,08 | online a SINAC-on keresztül |\n| Casado, La Casona Los Rodríguez, La Fortuna | ₡5500 | gyümölcsital, áfa és kiszolgálási díj benne |\n| Ebédidős casado, Rain Forest Café, La Fortuna | ₡3500 | 11:00–14:00, plusz 10% kiszolgálási díj |",
+    "Összeadva a [költségkalauz](costa-rica/costa-rica-trip-cost) ezen az útvonalon tíz napot körülbelül US$1350-re árazza személyenként takarékosan, US$1860-ra középkategóriában és US$3070-re kényelmes szinten, két fő osztozik egy szobán: ez körülbelül US$130, US$190 vagy US$310 naponta, vagy US$100, US$110 vagy US$150 naponta a szoba nélkül."
+   ]
+  },
+  {
+   "title": "Áfa, kiszolgálási díj és borravaló",
+   "paragraphs": [
+    "Costa Rica forgalmi adója, az áfa, 13%, az éttermek és szállodák pedig 10% kiszolgálási díjat számolnak hozzá. Mindkettőnek a végső árban kell szerepelnie, és a többlet borravaló, ha a kiszolgálás kivételes volt, az Ön döntése. Az étlapok azonban eltérnek: a La Casona Los Rodríguez az árakat áfával és kiszolgálási díjjal együtt tünteti fel, a Rain Forest Café árai a 10% kiszolgálási díjat nem tartalmazzák, a manuel antonioi Ronny’s Place pedig minden ételhez hozzáad 13% adót és 10% kiszolgálási díjat, így az ₡12 500-as egész sült pargo a számlán ₡15 375.",
+    "A jegyek ugyanígy oszlanak meg. Az Arenal US$15-os parki díját áfa előtt adják meg, ami US$16,95-öt jelent; a La Fortuna melletti Místico függőhídjai és a Monteverde Conservation League adó előtt adják meg az árat; a Green Road és az Interbus viteldíjai már tartalmazzák. Mielőtt egy napot összead, olvassa el az egyes árak alatti sort."
+   ]
+  },
+  {
+   "title": "Elutazás: kiutazási adó és a készpénz bejelentése",
+   "paragraphs": [
+    "Az US$29-os légi kiutazási adó a legtöbb repülőjegy árában benne van. Ha az Ön jegyében nincs benne, személyenként US$29-t fizet a repülőtéren, dollárban vagy colónban, vagy hitel- vagy bankkártyával. A szárazföldi kiutazás személyenként US$8, amelyet a Banco de Costa Rica dollárban vagy colónban szed be a szárazföldi határátkelőhelyeken lévő kioszkjaiban, vagy előzetesen a weboldalán Visával vagy Mastercarddal; a [beutazási útmutatóban](costa-rica/entry-costa-rica) a határátkelők is szerepelnek.",
+    "A US$10 000 vagy annál nagyobb értékű készpénzt és értékpapírt, minden pénznemet együtt számolva, a beutazáskor és a kiutazáskor be kell jelenteni: szóljon a bevándorlási tisztnek, írja alá a nyilatkozatot, és adja át az eredetit a vámnak."
+   ]
+  },
+  {
+   "title": "Kórházi számlák és bérautó-letét",
+   "paragraphs": [
+    "A kórházak általában a kezelés előtt kérnek fizetést, készpénzben vagy olykor kártyával, a magánmentők pedig, a helikopteres szállítást is beleértve, előre, ezért tartson egy olyan kártyát, amelyen van keret az első számlára. Az [egészségügyi és biztonsági útmutatónk](costa-rica/health-and-safety-costa-rica) felsorolja a kórházakat és a megvásárlandó biztosítást.",
+    "A bérautó többet köt le. Az Adobe Rent a Car csak kártyás fizetést fogad, és US$1000 letétet zárol a főbérlő nevére szóló, fizikai hitelkártyán; a bankkártya, a készpénz és a telefonos pénztárca nem számít. Az ütközési kárelengedés (loss damage waiver) a bérlő saját részét az autó sérüléséből US$1130-ra korlátozza. Ezeket a zárolásokat adja hozzá a transzferek és a parki díjak összegéhez, amikor beállítja az utazáskor használt kártya limitjét."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Minden látnivalónál elfogadnak dollárbankjegyet?",
-   "a": "Nem. Az Arenal hivatalos parki pénztára kártyát fogad el. Kisebb árusokhoz tartson colónt, és indulás előtt ellenőrizze az adott látványosság fizetési feltételeit."
+   "q": "Fizethetek amerikai dollárral Costa Ricában?",
+   "a": "Igen, sok helyen: a dollárt széles körben elfogadják, a transzferek és a parkok pedig dollárban árazzák magukat. A buszok, taxik és a legtöbb étterem colónban árazza magát, a Tracopa buszpénztárai pedig készpénzben bármelyiket elfogadják, ezért vigyen mindkettőből."
   },
   {
-   "q": "Mi történik, ha megterhelték a kártyámat, de nincs parkfoglalásom?",
-   "a": "Mentse el a tranzakció adatait. A SINAC hivatalos foglalási tájékoztatója szerint ilyenkor a kártyakibocsátótól kell kérnie a terhelés visszafordítását."
+   "q": "Működik a bankkártyám a costa ricai ATM-eknél?",
+   "a": "Maestro kártyával nem: a legtöbb costa ricai bank felhagyott a Maestróval. Egy Visa vagy Mastercard hitelkártyával általában naponta legfeljebb körülbelül ₡200 000 vehető fel, négyjegyű PIN-kóddal."
   },
   {
-   "q": "Hol fizetem a kiutazási adót, ha nincs a repülőjegyben?",
-   "a": "Először nézze meg a jegy bizonylatát. Ha a légitársaság kihagyta a fejenkénti 29 USD légi kiutazási adót, számoljon vele a reptéren. Colónnal, amerikai dollárral, hitel- vagy betéti kártyával fizethet."
+   "q": "Benne van a borravaló az éttermi számlában?",
+   "a": "Általában igen. A 10% kiszolgálási díj a 13% áfával együtt kerül a számlára, és mindkettőnek a végső ár részének kell lennie; egyes étlapok, például a manuel antonioi Ronny’s Placeé, az ár alatt adják hozzá őket. Bármi további az Ön döntése."
   },
   {
-   "q": "Be kell jelentenem a készpénzt vagy az értékpapírokat a határon?",
-   "a": "Adja össze az összes pénznemben tartott értéket. Pontosan 10 000 USD ellenértéktől be- és kilépéskor is szóljon a határhatóságnak, írja alá a nyilatkozatot, és adja át eredetijét a vámnak. A [beutazási útmutató](costa-rica/entry-costa-rica) az utazáshoz külön szükséges fedezetigazolást is ismerteti."
+   "q": "Mennyi pénzzel számoljak naponta?",
+   "a": "A klasszikus útvonalon a [költségkalauz](costa-rica/costa-rica-trip-cost) szerint körülbelül US$130 naponta és fejenként takarékosan, US$190 középkategóriában és US$310 kényelmes szinten, két fő osztozik egy szobán."
+  },
+  {
+   "q": "Mennyi az ₡1000 amerikai dollárban?",
+   "a": "Valamivel kevesebb mint US$2,30 a központi bank 2026. december 1-jei, dollaronként ₡439,39-os referencia-árfolyamán; az US$100 körülbelül ₡44 000."
+  },
+  {
+   "q": "A repülőtéren fizetem a kiutazási adót?",
+   "a": "Csak akkor, ha a repülőjegye nem tartalmazza; a legtöbb tartalmazza az US$29-t. Akkor a repülőtéren fizeti meg dollárban vagy colónban, vagy kártyával. A szárazföldi kiutazás US$8, amelyet egy Banco de Costa Rica kioszknál vagy online fizet."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Costa Rica-i Turisztikai Hivatal · utazási és biztonsági tanácsok",
-   "supports": "Colón és dollár elfogadása, banki azonosítás, éttermi adók és borravaló, ATM-nyitvatartás és külön reptéri kiutazási díj."
+   "label": "Costa Rica-i Turisztikai Hivatal · utazási és biztonsági tippek",
+   "supports": "Az amerikai dollárt és a nagy hitelkártyákat széles körben elfogadják; váltás csak bankokban és engedélyezett irodákban; eredeti útlevél a banki ügyletekhez; egyes ATM-ek 23:00–05:00 között zárva; a 13% áfa és a 10% kiszolgálási díj az éttermekben és szállodákban benne van a végső árban, további borravaló nem kötelező; az US$29 kiutazási adót dollárban, colónban vagy kártyával kell fizetni, ha nincs a jegyben."
   },
   {
-   "label": "Banco General Costa Rica · korábbi árfolyamok",
-   "supports": "A BCCR vételi és eladási referenciaárfolyamai, köztük a 2026. november 29-i adatok."
+   "label": "Banco General Costa Rica · történelmi árfolyamok",
+   "supports": "BCCR referencia-árfolyamok: ₡439,39 vétel és ₡445,39 eladás 2026. december 1-jén; ₡438,12 és ₡445,26 2026. december 5-én."
   },
   {
-   "label": "Kanada kormánya · Costa Rica-i utazási tanácsok",
-   "supports": "Óvintézkedések automatáknál és a kártya kereskedőnek való átadásakor."
+   "label": "Kanada kormánya · Costa Rica utazási tanácsok",
+   "supports": "A hitelkártyákat általában elfogadják; a kanadai dollárt rendkívül nehéz beváltani, az amerikai dollárt könnyebb; négyjegyű PIN a felvételhez; óvintézkedések ATM- és kártyacsalás ellen; magánkórházak főként San Joséban, drágák, előre fizetés; biztosítás orvosi evakuálással."
   },
   {
-   "label": "Costa Rica-i Turisztikai Hivatal · látogatói kérdések az Arenal Nemzeti Parkról",
-   "supports": "Az Arenal Vulkán Nemzeti Park pénztára és kizárólag kártyás fizetés belépéskor."
+   "label": "Costa Rica-i Turisztikai Hivatal · Arenal Nemzeti Park látogatói kérdések",
+   "supports": "Jegyek a park bejáratánál csak hitel- vagy bankkártyával; készpénz nem."
   },
   {
-   "label": "SINAC · hivatalos foglalási és fizetési tájékoztató",
-   "supports": "Manuel Antonio és Tortuguero online foglalása, látogatói és fizetési adatok, csak belépést fedező díj, valamint duplikált vagy foglalás nélküli terhelés kezelése."
+   "label": "SINAC · hivatalos foglalási és fizetési útmutató",
+   "supports": "Online foglalás a Manuel Antonióhoz (naponta egy tranzakció, legfeljebb hat jegy); csak belépő; időjárás miatt nincs visszatérítés; visszaterhelés a kibocsátó bankon át kétszeri terhelés esetén; az online rendszeren kívüli parkok a jegypénztárban kártyát fogadnak; Corcovado és Isla del Caño e-mailes foglalással és banki befizetési igazolással; augusztus 24-én mindenkinek ingyenes a belépés."
   },
   {
-   "label": "Interbus · utazási feltételek",
-   "supports": "Online kártyás fizetés, adót tartalmazó egyirányú díj és visszatérítés az eredeti kártyára a jogosult foglalásoknál."
+   "label": "Interbus · szállítási feltételek",
+   "supports": "Online kártyás fizetés; egyirányú viteldíj adóval együtt; hitelkártyás visszatérítés csak a kártyára, körülbelül 22–30 munkanap alatt."
   },
   {
-   "label": "Interbus · kérdések a közös transzferekről",
-   "supports": "A közös transzfer menetrend szerint jár, díja utasonként értendő."
+   "label": "Interbus · közös transzfer kérdések",
+   "supports": "Készpénz nem; a foglalásokat a szolgáltatás napja előtt ki kell fizetni."
   },
   {
-   "label": "Costa Rica-i jogi információs rendszer · 4. cikk, készpénzbejelentés",
-   "supports": "A 4. cikk meghatározza a 10 000 USD-től érvényes küszöböt, a készpénz és értékpapírok összeadását, a határhatósági nyomtatványt és annak átadását a vámnak."
+   "label": "Costa Rica-i jogi információs rendszer · 4. cikk, készpénz bejelentése",
+   "supports": "A 4. cikk adja meg az US$10 000-es küszöböt (azt is beleértve), a készpénz és az értékpapír összeadását, a bevándorlási nyomtatványt és a vámnak történő átadást."
   },
   {
-   "label": "Costa Rica-i Turisztikai Hivatal · kérdések a Manuel Antonio park látogatásáról",
-   "supports": "A turisztikai hivatal belépődíja külföldi felnőtteknek. Az online kártyás fizetést a SINAC kezeli."
+   "label": "Costa Rica-i Turisztikai Hivatal · Manuel Antonio park látogatói kérdések",
+   "supports": "US$18,08 külföldieknek; jegyek csak online. Minden kedden zárva."
+  },
+  {
+   "label": "Banco Central de Costa Rica · bankjegyek és érmék",
+   "supports": "₡1000, ₡2000, ₡5000, ₡10 000 és ₡20 000 értékű bankjegyek; ₡10, ₡25, ₡50, ₡100 és ₡500 értékű érmék."
+  },
+  {
+   "label": "Banco Central de Costa Rica · SINPE Móvil",
+   "supports": "Átutalások mobilszámhoz kapcsolt számlákra a nemzeti pénzügyi rendszer felhasználóinak; csatlakozás a számlát vezető pénzügyi intézményen keresztül."
+  },
+  {
+   "label": "Banco Central de Costa Rica · érintésmentes viteldíj (SINPE-TP)",
+   "supports": "Érintésmentes Visa és Mastercard kártyák, hazai és külföldi, minden INCOFER vonatjáraton és egyre több buszjáraton."
+  },
+  {
+   "label": "Német Külügyminisztérium · Costa Rica utazási és biztonsági tanácsok",
+   "supports": "USD-fizetés lehetséges és az egész országban szokásos; hitelkártyás ATM-felvétel naponta legfeljebb körülbelül ₡200 000 vagy a bank limitje; a legtöbb bank felmondta a Maestro-szerződést; a pénztárnál felvett készpénz-előleg letilthatja a kártyát; alternatívaként vigyen colónt vagy USD-t; részesítse előnyben a készpénz nélküli fizetést és csak a napi készpénzt; a kártyával menjen a pénztárhoz; az orvosi költségeket helyben kell fizetni készpénzzel vagy esetleg kártyával, a sürgősségi betegeket költségfedezet nélkül elutasítják, a magánmentőket és helikopteres szállítást előre kell fizetni."
+  },
+  {
+   "label": "Easy Ride · San José repülőtéri transzfer",
+   "supports": "Az árak amerikai dollárban vannak."
+  },
+  {
+   "label": "Volcano Travel · San José–La Fortuna",
+   "supports": "Közös transzfer felnőttenként US$44-től, egy irányban."
+  },
+  {
+   "label": "Green Road · Arenal-tavi átkelés",
+   "supports": "Közös átkelés US$45 08:00-kor és US$50 14:00-kor, kötelező díjakkal együtt; a területen kívüli pótdíjat fizetés előtt megmutatja; 7% adminisztrációs lemondási díj."
+  },
+  {
+   "label": "Tracopa · gyakori kérdések",
+   "supports": "Csak készpénz a pénztárnál, colónban vagy dollárban; egy bőrönd ingyenes, minden további darab ₡2000."
+  },
+  {
+   "label": "Tracopa · kezdőlap",
+   "supports": "Jegyek a PASSER alkalmazáson keresztül, amely szolgáltatási díjat számol."
+  },
+  {
+   "label": "ARESEP · buszjegyárak nyilvántartása",
+   "supports": "Rendes viteldíjak 2026. október 28-tól: San José–Playas de Manuel Antonio ₡6160 (Tracopa); 653-as járat Quepos–Playas de Manuel Antonio ₡420."
+  },
+  {
+   "label": "ARESEP · repülőtéri taxitarifa",
+   "supports": "Repülőtéri (narancssárga) szedán taxik: ₡750 alapdíj és ₡750 kilométerenként, 2026. október 27-től."
+  },
+  {
+   "label": "ARESEP · piros taxi tarifa",
+   "supports": "Piros szedán taxik: ₡870 alapdíj és ₡870 kilométerenként, 2026. október 27-től."
+  },
+  {
+   "label": "Globalvia Ruta 27 · útdíjtarifák",
+   "supports": "Tarifák 2026 októberétől: 1. osztály (személyautók) ₡190-től ₡750-ig fizetőkapunként."
+  },
+  {
+   "label": "Costa Rica-i Turisztikai Hivatal · vulkánok és Arenal tervezés",
+   "supports": "Arenal Vulkán Nemzeti Park külföldi felnőtt díja US$15 áfa előtt."
+  },
+  {
+   "label": "ADIFORT · La Fortuna-i vízesés kérdések",
+   "supports": "Külföldi látogatók US$20, hazaiak US$10."
+  },
+  {
+   "label": "Monteverde Conservation League · díjak és foglalások",
+   "supports": "Bajo del Tigre vezetett éjszakai séta US$30; a díjak nem tartalmazzák az adókat; fizetés készpénzzel vagy Visával vagy Mastercarddal az irodákban, vagy online Visával vagy Mastercarddal."
+  },
+  {
+   "label": "Místico Park · önálló bejárású függőhidak",
+   "supports": "Az önálló bejárású hidak ára plusz adók."
+  },
+  {
+   "label": "Casona Los Rodríguez · étlap",
+   "supports": "Casado tradicional ₡5500 natural itallal; az árak áfát és kiszolgálási díjat tartalmaznak; dollárérték ₡440-es referencia-árfolyamon."
+  },
+  {
+   "label": "Rain Forest Café La Fortuna · étlap",
+   "supports": "Casado ejecutivo ₡3500 11:00-tól 14:00-ig; az árak nem tartalmazzák a 10% kiszolgálási díjat."
+  },
+  {
+   "label": "Ronny’s Place · étlap",
+   "supports": "Egész sült vörös pargo ₡12 500; minden ár plusz 13% adó és 10% kiszolgálási díj."
+  },
+  {
+   "label": "A Banco de Costa Rica nyilatkozata a kiutazási adókról, a Delfino.cr tudósítása szerint (2025. március)",
+   "supports": "Szárazföldi kiutazási adó US$8, dollárban vagy colónban fizetendő a szárazföldi határátkelőhelyek BCR-kioszkjaiban, vagy online Visával vagy Mastercarddal."
+  },
+  {
+   "label": "Adobe Rent a Car · általános szerződési feltételek",
+   "supports": "Csak kártyás fizetés; US$1000 letét a főbérlő nevére szóló fizikai hitelkártyán, bankkártya, készpénz vagy telefonos pénztárca nem; az ütközési kárelengedés a bérlő részét US$1130-ra korlátozza."
   }
  ],
  "airport": {
@@ -116,27 +240,27 @@
  },
  "photos": {
   "money-costa-rica-1": {
-   "alt": "A Mercado Central bejárata festett felirattal és Costa Rica zászlajával",
+   "alt": "A Mercado Central bejárata festett felirattal és a costa ricai zászlóval",
    "caption": "A San José-i Mercado Central egyik bejárata."
   },
   "money-costa-rica-2": {
-   "alt": "Gyümölcsöt válogató vásárlók egy zsúfolt piaci pultnál",
-   "caption": "Vásárlás egy Costa Rica-i termelői piacon."
+   "alt": "Vásárlók gyümölcsöt válogatnak egy zsúfolt piaci standon",
+   "caption": "Vásárlás egy costa ricai feria del agricultoron."
   },
   "money-costa-rica-3": {
-   "alt": "Világos kőből épült bank magas íves ablakokkal a forgalmas járda mellett",
-   "caption": "Az egykori Banco Anglo épülete az Avenida Centralon, San Joséban."
+   "alt": "Világos kőből épült banképület magas íves ablakokkal egy forgalmas járda mellett",
+   "caption": "Az egykori Banco Anglo épülete az Avenida Centralon, San José."
   },
   "money-costa-rica-4": {
-   "alt": "Casado csirkével, salátával, babbal és tésztával",
-   "caption": "Casado a Soda Cristal kifőzdében, San José Mercado Central piacán."
+   "alt": "Casado tányér csirkével, salátával, babbal és tésztával",
+   "caption": "Casado a Soda Cristalban a San José-i Mercado Centralban."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

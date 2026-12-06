@@ -45,7 +45,7 @@ NON_MONEY_UNIT = re.compile(r'\s*(?:%|(?:km|cm|mm|m|kg|g|hours?|heures?|horas?|o
     r'Stunden?|horas?|Jahr(?:e[ns]?)?|jährig\w*|Tage?[ns]?|ans?|ann[oi]|años?|år(?:ig\w*)?|'
     r'jaar|jaren|jarig\w*|vuosi|vuotta|vuoden|[-\u2010-\u2011]?vuotia\w*|'
     r'rok(?:u|y)?|lat(?:a)?|let|let[ýáéí]\w*|anos?|év(?:es\w*|ig|nél)?|ani|'
-    r'oz|ml|GB|MB|Go|Mo|Gt|Mt|lit\w*|week\w*|viik\w*|gram\w*|kil[oó]m\w*|quil[oó]m\w*|'
+    r'oz|ml|GB|MB|Go|Mo|Gt|Mt|persone|personas|pessoas|personen|personer|persons?|people|osób|osoby|os\.|lit\w*|week\w*|viik\w*|gram\w*|kil[oó]m\w*|quil[oó]m\w*|'
     r'minu\w*|de\s+minu\w*|perc\w*|ór(?:a|á)\w*|vendég\w*|felnőtt\w*|gyermek\w*|tunt\w*|'
     r'odotusminu\w*|matkustaj\w*|passengers?|slices?|pieces?)\b)', re.I)
 SIZE_UNIT = re.compile(r'\s*(?:[-\u2010-\u2014](?:size|koko\w*)\b|(?:cm|kg|mm|g|gram\w*|km|minu\w*)\b)', re.I)
@@ -99,7 +99,7 @@ def number_context_text(text, lang='en'):
     text = re.sub(r'(?<![\d.,])([12]\d{3}),\s*(?=\d{1,3}(?:,\d{3})+(?!\d))',
                   r'\1; ', text)
     identifiers = re.compile(
-        r'\b(?:buses|bus|routes?|lines?|ages|nos?\.?)\s*'
+        r'\b(?:buses|bus|routes?|lines?|ages|(?-i:No\.?|Nos\.?|no\.|nos\.))\s*'
         r'(?P<ids>\d+(?:,\s*\d+)+)', re.I)
     def separate_identifiers(match):
         # A numbered monument followed by a grouped count has one list comma:
@@ -108,6 +108,9 @@ def number_context_text(text, lang='en'):
                 r',\s+\d{1,3}(?:,\d{3})+(?!\d)', match.group()):
             return re.sub(r',\s+(?=\d{1,3}(?:,\d{3})+(?!\d))',
                           '; ', match.group(), count=1)
+        # "Route 5, 1,050 km": only the list comma (followed by a space) separates; the grouped number keeps its commas.
+        if re.search(r',\s+\d{1,3}(?:,\d{3})+(?!\d)', match.group()):
+            return re.sub(r',\s+(?=\d{1,3}(?:,\d{3})+(?!\d))', '; ', match.group(), count=1)
         return match.group().replace(',', ';')
 
     text = identifiers.sub(separate_identifiers, text)
@@ -115,7 +118,7 @@ def number_context_text(text, lang='en'):
     # not a suffix-code amount: "(route 202, AED 80.75)".
     text = re.sub(
         r'(?i)\b((?:routes?|lines?|ligne|linea|l[ií]nea|linha|linie|linje|lijn|'
-        r'rute|linja|linia|linka|j[áa]rat|ruta|rut[ăa]|bus)\s+\d+)\s*,(?=\s*(?:'
+        r'rute|linja|linia|linka|j[áa]rat|ruta|rut[ăa]|bus)\s+\d+)\s*,(?=\s*(?:(?:and|or|y|e|et|und|og|och)\s+)?(?:'
         + CURRENCY.pattern + r'))', r'\1;', text)
     if lang != 'en':
         return text
@@ -149,6 +152,12 @@ def number_context_text(text, lang='en'):
         if re.match(r'\s*(?:km|m|ha|kg|g)\b', after, re.I) and re.search(
                 r'(?i:(?:\b(?:exit|gate|platform|terminal|factor)\s*|\b(?:founded|built|established)\s+in\s*|\d\s*h\s*|[A-Za-z]|:)\Z)',
                 before):
+            return match.group()
+        # A street or avenue number before a distance: "Rua Coropés 88, 800 m from the station" and
+        # "Calle 14, Avenida 8, 300 m south of the park" (capitalised name, then the number).
+        if not prefix and re.match(r'\s*(?:km|m)\b', after, re.I) and re.search(
+                r'(?:\b(?:Rua|Avenida|Av\.?|Calle|Calles|Carrera|Cra\.?|Jirón|Jr\.?|Paseo|Pasaje|Alameda|Rue|km|Street|St\.|Road|Avenue|Ave\.?)\s+'
+                r'(?:[A-ZÀ-Þ][\w\u00c0-\u024f.\'’-]*\s+)*|\bAvenida\s+\d+\s*,\s*[A-Za-z]+\s+|\b(?:Calles?|Avenidas?)\s+\d+\s+(?:and|y)\s+)\Z', before):
             return match.group()
         # The minutes of an "02 h 30" duration followed by a distance: "02 h 30, 112 km".
         if re.match(r'\s*(?:km|m)\b', after, re.I) and re.search(r'\d\s*h\s*\Z', before):
@@ -221,7 +230,7 @@ def _values(token, english):
 def _range_separator(text, lang):
     words = CONFIG['range_words'].get(lang, []) + CONFIG['list_words'].get(lang, [])
     # English source spelling may remain in a quoted operator's label.
-    alternatives = ['to', 'and', 'or', *words]
+    alternatives = ['to', 'and', 'or', 'bis zu', *words]
     if lang == 'es':
         alternatives.append('u')   # "o" becomes "u" before an /o/ sound: 1.000 u 800.
     if lang == 'nl':
@@ -249,6 +258,8 @@ def _range_separator(text, lang):
 
 
 def _non_money_unit(after, lang):
+    if lang == 'en' and re.match(r'\s*an\s+(?:hour|evening|entry|adult|extra)\b', after, re.I):
+        return False   # English "an hour", not the French/Spanish "an"/"años"
     return bool(NON_MONEY_UNIT.match(after)
         or lang == 'hu' and re.match(r'\s*(?:óra|órát|perc|percet|éves|év)\b', after, re.I)
         or lang == 'ro' and re.match(r'\s*(?:de\s+)?(?:minute|ore)\b', after, re.I))
@@ -299,7 +310,7 @@ def _non_money(number, text, lang):
         return True
     if _month_before(lang).search(before):
         return True
-    if re.search(r'\b(?:Level|Terminal|Line|Gates?|portes?|puertas?|Ausg(?:ang|änge(?:n)?)|utgang(?:er)?|Platform|buss?|autobus(?:u)?|autocarro|Phase|Fase|Faza|Fazele|aged|age)\s*\Z', before, re.I):
+    if re.search(r'\b(?:Level|Terminal|Line|Gates?|portes?|puertas?|Ausg(?:ang|änge(?:n)?)|utgang(?:er)?|Platform|buss?|autobus(?:u)?|autocarro|Phase|Fase|Faza|Fazele|aged|age|Routes?|Rutas?|Rutes?|Strecke|Highway|Autobahn|Ruta)\s*\Z', before, re.I):
         return True
     # A gate range immediately before a fare is still location information:
     # "between Gates 4 and 7, THB 50" / "entre les portes 4 et 7, THB 50".
@@ -348,6 +359,40 @@ def _non_money(number, text, lang):
         # suffix code as an age when it heads another amount: "under 10 USD 15".
         if not currency or re.match(r'[\s*+]*\d', following[currency.end():]):
             return True
+    # "ARS 80,000 over 13, ARS 40,000 ages 4-12": the 13 is an age limit when another priced item follows.
+    if re.search(r'\b(?:opptil|inntil|op\s+til|upp\s+till|até|máximo\s+de|hasta|jusqu[’\']à|höchstens|maximal|maksymalnie|nejvýše|legfeljebb|până\s+la|up\s+to|at\s+most|maximum|max\.?|bis\s+zu|fino\s+a|massimo\s+di|over|under|above|below|über|unter|ab|powyżej|poniżej|od|acima\s+de|abaixo\s+de|a\s+partir\s+de|'
+                 r'mais\s+de|menos\s+de|oltre|sopra|sotto|più\s+di|meno\s+di|plus\s+de|moins\s+de|boven|onder|'
+                 r'yli|alle|över|under|over|nad|pod|felett|alatt|peste|sub|más\s+de|menos\s+de)\s*\Z', before, re.I):
+        following = re.match(r'\s*[,;]?\s*(?:(?:and|or|und|oder|e|o|y|et|ou|og|och|en|ja|a)\s+)?', after)
+        currency = CURRENCY.match(after, following.end())
+        if currency and re.match(r'[\s*]*\d', after[currency.end():]):
+            return True
+    # "day 4, and MXN 6" / "dia 4" / "giorno 4": a small number after a day word is a day, not an amount;
+    # "crema del día 10.000 CLP" and "pół dnia 47 400 ARS" keep their prices (more than two digits).
+    if re.fullmatch(r'\d{1,2}', number.group()) and re.search(
+            r'\b(?:days?|Tag|dag|dzień|dnia|dia|día|jour|giorno|ziua|nap|päivä|den)\s*\Z', before, re.I):
+        return True
+    # "4½ - 6½ hours": a number with a fraction is a duration or count.
+    if re.match(r'[½¼¾]', after):
+        return True
+    # "in 2026, or ARS 94,500": a year after a preposition is not an amount.
+    if re.fullmatch(r'(?:19|20)\d\d', number.group()) and lang in ('no', 'da', 'sv') and re.search(r'\bi\s*\Z', before):
+        return True
+    if re.fullmatch(r'(?:19|20)\d\d', number.group()) and re.search(
+            r'\b(?:from|since|until|by|before|after|seit|depuis|desde|dal|od|in|en|im|em|nel|nella|w|roku|v|ve|på|år|în|im\s+Jahr|dans|ab|bis|od|do|desde|hasta|da)\s*\Z', before, re.I):
+        return True
+    # "Jimny 4x4 CLP 80,000": the second 4 of 4x4 is not a price.
+    if re.search(r'\d\s*[x×]\s*\Z', before):
+        return True
+    # "13-17: CLP 4,500, 0-12: free": age bands introduced by a colon
+    if re.match(r'\s*(?:[-\u2010-\u2014]\s*\d+\s*)?:\s', after):
+        return True
+    # "CLP 8,200, 13-17 CLP 4,500, 0-12 free": an age band beside a price or "free" is not itself an amount.
+    if re.match(r'\s*[-\u2010-\u2014]\s*\d+\s*(?:' + CURRENCY.pattern + r')[\s*]*\d', after) \
+            or (re.search(r'(?:^|[,;(]\s*)\d+\s*[-\u2010-\u2014]\s*\Z', before)
+                and re.match(r'\s*(?:' + CURRENCY.pattern + r')[\s*]*\d', after)) \
+            or re.match(r'\s*(?:[-\u2010-\u2014]\s*\d+\s*)?(?:free|gratis|gratuit[ao]?|kostenlos|frei|darmo|bezpłatnie|grátis|zdarma|ingyen\w*)\b', after, re.I):
+        return True
     # "Free under 3, and ¥200" introduces an age, not a shared yen price.
     if re.search(r'\bfree\s+(?:under|below)\s*\Z', before, re.I):
         return True
@@ -387,7 +432,7 @@ def _non_money(number, text, lang):
     # A comma can introduce the next overstay age/duration bracket rather than
     # another price: "VND 10,000,000, 30 to under 60 days ...".
     ro_range = r'la\s*|' if lang == 'ro' else ''
-    next_range = re.match(r'\s*(?:' + ro_range + r'[-\u2010-\u2014]|to\s+(?:under\s+)?|à\s*|a\s*|až\s*|tot\s*|til\s*)'
+    next_range = re.match(r'\s*[½¼¾]?\s*(?:' + ro_range + r'[-\u2010-\u2014]|to\s+(?:under\s+)?|à\s*|a\s*|až\s*|tot\s*|til\s*|bis\s+|do\s+|até\s+|aż\s+|ig\s+|asti\s+|till\s+|al\s+|până\s+la\s+)'
                           r'\s*\d+(?:[.,]\d+)?', after, re.I)
     return bool(next_range and _non_money_unit(after[next_range.end():], lang))
 
@@ -405,7 +450,7 @@ def _inventory(text, lang, english=False, allowed_words=None):
             # Gulf abbreviations are prices only beside an amount. QR also
             # appears in QR codes and as the Qatar Airways flight prefix.
             before, after = text[:token.start()], text[token.end():]
-            if token.group() == 'QR' and (re.match(r'[-\s]+codes?\b', after, re.I)
+            if token.group() == 'QR' and (re.match(r'[-\s]+(?:codes?|tickets?|passes?|cards?|payments?|billet\w*|bilet\w*|bilhete\w*|biglietto|billete|fahrkarte\w*|kaartje|biljett\w*|lippu\w*|jízdenk\w*|jegy\w*|kód\w*|kod\w*|código|codice)', after, re.I)
                                           or re.search(r'\bflights?\s*\Z', before, re.I)):
                 continue
             if not (re.match(r'[\s*]*\d', after) or re.search(r'\d[\s*]*\Z', before)):

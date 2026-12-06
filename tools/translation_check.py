@@ -87,10 +87,21 @@ def nums(s, end_punct=False, lang='en'):
     # Normalize its complete spelling, keeping incorrect values detectable.
     s = re.sub(r'(?<![\d.,])\d{1,2}(?:,\d{2})+,\d{3}(?!\d|,\d)',
                lambda m: m.group().replace(',', ''), s)
+    # Mixed separators: the last one is the decimal point, so "1,756.062" and "1 756,062" are 1756 and 062, not
+    # a thousands group followed by another group.
+    s = re.sub(r'(?<![\d.,])(\d{1,3})((?:[,.\u00a0\u202f\u2009\u2007 ]\d{3})+)([.,])(\d+)(?!\d)(?![.,]\d)',
+               lambda m: (m.group(1) + re.sub(r'[,.\u00a0\u202f\u2009\u2007 ]', '', m.group(2)) + '.' + m.group(4))
+               if m.group(3) not in m.group(2) else m.group(0), s)
+    # Italian "l'Ottocento" is the 19th century (the English check counts 19).
+    if lang == 'it':
+        s = re.sub(r'(?i)\b(Duecento|Trecento|Quattrocento|Cinquecento|Seicento|Settecento|Ottocento|Novecento)\b',
+                   lambda m: ' %d ' % {'duecento': 1200, 'trecento': 1300, 'quattrocento': 1400, 'cinquecento': 1500,
+                                       'seicento': 1600, 'settecento': 1700, 'ottocento': 1800,
+                                       'novecento': 1900}[m.group(1).lower()], s)
     # 6,982 = 6.982 = 6 982 = 6982 and 1,000,000 = 1.000.000 = 1 000 000 (one separator per number); after the
     # last group a decimal part with the other separator may follow (1,098.75 = 1.098,75 = 1098,75).
     end = r'(?!\d)(?!\2\d{3}(?!\d))(?![.,]\d{3}(?!\d))' + ('' if end_punct else r'(?![.,](?!\d))')
-    s = re.sub(r'(?<![\d.,])(\d{1,3})([,.\u00a0\u202f\u2009 ])(\d{3}(?:\2\d{3})*)' + end,
+    s = re.sub(r'(?<![\d.,])(\d{1,3})([,.\u00a0\u202f\u2009\u2007 ])(\d{3}(?:\2\d{3})*)' + end,
                lambda m: m.group(1) + m.group(3).replace(m.group(2), ''), s)
     found = [int(x) for x in re.findall(r'\d+', s)]
     found += [roman(x) for x in re.findall(r'(?<![A-Za-z])[XVI]{2,6}(?![a-z]{3})', s)]
@@ -487,7 +498,8 @@ def check(country, lang, slug):
         if not b.strip(): errs.append(f'{label}: empty'); continue
         # sources[].label quotes the publisher and the page title, kept in the page's own language (rules section 13)
         source_label = label.startswith('sources[') and label.endswith('.label')
-        if a == b and not source_label and (len(a) > 60 or not label.endswith(('.location', '.label', '.name'))) and len(a) > 25:
+        if a == b and not source_label and (len(a) > 60 or not label.endswith(('.location', '.label', '.name'))) and len(a) > 25 \
+                and not (len(a) <= 110 and ((re.search(r'\d', a) or re.search(r'[^\x00-\x7f]', a)) or len(a) <= 80) and not ENGLISH.search(a)):   # venue + street address + price
             if not is_approved_identity(identity_rows, label, a, b): errs.append(f'{label}: identical to English')
         if a.count('**') != b.count('**'): errs.append(f'{label}: bold markers {a.count("**")} vs {b.count("**")}')
         ta, tb = targets(a, only_valid=True), targets(b, only_valid=True)

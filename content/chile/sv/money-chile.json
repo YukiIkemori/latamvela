@@ -1,101 +1,256 @@
 {
  "lang": "sv",
  "source": "money-chile",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Pengar i Chile",
  "province": "Chile",
- "title": "Chilenska pesos, kort och kontanter: att betala på en resa i Chile",
- "description": "Läs ett chilenskt pris, skilj dollarreferensen från kortkursen och ha tillräckligt med tillgängliga pengar för nästa resa.",
- "searchIntent": "Läs ett chilenskt pris, skilj dollarreferensen från kortkursen och ha tillräckligt med tillgängliga pengar för nästa resa.",
- "intro": "Planera din flygplatstransfer i Santiago och resorna i staden var för sig. Ta med ett andra betalningsmedel för resten av resan.",
- "answer": "Priserna nedan är i chilenska pesos (CLP). Banco Central de Chile noterade CLP 1 037,91 per amerikansk dollar för den 27 november 2026. En butik eller ett växlingskontor kan ange en annan kurs.",
+ "title": "Pengar i Chile: pesos, kort, bankomater och vad du betalar kontant",
+ "description": "Betala rätt i Chile: peson och dess kurs, var kort fungerar, bankomater och växling, momsbefrielsen på hotell, vad saker kostar, dricks och kortbedrägerier.",
+ "searchIntent": "Förstå chilenska priser, betala med kort och kontanter på rätt ställen, undvik kortbedrägerier och slipp momsen på hotellrum.",
+ "intro": "Chile är ett av Sydamerikas dyrare länder, och det mesta går på kort: Metron i Santiago tar ett kontaktlöst bankkort vid spärren, och hotell, flyg, utflykter och parkbiljetter kan alla betalas online. Kontanter betyder fortfarande något i Valparaísos bergbanor, på små ställen utanför Santiago och överallt där mobilsignalen försvinner. Den här guiden förklarar hur du läser ett chilenskt pris, var du tar ut och växlar pengar, hur du undviker den 19-procentiga momsen på ditt rum och vad en dag kostar.",
+ "answer": "Chiles valuta är peson, som skrivs med tecknet **$**. Enligt Banco Centrals kurs den 1 december 2026 är **USD 1 = CLP 1 034,97**. Betala med kort nästan överallt, håll ett kontaktlöst Visa- eller Mastercard mot spärrarna på Metron och ta ut pesos från en bankomat inne i en bank under kontorstid. Ha lite kontanter för små butiker utanför Santiago och för platser utan mobilsignal, och betala ditt hotell i amerikanska dollar med ditt turistkort för att slippa momsen. På rutten Santiago och Atacama kostar en resa i mellanklassen ungefär **CLP 125 000** per person och dag med rummet.",
  "duration": "Före och under resan",
- "base": "Santiago och baserna längre fram på resan",
+ "base": "Santiago och baserna längre fram",
  "season": "Hela året",
  "keywords": [
-  "Pengar i Chile",
-  "Resor i Chile",
-  "Santiago och baserna längre fram på resan"
+  "pengar i Chile",
+  "chilensk peso",
+  "bankomater i Chile",
+  "dricks i Chile",
+  "moms för turister i Chile"
  ],
  "sections": [
   {
-   "title": "Läs pesobeloppet först",
+   "title": "Peson: sedlar, mynt och kursen",
    "paragraphs": [
-    "Chilenska prislistor använder pesotecknet för CLP. Kontrollera valutan innan du jämför två erbjudanden, särskilt om det ena anges i amerikanska dollar. Två enkelbiljetter med Centropuerto för CLP 2 500 vardera kostar CLP 5 000 tillsammans; tur- och returbiljetten för CLP 4 300 sparar CLP 700 om du använder biljetten inom dess giltighetstid på 90 dagar. Hotell som är registrerade hos Chiles skatteverk kan behandla boende som betalas i utländsk valuta av utländska turister utan hemvist i Chile som en export, utan moms. Fråga boendet före bokningen om det tillämpar detta och vilket inresedokument det kräver."
+    "Den chilenska peson (CLP) finns i sedlar på 1 000, 2 000, 5 000, 10 000 och 20 000 samt mynt på 10, 50, 100 och 500. Priserna har dollartecknet, som i Chile betyder pesos, med en punkt mellan tusentalen: bergbanorna i Valparaíso anger sin avgift för utländska turister som $1.000, vilket är CLP 1 000. När ett erbjudande anges i amerikanska dollar, som hotellpriser och vissa utflykter, leta efter US eller USD innan du jämför det med ett pesopris. Den här guiden och våra övriga Chileguider skriver CLP 1 000.",
+    "Omräkningarna här använder Banco Central de Chiles referenskurser, samma som i vår [guide till resekostnader](chile/chile-trip-cost): USD 1 = CLP 1 034,97, EUR 1 = CLP 1 125,21 och GBP 1 = CLP 1 348,32. Det är referenskurser: växlingskontor och butiker tillämpar sin egen kurs, som kan skilja sig. För snabba överslag:",
+    "| Pesos | Amerikanska dollar | Euro | Pund |\n| ---: | ---: | ---: | ---: |\n| CLP 1 000 | USD 0,97 | EUR 0,89 | GBP 0,74 |\n| CLP 10 000 | USD 9,66 | EUR 8,89 | GBP 7,42 |\n| CLP 50 000 | USD 48,31 | EUR 44,44 | GBP 37,08 |\n| CLP 100 000 | USD 96,62 | EUR 88,87 | GBP 74,17 |",
+    "En grov tumregel: ta bort tre nollor från ett pesopris för ungefär priset i amerikanska dollar, något mindre i euro och ungefär tre fjärdedelar av det i pund."
    ]
   },
   {
-   "title": "Gör en referenskurs till en jämförelse",
+   "title": "Kort: var de fungerar och var de inte gör det",
    "paragraphs": [
-    "Centralbankens observerade dollarvärde är en marknadsreferens för ett visst datum. Vid ett köp bör du jämföra din kortutgivares aktuella växlingsberäkning plus eventuella avgifter med det belopp som en växlingsdisk faktiskt erbjuder. Räkna på de pesos du faktiskt får, inte på kursen som står med störst stil.",
-    "För att få en känsla för storleken: CLP 50 000 delat med 1 037,91 blir cirka USD 48,17 med den referenskursen. Jämför de slutliga pesobeloppen efter avgifter."
+    "Du kan betala utan kontanter nästan överallt i Chile, utom i områden utan mobilsignal, och kreditkort möter begränsningar bara på mindre ställen: vissa små restauranger och butiker utanför Santiago kanske inte tar emot dem.",
+    "I Santiago tar Metrons spärrar ett kontaktlöst Visa- eller Mastercard, även kort utfärdade utomlands, och debiterar timmens avgift: CLP 735, CLP 815 eller CLP 895. De röda bussarna tar inte bankkort; de kräver ett bip!-kort eller en QR-kod från appen Red, och ett bip!-kort laddas vid Metrons biljettkontor. [Transportguiden](chile/transport-chile) beskriver priserna och flygplatsbussen, som kostar CLP 2 500 enkel resa.",
+    "Det mesta du bokar i förväg betalas online med kort: inrikesflyg, utflykter och parkbiljetten för Rapa Nui. På restauranger och i små butiker, håll kortet i sikte medan du betalar."
    ]
   },
   {
-   "title": "Skilj ankomstbiljetten från saldot för resor i staden",
+   "title": "Bankomater och växling av pengar",
    "paragraphs": [
-    "Centropuerto anger CLP 2 500 enkel resa mellan flygplatsen i Santiago och sina hållplatser i staden. Red Movilidad använder bip! eller en godkänd QR-kod i det integrerade systemet. På tunnelbanan kan vuxna också blippa ett kontaktlöst Visa- eller Mastercard-kort, även om det är utfärdat utomlands."
+    "De flesta bankomater i Chile ger ut kontanter mot ett utländskt kredit- eller bankkort. Av säkerhetsskäl, använd en under kontorstid, på en allmän plats eller inne i en bank eller affär: en automat inne i ett bankkontor eller ett köpcentrum, på dagen, snarare än en på en tom gata på natten.",
+    "Lämna automaten med kontanterna redan undanstoppade: rånare riktar in sig på människor som bär stora summor pengar när de lämnar bankomater och växlingskontor.",
+    "Amerikanska dollar är lätta att växla på banker och officiella växlingskontor över hela landet, även om inköp i dollar bara kan göras i vissa butiker i Santiago. Växla på en bank eller ett officiellt växlingskontor, och jämför de pesos du får efter avgifter snarare än kursen på skylten. Om du kommer med mer än USD 10 000 i kontanter eller värdepapper, deklarera det till tullen vid ankomsten, och gör likadant när du reser ut; [inreseguiden](chile/entry-chile) beskriver tullblanketten."
    ]
   },
   {
-   "title": "Välj en bankomat inomhus under kontorstid",
+   "title": "Där du fortfarande behöver kontanter",
    "paragraphs": [
-    "Tysklands utrikesministerium rekommenderar att man använder bankomater under kontorstid. Kanada rekommenderar automater på allmänna platser eller inne i en bank eller ett företag. Skydda knappsatsen och stoppa undan kontanterna innan du går ut. Ha ditt reservkort för betalning på ett annat ställe."
+    "Valparaíso är stället där du bör ha pesos till hands: Chile Travel rekommenderar att ta med kontanter till bergbanorna, eftersom många inte tar kort, och varje resa kostar utländska turister CLP 1 000, en sedel snarare än ett mynt. Santiagos bergbana på San Cristóbal tar däremot kredit- och bankkort i sin biljettkassa liksom online.",
+    "Kortbetalning kräver också en signal, och Chiles vildaste platser har knappt någon. I Torres del Paine finns den enda mobilsignalen vid Villa Monzino, parkens administrationscentrum, och bara hos Movistar; överallt annars i parken kanske en kortläsare inte får kontakt, så ta med tillräckligt med pesos för dagen. Färjan Chacao till Chiloé tar kontanter eller kort i Pargua.",
+    "Rapa Nui fungerar tvärtom: boka online i förväg. Mahinatur tar till exempel emot betalning för sin biluthyrning via Webpay, PayPal eller banköverföring, och nationalparkens biljett säljs online.",
+    "En avgift på rutten i sjödistriktet kräver argentinska pengar: på Cruce Andino-överfarten till Bariloche betalas inträdet till nationalparken Nahuel Huapi (ARS 35 000 för utlänningar) och en ombordstigningsavgift (ARS 7 600) bara vid Puerto Pañuelo, utöver biljettpriset; [guiden till Puerto Varas](chile/puerto-varas-and-frutillar) beskriver överfarten."
+   ]
+  },
+  {
+   "title": "Betala hotellet i dollar och slipp 19 procent moms",
+   "paragraphs": [
+    "Chiles moms är 19 %. Enligt skatteverkets (SII) regel räknas logi som betalas i utländsk valuta av utländska turister som inte har hemvist eller bosättning i Chile som en export, så ett hotell som är registrerat för det tar ingen moms på rummet. Betalat på det sättet kostar ett rum som är prissatt med moms cirka 16 % mindre.",
+    "För att utnyttja det, betala i amerikanska dollar och visa ditt Tarjeta Única Migratoria (TUM), turistkortet som PDI ger dig vid immigrationen; ett hotell som tillämpar undantaget vill se det som bevis på att du är en turist som inte bor i Chile. Bara hotell som är registrerade hos SII tillämpar det; [guiden till var du bör bo](chile/where-to-stay-chile) nämner hotell per område.",
+    "Förvara TUM tillsammans med passet under hela resan: hotellen frågar efter det, och du måste visa det för immigrationen när du reser ut. Om du tappar bort det utfärdar PDI en gratis dubblett online, som [inreseguiden](chile/entry-chile) förklarar."
+   ]
+  },
+  {
+   "title": "Vad saker kostar i Chile",
+   "paragraphs": [
+    "Det här är de publicerade priserna för sådant som de flesta första resor omfattar, i pesos:",
+    "| Post | Pris | Anmärkningar |\n| --- | ---: | --- |\n| Flygplatsbussen Centropuerto | CLP 2 500 | Enkel resa; CLP 4 300 tur och retur |\n| Metroresa i Santiago | CLP 735 till 895 | Beroende på tid på dagen |\n| FlixBus Santiago till Valparaíso | Från CLP 3 999 | Enkel resa |\n| Hiss i Valparaíso (ascensor) | CLP 1 000 | Utländska turister; bosatta CLP 200 |\n| Museo Chileno de Arte Precolombino | CLP 12 000 | Utländska turister |\n| Utsiktsplattformen Sky Costanera | CLP 25 000 | Vuxen; pris vid solnedgången CLP 30 000 |\n| SKY Santiago till Calama, tur och retur | CLP 83 980 | Grundpris, 16 till 20 december 2026 |\n| Skjutsbuss från flygplatsen i Calama till San Pedro | CLP 17 900 | Enkel resa; CLP 34 000 tur och retur |\n| Inträde till Valle de la Luna | CLP 10 800 | Uppbärs med en Sincro-tur på CLP 40 000 |\n| Rapa Nui nationalpark | CLP 95 000 | Utländsk vuxen |\n| Entels förbetalda SIM-paket | CLP 5 000 | 10 GB och 250 minuter |",
+    "Att äta ute beror på regionen: populära rätter och drycker kostar ungefär CLP 5 000 till 15 000 i den centrala dalen, en huvudrätt CLP 12 000 till 20 000 i norr, rätter CLP 10 000 till 25 000 i söder och CLP 25 000 till 50 000 eller mer på Rapa Nui, där öns logistik driver upp varje pris.",
+    "För en hel resa prissätter vår [guide till resekostnader](chile/chile-trip-cost) tio dagar i Santiago och Atacama för två personer som delar rum: cirka CLP 89 000 per person och dag på budget, CLP 125 000 i mellanklassen och CLP 297 000 med komfort, med rummet, eller CLP 64 000, 84 000 och 98 000 utan det. Internationella flyg tillkommer; inrikesflyget till Calama ingår."
+   ]
+  },
+  {
+   "title": "Dricks: den föreslagna 10 procenten",
+   "paragraphs": [
+    "I Chile är dricksen tryckt på notan. Enligt lag 20.729 från 2014 måste varje restaurang, bar, pub, café och liknande ställe med bordsservering föreslå en dricks på minst 10 % på varje nota, angiven som ett exakt belopp på ett dokument som är skilt från skattekvittot (boleta). Kunden betalar den om den inte säger att den inte vill.",
+    "Så leta efter det föreslagna beloppet på notan innan du lägger till något eget. Det är frivilligt enligt lagen: för att utelämna det, säg det när du betalar."
+   ]
+  },
+  {
+   "title": "Bedrägerier, kortbedrägerier och var du anmäler dem",
+   "paragraphs": [
+    "Kortbedrägerier, bankomatbedrägerier och telefonbedrägerier är vanliga i Chile, liksom avledningsstölder där en vätska spills på offret. Svara aldrig på ett textmeddelande från ett okänt nummer och öppna aldrig dess länkar.",
+    "Det dyraste bedrägeriet drabbar resenärer på flygplatsen i Santiago, där olicensierade förare har tagit CLP 5 000 000 i stället för CLP 50 000 på kortläsare vars skärmar inte gick att läsa. Betala en officiell taxi vid en disk inne i terminalen, som [transportguiden](chile/transport-chile) förklarar, och läs på alla andra ställen beloppet på skärmen, nollorna inräknade, innan du håller kortet mot läsaren eller knappar in din PIN-kod.",
+    "Anmäl ett stulet kort eller en stöld till Carabineros, den nationella polisen, på 133 eller vid närmaste polisstation; PDI, på 134, tar hand om bedrägerier."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Vilken valuta används i Chile?",
-   "a": "Den chilenska peson, förkortad CLP."
+   "q": "Kan jag betala med amerikanska dollar i Chile?",
+   "a": "För det mesta nej: inköp i dollar kan bara göras i vissa butiker i Santiago, även om dollar är lätta att växla på banker och officiella växlingskontor. Undantaget som lönar sig är ditt hotell: ett registrerat hotell tar ingen 19-procentig moms på ett rum som en utländsk turist som visar upp TUM betalar i utländsk valuta."
   },
   {
-   "q": "Vad har jag för nytta av den observerade dollarkursen?",
-   "a": "Den ger ett jämförelsevärde. Din bank eller ditt växlingskontor bestämmer villkoren för transaktionen."
+   "q": "Tas kort emot överallt i Chile?",
+   "a": "Nästan. Du kan betala utan kontanter nästan överallt utom där det inte finns någon mobilsignal, även om vissa små restauranger och butiker utanför Santiago kanske inte tar kreditkort. Metron i Santiago tar kontaktlösa Visa- och Mastercard-kort, även utländska."
   },
   {
-   "q": "Ingår flygplatsbussen i en tunnelbanebiljett?",
-   "a": "Centropuerto publicerar sin egen biljett. Resor i staden använder Reds biljettsystem."
+   "q": "Vad betyder $12.000 på en chilensk prislapp?",
+   "a": "Tolv tusen chilenska pesos, CLP 12 000: dollartecknet står för pesos och punkten skiljer tusentalen. Med kursen den 1 december 2026 är det ungefär USD 11,59."
   },
   {
-   "q": "Var ska jag ta ut kontanter?",
-   "a": "Välj helst en bankomat inomhus i en bank eller ett företag som har öppet och skydda din PIN-kod."
+   "q": "Tar bankomater i Chile utländska kort?",
+   "a": "Ja: de flesta bankomater ger ut pesos mot ett utländskt kredit- eller bankkort. Välj en inne i en bank eller en butik, under öppettiderna."
+  },
+  {
+   "q": "Hur mycket dricks bör jag ge på en chilensk restaurang?",
+   "a": "Notan föreslår minst 10 %, eftersom lagen kräver att restauranger, barer och caféer gör det. Du betalar den om du inte säger att du inte vill."
+  },
+  {
+   "q": "Hur mycket pengar behöver jag per dag i Chile?",
+   "a": "På vår tiodagarsrutt Santiago och Atacama cirka CLP 89 000 per person och dag på budget, CLP 125 000 i mellanklassen och CLP 297 000 med komfort, med delat rum och inrikesflyget. [Guiden till resekostnader](chile/chile-trip-cost) specificerar dem."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Banco Central de Chile · Observerad referensserie för marknadskursen peso–dollar",
-   "supports": "Observerad referensserie för marknadskursen peso–dollar."
+   "label": "Banco Central de Chile · Dagliga indikatorer",
+   "supports": "Observerad dollar CLP 1 034,97 och euro CLP 1 125,21 för 1 december 2026 (siffror som används i guiden till resekostnader)."
   },
   {
-   "label": "Chile Travel · Officiell valuta och skillnaden mellan en referenskurs och en kurs vid disken",
-   "supports": "Officiell valuta och skillnaden mellan en referenskurs och en kurs vid disken."
+   "label": "Banco Central de Chile · Utländska valutor i pesos",
+   "supports": "Pund sterling till CLP 1 348,32 i den dagliga listan över utländska valutor."
   },
   {
-   "label": "Centropuerto · Flygbussens hållplatser",
-   "supports": "Flygbussens hållplatser, turtäthet, uppskattade restider per riktning och priser för öppna biljetter."
+   "label": "Chile Travel · Valuta och kostnader",
+   "supports": "Chilensk peso (CLP); sedlar på 1 000, 2 000, 5 000, 10 000 och 20 000; mynt på 10, 50, 100 och 500; växlingskontor och butiker kan tillämpa en annan kurs än Banco Centrals referenskurs."
   },
   {
-   "label": "Red Movilidad · Priser för vuxna på buss och tidsberoende priser för Metro/Tren Nos samt villkor för byten",
-   "supports": "Priser för vuxna på buss och tidsberoende priser för Metro/Tren Nos samt villkor för byten."
+   "label": "Ascensores de Valparaíso · El Peral",
+   "supports": "Avgift $200, utländska turister betalar $1.000 per resa."
   },
   {
-   "label": "Tysklands utrikesministerium · Säkerhet för kort och bankomater",
-   "supports": "Säkerhet för kort och bankomater, brott och minfält i markerade områden."
+   "label": "Tysklands utrikesministerium · Reseråd och säkerhetsråd för Chile",
+   "supports": "Kontantlös betalning nästan överallt utom i områden utan mobilsignal; kreditkort begränsade bara på mindre ställen; kontanter från de flesta bankomater med kredit- eller bankkort; använd bankomater bara under kontorstid; ha bara med de kontanter som behövs för dagen och inga stora summor; kortbedrägerier, telefonbedrägerier och avledningstrick vanliga; relativt hög prisnivå; kontanter över USD 10 000 deklareras till tullen."
   },
   {
-   "label": "Kanadas regering · Nationell risknivå",
-   "supports": "Nationell risknivå, regional säkerhet, pengar, transporter och miljörisker."
+   "label": "Kanadas regering · Reseråd för Chile",
+   "supports": "Vissa små restauranger och butiker utanför Santiago kanske inte tar emot kreditkort; amerikanska dollar växlas lätt på banker och officiella växlingskontor, inköp i dollar bara i vissa butiker i Santiago; kort- och bankomatbedrägerier; bankomater på allmänna platser eller inne i en bank eller affär; kontrollera beloppet på kortläsaren; undvik oregelbundna kortläsare; täta telefonbedrägerier. Turistkortet måste sparas och visas för immigrationen vid utresan. Svara aldrig på eller klicka på länkar i textmeddelanden från okända nummer."
   },
   {
-   "label": "Servicio de Impuestos Internos · Momsundantag för utländska turisters boende",
-   "supports": "Villkor under vilka registrerade hotell behandlar boende som betalas i utländsk valuta av utländska turister utan hemvist i landet som en momsfri export."
+   "label": "France Diplomatie · Säkerhetsråd för Chile",
+   "supports": "Lämna kort, kontanter, identitetshandlingar och biljetter i hotellets kassaskåp; tappa aldrig bankkortet ur sikte på restauranger och i små butiker; var särskilt vaksam när du lämnar växlingskontor och bankomater."
   },
   {
-   "label": "Red Movilidad · Kontaktlösa kort för vuxnas tågbiljetter",
-   "supports": "Betalning med Visa eller Mastercard på Santiagos tunnelbana och Tren Nos, även med kort som utfärdats utomlands."
+   "label": "Storbritanniens FCDO · Säkerhet och trygghet",
+   "supports": "Rånare riktar in sig på människor som bär stora summor pengar, till exempel när de lämnar bankomater eller växlingskontor; olicensierade taxiförare på flygplatsen som tar CLP 5 000 000 i stället för CLP 50 000 på oläsliga kortläsare; betala vid de officiella taxiluckorna."
+  },
+  {
+   "label": "Red Movilidad · Biljettpriser",
+   "supports": "Metrons priser CLP 735, 815 och 895 efter tidsintervall; bussar med bip!-kort eller en QR-kod från appen Red."
+  },
+  {
+   "label": "Red Movilidad · Kontaktlösa kort på Metron",
+   "supports": "Kontaktlös betalning med Visa och Mastercard vid spärrarna på Metro och Tren Nos, även med kort utfärdade utomlands."
+  },
+  {
+   "label": "Red Movilidad · bip!-kortet",
+   "supports": "bip!-kort säljs och laddas vid Metrons biljettkontor."
+  },
+  {
+   "label": "Centropuerto · Tidtabell och priser för flygplatsbussen",
+   "supports": "CLP 2 500 enkel resa och CLP 4 300 tur och retur."
+  },
+  {
+   "label": "Tullverket · Resenärer",
+   "supports": "Deklaration av kontanter eller värdepapper över USD 10 000 vid inresa till eller utresa från Chile."
+  },
+  {
+   "label": "CONAF · Nationalparken Torres del Paine",
+   "supports": "Mobiltäckning bara vid Villa Monzino (Movistar); offentlig fast telefon vid Villa Monzino."
+  },
+  {
+   "label": "Turisur · Priser och avgifter vid Puerto Pañuelo",
+   "supports": "Inträde till nationalparken Nahuel Huapi ARS 35 000 för utlänningar; ombordstigningsavgift ARS 7 600; båda betalas bara vid Puerto Pañuelo."
+  },
+  {
+   "label": "SII · Moms och hotelltjänster för utländska turister",
+   "supports": "Hotell som tar emot utländsk valuta för tjänster till utländska turister utan hemvist eller bosättning i Chile kan behandla dem som export, befriade från moms."
+  },
+  {
+   "label": "Hostal Forestal (Santiago) · Hur ett hotell tillämpar momsbefrielsen",
+   "supports": "Utländska turister som betalar i dollar är befriade från 19 % moms; endast för utlänningar som inte är bosatta i Chile, mot uppvisande av Tarjeta Única Migratoria (TUM)."
+  },
+  {
+   "label": "SERMIG · Tillfällig vistelse och TUM som utfärdas av PDI",
+   "supports": "Tarjeta Única Migratoria (TUM) ges av Policía de Investigaciones (PDI) vid inresan och anger den tillåtna vistelsen."
+  },
+  {
+   "label": "PDI via ChileAtiende · Dubblett av turistkortet",
+   "supports": "Gratis dubblett av turistkortet som begärs online."
+  },
+  {
+   "label": "FlixBus Chile · Santiago till Valparaíso",
+   "supports": "Från CLP 3 999 enkel resa (5 december 2026)."
+  },
+  {
+   "label": "Museo Chileno de Arte Precolombino · Biljetter",
+   "supports": "Utländska turister CLP 12 000."
+  },
+  {
+   "label": "Sky Costanera · Priser",
+   "supports": "Vuxen (13 år och äldre) CLP 25 000; pris vid solnedgången CLP 30 000."
+  },
+  {
+   "label": "SKY Airline · Santiago till Calama",
+   "supports": "Tur och retur till grundpris CLP 83 980 för 16–20 december 2026 (2 december 2026), priset som vår guide till resekostnader använder."
+  },
+  {
+   "label": "Transfer Pampa · Transfers Calama–San Pedro",
+   "supports": "CLP 17 900 enkel resa och CLP 34 000 tur och retur per person."
+  },
+  {
+   "label": "Sincro Atacama · Tur till Valle de la Luna",
+   "supports": "Tur CLP 40 000 plus CLP 10 800 i inträde som uppbärs med turen."
+  },
+  {
+   "label": "Biljettbutiken för Rapa Nui nationalpark (tur.com) · Priser för utlänningar",
+   "supports": "Biljett för utländsk vuxen CLP 95 000 i sidans data."
+  },
+  {
+   "label": "Entel Chile · Förbetalda erbjudanden",
+   "supports": "10 GB och 250 minuter för CLP 5 000."
+  },
+  {
+   "label": "Chile Travel · Typisk mat per region",
+   "supports": "Uppskattade priser: huvudrätter i norr CLP 12 000–20 000; populära rätter och drycker i den centrala dalen CLP 5 000–15 000; rätter i söder CLP 10 000–25 000; rätter på Rapa Nui CLP 25 000–50 000 eller mer på grund av öns logistik."
+  },
+  {
+   "label": "Dirección del Trabajo · Dricks på restauranger",
+   "supports": "Lag 20.729 av den 4 mars 2014: serveringsställen med servitörer (restauranger, pubar, barer, caféer, diskotek, fondas och liknande) måste föreslå en dricks på minst 10 % på varje nota som ett exakt belopp på ett dokument som är skilt från skattekvittot; kunden betalar den om den inte uppger något annat."
+  },
+  {
+   "label": "Chile Travel · Säkerhetsåtgärder",
+   "supports": "133 till Carabineros de Chile vid varje nödsituation på en allmän plats, eller närmaste polisstation; 134 till PDI, för bedrägerier och andra särskilda brott."
+  },
+  {
+   "label": "Chile Travel · Bergbanorna i Valparaíso",
+   "supports": "Ta med kontanter för att betala bergbanorna, eftersom många inte tar emot kort."
+  },
+  {
+   "label": "Funicular Santiago · Betalning",
+   "supports": "Biljetter online med kredit- eller bankkort, eller i biljettkassan med kreditkort, bankkort eller kontanter i chilenska pesos."
+  },
+  {
+   "label": "Naviera Cruz del Sur · Överfarten Pargua–Chacao",
+   "supports": "Betalningssätt: kontanter och kort."
+  },
+  {
+   "label": "Mahinatur · Biluthyrning på Rapa Nui",
+   "supports": "Betalning med Webpay, PayPal eller elektronisk överföring; parkbiljett behövs för att komma in i nationalparken."
   }
  ],
  "airport": {
@@ -108,8 +263,8 @@
    "caption": "Den välvda fasaden på Mercado Central i Santiago."
   },
   "money-chile-2": {
-   "alt": "Perronger på tunnelbanestationen Villa Frei i Santiago",
-   "caption": "Perronger på tunnelbanestationen Villa Frei i Santiago."
+   "alt": "Plattformarna på Metrostationen Villa Frei i Santiago",
+   "caption": "Plattformarna på Metrostationen Villa Frei i Santiago."
   },
   "money-chile-3": {
    "alt": "Ett hörnhus på Cerro Alegre i Valparaíso",
@@ -122,9 +277,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

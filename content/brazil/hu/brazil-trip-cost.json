@@ -1,191 +1,327 @@
 {
  "lang": "hu",
  "source": "brazil-trip-cost",
- "sourceModifiedAt": "2026-11-30",
- "name": "A brazíliai utazás költségei",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Brazília utazási költségei",
  "province": "Rio de Janeiro és São Paulo",
- "title": "Tíz nap Brazíliában két főre: Rio és São Paulo költségei",
- "description": "Tervezzen tíz napot Rióban és São Paulóban két, közös szobában alvó utazónak. A helyi kiadásokhoz adja hozzá a dátumaira szóló repülő- és szállásajánlatokat.",
- "searchIntent": "Mennyibe kerül egy önálló brazíliai utazás?",
- "intro": "Egy súlyra mért ebéd és egy rövid repülés költségét másként lehet megbecsülni. Ennél a tíznapos útvonalnál vesse össze a már beárazható étkezést és közlekedést a konkrét dátumokra foglalandó szobákkal és járatokkal.",
- "answer": "Két, közös szobában alvó utazónak a középső szinten 3652,70 R$-ral számoljon étkezésre, helyi közlekedésre, látogatásokra és telefonfeltöltésre. Adjon hozzá kilenc éjszakát egy szobában, két belföldi repülőjegyet és a hosszú távú járatok árát. Az alábbi példabeli szoba- és belföldi repülési kerettel ez 10% tartalékkal körülbelül 7300 R$ két főre (fejenként mintegy 3650 R$), nemzetközi járatok nélkül. Foglalás előtt kérjen 2027-es árajánlatot a saját dátumaira.",
- "duration": "10 nap és 9 éjszaka két felnőttnek közös szobában",
+ "title": "Brazília utazási költségei kettőnek: tíz nap Rióban és São Paulóban",
+ "description": "Tíz nap Rióban és São Paulóban kettőnek, kilenc szállodai éjszakával: szűkös költségvetéssel körülbelül R$3330 fejenként, középkategóriában R$5710, kényelmesen R$9000.",
+ "searchIntent": "Mennyibe kerül tíz nap Brazíliában: mindent magában foglaló költségvetés Rio de Janeiróra és São Paulóra szűkös, közepes és kényelmes szinten, szállodai szobákkal, étkezéssel, repülőtéri taxikkal, a belföldi repülőjeggyel, a Corcovadóval, a Cukorsüveggel, egy eSIM-mel és a londoni repülőjeggyel.",
+ "intro": "A legtöbb első brazíliai út a két nagyvárost párosítja: öt éjszaka Rio de Janeiróban a Corcovadóra, a Cukorsüvegre és a strandokra, egy rövid repülőút, majd négy éjszaka São Paulóban a MASP-ra, a Mercado Municipalra és Liberdadéra. Ez az útmutató ezt a tíznapos útvonalat és egy hétnapos változatát árazza be három szinten, szobán osztozó két személyre: megnevezett szállodák, a napi látnivalók közelében lévő étlapokról vett étkezések, a repülőtéri taxik, a belföldi repülőjegy, mindkét hegy és egy eSIM. A napról napra szóló terveket [tíznapos útitervünk](brazil/brazil-10-days) tartalmazza.",
+ "answer": "Tíz nap Rióban és São Paulóban, öt éjszaka Botafogóban és négy Paraísóban, körülbelül **R$3330-ba kerül fejenként szűkös költségvetéssel**, **R$5710-be középkategóriában** vagy **R$9000-be kényelmesen**, szobán osztozó két személyre, a nemzetközi repülőjegy nélkül: fejenként körülbelül £460, £790 vagy £1240. Egy hét, három-három éjszaka a két városban, körülbelül R$2690-be, R$4320-ba vagy R$6600-ba kerül. Ebben benne van a szoba, az étkezés, a helyi közlekedés, a belföldi repülőjegy, a látnivalók, egy eSIM és 10% tartalék. Két ár, amelyet érdemes tudni: a Krisztus-szoborhoz vezető hivatalos kisbusz **R$132** felnőttenként, a Cukorsüveg kötélpályája pedig **R$210-től**. Először a Rio–São Paulo repülőjegyet és a riói éjszakákat foglalja le. Egy londoni oda-vissza jegy fejenként körülbelül £800–1200-at tesz hozzá.",
+ "duration": "10 nap és 9 éjszaka szobán osztozó két felnőttnek: 5 éjszaka Botafogóban, Rióban, és 4 Paraísóban, São Paulóban.",
  "base": "Rio de Janeiro és São Paulo",
- "season": "Keddi érkezés, ünnepnapokon és nagy rendezvényeken kívül.",
- "stayText": "Az öt riói és négy São Pauló-i éjszaka árát vesse össze a fenti szobakerettel.",
+ "season": "Május és augusztus közötti szokásos hétre számolva, állami ünnepnapokon, karácsonyon, újévkor és karneválon kívül.",
+ "cta": "Válassza ki a szintjét, aztán foglalja le a Rio–São Paulo repülőjegyet, a botafogói és paraísói szobákat, és egy időpontot a Corcovadóra.",
+ "stayText": "Foglalja le ezeket a szobákat a következő helyen: {places}, a saját dátumaira; a fenti összegek az itteni árakkal számolnak.",
  "keywords": [
-  "A brazíliai utazás költségei",
-  "brazíliai utazás",
-  "Rio de Janeiro és São Paulo"
+  "Brazília utazási költségei",
+  "Brazília költségvetés",
+  "mennyibe kerül Brazília",
+  "Rio de Janeiro és São Paulo költségvetés",
+  "Brazília 10 nap költség",
+  "Brazília utazási költségvetés naponta"
  ],
  "sections": [
   {
-   "title": "Tíz nap reálban számolva",
+   "title": "Az összegek",
    "paragraphs": [
-    "Az első részösszeg két felnőttre szól, szállás, repülés és tartalék nélkül. Az utolsó két sor az alábbi szoba- és belföldi repülési keretekkel számolt példát mutatja. Ha későn indul a járat, az elutazás napján a vacsorát is számítsa bele.",
-    "| Tíz nap, R$ | Takarékos | Középkategóriás | Kényelmesebb étkezések |\n| --- | ---: | ---: | ---: |\n| Ételek és italok | 2327,65 | 2816,70 | 3845,75 |\n| Helyi közlekedés a reptéri utakkal | 432,00 | 432,00 | 432,00 |\n| Corcovado és két múzeum | 344,00 | 344,00 | 344,00 |\n| Két feltöltőkártyás telefon feltöltése | 60,00 | 60,00 | 60,00 |\n| Helyi részösszeg két főre, szoba és repülés nélkül | 3163,65 | 3652,70 | 4681,75 |\n| Példabeli kétszemélyes szoba, 9 éjszaka | 1670,00 | 2110,00 | 2230,00 |\n| Példabeli belföldi repülés két főre | 873,04 | 873,04 | 873,04 |\n| Belföldi példaszámítás tartalék nélkül | 5706,69 | 6635,74 | 7784,79 |\n| 10% tartalék | 570,67 | 663,57 | 778,48 |\n| Belföldi példa két főre | 6277,36 | 7299,31 | 8563,27 |\n| Fejenként, ha ketten osztoznak egy szobán | 3138,68 | 3649,66 | 4281,64 |"
+    "| Szint | Tíz nap, fejenként | Tíz nap, kettőnek | Ebből a szobák, kettőnek | Hét nap, fejenként |\n| --- | ---: | ---: | ---: | ---: |\n| Szűkös | R$3330 (£460) | R$6660 (£920) | R$1820 | R$2690 (£370) |\n| Közepes | R$5710 (£790) | R$11 430 (£1580) | R$4080 | R$4320 (£600) |\n| Kényelmes | R$9000 (£1240) | R$18 000 (£2480) | R$5830 | R$6600 (£910) |",
+    "Ezek az összegek szobán osztozó két személyre szólnak: a szállodai éjszakák, napi háromszori étkezés itallal, a repülőtéri taxik, a Rio–São Paulo repülőjegy, a metró-, busz- és villamosutak, a Corcovado, a Cukorsüveg, a Museu do Amanhã, fejenként egy Claro eSIM és 10% tartalék borravalóra és egyebekre, a szobák kivételével minden más tételhez hozzáadva. A tíz nap fejenként körülbelül R$330-ba, R$570-be vagy R$900-ba kerül naponta a szobával együtt, vagy R$240-be, R$370-be vagy R$610-be nélküle. A hétnapos út ugyanazokat a szállodákat, étkezéseket és viteldíjakat használja, a 4. napon, pénteken repül, és hozzáadja a MASP R$85-os jegyét az aznap délutáni nappali látogatáshoz.",
+    "A párnak a tíz nap így oszlik meg:",
+    "| Kettőnek (R$) | Szűkös | Közepes | Kényelmes |\n| --- | ---: | ---: | ---: |\n| Szobák, kilenc éjszaka | 1820 | 4080 | 5830 |\n| Étel és ital | 2510 | 4430 | 8440 |\n| Közlekedés | 1030 | 1390 | 1770 |\n| Látnivalók | 760 | 760 | 760 |\n| eSIM-ek | 90 | 90 | 90 |\n| 10% borravalóra és egyebekre | 440 | 670 | 1110 |\n| Összesen | 6660 | 11 430 | 18 000 |",
+    "A fontokat az Európai Központi Bank 2026. december 1-jei árfolyamán számoltuk, körülbelül R$7,25 egy fontra; a Banco Central do Brasil PTAX eladási árfolyama aznap R$5,5686 volt egy amerikai dollárra. Az összegek R$10-re és £10-re vannak kerekítve, ezért egy oszlop R$10-zel eltérhet az összegétől."
    ]
   },
   {
-   "title": "Kilenc éjszaka és tíz reggeli",
+   "title": "Az az út, amelyet ez a költségvetés lefed",
    "paragraphs": [
-    "A lapai Hotel Americano 2026-ra 150 R$-t közölt egy normál franciaágyas szobára ünnepnapokon és nagy eseményeken kívül. Ez csak a riói szobakeret alapja. Mind az öt éjszaka árát cserélje ki a botafogói szállodájától kapott ajánlatra. A Hotel Paraíso São Pauló-i franciaágyas szobája 230 R$, reggelivel. A Pousada Valparaíso reggelivel kínált, két külön ágyas szobája 340 R$, a franciaágyas 370 R$, elérhetőségtől függően. Négy éjszakát számoljon ugyanazon a São Pauló-i szálláson.",
-    "Az étkezési keret hat riói reggelit tartalmaz személyenként 30 R$-ért, az Americano reggelifelárát használva támpontként. Az egyik reggeli az érkezés reggelére szól. Ha botafogói szobaára öt reggelit is fedez, személyenként vonja le azt az öt tételt.",
-    "A Hotel Paraíso foglalási űrlapja 2027. március 14–18-ra négy éjszakát egy normál franciaágyas szobában két főre, adók nélkül 920 R$-ért mutatott. A szálloda a kérés elküldése után igazolja vissza a foglalást."
+    "A modell egy tíznapos útvonal két felnőttnek, keddi kezdéssel. Rio galeãói repülőterén (GIG) szállnak le, és előre fizetett taxival mennek Botafogóba, az öbölnél, a központ és a Copacabana között. A 6. napon a Santos Dumontról (SDU), a városi repülőtérről repülnek a Congonhasba (CGH); mindkettő közel van a szállodákhoz. A négy éjszaka Paraísóban, az Avenida Paulista közelében, lefedi a MASP-ot ingyenes keddjén, Liberdadét, a Mercado Municipalt és az Ibirapuerát, a 10. napon pedig a metró és a CPTM repülőtéri vonata Guarulhosba (GRU) visz. A hétnapos változat három éjszakát tölt mindkét városban.",
+    "A szobák [szállásútmutatónk](brazil/where-to-stay-brazil) szállodáiból származnak, szintenként egy árkategóriával. A Hotel Paraíso és a Pousada Valparaíso saját árait teszi közzé reggelivel, és ezeket használtuk. A másik négy szálloda árát a KAYAK Brazil oldalaikból vettük, amelyek az előző két hétben a KAYAKon talált legolcsóbb és legdrágább szobát mutatják; mi a középértéket vesszük. Ezek hetente változnak: tekintse őket jellemzőnek, nem árajánlatnak. A modell egy május és augusztus közötti szokásos hét, a szárazabb hónapok mindkét városban; állami ünnepnapokra, karácsonyra, újévre és karneválra (a 2027-es riói felvonulások február 7-én, 8-án és 9-én vannak) a szobák árát a saját dátumaira nézze meg.",
+    "Az étkezések a napi látnivalók közelében lévő étlapokról származnak. Rióban: a catetei Riô Restaurante, rövid sétára a Largo do Machadónál lévő Corcovado-kisbuszoktól; az Espetto Carioca, egy kioszk a Copacabana strandján; a Rio Tap Beer House Flamengóban; a Casa Magnólia Ipanemában; a Sobrado da Cidade a régi központban; a Fogo de Chão és a Signatures Botafogóban. São Paulóban: a Momo Lamen Liberdadében és a Ponto Chic Paraísóban. Ahol az étlap nem sorol fel italt, ott a szűkös szinten R$13-ba kerül (az Espetto Carioca kis csapolt söre), és fölötte R$18 egy üdítő, R$23 pedig egy gyümölcslé (a Fogo de Chão árai).",
+    "A HMG Rio minden nap reggelit ad a vendégeinek, és nem tüntet fel érte díjat, a két olcsóbb São Paulo-i szállodában pedig benne van az árban. Az ibis, a Novotel és a Mercure a saját oldalán nem jelez reggeliárat, ezért a középkategória reggelenként R$30-cal számol, annyival, amennyit a lapai Hotel Americano a reggeli hozzáadásáért kér, a kényelmes szint pedig R$82-vel, ami egy tapioca, egy café com leite és egy gyümölcslé az InterContinental São Paulo reggeliétlapjáról.",
+    "Vízumdíjat nem számoltunk: 2025. április 10. óta az amerikai, kanadai és ausztrál útlevél birtokosainak e-vízumra van szükségük, fejenként US$80,90 (körülbelül R$450); a brit és a legtöbb uniós utazónak nincs rá szüksége. A részleteket a [beutazási útmutató](brazil/entry-brazil) tartalmazza."
    ]
   },
   {
-   "title": "Öt nap étkezés mindkét városban",
+   "title": "Szűkös költségvetés: körülbelül R$6660 kettőnek",
    "paragraphs": [
-    "A catetei Riô négy hétköznapi ebédjét 89,90 R$/kg, szombati ebédjét 109,90 R$/kg áron számoljuk. Tányéronként 350, 500 vagy 650 g-mal tervezzen. A vacsoraárakhoz három 54,90 R$-os és két 64,90 R$-os esti rodízio adja az alapot. A középső keret az egyik 64,90 R$-os vacsorát a botafogói Fogo de Chão 149 R$-os steak- és salátaétkezésére cseréli. A kényelmesebb étkezési változat mindkettőt 249 R$-os teljes rodízióval helyettesíti. A napi kétszeri italkereten a botafogói étlap az irányadó: víz 16 R$, mellé még egy víz, egy 18 R$-os üdítő vagy egy 23 R$-os gyümölcslé.",
-    "São Paulóban öt ebéd és öt vacsora árához a Restaurante Oana helyi étlapja ad támpontot, így nem szükséges tízszer kiutazni a külvárosi címre. A napi párosok: 24 R$-os spagetti és 25 R$-os csirke, 32 R$-os csirkés chaufa és 31 R$-os steak, vagy 41 R$-os ceviche és 40 R$-os lazacrizottó. Napi két italra az InterContinental portugál nyelvű reggeli étlapja alapján 12 R$-t számoljon vízre, mellé még egy vizet, egy 14 R$-os Nespresso kávét vagy 23 R$-os friss gyümölcslevet. A számítás minden adagot külön áraz. A Fogo de Chão választható 13% szervizdíja ezen felül értendő."
+    "Ez a szint egyszerű vendégházat, családi szállodát, súlyra mért ebédeket és pizzarodíziókat, lament és szendvicseket, valamint a legalacsonyabb szokásos viteldíjat jelenti."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül R$1820.** Öt éjszaka a HMG Rióban a Rua São Clementén, egy egyszerű vendégházban, a botafogói tengerparti sétánytól néhány percre (éjszakánként körülbelül R$180), és négy a Hotel Paraísóban a Rua Rafael de Barroson, standard kétágyas szoba reggelivel R$230 éjszakánként a saját oldalán.",
+    "**Étkezés, körülbelül R$2510.** Rióban fejenként körülbelül R$120 naponta. Az ebéd három napon a Riô súlyra mért büféjéből egy 400 grammos tányér (hétköznap R$89,90 kilónként), a két strandnapon pedig két marha- vagy csirkenyárs az Espetto Cariocánál, a Rua República do Peruval szemben (darabonként R$21 2026 februárjában). A vacsora háromszor a Riô pizzarodízioja a büfével (R$54,90 keddtől csütörtökig), kétszer pedig a Tap Burger sült krumplival a Rio Tap Beer House-ban a Travessa dos Tamoioson (R$58,90), naponta két R$13-os itallal. São Paulóban körülbelül R$130 naponta: egy étkezés a Momo Lamenben a Rua dos Estudantesen, shoyu lamen (R$53) vízzel (R$8), egy a Ponto Chicben a Praça Oswaldo Cruzon, a Bauru, a Ponto Chicben született roston sült marhahúsos, olvasztott sajtos szendvics (R$49,90), üdítővel (R$9,90), és egy kávé (R$9,38).",
+    "**Közlekedés, körülbelül R$1030.** Az előre fizetett galeãói taxi Botafogóba (R$101 az autóért), fejenként nyolc riói metróút R$7,90-ért, a 513-as busz a Botafogo metrótól a Cukorsüveghez és vissza, valamint két út a központi VLT villamoson, darabonként R$5-ért, a Santos Dumontra menő taxi körülbelül R$47 (az ellenkező irányú előre fizetett díj), a repülőjegy fejenként körülbelül R$280, a taximéteres taxi Paraísóba körülbelül R$60 (saját becslésünk R$6,55 alapdíjjal és kilométerenként R$4,80-nal), és kilenc São Paulo-i metró- vagy vonatút R$5,40-ért.",
+    "**Látnivalók, körülbelül R$760.** A hivatalos kisbusz a Corcovadóra a Largo do Machadóról (R$132), a Cukorsüveg kötélpályája (R$210) és a Museu do Amanhã (R$40) mindkettejüknek; a MASP keddenként ingyenes.",
+    "**eSIM-ek, körülbelül R$90.** A Claro látogatóknak szóló flex csomagja, 20 GB 15 napra fejenként R$44,90. **Tartalék, körülbelül R$440.**",
+    "**Hét nap, körülbelül R$5380 kettőnek**, mindkét szállodában három éjszakával (R$1230)."
    ]
   },
   {
-   "title": "Repülőtéri és városi közlekedés",
+   "title": "Középkategória: körülbelül R$11 430 kettőnek",
    "paragraphs": [
-    "A Galeão (GIG) transzfereihez Kanada engedéllyel működő taxit, ismert személyszállítót vagy megbízható transzfert javasol. Normál hivatalos taxiba a földszinti A ajtónál szállhat. A Galeão–Botafogo útra a riói 2026-os, pultnál előre fizetett utalvány autónként 101 R$, ha a tarifakód 1, vagy 120 R$, ha a tarifakód 2. Rio a hagyományos taxiknak december 1-jén 06:00-tól 2026. december 31-én 21:00-ig bármely napszakban engedi a 2. tarifát. A táblázat a botafogói útra 101 R$-t számol. 2027. márciusi útnál fizetés előtt kérje el az árat a taxipultnál. Az esetleges útdíjak külön fizetendők.",
-    "Érkezéskor kérje az Aerotáxi visszaúti kártyáját. A Botafogo–Galeão különajánlat autónként 75 R$. Ha nem tudja használni a kártyát, a visszautat külön árazza be. A táblázat kis táskákkal számol. Rio a normál taxiórás taxiknál nagy csomagonként 3,85 R$-t enged felszámítani (legalább 60 cm a leghosszabb oldalon és 30 cm a rövidebb oldalakon). A két utazóra irányonként egy közös taxi elegendő.",
-    "A városi közlekedéshez személyenként nyolc szokásos, 7,90 R$-os riói metróúttal számoljon. São Paulóban fejenként tizenkét, 5,40 R$-os metró- vagy elővárosivasút-jegyet tervezzen, köztük a két guarulhosi (GRU) utat. A táblázat belföldi repülési kerete a LATAM más dátumra és más repülőtérpárra hirdetett, fejenként 436,52 R$-tól induló egyirányú Santos Dumont (SDU)–Congonhas (CGH) viteldíja. A vasárnapi járathoz ezt cserélje a poggyásszal együtt számolt GIG–GRU díjra, vagy másik repülőtér választásakor árazza újra a földi közlekedést."
+    "Ez a szint egy láncszállodát és egy vendégházat, menüs ebédeket, két rióbeli steakhouse-vacsorát és egy közepes viteldíjat jelent."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül R$4080.** Öt éjszaka az ibis Rio de Janeiro Botafogóban a Rua Paulino Fernandesen (éjszakánként körülbelül R$520), és négy a Pousada Valparaísóban a Rua Apeninosn, franciaágyas szoba reggelivel R$370 a saját oldalán.",
+    "**Étkezés, körülbelül R$4430.** Rióban fejenként körülbelül R$240 naponta: reggeli (R$30); ebéd kétszer a Casa Magnóliában az ipanemai Rua Garcia d'Ávilán, háromfogásos R$89-ért, egyszer a Sobrado da Cidadéban a Rua do Rosárión, a CCBB közelében, ahol a hétköznapi menü R$86, és kétszer egy 500 grammos tányér a Riônál; vacsora háromszor a Riô rodízióján és kétszer a botafogói Fogo de Chãóban, ahol a salátabár egy szelet fraldinhával R$149, egy üdítő R$18, a választható felszolgálási díj pedig 13%. São Paulóban körülbelül R$200 naponta: hétköznap ebéd a Momo Lamenben, a teishoku menüje (R$68, rizzsel, misóleves, salátával és gyümölccsel) egy gyümölcslével (R$18), a többi estén pedig egy black tonkotsu lamen (R$63), valamint a Ponto Chic filet mignonos Beirute szendvicse (R$88,18) egy csapolt sörrel (R$19,90).",
+    "**Közlekedés, körülbelül R$1390.** Ugyanazok a transzferek és viteldíjak, a repülőjeggyel fejenként körülbelül R$460, a KAYAK szokásos egyirányú sávjának közepe. **Látnivalók, körülbelül R$760. eSIM-ek, körülbelül R$90. Tartalék, körülbelül R$670.**",
+    "**Hét nap, körülbelül R$8640 kettőnek**, mindkét szállodában három éjszakával (R$2670)."
    ]
   },
   {
-   "title": "Jegyek, telefon és külön fizetendő tételek",
+   "title": "Kényelmes szint: körülbelül R$18 000 kettőnek",
    "paragraphs": [
-    "A Museu do Amanhã teljes árú belépője 40 R$. A Tijuca Nemzeti Park Largo do Machadóból vagy Copacabanáról felnőttenként 132 R$-t tüntet fel. A Paineiras Corcovado oda-vissza kisbusza tartalmazza az emlékmű belépőjét, az ár a dátum és a felszállóhely szerint változik. A MASP keddi idősávja online foglalással ingyenes. A normál teljes árú MASP-jegy 85 R$. Aktív feltöltőkártyás vonallal utazónként egy 30 R$-os Claro-feltöltést számoljon. Adja hozzá az esetleges SIM-vásárlást, biztosítást és vízumköltséget.",
-    "Az Iberia közöl London–São Paulo retúrárpéldákat, de azok más repülőterekre és dátumokra szólnak, mint ez az eltérő érkezési és indulási városú útvonal, és a csatlakozást sem határozzák meg. A London–Rio és a São Paulo–London járatokat együtt, egy többvárosos foglalásban árazza be. A jegybank PTAX eladási referenciaárfolyama 2026. november 27-én amerikai dolláronként 5,5430 R$ volt."
+    "Ez a szint szállásútmutatónk felsőbb kategóriás szállodáit, a Le Cordon Bleu éttermét és a Fogo de Chão teljes churrascóját jelenti Rióban, valamint egy rugalmas viteldíjat. A legnagyobb tétel az étkezés."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül R$5830.** Öt éjszaka a Novotel RJ Praia de Botafogóban, az öbölparti úton (éjszakánként körülbelül R$710), és négy a Mercure São Paulo Grand Plaza Paulistában a Rua Leôncio de Carvalhón, Paraíso Paulista felőli végének közelében (körülbelül R$570).",
+    "**Étkezés, körülbelül R$8440.** Rióban fejenként körülbelül R$480 naponta: reggeli (R$82); ebéd egyszer a Signaturesben, a Le Cordon Bleu iskolaéttermében a botafogói Rua da Passagemen, ahol a hétköznapi vezetői menü R$120, egyszer a Casa Magnóliában, egyszer a Sobrado da Cidadéban, az arroz de patója (R$89) egy maracujás gin koktéllal (R$35), kétszer pedig egy 600 grammos tányér a Riônál, gyümölcslével (R$23); vacsora háromszor a teljes rodízio a Fogo de Chãóban (R$249), mindegyik gyümölcslével és csapolt sörrel (R$16), plusz a 13%-os felszolgálási díj, kétszer pedig a Signaturesben, egy gratinírozott hagymaleves (R$76) és sült cherne (R$125). São Paulóban körülbelül R$300 naponta plusz a reggeli: a Momo Lamen black tonkotsuja (R$63) fél tányér gyozával és egy sörrel, valamint a Ponto Chic filet mignon stroganoffja (R$177,60) egy caipirinhával (R$29,49).",
+    "**Közlekedés, körülbelül R$1770.** Ugyanazok a transzferek, a repülőjeggyel fejenként körülbelül R$650, a KAYAK szokásos sávjának teteje, egy rugalmas jegy ára forgalmas napokon. **Látnivalók, körülbelül R$760. eSIM-ek, körülbelül R$90. Tartalék, körülbelül R$1110.**",
+    "**Hét nap, körülbelül R$13 200 kettőnek**, mindkét szállodában három éjszakával (R$3840)."
+   ]
+  },
+  {
+   "title": "Egy nap minden szinten",
+   "paragraphs": [
+    "A 2. nap a hegyek napja: reggel a kisbusz a Largo do Machadóról a Krisztus-szoborhoz, délután a Copacabana strand, a késői fényre pedig a 513-as busz a Cukorsüveghez. Fejenként: egy átlagos riói étkezési nap, mindkét jegy, három metró- és két buszút (R$33,70), a tartalék és az éjszakai szoba fele."
+   ],
+   "bullets": [
+    "**Szűkös, körülbelül R$640.** Az étkezés (körülbelül R$120), a Corcovado (R$132), a Cukorsüveg (R$210) és az utak együtt körülbelül R$500-at tesznek ki, a tartalékkal körülbelül R$550-et; a HMG Rio fél szobája (körülbelül R$90) ezt körülbelül R$640-re emeli.",
+    "**Középkategória, körülbelül R$940.** Az étkezés (körülbelül R$240) és ugyanazok a jegyek és utak együtt körülbelül R$620-at tesznek ki, a tartalékkal körülbelül R$680-at; az ibis fél szobája (körülbelül R$260) ezt körülbelül R$940-re emeli.",
+    "**Kényelmes, körülbelül R$1290.** Az étkezés (körülbelül R$480) és ugyanazok a jegyek és utak együtt körülbelül R$850-et tesznek ki, a tartalékkal körülbelül R$940-et; a Novotel fél szobája (körülbelül R$355) ezt körülbelül R$1290-re emeli."
+   ]
+  },
+  {
+   "title": "Repülőjegyek és az összeg a repülőjeggyel",
+   "paragraphs": [
+    "A KAYAK London–Rio de Janeiro oldala £813–1193-at ad meg szokásos oda-vissza árként; a British Airways közvetlen járattal repül a Heathrow-ról a Galeãóra, körülbelül 11 óra 50 perc alatt. Egyetlen több városos jegyként árazza be, Rióba be, São Paulóból haza. Számoljon fejenként körülbelül **£800–1200-zal**. A tíznapos összegekhez hozzáadva az út így alakul:",
+    "| Szint | Fejenként, £ | Kettőnek, £ |\n| --- | ---: | ---: |\n| Szűkös | 1270–1650 | 2540–3300 |\n| Közepes | 1600–1980 | 3200–3960 |\n| Kényelmes | 2050–2430 | 4110–4870 |",
+    "A Rio–São Paulo repülőjegy az az egyetlen foglalás, amely a legjobban megmozgatja az összegeket: a KAYAK Brazil R$274–654-et ad meg szokásos egyirányú viteldíjként a Santos Dumontról Congonhasba, a GOL, a LATAM vagy az Azul közvetlen járatán körülbelül 1 óra 10 perc alatt. Ellenőrizze, hogy a jegy tartalmaz-e feladott poggyászt. A [közlekedési útmutató](brazil/transport-brazil) mindkét város repülőtéri összeköttetéseit tartalmazza."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "A végösszeg tartalmazza a nemzetközi repülést?",
-   "a": "Nem. Az egy belföldi repülést tartalmazza. A többvárosos nemzetközi jegyet külön árazza be."
+   "q": "Mennyibe kerül tíz nap Brazíliában?",
+   "a": "Szobán osztozó két személynek fejenként körülbelül R$3330 szűkös költségvetéssel (£460), R$5710 középkategóriában (£790) vagy R$9000 kényelmesen (£1240), kilenc szállodai éjszakával Rióban és São Paulóban, minden étkezéssel, a belföldi repülőjeggyel, a Corcovadóval, a Cukorsüveggel és egy eSIM-mel. Egy londoni oda-vissza jegy fejenként körülbelül £800–1200-at tesz hozzá."
   },
   {
-   "q": "Miért nulla a MASP ára a számításban?",
-   "a": "A tíznapos út kedden keresi fel a MASP-ot, amikor online foglalással ingyenes a belépés. Egy normál teljes árú jegy 85 R$."
+   "q": "Mennyibe kerül egy hét Rióban és São Paulóban?",
+   "a": "Három-három éjszakával a két városban fejenként körülbelül R$2690 szűkös költségvetéssel, R$4320 középkategóriában vagy R$6600 kényelmesen, szobán osztozó két személynek, ugyanazokkal a szállodákkal, étkezésekkel és viteldíjakkal, mint a tíznapos úton, és egy nappali MASP-jeggyel (R$85)."
   },
   {
-   "q": "A kényelmesebb változat luxusszállodával számol?",
-   "a": "A példa a São Pauló-i pousada franciaágyas szobáját és két drágább riói vacsorát tartalmaz. Rióban ugyanazt a dokumentált szobaárat használja, mint a többi szint. Cserélje ki a választott szálloda árára."
+   "q": "Benne vannak a szállodai szobák az összegekben?",
+   "a": "Igen: körülbelül R$1820 kettőnek szűkös költségvetéssel, R$4080 középkategóriában és R$5830 kényelmesen, öt éjszakára egy megnevezett botafogói szállodában és négyre Paraísóban."
   },
   {
-   "q": "Hogyan frissítsem a költségvetést a saját utamhoz?",
-   "a": "Induljon ki a helyi részösszegből. Egyszer adja hozzá a kettejük szobájára kapott ajánlatokat, majd a két belföldi jegyet poggyásszal. Erre az összegre számítson 10% tartalékot, végül adja hozzá mindkét felnőtt többvárosos nemzetközi repülőjegyének végösszegét. A személyenkénti értékhez ossza kettővel."
+   "q": "Mennyi költségvetéssel számoljak naponta Brazíliában?",
+   "a": "Ezen az útvonalon fejenként körülbelül R$330 naponta szűkös költségvetéssel, R$570 középkategóriában és R$900 kényelmesen a szobával együtt, vagy R$240, 370 és 610 nélküle, szobán osztozó két személyre."
+  },
+  {
+   "q": "Mennyibe kerül a Corcovado és a Cukorsüveg?",
+   "a": "A Krisztus-szoborhoz vezető hivatalos kisbusz R$132 felnőttenként a Largo do Machadóról vagy a Copacabanáról, a visszautat és a műemléket is beleértve; a Cosme Velhóból induló vonat R$139. A Cukorsüveg kötélpályája R$210-től indul egy normál jegyért, mindkét szakasszal a Praia Vermelhától."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "Rio de Janeiro",
-   "note": "Öt éjszaka. Vesse össze az aktuális botafogói árat a táblázat belvárosi referenciaszobájával."
+   "name": "Botafogo, Rio de Janeiro",
+   "note": "1–5. éjszaka.",
+   "hotels": [
+    {
+     "note": "A szűkös szint öt riói éjszakája, az öbölparttól néhány percre.",
+     "rate": "Éjszakánként körülbelül R$180, a KAYAK Brazil kéthetes szobaára (R$183), 2026. december 2."
+    },
+    {
+     "note": "A középkategóriás szint öt éjszakája, a tíznapos útiterv riói szállodája.",
+     "rate": "Éjszakánként körülbelül R$520, a KAYAK Brazil kéthetes ársávjának (R$455–583) közepe, 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint öt éjszakája, az öbölparti úton.",
+     "rate": "Éjszakánként körülbelül R$710, a KAYAK Brazil kéthetes ársávjának (R$639–789) közepe, 2026. december 2."
+    }
+   ]
   },
   {
-   "name": "Paraíso",
-   "note": "Négy éjszaka. Vesse össze az Ön napjaira a fenti 230 R$, 340 R$ és 370 R$ szobaárat."
+   "name": "Paraíso, São Paulo",
+   "note": "6–9. éjszaka.",
+   "hotels": [
+    {
+     "note": "A szűkös szint négy São Paulo-i éjszakája, reggelivel.",
+     "rate": "R$230 éjszakánként standard kétágyas szobáért reggelivel a szálloda saját oldalán, 2026. december 2."
+    },
+    {
+     "note": "A középkategóriás szint négy éjszakája, reggelivel, a Paraíso állomás közelében; a tíznapos útiterv São Paulo-i szállodája.",
+     "rate": "R$370 éjszakánként franciaágyas szobáért (R$340 két különálló ággyal) reggelivel a saját oldalán, 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint négy éjszakája, Paraíso Paulista felőli végének közelében.",
+     "rate": "Éjszakánként körülbelül R$570, a KAYAK Brazil kéthetes szobaára (R$568), 2026. december 2."
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Hotel Americano",
-   "supports": "Riói szoba- és reggeliár 2026-ban, ünnepnapokon és nagy eseményeken kívül, valamint a cím."
+   "label": "Európai Központi Bank: euró referencia-árfolyamok",
+   "supports": "2026. december 1-jei árfolyamok: 1 EUR = 6,0606 BRL és 0,83543 GBP."
   },
   {
-   "label": "Hotel Paraíso",
-   "supports": "A São Pauló-i normál szoba kétszemélyes elhelyezése, meghirdetett éjszakánkénti ára és szobainformációk."
+   "label": "Banco Central do Brasil: PTAX",
+   "supports": "2026. december 1-jei PTAX: vételi 5,56800 és eladási 5,56860 real egy amerikai dollárra."
   },
   {
-   "label": "Pousada Valparaíso",
-   "supports": "Paraísói, két külön ágyas és franciaágyas szobák díja reggelivel, valamint a változó árképzés feltételei."
+   "label": "KAYAK Brazil: HMG Rio (Hmg Suites Inn Budget Rio)",
+   "supports": "Cím: Rua São Clemente 23, Botafogo; a leírás szerint a botafogói strandra néz; az előző két hétben a KAYAKon talált legolcsóbb és legdrágább szoba R$183."
+  },
+  {
+   "label": "KAYAK Brazil: ibis Rio de Janeiro Botafogo",
+   "supports": "Cím: Rua Paulino Fernandes 39, Botafogo; az előző két hétben a KAYAKon talált szobák R$455-től R$583-ig."
+  },
+  {
+   "label": "KAYAK Brazil: Novotel RJ Praia de Botafogo",
+   "supports": "Cím: Praia de Botafogo 330; az előző két hétben a KAYAKon talált szobák R$639-től R$789-ig."
+  },
+  {
+   "label": "Hotel Paraíso: standard kétágyas szoba",
+   "supports": "Standard kétágyas szoba R$230 éjszakánként reggelivel; cím: Rua Rafael de Barros 52, Paraíso."
+  },
+  {
+   "label": "Pousada Valparaíso: árak",
+   "supports": "Napi árak reggelivel: Duplo Standard (két különálló ágy) R$340, Duplo Casal R$370; cím: Rua Apeninos 1102."
+  },
+  {
+   "label": "KAYAK Brazil: Mercure São Paulo Grand Plaza Paulista",
+   "supports": "Az előző két hétben a KAYAKon talált legolcsóbb és legdrágább szoba R$568."
+  },
+  {
+   "label": "Hotel Americano: árak",
+   "supports": "Szobák reggeli nélkül; a reggeli személyenként R$30 felár; cím: Rua Joaquim Silva 69, Lapa."
   },
   {
    "label": "Riô Restaurante",
-   "supports": "A catetei étterem súlyra mért ebédjének és esti rodíziójának árai, italok és nyitvatartási napok."
+   "supports": "Rua do Catete 104; súlyra mért ebédbüfé kilónként R$89,90 hétfőtől péntekig, R$109,90 szombaton, vasárnap és ünnepnapokon; szombati feijoada; esti pizzarodízio büfével keddtől vasárnapig 18:00-tól 23:00-ig (vasárnap és ünnepnapokon 22:00-ig), R$54,90 keddtől csütörtökig vagy R$64,90 péntektől vasárnapig és ünnepnapokon; az italokat külön számítják fel."
   },
   {
-   "label": "Fogo de Chão Botafogo",
-   "supports": "A botafogói étterem helyi étlapja, steak és saláta, rodíziók és italárak."
+   "label": "Fogo de Chão Botafogo: étlap",
+   "supports": "Rodízio completo R$249; salátabár fraldinhával vagy alcatrával R$149, filet mignonnal R$169; ásványvíz R$16, üdítő R$18, frissen facsart gyümölcslé R$23, Heineken csapolt 250 ml R$16; a választható 13%-os felszolgálási díj nincs benne; szűrt vizet kínálnak a 7047/2015. számú állami törvény értelmében."
   },
   {
-   "label": "Restaurante Oana",
-   "supports": "São Pauló-i étlap a megnevezett fogások egyedi áraival."
+   "label": "Diário do Rio: vezetői ebédmenük a Zona Sulban",
+   "supports": "2026. október 20-i lista: Casa Magnólia, Rua Garcia d'Ávila 151, Ipanema, háromfogásos vezetői menü keddtől péntekig 12:00-tól 16:00-ig R$69-től, egyéb főételek R$89 (köztük csirkeparmigiana, stroganoff, grillezett hal); Signatures, a Le Cordon Bleu étteremiskolája, Rua da Passagem 179, Botafogo, vezetői menü R$120 keddtől péntekig ebédkor, hetente változik."
   },
   {
-   "label": "InterContinental São Paulo",
-   "supports": "Víz, kávé és friss gyümölcslé ára a szálloda reggeli étlapján."
+   "label": "Momo Lamen: étlap",
+   "supports": "Rua dos Estudantes 34, Liberdade; shoyu lamen R$53, Black Tonkotsu R$63, teishoku menük R$68 hétköznapi ebédkor, gyoza R$28, víz R$8, üdítő R$9, gyümölcslé R$18, long-neck sör R$18."
   },
   {
-   "label": "LATAM Airlines",
-   "supports": "A LATAM meghirdeti a Rio de Janeiro–São Paulo útvonalat és egy induló viteldíjat."
+   "label": "Ponto Chic: étlap",
+   "supports": "A Praça Oswaldo Cruz 26. szám alatti étterem, Paraíso; Bauru R$49,90, filet mignon Beirute R$88,18, filet mignon stroganoff R$177,60, doboz üdítő R$9,90, caipirinha R$29,49, csapolt sör R$19,90, kávé R$9,38; a Bauru története."
   },
   {
-   "label": "MetrôRio és AGETRANSP",
-   "supports": "A MetrôRio normál menetjegye és a Giro letéti díja."
+   "label": "InterContinental São Paulo: reggeliétlap",
+   "supports": "Tapioca R$42, café com leite R$17, frissen facsart gyümölcslé R$23; Alameda Santos 1123."
   },
   {
-   "label": "Metrô de São Paulo",
-   "supports": "Egyszeri QR-jegy és São Pauló-i metró- vagy elővárosivasút-viteldíj."
+   "label": "Rio de Janeiro Városi Közlekedési Titkárság: a 3898. számú határozat (Normas Brasil másolat)",
+   "supports": "Előre fizetett taxidíjtáblázat 2026. január 11-től: Tom Jobim (Galeão)–Botafogo R$101 tarifa 1, R$120 tarifa 2; Santos Dumont–Botafogo R$47 és R$56; az utalvány a pultnál vásárolható; az útdíj külön."
   },
   {
-   "label": "GRU Airport",
-   "supports": "A reptéri állomás elhelyezkedése és terminálonkénti transzferek Guarulhoson."
+   "label": "São Paulo Városháza: taxidíjak",
+   "supports": "2025. augusztus 11-től a közönséges taxik: alapdíj R$6,55, kilométerenként R$4,80; a 2-es zászló (Bandeira 2) hétfőtől szombatig 20:00 és 06:00 között, vasárnap és ünnepnapokon pedig egész nap 30%-ot ad hozzá."
   },
   {
-   "label": "Museu do Amanhã",
-   "supports": "A Museu do Amanhã teljes árú belépője, idősávos látogatása, nyitvatartási napjai és utolsó belépése."
+   "label": "MetrôRio: viteldíjak",
+   "supports": "A MetrôRio egyszeri jegye az 1-es, a 2-es és a 4-es vonalon R$7,90; az 50.208. számú, 2026. március 10-i rendelet 2026. április 12-től R$7,90-en tartja a nyilvános viteldíjat, bár az AGETRANSP R$8,20-at állapított meg."
   },
   {
-   "label": "Tijuca Nemzeti Park",
-   "supports": "A Tijuca Nemzeti Park a Corcovado hivatalos vasúti és kisbuszos felszállóhelyeit, valamint az utazást és a belépést egyesítő díjakat közli."
+   "label": "Metrô de São Paulo: jegyek",
+   "supports": "Az egyszeri QR-jegy R$5,40, egy útra érvényes, és a metrón és a CPTM-en is használható."
   },
   {
-   "label": "Museu de Arte de São Paulo",
-   "supports": "A látogatók foglalási kötelezettsége, a teljes árú belépő, heti és ünnepnapi zárvatartás."
+   "label": "GRU repülőtér: vonat",
+   "supports": "Aeroporto–Guarulhos állomás a CPTM 13-Jade vonalán; üzemidő vasárnaptól péntekig 04:00–00:00, szombaton 04:00–01:00; ingyenes busz az állomástól az 1-es és a 3-as terminálhoz, valamint a 2-es terminálhoz."
   },
   {
-   "label": "Claro Brasil",
-   "supports": "Feltöltőkártyás szolgáltatás feltöltési és megújítási ajánlatai."
+   "label": "KAYAK Brazil: Santos Dumont–Congonhas",
+   "supports": "Szokásos egyirányú árak R$274–654; közvetlen járatok a GOL, a LATAM és az Azul üzemeltetésében; átlagos időtartam 1 óra 9 perc."
   },
   {
-   "label": "Iberia",
-   "supports": "A légitársaság közzétett példája London–São Paulo retúrjegyre."
+   "label": "KAYAK UK: London–Rio de Janeiro",
+   "supports": "Szokásos oda-vissza árak £813–1193; közvetlen járat a British Airwayszel, átlagos időtartam 11 óra 50 perc."
   },
   {
-   "label": "Banco Central do Brasil",
-   "supports": "PTAX vételi és eladási referenciaértékek 2026. november 27-én."
+   "label": "Tijuca Nemzeti Park: hogyan látogassa meg a Corcovadót",
+   "supports": "A Paineiras-Corcovado kisbusz a Largo do Machadóról vagy a Copacabanáról R$132 felnőttenként; a visszautat és a műemléket is beleértve; csak a műemlék R$60 a gyalogosoknak; a 2026. augusztus 3. óta tartó mozgólépcsős munkák a csúcson a befogadóképességet a felére csökkentik."
   },
   {
-   "label": "Kanadai külügyminisztérium",
-   "supports": "Biztonság és közlekedés: engedélyezett fuvarok Rio nemzetközi repülőterére és onnan."
+   "label": "Parque Bondinho Pão de Açúcar: jegyek",
+   "supports": "Bondinho-jegy R$210-től, mindkét kötélpálya-szakasszal a Praia Vermelhától az Urca-dombon át a Cukorsüvegig; utolsó felszállás 19:30; Av. Pasteur 520, Urca; metróval a Botafogo állomásig, onnan a 513-as busszal (Urca–Metrô Botafogo) az UNIRIO-ig, majd 260 m séta."
   },
   {
-   "label": "Paineiras Corcovado",
-   "supports": "Hivatalos oda-vissza kisbusz és belépő az emlékműhöz. Az ár a dátumtól és felszállóhelytől függ."
+   "label": "Museu do Amanhã: nyitvatartás és jegyek",
+   "supports": "Teljes árú belépő R$40, időpontos belépés, szerdánként zárva, utolsó belépés 17:00."
   },
   {
-   "label": "Rio önkormányzati közlekedési titkársága",
-   "supports": "3898. sz. határozat, 3–5. cikk és Tom Jobim melléklet: pultnál vásárolt utalvány, útdíjak és Botafogo tarifái."
+   "label": "Museu de Arte de São Paulo: látogatás",
+   "supports": "Teljes árú belépő R$85; kedden 10:00-tól 20:00-ig ingyenes; az online foglalás kötelező, az ingyenes napokon is; hétfőn zárva."
   },
   {
-   "label": "Aerotáxi",
-   "supports": "Visszaúti kártyaajánlat és városnegyedek szerinti árak a Galeãóra visszavezető útra."
+   "label": "Claro: flex csomag látogatóknak",
+   "supports": "eSIM-csomag nemzetközi látogatóknak: 20 GB 15 napra R$44,90, 30 GB 30 napra R$59,90; csak hitelkártyával; az aktiváláshoz útlevélszám és egy ideiglenes brazíliai cím szükséges."
   },
   {
-   "label": "RIOgaleão",
-   "supports": "Engedélyezett normál taxik felvételi helye a földszinti A ajtónál és a taxiszövetkezetek."
+   "label": "Az Egyesült Királyság Külügyi, Nemzetközösségi és Fejlesztési Hivatala: beutazási feltételek",
+   "supports": "A brit útlevél birtokosai vízum nélkül, turizmus céljából legfeljebb 90 napig látogathatják Brazíliát."
   },
   {
-   "label": "Rio önkormányzati közlekedési titkársága",
-   "supports": "3893. sz. határozat, 1. cikk: tarifa-időszakok és a nagy poggyász után felszámítható díj."
+   "label": "A San Franciscó-i Brazil Főkonzulátus: e-vízum",
+   "supports": "2025. április 10. óta az ausztrál, kanadai és amerikai útlevél birtokosainak e-vízumra van szükségük; díja US$80,90."
   },
   {
-   "label": "Hotel Paraíso foglalások",
-   "supports": "2027. márciusi szobakeresés két főre, adók nélküli négyéjszakás ár és szállodai visszaigazolás."
+   "label": "LIESA: 2027-es jegyek",
+   "supports": "A 2027-es versengő felvonulások február 7-én, 8-án és 9-én; a Bajnokok szombatja február 13-án."
   },
   {
-   "label": "Rio önkormányzati közlekedési titkársága – 2026. decemberi taxitarifa",
-   "supports": "A 3973. sz. határozat 1. cikke (Hivatalos Közlöny, november 26., 10. oldal) a megjelölt 2026. decemberi időszakban éjjel-nappal engedélyezi a 2. tarifát."
+   "label": "HMG Rio",
+   "supports": "A reggelit naponta szolgálják fel (kontinentális 05:00-tól 07:30-ig, büfé 07:30-tól 10:00-ig); a GYIK a zuhanyért (R$35) és a közeli parkolásért sorol fel díjat, a reggeliért nem."
+  },
+  {
+   "label": "VLT Carioca",
+   "supports": "Egyszeri jegy R$5,00; vonalak: Santos Dumont–Terminal Gentileza, Santos Dumont–Central és Praça XV–Terminal Gentileza; naponta 05:00-tól 23:00-ig."
+  },
+  {
+   "label": "Rio Ônibus (a riói buszüzemeltetők szövetsége): viteldíj",
+   "supports": "A jelenlegi városi buszjegy R$5,00."
+  },
+  {
+   "label": "Diário do Rio: a riói buszjegy R$5-ra emelkedik",
+   "supports": "A város 2025. december 30-án kihirdetett rendelete: a városi viteldíj R$4,70-ről R$5-re emelkedik 2026. január 4-től a rendes buszokon, a BRT-n, a VLT-n és a kisbuszokon."
+  },
+  {
+   "label": "Diário do Rio: karneváli falatozóhelyek",
+   "supports": "2026. február 12-én jelent meg: Espetto Carioca, Avenida Atlântica 11-es kioszk, a Rua República do Peruval szemben, Copacabana; marhanyárs és szalonnás csirkenyárs darabonként R$21 farofával és vinaigrette-tel; chope tulipa R$13-tól; naponta 09:00-tól tart nyitva."
+  },
+  {
+   "label": "Diário do Rio: hol nézhető a világbajnokság",
+   "supports": "2026. június 2-án jelent meg: Rio Tap Beer House, Travessa dos Tamoios 32, C bolt, Flamengo; Tap Búrguer 4.0 sült krumplival R$58,90."
+  },
+  {
+   "label": "Diário do Rio: Sobrado da Cidade",
+   "supports": "2026. szeptember 4-én jelent meg: Rua do Rosário 34, Centro, a CCBB közelében; hétköznapi vezetői menü (előétel, főétel, desszert) R$86, 11:30–16:30; arroz de pato R$89; Maracugin koktél R$35; hétfőtől péntekig 11:30-tól 17:00-ig, hétvégén 12:00-tól 18:00-ig tart nyitva."
+  },
+  {
+   "label": "Signatures by Le Cordon Bleu: étlap",
+   "supports": "Rua da Passagem 179, Botafogo; à la carte gratinírozott hagymaleves Gruyère-rel R$76, sült cherne filé R$125."
+  },
+  {
+   "label": "Országos Meteorológiai Intézet (INMET): éghajlati normálértékek",
+   "supports": "1991–2020 havi csapadék: São Paulo (Mirante de Santana) május 66,3, június 59,7, július 48,4, augusztus 32,3 mm; Rio de Janeiro (Alto da Boa Vista) május 180,8, június 154,1, július 179,9, augusztus 150,5 mm, ezek a legszárazabb hónapjai; mindkét állomás novembertől márciusig a legcsapadékosabb."
+  },
+  {
+   "label": "Trem do Corcovado: hasznos tudnivalók",
+   "supports": "Felnőttjegy R$139, a visszautat és a műemléket is beleértve."
   }
  ],
  "airport": {
@@ -193,27 +329,27 @@
  },
  "photos": {
   "brazil-trip-cost-1": {
-   "alt": "A Museu do Amanhã fehér teteje a riói vízparton",
-   "caption": "A Museu do Amanhã fehér teteje a riói vízparton."
+   "alt": "A Museu do Amanhã fehér teteje a víz mellett Rióban",
+   "caption": "A Museu do Amanhã fehér teteje a víz mellett Rióban."
   },
   "brazil-trip-cost-2": {
-   "alt": "Pálmák és emlékmű a Praça Mauán",
-   "caption": "Pálmák és emlékmű a Praça Mauán."
+   "alt": "Pálmák és egy emlékmű a Praça Mauán",
+   "caption": "Pálmák és egy emlékmű a Praça Mauán."
   },
   "brazil-trip-cost-3": {
-   "alt": "Látogatók a vörös vázas MASP épülete alatt São Paulóban",
-   "caption": "Látogatók a vörös vázas MASP épülete alatt São Paulóban."
+   "alt": "Látogatók a vörös keretes MASP-épület alatt São Paulóban",
+   "caption": "Látogatók a vörös keretes MASP-épület alatt São Paulóban."
   },
   "brazil-trip-cost-5": {
-   "alt": "Látogatók nézik az interaktív kiállításokat a riói Museu do Amanhã belsejében",
-   "caption": "Látogatók járják be a Museu do Amanhã egyik kiállítótermét."
+   "alt": "Látogatók interaktív kiállítási darabokat néznek a riói Museu do Amanhã belsejében",
+   "caption": "Látogatók egy kiállítótermet fedeznek fel a Museu do Amanhãban."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

@@ -1,133 +1,241 @@
 {
  "lang": "sv",
  "source": "money-guatemala",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Pengar i Guatemala",
  "province": "Guatemala",
- "title": "Pengar i Guatemala: quetzales till marknader, båtar och Tikal",
- "description": "Räkna i GTQ, jämför ett faktiskt parkinträde med Banco de Guatemalas dollarkurs och planera när du ska ta ut kontanter inför en dag vid sjön eller på marknaden.",
- "searchIntent": "Räkna i GTQ, jämför ett faktiskt parkinträde med Banco de Guatemalas dollarkurs och planera när du ska ta ut kontanter inför en dag vid sjön eller på marknaden.",
- "intro": "Lägg undan pengarna till båten tillbaka innan du handlar på en marknad vid sjön. Både båtresan och inköpen ingår i samma dagskassa, men bara båten tar dig tillbaka till hotellet. Fråga operatören om pris och betalningssätt medan du fortfarande har tillgång till en bank.",
- "answer": "Priser märkta Q anges i guatemalanska quetzales (GTQ). På Tikal kostar ordinarie inträde för utländska besökare 150 GTQ, medan biljetterna för soluppgång eller solnedgång kostar 250 GTQ plus guide. Den 29 november 2026 motsvarade 1 USD enligt centralbankens referenskurs 7,65281 GTQ. Ta ut pengar innan du lämnar en större stad för en marknad eller en by vid sjön.",
- "duration": "Före bokning och innan du lämnar en större stad",
- "base": "Antigua, orterna vid Atitlánsjön och Flores",
- "season": "Använd en ny kursuppgift den dag du betalar.",
+ "title": "Pengar i Guatemala: quetzales, dollar, kort och parkavgifter",
+ "description": "Pengar i Guatemala: quetzalen och dess kurs, amerikanska dollar, kort och bankomater, parkavgifter som betalas på bank, de viktigaste biljettpriserna och dricks.",
+ "searchIntent": "Pengar i Guatemala: quetzalen och dess kurs, amerikanska dollar, kort och bankomater, parkavgifter som betalas på bank, de viktigaste biljettpriserna och dricks.",
+ "intro": "Guatemala går på quetzal, och det mesta du köper lokalt är prissatt i den: sjöbåtarna, marknadsstånden, de små matställena och parkportarna. Turistskyttlarna, turerna och många hotell anger i stället pris i amerikanska dollar, och flyget till Flores betalas online med kort. Den här guiden förklarar valutan och dess referenskurs, vilka priser som anges i vilken valuta, var du växlar pengar och tar ut dem på ett säkert sätt, hur långt du kommer med kort, vilka parkavgifter som betalas på en bank eller online i stället för vid porten, vad de viktigaste avgifterna och biljettpriserna kostar och hur dricksen på en restaurangnota fungerar.",
+ "answer": "Priser märkta Q är i quetzales (GTQ). Enligt centralbankens referenskurs för den 1 december 2026 motsvarade USD 1 GTQ 7,64909, så GTQ 100 är cirka USD 13, EUR 12 eller GBP 10. Skyttelbussar och turer anger pris i dollar. Båtar, marknader och parkavgifter är i quetzales, från **GTQ 25** för en överfart med sjöbåt till **GTQ 150** för Tikal. Ta med ett Visa- eller Mastercard, ett andra kort som förvaras separat och några amerikanska dollar i kontanter, som banker växlar mycket lättare än pund, euro eller kanadensiska dollar. Ta ut pengar på dagen, inne på en bank, före en by- eller marknadsdag.",
+ "duration": "Innan du flyger, och före varje sjö-, marknads- eller parkdag",
+ "base": "Antigua, städerna vid Atitlánsjön, Lanquín och Flores",
+ "season": "Referenskursen rör sig lite. Kontrollera den den dag du betalar.",
  "keywords": [
-  "Guatemalas quetzal",
-  "bankomat Guatemala",
+  "Guatemala quetzal",
+  "Guatemala bankomat",
+  "pengar Guatemala",
+  "betala biljett Tikal",
   "kontanter Atitlánsjön"
  ],
  "sections": [
   {
-   "title": "Räkna om ett belopp i quetzales för att kunna jämföra",
+   "title": "Quetzalen, dess sedlar och kursen",
    "paragraphs": [
-    "Skriv GTQ eller Q för quetzales och USD för amerikanska dollar i dina anteckningar. Läs vilken valuta hotellet har angett innan du jämför rumspriset med en skyttelbuss. Om valutan saknas, be säljaren bekräfta den skriftligt och ange om priset gäller per person, fordon eller rum.",
-    "Guatemalas kulturministerium anger 150 GTQ för en ordinarie biljett för utländska besökare till [Tikal](guatemala/flores-and-tikal). Med centralbankens referenskurs på 7,65281 den 29 november 2026 dividerar du 150 med 7,65281 och får cirka 19,60 USD. Två ordinarie biljetter för utländska besökare kostar 300 GTQ, cirka 39,20 USD exklusive eventuella betalningsavgifter. För soluppgång eller solnedgång tillkommer 100 GTQ per ordinarie biljett. Två utländska vuxna behöver alltså biljetter för 500 GTQ för soluppgången, plus en auktoriserad guide som ni anlitar själva och som krävs utanför ordinarie öppettider. Begär en separat prisuppgift för guide och transport."
+    "Guatemalas valuta är quetzalen, skriven GTQ av banker och Q på prisskyltar och menyer, och indelad i 100 centavos. Banco de Guatemala ger ut sedlar på GTQ 1 (grön), 5 (lila), 10 (röd), 20 (blå), 50 (orange), 100 (sepia) och 200, och mynt på 1, 5, 10, 25 och 50 centavos och GTQ 1. Små sedlar, GTQ 5 till 20, räcker till båtbiljetter och marknadsstånd utan att du behöver vänta på växel.",
+    "Centralbanken publicerar en referenskurs varje dag. Våra guider om Guatemala räknar om efter kursen för den 1 december 2026, USD 1 = GTQ 7,64909, och med Europeiska centralbankens kurser för samma dag var en euro värd cirka GTQ 8,34 och ett pund cirka GTQ 9,99. Kursen rör sig knappt: den 5 december stod den på GTQ 7,65405. För snabba överslag blir de vanliga beloppen så här:",
+    "| Quetzales | Amerikanska dollar, cirka | Euro, cirka | Pund, cirka |\n| --- | ---: | ---: | ---: |\n| GTQ 25, en överfart med sjöbåt | 3,30 | 3,00 | 2,50 |\n| GTQ 50, entré till Semuc Champey | 6,50 | 6,00 | 5,00 |\n| GTQ 100 | 13 | 12 | 10 |\n| GTQ 150, biljetten till Tikal | 19,60 | 18 | 15 |\n| GTQ 500 | 65 | 60 | 50 |\n| GTQ 1 000 | 131 | 120 | 100 |"
    ]
   },
   {
-   "title": "Planera kontantbehoven innan du åker till sjön eller marknaden",
+   "title": "Dollar eller quetzales: vilket pris som är vilket",
    "paragraphs": [
-    "Enligt USA:s International Trade Administration finns det färre bankomater på landsbygden än i Guatemala City. Internationella kort accepteras på många håll i huvudstaden och på välbesökta turistorter, men enskilda båtoperatörer, marknadsstånd och små boenden kan ta olika betalningsmedel. Fråga innan du åker. För [marknaden i Chichicastenango](guatemala/chichicastenango) anger Ajachel Travel Agency 200 GTQ per person för skyttelbussen tur och retur från Panajachel torsdag eller söndag. Två personer som lägger undan 500 GTQ har 100 GTQ kvar till mat och inköp när biljetterna är betalda. Fråga resebyrån om du behöver betala vid bokningen.",
-    "Vid Atitlánsjön, be båtoperatören ange vilken överfart priset gäller, antalet passagerare och en retur i dagsljus. Kontrollera att det finns flytvästar ombord. Frankrike råder dig att kräva en efter dödsolyckor på sjön, och Kanada avråder från båtresor på natten. Lägg det offererade priset och en liten reserv i quetzales för sig, skilda från övriga fickpengar. Fråga boendet om återstoden ska betalas kontant och om priset är i GTQ eller USD. Undvik att gå ut på natten enbart för att hitta en fungerande bankomat."
+    "Två valutor löper sida vid sida på turistrutten. Skyttelbolag, researrangörer och många hotell anger pris i amerikanska dollar. Guatemala Transportation, till exempel, prissätter varje plats i dollar ”som referens” med GTQ 8 per dollar och tar bara emot bokningar mot delbetalning eller full betalning. Den kursen är vänligare mot företaget än centralbankens: deras skyttelbuss till Antigua för USD 18 kostar GTQ 144 med deras kurs, cirka GTQ 138 med bankens.",
+    "Att jämföra samma resa i båda valutorna kan spara pengar. För torsdags- och söndagsmarknaden i [Chichicastenango](guatemala/chichicastenango) säljer Ajachel Travel Agency i Panajachel skyttelbussen tur och retur, ut kl. 08:00 och tillbaka kl. 14:00, för GTQ 200 per person, cirka USD 26. Guatemala Transportations tur från Panajachel kostar USD 30, vilket är GTQ 240 med deras egen kurs. Byråns pris i quetzales är cirka GTQ 40 billigare per plats.",
+    "Allt som köps lokalt är i quetzales: San Juan Bautista-båtarna på Atitlánsjön för GTQ 25 per överfart, de skyddade områdena, biljetten till Tikal, och hantverkarna och de små försäljarna på landsbygden och i småstäderna, som förväntar sig lokala kontanter. Så snart ett prisbesked bara visar en siffra, be att få valutan, och om priset är per person, per fordon eller per rum, skriftligt."
    ]
   },
   {
-   "title": "Använd en bankomat inne på banken under öppettid",
+   "title": "Att växla pengar, och kontanterna du deklarerar",
    "paragraphs": [
-    "Välj en automat inne på en bank eller i en affär, helst där det finns personal. Skydda knappsatsen och stoppa undan pengarna innan du går. Om kortet fastnar, kontakta bankpersonalen eller ring din kortutgivare på det officiella numret. Avböj hjälp från den som erbjuder sig att ta ut kortet. Tysklands utrikesministerium varnar för kortkopiering både i bankomater och på försäljningsställen. Håll uppsikt över kortet när du betalar och kontrollera transaktionen på kontot.",
-    "Kanada uppger att vissa automater tar kanadensiska bankkort med fyrsiffrig pinkod och att femsiffriga kanadensiska koder inte accepteras. Kontrollera kortutgivarens uttagsavgift och pinkod samt vilka reservalternativ du har redan hemma. Förvara ett andra betalningsmedel separat så att ett spärrat kort inte hindrar din transfer eller hotellincheckning."
+    "Ta med amerikanska dollar i kontanter, oavsett din hemvaluta: de flesta stora banker växlar dem, medan brittiska pund ofta inte kan växlas, kanadensiska dollar inte kan växlas alls, och euro är svårare och dyrare att växla än dollar. Några dollar i kontanter täcker dig också om ett kort spärras eller en automat sväljer det.",
+    "Växla pengar på en bank, ett hotell eller ett växlingskontor (casa de cambio), de tryggare ställena, aldrig hos någon som närmar sig dig på gatan, och räkna quetzalerna vid disken.",
+    "Guatemalas flygplatsskatt vid avresa, USD 30 eller samma belopp i quetzales, ingår normalt i priset på din flygbiljett.",
+    "Deklarera kontanter, resecheckar och innehavarpapper till ett sammanlagt värde över USD 10 000 när du reser in i eller ut ur Guatemala (dekret 15-2026, artikel 81, i kraft sedan den 17 september 2026). [Inreseguiden](guatemala/entry-guatemala) tar upp resten av ankomstformaliteterna."
    ]
   },
   {
-   "title": "Välj valuta att växla",
+   "title": "Kort: var de fungerar och hur du håller dem säkra",
    "paragraphs": [
-    "Kanada uppger att amerikanska dollar kan växlas på de flesta större banker och att kanadensiska dollar inte kan växlas i Guatemala. Enligt brittiska FCDO går det ofta inte att växla brittiska pund medan amerikanska dollar är mycket lättare att växla. Fråga banken vilka sedlar och id-handlingar den accepterar innan du gör en särskild resa dit. Jämför hur många quetzales du får efter avgifter, med centralbankens kurs som referens.",
-    "Enligt artikel 81 i dekret 15-2026 ska du vid in- eller utresa deklarera kontanter, resecheckar och innehavarpapper när deras sammanlagda värde överstiger motsvarande 10 000 USD. Tysklands utrikesministerium anger deklaration från 10 000 USD, så deklarera även det beloppet. Förvara deklarationen tillsammans med dina [in- och utresehandlingar](guatemala/entry-guatemala)."
+    "Visa, Mastercard och American Express accepteras i allmänhet, och företag i Guatemala City och de välbesökta turistområdena tar internationella kreditkort. Vid ett marknadsstånd, en båtbrygga eller en bybutik, räkna med kontanter. Online betalas biljetten till Tikal bara med Visa eller Mastercard, med ett påslag på 2,30 % på varje biljett som betalas med ett kort utfärdat utomlands, så en utländsk vuxen betalar cirka GTQ 153.",
+    "Kortkloning förekommer i hela landet, vid bankomater och i kassan, så ha kortet inom synhåll och be att få den mobila terminalen buren till dig."
+   ]
+  },
+  {
+   "title": "Bankomater: var och när du tar ut pengar",
+   "paragraphs": [
+    "Bankomater finns i rikligt antal i Guatemala City men är mycket sällsyntare på landsbygden, så ta ut pengar i staden eller en större ort före en dag vid sjöbyarna, på marknaden eller i en nationalpark, och nå Lanquín med de quetzales du behöver för Semuc Champey. De flesta automater ger också kontanter på ett kreditkort. Kontrollera din utgivares kontantuttagsavgift innan du förlitar dig på en.",
+    "Använd en automat inne på en bank eller i ett företag, bevakad av kameror eller personal, gå på dagen och ta ut små belopp: expresskidnappningar, där offer tvingas tömma sina konton vid bankomater, är vanliga i Guatemala, vilket vår [guide om hälsa och säkerhet](guatemala/health-and-safety-guatemala) förklarar. Ett kort som automaten behåller kan vara ett bedrägeriförsök: ring din bank i stället för att ta emot hjälp från någon i närheten.",
+    "Bara vissa automater tar kanadensiska betalkort, och bara med en fyrsiffrig PIN-kod. Byt en femsiffrig PIN-kod hemma innan du flyger.",
+    "Planera varje dags kontanter innan du ger dig av. En dag vid Atitlánsjön för två från Panajachel till San Juan La Laguna och tillbaka kostar GTQ 100 enbart i båtbiljetter, fyra överfarter à GTQ 25, före lunch eller något som köps i byn."
+   ]
+  },
+  {
+   "title": "Avgifter du betalar på en bank eller online, inte vid porten",
+   "paragraphs": [
+    "Flera av Guatemalas parkavgifter betalas på en bank eller online före dagen, inte vid ett biljettfönster vid ankomsten.",
+    "[Tikal](guatemala/flores-and-tikal): köp online upp till 30 dagar i förväg med ett Visa- eller Mastercard och få en PDF, elektroniskt formulär 63A2. Eller fråga vid disken på valfritt BANTRAB-bankkontor i landet, som utfärdar samma formulär. På dagen är den enda platsen att betala en BANTRAB-disk vid parkens första kontrollpunkt, cirka 20 km före besökscentret: det finns inget biljettkontor inne i parken, och mobilsignalen där är begränsad eller saknas. En oanvänd biljett förblir giltig i 30 dagar efter köpet. En utländsk vuxen betalar GTQ 150, barn under 10 år kommer in gratis, och soluppgång eller solnedgång kostar GTQ 100 mer vardera, utöver ordinarie entré och med en auktoriserad guide som du ordnar själv.",
+    "[Semuc Champey](guatemala/semuc-champey) och Yaxhá-Nakum-Naranjo, som båda drivs av CONAP, rådet för skyddade områden, kan betalas i förväg på valfritt Banrural-kontor: ge kassören CONAPs koder, Atx 249, Empresa 706, Transacción 1. Utländska besökare betalar GTQ 50 vid Semuc Champey, barn inräknade, och GTQ 80 vid Yaxhá, som är öppet till 18:00.",
+    "Acatenangos vulkanpark tillhör kommunen Acatenango, som tar GTQ 100 av utländska besökare och GTQ 25 av guatemalaner och lägger en fjärdedel av pengarna på projekt i byn La Soledad. Du betalar in pengarna på kommunens konto på Banrural och visar sedan kvittot och ditt pass vid porten för ett armband och det officiella kvittot. [Guiden om vulkanvandringar](guatemala/volcano-hikes-near-antigua) tar upp researrangörerna och vad deras priser inkluderar.",
+    "Sjukvård är den andra betalningen att planera för: sjukhus vill ofta ha betalning före behandling, vilket [guiden om hälsa och säkerhet](guatemala/health-and-safety-guatemala) förklarar."
+   ]
+  },
+  {
+   "title": "Vad de viktigaste avgifterna och biljettpriserna kostar",
+   "paragraphs": [
+    "Det här är biljettpriserna och avgifterna för en första resa, med den valuta som varje pris anges i och hur det betalas:",
+    "| Post | Pris | Cirka | Hur du betalar |\n| --- | ---: | ---: | --- |\n| Skyttelbuss, flygplatsen La Aurora till Antigua (Guatemala Transportation) | USD 18 | GTQ 138 | Förbokas med betalning |\n| Skyttelbuss, Antigua till Panajachel (Guatemala Transportation) | USD 20 | GTQ 153 | Förbokas med betalning |\n| Båt, Panajachel till valfri by på San Juan-rutten | GTQ 25 | USD 3,30 | I quetzales, varje överfart |\n| Marknadsskyttel till Chichicastenango från Panajachel, tur och retur (Ajachel) | GTQ 200 | USD 26 | Bokas hos byrån |\n| Flyg, Guatemala City till Flores, tur och retur | USD 110–190 | GTQ 840–1 450 | Online, med kort |\n| Skyttelbuss, Flores till Tikal, tur och retur (Adrenalina Tours) | USD 20 | GTQ 153 | Bokas 48 timmar i förväg |\n| Tikal, utländsk vuxen | GTQ 150 | USD 19,60 | Online med Visa eller Mastercard (plus 2,30 %), eller hos BANTRAB |\n| Tikal soluppgång eller solnedgång, vardera | GTQ 100 | USD 13 | Som biljetten, med en guide som ordnas separat |\n| Yaxhá-Nakum-Naranjo, utländsk besökare | GTQ 80 | USD 10,50 | Banrural, CONAP-koder |\n| Skyttelbuss, Antigua till Lanquín (ATITRANS) | från USD 42 | från GTQ 321 | Förbokas |\n| Semuc Champey, utländsk besökare | GTQ 50 | USD 6,50 | Banrural, CONAP-koder |\n| Acatenangos vulkanpark, utländsk besökare | GTQ 100 | USD 13 | Insättning på Banrural, kvitto vid porten |\n| Flygplatsskatt vid avresa | USD 30 | GTQ 229 | Normalt i flygbiljetten |",
+    "Vår [guide om resekostnader](guatemala/guatemala-trip-cost) lägger till dessa på rum och måltider för den klassiska första resan: cirka GTQ 660 per dag och person på budgetnivå, GTQ 960 på mellannivå och GTQ 1 540 med komfort, två personer som delar rum. [Transportguiden](guatemala/transport-guatemala) har tidtabellerna bakom biljettpriserna."
+   ]
+  },
+  {
+   "title": "Dricks och serviceavgiften på notan",
+   "paragraphs": [
+    "Många restaurangnotor kommer med en föreslagen dricks, propina sugerida, på 10 % av totalsumman redan tillagd, och en del ställen bjuder in dig att lämna mer om du var nöjd med servicen. På många restauranger går de 10 procenten till en gemensam kassa som delas mellan hela personalen, från värden till köket, så om du vill att just din servitör ska få något, lämna det i kontanter utöver detta.",
+    "De 10 procenten är inte obligatoriska. Ingen lag tvingar dig att betala dem, har konsumentskyddsmyndigheten DIACO sagt, och du kan be att få dem borttagna från notan. Ett företag som lägger på en serviceprocent måste visa en skylt som säger det. Om det inte har gjort det kan du be om klagomålsboken, libro de quejas, och skriva ned problemet där. Kontrollera notan innan du lägger till en egen dricks, så att du inte betalar servicen två gånger."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Är Q150 ett pris i amerikanska dollar?",
-   "a": "Nej, det betyder 150 GTQ. Be om en uttrycklig valutauppgift om bokningen bara visar ett dollartecken."
+   "q": "Kan jag betala med amerikanska dollar i Guatemala?",
+   "a": "För skyttelbussar, turer och många hotell, som anger pris i dollar. Guatemala Transportation prissätter till och med platser med GTQ 8 per dollar. Båtar, marknader, parkavgifter och de flesta lokala inköp är i quetzales, så ha båda med dig."
   },
   {
-   "q": "Kan jag räkna med att kunna betala med kort vid Atitlánsjön?",
-   "a": "Kontrollera med varje operatör och boende. Ta med quetzales för ut- och återresan när båtoperatören förväntar sig kontanter."
+   "q": "Accepteras kreditkort i Guatemala?",
+   "a": "Visa, Mastercard och American Express accepteras i allmänhet i Guatemala City och de största turistområdena. Betala kontant på marknader, vid båtbryggor och i byar, och köp biljetten till Tikal online med Visa eller Mastercard, med ett påslag på 2,30 % för utländska kort."
   },
   {
-   "q": "Växlar mitt kort till Banco de Guatemalas kurs?",
-   "a": "Din kortutgivare och betaltjänst bestämmer vilket belopp som dras. Jämför summan inklusive avgifter med den publicerade referenskursen."
+   "q": "Var är det säkrast att ta ut kontanter?",
+   "a": "På dagen, vid en automat inne på en bank eller i ett företag som bevakas av personal eller kameror, med små uttag."
   },
   {
-   "q": "Ingår inköp eller mat i priset för marknadsbussen?",
-   "a": "De 200 GTQ är Ajachels angivna pris per person för transport tur och retur från Panajachel på torsdag eller söndag. Budgetera separat för marknadsinköp, måltider och resan till upphämtningsplatsen."
+   "q": "Är Q150 ett dollarpris?",
+   "a": "Nej. Q är quetzalens tecken, så Q150 är GTQ 150, cirka USD 19,60 enligt referenskursen den 1 december 2026."
+  },
+  {
+   "q": "Kan jag växla pund, euro eller kanadensiska dollar?",
+   "a": "Pund kan ofta inte växlas och kanadensiska dollar inte alls, och euro är svårare och dyrare att växla än amerikanska dollar. Ta med amerikanska dollar, som de flesta stora banker växlar."
+  },
+  {
+   "q": "Måste jag betala de 10 % på en restaurangnota?",
+   "a": "Nej. Det är en föreslagen dricks som ingen lag gör obligatorisk, och du kan be att få den borttagen. Ett företag som lägger på den måste sätta upp en skylt som säger det."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Banco de Guatemala · referensväxelkurs",
-   "supports": "Referenskurs för 29 november 2026, angiven i quetzales per amerikansk dollar."
+   "label": "Banco de Guatemala, referensväxelkurs för den 1 december 2026",
+   "supports": "GTQ 7,64909 per USD den 1 december 2026, kursen som används i alla LatamVelas guider om Guatemala."
   },
   {
-   "label": "Kultur- och idrottsministeriet · Tikal",
-   "supports": "Ordinarie inträde för utländska besökare (Q150) och tillägg för turer vid soluppgång eller solnedgång (Q100), i quetzales."
+   "label": "Banco de Guatemala, daglig referensväxelkurs",
+   "supports": "Referenskurs GTQ 7,65405 per USD för lördagen den 5 december 2026."
   },
   {
-   "label": "USA:s utrikeshandelsmyndighet · affärsresor i Guatemala",
-   "supports": "Visumregler för amerikanska medborgares korta vistelser samt lokala uppgifter om pengar, hälsa och betalning."
+   "label": "Europeiska centralbanken, USD per EUR, 1 december 2026",
+   "supports": "USD 1,0907 per EUR, vilket ger cirka GTQ 8,34 per euro med Banguats kurs."
   },
   {
-   "label": "Kanadas regering · Guatemala",
-   "supports": "Kanadensiska bankkort och pinkoder, växling av amerikanska och kanadensiska dollar och råd om att undvika båtresor på natten."
+   "label": "Europeiska centralbanken, GBP per EUR, 1 december 2026",
+   "supports": "GBP 0,83543 per EUR, vilket ger cirka GTQ 9,99 per pund."
   },
   {
-   "label": "Tysklands utrikesministerium · Guatemala",
-   "supports": "Kortkopiering vid bankomater och försäljningsställen samt deklaration av valuta från 10 000 USD."
+   "label": "Banco de Guatemala, sedlar och mynt i omlopp",
+   "supports": "Mynt på 1, 5, 10, 25 och 50 centavos och en quetzal. Sedlar på GTQ 1 (grön), 5 (lila), 10 (röd), 20 (blå), 50 (orange), 100 (sepia) och 200."
   },
   {
-   "label": "UK FCDO · Inreseregler",
-   "supports": "Regler för fullvärdiga brittiska medborgarpass, stämplar, deklaration, minderåriga och gula febern. Brittiska pund går ofta inte att växla, amerikanska dollar är mycket lättare."
+   "label": "Banco de Guatemala, mynt och sedlar",
+   "supports": "Sedeln på GTQ 200 i omlopp (”Conozca el billete de Q200.00”)."
   },
   {
-   "label": "Kultur- och idrottsministeriet · tillträde och öppettider i Tikal",
-   "supports": "Ordinarie inträde plus en tilläggsbiljett och en auktoriserad guide som du ordnar själv för soluppgång eller solnedgång."
+   "label": "Amerikanska International Trade Administration, affärsresor till Guatemala",
+   "supports": "Bred förekomst av bankomater i Guatemala City, mycket färre på landsbygden. Internationella kreditkort accepteras av företag i Guatemala City och välbesökta turistområden. Ta med lokala kontanter för hantverkare på landsbygden och i mindre städer. Många sjukhus kräver betalning före behandling."
   },
   {
-   "label": "Ajachel Travel Agency · Chichicastenango",
-   "supports": "Skyttelbuss tur och retur från Panajachel på torsdagens och söndagens marknadsdagar, pris per person."
+   "label": "Kanadas regering, reseråd för Guatemala",
+   "supports": "Kanadensiska dollar kan inte växlas. Vissa bankomater accepterar kanadensiska betalkort med fyrsiffrig PIN-kod, inte fem. Amerikanska dollar växlas på de flesta stora banker. Försiktighetsåtgärder för kort (bankomater inne på en bank eller i ett företag, avvikande kortläsare, skydda knappsatsen, kontrollera kontoutdrag, inga stora uttag). Läkare och sjukhus förväntar sig ofta omedelbar betalning kontant, de flesta privata sjukhus accepterar kreditkort."
   },
   {
-   "label": "USA:s utrikesdepartement · Guatemala",
-   "supports": "Amerikanskt reseråd för amerikanska medborgare. Sidan gav fel 403 (Cloudflare) vid kontrollen, så deklarationsregeln bygger på artikel 81 och Tysklands råd."
+   "label": "Tysklands utrikesministerium, Guatemala",
+   "supports": "Visa, American Express och Mastercard accepteras i allmänhet. Kontanter med kreditkort vid de flesta bankomater. Att växla USD är ofta lättare och billigare än EUR, ta med USD i kontanter. Kortbedrägeri och kortkloning vid bankomater och vid betalning. Bankomater som bevakas av kameror eller personal. Ett kort som automaten behåller kan vara bedrägeri. Ha kortet inom synhåll och be om en mobil terminal. Deklarera valuta från USD 10 000."
   },
   {
-   "label": "Guatemalas kongress, dekret 15-2026, artikel 81 (Banco de Guatemalas kopia)",
-   "supports": "Kontanter, resecheckar och innehavarpapper som förs in i eller ut ur Guatemala samt gränsen över 10 000 USD eller motsvarande."
+   "label": "Brittiska FCDO, inreseregler",
+   "supports": "Brittiska pund kan ofta inte växlas, amerikanska dollar mycket lättare. Flygplatsskatt vid avresa USD 30, eller samma belopp i quetzales, ingår normalt i biljetten."
   },
   {
-   "label": "Guatemalas statliga nyhetsbyrå · dekret 15-2026 träder i kraft",
+   "label": "Brittiska FCDO, säkerhet",
+   "supports": "Bär små kontantbelopp och undvik att ta ut mycket, särskilt på natten. Kontrollera om bankomater har manipulerats. Tryggare att växla pengar på hotell, banker eller växlingskontor."
+  },
+  {
+   "label": "Guatemala Transportation, tidtabeller för skyttelbussar",
+   "supports": "Alla priser i USD som referens med USD 1 = GTQ 8. Tjänsten bokas med delbetalning eller full betalning. Flygplatsen La Aurora till Antigua USD 18. Antigua till Panajachel USD 20. Panajachel till Chichicastenango och tillbaka på torsdag och söndag USD 30."
+  },
+  {
+   "label": "Ajachel Travel Agency, Chichicastenango",
+   "supports": "Marknadsdagar på torsdag och söndag från Panajachel, GTQ 200 per person, avgång 08:00, retur 14:00."
+  },
+  {
+   "label": "Besöksguide för San Juan La Laguna, båttrafik",
+   "supports": "En överfart till valfri ort vid sjön på San Juan Bautista-rutten, från bryggan Tzanjuyú i Panajachel, kostar GTQ 25."
+  },
+  {
+   "label": "KAYAK, flyg Guatemala City till Flores",
+   "supports": "Returbiljetter kostar vanligen USD 110–190."
+  },
+  {
+   "label": "Adrenalina Tours, transfer från Flores till Tikal",
+   "supports": "USD 20 tur och retur. Skyttelbussar ska reserveras 48 timmar i förväg."
+  },
+  {
+   "label": "ATITRANS, Antigua till Lanquín",
+   "supports": "Delad skyttelbuss Antigua till Lanquín från USD 42, cirka 9 timmar."
+  },
+  {
+   "label": "Kultur- och idrottsministeriet, biljetter för utländska besökare",
+   "supports": "Entré för utländska besökare till Tikal GTQ 150. Soluppgång och solnedgång GTQ 100 vardera. Parkbiljett krävs för de tjänsterna. Påslag på 2,30 % per biljett på internationella kort. Barn under 10 år gratis."
+  },
+  {
+   "label": "Kultur- och idrottsministeriet, köp av biljetter till Tikal",
+   "supports": "Online upp till 30 dagar i förväg med Visa eller Mastercard, PDF elektroniskt formulär 63A2. BANTRAB-kontor vid den första kontrollpunkten cirka 20 km från besökscentret, den enda betalningsplatsen på plats. Begränsad eller ingen signal inne i parken och inget biljettkontor. Alla BANTRAB-kontor utfärdar biljetter. Oanvända biljetter är giltiga i 30 dagar från köpet."
+  },
+  {
+   "label": "Kultur- och idrottsministeriet, öppettider för Tikal",
+   "supports": "Soluppgång eller solnedgång kräver ordinarie entré, biljetten för särskilda tider och en privat ordnad auktoriserad guide."
+  },
+  {
+   "label": "AGN (statliga nyhetsbyrån), CONAP: avgifter för Semuc Champey kan betalas i förväg, 28 oktober 2023",
+   "supports": "Betala entrén i förväg på valfritt Banrural-ombud med CONAPs kod Atx 249, Empresa 706, Transacción 1. Utländska vuxna och barn GTQ 50."
+  },
+  {
+   "label": "AGN (statliga nyhetsbyrån), entré till Yaxhá-Nakum-Naranjo kan betalas i förväg, 5 november 2023",
+   "supports": "Entrén kan betalas i förväg på Banrural med samma CONAP-kod. Utländska besökare GTQ 80, guatemalaner GTQ 40. Öppet från 08:00 till 18:00."
+  },
+  {
+   "label": "Kommunen Acatenango, entré till vulkanparken",
+   "supports": "Utländska besökare GTQ 100, guatemalaner GTQ 25. 25 % av intäkterna går till projekt i Aldea La Soledad. Betalning på Banrural. Identitetshandling eller pass och kvitto vid porten för armband och kvitto 7B."
+  },
+  {
+   "label": "Guatemalas kongress, dekret 15-2026, artikel 81 (kopia från Banco de Guatemala)",
+   "supports": "Kontanter, resecheckar och innehavarpapper som förs in i eller ut ur Guatemala, och gränsen över USD 10 000 eller motsvarande."
+  },
+  {
+   "label": "AGN (statliga nyhetsbyrån), dekret 15-2026 träder i kraft",
    "supports": "Dekret 15-2026 trädde i kraft den 17 september 2026."
   },
   {
-   "label": "Frankrikes utrikesministerium, säkerhetsråd för Guatemala",
-   "supports": "Båtolyckor med dödlig utgång på Atitlánsjön och rådet att kräva flytväst samt gruppbesök på turistmål."
+   "label": "Prensa Libre, vem behåller dricksen, 3 januari 2017",
+   "supports": "Notor inkluderar en föreslagen dricks på 10 %, en del ställen föreslår att man lämnar mer. De 10 procenten läggs i en gemensam kassa och delas mellan personalen, så dricks till servitören måste ges utöver detta. SAT: om man ska betala är konsumentens beslut."
+  },
+  {
+   "label": "Prensa Libre, extra avgift på notan (DIACO), 11 januari 2015",
+   "supports": "DIACO:s direktör: ingen lag tvingar till att betala dricksen och kunder kan få den borttagen från notan. Företag måste sätta upp en skylt om att de tar ut en procentsats. I annat fall, be om klagomålsboken."
   }
  ],
  "airport": {
-  "name": "La Auroras internationella flygplats"
+  "name": "Internationella flygplatsen La Aurora"
  },
  "photos": {
   "money-guatemala-1": {
-   "alt": "Textilstånd längs vägen mot kyrkan på marknaden i Chichicastenango",
-   "caption": "Textilstånd längs vägen mot kyrkan på marknaden i Chichicastenango."
+   "alt": "Textilstånd som leder mot kyrkan vid marknaden i Chichicastenango",
+   "caption": "Textilstånd som leder mot kyrkan vid marknaden i Chichicastenango."
   },
   "money-guatemala-2": {
-   "alt": "Ingången till ett kafé i Antigua Guatemala",
-   "caption": "Ingången till ett kafé i Antigua Guatemala."
+   "alt": "En kaffeservering i en dörröppning i Antigua Guatemala",
+   "caption": "En kaffeservering i en dörröppning i Antigua Guatemala."
   },
   "money-guatemala-3": {
    "alt": "En trehjuling på huvudgatan i San Juan La Laguna",
@@ -140,9 +248,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-12-01",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
