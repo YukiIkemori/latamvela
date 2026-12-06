@@ -172,3 +172,7 @@ Re-translated from the expanded English (wave 1-3) in six chunks by Sonnet 5.5 w
 ## Czech retranslation (2026-12-06, PR #82)
 
 Czech (cs) was retranslated from the current wave 1-3 English, read in full against the English by fresh workers (not the translators; about 500 fixes across the 11 countries), and marked reviewed and published. `translation_check mexico cs` reports 0 errors. Residual sample (150 rows, seed 61, rows with a real error / booking-critical): 6/0 FAIL, then seed 62: 0/0 PASS (global fixes between). The other 13 languages are unchanged and still stale (English fallback, noindex). Handover: `docs/handover/cs-retranslation.md`.
+
+## Finnish (fi) held overlays re-reviewed and published, 2026-12-06
+
+The fi overlays held at `translated` (retranslated from the current English) were read by an independent reviewer (not the translator): checker warnings and flagged strings read in full against the English, plus a 150-row random pool sample across the 45 held guides weighted to trip-cost, where-to-stay and itineraries (seed 20261206). Result: 3 minor real errors, 0 booking-critical (pass); fixed (a typo, a trajinera-fare phrase, one search description); `translation_check` 0 errors; marked reviewed then published with `--mark`. Post-merge fresh-seed sample follows.
