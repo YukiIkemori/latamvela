@@ -231,3 +231,6 @@ Czech (cs) was retranslated from the current wave 1-3 English, read in full agai
 ## Hungarian (hu) held overlays, 2026-12-06
 
 1 Hungarian overlays of the current English (puerto-varas-and-frutillar) were read by an independent reviewer (not the translator): all `translation_check` ERROR-free, warnings triaged against the English, plus a 80-row fidelity sample over the held guides (0 real errors). Marked reviewed and published (one Bacalar Sailing Colibrí price phrase reworded).
+- `chile/puerto-varas-and-frutillar` (cs): the new translation of the current English was read in full against the English by an independent reviewer on 2026-12-06 (2 wording fixes: "ručně dělané dorty", sailing on yachts), `translation_check chile cs` 0 errors, marked reviewed and published through `--mark`. `docs/handover-cs-held-overlays.md` is closed.
+
+Czech post-publish sample (2026-12-06, seed 88213, 150 rows from all 11 countries, 85 from trip-cost, where-to-stay, itinerary and first-trip guides): 3 rows with a real error, 0 booking-critical (pass). Fixed: brazil/pantanal "skotskými farmami" (Scottish) to "farmami na chov skotu", two case/agreement slips in colombia/first-trip-colombia and mexico/cancun.
