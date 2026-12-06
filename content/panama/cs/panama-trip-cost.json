@@ -1,171 +1,384 @@
 {
  "lang": "cs",
  "source": "panama-trip-cost",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Kolik stojí cesta do Panamy",
  "province": "Panama",
- "title": "Kolik stojí deset nocí v Panamě pro dva",
- "description": "Porovnejte tři rozpočty na deset nocí v Panama City, Guna Yala a Boquete s chatkou pro dva, vnitrostátním letem a dálkovým autobusem zpět do hlavního města.",
- "searchIntent": "Spočítejte cenu deseti nocí v Panamě pro dva dospělé, včetně chatky v Guna Yala, kávového kraje, průplavu a jednoho vnitrostátního letu.",
- "intro": "Ke dvěma nocím na ostrově patří lůžka, lodě a sedm jídel. Na vysočině se dvoulůžkový pokoj a návštěva farmy kupují zvlášť. Tato jedenáctidenní cesta dává ostrovům i kávovému kraji vlastní čas. Po dlouhé jízdě dálkovým autobusem z Davidu vám navíc zbývají dvě noci v hlavním městě.",
- "answer": "Na deset nocí ve sdíleném pokoji počítejte zhruba s US$1 530 / US$1 720 / US$2 190 na osobu v úsporné, střední a komfortní úrovni. Střední varianta vychází na US$3 430 pro dva, včetně pobytu na ostrově a vnitrostátního letu odhadnutého na US$150 na osobu. Než zaplatíte za Wailidub, zjistěte cenu obou míst v letadle. Mezinárodní letenka se platí zvlášť.",
- "duration": "11 dní / 10 nocí, dva dospělí",
- "base": "Panama City (5 nocí), Isla Wailidub (2) a Boquete (3)",
- "season": "Příklad pro 30. března až 9. dubna 2027; místa na spaní, jízdné a provoz lodí vyžadují rezervaci na konkrétní data.",
+ "title": "Kolik stojí deset dní v Panamě: Boquete a Bocas del Toro pro dva",
+ "description": "Tři rozpočty vše v ceně na deset dní v Panama City, Boquete a Bocas del Toro pro dva: jmenované hotely, jídla, vnitrostátní lety, lodě a výlety, plus týden v Guna Yala.",
+ "searchIntent": "Kolik stojí deset dní v Panamě: rozpočet vše v ceně pro Panama City, Boquete a Bocas del Toro na úrovni nízkonákladové, střední a komfortní, s hotely, jídlem, vnitrostátními lety, shuttlem, výlety, eSIM a letem z Londýna, plus týden v Guna Yala.",
+ "intro": "Klasická první cesta do Panamy, západní trasa našeho [průvodce první cestou](panama/first-trip-panama), tráví dvě noci v Panama City kvůli průplavu, letí do Davidu na tři noci v kávových horách Boquete, dodávkou a vodním taxi přejíždí na tři noci v Bocas Town na ostrově Isla Colón a letí zpět do hlavního města na poslední noc. Tento průvodce oceňuje tuto trasu na třech úrovních pro dvě osoby sdílející pokoj, podle cen a jízdného v prodeji 2. prosince 2026. V součtech je každý pokoj, jídlo, let, transfer, výlet i poplatek za park, u jmenovaných hotelů, restaurací a provozovatelů, s letem z Londýna na samostatném řádku; poslední oddíl oceňuje levnější týden v Panama City a Guna Yala.",
+ "answer": "Deset dní přes Panama City, Boquete a Bocas Town stojí asi **1 160 USD na osobu v nízkonákladové úrovni**, **1 650 USD ve střední třídě** nebo **2 620 USD v komfortní úrovni**, pro dvě osoby sdílející pokoj, podle cen a jízdného v prodeji 2. prosince 2026, bez letenky z domova. Zahrnuje devět nocí v hotelu, všechna jídla, lety z Tocumenu do Davidu a z Bocas do Albrooku, dodávku a vodní taxi z Boquete do Bocas, transfery z letišť, průplav, kávovou farmu, loď do Old Bank, dva výlety lodí, eSIM a 10% rezervu. Dvě ceny, které je dobré znát: vstupenka do zdymadel Miraflores stojí **17,22 USD** pro dospělého nerezidenta a sdílená dodávka z Boquete do Bocas Town stojí **40,95 USD** na osobu včetně vodního taxi. Nejdřív rezervujte dva vnitrostátní lety, potom shuttle a pokoje. Zpáteční let z Londýna přidá asi 700-900 GBP na osobu.",
+ "duration": "10 dní, 9 nocí: 2 v Panama City, 3 v Boquete, 3 v Bocas Town a 1 další v Panama City",
+ "base": "Finanční čtvrť Panama City, Bajo Boquete a Bocas Town na ostrově Isla Colón",
+ "season": "Ceny podle sazeb hotelů za noc ve všední den a letenek v prodeji 2. prosince 2026; březen je v Bocas v průměru nejsušším měsícem a spadá do období sucha na tichomořské straně.",
+ "cta": "Vyberte si úroveň a potom rezervujte lety Tocumen–David a Bocas–Albrook, shuttle Boquete–Bocas a pokoje.",
+ "stayText": "Rezervujte tyto pokoje v lokalitách {places} na vaše termíny; součty výše používají jejich ceny.",
  "keywords": [
   "cena cesty do Panamy",
-  "cena chatky Guna Yala",
-  "rozpočet Boquete",
-  "deset nocí v Panamě"
+  "rozpočet na Panamu",
+  "kolik stojí Panama",
+  "Panama 10 dní cena",
+  "Boquete Bocas del Toro rozpočet",
+  "cestovní rozpočet Panama na den"
  ],
  "sections": [
   {
-   "title": "Celková částka pro dva ve sdíleném pokoji",
+   "title": "Součty",
    "paragraphs": [
-    "| Úroveň | Na osobu, USD | Pro dva, USD |\n| --- | ---: | ---: |\n| Úsporná | 1 530 | 3 050 |\n| Střední | 1 720 | 3 430 |\n| Komfortní | 2 190 | 4 390 |",
-    "Model počítá se dvěma zahraničními dospělými bez trvalého pobytu, kteří přiletí na letiště Tocumen (PTY) 30. března a odletí 9. dubna. Noci 1–2 spíte v Albrook Inn, noci 3–4 na Wailidub a noc 5 znovu v Albrook Inn. Den 6 letíte z Albrooku (PAC) do Davidu. Noci 6–8 strávíte v Boquete. Den 9 se vrátíte denním dálkovým autobusem a noci 9–10 spíte ve městě. Níže uvedené ceny jsou po výpočtu zaokrouhleny na US$10; zaokrouhlené řádky se proto mohou od celkové částky lišit.",
-    "| Pro dva, USD | Úsporná | Střední | Komfortní |\n| --- | ---: | ---: | ---: |\n| Osm nocí v hotelu včetně ubytovací daně | 580 | 770 | 1 570 |\n| Dvě noci v chatce, transfery, jídla, výlety a poplatky | 790 | 790 | 790 |\n| Jídlo a pití mimo balíček | 420 | 570 | 600 |\n| Jeden vnitrostátní let na osobu | 300 | 300 | 300 |\n| Auta, shuttle a dálkový autobus | 490 | 490 | 540 |\n| Průplav a kávová farma | 100 | 100 | 100 |\n| Dva datové tarify | 100 | 100 | 100 |\n| 10 % na svačiny, spropitné a drobné změny | 280 | 310 | 400 |\n| Celkem | 3 050 | 3 430 | 4 390 |"
+    "Deset dní na západní trase pro dvě osoby sdílející pokoj stojí zhruba tolik, bez letu do Panamy:",
+    "| Úroveň | Na osobu, asi | Pro dva, asi | Pokoje v tom, pro dva |\n| --- | ---: | ---: | ---: |\n| Nízkonákladová | 1 160 USD (890 GBP) | 2 330 USD (1 780 GBP) | 430 USD |\n| Střední | 1 650 USD (1 260 GBP) | 3 300 USD (2 530 GBP) | 1 020 USD |\n| Komfortní | 2 620 USD (2 010 GBP) | 5 240 USD (4 010 GBP) | 2 350 USD |",
+    "Součty zahrnují každý pokoj, jídlo, vnitrostátní let, transfer, vstupenku a plavbu lodí uvedené níže, dvě eSIM a 10% rezervu na nápoje, svačiny a spropitné, přičtenou ke všemu kromě pokojů. Bez pokojů stojí cesta asi 950, 1 140 nebo 1 450 USD na osobu; za deset dní vychází celá cesta asi na 120, 160 nebo 260 USD na osobu a den.",
+    "Ceny jsou v amerických dolarech, které se rovnají panamskému balboi (B/.); libra je přepočtena asi 1,31 USD za libru podle referenčních kurzů Evropské centrální banky a náš [průvodce penězi](panama/money-panama) popisuje karty a hotovost. Řádky níže jsou zaokrouhleny na 10 USD, takže se od součtů mohou lišit o 10 USD.",
+    "Let z domova je navíc. Zpáteční lety z Londýna mají cestou přestup, často v Madridu, Bogotě nebo Amsterdamu, a KAYAK uvádí jako typickou cenu 677-887 GBP. Počítejte asi s **700-900 GBP na osobu**, asi 910-1 180 USD; s ním vychází desetidenní cesta takto:",
+    "| Úroveň | Na osobu, USD | Pro dva, USD |\n| --- | ---: | ---: |\n| Nízkonákladová | 2 080-2 340 | 4 160-4 680 |\n| Střední | 2 560-2 820 | 5 130-5 650 |\n| Komfortní | 3 530-3 800 | 7 070-7 590 |"
    ]
   },
   {
-   "title": "Vyberte si pokoj a pak kupte pobyt na ostrově",
+   "title": "Cesta, kterou tento rozpočet pokrývá",
    "paragraphs": [
-    "Albrook Inn uvádí dvoulůžkový pokoj od US$76 za noc, dvoulůžkové junior suite od US$105 a dvoulůžkové master suite od US$111. Každá úroveň počítá s pěti nocemi ve městě v odpovídajícím pokoji. V Boquete uvádí Town Hostal dvoulůžkový pokoj za US$49 a dvoulůžkový pokoj s další jednolůžkovou postelí za US$59, obojí při obsazení dvěma osobami. Komfortní cena vychází ze standardní sazby US$290 v Boquete Garden Inn za pokoj deluxe s manželskou postelí king, terasou a snídaní. Než se zavážete, zeptejte se na internetovou cenu a případný sváteční příplatek. Výpočet pokojů přičítá k zveřejněným cenám 10% ubytovací daň; pokud ji vaše nabídka už obsahuje, odečtěte ji.",
-    "Na ostrově Isla Wailidub sdílí pár chatku nad vodou s vlastní koupelnou. Guna Yala Explorer uvádí US$235 za dospělého za první noc a US$135 za druhou. Částka US$786 pro dva zahrnuje dva hotovostní poplatky, které provozovatel uvádí, tedy US$20 za vstup a US$3 za přístav na dospělého. Balíček zahrnuje sdílené vyzvednutí vozem 4×4 v centru města, lodě z Cartí tam i zpět, dva výlety a sedm jídel. Po zaplacení 50% zálohy za chatku si vezměte US$416 v hotovosti na doplatek a oba poplatky za obě osoby. Nápoje se platí zvlášť. Než zaplatíte, dohodněte se na místě vyzvednutí a na aktuálních zastávkách výletů. Pokud se plavba po moři zruší, zeptejte se, jakou část platby lze převést na nové termíny, a teprve potom rezervujte náhradní pokoje."
+    "Model počítá se dvěma osobami sdílejícími dvoulůžkový pokoj devět nocí, po třech ve finanční čtvrti Panama City, v Bajo Boquete a v Bocas Town, na cestě v březnu, v průměru nejsušším měsíci v Bocas. Všechny ceny byly přečteny 2. prosince 2026. Pokoje nejsou nabídky na březen, ale typická cena každého hotelu za noc ve všední den pro dva v následujících dvou týdnech na KAYAK, nebo vlastních 49 USD Boquete Town Hostal. Panama účtuje za ubytování daň 10 % a KAYAK zobrazuje uvedené nabídky s odhadovanými daněmi a poplatky, proto se ujistěte, že cena, kterou rezervujete, daň zahrnuje. Lety jsou ceny na termíny počátkem roku 2027; jídla jsou oceněna podle jídelních lístků jmenovaných restaurací, nebo tam, kde žádný není zveřejněn, podle typické ceny na osobu na Degusta za předkrm, hlavní chod a nealkoholický nápoj, a transfery a výlety podle cen samotných provozovatelů.",
+    "Den 1 přílet na Tocumen; den 2 je na Miraflores a hráz Amador Causeway. Den 3 let z Tocumenu do Davidu a cesta nahoru do Boquete; den 4 je výlet na kávovou farmu a den 5 volný den. Den 6 dopolední dodávka do Almirante a vodní taxi do Bocas Town, s odpolednem v Old Bank na ostrově Isla Bastimentos; den 7 je sdílená plavba lodí Bocas Water Taxi na Playa Estrella a Boca del Drago a den 8 její výlet k ostrůvkům Zapatilla a na Cayo Coral. Den 9 let z Bocas na letiště Albrook a den 10 domů z Tocumenu. Náš [desetidenní itinerář](panama/panama-10-days) sleduje stejnou trasu.",
+    "Chcete-li mít v den 7 vlastní loď, soukromý výlet společnosti na Playa Estrella a Boca del Drago stojí 342 USD až pro čtyři osoby."
    ]
   },
   {
-   "title": "Jídlo mezi loděmi a autobusem",
+   "title": "Nízkonákladová úroveň: asi 2 330 USD pro dva",
    "paragraphs": [
-    "Pro město počítejte na osobu s pěti snídaněmi, dvěma obědy a pěti večeřemi. Ráno brzkého vyzvednutí v Panama City si vezměte snídani s sebou. El Trapiche uvádí snídani Bijao za US$5,25, snídani Vía Argentina za US$7,25, sancocho za US$5,95, ropa vieja za US$7,95, Fiesta Panameña za US$13,50 a půllibrový filet z corviny za US$16. Úsporná jídla jsou Bijao, polévka a hovězí. Střední úroveň kombinuje Vía Argentina s hovězím a Fiestou, komfortní s Fiestou a rybou. Ke každému jídlu patří nápoj: v úsporné úrovni voda za US$2, ve střední chicha za US$2,35 a v komfortní kokosová voda za US$3,75. Jde o orientační ceny pro jídla v okolí.",
-    "V Boquete vychází odhad cen jídel z nabídky The Garden: ovesná kaše za US$6 nebo omeleta za US$7,50, sendvič za US$6,50 a zeleninový burger za US$7,50. Přidání hranolků nebo cibulových kroužků a ledového čaje stojí US$3. Na osobu počítejte se třemi snídaněmi, čtyřmi obědy včetně zabaleného oběda do autobusu a třemi večeřemi. Vyšší úrovně přidávají k obědu a večeři tuto přílohu s čajem za US$3; v komfortní úrovni jsou tři snídaně zahrnuty v ceně pokoje. Model zahrnuje také espresso za US$1,50 ke každému zvlášť placenému jídlu na vysočině a 7% rezervu na daň u jídelních lístků na pevnině. Na ostrovech dává šest nápojů na osobu po US$2 do rozpočtu US$24, podle rozpětí US$1,50–2,50 za balenou vodu nebo limonádu, které uvádí San Blas Adventours."
+    "Tato úroveň znamená levné hotely z našeho [průvodce ubytováním](panama/where-to-stay-panama), pevně daná menu snídaní a panamská jídla, nejnižší letenky a bezplatné vyzvednutí na letišti od Boquete Town Hostal."
+   ],
+   "bullets": [
+    "**Pokoje, asi 430 USD.** Tři noci v Tower House Suite Hotel na Calle 51 v Bella Vista (asi 55 USD za noc), tři v Boquete Town Hostal na Avenida Principal (49 USD za standardní dvoulůžkový pokoj) a tři v Hotel Caribbean View na Calle Principal v Bocas Town (asi 38 USD).",
+    "**Jídlo, asi 610 USD.** V Panama City asi 26 USD na den na osobu: snídaně Bijao v El Trapiche z tortilly, hojaldry, carimañoly a černých fazolí s café con leche (asi 8 USD podle tištěného jídelního lístku), jídlo a nápoj k obědu (asi 10 USD) a kuřecí sancocho s chichou k večeři (asi 8 USD). V Boquete asi 28 USD: ovesná kaše (6 USD) a espresso (1,50 USD) v The Garden, jeho sendvič s tuňákem s hranolky a ledovým čajem (9,50 USD) a sancocho (7,90 USD) s čerstvým džusem (3,25 USD) v Raíces, restauraci Hacienda Los Molinos; The Garden je o víkendech zavřená. V Bocas Town asi 44 USD: snídaně v Café del Mar na Calle 1a (asi 14 USD), oběd v Amaranto, naproti Hotel Bocas Town (asi 15 USD), a karibská večeře z mořských plodů ve Fonda el Fruta de Pan, místní fondě (asi 15 USD).",
+    "**Doprava, asi 740 USD.** Copa do Davidu asi za 80 USD na osobu a Bocas–Albrook asi za 131 USD na osobu (420 USD za dva); taxi z Tocumenu do města (30 USD), dvě jízdy zpět na Tocumen (po 35 USD) a jedna z letiště Albrook (20 USD); čtyři hodiny auta s řidičem k průplavu (100 USD); dodávka a vodní taxi do Bocas (40,95 USD na osobu); a letištní taxi Bocas Water Taxi (6 USD na osobu).",
+    "**Pamětihodnosti a výlety, asi 310 USD.** Na každého z vás: Miraflores (17,22 USD), kávový výlet na Finca Dos Jefes (35 USD), sdílená loď do Old Bank a zpět odpoledne v den příjezdu (9 USD v každém směru), sdílený výlet Bocas Water Taxi na Playa Estrella, Boca del Drago a Isla Pájaros (34 USD) a její sdílený výlet na Zapatilla a Cayo Coral (40 USD) s poplatkem za námořní park Bastimentos (10 USD).",
+    "**eSIM, asi 80 USD.** Dvě panamské eSIM Airalo na 10 dní s neomezenými daty po 39 USD.",
+    "**Rezerva, asi 170 USD.**"
    ]
   },
   {
-   "title": "Z letiště Tocumen do chatky a zpět z Davidu",
+   "title": "Střední třída: asi 3 300 USD pro dva",
    "paragraphs": [
-    "Alcar uvádí orientační cenu US$149,40 za zpáteční jízdu sedanem mezi PTY a Albrookem. Počítejte s dalšími deseti hodinami jízdy po městě pro dva podle hodinové sazby US$25 u Encounter Panama: čtyři hodiny na cestu do Miraflores, prohlídku zdymadel a návrat, dvě na Amador a čtyři na transfery. Ty pokrývají dopravu na centrální místo vyzvednutí na cestu do Guna Yala a z něj, jízdu na letiště PAC a vyzvednutí na autobusovém terminálu Albrook po příjezdu dálkového autobusu. U každé samostatné rezervace si ověřte minimální cenu řidiče. Pokud vás provozovatel ostrovního pobytu vyzvedne přímo v hotelu, tyto dva transfery z kalkulace odečtěte.",
-    "Spanish at Locations odhaduje samotný let Panama City–David zhruba na US$150 na cestujícího. Zvolte odlet Air Panama z PAC; lety Copa do Davidu odlétají naopak z letiště Tocumen. Než koupíte chatku, nechte si od letecké společnosti spočítat cenu pro oba dospělé i vaše zavazadla. Town Hostal nabízí po rezervaci bezplatné vyzvednutí na letišti v Davidu. Pro komfortní úroveň slouží jako místní orientační cena za auto do Boquete taxi z letiště v Davidu za US$45, které uvádí tato jazyková škola.",
-    "Na den 9 uvádí Panama Shuttles US$25 za místo z centrálního parku v Boquete do Davidu plus rezervační poplatek US$0,85. Než koupíte jízdenky na dálkový autobus, domluvte si ranní vyzvednutí a vystoupení u autobusového terminálu v Davidu. Čas vyzvednutí stanoví provozovatel shuttlu s každou skupinou zvlášť. Na denní dálkový autobus David–Albrook počítejte s US$20 na osobu, což je střed rozpětí US$15–25 v nabídce prodejce Spring Bus, a cenu si ověřte při nákupu."
+    "Tato úroveň znamená hotely střední třídy z našeho průvodce ubytováním, dva se snídaní v ceně, jídla vsedě k obědu a večeře z mořských plodů, letenku do Bocas ve střední cenové hladině a taxi z letiště David."
+   ],
+   "bullets": [
+    "**Pokoje, asi 1 020 USD.** Tři noci v The Executive Hotel na Calle 52 a Calle Aquilino de la Guardia (asi 89 USD), tři v El Oasis Hotel y Restaurante na Avenida Buenos Aires u řeky Caldera (asi 113 USD, snídaně v ceně) a tři v Hotel Bocas Town na Calle 1a (asi 138 USD, snídaně v ceně).",
+    "**Jídlo, asi 860 USD.** V Panama City asi 55 USD na den na osobu: snídaně v El Trapiche na Vía Argentina z vajec, půlky steaku v kreolské omáčce a carimañoly s kávou (asi 10 USD podle tištěného jídelního lístku), oběd v Mi Ranchito na hrázi Amador Causeway (asi 21 USD) a večeře v El Bote v Mercado de Mariscos (asi 24 USD). V Boquete asi 31 USD: fazolový burger s hranolky a ledovým čajem v The Garden (10,50 USD) a pstruh z Boquete (16,90 USD) s džusem (3,25 USD) v Raíces. V Bocas Town asi 55 USD: oběd v Amaranto (asi 15 USD) a večeře v El Último Refugio (asi 40 USD).",
+    "**Doprava, asi 820 USD.** Jako v nízkonákladové úrovni, s Copou za stejných 80 USD a letem do Bocas asi za 151 USD na osobu (460 USD za dva) a taxi z letiště David do Boquete, asi 40 km po silnici, za asi 45 USD, o něco méně než dvě místa ve sdílené dodávce Panama Shuttles mezi městy (25,95 USD na osobu).",
+    "**Pamětihodnosti a výlety, asi 310 USD.** Stejné vstupenky a plavby lodí pro každého z vás.",
+    "**eSIM, asi 80 USD.**",
+    "**Rezerva, asi 210 USD.**"
    ]
   },
   {
-   "title": "Průplav, kávový kraj a funkční telefon",
+   "title": "Komfortní úroveň: asi 5 240 USD pro dva",
    "paragraphs": [
-    "Návštěvnické centrum Miraflores účtuje B/.17,22 za dospělého nerezidenta. Na farmě Finca Dos Jefes pokryje US$35 v hotovosti na osobu procházku po kávové farmě, ochutnávku a dopravu tam i zpět z Bajo Boquete. Každý cestující má navíc 15denní datový tarif Airalo pro Panamu za US$49. Než opustíte město, uložte si údaje o vyzvednutí na cestu na ostrov. 10 % ve spodní části tabulky pokrývá svačiny, spropitné a drobné změny; zvlášť se zeptejte na pojištění, které kryje vaše rezervace."
+    "Tato úroveň znamená vyšší hotely z našeho průvodce ubytováním, delší jídla v restauracích, nejvyšší ceny letenek do Bocas a vlastní letištní vůz hotelu Bristol."
+   ],
+   "bullets": [
+    "**Pokoje, asi 2 350 USD.** Tři noci v Bristol Panama na Calle Aquilino de la Guardia (asi 251 USD), tři v Hotel Panamonte na Avenida 11 de Abril (asi 233 USD) a tři v Tropical Suites na Calle 1 u přístaviště Panabocas (asi 298 USD).",
+    "**Jídlo, asi 1 360 USD.** V Panama City asi 86 USD na den na osobu: snídaně v El Trapiche (asi 10 USD), oběd v El Bote (asi 24 USD) a večeře v Maito na Calle 50 v Coco del Mar (asi 52 USD). V Boquete asi 58 USD: americká snídaně v Raíces (10,90 USD), jeho patacones s chobotnicí (12 USD) a džus k obědu, a večeře v T'ACH, restauraci hotelu Panamonte (asi 32 USD). V Bocas Town asi 80 USD: snídaně v Café del Mar (asi 14 USD), oběd v La Buga na Calle 3a (asi 26 USD) a večeře v El Último Refugio (asi 40 USD).",
+    "**Doprava, asi 880 USD.** Copa za stejných 80 USD a let do Bocas asi za 171 USD na osobu (500 USD za dva); vlastní transfer hotelu Bristol na Tocumen a z Tocumenu (40 USD pro nejvýše dva, třikrát); taxi z letiště David (asi 45 USD); a stejné auto k průplavu, jízda z letiště Albrook, shuttle a taxi v Bocas jako v ostatních úrovních.",
+    "**Pamětihodnosti a výlety, asi 310 USD.** Stejné vstupenky a plavby lodí pro každého z vás.",
+    "**eSIM, asi 80 USD.**",
+    "**Rezerva, asi 260 USD.**"
    ]
   },
   {
-   "title": "Připočtení letu z Madridu",
+   "title": "Jeden den na každé úrovni",
    "paragraphs": [
-    "Iberia inzerovala zpáteční letenku Madrid–Panama City od €645 na termín 30. března až 6. dubna 2027. Tento zpáteční let je o tři dny dříve, než desetinoční cesta končí. Při referenčním kurzu Evropské centrální banky z 27. listopadu US$1,0957 za euro přidá letenka zhruba US$710 na osobu. Při této ceně vychází srovnání pro střední úroveň zhruba na US$2 420 na osobu nebo US$4 850 pro dva. Před rezervací ji nahraďte skutečnou cenou se zpátečním letem 9. dubna."
+    "Den 8 je den plavby lodí v Bocas: sdílený výlet k ostrůvkům Zapatilla a na Cayo Coral (40 USD) s poplatkem za park (10 USD) a tři jídla v Bocas Town. Náklady jsou na osobu a zahrnují polovinu pokoje na tu noc."
+   ],
+   "bullets": [
+    "**Nízkonákladová úroveň, asi 120 USD.** Loď a poplatek za park (50 USD) a jídlo na celý den (asi 44 USD) dávají asi 94 USD, asi 103 USD s 10% rezervou, plus polovina pokoje v Hotel Caribbean View (19 USD).",
+    "**Střední třída, asi 180 USD.** Loď a poplatek za park (50 USD), oběd v Amaranto (asi 15 USD) a večeře v El Último Refugio (asi 40 USD) dávají asi 105 USD, asi 116 USD s rezervou, plus polovina pokoje v Hotel Bocas Town (69 USD).",
+    "**Komfortní úroveň, asi 290 USD.** Loď a poplatek za park (50 USD), Café del Mar, La Buga a El Último Refugio (asi 80 USD) dávají asi 130 USD, asi 143 USD s rezervou, plus polovina pokoje v Tropical Suites (149 USD)."
+   ]
+  },
+  {
+   "title": "Týden v Guna Yala",
+   "paragraphs": [
+    "Kratší první cesta z našeho [sedmidenního itineráře](panama/panama-7-days) tráví tři noci v Panama City, dvě v chatce na ostrově v Guna Yala a jednu další ve městě a stojí asi **670 USD, 930 USD nebo 1 510 USD na osobu** při sdílení pro dva. Je oceněna stejným způsobem, s městskými hotely a jídly uvedenými výše:",
+    "| Pro dva, USD | Nízkonákladová | Střední | Komfortní |\n| --- | ---: | ---: | ---: |\n| Pokoje ve městě, čtyři noci | 220 | 360 | 1 000 |\n| Ostrovní balíček, dvě noci | 420 | 580 | 790 |\n| Jídlo a nápoje | 280 | 470 | 720 |\n| Transfery a auto k průplavu | 170 | 170 | 180 |\n| Miraflores a Biomuseo | 70 | 70 | 70 |\n| eSIM | 70 | 70 | 70 |\n| Rezerva 10 % (ne z pokojů ve městě) | 100 | 140 | 180 |\n| **Celkem pro dva** | **1 330** | **1 850** | **3 010** |\n| **Na osobu** | **670** | **930** | **1 510** |",
+    "Ostrovním balíčkem je pozemní chatka Cabañas Narasgandup na Naranjo Chico (424 USD pro dva s vozem 4×4 a poplatkem comarce, plus 20 USD na osobu za oběd na zpáteční cestě), soukromý pokoj na ostrově Aguja se Sea San Blas (584 USD pro dva, plus 22 USD na osobu za vstupní a přístavní poplatky) nebo chatky na vodě Guna Yala Explorer na Wailidub (786 USD pro dva, plus 23 USD na osobu za vstupní a přístavní poplatky). Jídla na ostrově jsou v balíčku; jídlo pokrývá čtyři městské dny a čtyři nápoje denně na ostrově po asi 2 USD. Transfery jsou taxi z Tocumenu nebo hotelový vůz, cesta zpět na Tocumen a auto k průplavu; Biomuseo stojí 20 USD a eSIM jsou 7denní tarif Airalo (33,50 USD). Vezměte si drobné bankovky, protože na ostrovech nejsou bankomaty."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Jde o devítinoční itinerář po západě země?",
-   "a": "Tento rozpočet počítá s deseti nocemi a zahrnuje Guna Yala. Devítinoční itinerář po západě země spojuje Boquete s Bocas del Toro a má jiné náklady na lety a lodě."
+   "q": "Kolik stojí deset dní v Panamě?",
+   "a": "Na trase přes Panama City, Boquete a Bocas del Toro, pro dvě osoby sdílející pokoj, asi 1 160 USD na osobu v nízkonákladové úrovni, 1 650 USD ve střední třídě nebo 2 620 USD v komfortní úrovni, s devíti nocemi v hotelu, všemi jídly, dvěma vnitrostátními lety, shuttlem Boquete–Bocas a výlety. Zpáteční let z Londýna přidá asi 700-900 GBP na osobu."
   },
   {
-   "q": "Lze se během dvou nocí v chatce vzdát pokojů na pevnině?",
-   "a": "Ano. Pět nocí v Albrook Inn je v tomto rozpočtu rozděleno do tří pobytů. Zeptejte se, zda vám hotel může během pobytu na ostrově uschovat větší zavazadlo."
+   "q": "Kolik bych měl v Panamě počítat na den?",
+   "a": "Na této trase asi 120 USD na osobu a den v nízkonákladové úrovni, 160 USD ve střední třídě a 260 USD v komfortní úrovni s pokojem, neboli asi 100, 110 a 140 USD bez něj, v průměru za deset dní."
   },
   {
-   "q": "Na které ceny potřebuji nabídku pro své termíny?",
-   "a": "Začněte dvěma místy v letadle, chatkou, třemi samostatnými pobyty v Albrook Inn a třínočním pobytem v Boquete. Pak si potvrďte místa ve zpátečním dálkovém autobusu a místo vyzvednutí u každého řidiče."
+   "q": "Je týden v Guna Yala levnější?",
+   "a": "Ano. Sedm dní se třemi nocemi v Panama City, dvěma v chatce na ostrově a jednou zpět ve městě stojí asi 670 USD na osobu v nízkonákladové úrovni, 930 USD ve střední třídě nebo 1 510 USD v komfortní úrovni, při sdílení pro dva, protože ostrovní balíček zahrnuje jídla, lodě a vůz 4×4."
   },
   {
-   "q": "Navazuje dálkový autobus přímo na můj let domů?",
-   "a": "Dálkový autobus končí na autobusovém terminálu Albrook. Tato trasa pak počítá se dvěma nocemi ve městě a se samostatným transferem na letiště Tocumen."
+   "q": "Kolik stojí vnitrostátní lety?",
+   "a": "Tento průvodce počítá asi s 80 USD jedním směrem za Copu z Tocumenu do Davidu a asi s 131-171 USD za Air Panamá z Bocas del Toro na letiště Albrook, podle jízdného na KAYAK na termíny počátkem roku 2027. Autobus do Davidu je levnější, ale jede sedm až osm hodin."
+  },
+  {
+   "q": "Potřebuji v Panamě hotovost?",
+   "a": "Ano, na kávový výlet (35 USD v hotovosti), doplatek za shuttle do Bocas (30 USD řidiči), vodní taxi a poplatky v Guna Yala. Balboa má pevný kurz k americkému dolaru a bankovky jsou americké dolary."
   }
  ],
  "food": [],
- "hotelBases": [],
+ "hotelBases": [
+  {
+   "name": "Panama City",
+   "note": "Noci 1-2 a noc 9, v bankovní čtvrti.",
+   "hotels": [
+    {
+     "note": "Tři noci v Panama City na nízkonákladové úrovni.",
+     "rate": "Asi 55 USD za noc ve všední den pro dva na KAYAK (průměr od neděle do čtvrtka za dva týdny), 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Panama City na střední úrovni.",
+     "rate": "Asi 89 USD za noc ve všední den pro dva na KAYAK (průměr od neděle do čtvrtka za dva týdny), 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Panama City na komfortní úrovni, s vlastním letištním transferem hotelu.",
+     "rate": "Asi 251 USD za noc ve všední den pro dva na KAYAK (průměr od neděle do čtvrtka za dva týdny), 2. prosince 2026"
+    }
+   ]
+  },
+  {
+   "name": "Bajo Boquete",
+   "note": "Noci 3-5, pro kávovou farmu a vysočinu.",
+   "hotels": [
+    {
+     "note": "Tři noci v Boquete na nízkonákladové úrovni, s bezplatným vyzvednutím na letišti David.",
+     "rate": "49 USD za noc pro dva ve standardním dvoulůžkovém pokoji podle vlastního ceníku hostalu, 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Boquete na střední úrovni, u řeky Caldera, snídaně v ceně.",
+     "rate": "Asi 113 USD za noc ve všední den pro dva na KAYAK (průměr od neděle do čtvrtka za dva týdny), 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Boquete na komfortní úrovni.",
+     "rate": "Asi 233 USD za noc ve všední den pro dva na KAYAK (průměr od neděle do čtvrtka za dva týdny), 2. prosince 2026"
+    }
+   ]
+  },
+  {
+   "name": "Bocas Town, Isla Colón",
+   "note": "Noci 6-8, pro plavby lodí a zpáteční let z letiště ostrova.",
+   "hotels": [
+    {
+     "note": "Tři noci v Bocas na nízkonákladové úrovni.",
+     "rate": "Asi 38 USD za noc ve všední den pro dva na KAYAK (průměr od neděle do čtvrtka za dva týdny), 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Bocas na střední úrovni, na nábřeží, snídaně v ceně.",
+     "rate": "Asi 138 USD za noc ve všední den pro dva na KAYAK (průměr od neděle do čtvrtka za dva týdny), 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Bocas na komfortní úrovni.",
+     "rate": "Asi 298 USD za noc ve všední den pro dva na KAYAK (průměr od neděle do čtvrtka za dva týdny), 2. prosince 2026"
+    }
+   ]
+  }
+ ],
  "sources": [
   {
-   "label": "Albrook Inn, pokoje",
-   "supports": "Výchozí ceny za dvoulůžkový pokoj, dvoulůžkové junior suite a dvoulůžkové master suite."
+   "label": "KAYAK, Tower House Suite Hotel",
+   "supports": "Adresa na Calle 51, Bella Vista, průměrná cena za noc ve všední den pro dva a nabídky zobrazené s odhadovanými daněmi a poplatky."
+  },
+  {
+   "label": "KAYAK, The Executive Hotel",
+   "supports": "Průměrná cena za noc ve všední den pro dva."
+  },
+  {
+   "label": "KAYAK, Bristol Panama",
+   "supports": "Adresa na Calle Aquilino de la Guardia a průměrná cena za noc ve všední den pro dva."
+  },
+  {
+   "label": "Bristol Panama, časté dotazy",
+   "supports": "Transfer z letiště za 40 USD pro nejvýše dvě osoby."
   },
   {
    "label": "Boquete Town Hostal, pokoje a ceny",
-   "supports": "Ceny soukromých dvoulůžkových pokojů a letištní shuttle v Davidu po rezervaci."
+   "supports": "49 USD za standardní dvoulůžkový pokoj při obsazení dvěma osobami, kuchyně pro hosty a bezplatný shuttle z letiště David."
   },
   {
-   "label": "Boquete Garden Inn, standardní ceníkové sazby",
-   "supports": "Ceny pokojů pro dvě osoby, samostatné sloupce pro svátky a rezervační podmínky."
+   "label": "KAYAK, El Oasis Hotel y Restaurante",
+   "supports": "Adresa na Avenida Buenos Aires a průměrná cena za noc ve všední den pro dva."
   },
   {
-   "label": "Boquete Garden Inn, pokoje",
-   "supports": "Snídaně zahrnutá v ceně hotelového pokoje."
+   "label": "El Oasis Hotel y Restaurante, o nás",
+   "supports": "U řeky Caldera, s plnou snídaní v ceně pokoje."
+  },
+  {
+   "label": "KAYAK, Hotel Panamonte",
+   "supports": "Průměrná cena za noc ve všední den pro dva."
+  },
+  {
+   "label": "KAYAK, Hotel Caribbean View",
+   "supports": "Adresa na Calle Principal, Casa 98, a průměrná cena za noc ve všední den pro dva."
+  },
+  {
+   "label": "KAYAK, Hotel Bocas Town",
+   "supports": "Průměrná cena za noc ve všední den pro dva."
+  },
+  {
+   "label": "Hotel Bocas Town",
+   "supports": "Hotel na nábřeží na Calle 1a se snídaní."
+  },
+  {
+   "label": "KAYAK, Tropical Suites Hotel",
+   "supports": "Průměrná cena za noc ve všední den pro dva."
   },
   {
    "label": "Generální ředitelství příjmů Panamy, ITBMS",
-   "supports": "Základní sazba daně a sazba ubytovací daně."
+   "supports": "Daň 10 % z ubytování."
   },
   {
-   "label": "Guna Yala Explorer, Wailidub",
-   "supports": "První a další noci, výběr poplatků, vyzvednutí, jídla a výlety."
+   "label": "El Trapiche, tištěný jídelní lístek (odkaz ze stránky s menu)",
+   "supports": "Snídaně Bijao a Vía Argentina, sancocho, chicha, café con leche a ceny jídel, základ odhadů jídla v Panama City."
   },
   {
-   "label": "El Trapiche, tištěný jídelní lístek",
-   "supports": "Ceny jídel a nápojů ve městě za kus."
+   "label": "Degusta, Mi Ranchito na hrázi",
+   "supports": "21 USD na osobu za předkrm, hlavní chod a nealkoholický nápoj."
   },
   {
-   "label": "The Garden, snídaňový lístek v Alto Boquete",
-   "supports": "Ceny ovesné kaše, omelety a espressa."
+   "label": "Degusta, El Bote PTY (Mercado del Marisco)",
+   "supports": "24 USD na osobu za předkrm, hlavní chod a nealkoholický nápoj na Mercado de Mariscos."
   },
   {
-   "label": "The Garden, obědy a večeře v Alto Boquete",
-   "supports": "Ceny sendviče, zeleninového burgeru a přílohy s čajem."
+   "label": "Degusta, Maito",
+   "supports": "52 USD na osobu za předkrm, hlavní chod a nealkoholický nápoj; Calle 50 Este, Coco del Mar."
   },
   {
-   "label": "San Blas Adventours, výdaje na ostrovech",
-   "supports": "Zveřejněné rozpětí místních cen balené vody a nealkoholických nápojů."
+   "label": "The Garden, snídaňové menu",
+   "supports": "Ceny ovesné kaše a espressa; otevřeno od pondělí do čtvrtka 8:00-18:00 a v pátek 8:00-20:00 (o víkendech zavřeno)."
   },
   {
-   "label": "Alcar, ceny sedanů pro letiště Tocumen",
-   "supports": "Orientační ceny zpátečních transferů z PTY do Albrooku."
+   "label": "The Garden, menu na oběd a večeři",
+   "supports": "Ceny sendviče s tuňákem a zahradního burgeru, hranolky nebo cibulové kroužky s ledovým čajem za 3 USD, doba oběda a večeře ve všední dny."
+  },
+  {
+   "label": "Hacienda Los Molinos, menu restaurace Raíces",
+   "supports": "Ceny americké snídaně, sancocha, pstruha z Boquete, patacones s chobotnicí a džusu."
+  },
+  {
+   "label": "Degusta, T'ACH v hotelu Panamonte",
+   "supports": "32 USD na osobu za předkrm, hlavní chod a nealkoholický nápoj."
+  },
+  {
+   "label": "Degusta, Café del Mar",
+   "supports": "14 USD na osobu za předkrm, hlavní chod a nealkoholický nápoj; Calle 1era, Bocas del Toro; recenzenti jej popisují jako místo na snídani."
+  },
+  {
+   "label": "Degusta, Amaranto",
+   "supports": "15 USD na osobu za předkrm, hlavní chod a nealkoholický nápoj; Calle 1A naproti Hotel Bocas Town, Isla Colón."
+  },
+  {
+   "label": "Degusta, Fonda el Fruta de Pan",
+   "supports": "15 USD na osobu za předkrm, hlavní chod a nealkoholický nápoj; fonda na Isla Colón s karibskou kreolskou kuchyní a čerstvými mořskými plody."
+  },
+  {
+   "label": "Degusta, La Buga",
+   "supports": "26 USD na osobu za předkrm, hlavní chod a nealkoholický nápoj; Calle 3A, Bocas del Toro."
+  },
+  {
+   "label": "Degusta, El Último Refugio",
+   "supports": "40 USD na osobu za předkrm, hlavní chod a nealkoholický nápoj."
+  },
+  {
+   "label": "KAYAK, lety z Panama City do Davidu",
+   "supports": "Jednosměrné jízdné Copa 80 USD pro každé uvedené datum počátkem roku 2027 (od 2. ledna do 25. dubna 2027, úterý 2. března mezi nimi), použito na všech třech úrovních; 112 USD jen u termínů na poslední chvíli v prosinci 2026."
+  },
+  {
+   "label": "KAYAK, lety z Bocas del Toro do Panama City",
+   "supports": "Typická cena jedním směrem 131-171 USD, základ odhadů letenek v modelu."
+  },
+  {
+   "label": "Mezinárodní letiště Tocumen, taxi",
+   "supports": "30 USD z oficiálních stanovišť do centra Panama City pro nejvýše dva cestující."
   },
   {
    "label": "Encounter Panama, shuttly",
-   "supports": "Hodinová sazba za pronájem vozu ve městě pro jednu nebo dvě osoby."
+   "supports": "35 USD mezi Tocumenem a hotelem v Panama City, 20 USD mezi městem a letištěm Albrook pro jednoho nebo dva, 25 USD za hodinu."
   },
   {
-   "label": "Spanish at Locations, možnosti vyzvednutí v Boquete",
-   "supports": "Odhad školy pro samotný let z Panama City do Davidu a cena taxi David–Boquete."
+   "label": "Panama Shuttles, Boquete do Bocas del Toro",
+   "supports": "40,95 USD na osobu včetně vodního taxi z Almirante; odjezdy v 7:00 (příjezd asi v 11:30) a ve 13:00 (asi v 16:30); po potvrzení ze strany společnosti záloha 10,95 USD (10 USD z jízdného a 0,95 USD rezervační poplatek) přes PayPal, Wise nebo odkaz na kartu, bez nároku na vrácení při zrušení nebo zmeškaném vyzvednutí, a 30 USD v hotovosti řidiči."
   },
   {
-   "label": "Air Panama, typy tarifů",
-   "supports": "Pravidla pro příruční a odbavená zavazadla podle typu tarifu. Neuvádí cenu dvou míst k vzorovému datu."
+   "label": "Panama Shuttles, Boquete do Davidu",
+   "supports": "Silnice Boquete–David měří 40 km; sdílená dodávka stojí 25,95 USD na osobu."
   },
   {
-   "label": "Panama Shuttles, z Boquete do Davidu",
-   "supports": "Cena za místo na osobu, rezervační poplatek, čas vyzvednutí dohodnutý s každou skupinou a dohodnuté místo vystoupení."
-  },
-  {
-   "label": "Spring Bus (nabídka prodejce), jízdenky z Davidu do Panama City",
-   "supports": "Rozpětí běžného jízdného u prodejce a možnost denního dálkového autobusu, použito jako odhad; stránka s jízdným dopravce není k dispozici."
+   "label": "Bocas Water Taxi, ceny",
+   "supports": "Letištní taxi do hotelu nebo na přístaviště, pevných 6 USD na osobu; sdílená plavba Bocas Town–Old Bank 9 USD na osobu; sdílený výlet na Zapatilla a Cayo Coral 40 USD se vstupem do parku 10 USD zvlášť; sdílený výlet na Playa Estrella, Boca del Drago a Isla Pájaros 34 USD (rezervační stránka neuvádí minimální počet osob ve skupině); soukromá loď na Playa Estrella a Boca del Drago 342 USD až pro čtyři osoby."
   },
   {
    "label": "Správa Panamského průplavu, Miraflores",
-   "supports": "Vstupné pro dospělého nerezidenta."
+   "supports": "B/.17,22 pro dospělého nerezidenta."
   },
   {
-   "label": "Finca Dos Jefes, návštěvy kávové farmy",
-   "supports": "Prohlídka za US$35 v hotovosti s dopravou z Bajo Boquete."
+   "label": "Finca Dos Jefes, kávový výlet",
+   "supports": "35 USD v hotovosti na osobu s dopravou z Bajo Boquete."
   },
   {
-   "label": "Airalo, datové tarify pro Panamu",
-   "supports": "Cena 15denního balíčku."
+   "label": "MiAmbiente, národní park Isla Bastimentos",
+   "supports": "B/.10 pro zahraniční návštěvníky přijíždějící po moři."
   },
   {
-   "label": "Iberia, Madrid–Panama City",
-   "supports": "Zveřejněné termíny a cena pro srovnání zpáteční letenky."
+   "label": "Biomuseo, návštěva a vstupenky",
+   "supports": "B/.20 pro dospělého nerezidenta."
   },
   {
-   "label": "Evropská centrální banka, referenční řada USD",
-   "supports": "Kurz amerického dolaru k euru k 27. listopadu 2026."
+   "label": "Airalo, eSIM pro Panamu",
+   "supports": "Tarify s neomezenými daty za 33,50 USD na 7 dní a 39 USD na 10 dní."
+  },
+  {
+   "label": "Cabañas Narasgandup, balíčky chatek",
+   "supports": "77 USD a 55 USD na osobu za první a další noci, vůz 4×4 za 60 USD tam a zpět, poplatek comarce 20 USD, oběd v den odjezdu 20 USD."
+  },
+  {
+   "label": "Sea San Blas, ostrov Aguja",
+   "supports": "135 USD na osobu a noc při dvou nocích a více, s dopravou a jídly."
+  },
+  {
+   "label": "Guna Yala Explorer, Isla Wailidub",
+   "supports": "235 USD a 135 USD na osobu, vstupní a přístavní poplatky 23 USD v hotovosti."
+  },
+  {
+   "label": "San Blas Adventours, kolik stojí San Blas",
+   "supports": "Balená voda nebo nealkoholické nápoje za 1,50-2,50 USD na ostrovech a nejsou tam bankomaty."
+  },
+  {
+   "label": "KAYAK, lety z Londýna do Panama City",
+   "supports": "Zpáteční ceny z Londýna s přestupy, často v Madridu, Bogotě nebo Amsterdamu; typická zpáteční cena 677-887 GBP."
+  },
+  {
+   "label": "Evropská centrální banka, referenční kurzy amerického dolaru a libry",
+   "supports": "1,0907 USD a 0,83543 GBP za euro k 1. prosinci 2026."
+  },
+  {
+   "label": "Španělské ministerstvo zahraničních věcí, cestování do Panamy",
+   "supports": "Balboa se rovná americkému dolaru, v oběhu jsou americké dolarové bankovky."
+  },
+  {
+   "label": "WMO a IMHPA, podnebí Bocas del Toro",
+   "supports": "Březen je měsíc s nejnižšími průměrnými srážkami v Bocas del Toro."
+  },
+  {
+   "label": "IMHPA, srážkové režimy Panamy",
+   "supports": "Období sucha od prosince do dubna."
+  },
+  {
+   "label": "Visit Panamá, kde bydlet v Boquete",
+   "supports": "Lety z Tocumenu do Davidu trvají 50 minut; autobusy z Albrooku do Davidu 7-8 hodin."
+  },
+  {
+   "label": "Visit Panamá, Bocas del Toro",
+   "supports": "45minutový let z letiště Marcos A. Gelabert v Albrooku do Bocas Town."
   }
  ],
  "airport": {
@@ -173,27 +386,27 @@
  },
  "photos": {
   "panama-trip-cost-1": {
-   "alt": "Výškové budovy na nábřeží Panama City za zálivem",
-   "caption": "Výškové budovy na nábřeží Panama City za zálivem."
+   "alt": "Věže panamského nábřeží přes záliv",
+   "caption": "Věže panamského nábřeží přes záliv."
   },
   "panama-trip-cost-2": {
-   "alt": "Vstup z ulice do stanice metra Iglesia del Carmen v Panama City",
-   "caption": "Vstup z ulice do stanice metra Iglesia del Carmen v Panama City."
+   "alt": "Uliční vchod do stanice metra Iglesia del Carmen v Panama City",
+   "caption": "Uliční vchod do stanice metra Iglesia del Carmen v Panama City."
   },
   "panama-trip-cost-3": {
-   "alt": "Malý otevřený člun kotvící kousek od břehu na ostrovech San Blas",
-   "caption": "Malý otevřený člun kotvící kousek od břehu na ostrovech San Blas."
+   "alt": "Malá otevřená loď kotvící těsně u břehu u ostrovů San Blas",
+   "caption": "Malá otevřená loď kotvící těsně u břehu u ostrovů San Blas."
   },
   "panama-trip-cost-4": {
-   "alt": "Podloubí vládní budovy v Bocas Town na ostrově Isla Colón",
-   "caption": "Podloubí vládní budovy v Bocas Town na ostrově Isla Colón."
+   "alt": "Arkády vládní budovy v Bocas Town na ostrově Isla Colón",
+   "caption": "Arkády vládní budovy v Bocas Town na ostrově Isla Colón."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
+  "translatedAt": "2026-12-06",
   "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

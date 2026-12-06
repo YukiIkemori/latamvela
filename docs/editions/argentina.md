@@ -353,3 +353,8 @@ guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `ed
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
 
 **Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): Pulpería board priced as the picada del piojo, ARS 60,000, so the ten-day totals are ARS 1,200,000 / 3,420,000 a person budget / comfort (trip-cost, first-trip, buenos-aires); December 2026 Bus Vitivinícola tariffs and the extras the ten-day itinerary adds (trip-cost, first-trip); Horcones ARS 15,000 and Confluencia ARS 66,000 under Decree 2596/2026 (mendoza); Cruce Andino at the operator's fares, USD 355 / 439 (bariloche); Tren a las Nubes altitude as in health-and-safety (salta-and-jujuy); an unsourced cash line cut (el-chalten).
+
+
+## Czech retranslation (2026-12-06, PR #82)
+
+Czech (cs) was retranslated from the current wave 1-3 English, read in full against the English by fresh workers (not the translators; about 500 fixes across the 11 countries), and marked reviewed and published. `translation_check argentina cs` reports 0 errors. Residual sample (150 rows, seed 61, rows with a real error / booking-critical): 1/0. The other 13 languages are unchanged and still stale (English fallback, noindex). Handover: `docs/handover/cs-retranslation.md`.
