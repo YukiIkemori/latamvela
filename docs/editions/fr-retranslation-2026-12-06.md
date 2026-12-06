@@ -4,8 +4,8 @@ Translator: Claude Sonnet 5.5 (workers, 40 chunks for Peru, Mexico, Guatemala, P
 `claude/project-thread-1y9f5l`). Source: English of main 3af6fce5 (waves 1-3).
 
 ## Stages
-1. Translation of every string by stable IDs; `translation_check` errors fixed (41 guides had fewer than 3 keywords because the English has 0-2: a third French keyword was added to the overlay).
-2. Independent fidelity review of every string by workers that did not translate (55 groups of 1-4 guides, all 11 countries; about 190 real errors fixed, 2 to 3 booking-critical per country at most).
+1. Translation of every string by stable IDs; `translation_check` errors fixed (37 guides had fewer than 3 keywords because the English has 0-2: a third French keyword was added to the overlay).
+2. Independent fidelity review of every string by workers that did not translate (55 groups of 1-4 guides, all 11 countries; real errors fixed in most groups (a few to about 25 strings per group)).
 3. Cross-guide sweeps: "à N à M" ranges, elision of "héler", "Guatemala City", "environ de".
 4. Acceptance sample (Yuki, 2026-12-06): 150 random long strings per country, drawn by `translation_sample.py`, read by a worker that translated and reviewed nothing in that country. Pass: at most 5 rows with a real error and at most 1 booking-critical.
 
