@@ -556,6 +556,9 @@ def stay_picks(lang, country, a):
     return out or None
 
 
+SUFFIX_LANGS = ('fi', 'hu')
+
+
 def link_hotel_names(html_in, lang, country, a, hotels, linked):
     """Yuki, 6 December 2026: a hotel the guide names is a disclosed Stay22 link where the reader meets it. The first
     mention of each named hotel in the body (paragraphs, tables, bullets) becomes a sponsored link to that property;
@@ -576,7 +579,8 @@ def link_hotel_names(html_in, lang, country, a, hotels, linked):
             for name, (h, idx) in todo:
                 if name in linked:
                     continue
-                m = re.search(r'(?<![\w&])' + re.escape(e(name)) + r'(?!\w)', part)
+                # Finnish and Hungarian attach case endings to the name (Hotel Milanissa, Hotel Milanban): the name is linked, the ending follows
+                m = re.search(r'(?<![\w&])' + re.escape(e(name)) + ('' if lang in SUFFIX_LANGS else r'(?!\w)'), part)
                 if m:
                     link = ext(hotel_url(lang, country, a['slug'], h, idx, 'inline'), m.group(0), 'hotel-link', True, lang)
                     if h.get('nights') and not h.get('checkin'):   # an itinerary stop: site.js adds its dates on click, as on its button

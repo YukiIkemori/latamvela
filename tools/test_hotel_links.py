@@ -55,6 +55,12 @@ class HotelLinks(unittest.TestCase):
         html = generate.link_hotel_names('<p>Hotel D.</p>', 'en', 'mexico', guide, picked, set())
         self.assertIn('data-stay-nights="3"', html)
 
+    def test_finnish_and_hungarian_case_endings(self):
+        for lang, word in (('fi', 'Casa Assa'), ('hu', 'Casa Aban')):
+            html = generate.link_hotel_names(f'<p>{word}.</p>', lang, 'mexico', GUIDE, self.hotels, set())
+            self.assertEqual([t for _, t in hrefs(html)], ['Casa A'], lang)
+            self.assertIn('</a>' + word[6:] + '.', html)
+
     def test_word_boundaries(self):
         html = generate.link_hotel_names('<p>Casa Abierta is not Casa A.</p>', 'en', 'mexico', GUIDE, self.hotels, set())
         self.assertEqual([t for _, t in hrefs(html)], ['Casa A'])
