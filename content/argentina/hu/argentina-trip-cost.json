@@ -1,181 +1,341 @@
 {
  "lang": "hu",
  "source": "argentina-trip-cost",
- "sourceModifiedAt": "2026-11-30",
- "name": "Az argentínai utazás költségei",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Argentína utazási költsége",
  "province": "Buenos Aires",
- "title": "Tíz nap Argentínában: Buenos Aires és Mendoza költségei két főre",
- "description": "Kilencéjszakás út árai két főre: belföldi járat adott napra, reptéri fuvar, Buenos Aires-i szoba, étkezés, borászati nap. Ehhez jön a mendozai szállás és a nemzetközi út.",
- "searchIntent": "Útikalauz az argentínai utazás költségeihez",
- "intro": "Induljon ki öt Buenos Aires-i és négy mendozai éjszakából. A költségterv két felnőttre vonatkozik, akik privát szobán osztoznak, Aeroparque és Mendoza között oda-vissza repülnek, és egy hétfőt Maipúban töltenek. A legnagyobb hiányzó helyi költség a négyéjszakás mendozai szállás.",
- "answer": "A tíz nap beárazott tételei közös szoba esetén személyenként körülbelül 1 247 000, 1 544 000 vagy 2 185 000 ARS-t tesznek ki, 10% tartalékkal. A középkategóriás tételek két főre a tartalék előtt 2 808 155 ARS-ra, azzal együtt 3 088 971 ARS-ra jönnek ki. Adja hozzá a négy mendozai éjszakát és a reggeliket, az esetleges szállásadókat, nemzetközi repülőjegyeket, biztosítást és a díjban foglalt személyes tárgyon túli poggyászt.",
- "duration": "10 nap / 9 éjszaka",
- "base": "Buenos Aires és Mendoza",
- "season": "A példa 2027. január 26-tól február 4-ig tart, hétfői maipúi kirándulással.",
- "stayText": "A becslés a San Telmo-i szobát tartalmazza. A négyéjszakás mendozai szállást külön adja hozzá.",
+ "title": "Argentína utazási költsége: tíznapos Buenos Aires–Mendoza költségvetés kettőnek",
+ "description": "Tíz nap Buenos Airesben és Mendozában kettőnek, szobával, étkezéssel, repülővel, borkóstolóval: fejenként kb. 1 200 000 ARS fapados, 1 990 000 közép-, 3 420 000 komfort.",
+ "searchIntent": "Mennyibe kerül tíz nap Argentínában: teljes körű költségvetés Buenos Airesre és Mendozára fapados, középkategóriás és komfortos szinten, szállodai szobákkal, étkezéssel, belföldi repülővel, repülőtéri transzferekkel, a borbusszal, a Teatro Colón-túrával, SIM-kártyákkal és a londoni repülőjeggyel.",
+ "intro": "Az első argentínai utak többsége a fővárost egyetlen tájjal párosítja, és a legkönnyebb párosítás a borvidék: négy éjszaka San Telmóban, négy Mendozában és egy utolsó éjszaka vissza Buenos Airesben. Ez az útmutató három szinten árazza be ezt az utat két, egy szobán osztozó személyre, az összegekben minden szobával, étkezéssel, transzferrel, a belföldi repülővel és egy borkóstolós nappal, a londoni repülőjegyet pedig a végén adja hozzá.",
+ "answer": "Tíz nap Argentínában a Buenos Aires–Mendoza útvonalunkon körülbelül **fejenként 1 200 000 ARS fapados szinten**, **1 990 000 ARS középkategóriában** vagy **3 420 000 ARS komfortosan**, két, szobán osztozó személyre, az otthonról induló repülőjegy előtt. Ebben benne van négy éjszaka San Telmóban, négy Mendoza központjában és egy utolsó éjszaka vissza San Telmóban, minden étkezés, a Mendozába és vissza szóló repülőjegy, a helyi közlekedés, a látnivalók, két SIM-kártya és 10% tartalék. A Colón-túra személyenként **37 000 ARS**, a félnapos maipúi borbusz **52 000 ARS**. A mendozai repülőjegyet és a szobákat foglalja le először, a borkóstolós napra egy hétfő köré. Egy londoni retúr személyenként körülbelül 950–1250 GBP-t tesz hozzá.",
+ "duration": "10 nap / 9 éjszaka: 4 Buenos Airesben, 4 Mendozában és 1 vissza Buenos Airesben",
+ "base": "San Telmo Buenos Airesben és Mendoza központja, borkóstolós nappal Maipúban",
+ "season": "2027. január 26. (kedd) és 2027. február 4. (csütörtök) között árazva, a déli nyáron, a borbusszal 2027. február 1-jén, hétfőn. A Circus és az Aerolíneas viteldíja január végi ajánlat; a többi szálloda a KAYAK átlagos hétköznapi éjszakai ára 2026. december 2-ai állapot szerint, nem ajánlat az adott időpontokra.",
+ "cta": "Válassza ki a szintjét, majd foglalja le a mendozai repülőjegyet, a mendozai szobákat és egy hétfőt a maipúi borbuszra.",
+ "stayText": "Foglalja le ezeket a szobákat itt: {places}, a saját időpontjaira; a fenti összegek az ő áraikkal számolnak.",
  "keywords": [
-  "Az argentínai utazás költségei",
-  "argentínai utazás",
-  "argentínai nyaralás ára két főre"
+  "Argentína utazási költsége",
+  "Argentína költségvetés",
+  "mennyibe kerül Argentína",
+  "Argentína 10 nap költség",
+  "Argentína utazási költségvetés naponta",
+  "Buenos Aires Mendoza költségvetés"
  ],
  "sections": [
   {
-   "title": "Tíz nap, öt éjszaka a fővárosban, négy a borvidéken",
+   "title": "Az összegek",
    "paragraphs": [
-    "| Beárazott költségek két főre, ARS | Takarékos | Középkategóriás | Kényelmes |\n|---|---:|---:|---:|\n| Öt Buenos Aires-i szobaéjszaka, esetleges áfa nélkül | 316 000 | 316 000 | 316 000 |\n| Fejenként öt Buenos Aires-i reggeli | 65 000 | 65 000 | 65 000 |\n| Ebéd, vacsora és italok | 1 035 600 | 1 539 600 | 2 651 600 |\n| Buenos Aires-i utak és maipúi borbusz | 243 417 | 255 125 | 297 834 |\n| Mendozai reptéri autó, két irány | 69 800 | 69 800 | 69 800 |\n| Belföldi retúr két főre adókkal és díjakkal | 396 630 | 396 630 | 396 630 |\n| Látogatások és kóstoló | 132 000 | 158 000 | 168 000 |\n| Mobilfeltöltés | 8000 | 8000 | 8000 |\n| Beárazott részösszeg tartalék nélkül | 2 266 447 | 2 808 155 | 3 972 864 |\n| 10% tartalék | 226 645 | 280 816 | 397 286 |\n| Beárazott végösszeg két főre tartalékkal | 2 493 092 | 3 088 971 | 4 370 150 |\n| Fejenként, közös szobában | 1 246 546 | 1 544 486 | 2 185 075 |",
-    "Az első Buenos Aires-i tartózkodás 2027. január 26-tól 30-ig tart. Február 3-án térjen vissza Mendozából, másnap repüljön haza. A táblázat az érkezésnapi ebédtől az indulásnapi vacsoráig fejenként hat napi ebédet és vacsorát számol a fővárosban, négyet Mendozában. Minden költségsort és a tartalékot is egész pesóra kerekítse."
+    "Tíz nap két, szobán osztozó személynek körülbelül ennyibe kerül az Argentínába szóló repülőjegy ára nélkül:",
+    "| Szint | Fejenként, kb. | Kettőnek, kb. | Ebből a szobák, kettőnek |\n|---|---:|---:|---:|\n| Fapados | 1 200 000 ARS (570 GBP) | 2 410 000 ARS (1140 GBP) | 600 000 ARS |\n| Középkategória | 1 990 000 ARS (950 GBP) | 3 980 000 ARS (1890 GBP) | 1 360 000 ARS |\n| Komfort | 3 420 000 ARS (1630 GBP) | 6 850 000 ARS (3250 GBP) | 2 690 000 ARS |",
+    "Az összegek kilenc szállodai éjszakát, napi háromszori étkezést italokkal, a Mendozába szóló retúrjegyet, a repülőtéri buszokat és autókat, a subtét, a borbuszt és látogatásait, a Teatro Colón-túrát, két SIM-kártyát és egy 10%-os tartalékot tartalmaznak, amelyet a szobák kivételével mindenhez hozzáadtunk. Nem tartalmazzák a taxikat, valamint a magashegyi napot és a Japán kertet, amelyet a tíznapos útiterv hozzáad. A szobák nélkül az út fejenként körülbelül 910 000, 1 310 000 vagy 2 080 000 ARS.",
+    "Tíz napra elosztva ez a szobával együtt fejenként napi körülbelül 120 000, 200 000 vagy 340 000 ARS, szoba nélkül 90 000, 130 000 vagy 210 000 ARS. A dollárösszegeket a jegybank referenciaárfolyamán váltottuk át: 1617 ARS egy amerikai dollár, 2105 ARS egy font. Az összegeket 10 000 ARS-re és 10 GBP-re kerekítettük."
    ]
   },
   {
-   "title": "Honnan származnak a szoba- és étkezési árak?",
+   "title": "Az út, amelyet ez a költségvetés lefed",
    "paragraphs": [
-    "A San Telmo-i Circusban egy kétfős privát szoba január 26–30-ra éjszakánként és szobánként 65 175 ARS, 2027. február 3–4-re 55 300 ARS volt, ellátás nélkül. A foglalási képernyőn az ár nem tartalmazza a 21% áfát. A reggelikeret az El Federal 2026. novemberi étlapjáról a tejeskávé és két medialuna 6500 ARS-os árával számol. A mendozai Hostel Plaza január 30. és február 3. között nem mutatott szabad privát szobát. Kérjen külön ajánlatot erre a négy éjszakára, igény szerint reggelivel.",
-    "A Buenos Aires-i étkezésekhez a colegialesi Felisa Parrilla árai adnak támpontot. Két empanada 11 500 ARS, a füstölt póréhagymás lepény 20 000 ARS. A takarékos változat ezeket két vízzel párosítja, darabonként 4000 ARS-ért. Középkategóriában a lepényhez 45 000 ARS-os grillezett csirkét, egy vizet és egy 4500 ARS-os üdítőt számoljon. A kényelmesebb változatban a csirkemilanesa 38 500 ARS, a steak sült burgonyával 85 000 ARS. Ehhez jön egy flan 13 500 ARS-ért, egy víz és egy pohár Benmarco Chardonnay 9500 ARS-ért. Mindhárom változat mindkét étkezéshez 3800 ARS terítékdíjat számol.",
-    "Mendozában a General Pazon lévő Montecatini étlapján a meleg sült tökös saláta 21 500 ARS, a hekk 27 500 ARS. Középkategóriában a gnocchi 29 000 ARS, a marhamilanesa sült burgonyával 32 000 ARS. A kényelmesebb változathoz a sonkás-sajtos sorrentinos 31 500 ARS, a borsos steak gnocchival 42 000 ARS, a flan 11 000 ARS. Mindegyik változathoz adjon két italt fejenként: a szénsavmentes víz és az üdítő egyaránt 4900 ARS."
+    "Két felnőtt tíz napot és kilenc éjszakát utazik [tíznapos útitervünk](argentina/argentina-10-days) útvonalán: négy éjszaka San Telmóban, négy Mendoza központjában az 5. naptól, és egy utolsó éjszaka San Telmóban a hazarepülés előtt. A Buenos Aires-i napok a Mercado San Telmót, a Caminitót, a Teatro Colónt és az ingyenes ESMA Múzeumot és Emlékhelyet foglalják magukban.",
+    "A szobák kétágyas szobák kettőnek a [szálláskalauzunk](argentina/where-to-stay-argentina) szállodáiban és áraival. A Circus Hostel & Hotelt a saját, éjszakánként 62 410 ARS-es ajánlatán árazzuk, csak szoba, a 21%-os áfa előtt, 2027. január 30. és február 3. között, mind az öt éjszakára használva; a többit a KAYAK átlagos hétköznapi éjszakai árán. Argentína visszatéríti ezt az áfát azoknak a külföldi turistáknak, akik külföldön kibocsátott kártyával vagy devizaátutalással fizetnek. A Hotel Laerte és a Huentala tartalmazza a reggelit.",
+    "Buenos Airesben öt kávéházi reggeli van (a 2–5. és a 10. nap) és hat nap ebéd és vacsora (az 1–4., a 9. és a 10. nap): az El Federal, egy történelmi kávéház a Carlos Calvo 599 alatt; a Pulpería Argentina a Defensa 1344 alatt, szerdától vasárnapig nyitva, a 2026. májusi étlapja szerint árazva; valamint a hétköznapi ebédmenü a Saigón Noodle Barban, Bolívar 986, a piac mellett. A középkategóriás és komfortos szint steakvacsorái a Felisában vannak, egy colegialesi parrillában, amely szerdától szombatig vacsorára nyitva tart, 3800 ARS fedezeti díjjal. 2027. január 26-án, kedden, amikor mindkettő zárva van, a vacsora a Los 36 Billaresben van, egy naponta nyitva tartó kávéházban az Avenida de Mayo 1265 alatt. Mendozában négy nap ebéd és vacsora van (az 5–8. nap) a General Pazon lévő Montecatiniban és a Montevideón lévő Fuente y Fondában, amelynek ételei kettőnek szólnak közös fogyasztásra, a ház jóvoltából desszerttel.",
+    "A borkóstolós napnak hétfőre kell esnie, amikor a Santa Julia pincészetbe és a Zuelo olajmalomhoz vezető Vinos y Olivos útvonal közlekedik; a látogatások a 2026. decemberi díjszabás szerint vannak árazva."
    ]
   },
   {
-   "title": "Repülés, reptéri utak és egy borászati nap",
+   "title": "Fapados: körülbelül 2 410 000 ARS kettőnek",
    "paragraphs": [
-    "Az Aerolíneas Argentinas két felnőtt Economy Base oda-vissza jegyét Aeroparquéról Mendozába 2027. január 30-ra és február 3-i aeroparquei visszaérkezésre 396 630 ARS-ban árazta: 233 590 ARS viteldíj, 91 242,40 ARS adó és 71 797,60 ARS díj. Az árak a kereslettel változnak, ezért foglalás előtt kérje le a saját dátumait. Utasonként egy személyes tárgy vihető. A fedélzeti bőrönd vagy feladott poggyász feláras.",
-    "A Buenos Aires-i reptéri utakhoz a Tienda León listaára Ezeiza és a Terminal Pellegrini között fejenként és irányonként 20 000 ARS, Aeroparque és Pellegrini között 9000 ARS. Az online ár rendre 16 500 ARS és 7500 ARS, a táblázat a listaárakkal számol. Mindkét felnőtt mindkét reptéri útvonalon kétszer utazik, és nyolc, tizenkét vagy tizenhat rövid városi buszutat tesz meg regisztrálatlan SUBE-kártyával, utanként 1463,56 ARS-ért. Mendozában a Wolcen Viajes a repülőtér és egy központi szálloda közti privát autót irányonként 34 900 ARS-tól kínálja legfeljebb három utasnak. A számítás mindkét irányban egy autót vesz két főre. A Buenos Aires-i szálloda és a Terminal Pellegrini közötti esetleges taxi külön költség.",
-    "Maipúban 2027 januárjától júniusig a borbusz fél napra 52 000 ARS, egész napra 67 500 ARS. A takarékos és a középkategóriás változat fél, a kényelmes egész nappal számol. A hétfői Vinos y Olivos útvonalon a Santa Julia üzemlátogatása és kóstolója a 2026. novemberi díjszabásban fejenként 29 000 ARS volt. Februárra ezt tekintse irányárnak. A Casa del Visitante ebédjét választóknak a kóstoló az árban volt. A Buenos Aires-i látogatások között a Colón normál túrája fejenként 37 000 ARS. Ezen túl középkategóriában a Colón Fábrica önálló látogatása 13 000 ARS, a kényelmesebb változatban a vezetett látogatás 18 000 ARS."
+    "Ez a szint a szálláskalauzunk fapados szállodáit, kávéházi reggeliket, piaci bárbeli ebédeket és könnyű vacsorákat, a Mendozába szóló legalacsonyabb jellemző repülőjegyárat és a subtét jelenti."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül 600 000 ARS.** Öt éjszaka a Circus Hostel & Hotelben, Chacabuco 1020, San Telmóban, magán kétágyas szobáért 62 410 ARS-ért (312 050 ARS), és négy a Hotel Laerténél, Aguirre 19, a Plaza Chile mellett Mendoza központjában, éjszakánként körülbelül 44 USD-ért reggelivel (körülbelül 176 USD).",
+    "**Étkezés, körülbelül 870 000 ARS.** Buenos Airesben a hat napra fejenként körülbelül 253 500 ARS: kávé és két medialuna az El Federalban (6500 ARS) három reggelen, és kávé egy medialunával a Pulperíában (5000 ARS) kettőn; a Saigón főétele és itala (17 000 ARS) három ebédre, és két Pulpería-empanada (darabja 3500 ARS) egy vízzel (3500 ARS) háromra; egy choripán (10 000 ARS) és egy pohár bor (4500 ARS) két estén, két empanada csapolt sörrel (12 000 ARS) a Los 36 Billaresben kedden, és a Pulpería picada del piojójának fele, a szárított húsokból és sajtokból álló deszkája chorizóval és bondiolával (60 000 ARS), egy vízzel háromszor. Mendozában napi körülbelül 45 800 ARS: két mendozai stílusú empanada a Fuente y Fondában (7943 ARS) egy vízzel (4000 ARS) ebédre, és a Montecatini házi gnocchija (29 000 ARS) ásványvízzel (4900 ARS) vacsorára.",
+    "**Közlekedés, körülbelül 600 000 ARS.** Két retúrjegy Mendozába személyenként körülbelül 87 USD-ért (kettőnek körülbelül 281 000 ARS); a Tienda León buszai a webes viteldíjakon, irányonként 16 500 ARS Ezeiza és a Terminal Pellegrini között, és 7500 ARS az Aeroparque és a Pellegrini között; egy-egy SUBE kártya (1500 ARS) tíz subteúttal a regisztrálatlan kártya viteldíján (2536,14 ARS); a magánautó a mendozai repülőtér és a szálloda között mindkét irányban (34 900 ARS autónként és irányonként); valamint a félnapos borbusz (fejenként 52 000 ARS).",
+    "**Látnivalók, 132 000 ARS.** A Teatro Colón vezetett túrája (37 000 ARS) és a Santa Julia látogatás és kóstoló a borúton (29 000 ARS) fejenként.",
+    "**SIM-kártyák, 36 000 ARS.** Egy-egy Personal előre fizetett chip, amelyet a cég ingyen ad, két 9000 ARS-es feltöltéssel; mindegyik feltöltés 2 GB adatot hoz 30 napra.",
+    "**Tartalék, körülbelül 160 000 ARS.**"
    ]
   },
   {
-   "title": "London és a még hozzáadandó összegek",
+   "title": "Középkategória: körülbelül 3 980 000 ARS kettőnek",
    "paragraphs": [
-    "Az Iberia közöl London–Buenos Aires oda-vissza ajánlatokat, de a példadátumai eltérnek az útitervtől, ezért saját napjaira kérjen árat. A beárazott összeghez adja hozzá a londoni járatok árát, a biztosítást, az esetleges vízumdíjat, az új SIM- vagy fizetési kártyát és a hiányzó szállásköltségeket.",
-    "Mindkét utazónak 4000 ARS értékű Personal-feltöltéssel számoltunk. A tartalék csak a táblázat tételeire vonatkozik. A legnagyobb sorokra kérjen friss pesóárat, majd az igénybe venni kívánt bankkártya vagy pénzváltó feltételei szerint számoljon át."
+    "Ez a szint a szálláskalauzunk középkategóriás szállodáit, asztalnál ülős ebédeket és vacsorákat desszerttel, adókkal együtt számolt Aerolíneas Argentinas viteldíjat, egy második látogatást a borúton, valamint a Colón Fábricát, a Teatro Colón díszlet- és kellékraktárát La Bocában jelenti."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül 1 360 000 ARS.** Öt éjszaka a Hotel Patios de San Telmóban, Chacabuco 752, egy art deco szállodában medencével és tetőteraszzal (éjszakánként körülbelül 73 USD), és négy a Huentala Hotelben, Primitivo de la Reta 1007, Mendoza központjában, reggelivel és gyógyfürdővel (körülbelül 119 USD): a kilenc éjszakára körülbelül 841 USD.",
+    "**Étkezés, körülbelül 1 420 000 ARS.** Buenos Airesben fejenként körülbelül 452 900 ARS: ugyanazok a reggelik; a Saigón előétele, főétele és itala (19 000 ARS) három ebédre, és a Pulpería sertés bondiola szendvicse (18 000 ARS) egy Coca-Colával (4500 ARS) háromra; két vacsora a Felisában, legelőn nevelt csirkéje tejszínnel és újhagymával (45 000 ARS), egy Coca-Cola, tojássárgás flan (13 500 ARS) és a fedezeti díj; kettő a Pulperíában, a nagyobb, chorizóval és bondiolával készült deszkát megosztva (60 000 ARS) és egy üveg Domaine Bousquet Malbec (18 000 ARS) mellé, fejenként sajttal és édesburgonya-péppel (8000 ARS); egy négy empanadás, egy pohár bor és friss sajt édesburgonyával és birssel (10 000 ARS); kedden pedig egy milanesa a la napolitana (25 500 ARS) sült burgonyával (3600 ARS), egy csapolt sör (6100 ARS) és flan (7600 ARS) a Los 36 Billaresben. Mendozában napi körülbelül 64 000 ARS: a Montecatini meleg töksalátája (21 500 ARS) és egy üdítő (4900 ARS) ebédre, vacsorára pedig egy Fuente y Fonda milanesa a la napolitana tál fele sült burgonyával és salátával (68 080 ARS kettőnek) és egy pohár vörösbor (3600 ARS).",
+    "**Közlekedés, körülbelül 730 000 ARS.** Az Aerolíneas Argentinas Economy Base retúrjegye kettőnek, 396 630 ARS adókkal és díjakkal, fejenként egy kis táskával (a kabinbőrönd felárba kerül); ugyanazok a buszok és SUBE kártyák, fejenként tizenkét subteúttal; a mendozai repülőtéri autó mindkét irányban; és a félnapos borbusz.",
+    "**Látnivalók, 198 000 ARS.** A Colón-túra, a Colón Fábrica önállóan bejárható látogatása La Bocában (13 000 ARS), a Santa Julia látogatás és kóstoló, valamint a Zuelo olajmalom látogatása és kóstolója (20 000 ARS) fejenként.",
+    "**SIM-kártyák, 36 000 ARS.**",
+    "**Tartalék, körülbelül 240 000 ARS.**"
+   ]
+  },
+  {
+   "title": "Komfort: körülbelül 6 850 000 ARS kettőnek",
+   "paragraphs": [
+    "Ez a szint a szálláskalauzunk felsőbb kategóriás szállodáit, három steakvacsorát borral Buenos Airesben, a jellemző repülőjegyár-tartomány felső végét és az egész napos borbuszt hosszú pincebeli ebéddel jelenti."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül 2 690 000 ARS.** Öt éjszaka az Anselmo Buenos Aires, Curio Collection by Hiltonban, Anselmo Aieta 1069, a Plaza Dorrego felé nézve (éjszakánként körülbelül 168 USD), és négy a Park Hyatt Mendoza Hotel Casino & Spában, Chile 1124, a Plaza Independencia mellett (körülbelül 206 USD): a kilenc éjszakára körülbelül 1664 USD.",
+    "**Étkezés, körülbelül 2 430 000 ARS.** Buenos Airesben fejenként körülbelül 685 700 ARS: ugyanazok a reggelik; a Saigón háromrészes ebédje három napra és a Pulpería picada del piojójának fele (60 000 ARS) egy pohár borral háromszor; három vacsora a Felisában, 450 grammos ribeye borsos mártással és sült burgonyával (85 000 ARS) egy pohár Sucus Malbeckel (12 000 ARS), flan, egy víz (4000 ARS) és a fedezeti díj; kettő a Pulperíában, ugyanazt a deszkát és egy üveg Malbecet megosztva, fejenként a sajtos, édesburgonyás és birses desszerttel; és a keddi milanesa-vacsora a Los 36 Billaresben. Mendozában napi körülbelül 141 200 ARS: a Fuente y Fonda kettőnek szánt burgonyás-marhahúsos pitéjének fele (65 374 ARS) egy pohár borral ebédre; a Montecatini borsos szelete gnocchival (42 000 ARS), egy vermut (9500 ARS), tiramisu (18 500 ARS) és egy víz vacsorára; valamint 30 000 ARS reggelire, a mi ráhagyott keretünk, mert a Park Hyatt KAYAK-átlaga nem mondja meg, hogy a reggeli benne van-e. A borkóstolós napon a pincebeli ebéd helyettesíti a városi ebédet.",
+    "**Közlekedés, körülbelül 950 000 ARS.** Két retúrjegy Mendozába személyenként körülbelül 181 USD-ért, a KAYAK jellemző tartományának felső végén (kettőnek körülbelül 585 000 ARS); ugyanazok a buszok, SUBE kártyák és subteutak, mint a középkategóriában; a mendozai repülőtéri autó; és az egész napos borbusz (fejenként 67 500 ARS).",
+    "**Látnivalók, 364 000 ARS.** A Colón-túra, a Colón Fábrica vezetett látogatása (18 000 ARS), a Zuelo olajmalom, és a regionális ebéd a Casa del Visitantében a borúton (107 000 ARS), három Santa Julia borral és a pincelátogatással.",
+    "**SIM-kártyák, 36 000 ARS.**",
+    "**Tartalék, körülbelül 380 000 ARS.**"
+   ]
+  },
+  {
+   "title": "Egy nap minden szinten",
+   "paragraphs": [
+    "A 7. nap a hétfői borkóstolós nap Maipúban: a busz a városból, a Santa Julia pincészet, a Zuelo olajmalom és a vacsora vissza a városban. A költségek személyenként értendők, a szoba felével."
+   ],
+   "bullets": [
+    "**Fapados, körülbelül 180 000 ARS.** Az étkezés (körülbelül 45 800 ARS), a félnapos borbusz (52 000 ARS) és a Santa Julia látogatás (29 000 ARS) körülbelül 126 800 ARS-t tesz ki, a 10%-os tartalékkal körülbelül 140 000 ARS-t; a Hotel Laerte szobájának fele (körülbelül 36 000 ARS) ezt körülbelül 180 000 ARS-re viszi.",
+    "**Középkategória, körülbelül 280 000 ARS.** Az étkezés (körülbelül 64 000 ARS), a borbusz, a Santa Julia és a Zuelo (20 000 ARS) körülbelül 165 000 ARS-t tesz ki, a tartalékkal körülbelül 182 000 ARS-t; a Huentala szobájának fele (körülbelül 96 000 ARS) ezt körülbelül 280 000 ARS-re viszi.",
+    "**Komfort, körülbelül 500 000 ARS.** A reggelire szánt keret és a vacsora (körülbelül 104 900 ARS), az egész napos borbusz (67 500 ARS), a Casa del Visitante-ebéd (107 000 ARS) és a Zuelo körülbelül 299 400 ARS-t tesz ki, a tartalékkal körülbelül 329 000 ARS-t; a Park Hyatt szobájának fele (körülbelül 167 000 ARS) ezt körülbelül 500 000 ARS-re viszi."
+   ]
+  },
+  {
+   "title": "Repülőjegyek és az összeg a repülőjeggyel",
+   "paragraphs": [
+    "Buenos Airesből Mendozába körülbelül két óra a közvetlen járat az Aerolíneas Argentinasszal és a JetSMART-tal, és a KAYAK 87–181 USD-t ad jellemző retúrárként. A középkategória egy Aerolíneas Economy Base retúrjegyet használ kettőnek 2027. január 30-ára és február 3-ára: 396 630 ARS adókkal.",
+    "Londonból a KAYAK 929–1272 GBP-t ad jellemző Buenos Aires-i retúrárként. Számoljon **fejenként körülbelül 950–1250 GBP-vel**. Az összegekhez hozzáadva az út így alakul:",
+    "| Szint | Fejenként, GBP | Kettőnek, GBP |\n|---|---:|---:|\n| Fapados | 1520–1820 | 3040–3640 |\n| Középkategória | 1900–2200 | 3790–4390 |\n| Komfort | 2580–2880 | 5150–5750 |",
+    "A Mendozába tartó járatok az Aeroparque-ról indulnak, nem az Ezeizáról, és a két járat közötti San Telmó-i éjszaka megakadályozza, hogy egy késői érkezés miatt lekésse a második járatot; [közlekedési kalauzunk](argentina/transport-argentina) a repülőtéri buszokat tárgyalja."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "A középkategóriás összeg fedezi a borászati programot?",
-   "a": "A megjelölt díjakon egy félnapos borbuszjegyet és egy Santa Julia-kóstolót tartalmaz. A további kóstolók és a vásárlások külön fizetendők."
+   "q": "Mennyibe kerül egy argentínai utazás?",
+   "a": "Két, szobán osztozó személynek a tíznapos Buenos Aires–Mendoza útvonalunkon fejenként körülbelül 1 200 000 ARS fapados szinten (570 GBP), 1 990 000 ARS középkategóriában (950 GBP) vagy 3 420 000 ARS komfortosan (1630 GBP), teljes körűen. Egy londoni retúr fejenként körülbelül 950–1250 GBP-t tesz hozzá."
   },
   {
-   "q": "Milyen poggyászt tartalmaznak a belföldi járatok?",
-   "a": "Az Aerolíneas Argentinas Base példájában egy személyes tárgy szerepel. Fedélzeti bőröndöt vagy feladott poggyászt külön adjon hozzá."
+   "q": "Benne vannak a szállodai szobák az összegekben?",
+   "a": "Igen. A kilenc éjszaka megnevezett szállodákban van beárazva San Telmóban és Mendoza központjában: kettőnek körülbelül 600 000 ARS fapados szinten, 1 360 000 ARS középkategóriában és 2 690 000 ARS komfortosan."
   },
   {
-   "q": "Mire kell még szobaárajánlatot kérnem?",
-   "a": "A négy mendozai éjszaka a két Buenos Aires-i tartózkodás közé esik. A napi keret meghatározása előtt a teljes időszakra, mindkét vendégre kérjen árat."
+   "q": "Mennyivel számoljak naponta Argentínában?",
+   "a": "Ezen az útvonalon fejenként napi körülbelül 120 000 ARS fapados szinten, 200 000 ARS középkategóriában és 340 000 ARS komfortosan a szobával, vagy 90 000, 130 000 és 210 000 ARS nélküle, tíz napra átlagolva."
   },
   {
-   "q": "Hány reggelivel számol a terv?",
-   "a": "Fejenként öt Buenos Aires-i reggelivel. Mendozában adja hozzá a reggelit, kivéve, ha a szobaár tartalmazza."
+   "q": "Mennyibe kerül egy borkóstolós nap Mendozában?",
+   "a": "A maipúi borbusz 2027 első felében a félnapos út 52 000 ARS, az egész napos 67 500 ARS. A 2026. decemberi díjszabás szerint a Santa Julia látogatása és kóstolója 29 000 ARS, a Zuelo olajmalom 20 000 ARS, a Casa del Visitante-ebéd pedig 107 000 ARS, a Santa Juliával együtt."
+  },
+  {
+   "q": "Mennyibe kerül a Teatro Colón-túra?",
+   "a": "Személyenként 37 000 ARS az 50 perces vezetett látogatásért, angol nyelvű túrákkal 11:00-kor, 12:00-kor, 13:00-kor és 15:00-kor."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "San Telmo",
-   "note": "Két tartózkodás a Circus kétszemélyes szobájában, külön számolt reggelivel."
+   "name": "San Telmo, Buenos Aires",
+   "note": "Az 1–4. és a 9. éjszaka.",
+   "hotels": [
+    {
+     "note": "A fapados szint öt San Telmó-i éjszakája, magán kétágyas szobában.",
+     "rate": "Éjszakánként 62 410 ARS magán kétágyas szobáért, csak szoba, a 21%-os áfa külön feltüntetve, 2027. január 30. – február 3. között a szálloda saját foglalási oldalán, 2026. november 29-én olvasva"
+    },
+    {
+     "note": "A középkategóriás szint öt éjszakája, egy art deco szállodában medencével és tetőteraszzal.",
+     "rate": "Hétköznapi éjszakánként körülbelül 73 USD a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "A komfortos szint öt éjszakája, a Plaza Dorrego felé nézve.",
+     "rate": "Hétköznapi éjszakánként körülbelül 168 USD a KAYAK-on (kéthetes átlag), 2026. december 2."
+    }
+   ]
   },
   {
-   "name": "Mendoza belvárosa",
-   "note": "Négy éjszaka a borbusz belvárosi felvételi helye közelében. A szobaárajánlatot külön adja hozzá."
+   "name": "Mendoza központja",
+   "note": "Az 5–8. éjszaka, a hétfői borkóstolós nappal.",
+   "hotels": [
+    {
+     "note": "A fapados szint négy mendozai éjszakája, a Plaza Chile mellett, reggelivel.",
+     "rate": "Hétköznapi éjszakánként körülbelül 44 USD a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "A középkategóriás szint négy éjszakája, reggelivel, medencével és gyógyfürdővel.",
+     "rate": "Hétköznapi éjszakánként körülbelül 119 USD a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "A komfortos szint négy éjszakája, a Plaza Independencia mellett.",
+     "rate": "Hétköznapi éjszakánként körülbelül 206 USD a KAYAK-on (kéthetes átlag), 2026. december 2."
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Iberia – London–Buenos Aires retúrjegyek",
-   "supports": "London–Buenos Aires oda-vissza ajánlatok az útitervtől eltérő példadátumokkal."
+   "label": "Banco Central de la República Argentina – árfolyamok",
+   "supports": "Referenciaárfolyamok 2026. december 1-jére: 1617,0 USD, 2104,6872 GBP és 1756,062 EUR peso."
   },
   {
-   "label": "Teatro Colón – Vezetett látogatások",
-   "supports": "37 000 ARS teljes ár, DNI-vel igénybe vehető helyi lakosoknak szóló díj, ingyenes belépés 7 év alatt, 50 perces vezetett látogatás és nyelvenkénti indulások."
+   "label": "ARCA – áfa-visszatérítés a külföldi turisták szállásdíjára (RG 3971)",
+   "supports": "Áfa-visszatérítés a szállásra és a szobaárban foglalt reggelire az egész országban a külföldi turistáknak, ha külföldön kibocsátott hitel- vagy bankkártyával vagy devizaátutalással fizetnek, áfa-nyilvántartásba vett szállodákban."
   },
   {
-   "label": "Personal – Feltöltőkártyás turista-SIM",
-   "supports": "Turista-SIM tájékoztató és feltöltés 4000 ARS-tól."
-  },
-  {
-   "label": "Argentína – Buenos Aires nagyvárosi térségének tömegközlekedési díjai",
-   "supports": "Rövid városi buszutak díjai a kártya regisztrációja szerint. Külön városi, tartományi és országos táblázatok."
-  },
-  {
-   "label": "Tienda León – Repülőtéri buszok",
-   "supports": "Az Ezeiza és az Aeroparque repülőtér és a Terminal Pellegrini közötti útvonalak, listaárak, online árak és becsült menetidők."
-  },
-  {
-   "label": "Teatro Colón – Colón Fábrica",
-   "supports": "Betekintés a színház kulisszái mögé. Teljes árú önálló és vezetett látogatások díjai."
-  },
-  {
-   "label": "Montecatini – A mendozai városi étterem étlapja",
-   "supports": "Töksaláta, hekk, gnocchi, milanesa, sorrentinos, marha, flan és alkoholmentes italok árai. A városi étterem címe General Paz 370."
-  },
-  {
-   "label": "Bus Vitivinícola – Maipúi közlekedési díjak",
-   "supports": "Fél- és egész napos közlekedési díjak 2027 januárjától júniusig, valamint a hétfői Vinos y Olivos de Maipú útvonal."
-  },
-  {
-   "label": "Bus Vitivinícola – Borászati díjak",
-   "supports": "A hétfői útvonalon a Santa Julia vezetett üzemi látogatása és kóstolója 2026 novemberében, külön, személyenként árazva."
-  },
-  {
-   "label": "Wolcen Viajes – A mendozai repülőtérről a város szállodáiba",
-   "supports": "Közvetlen privát transzfer a repülőtér és a belvárosi szállodák között, autónkénti induló ár és férőhelyek száma."
-  },
-  {
-   "label": "Aerolíneas Argentinas – Aeroparque–Mendoza oda-vissza két főre",
-   "supports": "Economy Base repülőjegyek két felnőttnek 2027. január 30-ra és február 3-ra, a vásárlás előtti árbontással és poggyászfeltételekkel."
+   "label": "ARCA – áfa-visszatérítés a szállásra",
+   "supports": "Az áfa-nyilvántartásba vett szállodák, panziók és hasonló szálláshelyek megadhatják a visszatérítést a külföldi turistáknak."
   },
   {
    "label": "Circus Hostel & Hotel – Buenos Aires",
-   "supports": "Chacabuco 1020, San Telmo és a közvetlen foglalási űrlap."
+   "supports": "Chacabuco 1020, San Telmo, és a közvetlen foglalási űrlapja."
   },
   {
-   "label": "Circus Buenos Aires – Szobakeresés négy éjszakára",
-   "supports": "Privát kétfős szoba, ellátás nélküli ARS-ár 2027. január 26–30-ra, áfa nélkül feltüntetve."
+   "label": "Circus – közvetlen foglalás, 2027. január 30. – február 3.",
+   "supports": "A csak szobát tartalmazó magán kétágyas szoba a négyéjszakás tartózkodásra éjszakánként 62 410 ARS-sel jelenik meg (2026. november 29-én olvasva); a foglalási oldal a 21%-os áfát külön tünteti fel (2026. december 2-án újra megtekintve)."
   },
   {
-   "label": "Circus Buenos Aires – Utolsó éjszaka",
-   "supports": "Privát kétfős szoba, ellátás nélküli ARS-ár 2027. február 3–4-re, áfa nélkül feltüntetve."
+   "label": "KAYAK – Hotel Patios de San Telmo",
+   "supports": "Chacabuco 752; négycsillagos; art deco szálloda kültéri medencével és tetőteraszszal; átlagos hétköznapi éjszakai ár 73 USD."
   },
   {
-   "label": "El Federal – San Telmo-i étlap (PDF)",
-   "supports": "Reggeliajánlat és a Carlos Calvo 599 alatti cím."
+   "label": "KAYAK – Anselmo Buenos Aires, Curio Collection by Hilton",
+   "supports": "Anselmo Aieta 1069, a San Telmó-i Plaza Dorrego előtt; négycsillagos; átlagos hétköznapi éjszakai ár 168 USD."
   },
   {
-   "label": "Felisa Parrilla – Colegialesi étlap",
-   "supports": "2026. novemberi étlap, italok, személyenkénti terítékdíj és az étterem helye."
+   "label": "KAYAK – Hotel Laerte, Mendoza",
+   "supports": "Aguirre 19, a Plaza Chile és a Plaza Independencia közelében; háromcsillagos; ingyenes kontinentális reggeli; átlagos hétköznapi éjszakai ár 44 USD."
   },
   {
-   "label": "Hostel Plaza – Mendozai szobák az útiterv dátumain",
-   "supports": "Szobakeresés két vendégnek 2027. január 30. és február 3. közötti tartózkodásra."
+   "label": "KAYAK – Huentala Hotel, Mendoza",
+   "supports": "Primitivo de la Reta 1007; négycsillagos; ingyenes teljes reggeli, kültéri medence és teljes körű gyógyfürdő; átlagos hétköznapi éjszakai ár 119 USD."
+  },
+  {
+   "label": "KAYAK – Park Hyatt Mendoza Hotel Casino & Spa",
+   "supports": "Chile 1124; ötcsillagos; felújított 19. századi gyarmati homlokzat a Plaza Independencia közelében; átlagos hétköznapi éjszakai ár 206 USD."
+  },
+  {
+   "label": "El Federal – San Telmó-i étlap (PDF)",
+   "supports": "Reggeli tejes kávéval és két medialunával, 6500 ARS; a cím Carlos Calvo 599."
+  },
+  {
+   "label": "Pulpería Argentina – étlap, 2026. május (PDF)",
+   "supports": "Picada pulpera 45 000 ARS; picada del piojo (chorizóval és bondiolával) 60 000 ARS; húsos vagy sonkás-sajtos empanada 3500 ARS; choripán 10 000 ARS; bondiola szendvics 18 000 ARS; Vigilante (sajt és édesburgonya-püré) 8000 ARS; Jaque Mate (friss sajt, édesburgonya és birs) 10 000 ARS; Domaine Bousquet Malbec 18 000 ARS; egy pohár bor 4500 ARS; Coca-Cola 4500 ARS; szénsavmentes víz 3500 ARS; kávé egy medialunával 5000 ARS; Defensa 1344, San Telmo."
+  },
+  {
+   "label": "Pulpería Argentina – elérhetőség és történet",
+   "supports": "Defensa 1344, San Telmo; szerdától vasárnapig 9:00-tól 0:00-ig nyitva (hétfőn és kedden zárva)."
+  },
+  {
+   "label": "Pulpería Argentina – a ház története",
+   "supports": "A ház története 1714-től 2022-ig."
+  },
+  {
+   "label": "Canal 26 – a Saigón Noodle Bar hétköznapi ebédje",
+   "supports": "Frissítve 2026. szeptember 6-án: hétköznapi ebédmenü hétfőtől péntekig 12:00–16:00 San Telmóban és Palermóban, főétel és ital 17 000 ARS, vagy előétel, főétel és ital 19 000 ARS; a San Telmó-i üzlet a Bolívar 986 alatt, néhány méterre a piactól."
+  },
+  {
+   "label": "Los 36 Billares – az étterem étlapja, 2026. november (PDF)",
+   "supports": "A 2026. november 5-ei étlap: két empanada csapolt sörrel 12 000 ARS; milanesa de ternera a la napolitana 25 500 ARS; sült burgonya köretként 3600 ARS; Imperial csapolt sör 6100 ARS; tojásos flan 7600 ARS; nincs fedezeti díj."
+  },
+  {
+   "label": "Los 36 Billares – cím és nyitvatartás",
+   "supports": "Avenida de Mayo 1265/1271; az étterem minden nap 7:00–1:00 között tart nyitva."
+  },
+  {
+   "label": "Felisa Parrilla – étlap",
+   "supports": "A 2026. november 19-én frissített étlap: legelőn nevelt csirke 45 000 ARS, steak frites (450 g ribeye, borsos mártás, sült burgonya) 85 000 ARS, tojássárgás flan 13 500 ARS, víz 4000 ARS, Coca-Cola 4500 ARS, Sucus Malbec pohárban 12 000 ARS, 3800 ARS fedezeti díj személyenként; Zapiola 1353, Colegiales. Vacsorára szerdától szombatig 20:00–23:30 között, ebédre szombaton és vasárnap tart nyitva; hétfőn és kedden zárva."
+  },
+  {
+   "label": "Montecatini – a mendozai étterem étlapja",
+   "supports": "A töksaláta, a gnocchi, a borsos szelet gnocchival, a tiramisu, a vermut, az ásványvíz és az üdítők árai; General Paz 370, naponta 12:30–15:20 és 20:00–23:20 között nyitva."
+  },
+  {
+   "label": "Fuente y Fonda – mendozai étlap",
+   "supports": "Kettőnek vagy többnek szánt közös ételek, mindegyikhez két ajándék desszert: két mendozai stílusú empanada 7943 ARS; milanesa a la napolitana sült burgonyával és salátával 68 080 ARS; burgonyás-marhahúsos pite 65 374 ARS; szénsavmentes víz 4000 ARS; vörösbor pohárral 3600 ARS. Cím: Montevideo 675, Mendoza városa (kezdőlap)."
+  },
+  {
+   "label": "Fuente y Fonda – kezdőlap",
+   "supports": "Cím: Montevideo 675, Ciudad de Mendoza."
+  },
+  {
+   "label": "KAYAK – Buenos Aires–Mendoza járatok",
+   "supports": "Jellemző oda-vissza árak 87–181 USD; közvetlen járatok az Aerolíneas Argentinas és a JetSMART társaságnál; átlagos időtartam 1 óra 59 perc."
+  },
+  {
+   "label": "Aerolíneas Argentinas – Aeroparque–Mendoza retúr kettőnek",
+   "supports": "Economy Base járatok két felnőttnek 2027. január 30-ára és február 3-ára: összesen 396 630 ARS, a viteldíj, az adó és a díjak bontásával és a poggyászfeltételekkel (a személyes tárgy benne van; a kabinbőrönd és a feladott poggyász felárral)."
+  },
+  {
+   "label": "La Nación – Aerolíneas Argentinas Base viteldíj poggyász",
+   "supports": "2026. május 4-étől minden Aerolíneas Argentinas belföldi viteldíj tartalmaz egy legfeljebb 3 kg-os személyes tárgyat; a Promo és a Base viteldíj nem tartalmaz kabinbőröndöt."
+  },
+  {
+   "label": "KAYAK – London–Buenos Aires járatok",
+   "supports": "Jellemző retúrárak 929–1272 GBP; friss ajánlatok a British Airwaysnél, a TAP Air Portugalnál, az Air Europánál, a LATAM-nál és más légitársaságoknál."
+  },
+  {
+   "label": "Tienda León – repülőtéri buszok",
+   "supports": "Lista- és webes viteldíjak és menetidők: Ezeiza–Terminal Pellegrini 20 000 / 16 500 ARS, 1 óra; Aeroparque–Pellegrini 9000 / 7500 ARS, 30 perc; Ezeiza–Aeroparque 22 000 / 17 000 ARS, 1 óra 20 perc; a Terminal Pellegrini a Pellegrini 971 alatt."
+  },
+  {
+   "label": "Argentína – Buenos Aires nagyvárosi tömegközlekedési viteldíjak",
+   "supports": "A városi, tartományi és nemzeti buszviteldíjak távolság és kártyaregisztráció szerint; subte viteldíj 2536,14 ARS regisztrálatlan SUBE kártyával."
+  },
+  {
+   "label": "Argentína – SUBE kártya beszerzése",
+   "supports": "Hol lehet SUBE kártyát kapni; a kártya 1500 ARS-be kerül."
+  },
+  {
+   "label": "Teatro Colón – vezetett túrák",
+   "supports": "Általános belépő 37 000 ARS, DNI-vel rendelkező argentin lakosoknak 18 000 ARS, 7 év alatt ingyenes; 50 perces látogatás; angol nyelvű túrák 11:00-kor, 12:00-kor, 13:00-kor és 15:00-kor."
+  },
+  {
+   "label": "Teatro Colón – Colón Fábrica",
+   "supports": "Av. Pedro de Mendoza 2163, La Boca; a színház díszleteinek, kellékeinek és háttereinek 7500 m²-es raktára, amely látogatható; általános önálló belépő 13 000 ARS (egy óra), vezetett látogatás 18 000 ARS (körülbelül 40 perc)."
+  },
+  {
+   "label": "Argentin Kormány – ESMA múzeumi látogatások",
+   "supports": "Ingyenes belépés és vezetett látogatások; keddtől vasárnapig 10:00–17:00, az utolsó belépés 16:00; Avenida del Libertador 8151, Núñez."
+  },
+  {
+   "label": "Wolcen Viajes – mendozai repülőtér a városi szállodákhoz",
+   "supports": "Magánautó a Francisco Gabrielli repülőtér és egy mendozai központi szálloda között járművenként 34 900 ARS-tól, legfeljebb három utasnak."
+  },
+  {
+   "label": "Bus Vitivinícola – maipúi szállítási díjszabás",
+   "supports": "Vinos y Olivos de Maipú hétfőnként; 2027 januárjától júniusig egész nap 67 500 ARS és fél nap 52 000 ARS; indulás Mendoza városából."
+  },
+  {
+   "label": "Bus Vitivinícola – pincedíjak",
+   "supports": "A hétfői útvonal 2026. decemberi díjai: Zuelo olajmalom látogatása és kóstolója 20 000 ARS; Santa Julia vezetett termelési látogatása és kóstolója 29 000 ARS; Casa del Visitante regionális ebéd három Santa Julia borral 107 000 ARS, a Santa Julia látogatással és kóstolóval együtt."
+  },
+  {
+   "label": "Personal – előre fizetett vonalak",
+   "supports": "Előre fizetett chip ingyen beszerezhető; a 9000 ARS-től induló feltöltések 2 GB adatot hoznak 30 napra."
+  },
+  {
+   "label": "Personal – turista előre fizetett SIM",
+   "supports": "Hol vásárolhatnak a turisták előre fizetett chipet; az aktiváláshoz útlevél elfogadott; feltöltések az alkalmazásból."
   }
  ],
  "airport": {
   "name": "Ministro Pistarini nemzetközi repülőtér",
-  "onward": "A jegyén szereplő érkezési repülőtér alapján tervezze meg a továbbutat Buenos Airesbe."
+  "onward": "A Buenos Airesbe tartó továbbutazást a jegyén szereplő érkezési repülőtérnek megfelelően szervezze meg."
  },
  "photos": {
   "argentina-trip-cost-1": {
-   "alt": "A Bar La Academia festett bejárata Buenos Airesben",
-   "caption": "A Bar La Academia festett bejárata Buenos Airesben."
+   "alt": "Festett bejárat a Buenos Aires-i Bar La Academiánál",
+   "caption": "Festett bejárat a Buenos Aires-i Bar La Academiánál."
   },
   "argentina-trip-cost-2": {
-   "alt": "Épületek a Buenos Aires-i Plaza de Mayóval szemben",
-   "caption": "Épületek a Buenos Aires-i Plaza de Mayóval szemben."
+   "alt": "A Plaza de Mayo felé néző épületek Buenos Airesben",
+   "caption": "A Plaza de Mayo felé néző épületek Buenos Airesben."
   },
   "argentina-trip-cost-3": {
-   "alt": "A Buenos Aires-i Café Roma bejárata",
-   "caption": "A Buenos Aires-i Café Roma bejárata."
+   "alt": "A Café Roma bejárata Buenos Airesben",
+   "caption": "A Café Roma bejárata Buenos Airesben."
   },
   "argentina-trip-cost-4": {
-   "alt": "Puerto Madero útjai és folyópartja felülnézetből",
-   "caption": "Puerto Madero útjai és folyópartja felülnézetből."
+   "alt": "Puerto Madero útjai és folyópartja felülről nézve",
+   "caption": "Puerto Madero útjai és folyópartja felülről nézve."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)"
  }
 }
