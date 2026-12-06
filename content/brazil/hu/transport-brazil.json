@@ -1,140 +1,385 @@
 {
  "lang": "hu",
  "source": "transport-brazil",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Közlekedés Brazíliában",
  "province": "Brazília",
- "title": "Közlekedés Brazíliában: Rio, São Paulo és a guarulhosi reptéri vonat",
- "description": "Válasszon Rio és São Paulo repülőterei közül, jusson el a guarulhosi vasútállomásra, és tervezze a belföldi járatot elegendő idővel a nemzetközi csatlakozás előtt.",
- "searchIntent": "Közlekedés Brazíliában egyéni utazóknak",
- "intro": "São Paulo a járatkeresőben Guarulhost vagy Congonhast, Rio Galeãót vagy Santos Dumont-t jelentheti. A város neve alatti apró betű különösen fontos, ha az egyik jegy egy másik repülőtéren ér véget, mint ahonnan a külön foglalt következő járat indul.",
- "answer": "Az árak összevetése előtt válassza ki a repülőtereket. Rio Galeão nemzetközi repülőterén Kanada kizárólag engedélyezett taxit, megbízható alkalmazáson keresztül rendelt fuvart vagy a szálloda, illetve más megbízható szervezet által szervezett transzfert javasol. Mindkét irányban a tömegközlekedés, különösen a buszok kerülését tanácsolja. São Paulo Guarulhos repülőterén az ingyenes AeroGRU automata vasút mindhárom terminált összeköti a vasútállomással.",
- "duration": "Foglalás előtt, majd indulás előtt ismét",
+ "title": "Közlekedés Brazíliában: belföldi járatok, transzferek, buszok és taxik",
+ "description": "Belföldi járatok a régiók között, a repülőterekről a városba, a paratyi busz, valamint a taxik, a fuvarmegosztó appok és a bérelt autó biztonságos használata.",
+ "searchIntent": "Közlekedés Brazíliában egy önálló brazíliai utazáshoz",
+ "intro": "Brazília a repülés országa. Rio és São Paulo egy óra repülőútra van egymástól, Salvador, Manaus, a Pantanal és a Lençóis Maranhenses dűnéi pedig egyenként két-négy órára, a köztük lévő utak pedig hosszúak. A távolsági busz a Paratyba vezető tengerparti úton érdemli ki a helyét. Ez az útmutató megadja a belföldi útvonalakat és viteldíjakat, az egyes repülőterekről a városba vezető utat, a buszokat, a taxikat és az appokat, valamint a vezetés szabályait.",
+ "answer": "Régiók között repüljön, a távolsági buszt pedig tartogassa a Paratyba vezető tengerparti útra. Elsőként a Rio–São Paulo járatot foglalja le: a Santos Dumont és a Congonhas között kb. 1 óra 10 perc a repülőút, egy útra jellemzően **R$274–654**. Rio Galeão repülőterén a buszra szállás helyett az előre fizetett taxipultnál vegyen utalványt (**R$101** Botafogóba nappal); São Paulóban a CPTM vonata a guarulhosi repülőtérről a városba metrójeggyel utazik. Nappal a metrót, éjjel fuvarmegosztó appot használjon.",
+ "duration": "Foglalás előtt, majd indulás előtt még egyszer",
  "base": "Brazília",
- "season": "Egész évben, a konkrét útvonal dátumainak ellenőrzésével.",
+ "season": "Egész évben; a karneválra, a karácsonyra, az újévre és a júliusi időszakra időben foglaljon járatot.",
  "keywords": [
   "Közlekedés Brazíliában",
-  "brazíliai utazás",
+  "Brazília utazás",
   "Brazília"
  ],
  "sections": [
   {
-   "title": "A terminálok között Guarulhosban",
+   "title": "Régiók között repüljön: a belföldi útvonalak",
    "paragraphs": [
-    "Az AeroGRU menetideje a vasútállomás és a 3-as terminál között körülbelül tíz perc. A reptér ingyenes buszokat is biztosít: az egyik körjárat az állomást az 1-es és a 3-as terminállal köti össze, a másik a 2-es terminált szolgálja ki. A várakozásra és a kapuig tartó gyalogútra is hagyjon időt.",
-    "A menetrend szerinti Expresso Aeroporto az Aeroporto–Guarulhos állomásról Guarulhos–CECAP, Brás és Luz érintésével jut el Palmeiras–Barra Fundáig. A normál 13-Jade vonalról az Engenheiro Goulart állomáson lehet átszállni a 12-Safira vonalra. A São Pauló-i metrón és a CPTM vonatain az egyszeri QR-jegy 5,40 R$. A további csatlakozást vesse össze az aznapi forgalmi hírekkel."
+    "Salvador, Manaus, Iguaçu és a Pantanal Riótól és São Paulótól egyenként egy vagy több napi útra van közúton. A GOL, a LATAM és az Azul repüli az útmutatóink által használt útvonalakat, többségüket São Paulóból közvetlenül. A KAYAK Brazil megadja ezeket az átlagos repülési időket és jellemző viteldíjakat, egy útra a Rio–São Paulo ingajáratnál, amelyet az útitervek használnak, oda-vissza a többi útvonalnál:",
+    "| Útvonal | Közvetlen járat | Repülési idő | Jellemző viteldíj |\n| --- | --- | --- | ---: |\n| Rio (Santos Dumont) – São Paulo (Congonhas) | GOL, LATAM, Azul | kb. 1 óra 10 perc | R$274–654 egy útra |\n| São Paulo (Congonhas) – Salvador | LATAM, GOL, Azul | kb. 2 óra 25 perc | R$970–1530 |\n| Rio (Santos Dumont) – Salvador | LATAM | kb. 2 óra | R$995–1710 |\n| São Paulo – Foz do Iguaçu | LATAM, Azul, GOL | kb. 1 óra 45 perc | R$799–1494 |\n| São Paulo (Guarulhos) – Manaus | LATAM, GOL, Azul | alig 4 óra alatt | R$1446–2440 |\n| São Paulo – Cuiabá | Azul, LATAM, GOL | kb. 2 óra 20 perc | R$732–1322 |\n| São Paulo – Campo Grande | LATAM, GOL, Azul | kb. 1 óra 45 perc | R$700–1314 |\n| São Paulo – São Luís | LATAM, Azul, GOL | kb. 3 óra 25 perc | R$1100–1926 |\n| São Paulo – Florianópolis | LATAM, GOL, Azul | kb. 1 óra 15 perc | R$528–1129 |",
+    "Riótól a GOL és a LATAM közvetlen járatot indít Foz do Iguaçuba (kb. 2 óra 15 perc), São Luísba (kb. 3 óra 17 perc), a Galeãóról pedig Manausba (kb. 4 óra) és Florianópolisba (kb. 1 óra 40 perc); a GOL kb. 2 óra 5 perc alatt köti össze [Salvadort](brazil/salvador) és São Luíst. Salvadorba és São Luísba decemberben a legdrágább repülni, São Luísba júliusban is, a [Lençóis Maranhenses](brazil/lencois-maranhenses) kapujába."
    ]
   },
   {
-   "title": "Belföldi járat kiválasztása",
+   "title": "Repülőterek, poggyász és csatlakozások",
    "paragraphs": [
-    "A LATAM hirdet járatot Rio és São Paulo között. A teljes jegyfeltételeket, a poggyászt és a tényleges repülőtereket a szállásig vezető földi úttal együtt hasonlítsa össze. A meghirdetett induló ár támpont az adott napra szóló jegyek összevetéséhez. Ha egy reggeli belföldi járat után külön jegyen indul hosszú távú járata, egy késés mindkét utat veszélyeztetheti.",
-    "Az Embratur repülőtéri táblázatai szerint Congonhas nagyjából 10 km-re, Guarulhos mintegy 25 km-re van São Paulótól. Riónál Santos Dumont körülbelül 2 km-re, Galeão 20 km-re fekszik. Járatok összehasonlításakor a saját szállásig tervezett transzfert vegye alapul."
+    "Riónak és São Paulónak is két-két repülőtere van, ezért minden jegyen olvassa el a kódot. A hosszú távú járatok Rio Galeão (GIG) repülőterét használják, amely kb. 20 km-re van a várostól, valamint São Paulo Guarulhos (GRU) repülőterét, amely kb. 25 km-re fekszik; a két város közötti ingajárat a Santos Dumontot (SDU) használja, amely kb. 2 km-re van Rio központjától, és a Congonhast (CGH), amely kb. 10 km-re fekszik, mindkettő közel van a [szálláshely-útmutatónkban](brazil/where-to-stay-brazil) szereplő szállodákhoz.",
+    "Az ANAC utasokra vonatkozó szabályai szerint minden belföldi viteldíj legalább 10 kg kézipoggyász ingyenes szállítását teszi lehetővé, a légitársaság által meghatározott méreteken belül; a feladott poggyász külön szolgáltatás, amelyért a légitársaság díjat kérhet, ezért a poggyásszal együtt számolt viteldíjakat hasonlítsa össze. Ha a járat késik, a légitársaság 1 óra után kommunikációs lehetőséget, 2 óra után ételt, 4 óra után pedig szállást és transzfert köteles biztosítani, ha az éjszakát kénytelen ott tölteni.",
+    "A Németországból érkező poggyászt nem adják fel átjárással belföldi járatra: az első brazil repülőtéren át kell venni, és újra fel kell adni. Belföldi becsekkoláskor vigye magával az útlevelét; útlevéllopás után másik fényképes igazolvánnyal vagy rendőrségi jegyzőkönyvvel is repülhet Brazílián belül."
    ]
   },
   {
-   "title": "Közlekedés Rióban az adott útvonalhoz",
+   "title": "Rio de Janeiro: Galeão, Santos Dumont és a metró",
    "paragraphs": [
-    "A MetrôRio Giro névre szóló közlekedési kártya. A riói metrón a csak nőknek fenntartott kocsikat a vonatokon és a peronokon rózsaszín táblák jelölik. Ha Santos Dumont-nál vagy Galeãónál várják, az érkezési csarnok elhagyása előtt egyeztesse a találkozóhelyet. Beszállás előtt a rendszámot és a sofőrt vesse össze a foglalással. A brit tanács szerint ne intsen le taxit az utcán: az engedélyezett reptéri taxipultnál vagy a szolgáltató hivatalos alkalmazásában rendeljen.",
-    "A tömegközlekedési díjak összevetéséhez: a Galeão és Vicente de Carvalho közötti BRT-busz 5 R$. Vicente de Carvalhónál át lehet szállni a 2-es metróra. Az egyszeri metrójegy 7,90 R$. Fekete Jaé-kártyával vagy a Jaé alkalmazással a Vicente de Carvalhónál történő átszállás kombinált díja 9,70 R$. A MetrôRio 120 perces átszállási időkorlátot ad meg."
+    "A Galeão repülőtérre és onnan induló utakhoz Kanada azt tanácsolja, hogy csak engedélyezett taxit, megbízható fuvarmegosztó szolgáltatást vagy a szállodája által szervezett transzfert vegyen igénybe, a tömegközlekedést pedig, különösen a buszokat, kerülje. Az előre fizetett taxit válassza: az érkezési csarnokban a pultnál vegyen utalványt a város 2026-os díjtáblázata szerinti fix áron, az esetleges útdíjjal együtt. A magasabb, 2-es tarifa, zárójelben, hétfőtől szombatig 21:00 és 06:00 között, vasárnap és ünnepnapokon pedig egész nap érvényes. A Santos Dumonton és a Novo Rio távolsági buszpályaudvaron ugyanez a rendszer működik:",
+    "| Hová | Galeãóról | Santos Dumontról | Novo Rio buszpályaudvarról |\n| --- | ---: | ---: | ---: |\n| Botafogo | R$101 (R$120) | R$47 (R$56) | R$45 (R$53) |\n| Copacabana | R$122–124 (R$145–148) | R$54–56 (R$64–66) | R$60–63 (R$71–74) |\n| Ipanema | R$124 (R$148) | R$68 (R$80) | R$63 (R$74) |",
+    "Copacabanában a viteldíj attól függ, hogy a Rua República do Peru melyik oldalán száll meg. A Galeãóról a Novo Rióba, a paratyi buszhoz szóló utalvány R$81 (R$96).",
+    "A városban a metró a kényelmes módja a tengerparti közlekedésnek. Az 1-es vonal a központból Botafogón át Copacabanába és Ipanemába megy, a 4-es vonal pedig tovább Leblonba, hétfőtől szombatig 05:00-tól éjfélig, vasárnap és ünnepnapokon 07:00-tól 23:00-ig. Az utazás R$7,90: a kapunál tartson egy Visa, Mastercard vagy Elo érintés nélküli kártyát vagy telefont az olvasóhoz, vagy vegyen Giro kártyát (R$11,90, R$4 letéttel). Minden szerelvényen van egész nap női kocsi, rózsaszínnel jelölve. A Santos Dumonttól a VLT villamos R$5-ért, a városi busz viteldíjáért visz a központba. A buszokat csak ritkán használja: Rio városi buszain lopások és erőszakos cselekmények fordulnak elő, különösen a csúcsidőben."
    ]
   },
   {
-   "title": "Külön foglalja le a távoli transzfert",
+   "title": "São Paulo: Guarulhos, Congonhas és a metró",
    "paragraphs": [
-    "Pantanali szállásnál kérje el a pontos felvételi repülőteret, a legkésőbbi megfelelő érkezést, az utolsó közúti vagy hajós szakaszt és a visszatranszfert. Manausi hajóútnál a szállás mellett a vízi utak nevét is kérje el. Az amazóniai folyóhálózat egyes részeire a brit tanács csak elengedhetetlen utazást javasol. Az „Amazonas” megjelölés önmagában nem ad meg minden lényeges részletet.",
-    "Paraty közúton körülbelül 240 km Riótól és 300 km São Paulótól. Az ICMBio szerint a riói útvonalon a Costa Verde, a São Pauló-in a Reunidas Paulista közlekedik, naponta több indulással. A Reunidas irányonként külön akciós induló árat közöl. A szolgáltató webhelyén válassza ki a dátumot az indulási idő és a foglalható ár megtekintéséhez."
+    "Guarulhosnak saját állomása van, az Aeroporto–Guarulhos, a CPTM 13-Jade vonalán. Ingyenes ingabuszok és az ingyenes AeroGRU járdamozgató köti össze a három terminállal, a 3-as terminálig kb. 10 perc. A vonatok 04:00-tól éjfélig járnak, szombaton 01:00-ig: az Airport Express (Expresso Aeroporto) 05:00-tól éjfélig óránként indul, vasárnap félóránként, Brás, Luz és Palmeiras-Barra Funda felé, a hagyományos vonatok pedig Engenheiro Goulartnál végződnek a 12-es vonalra átszálláshoz. Luzban az állomáson belül szálljon át az 1-es metróvonalra, mert a Luz környéke, ahol a Cracolândia drogszcéna működik, azon helyek közé tartozik, ahol a látogatókat a leggyakrabban kirabolják. Az egyszeri QR-jegy ára metrón és CPTM-vonaton utazásonként **R$5,40**, kapható jegypénztárakban, automatákban, a TOP appban és WhatsAppon; a pénztárak legfeljebb R$20-ig adnak vissza, ezért vigyen aprópénzt.",
+    "Az Airport Bus Service buszai a 2-es és 3-as terminálról indulnak a Congonhasba, kb. 1 óra 10 perc alatt, valamint a Rua da Consolaçãóra és az Avenida Paulista környéki szállodákhoz, kb. 1 óra 20 perc alatt; a viteldíj R$39,90-től indul, a legtöbb felsorolt indulásnál R$50,75. Vásárolhat a pultnál, online vagy a sofőrtől, kívánság szerint kártyával. A taxikat a Guarucoop üzemelteti, a szövetkezet, amely a repülőtéri koncessziót birtokolja, fix áron, mind a három terminál érkezési csarnokában lévő pultoknál, napi 24 órában, hitel- vagy bankkártyával fizethetően; a pultnál kérdezze meg az árat a címére.",
+    "A Riótól érkező járatok a Congonhason szállnak le, ahol alagút vezet a terminálból a 17-Ouro monorail Aeroporto de Congonhas állomására, amely hétfőtől szombatig 06:00-tól 22:00-ig tart nyitva. Utazzon három megállót Campo Belóig, szálljon át az 5-Lilás vonalra Santa Cruz felé, majd az 1-es vonalon menjen északra Paraísóig, a [São Paulo útmutatónkban](brazil/sao-paulo) szereplő szálláshelyi bázisig. Vasárnap és késő este vegyen taxit: São Paulóban a taxióra R$6,55-ről indul, és kilométerenként R$4,80-at ad hozzá, a kilométerdíj pedig hétfőtől szombatig 20:00 és 06:00 között, vasárnap és ünnepnapokon egész nap 30%-kal emelkedik."
+   ]
+  },
+  {
+   "title": "Salvador, Manaus, Florianópolis és Iguaçu a repülőtérről",
+   "paragraphs": [
+    "**Salvador.** Ingyenes ingabusz jár 10-15 percenként a terminálból az Aeroporto metróállomásra, 4 percre, a metrójegy R$4,10. Barrában, a városrészben, ahol érdemes megszállni, nincs állomás, ezért a repülőtérről vegyen taxit: az óra R$6,47-ről indul, és kilométerenként R$3,23-at ad hozzá, vagy R$4,52-t a magasabb, 2-es bandeira tarifánál.",
+    "**Manaus és Florianópolis.** Manausban nincs metró: Eduardo Gomes repülőtérről vegyen taxit vagy appos fuvart, és a repülés előtt foglaljon folyami lodge-ot, mivel a lodge-ok kisbuszai és hajói reggel indulnak Manaus központjából, ahogyan a [Manaus útmutató](brazil/manaus) elmagyarázza. Florianópolisban a 431-es busz jár a repülőtérről a TICEN-hez, a belvárosi terminálhoz, hétköznap 06:47-től 00:01-ig, R$7,70-ért QR-kóddal vagy Pixszel (a sofőrök nem fogadnak készpénzt); van továbbá 24 órában működő taxiállomás és kijelölt Uber-felvételi pontok.",
+    "**Foz do Iguaçu.** A 120-as városi busz a városi terminálról a repülőtér mellett halad el a brazil parkkapuig, a Puerto Iguazúba, Argentínába vezető Tancredo Neves híd pedig 24 órán át nyitva áll az autók előtt; mindkét határőrizeti ponton álljon meg. Kanada azt tanácsolja, hogy ne tegyen nem létfontosságú utazást a paraguayi határtól számított 20 km-en belül, ami Fozt is magában foglalja, ezért a [Foz do Iguaçu útmutatónk](brazil/foz-do-iguacu) a brazil oldali vízeséseket az argentin oldalról indulva egy napra tervezi.",
+    "**A Pantanal és a dűnék.** A felvételt a lodge határozza meg: a Jaguar Experience a cuiabái repülőtéren vagy a szállodában veszi fel a vendégeket, a Pantanal Discovery közös transzferje pedig 08:30-kor indul Campo Grandéból, ezért érkezzen előző nap, vagy foglalja le a magántranszferét. São Luísból Barreirinhasba vagy Santo Amaróba kb. három és fél óra az út aszfaltozott utakon, magán- vagy közös transzferrel, illetve menetrend szerinti busszal."
+   ]
+  },
+  {
+   "title": "Távolsági buszok: Paraty és São Paulo",
+   "paragraphs": [
+    "Paraty az egyetlen megálló az útvonalainkon, ahol a távolsági busz az egyértelmű választás: kb. 240 km-re van Riótól a BR-101-es tengerparti úton, és 300 km-re São Paulótól. A Costa Verde napi tizenkét buszt indít Rio Novo Rio pályaudvaráról 04:00-kor, 05:15-kor, 07:00-kor, 08:00-kor, 09:00-kor, 11:00-kor, 12:00-kor, 14:00-kor, 16:00-kor, 18:00-kor, 20:00-kor és 21:00-kor, és tizenkettő jár vissza Paratyból 02:20 és 21:30 között. Az egyszeri jegy a beszállási díjjal együtt **R$79,20**, az ugyanazon tranzakcióban vásárolt oda-vissza jegy R$143,45, a társaság honlapján vagy a pályaudvarokon. São Paulóból a Reunidas Paulista naponta több buszt indít, a viteldíj Paratyba R$104,94-től, visszafelé R$100,13-tól kezdődik.",
+    "A [Paraty útmutató](brazil/paraty) a várost mutatja be. A két város között az 1001 buszokat üzemeltet Rio Novo Rio pályaudvara és São Paulo Tietê pályaudvara között; 2026 december elején saját honlapján a Tietê–Novo Rio jegyet R$129,99-ért, akciósan R$89,99-ért listázta, de a repülés továbbra is a gyorsabb választás.",
+    "A tartományközi buszokon az ANTT, a szövetségi szárazföldi közlekedési hatóság legfeljebb 30 kg poggyász ingyenes szállítását engedi a csomagtérben, legfeljebb egy méter hosszú oldallal, plusz 5 kg-ot a csomagtartó polcon, minden csomagtérbe adott csomagról átvételi elismervénnyel. Külföldi utasok az útlevelüket mutatják fel. A jegyek legalább 30 munkanappal előre kerülnek értékesítésre, ezért az ünnepi hétvégékre időben foglaljon."
+   ]
+  },
+  {
+   "title": "Taxik és fuvarmegosztó appok",
+   "paragraphs": [
+    "Az Uberhez hasonló fuvarmegosztó appok Brazíliában széles körben elérhetők, és éjjel ezek a legkönnyebb módja a hazajutásnak. Az Egyesült Királyság figyelmeztet az expressz emberrablásokra, támadásokra és rablásokra az engedély nélküli taxikban és a csalárd fuvarmegosztó fiókokat használó autókban, és azt tanácsolja, hogy soha ne állítson le taxit az utcán; a legtöbb repülőtéren vannak engedélyezett taxipultok. A repülőtereken hagyja figyelmen kívül azokat a sofőröket, akik appos sofőrként közelítik meg Önt.",
+    "A bejegyzett taxik rendszáma piros, és taxióra van bennük; Rióban a legtöbb sárga, kék csíkkal. Kerülje a kártyás taxifizetést: a taxi kártyaterminálján beütött összeg olykor téves, ritkán az utas javára, ezért fizessen készpénzzel, vagy érintés előtt ellenőrizze a kijelzőt. A motoros taxikat a balesetveszély miatt a legjobb elkerülni. A [pénzügyi útmutatónk](brazil/money-brazil) a kártyaterminálokról szól."
+   ]
+  },
+  {
+   "title": "Vezetés: jogosítvány, alkohol és az utak",
+   "paragraphs": [
+    "A bérelt autó a Costa Verdéhez vagy egy pantanali farmúthoz jobban illik, mint a városokhoz, ahol a forgalom és a parkolás miatt a taxi és a metró egyszerűbb. A jogosítványára vonatkozó szabályok az útlevelétől függnek: a brit vezetők használhatnak brit kártya formátumú jogosítványt (a régi papír jogosítványhoz az 1968-as Nemzetközi Vezetői Engedély kell, amelyet az Egyesült Királyság elhagyása előtt kell megvásárolni); a kanadaiak legfeljebb 180 napig vezethetnek a saját jogosítványukkal, és Nemzetközi Vezetői Engedélyt is érdemes maguknál tartaniuk; Németország szerint az útlevél melletti német jogosítvány elegendő, ugyanakkor Nemzetközi Vezetői Engedélyt vagy hitelesített portugál fordítást is ajánl. 180 nap után brazil jogosítvány szükséges.",
+    "Brazília nem tűri az ittas vezetést. A közlekedési törvénykönyv szerint a befolyásoltság alatti vezetésért a legsúlyosabb szabálysértéseknél 12 hónapos vezetési tilalom és a R$293,47-es tétel tízszerese, azaz R$2934,70 bírság jár, és az Egyesült Királyság figyelmeztet, hogy az ittas vezetés akár három év börtönnel is járhat. A rendőrségi ellenőrzőpontok gyakoriak, éjjel-nappal. Egyes autópályákon útdíj van, amely a pénztáraknál készpénzzel fizethető.",
+    "Kanada szerint az utak a nagyvárosokban és az őket összekötő szövetségi főutakon általában jók, vidéken viszont gyakran rosszul karbantartottak, kátyúkkal, burkolatlan szakaszokkal, rossz világítással és földcsuszamlásokkal. Közúton, autóval vagy busszal, nappal utazzon: Franciaország az éjszakai közúti utazást nem javasolja, a Paratyba vezető hosszú utakon sem, Németország pedig az északkeleti részen a szárazföldi utazásokat és az éjszakai buszokat. A városban autórablások fordulnak elő közlekedési lámpáknál és alagutakban; maradjon a főutakon, és ellenőrizze, hogy a navigációs app nem vezeti-e Önt favelán át. Baleset után azonnal hívja a rendőrséget a 190-es számon, és az autót hagyja a helyén, amíg a rendőrség fel nem veszi a jegyzőkönyvet."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "A 3-as terminálban van a guarulhosi vasútállomás?",
-   "a": "Az állomás az 1-es terminál parkolója közelében fekszik. A 3-as termináltól az automata vasúttal vagy a reptéri busszal juthat el hozzá."
+   "q": "Hogyan jutok el a Galeão repülőtérről Copacabanába?",
+   "a": "Vegyen előre fizetett taxiutalványt az érkezési csarnok pultjánál: a város 2026-os díjtáblázata szerint R$122–124, vagy R$145–148 21:00 és 06:00 között, valamint vasárnap és ünnepnapokon. Kanada a Galeãóra és onnan induló tömegközlekedést, különösen a buszokat, nem javasolja."
   },
   {
-   "q": "Biztosan Guarulhost használja mindkét São Pauló-i járatom?",
-   "a": "Mindkét jegyen ellenőrizze a repülőteret. Congonhas és Guarulhos két külön repülőtér."
+   "q": "Repüljek, vagy busszal menjek Rio és São Paulo között?",
+   "a": "Repüljön. A Santos Dumont és a Congonhas között kb. 1 óra 10 perc a GOL-lal, a LATAM-mal vagy az Azullal, egy útra jellemzően R$274–654, és mindkét repülőtér közel van a városközpontokhoz. Az 1001 buszai a Novo Rio és a Tietê pályaudvar között saját honlapján R$129,99-ba kerülnek, akciósan R$89,99-ba."
   },
   {
-   "q": "Belefér délelőtt a városnézés, mielőtt átutazom a másik városba?",
-   "a": "Csak ha beleszámolta a kijelentkezést, mindkét repülőtéri utat, a poggyászt és a tényleges indulást. Időpontra szóló látogatást teljes városi napra szervezzen."
+   "q": "Hogyan jutok be a guarulhosi repülőtérről São Paulóba?",
+   "a": "Vegye az ingyenes ingabuszt vagy az AeroGRU járdamozgatót az Aeroporto–Guarulhos állomásig, majd a CPTM vonatát Luzig, onnan a metrót, mindezt egyetlen R$5,40 QR-jeggyel. Az Airport Bus Service buszai R$39,90-től közlekednek a Congonhasba és az Avenida Paulista szállodáihoz, a Guarucoop taxiknak pedig pultjaik vannak az érkezési csarnokokban."
   },
   {
-   "q": "Hogyan válasszak manausi folyami transzfert?",
-   "a": "Kérje el minden vízi szakasz nevét, és fizetés előtt vesse össze a kapott útvonalat saját kormánya területi utazási tanácsaival."
+   "q": "Használhatom az Ubert Brazíliában?",
+   "a": "Igen, az Uberhez hasonló fuvarmegosztó appok széles körben elérhetők. Foglaljon a hivatalos appban, ellenőrizze, hogy az autó és a sofőr megegyezik-e a foglalással, és soha ne állítson le taxit az utcán."
+  },
+  {
+   "q": "Biztonságosak a brazíliai távolsági buszok?",
+   "a": "Kanada a városok közötti buszokat általában megbízhatónak nevezi, ha megbízható társaságot használ, bár buszbalesetek rendszeresen előfordulnak."
+  },
+  {
+   "q": "Vezethetek Brazíliában külföldi jogosítvánnyal?",
+   "a": "Legfeljebb 180 napig. A brit kártya formátumú jogosítványt elfogadják, Kanada azt javasolja, hogy vigyen magával Nemzetközi Vezetői Engedélyt, Németország pedig engedélyt vagy hitelesített fordítást ajánl. Az ittas vezetéssel szemben nulla a tolerancia."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "GRU Airport",
-   "supports": "A reptéri állomás elhelyezkedése és terminálonkénti transzferek Guarulhoson."
+   "label": "KAYAK Brazil: Santos Dumont – Congonhas",
+   "supports": "Jellemző egyirányú árak R$274–654 (2026. december 2-i leolvasás, a többi brazíliai útmutatóval közösen); közvetlen járatok a GOL, a LATAM és az Azul társaságokkal; átlagos időtartam 1 óra 9 perc."
   },
   {
-   "label": "LATAM Airlines",
-   "supports": "A LATAM meghirdeti a Rio de Janeiro–São Paulo útvonalat és egy induló viteldíjat."
+   "label": "KAYAK Brazil: Congonhas – Salvador",
+   "supports": "Megállás nélküli járat a LATAM, a GOL és az Azul társaságokkal; átlag 2 óra 25 perc; jellemző oda-vissza árak R$970–1530."
   },
   {
-   "label": "MetrôRio",
-   "supports": "Metróközlekedés, Giro-kártyák és női kocsik."
+   "label": "KAYAK Brazil: Santos Dumont – Salvador",
+   "supports": "Megállás nélküli járat a LATAM-mal; átlag 2 óra; jellemző oda-vissza árak R$995–1710."
   },
   {
-   "label": "Kanadai külügyminisztérium",
-   "supports": "Közlekedésbiztonsági tanácsok a riói nemzetközi repülőtérre és az onnan vissza vezető útra."
+   "label": "KAYAK Brazil: São Paulo – Salvador",
+   "supports": "A december a legdrágább hónap az útvonalon."
   },
   {
-   "label": "Brit külügyminisztérium",
-   "supports": "A csak elengedhetetlen utazásra javasolt folyószakaszok és a bejelentett városi lopások helyszínei."
+   "label": "KAYAK Brazil: São Paulo – Foz do Iguaçu",
+   "supports": "Jellemző oda-vissza árak R$799–1494; közvetlen járat a LATAM, az Azul és a GOL társaságokkal; átlagos közvetlen időtartam 1 óra 45 perc."
   },
   {
-   "label": "Embratur",
-   "supports": "A MASP, Ibirapuera, Liberdade, a városi piac, a felsorolt repülőterek és São Paulo évszakai."
+   "label": "KAYAK Brazil: Rio de Janeiro – Foz do Iguaçu",
+   "supports": "Közvetlen járatok a GOL-lal és a LATAM-mal; átlagos közvetlen időtartam 2 óra 15 perc."
   },
   {
-   "label": "Embratur",
-   "supports": "Riói tájak, tengerparti negyedek, múzeumok, utcai harapnivalók és repülőterek."
+   "label": "KAYAK Brazil: São Paulo – Manaus",
+   "supports": "Oda-vissza járatok általában R$1446–2440; közvetlen a LATAM, az Azul és a GOL társaságokkal Guarulhosból; átlagos időtartam 3 óra 53 perc."
   },
   {
-   "label": "Embratur",
-   "supports": "Mocsárvidéki kirándulások, állatvilág, ételek és szálláslehetőségek."
+   "label": "KAYAK Brazil: Rio de Janeiro – Manaus",
+   "supports": "Közvetlen járatok a Galeãóról a GOL-lal és a LATAM-mal; átlagos időtartam 4 óra 5 perc."
   },
   {
-   "label": "Metrô de São Paulo",
-   "supports": "A São Pauló-i metrón és elővárosi vasúton érvényes egyszeri QR-jegy ára."
+   "label": "KAYAK Brazil: São Paulo – Cuiabá",
+   "supports": "Oda-vissza járatok általában R$732–1322; közvetlen az Azul, a LATAM és a GOL társaságokkal; átlagos időtartam 2 óra 18 perc."
   },
   {
-   "label": "RIOgaleão",
-   "supports": "A galeãói BRT-busz díja és a Vicente de Carvalho átszállóhely."
+   "label": "KAYAK Brazil: São Paulo – Campo Grande",
+   "supports": "Oda-vissza járatok általában R$700–1314; közvetlen a LATAM, a GOL és az Azul társaságokkal; átlagos időtartam 1 óra 46 perc."
   },
   {
-   "label": "MetrôRio és AGETRANSP",
-   "supports": "Egyszeri metródíj és kombinált BRT-díj, fizetési feltételek és átszállási idő."
+   "label": "KAYAK Brazil: São Paulo – São Luís",
+   "supports": "Oda-vissza utak általában R$1100–1926; megállás nélkül a LATAM, az Azul és egy másik légitársaság; átlag 3 óra 25 perc; a december és a július a legdrágább hónap."
   },
   {
-   "label": "ICMBio",
-   "supports": "Hozzávetőleges távolságok és menetrend szerinti buszjáratok Rióból és São Paulóból Paratyba."
+   "label": "KAYAK Brazil: Rio de Janeiro – São Luís",
+   "supports": "Oda-vissza utak általában R$1092–1809; megállás nélkül a GOL és a LATAM; átlag 3 óra 17 perc; a december és a július a legdrágább hónap."
   },
   {
-   "label": "Aerom",
-   "supports": "A 2026. november 24-i üzemelési tájékoztató: az AeroGRU ingyenes automata vasútja három terminált és a vasútállomást szolgálja ki, a 3-as terminálig becsült menetidővel."
+   "label": "KAYAK Brazil: Salvador – São Luís",
+   "supports": "Megállás nélkül a GOL; átlag 2 óra 5 perc."
   },
   {
-   "label": "Companhia Paulista de Trens Metropolitanos",
-   "supports": "Az Expresso Aeroporto közzétett megállói irányonként, reptéri buszos és automata vasúti csatlakozásokkal."
+   "label": "KAYAK Brazil: São Paulo – Florianópolis",
+   "supports": "Oda-vissza járatok általában R$528–1129; közvetlen a LATAM, a GOL és az Azul társaságokkal; átlagos időtartam 1 óra 14 perc."
   },
   {
-   "label": "Jaé",
-   "supports": "Az átszállási kedvezményhez fekete kártya vagy a Jaé alkalmazás kell. Az alkalmi kártya nem biztosítja a városi kombinált díjat."
+   "label": "KAYAK Brazil: Rio de Janeiro – Florianópolis",
+   "supports": "Közvetlen járatok a Galeãóról a GOL-lal és a LATAM-mal; átlagos időtartam 1 óra 40 perc."
+  },
+  {
+   "label": "France Diplomatie: biztonsági tanácsok Brazíliához",
+   "supports": "Utak: ne utazzon éjjel vagy rossz időben, hosszú távon részesítse előnyben a légi közlekedést; a riói metró biztonságos, a buszok kevésbé; taxik: ellenőrizze az összeget a fizetési terminálon; a motoros taxik nem javasoltak; Paraty biztonsága elfogadható, de a hosszú utak és a közúthálózat nem biztonságos, kerülje az éjszakai autós utazást; baleset után hívja a 190-et a jármű elmozdítása nélkül."
+  },
+  {
+   "label": "Agência Gov (a szövetségi kormány hírügynöksége): az ANAC kézipoggyász-szabályai",
+   "supports": "ANAC 400. számú határozata, 2016: legfeljebb 10 kg kézipoggyász felár nélkül; a méreteket a légitársaságok határozzák meg, a többletért díjat kérhetnek; a légitársaságok általában egy kisebb személyes tárgyat is megengednek."
+  },
+  {
+   "label": "ANAC 400. számú határozata (a Procon Goiás által közzétett másolat)",
+   "supports": "13. cikk: a feladott poggyász a légitársaság által kínált járulékos szerződés; 14. cikk: legalább 10 kg kézipoggyász; 27. cikk: segítségnyújtás 1 óra után (kommunikáció), 2 óra után (étkezés) és 4 óra után (szállás, ha éjszakára szól, és transzfer)."
+  },
+  {
+   "label": "Német Szövetségi Külügyminisztérium: Brazília utazási és biztonsági tanácsok",
+   "supports": "A Németországból érkező poggyászt az első brazil repülőtéren át kell venni, és belföldi járathoz újra fel kell adni; az útdíj készpénzzel fizethető; a német jogosítvány és az útlevél elegendő, nemzetközi engedély vagy hitelesített portugál fordítás ajánlott; éjjel ne utazzon szárazföldön; kerülje az éjszakai buszokat az északkeleti részen."
+  },
+  {
+   "label": "Egyesült Királyság FCDO: biztonság",
+   "supports": "Az Uberhez hasonló fuvarmegosztó appok széles körben elérhetők; ne állítson le taxit az utcán; a legtöbb repülőtéren engedélyezett taxipultok vannak; csalárd fuvarmegosztó sofőrök, különösen a repülőtereken; foglaljon a hivatalos appban, várjon biztonságos helyen, ellenőrizze a rendszámot és a sofőrt; útlevéllopás után belföldi járatok fényképes igazolvánnyal vagy rendőrségi jegyzőkönyvvel lehetségesek; brit kártya formátumú jogosítvány, 1968-as IDP papírjogosítványokhoz, 180 nap után brazil jogosítvány; az ittas vezetés büntetése akár 3 év börtön; autórablás közlekedési lámpáknál és alagutakban; GPS-útvonalak és favelák."
+  },
+  {
+   "label": "Egyesült Királyság FCDO: regionális kockázatok",
+   "supports": "São Paulóban lopások a Luz állomás környékén, ahol a Cracolândia található."
+  },
+  {
+   "label": "Global Affairs Canada: Brazília",
+   "supports": "Rio nemzetközi repülőtere: engedélyezett taxik, megbízható fuvarmegosztás vagy szállodai transzfer, kerülje a tömegközlekedést, különösen a buszokat; metrón apró lopások; lopás és erőszak Rio városi buszain; a városok közötti buszok általában megbízhatók, ha megbízható társaságot használ, buszbalesetek rendszeresen előfordulnak; bejegyzett taxik piros rendszámmal és taxiórával, a riói taxik sárgák kék csíkkal; kerülje a kártyás fizetést; a kanadai jogosítvány 180 napig érvényes, vigyen magával IDP-t; nulla tolerancia az ittas vezetéssel szemben, rendőrségi ellenőrzések éjjel-nappal; útviszonyok; 20 km-es tanács a paraguayi határnál."
+  },
+  {
+   "label": "Rio de Janeiro Városi Közlekedési Titkárság: 3898. számú határozat (Normas Brasil másolat)",
+   "supports": "Előre fizetett taxitáblázatok 2026. január 11-től a Galeão, a Santos Dumont, a Jacarepaguá, a Novo Rio és a Píer Mauá helyszínein, az utalvány a pultnál vásárolható, az útdíj külön. A Galeãóról: Botafogo R$101/120, Copacabana R$124/148 és R$122/145, Ipanema R$124/148, Novo Rio R$81/96, Santos Dumont R$90/106. A Santos Dumontról: Botafogo R$47/56, Copacabana R$56/66 és R$54/64, Ipanema R$68/80. A Novo Rióról: Botafogo R$45/53, Copacabana R$60/71 és R$63/74, Ipanema R$63/74."
+  },
+  {
+   "label": "Rio de Janeiro Városi Közlekedési Titkárság: 3893. számú határozat (Normas Brasil másolat)",
+   "supports": "A II. taxitarifa hétfőtől szombatig 21:00 és 06:00 között, vasárnap és ünnepnapokon bármely órában."
+  },
+  {
+   "label": "MetrôRio: viteldíjak és fizetés",
+   "supports": "Egyszeri viteldíj R$7,90 az 1-es, 2-es és 4-es vonalon (az 50.208. számú rendelet 2026. április 12-től fenntartja); érintés nélküli Visa, Mastercard és Elo kártyák és NFC-eszközök a kapuknál; Giro kártya R$11,90 (R$4 letét, R$7,90 egyenleg); QR-jegyek."
+  },
+  {
+   "label": "MetrôRio: gyakran ismételt kérdések",
+   "supports": "Az 1-es, 2-es és 4-es vonal hétfőtől szombatig 05:00–00:00, vasárnap és ünnepnapokon 07:00–23:00 között közlekedik; női kocsik egész nap a 2026. március 23-i 11.143. számú állami törvény értelmében, rózsaszínnel jelölve, a Zona Sul felé a második kocsi."
+  },
+  {
+   "label": "MetrôRio: vonalak és állomások",
+   "supports": "Az 1-es vonal a központból Largo do Machadón és Botafogón át Copacabanába és General Osórióba; a 4-es vonal Leblonba."
+  },
+  {
+   "label": "VLT Carioca",
+   "supports": "Egyszeri viteldíj R$5,00; vonalak a Santos Dumonttól a központba."
+  },
+  {
+   "label": "Rio Ônibus (a riói buszüzemeltetők egyesülete): viteldíj",
+   "supports": "Városi buszjegy R$5,00."
+  },
+  {
+   "label": "GRU Airport: vonat",
+   "supports": "Aeroporto–Guarulhos állomás a CPTM 13-Jade vonalán, Engenheiro Goulartnál a 12-es vonallal (Tatuapé, Brás) és a Luzba tartó repülőtéri expresszel összekötve; vasárnaptól péntekig 04:00–00:00, szombaton 04:00–01:00; bejárat az 1-es terminál parkolójának közelében; ingyenes átszállás CPTM–T1–T3 és CPTM–T2 között."
+  },
+  {
+   "label": "GRU Airport: buszok",
+   "supports": "Airport Bus Service vonalak a Congonhasba, Barra Fundába, Tietêre és az Avenida Paulista szállodai körjáratra, a 2-es terminál buszpályaudvaráról; pultok és önkiszolgáló automaták."
+  },
+  {
+   "label": "GRU Airport: taxi",
+   "supports": "Guarucoop, a guarulhosi taxiszövetkezet kizárólagos repülőtéri koncesszióval; fix viteldíjak, kétnyelvű személyzet, pultok az érkezési csarnokokban, 24 órán át."
+  },
+  {
+   "label": "Airport Bus Service: kérdések",
+   "supports": "Vonalak Guarulhos–Avenida Paulista szállodai körjárat a República, a Congonhas, a Tietê, a Barra Funda és a Tatuapé érintésével; jegyek online, pultoknál vagy a sofőrtől; hitel- és bankkártya minden vonalon."
+  },
+  {
+   "label": "Aerom: AeroGRU frissítés",
+   "supports": "Díjmentes járdamozgató, amely az Aeroporto-Guarulhos állomást mind a három terminállal összeköti; az állomástól a 3-as terminálig kb. 10 perc."
+  },
+  {
+   "label": "Companhia Paulista de Trens Metropolitanos: Expresso Aeroporto megállók",
+   "supports": "Expresso Aeroporto az Aeroporto-Guarulhosból a Guarulhos-CECAP, a Brás, a Luz és a Palmeiras-Barra Funda megállókkal: óránként 05:00–00:00 között hétköznap, szombaton és ünnepnapokon, vasárnap 30 percenként."
+  },
+  {
+   "label": "Metrô de São Paulo: jegyek",
+   "supports": "Egyszeri QR-jegy R$5,40, egy utazás, metró és CPTM; jegypénztárakban, automatákban, a TOP appban, WhatsAppon, a Google Wallet-ben és üzletekben kapható; visszajáró legfeljebb R$20-ig a pénztárakban és R$10-ig az automatákban."
+  },
+  {
+   "label": "Metrô São Paulo: Paraíso állomás",
+   "supports": "Az 1-es és 2-es vonal átszállóállomása; 04:40–00:00 között tart nyitva."
+  },
+  {
+   "label": "Metrô São Paulo: Aeroporto de Congonhas állomás",
+   "supports": "A 17-Ouro vonal állomása, alagúttal a repülőtérhez kapcsolva; hétfőtől szombatig 06:00–22:00; a következő állomás Campo Belo."
+  },
+  {
+   "label": "Metrô São Paulo: 17-Ouro vonal",
+   "supports": "Monorail átmeneti üzemben hétfőtől szombatig 06:00–22:00; az állomások sorrendben Morumbi, Chucri Zaidan, Vila Cordeiro, Campo Belo, Vereador José Diniz, Brooklin Paulista, Aeroporto de Congonhas, Washington Luís."
+  },
+  {
+   "label": "Metrô São Paulo: Campo Belo állomás",
+   "supports": "A 17-Ouro vonal állomása, átszállással az 5-Lilás vonalra."
+  },
+  {
+   "label": "Metrô São Paulo: Santa Cruz állomás",
+   "supports": "Az 1-Azul vonal állomása, ingyenes átszállással az 5-Lilás vonalra."
+  },
+  {
+   "label": "São Paulo Városháza: taxi viteldíjak",
+   "supports": "2025. augusztus 11-től: alapdíj R$6,55, kilométerenként R$4,80; a 2-es bandeira 30%-ot ad hozzá hétfőtől szombatig 20:00 és 06:00 között, vasárnap és ünnepnapokon egész nap."
+  },
+  {
+   "label": "Metrô Bahia: Aeroporto állomás",
+   "supports": "Ingyenes ingabusz a repülőtér és az Aeroporto állomás között csúcsidőben 10, egyébkor 15 percenként, 4 perc az állomásig; a metró viteldíja R$4,10, az állomáson fizetendő."
+  },
+  {
+   "label": "A Tarde: salvadori taxitarifák (2026. január)",
+   "supports": "Alapdíj R$6,47, az 1-es bandeira kilométerenként R$3,23, a 2-es bandeira kilométerenként R$4,52."
+  },
+  {
+   "label": "Anavilhanas Jungle Lodge: 2027-es árak (PDF)",
+   "supports": "Felvétel 08:30-kor a központi szállodáknál; 16:00 után nincs indulás Manausból."
+  },
+  {
+   "label": "Amazon Brasil: Adventure Tour 3 nap, 2 éjszaka",
+   "supports": "07:45-kor transzfer a Ceasa kikötőbe, majd gyorsmotorcsónak a Vizek találkozásán át."
+  },
+  {
+   "label": "Consórcio Fênix: 431-es repülőtéri busz",
+   "supports": "Repülőtér–TICEN; R$7,70, ha QR-kóddal vagy Pixszel fizet, R$7,20 turistakártyával; hétköznapi indulások a repülőtérről 06:47-től 00:01-ig."
+  },
+  {
+   "label": "Consórcio Fênix: a viteldíj fizetése",
+   "supports": "A városi buszokon a fedélzeten már nem fogadnak készpénzt."
+  },
+  {
+   "label": "Floripa Airport: hogyan jut ide",
+   "supports": "24 órás taxiállomás; kijelölt Uber-felvételi pontok."
+  },
+  {
+   "label": "Urbia+Cataratas: általános tudnivalók",
+   "supports": "A 120-as Parque Nacional–Aeroporto buszvonal a városi termináltól (TTU) a parkig."
+  },
+  {
+   "label": "Argentin kormány: iguazúi határátkelő",
+   "supports": "A Tancredo Neves híd Puerto Iguazú és Foz do Iguaçu között; magánjárművek 24 órán át; távolsági buszok."
+  },
+  {
+   "label": "Jaguar Experience: gyakran ismételt kérdések",
+   "supports": "Repüljön Cuiabába (CGB); felvétel a repülőtéren vagy egy cuiabái szállodában."
+  },
+  {
+   "label": "Pantanal Discovery: Jungle Lodge tour",
+   "supports": "Napi közös felvétel 08:30-kor Campo Grandéban; 09:00 utáni érkezéshez magántranszfer ajánlott."
+  },
+  {
+   "label": "ICMBio: Plano de Uso Público, PARNA dos Lençóis Maranhenses (2022)",
+   "supports": "São Luís a legközelebbi kereskedelmi repülőtér, aszfaltozott utakon kb. 3:30 óra, a kaputól függően."
+  },
+  {
+   "label": "Enjoy Maranhão: hogyan jut el Atinsba",
+   "supports": "São Luís–Barreirinhas magántranszferrel, közös transzferrel vagy menetrend szerinti busszal."
+  },
+  {
+   "label": "ICMBio: Paratyba jutás",
+   "supports": "Kb. 240 km Riótól a BR-101-esen Mangaratibán és Angra dos Reison át, és 300 km São Paulótól; rendszeres buszok mindkét városból."
+  },
+  {
+   "label": "Costa Verde Transportes: vonalak és időpontok",
+   "supports": "Rio–Paraty indulások Riótól 04:00-kor, 05:15-kor, 07:00-kor, 08:00-kor, 09:00-kor, 11:00-kor, 12:00-kor, 14:00-kor, 16:00-kor, 18:00-kor, 20:00-kor és 21:00-kor; Paratyból naponta tizenkettő, 02:20-tól 21:30-ig."
+  },
+  {
+   "label": "Costa Verde Transportes: viteldíjak",
+   "supports": "Rio x Parati R$79,20 a beszállási díjjal; R$143,45 oda-vissza ugyanazon tranzakcióban; értékesítés a pályaudvarokon és a honlapon."
   },
   {
    "label": "Reunidas Paulista",
-   "supports": "São Paulo–Paraty akciós induló árak irányonként külön, valamint napra szóló foglalás."
+   "supports": "Viteldíjak São Paulo–Paraty R$104,94-től és vissza R$100,13-tól."
   },
   {
-   "label": "GOV.UK – közbiztonság Brazíliában",
-   "supports": "Taxizási és fuvarrendelési óvintézkedések: utcai leintés kerülése, engedélyezett reptéri taxipult, hivatalos alkalmazás, a rendszám és a sofőr ellenőrzése."
+   "label": "ANTT: az utasok jogai és kötelességei (2021-es füzet)",
+   "supports": "Tartományközi buszok: legfeljebb 30 kg ingyenes a csomagtérben (300 dm³, legfeljebb 1 m legnagyobb méret), legfeljebb 5 kg a csomagtartó polcon, átvételi elismervény a feladott csomagokról; a külföldiek útlevéllel igazolják magukat; a jegyek legalább 30 munkanappal az utazás előtt kerülnek értékesítésre."
+  },
+  {
+   "label": "Brazil közlekedési törvénykönyv (9.503. számú törvény), Planalto",
+   "supports": "165. cikk: alkohol befolyása alatti vezetés, nagyon súlyos szabálysértés, tízszeres bírság és 12 hónapos felfüggesztés; 258. cikk: nagyon súlyos szabálysértés R$293,47."
+  },
+  {
+   "label": "Embratur: Rio de Janeiro",
+   "supports": "Repülőterek: a Santos Dumont kb. 2 km-re, a Galeão kb. 20 km-re van a várostól."
+  },
+  {
+   "label": "Embratur: São Paulo",
+   "supports": "Repülőterek: a Congonhas kb. 10 km-re, a Guarulhos kb. 25 km-re van a várostól."
+  },
+  {
+   "label": "Airport Bus Service: Guarulhos–Congonhas",
+   "supports": "Napi indulások a 2-es és 3-as terminálról; átlag 1 óra 10 perc; viteldíj R$39,90-től; a felsorolt indulások R$50,75-től."
+  },
+  {
+   "label": "Airport Bus Service: Guarulhos–Rua da Consolação",
+   "supports": "Napi indulások a 2-es és 3-as terminálról; átlag 1 óra 20 perc; viteldíj R$39,90-től."
+  },
+  {
+   "label": "Guarucoop",
+   "supports": "A guarulhosi repülőtér hivatalos taxiszolgálata, 24 órán át, pultok az 1-es, 2-es és 3-as terminál érkezési csarnokában; hitel- vagy bankkártya elfogadva; fix árak, díjtáblázat nincs közzétéve."
+  },
+  {
+   "label": "Viação 1001",
+   "supports": "São Paulo (Tietê) – Rio de Janeiro (Novo Rio) ajánlat: R$129,99 áthúzva, R$89,99 akciósan (2026. december 5.)."
   }
  ],
  "airport": {
@@ -142,27 +387,27 @@
  },
  "photos": {
   "transport-brazil-1": {
-   "alt": "Vonat az Aeroporto–Guarulhos állomás peronja mellett",
-   "caption": "Vonat az Aeroporto–Guarulhos állomás peronja mellett."
+   "alt": "Vonat a peron mellett az Aeroporto–Guarulhos állomáson",
+   "caption": "Vonat a peron mellett az Aeroporto–Guarulhos állomáson."
   },
   "transport-brazil-2": {
-   "alt": "Reptéri terminálbusz az Aeroporto–Guarulhos állomás előtt",
-   "caption": "Reptéri terminálbusz az Aeroporto–Guarulhos állomás előtt."
+   "alt": "Repülőtéri terminálbusz az Aeroporto–Guarulhos állomás előtt",
+   "caption": "Repülőtéri terminálbusz az Aeroporto–Guarulhos állomás előtt."
   },
   "transport-brazil-3": {
-   "alt": "Vonatok a Luz pályaudvar íves teteje alatt",
-   "caption": "Vonatok a Luz pályaudvar íves teteje alatt."
+   "alt": "Vonatok az íves tető alatt a Luz állomáson",
+   "caption": "Vonatok az íves tető alatt a Luz állomáson."
   },
   "transport-brazil-4": {
-   "alt": "Fedett utascsarnok a riói metrón",
-   "caption": "Fedett utascsarnok a riói metrón."
+   "alt": "Fedett riói metróállomás-csarnok",
+   "caption": "Fedett riói metróállomás-csarnok."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
