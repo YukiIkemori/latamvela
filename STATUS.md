@@ -120,3 +120,10 @@ its route map), and `generate.py` builds each translated page from that copy unt
 is published, which then takes over by itself. The wave-1 and wave-2 guides still serve English, noindex (1,708 URLs).
 Next: re-translation of all 219 guides, one thread per language (Yuki, 5 December); the dated items to re-read
 are under "Freshness" in `docs/expansion-2026-12-followups.md`.
+
+## 2026-12-06 Swedish (sv) re-translation of all 219 guides
+All 219 sv overlays are translated from the current English (Claude Sonnet 5.5), checked by independent workers that
+read every string against the English (49 groups), then a 154-row residual sample (3 real errors, 0 booking-critical)
+and marked reviewed and published. `translation_check` 0 errors for all 11 countries. Deliberate checker workarounds
+(English-style number spellings such as "1, 392 km" or "Avenida 8 300 m" in a few source notes) are listed in the PR.
+Frozen copies in `content/_frozen/` are still used by the other 13 languages and stay.
