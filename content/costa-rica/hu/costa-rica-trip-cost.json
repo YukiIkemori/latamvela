@@ -1,202 +1,451 @@
 {
  "lang": "hu",
  "source": "costa-rica-trip-cost",
- "sourceModifiedAt": "2026-11-30",
- "name": "Mennyibe kerül egy Costa Rica-i utazás?",
+ "sourceModifiedAt": "2026-12-02",
+ "name": "Costa Rica-i utazás költségei",
  "province": "Costa Rica",
- "title": "Tíz éjszaka költsége La Fortunában és Monteverdében",
- "description": "Két egymást követő szállás, három közös transzfer, két erdei kirándulás, étkezés és mobilinternet költsége két főre, külön londoni repülőjegypéldával.",
- "searchIntent": "Két egymást követő szállás, három közös transzfer, két erdei kirándulás, étkezés és mobilinternet költsége két főre, külön londoni repülőjegypéldával.",
- "intro": "Az SJO repülőtérről utazzon La Fortunába, töltsön öt éjszakát az Arenal lábánál, majd keljen át a tavon, és szálljon meg öt éjszakára Santa Elenában. Ha ugyanazt a két kirándulást és ugyanazokat a közös transzfereket választja, a költségeken az változtat a legtöbbet, hogy a standard kétágyas szoba helyett köderdei faházat foglal-e.",
- "answer": "Tíz éjszakára két, egy szobában megszálló felnőtt **fejenként körülbelül 1660, 1930 vagy 2400 USD-vel** számolhat. A középkategória két főre mintegy 3860 USD szállással, étkezéssel, két parklátogatással, transzferekkel, mobilinternettel és 10% tartalékkal. Ehhez adja hozzá a saját nemzetközi repülőjegye árát.",
- "duration": "11 nap (10 éjszaka) két, egy szobában megszálló felnőttnek",
- "base": "Öt éjszaka La Fortunában és öt Santa Elenában, érkezés és indulás az SJO repülőtéren",
- "season": "2026. december 3–13. Az első és az utolsó transzfert igazítsa a repülőjárataihoz.",
- "stayText": "Hasonlítsa össze az öt éjszakára szóló szobaárakat a két megállóban: {places}.",
+ "title": "Costa Rica-i utazás költségei: tíz nap Arenaltól Manuel Antonióig kettőre",
+ "description": "Tíz nap San Josétól Arenalon és Monteverdén át Manuel Antonióig, három szinten kettőre árazva: szállás, étkezés, transzferek, parkok és a repülőjegy.",
+ "searchIntent": "Tíz nap San Josétól Arenalon és Monteverdén át Manuel Antonióig, három szinten kettőre árazva: szállás, étkezés, transzferek, parkok és a repülőjegy.",
+ "intro": "Az első tíz nap Costa Ricában általában egyetlen vonalat követ az országon át: egy éjszaka San Joséban, három az Arenal vulkán lábánál La Fortunában, kettő a felhőerdőben Santa Elenában és három a Csendes-óceánnál Manuel Antonióban, köztük megosztott transzferekkel és egy tavi átkeléssel a közepén. Ez az útmutató ezt az útvonalot árazza három szinten, két főre, akik hétköznap éjszakánként szobán osztoznak, száraz évszakban; ezt az útvonalat ajánlja az [első utazásra szóló útmutatónk](costa-rica/first-trip-costa-rica) is. Minden szoba, étkezés, transzfer és belépőjegy benne van az összegekben.",
+ "answer": "Az Arenal–Monteverde–Manuel Antonio útvonalon tíz nap két főre, akik szobán osztoznak, a repülőjegy nélkül személyenként kb. **US$1350 szerény szinten**, **US$1860 közepes szinten** vagy **US$3070 kényelmes szinten**. Ebben benne van kilenc szállodai éjszaka, minden étkezés, négy megosztott transzfer, a taxik, a parkok belépői, a Místico függőhidjai, egy esti termálfürdőzés, két eSIM és 10% tartalék. Két ár, amit érdemes tudni: a Green Road furgon–hajó–furgon átkelése La Fortunából Monteverdébe személyenként **US$45**, a Manuel Antonio Nemzeti Park pedig külföldi felnőttnek **US$18,08**. Először a szobákat és a Manuel Antonio-i parkjegyet foglalja le, azután a megosztott transzfereket. Egy londoni oda-vissza jegy személyenként kb. £650–900 pluszt jelent.",
+ "duration": "10 nap, 9 éjszaka: 1 San Joséban, 3 La Fortunában, 2 Santa Elenában (Monteverde) és 3 a Manuel Antonióba vezető úton",
+ "base": "San José (Paseo Colón és La Sabana), La Fortuna, Santa Elena és a Quepos és Manuel Antonio közötti hegyi út",
+ "season": "Hétköznapi éjszakákra, száraz évszakra, 2027 januárjától márciusig árazva, átlagos hétköznapi szállodai árakkal és közzétett viteldíjakkal.",
+ "stayText": "Foglalja le ezeket a szobákat itt: {places}, a saját időpontjaira; a fenti összegek ezek árait használják.",
  "keywords": [
-  "Mennyibe kerül egy Costa Rica-i utazás?",
-  "Costa Rica-i utazás",
-  "Öt éjszaka La Fortunában és öt Santa Elenában, érkezés és indulás az SJO repülőtéren"
+  "Costa Rica-i utazás költségei",
+  "Costa Rica költségvetés tíz napra",
+  "Mennyibe kerül egy costa ricai utazás"
  ],
  "sections": [
   {
-   "title": "Tíz éjszaka három árkategóriában",
+   "title": "Az összegek",
    "paragraphs": [
-    "A számítás 2026. december 3–13. között egy szobán osztozó két külföldi felnőtt látogató költségeit mutatja. December 3–8. között La Fortunában, 8–13. között Santa Elenában laknak. Az olcsóbb változatban is saját fürdőszoba és vezetett kirándulás jár. Külön számoljon az utasbiztosítással, az útlevelétől függő díjakkal, a további kirándulásokkal és a légitársaság poggyászdíjaival.",
-    "| USD, két főre | Takarékos | Középkategória | Kényelmes |\n| --- | ---: | ---: | ---: |\n| Tíz éjszaka egy kétszemélyes szobában | 1690 | 1990 | 2500 |\n| Étkezés és ital, a reggelit a szobaár tartalmazza | 700 | 870 | 1180 |\n| Fejenként három helyközi transzfer | 310 | 310 | 310 |\n| Helyi taxiórás utak, autónként | 60 | 60 | 60 |\n| Két fizetős kirándulás helyi transzferrel | 230 | 230 | 230 |\n| Két adatcsomag | 40 | 50 | 70 |\n| Részösszeg | 3030 | 3510 | 4360 |\n| 10% tartalék | 300 | 350 | 440 |\n| Összesen két főre | 3330 | 3860 | 4790 |\n| Fejenként, egy szobában ketten | 1660 | 1930 | 2400 |",
-    "Minden sort külön, a legközelebbi 10 USD-re kerekítettünk. Az egyes foglalások összehasonlításához az alább közölt szoba- és kirándulásárakat használja."
+    "Tíz nap az útvonalon két főre, akik szobán osztoznak, kb. ennyibe kerül, a Costa Ricába szóló repülőjegy nélkül:",
+    "| Szint | Személyenként, kb. | Kettőre, kb. | Ebből a szoba, kettőre |\n|---|---:|---:|---:|\n| Szerény | US$1350 (£1030) | US$2700 (£2070) | US$710 |\n| Közepes | US$1860 (£1430) | US$3730 (£2850) | US$1430 |\n| Kényelmes | US$3070 (£2350) | US$6140 (£4700) | US$3180 |",
+    "Az összegek kilenc szállodai éjszakát tartalmaznak; napi háromszori étkezést, a reggelit kávézóban vásárolva, ahol a szálloda nem tartalmazza; négy megosztott transzfert; a repülőtéri transzfert, a helyi taxikat, köztük a Místicóhoz menő taxit, és a parkbuszt; az Arenal Vulkán Nemzeti Parkot, a Místico függőhidjait, a La Fortuna-i vízesést, egy esti termálfürdőzést, a Santa Elena-i felhőerdő-rezervátumot és a Manuel Antonio Nemzeti Parkot; a két felső szinten egy vezetett éjszakai sétát; két eSIM-et; valamint 10% tartalékot italokra, nassolnivalókra és borravalóra, amely a szobák kivételével mindenhez hozzáadódik. A szobák nélkül az utazás személyenként kb. US$1000, US$1150 vagy US$1480.",
+    "Tíz napra elosztva ez kb. US$130, US$190 vagy US$310 személyenként naponta a szobával, vagy US$100, US$110 vagy US$150 nélküle. A kolónárakat a Costa Rica-i központi bank ₡439,39 értékű, egy amerikai dollárra vonatkozó referenciaárfolyamán, a fontot pedig kb. £0,77 értékű, egy dollárra vonatkozó árfolyamon számítják át az Európai Központi Bank árfolyamai alapján; a kártyákról és a készpénzről lásd a [pénzügyi útmutatónkat](costa-rica/money-costa-rica). A sorok külön-külön US$10-ra vannak kerekítve, ezért az összegektől US$10–20-szal eltérhetnek."
    ]
   },
   {
-   "title": "Hogyan befolyásolja a szobaválasztás az árat?",
+   "title": "Az utazás, amelyet ez a költségvetés lefed",
    "paragraphs": [
-    "December 3–8. között a La Fortuna-i Hotel Magic Mountain Black Friday-akciójában a reggelis Superior szoba két főre éjszakánként 144 USD-be került a vissza nem téríthető áron, plusz 13% adó. Öt éjszaka így 813,60 USD. A másik két költségterv az akció 160 USD-s reggelis szobaárával számol, ez adóval öt éjszakára 904 USD. Lemondáskor ennél is az ár 100%-át felszámítják. Az akció véget érhet, ezért fizetés előtt minden éjszakára ellenőrizze az árat.",
-    "A Santa Elena-i Arco Iris Lodge-ban december főszezon. Két főre a Standard szoba éjszakánként 176 USD, a Superior 217 USD, a Honeymoon Cabin faház pedig 320 USD. Öt éjszaka így rendre 880, 1085 vagy 1600 USD reggelivel és 13% adóval. Ezek a szállás közzétett árai. Külön ellenőrizze, hogy december 8–13. között van-e hely."
+    "Az útvonal az első utazásra szóló útmutatónk tíznapos útvonala és a [tíznapos útiterv](costa-rica/costa-rica-10-days). Az 1. nap az SJO-n érkezik, az éjszaka a Paseo Colón és a La Sabana környékén, a központtól nyugatra. A 2. nap a Volcano Travel 08:00-s transzfere La Fortunába, kb. 2½–3 óra, délután a Místico függőhídjain; a 3. nap az Arenal Vulkán Nemzeti Park lávaösvényei, a 4. nap a La Fortuna-i vízesés, estére termálfürdővel. Az 5. napon a Green Road 08:00-s furgonja, hajója és furgonja átkel az Arenal-tavon Santa Elenába, kb. 3½–4 óra alatt. A 6. nap egy délelőtt a Santa Elena-i felhőerdő-rezervátumban, a két felső szinten a Bajo del Tigre vezetett éjszakai sétájával. A 7. nap az Easy Ride 08:00-s transzfere Manuel Antonióba, kb. négy óra; a 8. nap a nemzeti park, a 9. nap a tengerpart. A 10. napon az Easy Ride 07:30-as indulása kb. 3½ óra alatt ér az SJO-ra.",
+    "A modell egy 2027 januárjától márciusig tartó utazás, a csendes-óceáni oldal száraz évszaka. A szobák [szállásválasztó útmutatónk](costa-rica/where-to-stay-costa-rica) három sávjából valók minden állomáson, e szállodák tipikus hétköznapi áraival; az Arco Iris Lodge és a Hotel Costa Verde saját főszezoni díjszabásán szerepel. A reggeli ott van az árban, ahol a szálloda ezt jelzi. A Grano de Oro, a San Bosco Inn, a Las Tres Banderas, a Costa Verde és a Sí Como No esetében hozzáadjuk a desayuno típicót a San José-i Francónál (₡5600), a La Fortuna-i Rain Forest Cafénál (₡3800 plusz 10% szervizdíj) vagy a Manuel Antonio-i Mimosíticónál (₡4150 plusz adó és szervizdíj).",
+    "Az éttermi árak az egyes helyek saját étlapjáról származnak, a 13% forgalmi adóval és a 10% szervizdíjjal kiegészítve, ahol az étlap ezeket nem tartalmazza; a 10. napi repülőtéri ebédet kb. a Mimosítico adott szintű ebédjének áraként becsülik. A Santa Elena-i rezervátum és a Bajo del Tigre árai a 2026-os díjszabásuk, a Paradise Hot Springs 2026-os árai pedig 2026. december 15-ig érvényesek.",
+    "A taxik az ARESEP szabályozott díjával számolnak a piros taxiknál, kilométerenként ₡870 (a narancssárga repülőtéri taxik ₡750-et számítanak): 19 km közúton La Fortunától az Arenal park bejáratáig, vagy kb. 12 km az Arenal Manoától, 4,8 km a Paradise Hot Springsig és 7 km Santa Elenától a rezervátumig. A parkbusz szabályozott ára ₡420, a városból a vízesésig tartó taxi irányonként közel US$10. A Místico kb. 20 km-re van a várostól, 17,7 km a 142-es úton és 2,2 km egy mellékúton, taxival irányonként kb. ₡17 400, az Arenal Manoától, kb. 13 km-ről ₡11 310; a Místico a városi szállodákból is szervez fuvart."
    ]
   },
   {
-   "title": "Reggeli után két étkezés és az italok",
+   "title": "Szerény szint: kb. US$2700 kettőre",
    "paragraphs": [
-    "A szobaár mind a tíz reggelit tartalmazza. Fejenként tíz ebéddel és tíz vacsorával számoljon az érkezés napjának vacsorájától az indulás napjának ebédjéig. Mindkét település étlapáraival öt-öt napot számoltunk, így a húsz étkezésbe a reptéri nap ebédje is belefér. Csomagoljon ebédet, vagy erre az étkezésre számoljon a terminál áraival.",
-    "A La Fortuna-i Rain Forest Caféban 11 és 14 óra között a 3500 ₡-os déli casado egy italt is tartalmaz. A takarékos napi kerethez adjon hozzá egy 5000 ₡-os normál casadót és két, egyenként 1000 ₡-os vizet. A középső változatban normál casado, csirkés rizs, víz és mentás limonádé szerepel. A drágább változat csirkés rizst, tenger gyümölcseivel készült rizst és két mentás limonádét párosít. A kávézó 10%-os felszolgálási díjával ez fejenként naponta 11 550, 14 850 vagy 17 435 ₡.",
-    "A Parrillero Monteverde étteremben az első változat csirkesalátát, vegetáriánus szendvicset és két üdítőt tartalmaz. A középsőben szendvics, grillezett tengeri sügér, üdítő és vízzel készült gyümölcslé szerepel. A kényelmes változat gombamártásos csirkéből, garnélás tengeri sügérből, gyümölcsléből és egy pohár borból áll. Az étlapon szereplő árak az adót tartalmazzák. A számla kézhezvételéig kalkuláljon további 10% felszolgálási díjjal, így fejenként naponta 19 250, 23 320 vagy 34 705 ₡ a keret. A táblázat amerikai dolláronként 440,18 ₡ árfolyammal számol a Banco General által közölt november 29-i jegybanki vételi referenciaárfolyam alapján. A készpénzes és a kártyás árfolyam eltérhet."
+    "Az olcsó szálloda minden állomáson, casadók a sodákban és helyi éttermekben, valamint önállóan bejárt parkok."
+   ],
+   "bullets": [
+    "**Szobák, kb. US$710.** Egy éjszaka a Hotel Cactsban a Paseo Colóntól északra (kb. US$91, reggeli feltüntetve), három a San Bosco Innben La Fortuna központjában (kb. US$87), kettő a Pensión Santa Elenában a Banco Nacional mellett (kb. US$57, reggelivel) és három a Hotel Las Tres Banderasban a Manuel Antonióba vezető úton (kb. US$80).",
+    "**Étkezés, kb. US$750.** Mindkettejüknek fejenként: korai vacsora az 1. napon a Plaza de la Democracián szemben álló Nuestra Tierrában, halceviche (₡5700) és fél tányér patacones, adóval és szervizdíjjal kb. ₡9400. La Fortunában kb. ₡9350 naponta: a Rain Forest Café ebédidős casadója (₡3500 itallal, 11:00-től 14:00-ig, plusz szervizdíj) és a La Casona Los Rodríguez casado tradicionalja (₡5500 gyümölcsitallal, adóval és szervizdíjjal). Santa Elenában kb. ₡32 400 két napra: patacones és gyümölcsturmix a Monteverde Brewing Companyban, a Parrillero csirkesalátája, egy casado (₡5500) a Selvaverde étteremben a rezervátum kapujánál és a sörfőzde sabich szendvicse. Manuel Antonióban kb. ₡19 900 naponta: egy csirkés casado (₡4500) és gyümölcsital a Mimosíticónál, majd feketebableves és halceviche (₡5600) a Ronny's Place-ben. Ehhez jönnek a La Fortunában és Manuel Antonióban vásárolt reggelik.",
+    "**Közlekedés, kb. US$710.** Az Easy Ride autója a repülőtérről (US$49), a Volcano Travel La Fortunába (fejenként US$44), a Místicóhoz oda-vissza menő taxik (kb. ₡34 800), két taxi az Arenal park bejáratához és vissza (kb. ₡33 100), a vízesési taxik (kb. US$20), a termálfürdői taxik (kb. ₡8400), a Green Road a tavon át (fejenként US$45), a Santa Elena-i rezervátumhoz menő taxik (kb. ₡12 200), az Easy Ride Manuel Antonióba (fejenként US$69), a parkbusz (₡420 útonként) és az Easy Ride vissza az SJO-ra (fejenként US$59).",
+    "**Látnivalók, kb. US$310.** Mindkettejüknek fejenként: Arenal Vulkán Nemzeti Park (US$16,95 áfával), a Místico önállóan bejárható függőhídjai délután (US$28 plusz 13% adó), La Fortuna-i vízesés (US$20), a Paradise Hot Springs klasszikus napijegye (US$47, törölköző és szekrény benne), a Santa Elena-i rezervátum önálló belépője (₡10 000) és a Manuel Antonio Nemzeti Park (US$18,08).",
+    "**eSIM-ek, kb. US$40.** A Saily 3 GB-os, 30 napos Costa Rica-i csomagja US$18,99-ért fejenként.",
+    "**Tartalék, kb. US$180.**"
    ]
   },
   {
-   "title": "Az SJO repülőtérről a szállásokra és vissza",
+   "title": "Közepes szint: kb. US$3730 kettőre",
    "paragraphs": [
-    "A Volcano Travel közös transzfere az SJO repülőtérről La Fortunába felnőttenként 44 USD-től foglalható. A reptéri indulások 09:00-kor és 14:30-kor vannak, a találkozóhelyre 15 perccel előbb kell megérkezni. A délutáni járatot csak akkor válassza, ha az érkezési formalitások után időben odaér. December 8-ra a Green Road reggeli díjával, fejenként 45 USD-vel számoltunk, a kötelező díjakkal együtt. A 08:00-kor induló kisbusz–hajó–kisbusz út körülbelül 3½–4 óra. A 14:00-s járat 50 USD. Ellenőrizze, hogy mindkét szállás címe a díjban foglalt körzetbe esik-e.",
-    "A december 13-i visszaútra az SJO repülőtérre az Easy Ride Monteverde térségéből 08:00-kor induló transzferének közzétett díjával, ülésenként 65 USD-vel számoltunk. Hagyjon mintegy négy órát az útra, és a repülőjegyek foglalása előtt mindkét transzfernél ellenőrizze a szabad helyeket. Késői nemzetközi járatot válasszon, hogy a közúti késésekre és az utasfelvételre is maradjon idő. Korai járatnál az utolsó Santa Elena-i éjszakára foglaljon inkább az SJO közelében, és számolja újra a szoba és a transzfer árát. A három helyközi transzfer együtt utasonként 154 USD-től indul. A többletpoggyász, a lekésett transzfer és a körzeten kívüli cím növelheti az árat.",
-    "Az étkezésekhez és a rövid helyi utakhoz a táblázat a teljes tartózkodásra összesen 30 taxiórás kilométerrel számol a párnak egy hagyományos piros szedánban. Az ARESEP az első kilométerre 870 ₡-t, minden további kilométerre 870 ₡-t határoz meg, így a távolság ára várakozási idő nélkül 26 100 ₡. A taxióra összege az útvonaltól és a késésektől függ."
+    "A közepes szállodák minden állomáson, ülős hal- és tengeri herkentyű-vacsorák, és a Bajo del Tigre vezetett éjszakai sétája."
+   ],
+   "bullets": [
+    "**Szobák, kb. US$1430.** Egy éjszaka a Parque del Lago Boutique Hotelben az Avenida 2-n (kb. US$143, reggeli feltüntetve), három a Hotel Arenal Rabferben La Fortunában a Calle 468-on (kb. US$115, reggelivel), kettő az Arco Iris Lodge-ban Santa Elenában (US$176 a Standard szobáért reggelivel és adóval) és három a Hotel Costa Verdében (az Efficiency szoba US$174 plusz 13% adó, US$196,62).",
+    "**Étkezés, kb. US$910.** Mindkettejüknek fejenként: halfilé a la Calipso a Nuestra Tierrában az 1. napon (₡15 900 adó és szervizdíj nélkül). La Fortunában kb. ₡18 000 naponta: a La Casona casadója, majd tengeri sügér garnélával (₡9500) és mentás limonádé a Rain Forest Cafénál, kivéve a 4. napot, amikor a vacsora a termálfürdő jegyével jár. Santa Elenában kb. ₡40 200 két napra: a sörfőzde szendvicse és hamburgere egy korsó sörrel, a Parrillero fokhagymás tengeri sügére (₡8900) és a Selvaverde casadója. Manuel Antonióban kb. ₡24 100 naponta: garnélás rizs (₡7250) a Mimosíticónál és grillezett tonhal (₡10 500) a Ronny's Place-ben, plusz reggeli a Mimosíticónál.",
+    "**Közlekedés, kb. US$680.** Mint a szerény szinten, de az autó helyett a Parque del Lago ingyenes repülőtéri transzfere szerepel, 36 órával korábban lefoglalva; ehhez jön a Bajo del Tigre szállodai fuvarja az éjszakai sétához (fejenként US$8).",
+    "**Látnivalók, kb. US$450.** A szerény szint parkjegyei fejenként, a Paradise napijegyével a klasszikus helyett, ebéddel vagy vacsorával (US$81), és a Bajo del Tigre vezetett éjszakai sétájával (US$30 plusz 13% adó).",
+    "**eSIM-ek, kb. US$50.** A Saily 5 GB-os csomagja US$26,99-ért fejenként.",
+    "**Tartalék, kb. US$210.**"
    ]
   },
   {
-   "title": "Két erdei kirándulás és mobilinternet",
+   "title": "Kényelmes szint: kb. US$6140 kettőre",
    "paragraphs": [
-    "Az Arenal Ecological Parkban fejenként 65 USD a kétórás, csoportos vezetett séta az 1. körzet szállásairól induló oda-vissza transzferrel. Foglalás előtt adja meg a szervezőnek a szállása nevét. A magánparkba külön jegy kell. Az állami Arenal Vulkán Nemzeti Park külön belépőt szed, a helyi lakóhellyel nem rendelkező felnőttek díja 15 USD, a 13% áfával 16,95 USD.",
-    "Monteverdében az El Tigre Big Hike egyénileg bejárható, 8 km-es vízeséstúra ebéd nélkül. Az ár felnőttenként 33 USD plusz adó. A külön foglalható oda-vissza szállodai transzfer Monteverde és Santa Elena körzetében fejenként 12 USD. Előbb foglalja le a túrát, majd intézze a transzfert. A brit és a francia utazási tájékoztató tapasztalt, akkreditált vezetőt ajánl az esőerdőbe. Az El Tigre fejenként további 40 USD-ért biztosít vezetőt, ezt itt nem számoltuk bele. A belépőnkénti adóra a fizetéskor megjelenő összegig 4,29 USD-t, azaz 13%-ot tettünk félre. Így a két park a transzferekkel együtt fejenként 114,29 USD. A további erdőrezervátumok, termálfürdők és magánvezetők külön fizetendők.",
-    "Utasonként egy 30 napos Costa Rica-i adat-eSIM-mel számoltunk. A Saily 3 GB-os csomagja 18,99 USD, az 5 GB-os 26,99 USD, a 10 GB-os pedig 36,99 USD. Ellenőrizze, hogy telefonja támogatja-e az eSIM-et, és az utazás kezdete beleesik-e a szolgáltató aktiválási határidejébe.",
-    "La Fortunában egy középkategóriás nap két főre tartalék nélkül körülbelül 380 USD. A Superior szoba reggelivel 180,80 USD, az ebéd, vacsora és az italok együtt 29 700 ₡ (mintegy 67 USD), az Arenal Ecological Park vezetett látogatása megfelelő körzetben fekvő szállásról transzferrel két főre 130 USD. A vacsorához igénybe vett külön taxit a helyi közlekedési keret fedezi."
+    "A felső kategóriás szálloda minden állomáson, hosszabb vacsorák, vezetett felhőerdei séta és az éjszakai séta. A szobák a számla felénél többet tesznek ki."
+   ],
+   "bullets": [
+    "**Szobák, kb. US$3180.** Egy éjszaka a Hotel Grano de Oróban a Calle 30-on (kb. US$212), három az Arenal Manoa Resort & Hot Springsben, La Fortunától 7 km-re a vulkán felé (kb. US$420, reggeli büfé feltüntetve), kettő a Hotel & Spa Poco a Pocóban Santa Elenában (kb. US$256, reggeli feltüntetve) és három a Sí Como No Resort & Wildlife Refugeben a Manuel Antonio-i úton (kb. US$397).",
+    "**Étkezés, kb. US$1530.** Mindkettejüknek fejenként: háromféle ceviche és halfilé a la Pacífica a Nuestra Tierrában (₡24 150 adó és szervizdíj nélkül), valamint reggeli a Francónál a 2. napon. La Fortunában kb. ₡29 400 naponta: garnélás rizs (₡6200) a Rain Forest Cafénál, majd banánlevélben sült snook (₡17 900) és egy sör a Don Rufinóban. Santa Elenában kb. ₡62 100 két napra: a Parrillero tengeri sügére garnélával (₡13 500) és tonhalsteak (₡16 900) egy pohár borral, egy saláta és egy korsó sör a sörfőzdében, valamint a Selvaverde casadója. Manuel Antonióban kb. ₡39 500 naponta: ceviche és fokhagymás hal a Mimosíticónál, majd egészben sült vörös sügér (₡12 500) és tonhalceviche a Ronny's Place-ben, plusz reggeli a Mimosíticónál.",
+    "**Közlekedés, kb. US$760.** Mint a szerény szinten, a termálfürdői taxik nélkül, plusz a Bajo del Tigre fuvarja. Az Arenal Manoánál a taxik 7 km-ről indulnak: kb. 12 km irányonként a park bejáratáig (összesen ₡20 900), kb. 13 km irányonként a Místicóhoz (összesen ₡22 600), a vízesési viteldíj plusz 7 km irányonként, és három estén egy taxi irányonként a városi vacsorához (kb. ₡36 500).",
+    "**Látnivalók, kb. US$330.** A szerény szint parkjegyei és az éjszakai séta, a Santa Elena-i rezervátum 2½ órás vezetett természetrajzi sétájával (fejenként ₡20 000) az önálló belépő helyett. A termálfürdő az Arenal Manoa saját medencéi, amelyek a vendégek számára nyitva állnak.",
+    "**eSIM-ek, kb. US$70.** A Saily 10 GB-os csomagja US$36,99-ért fejenként.",
+    "**Tartalék, kb. US$270.**"
    ]
   },
   {
-   "title": "Oda-vissza repülőjegy Londonból",
+   "title": "Egy nap minden szinten",
    "paragraphs": [
-    "Az Iberia 2027. április 12. és május 5. között, 23 éjszakás útra fejenként 657 GBP-től hirdetett London–San José (SJO) retúrjegyet. Decemberre a középkategóriás helyszíni költségek fejenként körülbelül 1470 GBP-t tesznek ki az EKB november 27-i referenciaárfolyamain, eurónként 1,0957 USD-vel, illetve 0,83504 GBP-vel számolva. Ehhez adja hozzá a saját időpontjára szóló repülőjegyet.",
-    "December 3–13-ra a két utasnak együtt keressen jegyet, ellenőrizze a poggyászt, a végösszeget és az időpontok illeszkedését a közös transzferekhez. Erre a tíz éjszakára még nincs pontos decemberi repülőjegyár. A [hétnapos útiterv](costa-rica/costa-rica-7-days) és a [tíznapos útiterv](costa-rica/costa-rica-10-days) másutt javasol szállást, és saját részköltségeket közöl."
+    "A 8. nap a Manuel Antonio-i nap: reggeli, busz a parkba és vissza, a parkjegy, ebéd és vacsora. A költségek személyenkéntiek, és tartalmazzák az aznapi szoba felét."
+   ],
+   "bullets": [
+    "**Szerény, kb. US$125.** A reggeli a Mimosíticónál (kb. ₡5100), a busz (₡840), a jegy (US$18,08) és a Mimosítico és Ronny's Place étkezései (kb. ₡19 900) együtt kb. US$77, a tartalékkal US$85, plusz a Las Tres Banderas szoba fele (US$40).",
+    "**Közepes, kb. US$195.** Ugyanaz a reggeli, busz és jegy garnélás rizzsel és grillezett tonhallal (kb. ₡24 100) együtt kb. US$86, a tartalékkal US$95, plusz a Costa Verde szoba fele (US$98).",
+    "**Kényelmes, kb. US$330.** Ugyanaz a reggeli, busz és jegy cevichével, fokhagymás hallal és az egész vörös sügérrel (kb. ₡39 500) együtt kb. US$121, a tartalékkal US$134, plusz a Sí Como No szoba fele (US$199)."
+   ]
+  },
+  {
+   "title": "Repülőjáratok, az összeg a repülőjeggyel, és a hétnapos út",
+   "paragraphs": [
+    "Londonból a British Airways közvetlenül repül a Heathrow-ról San Joséba (SJO) kb. 11½ óra alatt, más légitársaságok pedig csomópontjaikon át csatlakoznak. A KAYAK London–San José oldala £674–918-at ad meg a tipikus oda-vissza jegyárként, ezért számoljon személyenként kb. **£650–900**-zal. Az összegekhez hozzáadva a tíznapos utazás:",
+    "| Szint | Személyenként, £ | Kettőre, £ |\n|---|---:|---:|\n| Szerény | 1680–1930 | 3370–3870 |\n| Közepes | 2080–2330 | 4150–4650 |\n| Kényelmes | 3000–3250 | 6000–6500 |",
+    "A US$29 kiutazási adó a legtöbb légitársasági jegy árában benne van; ha az Öné szerint nincs, fizesse ki a repülőtéren készpénzzel vagy kártyával. Hazafelé késő délutáni vagy esti járatot foglaljon: a Manuel Antonio-i 07:30-as transzfer az útközi késések nélkül kb. 11:00-kor érkezik.",
+    "A [hétnapos útitervünk](costa-rica/costa-rica-7-days) megtartja San Josét, La Fortunát és Santa Elenát, és a 7. napon Monteverdéből tér vissza az SJO-ra az Easy Ride 08:00-s transzferével (személyenként US$65, kb. négy óra). Ugyanígy árazva, ugyanazokkal a szállodákkal, étkezésekkel és jegyekkel, a három Manuel Antonio-i éjszaka nélkül, két főre szobamegosztással, a repülőjegy nélkül **személyenként kb. US$950, US$1260 vagy US$2050**."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Ez a tíznapos útiterv költségvetése?",
-   "a": "A tíznapos útiterv kilenc szállodai éjszakát és Manuel Antoniót is tartalmazza. Ebben a költségtervben tíz éjszaka szerepel, két városban öt-öt."
+   "q": "Mennyibe kerül egy tíznapos costa ricai utazás?",
+   "a": "Az Arenal–Monteverde–Manuel Antonio útvonalon, két főre szobamegosztással, személyenként kb. US$1350 szerény szinten (£1030), US$1860 közepes szinten (£1430) vagy US$3070 kényelmes szinten (£2350), kilenc szállodai éjszakával, minden étkezéssel, a transzferekkel, taxikkal és parkjegyekkel. Egy londoni oda-vissza jegy személyenként kb. £650–900 pluszt jelent."
   },
   {
-   "q": "Tartalmazza a szállás végösszege a reggelit és az adót?",
-   "a": "Igen. La Fortunában a végösszeghez hozzáadtuk a 13%-ot, Santa Elenában az ár eleve tartalmazza. Mindkét szállás ad reggelit."
+   "q": "Mennyi napi költségvetéssel számoljak Costa Ricában?",
+   "a": "Ezen az útvonalon személyenként naponta kb. US$130 szerény, US$190 közepes és US$310 kényelmes szinten a szobával, vagy 100, 110 és US$150 nélküle, tíz napra átlagolva."
   },
   {
-   "q": "Fedez-e az erdei keret mindennapra autót vagy vezetőt?",
-   "a": "A keret két kirándulást fedez, egy vezetett és egy egyéni túrát a megadott helyi transzferekkel. A további programokra külön kérjen árat."
+   "q": "Mennyibe kerülnek a transzferek?",
+   "a": "Személyenként US$217 a négy szakaszra: Volcano Travel La Fortunába (US$44-tól), a Green Road tavi átkelése (US$45 08:00-kor, US$50 14:00-kor), az Easy Ride Monteverdéből Manuel Antonióba (US$69) és az Easy Ride vissza az SJO-ra (US$59). A [közlekedési útmutató](costa-rica/transport-costa-rica) a busszal és a bérautóval hasonlítja össze őket."
   },
   {
-   "q": "Milyen repülőjegyárat adjak hozzá?",
-   "a": "Olyan retúrjeggyel számoljon az SJO repülőtérre, amely mindkét reptéri közös transzferre elegendő időt hagy. A londoni ár egy hosszabb tavaszi útra szolgál összehasonlításul."
+   "q": "Mennyibe kerülnek a nemzeti parkok?",
+   "a": "Az Arenal Vulkán Nemzeti Park a nem lakos felnőttektől US$15-t plusz 13% áfát, US$16,95-t kér, a bejáratnál kártyával fizetve. A Manuel Antonio külföldi felnőttnek US$18,08, a SINAC-on keresztül online foglalva; kedden zárva tart. A La Fortuna-i vízesés, amelyet egy helyi egyesület üzemeltet, a külföldi látogatóktól US$20-t kér."
+  },
+  {
+   "q": "A hétnapos út sokkal olcsóbb?",
+   "a": "Igen. A három Manuel Antonio-i éjszaka nélkül, és a 7. napon Monteverdéből az SJO-ra visszatérve személyenként kb. US$950 szerény szinten, US$1260 közepes szinten vagy US$2050 kényelmes szinten, két főre szobamegosztással."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "La Fortuna",
-   "note": "Öt éjszaka, december 3–8. Mindhárom árkategóriában ketten osztoznak egy Superior szobán, reggelivel."
+   "name": "San José",
+   "note": "1. éjszaka, a központtól nyugatra, a La Fortunába induló 08:00-s transzferhez.",
+   "hotels": [
+    {
+     "note": "A szerény szint San José-i éjszakája, a reggeli feltüntetve.",
+     "rate": "Kb. US$91 éjszakánként a KAYAK-on (a szálloda átlagos hétköznapi éjszakai ára), 2026. december 2."
+    },
+    {
+     "note": "A közepes szint San José-i éjszakája, a La Sabana parkja közelében.",
+     "rate": "Kb. US$143 éjszakánként a KAYAK-on (a szálloda átlagos hétköznapi éjszakai ára), 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint San José-i éjszakája, egy felújított házban, saját étteremmel.",
+     "rate": "Kb. US$212 éjszakánként a KAYAK-on (a szálloda átlagos hétköznapi éjszakai ára), 2026. december 2."
+    }
+   ]
   },
   {
-   "name": "Santa Elena",
-   "note": "Öt éjszaka, december 8–13. A Standard és Superior szoba, valamint a Honeymoon Cabin ára reggelivel és adóval értendő."
+   "name": "La Fortuna",
+   "note": "2–4. éjszaka, az Arenal parkhoz és a vízeséshez.",
+   "hotels": [
+    {
+     "note": "A szerény szint három éjszakája, a város központjában.",
+     "rate": "Kb. US$87 éjszakánként a KAYAK-on (a szálloda átlagos hétköznapi éjszakai ára), 2026. december 2."
+    },
+    {
+     "note": "A közepes szint három éjszakája, a városban, reggelivel.",
+     "rate": "Kb. US$115 éjszakánként a KAYAK-on (a szálloda átlagos hétköznapi éjszakai ára), 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint három éjszakája, termálfürdővel és kilátással a vulkánra.",
+     "rate": "Kb. US$420 éjszakánként a KAYAK-on (a szálloda átlagos hétköznapi éjszakai ára), 2026. december 2."
+    }
+   ]
+  },
+  {
+   "name": "Santa Elena (Monteverde)",
+   "note": "5–6. éjszaka, a felhőerdei délelőtthöz és az éjszakai sétához.",
+   "hotels": [
+    {
+     "note": "A szerény szint két éjszakája, a város központjában, reggelivel.",
+     "rate": "Kb. US$57 éjszakánként a KAYAK-on (a szálloda átlagos hétköznapi éjszakai ára), 2026. december 2."
+    },
+    {
+     "note": "A közepes szint két éjszakája, kertek között, a főúttól egy háztömbnyire.",
+     "rate": "Két főre US$176 éjszakánként egy Standard szobáért főszezonban (US$166 alacsony szezonban), reggelivel és 13% adóval, a szálloda saját oldalán, 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint két éjszakája, spával és büféreggelivel.",
+     "rate": "Kb. US$256 éjszakánként a KAYAK-on (a szálloda átlagos hétköznapi éjszakai ára), 2026. december 2."
+    }
+   ]
+  },
+  {
+   "name": "Manuel Antonio",
+   "note": "7–9. éjszaka, a nemzeti parkhoz és a tengerparthoz.",
+   "hotels": [
+    {
+     "note": "A szerény szint három éjszakája, a hegyi úton, medencével.",
+     "rate": "Kb. US$80 éjszakánként a KAYAK-on (a szálloda átlagos hétköznapi éjszakai ára), 2026. december 2."
+    },
+    {
+     "note": "A közepes szint három éjszakája, Efficiency szoba konyhával.",
+     "rate": "US$174 plusz 13% adó éjszakánként egy Efficiency szobáért, 2027. január 3. és április 30. között (US$128 plusz adó 2026. december 24-ig), a szálloda saját oldalán, 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint három éjszakája, a park feletti dombon.",
+     "rate": "Kb. US$397 éjszakánként a KAYAK-on (a szálloda átlagos hétköznapi éjszakai ára), 2026. december 2."
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Hotel Magic Mountain · közvetlen foglalás két főre",
-   "supports": "A Superior szoba december 3–8-i akciós ára, reggeli, lemondási feltételek és 13% adó."
-  },
-  {
    "label": "Arco Iris Lodge · szobaárak",
-   "supports": "Standard és Superior szobák, valamint a Honeymoon Cabin főszezoni ára két főre, reggelivel és adóval."
+   "supports": "A Standard szoba főszezoni ára két főre, a 13% adót tartalmazó díjakkal."
   },
   {
-   "label": "Rain Forest Café · La Fortuna-i étlap",
-   "supports": "Ebéd- és vacsoraételek, italok és a külön feltüntetett felszolgálási díj."
+   "label": "Rain Forest Café · La Fortuna étlap",
+   "supports": "Reggelik, ebédidős casado itallal, rizs- és halételek, italok; a 10% szervizdíj nincs benne."
   },
   {
-   "label": "Parrillero Monteverde · étlap",
-   "supports": "Saláták, szendvicsek, hús- és halételek, italok, az árban foglalt forgalmi adóval."
+   "label": "Parrillero Monteverde · étterem étlapja",
+   "supports": "Saláták, hal- és tonhalételek, gyümölcsitalok, üdítők és bor, forgalmi adóval."
   },
   {
-   "label": "Volcano Travel · az SJO repülőtérről La Fortunába",
-   "supports": "A közös transzfer indulásai, felnőtt indulóára és a találkozás feltételei."
+   "label": "Volcano Travel · SJO – La Fortuna",
+   "supports": "Megosztott indulások San José városából és az SJO-ról, felnőtt viteldíj US$44-tól, menetidő és poggyászkeret."
   },
   {
    "label": "Green Road · átkelés az Arenal-tavon",
-   "supports": "Reggeli és délutáni közös transzferek személyenkénti díja, menetideje, szálláskörzetei és kötelező díjai."
+   "supports": "A megosztott 08:00-s és 14:00-s viteldíjak személyenként, menetidő és a benne foglalt kötelező díjak."
   },
   {
    "label": "Easy Ride · Monteverdéből",
-   "supports": "Santa Elena–SJO indulás, a viteldíj elszámolási egysége és a hozzávetőleges menetidő."
+   "supports": "Monteverde – Manuel Antonio és SJO: indulások, viteldíjak és menetidők."
   },
   {
-   "label": "ARESEP · hagyományos taxik díjai",
-   "supports": "A hagyományos szedánok alap-, kilométer- és várakozási díja 2026. október 27-től."
+   "label": "ARESEP · rendes taxidíjak",
+   "supports": "Piros szedán taxik: ₡870 alapdíj és kilométerenként ₡870, 2026. október 27-től érvényben; a taxióra a maximális viteldíj."
   },
   {
-   "label": "Arenal Ecological Park · belépő és vezetett séta",
-   "supports": "A vezetett séta szolgáltatásai, az adó és a transzfer körzete."
+   "label": "Saily · Costa Rica eSIM-csomagok",
+   "supports": "30 napos Costa Rica-i adatcsomagok és árak."
   },
   {
-   "label": "El Tigre Waterfalls · túrák és szállodai transzfer",
-   "supports": "A Big Hike alapára és adói, a táv, az étkezés és a külső szolgáltató szállodai transzfere."
+   "label": "Banco General · történelmi árfolyamtáblázat",
+   "supports": "A BCCR referencia-vételi árfolyama 2026. december 1-jén."
   },
   {
-   "label": "Saily · Costa Rica-i eSIM-csomagok",
-   "supports": "A 30 napos csomagok adatkerete és ára."
+   "label": "Costa Rica-i Turisztikai Hivatal · Arenal-tervezés",
+   "supports": "Az Arenal Vulkán Nemzeti Park belépődíja nem lakos felnőttek számára áfa nélkül, és a nyitvatartás."
   },
   {
-   "label": "Banco General · korábbi árfolyamok",
-   "supports": "A BCCR 2026. november 29-i vételi referenciaárfolyama."
+   "label": "Európai Központi Bank · euró referencia-árfolyamok",
+   "supports": "USD és GBP egy euróra 2026. december 1-jén."
   },
   {
-   "label": "Európai Központi Bank · november 27-i referenciaárfolyamok",
-   "supports": "Egy euró értéke fontban (GBP) és amerikai dollárban (USD) 2026. november 27-én."
+   "label": "Hotel Costa Verde · Efficiency szoba",
+   "supports": "Efficiency szoba: két franciaágy, konyha, valamint a 2026-os és 2027-es szezonális díjak plusz 13%."
   },
   {
-   "label": "Iberia · Londonból a Costa Rica-i San Joséba",
-   "supports": "A meghirdetett SJO-retúrjegy és a hozzá tartozó tavaszi időpontok."
+   "label": "KAYAK · Hotel Cacts",
+   "supports": "Átlagos hétköznapi éjszakai ár, cím a Paseo Colóntól északra, és ingyenes reggeli."
   },
   {
-   "label": "Costa Rica-i Turisztikai Hivatal · Arenal úttervezés",
-   "supports": "A külön látogatható nemzeti park felnőtt belépője áfa nélkül."
+   "label": "KAYAK · Parque del Lago Boutique Hotel",
+   "supports": "Átlagos hétköznapi éjszakai ár, cím és ingyenes reggeli."
   },
   {
-   "label": "Ministerio de Hacienda · Turisztikai áfa",
-   "supports": "13% áfa 2023 júliusától a bejegyzett turisztikai szolgáltatásoknál."
+   "label": "KAYAK · Hotel Grano de Oro",
+   "supports": "Átlagos hétköznapi éjszakai ár és cím."
   },
   {
-   "label": "Brit külügyminisztérium · Costa Rica-i közbiztonság",
-   "supports": "Őserdei területre tapasztalt helyi vezetővel érdemes belépni."
+   "label": "KAYAK · San Bosco Inn",
+   "supports": "Átlagos hétköznapi éjszakai ár és cím a Banco Nacionaltól északra."
   },
   {
-   "label": "Francia Európa-ügyi és Külügyminisztérium · Costa Rica-i biztonsági tanácsok",
-   "supports": "Akkreditált vezető esőerdei és vulkántúrákhoz."
+   "label": "KAYAK · Hotel Arenal Rabfer",
+   "supports": "Átlagos hétköznapi éjszakai ár."
+  },
+  {
+   "label": "KAYAK · Arenal Manoa Resort & Hot Springs",
+   "supports": "Átlagos hétköznapi éjszakai ár, ingyenes reggeli büfé, és a La Fortunától 7 km-re lévő fekvés."
+  },
+  {
+   "label": "KAYAK · Pensión Santa Elena",
+   "supports": "Átlagos hétköznapi éjszakai ár."
+  },
+  {
+   "label": "KAYAK · Hotel & Spa Poco a Poco",
+   "supports": "Átlagos hétköznapi éjszakai ár, ingyenes büféreggeli, és cím a Ranariótól keletre."
+  },
+  {
+   "label": "KAYAK · Hotel Las Tres Banderas",
+   "supports": "Átlagos hétköznapi éjszakai ár és cím a Manuel Antonióba vezető úton."
+  },
+  {
+   "label": "KAYAK · Sí Como No Resort & Wildlife Refuge",
+   "supports": "Átlagos hétköznapi éjszakai ár és cím, 4 km-re a parkhoz vezető úton."
+  },
+  {
+   "label": "KAYAK · londoni járatok San Joséba",
+   "supports": "Tipikus oda-vissza jegyár-tartomány (£674–918 2026. december 2-án olvasva), a British Airways közvetlen járatai a Heathrow-ról és azok időtartama, valamint az átszállással közlekedő légitársaságok."
+  },
+  {
+   "label": "Costa Rica-i Turisztikai Hivatal · az Északi-síkság útmutatója",
+   "supports": "A 142-es út 17 km-en át, és a 2 km-es lehajtó az Arenal park bejáratához."
+  },
+  {
+   "label": "ADIFORT · a La Fortuna-i vízesés kérdései",
+   "supports": "A külföldi látogatók belépődíja és a vízeséshez vezető taxi ára."
+  },
+  {
+   "label": "Costa Rica-i Turisztikai Hivatal · a Santa Elena-i rezervátum",
+   "supports": "Távolság Santa Elena városától."
+  },
+  {
+   "label": "Reserva Bosque Nuboso Santa Elena · díjak",
+   "supports": "Önálló és vezetett belépődíjak felnőtteknek, 2026-ban érvényesek."
+  },
+  {
+   "label": "Reserva Santa Elena · Selvaverde étterem",
+   "supports": "A casado és a gyümölcsturmix ára, és a nyitvatartás."
+  },
+  {
+   "label": "Monteverde Conservation League · Bajo del Tigre",
+   "supports": "Az éjszakai séta díja adó nélkül, kétfős minimum és a szállodai fuvar ára."
+  },
+  {
+   "label": "Monteverde Cloud Forest Preserve · látogatás",
+   "supports": "Időpontos látogatások a Látogatóközpontból."
+  },
+  {
+   "label": "Easy Ride · Manuel Antonio – SJO",
+   "supports": "Indulások, viteldíj és menetidő az SJO-ra."
+  },
+  {
+   "label": "La Casona Los Rodríguez · étlap",
+   "supports": "Casado gyümölcsitallal; az árak az áfát és a szervizdíjat tartalmazzák."
+  },
+  {
+   "label": "Don Rufino · étlap",
+   "supports": "Főételek és sör, szervizdíjjal és adóval együtt."
+  },
+  {
+   "label": "Monteverde Brewing Company · étlap",
+   "supports": "Patacones, szendvicsek, saláták, hamburgerek, turmixok és sör, adóval együtt."
+  },
+  {
+   "label": "Mimosítico · étlap",
+   "supports": "Reggelik, casadók, garnélás rizs, ceviche, halak és italok, adó nélkül."
+  },
+  {
+   "label": "Ronny's Place · étlap",
+   "supports": "Levesek, cevichék, grillezett tonhal és egészben sült vörös sügér, plusz 13% adó és 10% szervizdíj."
+  },
+  {
+   "label": "Nuestra Tierra · étlap",
+   "supports": "Cevichék, patacones és halételek, az árak adó nélkül."
+  },
+  {
+   "label": "Franco · étlap",
+   "supports": "A desayuno típico ára és a Nunciatura-i fiók."
+  },
+  {
+   "label": "Costa Rica-i Turisztikai Hivatal · utazási tippek",
+   "supports": "13% áfa és 10% szervizdíj az éttermekben; a US$29 kiutazási adó."
+  },
+  {
+   "label": "Egyesült Királyság FCDO · belépési követelmények",
+   "supports": "US$29 kiutazási adó, általában a jegy árában."
+  },
+  {
+   "label": "Costa Rica-i Turisztikai Hivatal · Arenal látogatói kérdések",
+   "supports": "Jegyek a park bejáratánál, csak hitel- vagy betéti kártyával."
+  },
+  {
+   "label": "Costa Rica-i jogi információs rendszer · a Manuel Antonio nyitvatartási napjai",
+   "supports": "Hétfőn nyitva, kedden zárva 2021. április 1-jétől."
+  },
+  {
+   "label": "Easy Ride · SJO Airport Express",
+   "supports": "Egy útra US$49, legfeljebb négy főre, az SJO és egy San José-i szálloda között."
+  },
+  {
+   "label": "Costa Rica-i Turisztikai Hivatal · Manuel Antonio kérdések",
+   "supports": "Külföldi felnőtt belépődíja és csak online jegyek."
+  },
+  {
+   "label": "Hotel Arenal Rabfer · fekvés és szobák",
+   "supports": "Cím a Calle 468-on, és reggeli minden díjban."
+  },
+  {
+   "label": "Pensión Santa Elena",
+   "supports": "Fekvés a Banco Nacional mellett, reggelivel."
+  },
+  {
+   "label": "ARESEP · szabályozott buszjegyárak (nyílt adatok jegyzéke)",
+   "supports": "653-as járat, Quepos–Playas de Manuel Antonio, ₡420 rendes viteldíj, 2026. október 28-tól érvényben."
+  },
+  {
+   "label": "Costa Rica-i Turisztikai Hivatal · Arenal Vulkán Nemzeti Park",
+   "supports": "A 142-es út 17 km-en át, majd 2 km a park bejáratáig."
+  },
+  {
+   "label": "Paradise Hot Springs · napijegyek és árak",
+   "supports": "2026-os díjak: Classic Day Pass US$47 felnőttnek, Day Pass + Meal US$81 (ebéd 12:30-tól 15:30-ig vagy vacsora 17:30-tól 20:30-ig az Azaliában), belépés 11:00-tól 21:00-ig, törölköző és szekrény benne. Ezek a díjak 2026. december 15-ig érvényesek."
+  },
+  {
+   "label": "Paradise Hot Springs",
+   "supports": "Fekvés La Fortuna parkjától 4,8 km-re északnyugatra."
+  },
+  {
+   "label": "ARESEP · repülőtéri taxidíjak",
+   "supports": "Repülőtéri (narancssárga) szedán taxik: ₡750 alapdíj és kilométerenként ₡750, 2026. október 27-től érvényben."
+  },
+  {
+   "label": "Parque del Lago Boutique Hotel",
+   "supports": "Ingyenes transzfer az SJO-ról a szállodába, 04:00 és 22:00 között, legalább 36 órával az érkezés előtt lefoglalva."
+  },
+  {
+   "label": "Arenal Manoa Hot Springs Resort · termálfürdő",
+   "supports": "Két termálfürdő-terület a szálloda területén, a vendégei számára."
+  },
+  {
+   "label": "Místico Park · önálló séta",
+   "supports": "Önálló séta délután US$28-tól plusz adó (reggel US$32); időpontok 30 percenként 06:00-tól 15:50-ig; szállítás La Fortuna belvárosából és a közeli szállodákból."
+  },
+  {
+   "label": "Ministerio de Hacienda · áfa",
+   "supports": "13%-os áfakulcs, a Místico adóval együtt számított árához használva."
   }
  ],
  "airport": {
   "name": "Juan Santamaría nemzetközi repülőtér",
-  "onward": "A kisbusz vagy a szálloda által kijelölt reptéri felvételi pontot használja."
+  "onward": "Az Easy Ride privát autója, vagy közepes szinten a Parque del Lago ingyenes transzferje a San José-i szállodákba az 1. napon; az Easy Ride megosztott transzferje Manuel Antonióból vissza az SJO-ra a 10. napon."
  },
  "photos": {
   "costa-rica-trip-cost-1": {
-   "alt": "Szobor az aranyozott előcsarnokban, két magas, függönyös ajtónyílás között",
+   "alt": "Szobor egy aranyozott előcsarnokban, magas, függönyös ajtók között",
    "caption": "A San José-i Teatro Nacional előcsarnoka."
   },
   "costa-rica-trip-cost-2": {
-   "alt": "A Museo del Jade domború betűs felirata a múzeum külső falán",
-   "caption": "A San José-i Museo del Jade."
+   "alt": "Domború Museo del Jade felirat a múzeum külső falán",
+   "caption": "A Museo del Jade San Joséban."
   },
   "costa-rica-trip-cost-3": {
-   "alt": "Piros és sárga őrölt fűszerek tárolói egy kirakat mögött",
-   "caption": "Fűszerpult a San José-i Mercado Central piacon."
+   "alt": "Piros és sárga őrölt fűszerek tárolói egy bolt kirakata mögött",
+   "caption": "Fűszerpult a San José-i Mercado Centralban."
   },
   "costa-rica-trip-cost-4": {
-   "alt": "Szélturbinák sora az Arenal-tó párás dombjai fölött",
-   "caption": "Szélturbinák az Arenal-tó közeli hegygerincen."
+   "alt": "Szélturbinák sora ködös dombok felett az Arenal-tónál",
+   "caption": "Szélturbinák egy gerincen az Arenal-tó közelében."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

@@ -1,230 +1,376 @@
 {
  "lang": "hu",
  "source": "chile-trip-cost",
- "sourceModifiedAt": "2026-11-29",
- "name": "Chilei utazás költségei",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Chilei utazás költsége",
  "province": "Chile",
- "title": "Mennyibe kerül egy 10 napos chilei utazás? Santiago és Atacama árai",
- "description": "Állítson össze kétfős, kilenc éjszakás Santiago–San Pedro költségvetést helyi viteldíjakból, szoba- és étkezési árakból, az ár nélküli tételeket is mutatva.",
- "searchIntent": "Állítson össze kétfős, kilenc éjszakás Santiago–San Pedro költségvetést helyi viteldíjakból, szoba- és étkezési árakból, az ár nélküli tételeket is mutatva.",
- "intro": "Tervezzen öt santiagói és négy San Pedro-i éjszakára. A santiagói repülőtér és a város között négyszer fog utazni, a calamai repülőtér és San Pedro között pedig kétszer.",
- "answer": "Tíz napra közepes kategóriában körülbelül CLP 932 000-et tervezzen személyenként, vagy CLP 1 864 000-et kettőjüknek. Két, szobán osztozó személynek a takarékos változat körülbelül CLP 1 577 000, a komfortos pedig körülbelül CLP 3 104 000. Mindegyik modell két belföldi repülőutat és 10%-os tartalékot tartalmaz. A nemzetközi oda-vissza jegyet a saját időpontjaira számolja hozzá.",
- "duration": "10 nap (9 éjszaka)",
- "base": "Santiago 4 éjszaka, San Pedro 4, Santiago 1",
- "season": "Válasszon dátumot, mielőtt a járatok árát megnézi",
- "stayText": "A szobák elosztása a Santiagóból San Pedróba és vissza tartó kilenc éjszakát követi. A komfort kategória a sivatagi szállást változtatja meg.",
+ "title": "Mennyibe kerül egy 10 napos chilei utazás? Santiago és Atacama kettőre",
+ "description": "Santiago és San Pedro de Atacama kettőre, szobákkal, járatokkal, túrákkal: személyenként kb. 890 000 CLP szűkösen, 1 250 000 középkategóriában, 2 970 000 kényelemben.",
+ "searchIntent": "Mennyibe kerül egy 10 napos chilei utazás: teljes költségvetés Santiagóra és San Pedro de Atacamára szűkös, közép- és kényelmi szinten, szállodai szobákkal, belföldi járatokkal, sivatagi túrákkal, étkezéssel, SIM-kártyával és a londoni repülőjeggyel.",
+ "intro": "A klasszikus első chilei utazás, a [tíznapos útitervünk](chile/chile-10-days), a fővárost a sivataggal párosítja: négy éjszaka Santiagóban, repülés északra Calamába, négy éjszaka San Pedro de Atacama oázisvárosában és egy utolsó éjszaka Santiagóban a hazarepülés előtt. Ez az útmutató ezt az útvonalat három szinten árazza, egy szobát megosztó két személyre, a 2026. decemberi, a déli félteke nyarának kezdetén érvényes hétköznapi éjszakai árakon, a végén a londoni repülőjeggyel.",
+ "answer": "Tíz nap Chilében körülbelül **890 000 CLP személyenként szűkösen**, **1 250 000 CLP középkategóriában** vagy **2 970 000 CLP kényelemben**, egy szobát megosztó két személyre, a nemzetközi repülőjegy nélkül. Ez fedezi a kilenc éjszakát (négyet Santiago Lastarria negyedében, négyet San Pedro de Atacamában, egyet ismét Santiagóban), minden étkezést, a Calama-járatokat csomaggal, három–öt sivatagi túrát parkbelépőkkel és 10%-os tartalékot. A szobák nélkül ez személyenként körülbelül 640 000, 840 000 vagy 980 000 CLP. Két ár alakítja a sivatagi napokat: a közös Calama–San Pedro transzfer oda-vissza 34 000 CLP személyenként, az El Tatio gejzírtúra pedig 45 000 CLP plusz 15 000 CLP belépő. Először a Calama-járatokat és a négy San Pedro-i éjszakát foglalja le, azután a transzfert. Egy londoni oda-vissza jegy személyenként körülbelül 900–1300 GBP-vel növeli.",
+ "duration": "10 nap, 9 éjszaka: 4 Santiagóban, 4 San Pedro de Atacamában és még 1 Santiagóban.",
+ "base": "Santiago (Lastarria és Bellas Artes, a Cerro Santa Lucía mellett) és San Pedro de Atacama, oda-vissza repülőjáratokkal Santiago és Calama között.",
+ "season": "2026. decemberi hétköznapi éjszakákra árazva, a déli félteke nyarának kezdetén.",
+ "cta": "Válassza ki a szintjét, majd foglalja le együtt a Santiago–Calama járatokat és a négy San Pedro-i éjszakát, azután a calamai transzfert.",
+ "stayText": "Foglalja le ezeket a szobákat itt: {places}, a saját dátumaira; a fenti összesítések az ő áraikat használják.",
  "keywords": [
-  "Chilei utazás költségei",
-  "Chilei utazás",
-  "Santiago 4 éjszaka, San Pedro 4, Santiago 1"
+  "chilei utazás költsége",
+  "chilei költségvetés",
+  "mennyibe kerül Chile",
+  "Chile 10 nap költség",
+  "San Pedro de Atacama költségvetés",
+  "santiagói utazás napi költségvetés"
  ],
  "sections": [
   {
-   "title": "Öt éjszaka Santiagóban, négy San Pedróban",
+   "title": "Az összesítések",
    "paragraphs": [
-    "Két felnőtt oszt meg egy szobát. A santiagói tartózkodás négy éjszaka az elején és egy a végén. A Hostal Forestal a kiinduló árait személyenként jelöli: CLP 25 000 fejenként egy közös fürdőszobás kétszemélyes szobában vagy CLP 32 000 fejenként saját fürdőszobás szobában, reggelivel. A hostel 19%-os áfamentességet ad azoknak a nem rezidens külföldi turistáknak, akik amerikai dollárban fizetnek, és felmutatják a Tarjeta Única Migratoriát. Ezek a szobaköltségek két jogosult vendégre vonatkoznak.",
-    "San Pedróban a Terracota kétszemélyes szobája CLP 60 000 szobánként, adóval és reggelivel. A Hotel Cumbres a két külön ágyas superior twin szobát USD 280-tól hirdeti szobánként és éjszakánként, reggelivel. Az USD-ben megadott ára áfamentes azoknak a nem rezidens külföldi vendégeknek, akik 60 napnál nem régebbi belépési dokumentumot mutatnak be. A központi bank 2026. november 27-i, dolláronként CLP 1037,91-es referenciaárfolyamán ez körülbelül CLP 290 615 szobánként és éjszakánként. Az Ön fizetési árfolyama eltérhet. Mielőtt ezekre a kiinduló árakra támaszkodna, a szobához és mindkét járathoz ugyanazt a négy dátumot válassza.",
-    "A [tíznapos útvonal](chile/chile-10-days) bemutatja, mely éjszakákat kell lefoglalni Calama két oldalán."
+    "Minden szint tíz földi napra szól, teljes költséggel, egy kétágyas szobát megosztó két személyre:",
+    "| Szint | Személyenként, körülbelül | Kettőre, körülbelül | Ebből a szobák, kettőre |\n| --- | ---: | ---: | ---: |\n| Szűkös | 890 000 CLP (660 GBP) | 1 770 000 CLP (1310 GBP) | 490 000 CLP |\n| Középkategória | 1 250 000 CLP (930 GBP) | 2 510 000 CLP (1860 GBP) | 837 000 CLP |\n| Kényelem | 2 970 000 CLP (2210 GBP) | 5 950 000 CLP (4410 GBP) | 3 984 000 CLP |",
+    "Az összesítések fedezik a kilenc éjszakát, a napi háromszori étkezést, a Calama-járatokat fejenként egy csomaggal, a repülőtéri buszokat és a metrójegyeket, a calamai transzfert, a prekolumbián múzeumot és Neruda házát, a La Chasconát, az egyes szintek sivatagi túráit parkbelépőkkel, fejenként egy Entel-csomagot és egy 10%-os tartalékot nasikra, borravalóra, esti taxikra és kis belépőkre, amelyet a szobák kivételével mindenre ráadtunk.",
+    "A Banco Central de Chile 2026. december 1-jei árfolyamán váltunk át (1 USD = 1034,97 CLP, 1 GBP = 1348,32 CLP), az összegeket pedig 10 000 CLP-re és 10 GBP-re kerekítjük. Tíz napra elosztva ez a szobával együtt személyenként körülbelül 89 000, 125 000 vagy 297 000 CLP naponta, nélküle 64 000, 84 000 vagy 98 000 CLP. A szobák minden szinten a legnagyobb költség, és egy San Pedro-i szoba éjszakánként 10–55%-kal többe kerül, mint a santiagói szoba ugyanazon a szinten; a szobák után az étkezés és a sivatagi túrák kerülnek a legtöbbe.",
+    "A [hétnapos útvonal](chile/chile-7-days), négy santiagói éjszaka két valparaísói éjszaka körül, FlixBusszal egy útra 3999 CLP-től, személyenként körülbelül 360 000 CLP szűkösen, 570 000 CLP középkategóriában vagy 1 300 000 CLP kényelemben. Ebben ugyanazok a santiagói szobák szerepelnek; két éjszaka a Hotel Ecomusicban (57 000 CLP a saját oldalán), a Gran Hotel Gervasoniban (körülbelül 87 000 CLP) vagy a Hotel Casa Higuerasban (körülbelül 215 000 CLP); az egyes szintek santiagói étkezési költségvetése az öt santiagói napra; a két múzeum és Neruda valparaísói háza, a La Sebastiana (11 000 CLP); valamint a SIM-kártya és a tartalék. A két valparaísói napon az étkezést a kikötő saját étlapjain árazzuk, tenger gyümölcsei ebéddel a Restaurant Caleta Portalesben és vacsorával a Café Turriban a Cerro Concepción-on: szűkösen személyenként körülbelül 21 400 CLP naponta (sült hekk 11 400 CLP és a nap levese 10 000 CLP), középkategóriában 44 650 CLP (machas a la parmesana 18 150 CLP, majd pastel de jaiba 19 500 CLP, egy pisco sourral 7000 CLP) vagy kényelemben 56 950 CLP, ebédhez egy sörrel és vacsorához egy pohár Sauvignon Blanc-nal kiegészítve."
    ]
   },
   {
-   "title": "A modellekben közös utazási és belépési költségek",
+   "title": "Az utazás, amelyet ezek a költségvetések fedeznek",
    "paragraphs": [
-    "A LATAM a Santiago–Calama útvonalat CLP 45 980-tól hirdeti. A Calama–Santiago útvonal CLP 22 990-től indul. A megosztott Transfer Pampa oda-vissza jegy személyenként CLP 34 000. Ehhez a viteldíjhoz 06:25-kor vagy később, de 21:15 előtt szálljon le Calamában. Minden utazó két Centropuerto repülőtéri oda-vissza jegyet vesz CLP 4300 darabonként. Hat csúcsidős metróút egyenként CLP 895. Minden felnőtt érintéses Visa vagy Mastercard kártyával léphet be a metróba. A közlekedés személyenként CLP 116 940, a poggyászdíjak és egy esetleges magántranszfer nélkül.",
-    "A kolumbusz előtti múzeum külföldi felnőtt alapbelépője CLP 12 000. Az Atacama Salt Flat a Valle de la Luna-kirándulását CLP 35 000-ért hirdeti. Számítson még CLP 10 800-ra a CONAF általános belépőjére. Ezt a költséget hagyja el, ha a túra tartalmazza a belépőt. A Sincro Atacama a Laguna Cejart CLP 40 000-ért hirdeti, plusz CLP 21 000 belépővel. Ez a három látogatás személyenként CLP 118 800."
+    "Két felnőtt követi a [Chile 10 nap alatt](chile/chile-10-days) útvonalat. Az 1–4. nap Santiagóban telik, Lastarriában és Bellas Artesben alszanak, a Museo Chileno de Arte Precolombinóval, a Cerro San Cristóbalal és a La Chascona házzal. Kanada azt tanácsolja, hogy sötétedés után kerülje a sétát Lastarriában és Bellavistában, ezért vacsora után taxival vagy alkalmazásos fuvarral menjen vissza. Az 5. napon Calamába repül, és körülbelül 1 óra 15 percet utazik San Pedróba. A 6. nap a Valle de la Luna, egy délutáni túra 14:30-tól 18:30-ig, a kényelmi szint pedig utána csillagászati estét is hozzáad. A 7. nap szűkösen a Laguna Cejar, a másik két szinten pedig az egésznapos Piedras Rojas és magas lagúnák túra, 07:00-tól 16:00-ig. A 8. nap az El Tatio hajnalban, 04:30-tól 11:00-ig; középkategóriában és kényelemben a Laguna Cejar tölti ki aznap délutánt, 14:00-tól 18:30-ig. A 9. napon visszarepül Santiagóba egy utolsó éjszakára, a 10. nap pedig a hazarepülés.",
+    "A szobák a [hol szálljon meg útmutatónk](chile/where-to-stay-chile) kiválasztottjai, szintenként egy: a Hostal Forestal és a Hostal Terracota a saját áraikon, a másik négy a KAYAK átlagos hétköznapi éjszakai árán, 1 USD = 1034,97 CLP árfolyamon átszámítva. A reggeli a másik öt szállásnál benne van; a The Singularnál kérdezze meg, hogy az Ön díja tartalmazza-e.",
+    "A Hostal Terracota ára tartalmazza az adót, a KAYAK összesítései pedig a becsült helyi adókat és díjakat, így az átlagai Chile 19%-os áfájával számított árak. Az adóhivatal (SII) szabálya szerint a Chilén kívül élő külföldi turista, aki egy bejegyzett szállodának külföldi pénznemben fizet, nem fizet áfát a szobára, a Forestal pedig azoknak a vendégeknek alkalmazza, akik amerikai dollárban fizetnek, és megmutatják a Tarjeta Única Migratoriát (TUM), a turistakártyát, amelyet a PDI ad Önnek a határellenőrzésnél. Így fizetve az itt áfás áron szereplő szoba körülbelül 16%-kal olcsóbb. A [pénzügyi útmutató](chile/money-chile) a kártyákról és a készpénzről szól.",
+    "A Santiago–Calama járatokat a SKY Airline díjnaptárán árazzuk a Basic díjra. Minden dátumpárnak saját ára van. A szűkös szint személyenként 83 980 CLP-t használ, a SKY oda-vissza jegyét, amely 2026. december 16-án, szerdán indul és 2026. december 20-án, vasárnap tér vissza, négy éjszaka különbséggel, mint ez az útvonal. A Basic díj csak egy kis kézitáskát tartalmaz; az első 23 kg-os csomag a foglaláskor hozzáadva járatonként 22 USD-től kapható. A LATAM is repüli az útvonalat."
    ]
   },
   {
-   "title": "Étkezések és apró kiadások",
+   "title": "Szűkös: kettőre körülbelül 1 770 000 CLP",
    "paragraphs": [
-    "Az érkezés napja ebéddel kezdődik. A reggeli az első szállodai éjszaka utáni reggeltől jár. Naponta két megvásárolt étkezéssel számoljon: hat nap Santiagóban és négy San Pedróban. A providenciai Gennarosban a kis chorrillana CLP 9900, a lomito italiano CLP 9990, a csirke körettel CLP 12 700, a lomo a lo pobre pedig CLP 15 950. A San Pedro-i Restaurante Licancaburban egy szendvics vagy spagetti CLP 9500, a zöldséges csirke CLP 13 500, a lomo a lo pobre CLP 17 500. Ezek napi költési példák; menet közben válasszon más ételeket.",
-    "Utazónként számoljon naponta CLP 4700-zal Santiagóban, a Gennaros palackozott sörére mérve, valamint naponta CLP 2500-zal San Pedróban, a Licancabur 500 ml-es vízének árával: ez az út során CLP 38 200. Tervezzen egy Entel CLP 5000-es előre fizetett csomagot, amelyen a takarékos változatban ketten osztoznak, a többi változatban pedig személyenként egyet. Ez beszélgetési időt és adatforgalmat vásárol. Ha Entel SIM-kártyára van szüksége, annak vételárát külön számolja hozzá. Az aktiváláshoz személyazonosság-ellenőrzés szükséges; külföldi látogatók útlevelet vagy nemzeti személyazonosító okmányt használhatnak."
+    "Ez a szint egy lastarriai hostalt jelent közös fürdőszobával, egy egyszerű vendégházat San Pedróban, menüs ebédeket és bártálakat, valamint három közös sivatagi túrát."
+   ],
+   "bullets": [
+    "**Szobák, 490 000 CLP.** Öt éjszaka a Hostal Forestalban, Coronel Santiago Bueras 122., Lastarria, közös fürdőszobás kétágyas szobában személyenként 25 000 CLP-ért éjszakánként (kettőre 50 000 CLP), reggelivel, a hostal saját oldalán. Négy éjszaka a Hostal Terracotában, Tocopilla 517., San Pedro, ahol a kétágyas szoba 60 000 CLP adóval és reggelivel.",
+    "**Étkezés, körülbelül 406 000 CLP.** Santiagóban fejenként körülbelül 16 600 CLP naponta: egy hétköznapi házias tál, például pollo al mango (6700 CLP) a La Table de Romuban, Avenida Providencia 2550., a metró 1-es vonalán néhány megállóra Lastarriától keletre, és egy kis chorrillana, sült krumpli steak alatt, hagymával és tükörtojással (9900 CLP) a Gennarosban, Dr. Pedro Lautaro Ferrer 3181. San Pedróban körülbelül 25 900 CLP naponta: egy Barros Luco szendvics (9500 CLP) és egy 500 ml-es víz (2500 CLP) a Restaurante Licancaburban, a Hotel Diego de Almagróban a Toconao 460. alatt, valamint egy cazuela, a chilei hús- és zöldséges leves (13 900 CLP) a La Casonában, Caracoles 195.",
+    "**Közlekedés, körülbelül 359 000 CLP.** A SKY oda-vissza jegye Calamába 83 980 CLP személyenként és egy 23 kg-os csomag mindkét irányban (44 USD személyenként, körülbelül 45 500 CLP), két Centropuerto repülőtéri oda-vissza jegy fejenként 4300 CLP-ért, fejenként nyolc metrójegy a csúcsidei 895 CLP díjon és a Transfer Pampa oda-vissza jegye 34 000 CLP személyenként.",
+    "**Látnivalók és túrák, körülbelül 390 000 CLP.** A prekolumbián múzeum (12 000 CLP) és a La Chascona (11 000 CLP) fejenként, valamint a Sincro Atacama Valle de la Luna (40 000 CLP plusz 10 800 CLP belépő), Laguna Cejar (40 000 CLP plusz 21 000 CLP belépő) és El Tatio (45 000 CLP plusz 15 000 CLP belépő) túrái.",
+    "**SIM-kártya, 10 000 CLP.** Egy Entel előre fizetett csomag 10 GB-tal és 250 perccel, fejenként 5000 CLP-ért.",
+    "**Tartalék, körülbelül 116 000 CLP.**"
    ]
   },
   {
-   "title": "Takarékos · CLP 788 458 személyenként tíz napra",
+   "title": "Középkategória: kettőre körülbelül 2 510 000 CLP",
    "paragraphs": [
-    "Közös fürdőszoba Santiagóban, saját fürdőszobás kétszemélyes szoba San Pedróban. Santiagóban a kis chorrillanának és a lomitónak megfelelő ételeket egye, San Pedróban két CLP 9500-as étkezést. Menjen el a két sivatagi kirándulásra, és a másik napot hagyja rugalmasan.",
-    "Kettőjüknek: szobák CLP 490 000, étkezések CLP 390 680, közlekedés CLP 233 880, múzeum és kirándulások CLP 237 600, italok és mobil CLP 81 400. Részösszeg CLP 1 433 560. A 10%-os tartalék CLP 143 356-ot tesz hozzá, így a végösszeg kettőjüknek CLP 1 576 916, azaz fejenként CLP 788 458."
+    "Ez a szint reggelit tartalmazó háromcsillagos szállodákat jelent, egy medencét San Pedróban, minden este egy ülős vacsorát egy itallal, és egy negyedik sivatagi túrát a magas lagúnákhoz."
+   ],
+   "bullets": [
+    "**Szobák, 837 000 CLP.** Öt éjszaka az Altiplanico Bellas Artesben, egy háromcsillagos szállodában a Santo Domingo 526. alatt, büféreggelivel, éjszakánként körülbelül 89 000 CLP-ért (86 USD). Négy éjszaka a Hotel Casa Algarrobóban, Calle Algarrobos 225., San Pedro főterétől körülbelül 800 méterre, kültéri medencével és reggelivel, körülbelül 98 000 CLP-ért (95 USD).",
+    "**Étkezés, körülbelül 554 000 CLP.** Santiagóban fejenként körülbelül 25 800 CLP naponta: sütőben sült bordák (7200 CLP) a La Table de Romuban ebédre, majd grillezett csirkemell körettel (12 700 CLP) és egy pisco sour (5900 CLP) a Gennarosban. San Pedróban körülbelül 32 900 CLP naponta: egy szendvics a Licancaburban ebédre, majd egy csirke supreme körettel (17 900 CLP) és egy Kunstmann Torobayo sör (5500 CLP) a La Casonában. A Piedras Rojas-napon az ebéd a túra része.",
+    "**Közlekedés, körülbelül 359 000 CLP.** Ugyanazok a járatok, csomagok, buszok és transzfer.",
+    "**Látnivalók és túrák, körülbelül 597 000 CLP.** Ugyanazok a múzeumok és három túra, a Laguna Cejarral az El Tatio utáni délutánon, valamint a Sincro Atacama egésznapos Piedras Rojas és altiplánói lagúnák túrája a 7. napon (75 000 CLP plusz 28 800 CLP belépő, reggeli és ebéd benne van).",
+    "**SIM-kártya, 10 000 CLP.**",
+    "**Tartalék, körülbelül 152 000 CLP.**"
    ]
   },
   {
-   "title": "Közepes kategória · CLP 931 788 személyenként tíz napra",
+   "title": "Kényelem: kettőre körülbelül 5 950 000 CLP",
    "paragraphs": [
-    "Saját fürdőszoba mindkét bázison. Naponta egy szendvicset és egy csirkés tálat számoljon. Ha a magasság engedi, adja hozzá az El Tatiót CLP 45 000-ért plusz CLP 15 000 belépővel.",
-    "Kettőjüknek: szobák CLP 560 000, étkezések CLP 456 280, közlekedés CLP 233 880, múzeum és kirándulások CLP 357 600, italok és mobil CLP 86 400. Részösszeg CLP 1 694 160. A 10%-os tartalék CLP 169 416-ot tesz hozzá, így a végösszeg kettőjüknek CLP 1 863 576, azaz fejenként CLP 931 788."
+    "Ez a szint egy ötcsillagos szállodát jelent Lastarriában, egy 21 szobás szállodát San Pedro főterénél, grillezett steaket borral és egy csillagászati estét a sivatagi ég alatt."
+   ],
+   "bullets": [
+    "**Szobák, 3 984 000 CLP.** Öt éjszaka a The Singular Santiagóban, Merced 294., egy ötcsillagos szállodában kültéri medencével, szaunával és tetőteraszzal, éjszakánként körülbelül 356 000 CLP-ért (344 USD). Négy éjszaka a Hotel Terrantaiban, Tocopilla 411., medencével és büféreggelivel, körülbelül 551 000 CLP-ért (532 USD).",
+    "**Étkezés, körülbelül 749 000 CLP.** Santiagóban fejenként körülbelül 34 300 CLP naponta: menüs ebéd a La Table de Romuban, majd lomo a lo pobre sült krumplival és tükörtojással (15 950 CLP), egy pisco sour és fél üveg Frida Kahlo carmenère (10 500 CLP az üveg) a Gennarosban. San Pedróban körülbelül 46 400 CLP naponta: lomo saltado (17 000 CLP) a Licancaburban ebédre, majd grillezett rib-eye, lomo vetado (22 900 CLP), egy pisco sourral (6500 CLP) a La Casonában.",
+    "**Közlekedés, körülbelül 359 000 CLP.** Ugyanazok a járatok, csomagok, buszok és transzfer.",
+    "**Látnivalók és túrák, körülbelül 667 000 CLP.** A középkategória négy túrája és az Atacama Salt Flat csillagászati estéje a 6. napon (35 000 CLP személyenként, szállítással, vezetővel és távcsövekkel).",
+    "**SIM-kártya, 10 000 CLP.**",
+    "**Tartalék, körülbelül 178 000 CLP.**"
    ]
   },
   {
-   "title": "Komfort · CLP 1 552 177 személyenként tíz napra",
+   "title": "Egy nap minden szinten",
    "paragraphs": [
-    "Tartsa meg a santiagói saját fürdőszobás kétszemélyes szobát, San Pedróban pedig váltson a Cumbres egyik szobájára. Mindkét városban csirkének és steaknek megfelelő ételekkel számoljon. A reggeli benne van a Cumbres árában és a Sincro El Tatio-kirándulásán. Számolja bele az El Tatiót és egy CLP 35 000-es vezetett csillagászati estét.",
-    "Kettőjüknek: szobák CLP 1 482 460, étkezések CLP 591 800, közlekedés CLP 233 880, múzeum és kirándulások CLP 427 600, italok és mobil CLP 86 400. Részösszeg CLP 2 822 140. A 10%-os tartalék CLP 282 214-et tesz hozzá, így a végösszeg kettőjüknek CLP 3 104 354, azaz fejenként CLP 1 552 177.",
-    "A Cumbres az érkezés előtt 14 nappal terheli meg a tartózkodás árát. A bejelentkezéskor számoljon USD 200-ral a négyéjszakás garanciára, amelyet a kijelentkezéskor az esetleges extrák levonása után visszafizetnek."
+    "A 7. nap személyenként, az aznapi szoba felével és a tartalékkal mindenre: a Laguna Cejar szűkösen, a Piedras Rojas túra a másik két szinten."
+   ],
+   "bullets": [
+    "**Szűkös, körülbelül 126 000 CLP.** A Laguna Cejar túra belépővel (61 000 CLP) és a nap étkezése a Licancaburban és a La Casonában (25 900 CLP) 86 900 CLP-t tesz ki, a tartalékkal körülbelül 95 600 CLP-t; a Terracota szoba fele (30 000 CLP) körülbelül 126 000 CLP-re viszi.",
+    "**Középkategória, körülbelül 189 000 CLP.** A Piedras Rojas és lagúnák túra belépővel (103 800 CLP) és egy vacsora sörrel a La Casonában (23 400 CLP) 127 200 CLP-t tesz ki, a tartalékkal körülbelül 139 900 CLP-t; a Casa Algarrobo szoba fele (körülbelül 49 000 CLP) körülbelül 189 000 CLP-re viszi.",
+    "**Kényelem, körülbelül 422 000 CLP.** Ugyanaz a túra és egy steakvacsora pisco sourral a La Casonában (29 400 CLP) 133 200 CLP-t tesz ki, a tartalékkal körülbelül 146 500 CLP-t; a Terrantai szoba fele (körülbelül 275 500 CLP) körülbelül 422 000 CLP-re viszi."
    ]
   },
   {
-   "title": "A nemzetközi viteldíj és a személyes extrák",
+   "title": "A járatok és az összeg a repülőjeggyel",
    "paragraphs": [
-    "Az összegek a chilei kilenc éjszakát és tíz utazási napot fedik. Az Iberia egy London–Santiago oda-vissza jegyet GBP 852-től mutatott 2027. március 10-től 26-ig, ami hosszabb út. Ezen a kiinduló áron egy kétfős, közepes kategóriájú út körülbelül CLP 1 864 000-be kerülne Chilében, plusz GBP 1704 a londoni járatokra. A kilenc éjszakás oda-vissza jegyet külön árazza, a kívánt utazási osztállyal, átszállásokkal és poggyásszal. Az utazási biztosítás, a szükség szerinti vízum, a fizetési díjak, minden további adó és a lefoglalt viteldíjon kívüli poggyász személyes extrák."
+    "A KAYAK-on a Londonból Santiagóba tartó oda-vissza jegy jellemzően 904–1276 GBP, a legutóbbi jegyek az Avianca, az Air Canada, a LATAM és az Iberia járatain 829 GBP-től, általában egy átszállással. A British Airways közvetlenül repül a Heathrow-ról körülbelül 14 óra 35 perc alatt. Számoljon személyenként körülbelül **900–1300 GBP**-vel. Az összesítésekhez hozzáadva az utazás ennyibe kerül:",
+    "| Szint | Személyenként, GBP | Kettőre, GBP |\n| --- | ---: | ---: |\n| Szűkös | 1560–1960 | 3110–3910 |\n| Középkategória | 1830–2230 | 3660–4460 |\n| Kényelem | 3110–3510 | 6210–7010 |",
+    "A Calama-járatokat és a San Pedro-i szobákat foglalja le együtt, mert a sivatagi éjszakák a járatok időpontjaitól függenek. A Transfer Pampa közös furgonjai 06:25-től 21:15 előttig várják az érkezőket; ezeken az órákon kívül csak magán transzfer közlekedik. A [közlekedési útmutató](chile/transport-chile) a repülőtéri buszmegállókról és a calamai útról szól."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Mit tartalmaz a közepes kategória végösszege?",
-   "a": "Kilenc szobaéjszakát, étkezést, belföldi légi és szárazföldi közlekedést, a múzeumot és három sivatagi kirándulást, italokat, mobil adatforgalmat és 10%-os tartalékot. A nemzetközi járatok és a személyes extrák külön tételek."
+   "q": "Mennyibe kerül egy 10 napos chilei utazás?",
+   "a": "Egy szobát megosztó két személyre személyenként körülbelül 890 000 CLP szűkösen (660 GBP), 1 250 000 CLP középkategóriában (930 GBP) vagy 2 970 000 CLP kényelemben (2210 GBP), teljes költséggel tíz napra. Egy londoni oda-vissza jegy személyenként körülbelül 900–1300 GBP-vel növeli."
   },
   {
-   "q": "Miért van négy santiagói repülőtéri utazás?",
-   "a": "Külföldről érkezik, elindul Calamába, visszatér Calamából, és elhagyja Chilét."
+   "q": "Mennyi költségvetéssel számoljak naponta Chilében?",
+   "a": "A Santiago és Atacama útvonalon személyenként körülbelül 89 000 CLP naponta szűkösen, 125 000 CLP középkategóriában és 297 000 CLP kényelemben a szobával együtt, vagy 64 000, 84 000 és 98 000 CLP nélküle."
   },
   {
-   "q": "A santiagói hostel szobánként számláz?",
-   "a": "A díjszabása kifejezetten kimondja, hogy az árak személyenként értendők. Mindkét vendéget beleszámítják, a Terracota szobaárával ellentétben."
+   "q": "Benne vannak a szállodai szobák az összesítésekben?",
+   "a": "Igen. A kilenc éjszakát a hol szálljon meg útmutató Lastarriára és San Pedróra szóló kiválasztottjainak áraival számoltuk: kettőre 490 000 CLP szűkösen, 837 000 CLP középkategóriában és 3 984 000 CLP kényelemben. A nem rezidens turisták, akik egy bejegyzett szállodának amerikai dollárban fizetnek, nem fizetnek rá áfát."
   },
   {
-   "q": "A londoni viteldíj fedezi a kilenc chilei éjszakát?",
-   "a": "A példa 2027. március 10-től 26-ig szól. Az útiterv dátumaira külön nézze meg az árat."
+   "q": "Tartalmazzák a San Pedro-i túrák árai a parkbelépőket?",
+   "a": "A főárban nem. A Sincro Atacama minden belépőt a túrával együtt szed be: 10 800 CLP a Valle de la Lunáért, 21 000 CLP a Laguna Cejarért, 15 000 CLP az El Tatióért és 28 800 CLP a Piedras Rojasért és a lagúnákért. Az itteni összesítések tartalmazzák őket."
+  },
+  {
+   "q": "Mennyibe kerül a repülőjegy Santiagóból Calamába?",
+   "a": "A dátumoktól függ: a SKY minden dátumpárt külön árazza. A szűkös szint a Basic oda-vissza jegyét használja 83 980 CLP-ért, oda és vissza 2026. december 16–20-ra, plusz 22 USD járatonként egy 23 kg-os csomagért."
+  },
+  {
+   "q": "Drága San Pedro de Atacama?",
+   "a": "Drágább Santiagónál. A középkategóriás szoba ott körülbelül 98 000 CLP éjszakánként, szemben a santiagói körülbelül 89 000 CLP-vel, a kényelmi szoba pedig körülbelül 551 000 CLP, szemben a 356 000 CLP-vel; egy túra belépővel 50 800–103 800 CLP. A [San Pedro útmutató](chile/san-pedro-de-atacama) segít kiválasztani, melyik túrákat tartsa meg."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "Hostal Forestal",
-   "note": "Válassza ki azt a kétszemélyes szobát, amelyiknek a fürdőszobai megoldása megfelel Önnek. A hostel reggelit és 24 órás recepciót hirdet."
+   "name": "Santiago (Lastarria és Bellas Artes)",
+   "note": "Az 1–4. és a 9. éjszaka.",
+   "hotels": [
+    {
+     "note": "A szűkös szint santiagói éjszakái. Egy lastarriai hostal 24 órás recepcióval és vendégkonyhával.",
+     "rate": "50 000 CLP éjszakánként kettőre egy közös fürdőszobás kétágyas szobában (személyenként 25 000 CLP), reggeli benne van, a hostal saját oldalán, 2026. december 2."
+    },
+    {
+     "note": "A középkategória santiagói éjszakái. Egy háromcsillagos szálloda a Cerro Santa Lucía melletti Bellas Artes utcáiban.",
+     "rate": "Körülbelül 89 000 CLP (86 USD) hétköznapi éjszakánként, a KAYAK átlagos hétköznapi éjszakai ára erre a szállodára, 2026. december 2."
+    },
+    {
+     "note": "A kényelmi szint santiagói éjszakái. Egy ötcsillagos lastarriai szálloda kültéri medencével, szaunával és tetőteraszzal.",
+     "rate": "Körülbelül 356 000 CLP (344 USD) hétköznapi éjszakánként, a KAYAK átlagos hétköznapi éjszakai ára erre a szállodára, 2026. december 2."
+    }
+   ]
   },
   {
-   "name": "Hostal Terracota",
-   "note": "A reggeli és az adó benne van a közzétett kétszemélyes szobaárban."
-  },
-  {
-   "name": "Hostal Forestal",
-   "note": "Válassza ki azt a kétszemélyes szobát, amelyiknek a fürdőszobai megoldása megfelel Önnek. A hostel reggelit és 24 órás recepciót hirdet."
+   "name": "San Pedro de Atacama",
+   "note": "Az 5–8. éjszaka.",
+   "hotels": [
+    {
+     "note": "A szűkös szint sivatagi éjszakái. Egy egyszerű hostal, amelynek közzétett kétágyas szobaára tartalmazza az adót és a reggelit.",
+     "rate": "60 000 CLP (58 USD) éjszakánként egy kétágyas szobáért, az adóval és a reggelivel együtt, a hostal saját oldalán, 2026. december 2."
+    },
+    {
+     "note": "A középkategória sivatagi éjszakái. A főtértől körülbelül 800 méterre, kültéri medencével és 24 órás recepcióval.",
+     "rate": "Körülbelül 98 000 CLP (95 USD) hétköznapi éjszakánként, a KAYAK átlagos hétköznapi éjszakai ára erre a szállodára, 2026. december 2."
+    },
+    {
+     "note": "A kényelmi szint sivatagi éjszakái. Egy 21 szobás szálloda a főtér közelében medencével, büféreggelivel és segítséggel a túrákhoz.",
+     "rate": "Körülbelül 551 000 CLP (532 USD) hétköznapi éjszakánként, a KAYAK átlagos hétköznapi éjszakai ára erre a szállodára, 2026. december 2."
+    }
+   ]
   }
  ],
  "sources": [
   {
    "label": "Hostal Terracota · Szobaárak és reggeli",
-   "supports": "CLP 60 000 kétszemélyes szoba, ágykonfiguráció, adók és reggeli."
+   "supports": "60 000 CLP kétágyas szoba az adóval együtt; reggeli, takarítás és wifi benne van; Tocopilla 517. cím."
   },
   {
-   "label": "Centropuerto · A reptéri busz megállói",
-   "supports": "A reptéri busz megállói, gyakoriság, irányonkénti utazási időbecslések és nyitott jegyek árai."
+   "label": "Centropuerto · Repülőtéri megállók",
+   "supports": "2500 CLP egy útra és 4300 CLP oda-vissza, nappal 7–10 percenként indulások, 90 napos nyitott jegy, megállók a metró 1-es vonala mellett."
   },
   {
-   "label": "Red Movilidad · Felnőtt buszjegy, valamint időfüggő metró- és Tren Nos-árak és az átszállási feltételek",
-   "supports": "Felnőtt buszjegy, valamint időfüggő metró- és Tren Nos-árak és az átszállási feltételek."
+   "label": "Red Movilidad · Felnőtt buszjegy, valamint az időszaktól függő metró- és Tren Nos-árak és az integrációs feltételek",
+   "supports": "Felnőtt buszjegy, valamint az időszaktól függő metró- és Tren Nos-árak és az integrációs feltételek."
   },
   {
-   "label": "LATAM Chile · Santiago–Calama kiinduló viteldíj chilei pesóban",
-   "supports": "Santiago–Calama kiinduló viteldíj chilei pesóban."
+   "label": "Banco Central de Chile · A megfigyelt peso–dollár piaci referenciasor",
+   "supports": "A megfigyelt peso–dollár piaci referenciasor."
   },
   {
-   "label": "LATAM Chile · Calama–Santiago kiinduló viteldíj chilei pesóban",
-   "supports": "Calama–Santiago kiinduló viteldíj chilei pesóban."
-  },
-  {
-   "label": "Banco Central de Chile · Megfigyelt peso–dollár piaci referencia-idősor",
-   "supports": "Megfigyelt peso–dollár piaci referencia-idősor."
-  },
-  {
-   "label": "Iberia · Tájékoztató jellegű London–Santiago oda-vissza ajánlatok és utazási dátumaik",
-   "supports": "Tájékoztató jellegű London–Santiago oda-vissza ajánlatok és utazási dátumaik."
-  },
-  {
-   "label": "Museo Chileno de Arte Precolombino · Külföldi felnőttek belépője és kedvezmények",
-   "supports": "Külföldi felnőttek belépője és kedvezmények."
+   "label": "Museo Chileno de Arte Precolombino · Külföldi felnőtt belépő és kedvezmények",
+   "supports": "12 000 CLP külföldi turistáknak, keddtől vasárnapig; hétfőn és a kötelező munkaszüneti napokon zárva."
   },
   {
    "label": "Entel Chile · Előre fizetett mobilajánlatok",
-   "supports": "Előre fizetett mobilajánlatok."
+   "supports": "10 GB-os és 250 perces előre fizetett csomag 5000 CLP-ért."
   },
   {
-   "label": "Gennaros · providenciai étlap",
-   "supports": "A providenciai étlap, menüajánlatok és feltüntetett árak."
+   "label": "Gennaros · Providenciai étlap",
+   "supports": "Étlapi árak áfával: kis chorrillana 9900 CLP, csirkemell körettel 12 700 CLP, lomo a lo pobre 15 950 CLP, pisco sour 5900 CLP, Frida Kahlo carmenère 10 500 CLP üvegenként; Dr. Pedro Lautaro Ferrer 3181., Providencia."
   },
   {
    "label": "Chile Travel · San Pedro",
-   "supports": "San Pedro, sósíkságok, gejzírek és a Calama felé vezető közúti kapcsolat."
+   "supports": "San Pedro, sósivatagok, gejzírek és a calamai úti összeköttetés."
   },
   {
-   "label": "Hostal Forestal · Coronel Santiago Bueras cím és 24 órás többnyelvű recepció",
-   "supports": "Coronel Santiago Bueras cím és 24 órás többnyelvű recepció."
+   "label": "Transfer Pampa · A Calama–San Pedro közös transzfer egy útra és oda-vissza árai személyenként",
+   "supports": "17 900 CLP egy útra és 34 000 CLP oda-vissza személyenként; körülbelül 1 óra 15 perc; közös szolgáltatás a 06:25-től 21:15 előtt érkezőknek, azon kívül csak magán; a foglalást a járat ellenőrzése után erősítik meg."
   },
   {
-   "label": "Hostal Forestal · Éjszakánkénti személyenkénti kiinduló árak",
-   "supports": "Éjszakánkénti személyenkénti kiinduló árak, reggeli, közös vagy saját fürdőszoba és az adófeltételek."
+   "label": "CONAF · Valle de la Luna elővételi jegy",
+   "supports": "Valle de la Luna elővételi jegy, általános díj és a Los Flamencos rezervátum szektorai."
   },
   {
-   "label": "Transfer Pampa · Calama–San Pedro megosztott transzfer egyirányú és oda-vissza árai személyenként",
-   "supports": "Calama–San Pedro megosztott transzfer egyirányú és oda-vissza árai személyenként."
+   "label": "DA Hoteles · Restaurante Licancabur · A közzétett San Pedro-i étterem étlapja az egyes szendvicsek és főételek árával",
+   "supports": "A Restaurante Licancabur a Hotel Diego de Almagro San Pedro de Atacamában: Barros Luco 9500 CLP, lomo saltado 17 000 CLP, 500 ml víz 2500 CLP."
   },
   {
-   "label": "CONAF · Valle de la Luna elővételes jegy",
-   "supports": "Valle de la Luna elővételes jegy, az általános díj és a Los Flamencos rezervátum szektorai."
-  },
-  {
-   "label": "DA Hoteles · Restaurante Licancabur · Egy San Pedro-i étterem közzétett étlapja a szendvicsek és főételek egyenkénti árával",
-   "supports": "Egy San Pedro-i étterem közzétett étlapja a szendvicsek és főételek egyenkénti árával."
-  },
-  {
-   "label": "Hotel Cumbres San Pedro · Két külön ágyas superior twin szoba USD 280-tól saját teraszszal",
-   "supports": "Két külön ágyas superior twin szoba USD 280-tól saját teraszszal."
-  },
-  {
-   "label": "Atacama Salt Flat · A Valle de la Luna-kirándulás közzétett ára és útvonala",
-   "supports": "A Valle de la Luna-kirándulás közzétett ára és útvonala."
-  },
-  {
-   "label": "Sincro Atacama · Túraár és külön fizetendő El Tatio-belépő",
-   "supports": "Túraár és külön fizetendő El Tatio-belépő."
+   "label": "Sincro Atacama · A túra ára és a külön felszámított El Tatio belépő",
+   "supports": "El Tatio túra 45 000 CLP plusz 15 000 CLP belépő, amelyet a túrával együtt szednek; körülbelül 6 óra 30 perc; szállítás, vezető és reggeli; indul és visszaér 04:30–11:00."
   },
   {
    "label": "Atacama Salt Flat · Csillagászati kirándulás",
-   "supports": "Csillagászati kirándulás, ár, időtartam és az árban foglalt szolgáltatások."
+   "supports": "Csillagászati túra 35 000 CLP, körülbelül 2,5–3 óra, szállítás, vezető, távcsövek és kávészünet; az időjárás és a holdfény függvényében."
   },
   {
-   "label": "Sincro Atacama · Laguna Cejar-kirándulás díja",
-   "supports": "Laguna Cejar-kirándulás díja, külön beszedett belépő és hozzávetőleges időtartam."
+   "label": "Sincro Atacama · Laguna Cejar kirándulási díj",
+   "supports": "Laguna Cejar túra 40 000 CLP plusz 21 000 CLP belépő, amelyet a túrával együtt szednek; körülbelül 4 óra 30 perc; indul és visszaér 14:00–18:30."
   },
   {
-   "label": "Red Movilidad · Érintéses kártyák a felnőtt vasúti viteldíjakhoz",
-   "supports": "Fizetés Visa vagy Mastercard kártyával a santiagói metrón és a Tren Nos vonatain, a külföldön kibocsátott kártyákat is beleértve."
-  },
-  {
-   "label": "Hoteles Cumbres · Szobaárak, reggeli és áfa",
-   "supports": "Szobánkénti és éjszakánkénti ár reggelivel, a nem rezidensekre vonatkozó USD- és áfafeltételek, valamint a San Pedro-i foglalási feltételek."
-  },
-  {
-   "label": "Cumbres San Pedro · Fizetés és garancia",
-   "supports": "A kártyaterhelés napja és a bejelentkezéskor kért, később visszatérített garancia szobánként és éjszakánként."
+   "label": "Red Movilidad · Érintés nélküli kártyák a felnőtt vasúti viteldíjakhoz",
+   "supports": "Fizetés Visa vagy Mastercard kártyával a santiagói metrón és a Tren Nosnál, a külföldön kiadott kártyákkal is."
   },
   {
    "label": "Entel · Előre fizetett SIM aktiválása",
-   "supports": "Fizikai SIM-szám, biometrikus személyazonosság-ellenőrzés, valamint útlevél vagy nemzeti személyazonosító külföldi látogatóknak."
+   "supports": "Fizikai SIM-szám, biometrikus személyazonosság-ellenőrzés, valamint útlevél vagy nemzeti személyi igazolvány a külföldi látogatóknak."
   },
   {
    "label": "Hostal Terracota · Saját fürdőszobák",
-   "supports": "A hostel szobáiban saját fürdőszobát ír le."
+   "supports": "A hostal a szobáiban saját fürdőszobákat ír le."
+  },
+  {
+   "label": "Banco Central de Chile · Napi mutatók",
+   "supports": "A megfigyelt dollár 1034,97 CLP és az euró 1125,21 CLP."
+  },
+  {
+   "label": "SKY Airline · Santiago–Calama díjak",
+   "supports": "Basic díjú oda-vissza jegy 83 980 CLP 2026. december 16–20-ra (2026. december 2-i leolvasás); minden dátumpár külön árazva; a Basic díj csak kézitáskával; az előző 48 órában begyűjtött díjak."
+  },
+  {
+   "label": "SKY Airline · Termék-árlista",
+   "supports": "Belföldi első 23 kg-os feladott csomag 22 USD-től foglaláskor és 39 USD a repülőtéren."
+  },
+  {
+   "label": "SII · Áfa és szállodai szolgáltatások külföldi turistáknak",
+   "supports": "A Chilében lakcímmel vagy tartózkodási hellyel nem rendelkező külföldi turisták által külföldi pénznemben fizetett szállás az SII-nél bejegyzett szállodákban exportnak számít."
+  },
+  {
+   "label": "La Table de Romu · Hétköznapi étlap",
+   "supports": "Avenida Providencia 2550., hétfőtől péntekig ebéd, napi tálak 6700 CLP (pollo al mango) és 7200 CLP (costillar al horno)."
+  },
+  {
+   "label": "La Casona · Étlap",
+   "supports": "San Pedro de Atacama: cazuela 13 900 CLP, csirke supreme körettel 17 900 CLP, lomo vetado 22 900 CLP, Kunstmann Torobayo 5500 CLP, pisco sour 6500 CLP."
+  },
+  {
+   "label": "La Casona · Cím",
+   "supports": "Caracoles 195., San Pedro de Atacama."
+  },
+  {
+   "label": "Sincro Atacama · Valle de la Luna túra",
+   "supports": "Túra 40 000 CLP plusz 10 800 CLP belépő, amelyet a túrával együtt szednek; körülbelül 4 óra; indul és visszaér 14:30–18:30."
+  },
+  {
+   "label": "Sincro Atacama · Piedras Rojas és altiplánói lagúnák",
+   "supports": "Egésznapos túra 75 000 CLP plusz 28 800 CLP belépő, amelyet a túrával együtt szednek; körülbelül 9 óra; szállítás, vezető, reggeli és ebéd; indul és visszaér 07:00–16:00."
+  },
+  {
+   "label": "Fundación Pablo Neruda · Látogatói információk",
+   "supports": "Általános belépő 11 000 CLP a házmúzeumokba, a santiagói La Chascona és a valparaísói La Sebastiana házba."
+  },
+  {
+   "label": "KAYAK · Londonból Santiagóba tartó járatok",
+   "supports": "Jellemző oda-vissza jegy 904–1276 GBP, legolcsóbb oda-vissza jegy 829 GBP, legutóbbi jegyek az Avianca, az Air Canada, a LATAM és az Iberia járatain, átszállás Madridban, Bogotában és São Paulóban, a British Airways közvetlen járata körülbelül 14 óra 35 perc alatt."
+  },
+  {
+   "label": "Banco Central de Chile · Külföldi valuták pesóban",
+   "supports": "A font sterling 1348,32 CLP a külföldi valuták napi listáján."
+  },
+  {
+   "label": "Hostal Forestal · Szobaárak, reggeli és áfamentesség",
+   "supports": "Közös fürdőszobás kétágyas szoba 25 000 CLP-től, az árak személyenkéntiek, reggeli benne van, áfamentesség a nem rezidens külföldi turistáknak, akik amerikai dollárban fizetnek a TUM-mal."
+  },
+  {
+   "label": "Hostal Forestal · Cím",
+   "supports": "Coronel Santiago Bueras 122., Lastarria."
+  },
+  {
+   "label": "KAYAK · Altiplanico Bellas Artes",
+   "supports": "Santo Domingo 526., három csillag, ingyenes büféreggeli, átlagos hétköznapi éjszakai ár 86 USD; az összegek a becsült helyi adókat és díjakat tartalmazzák."
+  },
+  {
+   "label": "KAYAK · The Singular Santiago",
+   "supports": "Merced 294., öt csillag, kültéri medence, szauna, tetőterasz, átlagos hétköznapi éjszakai ár 344 USD."
+  },
+  {
+   "label": "KAYAK · Hotel Casa Algarrobo",
+   "supports": "Calle Algarrobos 225., ingyenes reggeli, kültéri medence, átlagos hétköznapi éjszakai ár 95 USD."
+  },
+  {
+   "label": "Hotel Casa Algarrobo · Elhelyezkedés",
+   "supports": "800 méterre San Pedro de Atacama főterétől és templomától."
+  },
+  {
+   "label": "KAYAK · Hotel Terrantai",
+   "supports": "Calle Tocopilla 411., 21 szoba, kültéri medence, ingyenes büféreggeli, átlagos hétköznapi éjszakai ár 532 USD."
+  },
+  {
+   "label": "DA Hoteles · Hotel Diego de Almagro San Pedro de Atacama",
+   "supports": "Toconao 460., San Pedro de Atacama; a szálloda étterme és étlapja."
+  },
+  {
+   "label": "Kanada kormánya · Utazási tanács Chiléről",
+   "supports": "Sötétedés után kerülje a sétát Bellavista és Barrio Lastarria negyedekben."
+  },
+  {
+   "label": "FlixBus · Santiago–Valparaíso",
+   "supports": "Díjak 3999 CLP-től."
+  },
+  {
+   "label": "FlixBus · Valparaíso–Santiago",
+   "supports": "Díjak 3999 CLP-től."
+  },
+  {
+   "label": "Hotel Ecomusic · Árak",
+   "supports": "Standard szoba 57 000 CLP."
+  },
+  {
+   "label": "KAYAK · Gran Hotel Gervasoni",
+   "supports": "Átlagos hétköznapi éjszakai ár 84 USD."
+  },
+  {
+   "label": "KAYAK · Hotel Casa Higueras",
+   "supports": "Átlagos hétköznapi éjszakai ár 208 USD."
+  },
+  {
+   "label": "SERMIG · Ideiglenes tartózkodás és a PDI által kiállított TUM",
+   "supports": "A Tarjeta Única Migratoriát (TUM) a Policía de Investigaciones (PDI) adja a belépéskor, és rögzíti az engedélyezett tartózkodást."
+  },
+  {
+   "label": "Restaurant Caleta Portales · Étlap",
+   "supports": "Machas a la parmesana 18 150 CLP; merluza austral frita 11 400 CLP; Kunstmann 6500 CLP."
+  },
+  {
+   "label": "Café Turri · Étlap",
+   "supports": "Templeman 147., Cerro Concepción; pastel de jaiba 19 500 CLP; crema del día 10 000 CLP; pisco sour tradicional 7000 CLP; egy pohár Sauvignon Blanc 5800 CLP."
   }
  ],
  "airport": {
   "name": "Arturo Merino Benítez nemzetközi repülőtér",
-  "onward": "A Centropuerto összeköti a repülőteret Pajaritosszal és Repúblicával."
+  "onward": "A Centropuerto összeköti a repülőteret Pajaritosszal és a Repúblicával."
  },
  "photos": {
   "chile-trip-cost-1": {
-   "alt": "Halvány ásványi képződmények a Valle de la Lunán",
-   "caption": "Halvány ásványi képződmények a Valle de la Lunán."
+   "alt": "Halvány ásványi képződmények a Valle de la Lunában",
+   "caption": "Halvány ásványi képződmények a Valle de la Lunában."
   },
   "chile-trip-cost-2": {
-   "alt": "A santiagói kolumbusz előtti művészeti múzeum külseje",
-   "caption": "A santiagói kolumbusz előtti művészeti múzeum külseje."
+   "alt": "A santiagói prekolumbián művészeti múzeum külseje",
+   "caption": "A santiagói prekolumbián művészeti múzeum külseje."
   },
   "chile-trip-cost-3": {
-   "alt": "A santiagói Mercado Central előtti utca",
-   "caption": "A santiagói Mercado Central előtti utca."
+   "alt": "Az utca a santiagói Mercado Central előtt",
+   "caption": "Az utca a santiagói Mercado Central előtt."
   },
   "chile-trip-cost-4": {
    "alt": "Fák árnyékolják a Plaza de Armast San Pedro de Atacamában",
@@ -233,9 +379,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
