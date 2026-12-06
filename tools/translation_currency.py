@@ -45,7 +45,7 @@ NON_MONEY_UNIT = re.compile(r'\s*(?:%|(?:km|cm|mm|m|kg|g|hours?|heures?|horas?|o
     r'Stunden?|horas?|Jahr(?:e[ns]?)?|jährig\w*|Tage?[ns]?|ans?|ann[oi]|años?|år(?:ig\w*)?|'
     r'jaar|jaren|jarig\w*|vuosi|vuotta|vuoden|[-\u2010-\u2011]?vuotia\w*|'
     r'rok(?:u|y)?|lat(?:a)?|let|let[ýáéí]\w*|anos?|év(?:es\w*|ig|nél)?|ani|'
-    r'oz|ml|GB|MB|Go|Mo|Gt|Mt|lit\w*|week\w*|viik\w*|gram\w*|kil[oó]m\w*|quil[oó]m\w*|'
+    r'oz|ml|GB|MB|Go|Mo|Gt|Mt|persone|personas|pessoas|personen|personer|persons?|people|osób|osoby|os\.|lit\w*|week\w*|viik\w*|gram\w*|kil[oó]m\w*|quil[oó]m\w*|'
     r'minu\w*|de\s+minu\w*|perc\w*|ór(?:a|á)\w*|vendég\w*|felnőtt\w*|gyermek\w*|tunt\w*|'
     r'odotusminu\w*|matkustaj\w*|passengers?|slices?|pieces?)\b)', re.I)
 SIZE_UNIT = re.compile(r'\s*(?:[-\u2010-\u2014](?:size|koko\w*)\b|(?:cm|kg|mm|g|gram\w*|km|minu\w*)\b)', re.I)
@@ -310,7 +310,7 @@ def _non_money(number, text, lang):
         return True
     if _month_before(lang).search(before):
         return True
-    if re.search(r'\b(?:Level|Terminal|Line|Gates?|portes?|puertas?|Ausg(?:ang|änge(?:n)?)|utgang(?:er)?|Platform|buss?|autobus(?:u)?|autocarro|Phase|Fase|Faza|Fazele|aged|age|Routes?|Rutas?|Rutes?|Strecke|Highway|Autobahn|Ruta|days?|Tag|dag|dzień|dnia|dia|día|jour|giorno|ziua|nap|päivä)\s*\Z', before, re.I):
+    if re.search(r'\b(?:Level|Terminal|Line|Gates?|portes?|puertas?|Ausg(?:ang|änge(?:n)?)|utgang(?:er)?|Platform|buss?|autobus(?:u)?|autocarro|Phase|Fase|Faza|Fazele|aged|age|Routes?|Rutas?|Rutes?|Strecke|Highway|Autobahn|Ruta)\s*\Z', before, re.I):
         return True
     # A gate range immediately before a fare is still location information:
     # "between Gates 4 and 7, THB 50" / "entre les portes 4 et 7, THB 50".
@@ -360,14 +360,24 @@ def _non_money(number, text, lang):
         if not currency or re.match(r'[\s*+]*\d', following[currency.end():]):
             return True
     # "ARS 80,000 over 13, ARS 40,000 ages 4-12": the 13 is an age limit when another priced item follows.
-    if re.search(r'\b(?:over|under|above|below|über|unter|ab|powyżej|poniżej|od|acima\s+de|abaixo\s+de|a\s+partir\s+de|'
+    if re.search(r'\b(?:up\s+to|at\s+most|maximum|max\.?|bis\s+zu|fino\s+a|massimo\s+di|over|under|above|below|über|unter|ab|powyżej|poniżej|od|acima\s+de|abaixo\s+de|a\s+partir\s+de|'
                  r'mais\s+de|menos\s+de|oltre|sopra|sotto|più\s+di|meno\s+di|plus\s+de|moins\s+de|boven|onder|'
                  r'yli|alle|över|under|over|nad|pod|felett|alatt|peste|sub|más\s+de|menos\s+de)\s*\Z', before, re.I):
-        following = re.match(r'\s*[,;]?\s*', after)
+        following = re.match(r'\s*[,;]?\s*(?:(?:and|or|und|oder|e|o|y|et|ou|og|och|en|ja|a)\s+)?', after)
         currency = CURRENCY.match(after, following.end())
         if currency and re.match(r'[\s*]*\d', after[currency.end():]):
             return True
+    # "day 4, and MXN 6" / "dia 4" / "giorno 4": a small number after a day word is a day, not an amount;
+    # "crema del día 10.000 CLP" and "pół dnia 47 400 ARS" keep their prices (more than two digits).
+    if re.fullmatch(r'\d{1,2}', number.group()) and re.search(
+            r'\b(?:days?|Tag|dag|dzień|dnia|dia|día|jour|giorno|ziua|nap|päivä|den)\s*\Z', before, re.I):
+        return True
+    # "4½ - 6½ hours": a number with a fraction is a duration or count.
+    if re.match(r'[½¼¾]', after):
+        return True
     # "in 2026, or ARS 94,500": a year after a preposition is not an amount.
+    if re.fullmatch(r'(?:19|20)\d\d', number.group()) and lang in ('no', 'da', 'sv') and re.search(r'\bi\s*\Z', before):
+        return True
     if re.fullmatch(r'(?:19|20)\d\d', number.group()) and re.search(
             r'\b(?:from|since|until|by|before|after|seit|depuis|desde|dal|od|in|en|im|em|nel|nella|w|roku|v|ve|på|år|în|im\s+Jahr|dans|ab|bis|od|do|desde|hasta|da)\s*\Z', before, re.I):
         return True
