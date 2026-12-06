@@ -231,3 +231,6 @@ Czech (cs) was retranslated from the current wave 1-3 English, read in full agai
 ## Romanian wave 2 (2026-12-06)
 
 3 held ro overlays of the current English were read independently (numbers, qualifiers, weekdays and negations compared with the English; booking-critical paragraphs read in full), checked (0 ERROR, local number formats fixed), marked reviewed and published. Romanian overlays of this country are now all published.
+- `chile/puerto-varas-and-frutillar` (cs): the new translation of the current English was read in full against the English by an independent reviewer on 2026-12-06 (2 wording fixes: "ručně dělané dorty", sailing on yachts), `translation_check chile cs` 0 errors, marked reviewed and published through `--mark`. `docs/handover-cs-held-overlays.md` is closed.
+
+Czech post-publish sample (2026-12-06, seed 88213, 150 rows from all 11 countries, 85 from trip-cost, where-to-stay, itinerary and first-trip guides): 3 rows with a real error, 0 booking-critical (pass). Fixed: brazil/pantanal "skotskými farmami" (Scottish) to "farmami na chov skotu", two case/agreement slips in colombia/first-trip-colombia and mexico/cancun.
