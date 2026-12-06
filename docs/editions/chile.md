@@ -231,3 +231,7 @@ Czech (cs) was retranslated from the current wave 1-3 English, read in full agai
 ## Finnish (fi) held overlays re-reviewed and published, 2026-12-06
 
 The fi overlays held at `translated` (retranslated from the current English) were read by an independent reviewer (not the translator): checker warnings and flagged strings read in full against the English, plus a 150-row random pool sample across the 45 held guides weighted to trip-cost, where-to-stay and itineraries (seed 20261206). Result: 3 minor real errors, 0 booking-critical (pass); fixed (a typo, a trajinera-fare phrase, one search description); `translation_check` 0 errors; marked reviewed then published with `--mark`. Post-merge fresh-seed sample follows.
+
+- `chile/puerto-varas-and-frutillar` (cs): the new translation of the current English was read in full against the English by an independent reviewer on 2026-12-06 (2 wording fixes: "ručně dělané dorty", sailing on yachts), `translation_check chile cs` 0 errors, marked reviewed and published through `--mark`. `docs/handover-cs-held-overlays.md` is closed.
+
+Czech post-publish sample (2026-12-06, seed 88213, 150 rows from all 11 countries, 85 from trip-cost, where-to-stay, itinerary and first-trip guides): 3 rows with a real error, 0 booking-critical (pass). Fixed: brazil/pantanal "skotskými farmami" (Scottish) to "farmami na chov skotu", two case/agreement slips in colombia/first-trip-colombia and mexico/cancun.
