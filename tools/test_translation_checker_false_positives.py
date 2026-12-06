@@ -91,6 +91,17 @@ class MoreFalsePositiveTests(unittest.TestCase):
         self.ok('it', 'USD 37 by car for up to 3 and USD 45 by van for up to 6', 'USD 37 in auto per un massimo di 3 persone e USD 45 in furgone per un massimo di 6 persone')
         self.ok('it', 'from USD 35, 4½ to 6½ hours', 'da USD 35, 4½ - 6½ ore')
 
+    def test_round4(self):
+        self.ok('es', 'Los 36 Billares, Avenida de Mayo 1265, ARS 7,800', 'Los 36 Billares, Avenida de Mayo 1265, ARS 7.800')
+        self.ok('fr', 'cheapest 3-star found $45, 4-star from $1,156', 'hôtel 3 étoiles le moins cher trouvé 45 $, 4 étoiles à partir de 1 156 $')
+        self.ok('hu', 'about 1 h 15, USD 40 by taxi', 'körülbelül 1 óra 15 perc, USD 40 taxival')
+        self.ok('fr', 'January averages 30.1°C and June 16°C', 'en janvier, la maximale moyenne est de 30,1 °C, et en juin 16 °C')
+
+    def test_round4b(self):
+        self.ok('hu', 'consular fee of USD or EUR 150 and interview', '150 USD vagy 150 EUR konzuli illeték és interjú')
+        self.ok('hu', 'Day 9, Thursday 17 December, is the castle day', 'a vár napja a 9. nap, csütörtök, december 17.')
+        self.ok('hu', 'Table 226-26, 2 December 2026: rate', 'Táblázat 226-26, 2026. december 2.: árfolyam')
+
     def test_dates(self):
         self.ok('da', 'BOB 12.09 for 5 to 7 December. Until April 2026 it was held.',
                 'BOB 12,09 fra den 5. december til den 7. december. Indtil april 2026 blev den holdt.')
