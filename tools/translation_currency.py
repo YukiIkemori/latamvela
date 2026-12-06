@@ -446,7 +446,7 @@ def _inventory(text, lang, english=False, allowed_words=None):
     text = number_context_text(_plain(text), 'en' if english else lang)
     if True:
         # "USD or EUR 150" / "USD sau EUR 150" prices both currencies at 150.
-        pair = re.compile(r'\b(?P<a>' + CURRENCY.pattern + r')\s+(?P<w>or|and|oder|und|ou|et|sau|și|og|eller|tai|vagy|albo|lub|nebo)\s+(?P<b>' + CURRENCY.pattern + r')\s*(?P<n>\d[\d,.]*)')
+        pair = re.compile(r'\b(?P<a>' + CURRENCY.pattern + r')\s+(?P<w>or|and|oder|und|ou|et|sau|și|og|eller|tai|vagy|albo|lub|nebo)\s+(?P<b>' + CURRENCY.pattern + r')\s*(?P<n>\d(?:[\d,.    ’\']*\d)?(?: \d{3}(?!\d))*)')
         text = pair.sub(lambda m: f"{m['a']} {m['n']} {m['w']} {m['b']} {m['n']}", text)
     if lang == 'hu':
         # Keep a plan ID separate from its space-grouped, suffix-code fare:
