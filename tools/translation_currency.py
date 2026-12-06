@@ -230,7 +230,7 @@ def _values(token, english):
 def _range_separator(text, lang):
     words = CONFIG['range_words'].get(lang, []) + CONFIG['list_words'].get(lang, [])
     # English source spelling may remain in a quoted operator's label.
-    alternatives = ['to', 'and', 'or', 'bis\\s+zu', *words]
+    alternatives = ['to', 'and', 'or', 'bis zu', *words]
     if lang == 'es':
         alternatives.append('u')   # "o" becomes "u" before an /o/ sound: 1.000 u 800.
     if lang == 'nl':
@@ -310,7 +310,7 @@ def _non_money(number, text, lang):
         return True
     if _month_before(lang).search(before):
         return True
-    if re.search(r'\b(?:Level|Terminal|Line|Gates?|portes?|puertas?|Ausg(?:ang|änge(?:n)?)|utgang(?:er)?|Platform|buss?|autobus(?:u)?|autocarro|Phase|Fase|Faza|Fazele|aged|age|Routes?|Rutas?|Rutes?|Linie|Linea|Línea|Linha|Ligne|Trasa|Linka|Linia|Strecke|Highway|Autobahn|Ruta)\s*\Z', before, re.I):
+    if re.search(r'\b(?:Level|Terminal|Line|Gates?|portes?|puertas?|Ausg(?:ang|änge(?:n)?)|utgang(?:er)?|Platform|buss?|autobus(?:u)?|autocarro|Phase|Fase|Faza|Fazele|aged|age|Routes?|Rutas?|Rutes?|Strecke|Highway|Autobahn|Ruta|days?|Tag|dag|dzień|dnia|dia|día|jour|giorno|ziua|nap|päivä)\s*\Z', before, re.I):
         return True
     # A gate range immediately before a fare is still location information:
     # "between Gates 4 and 7, THB 50" / "entre les portes 4 et 7, THB 50".
@@ -369,7 +369,7 @@ def _non_money(number, text, lang):
             return True
     # "in 2026, or ARS 94,500": a year after a preposition is not an amount.
     if re.fullmatch(r'(?:19|20)\d\d', number.group()) and re.search(
-            r'\b(?:in|en|im|em|nel|nella|w|roku|v|ve|i|på|år|în|im\s+Jahr|dans|ab|bis|od|do|desde|hasta|da)\s*\Z', before, re.I):
+            r'\b(?:from|since|until|by|before|after|seit|depuis|desde|dal|od|in|en|im|em|nel|nella|w|roku|v|ve|på|år|în|im\s+Jahr|dans|ab|bis|od|do|desde|hasta|da)\s*\Z', before, re.I):
         return True
     # "Jimny 4x4 CLP 80,000": the second 4 of 4x4 is not a price.
     if re.search(r'\d\s*[x×]\s*\Z', before):
