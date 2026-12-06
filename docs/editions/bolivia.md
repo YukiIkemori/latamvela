@@ -215,3 +215,7 @@ Re-translated from the expanded English (wave 1-3) in six chunks by Sonnet 5.5 w
 ## Czech retranslation (2026-12-06, PR #82)
 
 Czech (cs) was retranslated from the current wave 1-3 English, read in full against the English by fresh workers (not the translators; about 500 fixes across the 11 countries), and marked reviewed and published. `translation_check bolivia cs` reports 0 errors. Residual sample (150 rows, seed 61, rows with a real error / booking-critical): 1/0. The other 13 languages are unchanged and still stale (English fallback, noindex). Handover: `docs/handover/cs-retranslation.md`.
+
+## French wave 2 (2026-12-06, claude/fr-wave2)
+
+1 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check bolivia fr` 0 errors; marked reviewed, then published.

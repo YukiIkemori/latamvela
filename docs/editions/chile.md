@@ -227,3 +227,7 @@ Re-translated from the expanded English (wave 1-3) in six chunks by Sonnet 5.5 w
 
 Czech (cs) was retranslated from the current wave 1-3 English, read in full against the English by fresh workers (not the translators; about 500 fixes across the 11 countries), and marked reviewed and published. `translation_check chile cs` reports 0 errors. Residual sample (150 rows, seed 61, rows with a real error / booking-critical): 2/0 (puerto-varas-and-frutillar held). The other 13 languages are unchanged and still stale (English fallback, noindex). Handover: `docs/handover/cs-retranslation.md`.
 - Held guide: `chile/puerto-varas-and-frutillar` keeps the earlier published overlay; the new translation is on branch `claude/cs-held-overlays` (translation_check misreads the English "1,050 km" as 1 and 50). Publish it after the checker is fixed.
+
+## French wave 2 (2026-12-06, claude/fr-wave2)
+
+2 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check chile fr` 0 errors; marked reviewed, then published.
