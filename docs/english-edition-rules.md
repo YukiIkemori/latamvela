@@ -264,6 +264,27 @@ A guide is not finished until it answers the questions that change a booking.
   backpacking; never a hotel in the answer box. `edition_lint` warns about a district without three.
   *Happened:* the 2 November 2026 review found no named hotel in 16 of 31 stay guides (Tokyo, Kyoto, Bangkok and
   Bali among them): the reader got six area searches and no hotel.
+- **Named hotels are links where the reader meets them (Yuki, 6 December 2026).** The generator turns the first
+  mention in the body (paragraphs, tables, bullets) of every named hotel in `hotelBases` (stay-guide `hotels`,
+  itinerary and trip-cost stops with `"hotel": true`) into a disclosed Stay22 link (`rel="sponsored noopener"`,
+  campaign placement `inline`), and puts each stay-guide district's three buttons right after the section that names
+  most of its hotels (placement `section`), besides the box after `staySection`. Write the hotel's exact `name`
+  (or its `hotelName`) in the body for this to work; do not write the link yourself, and keep hotel names untranslated.
+  This is the one exception to "no external links in body prose".
+  FAQ answers count as body. Destination guides show the named hotels a stay or trip-cost guide picked for the same
+  place: `site/stay-picks.json` maps `country/destination` to that guide (`country/slug` for another country's) and one
+  or two district names (English). The generator adds those
+  districts' hotels to the destination's stay box (placement `contextual`, campaign index 100+), uses the first
+  district's three as its Quick picks, and links the stay guide under them. When you rename, add or drop a stay-guide
+  district, update its entries there (`tools/test_hotel_links.py` fails on a name that no longer exists).
+  Itineraries need no entry: a stop hotel that the country's stay guide (or else its trip-cost guide) also picked
+  brings that district's other price bands into the itinerary's stay box. A destination that no stay or trip-cost guide covers may carry
+  its own picks in `site/stay-picks.json` (`base` + `hotels`, each with street address, band and the booking-site page
+  that gave them, `checkedOn`); these show name, band and a Stay22 button only, with no note or price, so they need
+  no translation (first set 6 December 2026: Puebla, Barranquilla, Santa Cruz in Colchagua, Florianópolis,
+  Barreirinhas, the Transpantaneira and Puno; Teotihuacán uses the Mexico City district).
+  *Happened:* a reader review of the Mexico stay guide (6 December 2026) found 24 named hotels whose only links sat
+  in one box at the end of a 13-minute read.
 - **Itinerary stops** keep one named hotel each (section 14), and every itinerary must have them. A stop's
   `hotelBases` entry is the hotel (`"hotel": true`, name, street address, optional `link`) with `"nights": N`;
   the generator writes the nights on the button and `site/assets/site.js` adds `checkin` = today + 30 days and

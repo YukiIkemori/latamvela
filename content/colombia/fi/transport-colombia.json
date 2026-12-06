@@ -1,145 +1,305 @@
 {
  "lang": "fi",
  "source": "transport-colombia",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Liikkuminen Kolumbiassa",
  "province": "Kolumbia",
- "title": "Liikkuminen Kolumbiassa – lentoasemabussi, kotimaanlennot ja puistojen portit",
- "description": "Selvitä Bogotán lentoasemabussiyhteys, erota Medellín ja Rionegro toisistaan ja valitse Tayronan oikea portti ennen kuljetuksen varaamista.",
- "searchIntent": "Selvitä Bogotán lentoasemabussiyhteys, erota Medellín ja Rionegro toisistaan ja valitse Tayronan oikea portti ennen kuljetuksen varaamista.",
- "intro": "Lippuun merkitty määränpää voi jättää pitkänkin osuuden matkasta itse järjestettäväksi. Bogotán lentoasemabussista vaihdetaan liikenteen solmukohdassa, Medellínin kansainvälinen lentoasema on Rionegrossa ja Santa Martan lippu vie kaupunkiin eikä Tayronan polulle.",
- "answer": "Käytä Bogotán joukkoliikennettä, jos saavut valoisaan aikaan helposti kannettavien laukkujen kanssa, tai varaa auto ovelle asti. Lennä kolmen kaupungin reitillä Bogotá–Medellín ja Medellín–Cartagena. Anna Santa Martasta lähtiessä kuljettajalle puiston sisäänkäynnin nimi.",
- "duration": "Varaa siirtymispäivä aina kun vaihdat yöpymiskohdetta",
+ "title": "Liikkuminen Kolumbiassa: lennot, lentokenttäbussit, rannikon pikkubussit, taksit",
+ "description": "Lennot Bogotán, Medellínin ja Cartagenan välillä, matka kentiltä kaupunkiin, rannikon pikkubussit Santa Martaan ja Tayronaan sekä taksien turvallinen tilaaminen.",
+ "searchIntent": "Lennot Bogotán, Medellínin ja Cartagenan välillä, matka kentiltä kaupunkiin, rannikon pikkubussit Santa Martaan ja Tayronaan sekä taksien turvallinen tilaaminen.",
+ "intro": "Kolumbian suurkaupungit ovat kaukana toisistaan: Cartagena on Bogotásta linnuntietä noin 650 km, ja pelkästään Bogotásta Armeniaan, kahvialueelle, ajettava tie on 316 km ja kestää noin kuusi tuntia. Siksi klassinen reitti lennetään, ja bussit ja pikkubussit ovat paikallaan lyhyemmillä osuuksilla Karibian rannikolla ja Medellínistä lähdettäessä. Tässä oppaassa käydään läpi kotimaanlennot ja niiden hinnat, matka kaupunkiin reitin jokaiselta lentokentältä, rannikon pikkubussit, Tayronan sisäänkäynnit, kahvialueen bussit sekä se, miten taksit tilataan ja tiellä liikutaan turvallisesti.",
+ "answer": "Lennä alueiden välillä ja varaa lennot ensimmäisenä: Wingon suora lento Bogotásta Medellíniin kestää noin tunnin ja maksoi joulukuussa 2026 (puolivälissä) olevalle päivälle noin **COP 167 000**, matkatavarat erikseen. Bogotán El Doradolta bussi M86 lähtee ovien 1 ja 8 edestä Museo Nacionalille ja La Candelariaan; Medellínin lentokentältä Rionegrosta COMBUSES lähtee kaupungin keskustaan 15 minuutin välein ympäri vuorokauden, hinnat alkaen **COP 20 000**. Rannikolla Berlinasturin pikkubussit yhdistävät Cartagenan, Barranquillan ja Santa Martan. Tilaa taksit sovelluksella tai hotellin kautta äläkä koskaan huikkaa taksia kadulta.",
+ "duration": "Varaa siirtymiseen aamupäivä aina, kun vaihdat tukikohtaa",
  "base": "El Dorado, Rionegro, Cartagena ja Santa Marta",
- "season": "Tarkista puiston sulkupäivät ja tiedotteet ennen rannikon kuljetusten sopimista.",
+ "season": "Kotimaanlentojen hinnat vaihtelevat sesongin mukaan ja nousevat jyrkästi joulun ja uudenvuoden aikaan.",
  "keywords": [
-  "Liikkuminen Kolumbiassa",
-  "Kolumbian matkailu",
-  "Liikkuminen Kolumbiassa"
+  "liikkuminen Kolumbiassa",
+  "Kolumbian kotimaanlennot",
+  "Bogotán lentokentältä kaupunkiin",
+  "Medellínin lentokenttäbussi",
+  "Cartagenasta Santa Martaan"
  ],
  "sections": [
   {
-   "title": "Bogotá – selvitä ensimmäinen vaihtopaikka",
+   "title": "Lennä alueiden välillä",
    "paragraphs": [
-    "El Dorado ohjaa matkustajat TransMilenion verkkoon Portal El Doradon kautta. Osta ladattava TuLlave-kortti terminaalin yksi ensimmäisen kerroksen kioskista ovea yksi vastapäätä. Selvitä jatkoyhteys kaupunginosaasi ennen nousua. Matkatavaroiden kanssa tai myöhään saapuessasi käytä ennakkoon varattua autoa ja varmista, että ajoneuvo vastaa varausta, tai ota terminaalista vain valtuutettu taksi. Tilaa kaupungeissa taksit sovelluksella, puhelimitse tai hotellista sen sijaan, että pysäyttäisit taksin kadulta.",
-    "Vuonna 2026 Bogotán tavallinen matka maksaa 3 550 COP nousulta ja TuLlave-peruskortti 8 000 COP. Nimetön kortti ei anna henkilökohtaisen kortin vaihtoetua."
+    "Kolumbia on vuoristoinen ja laaja, joten maassa lennetään: kotimaan verkkoa lentävät Avianca, LATAM, Wingo ja SATENA, ja JetSMART ja Clic palvelevat myös kahvialuetta. [Ensimmäisen matkan oppaan](colombia/first-trip-colombia) klassisella reitillä kaksi lyhyttä lentoa yhdistää Bogotán, Medellínin ja Cartagenan, ja jokainen muu tämän oppaan kohde on lento tai tieosuus jostain niistä. Lentoajat ja Wingon yhdensuuntaiset hinnat joulukuun puolivälissä 2026 olivat seuraavat:",
+    "| Reitti | Lentoaika | Wingon hinta, yhteen suuntaan |\n| --- | --- | --- |\n| Bogotá–Medellín | Noin 1 tunti | Noin COP 167 000 12. joulukuuta 2026 |\n| Medellín–Cartagena | Noin 1 tunti 15 minuuttia | Noin COP 198 000 15. joulukuuta 2026 |\n| Bogotá–Cartagena | Noin 1 tunti 30 minuuttia | Noin COP 230 000–375 000 12.–17. joulukuuta 2026 |\n| Bogotá–Santa Marta | Noin 1 tunti 30 minuuttia | Alkaen noin COP 213 000 joulukuussa 2026 |\n| Bogotá–Armenia | 1 tunti 6 minuuttia | Alkaen noin COP 123 000 joulukuussa 2026 |",
+    "Wingon hinnat koskevat pelkkää istumapaikkaa: matkatavarat ja muut lisäpalvelut maksavat erikseen. Hinnat nousevat jyrkästi joulun ja uudenvuoden aikaan: Medellín–Cartagena nousi noin COP 718 000:een 28. ja 31. joulukuuta 2026. Varaa lennot yksi tai kaksi kuukautta etukäteen juhlapyhiksi, ja jos kansainvälinen lippusi päättyy Bogotáan, lisää mukaan paluulento Cartagenasta, noin COP 231 000 Wingolla 18. joulukuuta 2026. [Matkan hintaopas](colombia/colombia-trip-cost) hinnoittelee koko reitin.",
+    "Linja-autolla samat osuudet vievät suurimman osan päivästä. Rápido Ochoan bussit Medellínin Terminal del Nortelta kulkevat Bogotáan 10–11 tuntia, hinnat alkaen COP 130 000, ja Cartagenaan 12 tuntia 10 minuuttia – 15 tuntia 40 minuuttia, hinnat alkaen COP 162 000; jopa ensimmäinen aamulähtö saapuu Cartagenaan vasta pimeän tultua, minkä vuoksi reitti lennetään."
    ]
   },
   {
-   "title": "Medellín – merkitse muistiin Rionegro",
+   "title": "Bogotá: El Doradolta kaupunkiin",
    "paragraphs": [
-    "José María Córdova palvelee Medellíniä Rionegrosta käsin. Bussit ja taksit yhdistävät sen kaupunkiin. Anna hotellille lennon numero noutoa varten. Erota paluumatkalla lentoasemakuljetus Medellínin sisäisestä metromatkasta. Keskustan juna-aikataulu ei juuri kerro viimeisestä osuudesta koneelle.",
-    "COMBUSESin hinnat Rionegron lentoaseman ja San Diegon välillä alkavat 20 000 COP:sta henkilöltä suuntaansa. Aikatauluesimerkeissä matkaan varataan 45 minuuttia kumpaankin suuntaan. Varaa lisäaikaa liikenteeseen sekä erilliseen kyytiin San Diegon ja hotellisi välillä.",
-    "Medellínissä satunnaiseen matkustamiseen tarkoitettu Cívica Eventual maksaa 12 100 COP, eikä hintaan sisälly kortille ladattavaa matka-arvoa. Metroyhtiön mukaan matka maksaa haltija- tai satunnaisprofiililla 4 400 COP vaihtoyhdistelmissä 1–4. Muissa yhdistelmissä matkat ovat kalliimpia. B-linjan Estadio palvelee Hotel Villa Realia. Ranska kehottaa välttämään Atanasio Girardot -stadionin aluetta Estadion metroaseman ympärillä jalkapallo-ottelupäivinä. Käytä silloin toista asemaa ja pysy stadionalueen ulkopuolella."
+    "Bussi M86 lähtee pysäkeiltä, joissa lukee ”Bus satélite aeroportuario”, ovien 1 ja 8 edestä ja kulkee Calle 26:ta pitkin Museo Nacionalin pysäkille, joka on lähinnä La Candelariaa, ja sen jälkeen Carrera 7:ää: COP 3 550 matkalta, 7 minuutin välein arkisin klo 4.30–22.00 (lauantaisin klo 5.00–22.00, sunnuntaisin ja pyhäpäivinä klo 6.00–21.00). Maksat TuLlave-kortilla, joka maksaa COP 8 000 TuLlave-pisteessä sisäänkäynnin 4 luona lentokentän ensimmäisessä kerroksessa tai millä tahansa TransMilenio-asemalla. Nimetön kortti riittää matkailijalle hyvin.",
+    "Matkatavaroiden kanssa tai pimeän jälkeen ota hotellin kautta tilattu auto tai keltainen taksi virallisesta taksijonosta: El Doradon terminaaleista saa ottaa kyytiin vain luvan saaneet taksit, jotka ovat keltaisia, joissa on valkoiset rekisterikilvet ja rekisterinumero ovissa ja katolla. Mittari alkaa luvusta COP 4 500 ja lisää COP 159 jokaista 100 metriä kohden, lisäksi tulee COP 8 000:n lentokenttälisä ja COP 3 800 lisää öisin (klo 19.00–06.00), sunnuntaisin ja pyhäpäivinä. Kaupungissa TransMilenion bussit ajavat omilla kaistoillaan samalla kortilla ja samalla hinnalla.",
+    "Kaukoliikenteen bussit käyttävät kolmea terminaalia: Salitre osoitteessa Diagonal 23 No. 69-11 on pääterminaali, lisäksi ovat Terminal Sur ja Terminal Norte. Zipaquirán suolakatedraalille menevät bussit lähtevät Salitresta tai Portal Nortelta, COP 10 500 yhteen suuntaan; [Bogotán oppaassamme](colombia/bogota) on myös viikonlopun matkailijajuna."
    ]
   },
   {
-   "title": "Valitse kotimaanlennot ennen hotelleja",
+   "title": "Medellín: Rionegron lentokenttä, metro ja köysiradat",
    "paragraphs": [
-    "LATAM markkinoi välejä Bogotá–Medellín, Bogotá–Cartagena ja Medellín–Cartagena. Wingo ilmoittaa suoran Bogotá–Medellín-lennon kestoksi noin tunnin. LATAM arvioi suoran Medellín–Cartagena-lennon kestoksi noin tunnin ja 28 minuuttia. Lisää lentoasemalla kuluva aika ja maantiekuljetus Medellínin ja Rionegron välillä. Lue valitsemasi lipun matkatavaraehdot. Jos lennot ovat eri lipuilla, tarkista ennen vaihdon valintaa, pitääkö laukut noutaa ja lähtöselvitys tehdä uudelleen. Jätä saapumisilta vapaaksi, jos viivästys sotkisi ennakkoon maksetun retken."
+    "Medellínin José María Córdovan lentokenttä ei ole lainkaan Medellínissä vaan Rionegrossa, noin 35 km päässä vuorten takana. COMBUSES liikennöi lentokentän ja kolmen kaupungin pysäkin välillä: Paradero San Diego, 15 minuutin välein ympäri vuorokauden; pysäkki Carrera 50A:lla Plaza Boteron luona, 15 minuutin välein; ja Exposiciones-metroaseman pohjoissisäänkäynti, 20 minuutin välein klo 4.00–18.00. Yhtiö ilmoittaa matka-ajaksi San Diegosta 35 minuuttia, ja sen aikataulussa on varattu 45 minuuttia. Paikka maksaa alkaen COP 20 000, digitaalinen lippu on voimassa 30 päivää samalla reitillä, ja yksi käsimatkatavara sekä yksi enintään 23 kg:n laukku kulkevat ilmaiseksi. San Diegosta mittarilla varustettu taksi El Pobladoon on lyhyt matka: aloitusmaksu COP 5 900, COP 200 joka 82 metriltä ja vähimmäishinta COP 8 300.",
+    "Taksi kaupungista lentokentälle maksaa kiinteästi COP 132 000 autolta, jonka kaupunki on vahvistanut vuodelle 2026. Metro ei ulotu lentokentälle, joten jätä aikaa myös vuoristotielle.",
+    "Kaupungissa metro on nopein tapa päästä nähtävyyksille. Cívica Eventual -kortti maksaa COP 12 100 millä tahansa asemalla ja yksi matka COP 4 400; linjat A ja B kulkevat klo 4.30–23.00 maanantaista lauantaihin ja klo 5.00–22.00 sunnuntaisin ja pyhäpäivinä. Metrocable-linjat nousevat metrolta rinnekaupunginosiin, ja linja L jatkaa Parque Arvílle, ulkomaisilta kävijöiltä COP 26 700 matkalta, joka päivä paitsi tiistaisin. Ranska neuvoo välttämään Atanasio Girardotin stadionin ympäristön kaupunginosia, Estadio-aseman kohdalla, jalkapallo-ottelupäivinä.",
+    "Päiväretkille Medellínissä on kaksi linja-autoasemaa. Terminal del Norte, Caribe-metroaseman vieressä, palvelee Guatapéa: Sotrapeñol kulkee 30 minuutin välein klo 5.00–20.00, COP 20 000. Terminal del Sur palvelee kahvialuetta, ks. alla. [Medellínin oppaamme](colombia/medellin) suunnittelee päivät niin, että Arvín köysiradan tiistaisulku otetaan huomioon."
    ]
   },
   {
-   "title": "Santa Marta – ilmoita sisäänkäynnin nimi",
+   "title": "Cartagena ja rannikkotie",
    "paragraphs": [
-    "Tayronan itäisille rannoille kuljetaan Zainon kautta. Calabazosta lähtee eri kävelyreitti ja Bahía Conchaan kuljetaan oman sisäänkäynnin kautta. Kerro toimijalle, mille portille tarvitset kyydin kumpaankin suuntaan. Selvitä oman kauden sisäänpääsy- ja poistumisajat ennen noudon sopimista.",
-    "Cartagenassa yksityinen kuljetusyhtiö ilmoittaa lentoaseman ja kaupunkihotellin välisen tulokyydin hinnaksi 50 000 COP ajoneuvolta yhdestä neljään matkustajalle. Matka-aika on 15–30 minuuttia. Paluunoudolle tarvitaan erillinen vahvistettu hinta.",
-    "Suunnittele maantiematkat valoisaan aikaan. Britannia kertoo aseellisista bussiryöstöistä ja kehottaa välttämään yömatkustusta. Rajakohtaiset varoitukset ovat [alueellisissa turvallisuusohjeissa](colombia/health-and-safety-colombia)."
+    "Rafael Núñezin lentokenttä on 15–30 minuutin ajomatkan päässä Cartagenan vanhastakaupungista, ja kuljetusyhtiön yksityisauto hotellille vanhassakaupungissa tai Bocagrandessa maksaa COP 50 000 enintään neljälle hengelle. Muurien sisäpuolella ja Getsemanín alueella kaikkialle kävellään. Kaukoliikenteen bussit lähtevät Terminal de Transportelta, noin 45 minuutin ajomatkan päästä historiallisesta keskustasta, joten rannikolle alla olevat pikkubussit ovat yksinkertaisempia.",
+    "Berlinasturin pikkubussit ajavat Karibian rannikkotietä kolmen rannikkokaupungin välillä, ja hintaan kuuluu yksi käsimatkatavara ja yksi ruumaan menevä laukku; sen sisarmerkki Berlitur ajaa jopa 23 suoraa vuoroa päivässä Barranquillan ja Cartagenan välillä 16-paikkaisilla pikkubusseilla:",
+    "| Pikkubussireitti (Berlinastur) | Hinta yhteen suuntaan |\n| --- | --- |\n| Cartagena–Barranquilla | Alkaen COP 45 000 |\n| Barranquilla–Santa Marta | Alkaen COP 45 000 |\n| Cartagena–Santa Marta | Alkaen COP 90 000 |",
+    "Tieltä nämä matkat kestävät kahdesta neljään tuntia. Barranquillan ja Cartagenan välillä myös Expreso Brasilian Línea Mar -minibussit lähtevät joka tunti klo 5.00–18.00 rannikkotietä pitkin, COP 40 000.",
+    "Cartagenasta Rosarion saarille lähtevät veneet lähtevät Muelle Turístico La Bodeguitalta Avenida Blas de Lezolla, jossa luvan saaneet operaattorit toimivat, klo 8.00–10.00, ja ylitys kestää yhdestä kahteen tuntia; operaattorin paketin lisäksi maksat puiston pääsymaksun COP 13 500 ja tarvitset tapaturmavakuutuksen, jonka puisto neuvoo ostamaan hyväksytyiltä vakuutusyhtiöiltään. Kanada kertoo onnettomuuksista, joissa ovat olleet mukana luvattomat retkiveneet Cartagenan, San Andrésin ja Santa Martan ympärillä, joten nouse veneeseen vain luvan saaneella laiturilla. [Cartagenan oppaassamme](colombia/cartagena) on saaripäivä."
+   ]
+  },
+  {
+   "title": "Santa Marta ja Tayronan sisäänkäynnit",
+   "paragraphs": [
+    "Simón Bolívarin lentokenttä on noin 15 minuutin päässä Santa Martan historiallisesta keskustasta, ja taksi maksaa noin COP 40 000 kaupungin vahvistaman vuoden 2026 kiinteän hinnan mukaan. Kaupungissa taksimittari on ollut pakollinen tammikuusta 2026, vähimmäishinta on COP 8 600, ja kuljettaja, joka ei suostu käyttämään mittaria, saa veloittaa vain tämän vähimmäishinnan. Kaupunkibussi maksaa COP 2 950 tai COP 3 050 ilmastoituna.",
+    "[Tayronan kansallispuisto](colombia/tayrona) alkaa kaupungin reunalta, ja sen maalta tulevat sisäänkäynnit sijaitsevat eri kohdissa Troncal del Caribe -tien varrella Riohachaa kohti. Valitse sisäänkäynti haluamasi rannan mukaan ja kerro sen nimi kuljettajalle; kaupunkibussi pääsee Calabazoon kaupungin hinnalla:",
+    "| Sisäänkäynti | Sijainti | Matka Santa Martasta | Mihin |\n| --- | --- | --- | --- |\n| Bahía Concha | Bastidasin ja Altos de Bahía Conchan kaupunginosien kautta | Noin 15 minuuttia tietä pitkin, sitten noin 20 minuuttia kävellen; taksi noin COP 97 000 | Lahden ranta sekä veneet Waikikille ja Bonito Gordolle |\n| Palangana | Troncalin kilometri 5, ennen tiemaksuasemaa | 5 minuuttia lisää tietä pitkin lipputoimistolle | Gayraca ja Neguanje, vain päiväkäynnit |\n| Calabazo | Troncalin kilometri 20 | Noin 35 minuuttia autolla tai kaupunkibussilla | Kävelyreitti Playa Bravalle ja Cabo San Juanille |\n| Zaino | 32 km Troncalia pitkin | Noin 45 minuuttia autolla; taksi puiston sisäänkäynnille noin COP 138 000 | Cañaveral, Arrecifes ja Cabo San Juan del Guía |",
+    "Liput myydään vain sisäänkäynnillä päivittäin, varauksia ei oteta, ja sisäänpääsyajat ovat lyhyet: Zaino päästää kävijät sisään korkeasesongilla klo 7.00–15.00 ja matalasesongilla klo 8.00 alkaen, Calabazo klo 6.00–13.00. Sen jälkeen, kun puisto avattiin uudelleen maaliskuussa 2026, Bahía Conchalle johtava tie on auki vain kävelijöille ja kevyille sähköajoneuvoille, kunnes se on korjattu. Veneitä lähtee myös Santa Martasta, El Rodaderosta ja Tagangasta Bahía Conchalle, Neguanjeen, Cintoon ja Cabo San Juanille; jos matkustat meritse, osta kävijän tapaturmavakuutus ja maksa puiston pääsymaksu ennen veneeseen nousua. Puisto on suljettu 1.–15. helmikuuta, 1.–15. kesäkuuta ja 19. lokakuuta – 2. marraskuuta. Tiesulut ovat aiemmin sulkeneet Troncal del Caribe -tien, Kanada huomauttaa; lähtöpäivän aamuna soita matkapuhelimella numeroon 767 saadaksesi valtatiepoliisin tieinformaatiota (espanjaksi)."
+   ]
+  },
+  {
+   "title": "Kahvialue ja San Andrés",
+   "paragraphs": [
+    "[Salentoon ja Cocoran laaksoon](colombia/salento-and-cocora) lennetään Armeniaan: Wingon suora lento Bogotásta kestää 1 tunti 6 minuuttia, kun 316 km:n ajomatka kestää noin kuusi tuntia. Armenian El Edénin lentokenttä on 15 km kaupungista etelään La Tebaidan lähellä, ja Salento on Armenian toisella puolella 25 km, noin 25 minuutin ajomatkan päässä; ota taksi tai hotellin kuljetus ja sovi hinta etukäteen. Pereiran Matecañan lentokenttä, tunnin matkan päässä Armeniasta pohjoiseen, on avattu uudelleen vaiheittain siitä lähtien, kun siviili-ilmailuviranomainen hyväksyi sen 22. elokuuta 2026, 10. elokuuta sattuneen maanjäristyksen jälkeen. Salentossa Willys-jeepit lähtevät torilta Cocoran laaksoon.",
+    "Medellínistä kahvialueelle tehdään automatka. Flota Occidental myy Terminal del Surin lipputoimistossa 13 paikkoja Pereiraan alkaen COP 60 000, Armeniaan alkaen COP 72 000 ja Salentoon COP 78 000. Vuoristotie Pereiraan kestää noin kolme ja puoli tuntia, ja Armenia on tunnin matkan päässä etelämpänä.",
+    "[San Andrésiin](colombia/san-andres) lennetään mantereelta; San Andrés -oppaassamme on reitit. Jokainen matkailija tarvitsee saaren matkailukortin, joka maksaa vuonna 2026 COP 153 000 matkailuinfrastruktuurimaksu mukaan lukien; se voi sisältyä lentolippuusi tai pakettiin, ja jos ei sisälly, maksat sen käteisellä lentokentän tiskillä lentopäivänä. SATENA lentää Providenciaan joka päivä."
+   ]
+  },
+  {
+   "title": "Taksit, sovellukset ja tie päiväsaikaan",
+   "paragraphs": [
+    "Älä koskaan huikkaa taksia kadulta: Britannia varoittaa pikasieppauksista, pahoinpitelyistä ja ryöstöistä luvattomissa takseissa, ja Saksa kertoo ryöstöistä jopa tavallisissa keltaisissa takseissa Bogotán lentokentällä. Tilaa luvallinen taksi puhelimitse tai sovelluksella tai hotellin kautta; monet ravintolat kutsuvat sellaisen puolestasi. Kyytisovelluksia ovat Uber, Cabify, DiDi ja Taxis Libres. Kanada neuvoo kansalaisiaan välttämään julkista liikennettä kokonaan; heille sovelluksella tilattu kyyti tai hotellin kautta tilattu auto korvaa bussin.",
+    "Kaupunkien välillä matkusta vain päivällä ja pysy pääteillä. Britannia kertoo useista viimeaikaisista aseellisista ryöstöistä busseissa, ja Saksa neuvoo välttämään yömatkoja, linja-autot mukaan lukien, sekä pysähtymistä tiemaksuasemilla, joilla räjähdeiskut ovat osuneet kaupunkien välisiin teihin lokakuusta 2026 lähtien. Pidä linja-autossa laukkusi mukanasi äläkä ylähyllyllä, kuten Kanada neuvoo, äläkä ota ruokaa tai juomaa vastaan matkustajatovereilta.",
+    "Vuokra-auto sopii kahvialueelle parhaiten. Brittiläinen kortin muotoinen ajokortti kelpaa, ja Kanada hyväksyy kanadalaisen ajokortin sallitun oleskelusi ajan, mutta vuokrausyhtiöt pyytävät usein kansainvälistä ajokorttia, passia ja luottokorttia. Kanada varoittaa, että sadekaudet, huhtikuusta toukokuuhun ja lokakuusta marraskuuhun, tekevät teistä erityisen vaarallisia. Onnettomuuden jälkeen pysy paikalla: paikalta poistuminen voidaan tulkita syyllisyyden myöntämiseksi. Maamiinat ovat edelleen riski maaseudulla pääteiden ulkopuolella, joten pysy asfaltilla. [Terveys- ja turvallisuusoppaamme](colombia/health-and-safety-colombia) kertoo kunkin hallituksen neuvot alueittain."
+   ]
+  },
+  {
+   "title": "Mitä varata ja missä järjestyksessä",
+   "paragraphs": [
+    "Varaa lennot ensin: ne määräävät päivät, ja niiden hinnat nousevat nopeimmin. Jos saavut pimeän jälkeen, pyydä hotellia varaamaan ensimmäisen yön kuljetus lentokentältä. COMBUSES-lippu, rannikon pikkubussi ja Tayronan kuljetus voivat odottaa päivän tai kaksi ennen matkaa, koska puistopäivä riippuu säästä. Suunnittele matka Arvín köysiradan tiistaisulun ja Tayronan sulkuajanjaksojen mukaan."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Voinko ostaa TuLlave-kortin Bogotán lentoasemalta?",
-   "a": "Lentoaseman mukaan myyntikioski on terminaalin 1 kerroksessa 1 ovea 1 vastapäätä."
+   "q": "Miten pääsen Bogotán lentokentältä La Candelariaan?",
+   "a": "Ota bussi M86 ovien 1 ja 8 edestä Calle 26:ta pitkin Museo Nacionalin pysäkille, COP 3 550 matkalta COP 8 000:n TuLlave-kortilla, ja sen jälkeen lyhyt taksimatka; tai ota luvallinen keltainen taksi virallisesta taksijonosta, mittarin mukaan plus COP 8 000:n lentokenttälisä."
   },
   {
-   "q": "Onko Medellínin kansainvälinen lentoasema keskustassa?",
-   "a": "Ei. José María Córdova on Rionegrossa."
+   "q": "Miten pääsen Medellínin lentokentältä El Pobladoon?",
+   "a": "COMBUSES ajaa 15 minuutin välein ympäri vuorokauden Paradero San Diegolle, alkaen COP 20 000, 35–45 minuutissa; sieltä mittarilla varustettu taksi El Pobladoon on lyhyt matka. Taksi lentokentälle maksaa kaupungin kiinteän hinnan COP 132 000 autolta."
   },
   {
-   "q": "Onko Cartagena Bogotán–Medellínin lennon varrella?",
-   "a": "Se on erillinen etappi. LATAM markkinoi Cartagena-reittejä molemmista kaupungeista."
+   "q": "Pitäisikö Bogotán, Medellínin ja Cartagenan välillä lentää vai ottaa bussi?",
+   "a": "Lennä. Bogotá–Medellín kestää noin tunnin ja Medellín–Cartagena noin tunnin ja vartin, kun linja-autolla vuorten yli menee 10 tuntia tai enemmän."
   },
   {
-   "q": "Minkä portin pitäisi näkyä Tayronan kuljetusvarauksessa?",
-   "a": "Valitse sisäänkäynti haluamasi polun tai lahden mukaan. Zaino ja Bahía Concha sopivat eri retkiin."
+   "q": "Miten pääsen Cartagenasta Santa Martaan?",
+   "a": "Ota Berlinasturin pikkubussi, alkaen COP 90 000 henkilöltä; tietä pitkin matka kestää kahdesta neljään tuntia."
+  },
+  {
+   "q": "Voinko käyttää Uberia Kolumbiassa?",
+   "a": "Kyllä. Kyytisovelluksia ovat Uber, Cabify, DiDi ja Taxis Libres, ja sovelluksella tilattu kyyti on turvallisempi kuin kadulta huikattu taksi."
+  },
+  {
+   "q": "Mitä Tayronan sisäänkäyntiä minun pitäisi käyttää?",
+   "a": "Zainoa, 32 km Santa Martasta, Cañaveralille, Arrecifesille ja Cabo San Juanille; Calabazoa, kilometrillä 20, kävelyreitille Playa Bravan kautta; Palanganaa Gayracalle ja Neguanjelle; Bahía Conchaa sen omalle lahdelle."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "El Doradon kansainvälinen lentoasema – joukkoliikenne",
-   "supports": "Portal El Dorado, ladattava matkakortti ja myyntipiste terminaalissa 1."
+   "label": "ProColombia, liikenne ja liikkuminen",
+   "supports": "El Dorado on suurin ja vilkkain lentokenttä; Avianca, LATAM Airlines ja SATENA kuuluvat kotimaan lentoyhtiöihin; varaa yksi tai kaksi kuukautta etukäteen; TuLlave-kortti TransMilenioon; Cívica-kortti Medellínin metroon; Uber ja Cabify; luvalliset taksijonot lentokentillä ja terminaaleissa."
   },
   {
-   "label": "ProColombia – Bogotá",
-   "supports": "La Candelaria, Plaza de Bolívar, kukkuloiden pyhäköt, korkeus, museot, saapuminen ja alueen ruoat."
+   "label": "ProColombia, Cartagena (espanjaksi)",
+   "supports": "Cartagena on noin 650 km Bogotásta linnuntietä; suorat lennot kestävät noin 1 tunnin 30 minuuttia Bogotásta ja noin 1 tunnin 15 minuuttia Medellínistä; tietä pitkin Barranquillasta ja Santa Martasta matkat kestävät 2–4 tuntia."
   },
   {
-   "label": "ProColombia – Medellín",
-   "supports": "Antioquian museo, modernin taiteen museo, Parque Explora, kukkajuhlien kausi, paikalliset ruoat, El Poblado ja Rionegron lentoasema."
+   "label": "ProColombia, Salento ja vahapalmut",
+   "supports": "Tietä pitkin 316 km Bogotásta Armeniaan, noin 6 tuntia; Armeniasta Salentoon 25 km, noin 25 minuuttia; Willys-jeepit Salenton torilta Cocoran laaksoon."
   },
   {
-   "label": "ProColombia – Cartagena",
-   "supports": "Linnoitteet, vanhakaupunki, rannikko, lento- ja maantieyhteydet sekä paikallinen keittiö."
+   "label": "ProColombia, Armenia",
+   "supports": "Lentokenttä 15 km kaupungista etelään La Tebaidan lähellä, suorat lennot Bogotáan; Pereira tunnin matkan päässä pohjoiseen."
   },
   {
-   "label": "LATAM – Bogotásta Medellíniin",
-   "supports": "Lentoyhtiö markkinoi kaupunkien välistä reittiä."
+   "label": "MinCIT, Matecañan lentokentän uudelleenavaaminen (29. elokuuta 2026)",
+   "supports": "Matecañan asteittainen uudelleenavaaminen 10. elokuuta sattuneen maanjäristyksen jälkeen, siviili-ilmailuviranomaisen hyväksymä 22. elokuuta."
   },
   {
-   "label": "LATAM – Medellínistä Cartagenaan",
-   "supports": "Lentoyhtiö markkinoi kaupunkien välistä reittiä."
+   "label": "Wingo, Bogotá–Medellín",
+   "supports": "Suora lento noin 1 tunti; COP 166 999 12. joulukuuta 2026; matkatavarat erikseen."
   },
   {
-   "label": "LATAM – Bogotásta Cartagenaan",
-   "supports": "Lentoyhtiö markkinoi kaupunkien välistä reittiä."
+   "label": "Wingo, Medellín–Cartagena",
+   "supports": "Hinta alkaen COP 197 703 15. joulukuuta 2026; päivittäiset joulukuun hinnat enintään COP 717 733."
   },
   {
-   "label": "Parques Nacionales Naturales – Tayrona",
-   "supports": "Sisäänkäyntialueet, hinnat, sulkujaksot, vakuutus, uintialueet ja sisäänpääsyn ehdot."
+   "label": "Wingo, Bogotá–Cartagena",
+   "supports": "COP 230 128–375 651 12.–17. joulukuuta 2026; matkatavarat ja valinnaiset palvelut erikseen."
   },
   {
-   "label": "Britannian ulkoministeriö – turvallisuus",
-   "supports": "Taksiohjeet, El Doradon valtuutetut taksit, aseelliset bussiryöstöt ja öiset maantiematkat."
+   "label": "Wingo, Bogotá–Santa Marta",
+   "supports": "Suora lento noin puolitoista tuntia; yhdensuuntaiset hinnat alkaen COP 212 553 joulukuussa 2026."
   },
   {
-   "label": "COMBUSES – San Diegon lentoasemayhteys",
-   "supports": "San Diegon lentoasemayhteys, yhdensuuntaisen matkan lähtöhinta ja esimerkkiaikataulut molempiin suuntiin."
+   "label": "Wingo, Bogotá–Armenia",
+   "supports": "Suora lento 1 tunti 6 minuuttia; joulukuun 2026 hinnat alkaen COP 122 733."
   },
   {
-   "label": "TransMilenio – vuoden 2026 hinnasto",
-   "supports": "Kaupungin joukkoliikenteen tavallinen nousu maksaa 3 550 COP."
+   "label": "Wingo, Cartagena–Bogotá",
+   "supports": "Hinta COP 231 128 18. joulukuuta 2026."
   },
   {
-   "label": "TuLlave – korttityypit",
-   "supports": "Nimettömän kortin hinta 8 000 COP ja vaihtorajoitukset."
+   "label": "Bogotán kaupunki, SITP-reitit El Doradolle",
+   "supports": "Reitti M86 Calle 26:ta pitkin Museo Nacionalin pysäkin kautta ja Carrera 7:ää pitkin; 7 minuutin välein maanantaista perjantaihin; M86 lentokentältä maanantaista perjantaihin klo 4.30–22.00, lauantaisin klo 5.00–22.00, sunnuntaisin ja pyhäpäivinä klo 6.00–21.00."
   },
   {
-   "label": "Cartagena Indias – yksityinen lentoasemakuljetus",
-   "supports": "Tulokyyti yhdestä neljään matkustajalle sekä liikennöitsijän ilmoittama matka-aika."
+   "label": "Bogotán kaupunki, TransMilenio ensikertalaisille",
+   "supports": "Lentokenttäbussien pysäkit, joissa lukee ”Bus satélite aeroportuario”, sisäänkäynneillä 1 ja 8; TuLlave-henkilöintipiste, joka myy peruskortin, El Doradon ensimmäisessä kerroksessa sisäänkäynnin 4 luona."
   },
   {
-   "label": "Metro de Medellín – matkustajahinnat",
-   "supports": "Cívica Eventual maksaa 12 100 COP. Haltija- ja satunnaiskorttien hinnat vaihtelevat vaihtoyhteyden mukaan. Vaihtoyhdistelmien 1–4 hinta on 4 400 COP."
+   "label": "TransMilenio, vuoden 2026 hinta",
+   "supports": "Vuoden 2026 yhtenäinen hinta COP 3 550 TransMilenion runko-, alue- ja köysiratapalveluihin."
   },
   {
-   "label": "Hotel Villa Real – sijainti",
-   "supports": "Katuosoite, läheinen Estadion asema ja 24 tunnin vastaanotto."
+   "label": "TuLlave, korttityypit",
+   "supports": "Nimetön kortti COP 8 000, myydään TransMilenio-asemilla, ilman vaihtoja; henkilökohtainen kortti COP 8 000 vaihdoilla."
   },
   {
-   "label": "Ranskan ulkoministeriö – Medellínin turvallisuusohjeet",
-   "supports": "Vältä Atanasio Girardot -stadionin aluetta Estadion metroaseman ympärillä jalkapallo-ottelupäivinä."
+   "label": "Bogotán säädösrekisteri, asetus 042/2026",
+   "supports": "Taksimittari alkaen COP 4 500 ja COP 159 jokaista 100 metrin yksikköä kohden; lentokenttälisä COP 8 000; yö- (klo 19.00–06.00), sunnuntai- ja pyhäpäivälisä COP 3 800."
   },
   {
-   "label": "Wingo – Bogotásta Medellíniin",
-   "supports": "Suoran lennon arvioitu aika ilmassa."
+   "label": "Terminal de Transporte de Bogotá",
+   "supports": "Terminal Salitre osoitteessa Diagonal 23 No. 69-11, Terminal Sur osoitteessa Calle 57Q No. 75F-82, Terminal Norte osoitteessa Calle 192 No. 19-43."
+  },
+  {
+   "label": "Noticias Caracol, Cundinamarcan kaupunkien väliset hinnat vuodelle 2026",
+   "supports": "Bogotá–Zipaquirá COP 10 500 tammikuusta 2026."
+  },
+  {
+   "label": "Catedral de Sal de Zipaquirá, hinnasto",
+   "supports": "Bussit Salitren terminaalista tai Portal Nortelta."
+  },
+  {
+   "label": "COMBUSES, Medellínin lentokenttäpalvelu",
+   "supports": "Lentokenttä Rionegrossa noin 35 km Medellínistä; Paradero San Diego 15 minuutin välein, 24 tuntia; pysäkki Carrera 50A:lla Plaza Boteron luona 15 minuutin välein; Metro Exposicionesin pohjoissisäänkäynti 20 minuutin välein, klo 4.00–18.00; ilmoitettu matka-aika 35 minuuttia, esimerkkiaikataulussa 45 minuuttia; alkaen COP 20 000; liput voimassa 30 päivää; yksi käsimatkatavara ja yksi 23 kg:n ruumalaukku sisältyvät."
+  },
+  {
+   "label": "Alcaldía de Medellín, taksihinnat 2026",
+   "supports": "Peruspalvelutaksi aloitusmaksu COP 5 900, COP 200 joka 82 metriltä, vähimmäishinta COP 8 300; hinta José María Córdovan lentokentälle COP 132 000."
+  },
+  {
+   "label": "Metro de Medellín, käyttäjähinnat",
+   "supports": "Cívica Eventual COP 12 100; haltijakortti ja satunnainen matka COP 4 400; linja L ulkomaalaisten ja yleinen hinta COP 26 700; linjat A ja B klo 4.30–23.00."
+  },
+  {
+   "label": "France Diplomatie, turvallisuus Kolumbiassa",
+   "supports": "Vältä Atanasio Girardotin stadionin (Metro Estadio) ympäristön kaupunginosia ottelupäivinä; aja vain päivällä ja pääteillä; tilaa taksit sovelluksella (Uber, Cabify, Taxis Libres, DiDi). Mainitut sovellukset: Cabify, Uber, DiDi; Uber, Cabify, Taxis Libres."
+  },
+  {
+   "label": "Terminales Medellín, Guatapé",
+   "supports": "Sotrapeñol Guatapéen klo 5.00–20.00 30 minuutin välein, COP 20 000, Terminal del Nortelta."
+  },
+  {
+   "label": "Terminales Medellín, Pereira ja Armenia",
+   "supports": "Flota Occidental Terminal del Surilla, lipputoimisto 13: Medellín–Pereira alkaen COP 60 000, Medellín–Armenia alkaen COP 72 000, Medellín–Salento COP 78 000."
+  },
+  {
+   "label": "Cartagena de Indias -matkailuportaali, lentokenttäkuljetus",
+   "supports": "Yksityinen kuljetus lentokentältä yhdelle–neljälle hengelle COP 50 000; 15–30 minuuttia."
+  },
+  {
+   "label": "Fortificaciones de Cartagena, Cartagenan muurit",
+   "supports": "Historiallinen keskusta 45 minuutin päässä linja-autoasemalta."
+  },
+  {
+   "label": "Berlinas del Fonce, Berlinasturin pikkubussit",
+   "supports": "Cartagena–Barranquilla ja Barranquilla–Santa Marta COP 45 000; Cartagena–Santa Marta COP 90 000; yksi käsimatkatavara ja yksi ruumaan menevä laukku matkustajaa kohden; Berlitur jopa 23 päivittäistä vuoroa Barranquilla–Cartagena 16-paikkaisilla pikkubusseilla."
+  },
+  {
+   "label": "Parques Nacionales Naturales, Corales del Rosario y de San Bernardo",
+   "supports": "Veneet Muelle La Bodeguitalta Avenida Blas de Lezolla, jossa luvan saaneet operaattorit toimivat, lähdöt klo 8.00–10.00, 1–2 tuntia; tapaturmavakuutus puiston yhteistyövakuuttajilta."
+  },
+  {
+   "label": "Parques Nacionales Naturales, päätös 551/2025 (pääsymaksut 2026)",
+   "supports": "Corales del Rosario y San Bernardo: pääsymaksu COP 13 500."
+  },
+  {
+   "label": "El Espectador, Santa Martan bussi- ja taksihinnat 2026 (28. tammikuuta 2026)",
+   "supports": "Bussi COP 2 950, COP 3 050 ilmastoituna; taksin vähimmäishinta COP 8 600; kiinteät hinnat lentokentälle COP 40 136, Bahía Conchalle COP 96 930 ja Tayronan sisäänkäynnille COP 138 408."
+  },
+  {
+   "label": "Radio Nacional de Colombia, Santa Martan taksiasetukset (27. tammikuuta 2026)",
+   "supports": "Taksimittari pakollinen; kuljettaja, joka kieltäytyy käyttämästä sitä, saa veloittaa vain vähimmäishinnan."
+  },
+  {
+   "label": "ProColombia, Santa Marta",
+   "supports": "Simón Bolívarin lentokenttä 15 minuutin päässä historiallisesta keskustasta."
+  },
+  {
+   "label": "Parques Nacionales Naturales, Tayrona",
+   "supports": "Bahía Concha Bastidasin ja Altos de Bahía Conchan kautta, 15 minuuttia tietä pitkin sisäänkäynnille ja 20 minuuttia kävellen; Palangana km 5 ennen tiemaksuasemaa, 5 minuuttia lisää lipputoimistolle; Calabazo km 20, 35 minuuttia autolla tai kaupunkibussilla; Zaino 32 km, 45 minuuttia autolla; veneet Bahía Conchalta Waikikille ja Bonito Gordolle; Palangana Gayracalle ja Neguanjelle (päiväkäynnit); Calabazon kävelyreitti Playa Bravalle, Boca del Sacolle ja Cabo San Juanille; Zaino Cañaveralille, Arrecifesille ja Cabo San Juan del Guíalle; veneet Santa Martasta, El Rodaderosta ja Tagangasta, vakuutus ja maksu ennen käyntiä; sulkuajat 1.–15. helmikuuta, 1.–15. kesäkuuta, 19. lokakuuta – 2. marraskuuta. Tayronaan ei oteta varauksia: liput myydään päivittäin lipputoimistossa; Calabazo 35 minuuttia yksityisajoneuvolla tai kaupunkibussilla; sisäänpääsy Zaino klo 7.00–15.00 (korkeasesonki), klo 8.00 alkaen (matalasesonki); Calabazo klo 6.00–13.00."
+  },
+  {
+   "label": "Parques Nacionales Naturales, päätös 112/2026 (Tayronan uudelleenavaaminen)",
+   "supports": "Uudelleenavaaminen 5. maaliskuuta 2026 alkaen; Bahía Conchalle pääsy vain jalankulkijoille ja kevyille sähköajoneuvoille, kunnes tie on korjattu."
+  },
+  {
+   "label": "Saariryhmän kuvernööri, asetus 0010/2026",
+   "supports": "Vuoden 2026 matkailukortti ja infrastruktuurimaksu yhteensä COP 153 000; sisältyy lento- tai meriliikenteen lippuun tai pakettiin."
+  },
+  {
+   "label": "ProColombia, San Andrésin saari",
+   "supports": "Matkailijat ostavat matkailukortin lentokentän tiskiltä lentopäivänä, maksu käteisellä."
+  },
+  {
+   "label": "Satena, lennot Providenciaan",
+   "supports": "Lennot San Andrésin ja Providencian välillä viikon jokaisena päivänä."
+  },
+  {
+   "label": "Britannian FCDO, turvallisuus",
+   "supports": "Pikasieppaukset ja ryöstöt luvattomissa takseissa; luvalliset puhelin- tai verkkotaksit tai hotellin kautta tilattu taksi; ravintolat tilaavat taksit; älä huikkaa; El Doradolla vain luvalliset taksit, keltaiset valkoisin kilvin; Uber ja Cabify; aseelliset ryöstöt busseissa; vältä matkustamista öisin; brittiläinen kortin muotoinen ajokortti; vuokrausyhtiöiden vaatimukset (kansainvälinen ajokortti, vuoden ajokokemus, passi, luottokortti); maamiinat maaseudulla; 767 valtatiepoliisi."
+  },
+  {
+   "label": "Kanadan hallitus, Kolumbian matkustusneuvot",
+   "supports": "Vältä julkista liikennettä; älä säilytä laukkuja ylähyllyllä; luotettavat taksit hotellien kautta tai kyytisovelluksella; veneonnettomuudet luvattomilla retkiveneillä Cartagenassa, San Andrésissa ja Santa Martassa; tiesulut tiellä 90; soita 767; aggressiiviset kuljettajat; sadekaudet huhtikuusta toukokuuhun ja lokakuusta marraskuuhun; kanadalainen ajokortti hyväksytään; pysy onnettomuuspaikalla."
+  },
+  {
+   "label": "Saksan ulkoministeriö, Kolumbia",
+   "supports": "Ryöstöt jopa tavallisissa keltaisissa takseissa Bogotán lentokentällä; sovelluksella tilatut kyydit turvallisempia; vältä yömatkoja, bussit mukaan lukien; lokakuusta 2026 räjähdeiskut tiemaksuasemille kaupunkien välisillä teillä; älä pysähdy tiemaksuasemilla."
+  },
+  {
+   "label": "Rápido Ochoa, Medellín–Bogotá",
+   "supports": "Terminal Nortelta 10–11 tuntia lähdöstä riippuen; alkaen COP 130 000 yhteen suuntaan (hinnat luettu 4. joulukuuta 2026 seuraavalle viikolle)."
+  },
+  {
+   "label": "Rápido Ochoa, Medellín–Cartagena",
+   "supports": "Terminal Nortelta 12 h 10 min – 15 h 40 min lähdöstä riippuen; ensimmäinen lähtö klo 5.30, saapuminen klo 18.30; alkaen COP 162 000 yhteen suuntaan."
+  },
+  {
+   "label": "ProColombia, Pereira",
+   "supports": "Medellínistä vuoristoreittiä noin kolmessa ja puolessa tunnissa."
+  },
+  {
+   "label": "Expreso Brasilia, Línea Mar (13. marraskuuta 2026)",
+   "supports": "Suorat minibussit Barranquillan ja Cartagenan välillä Vía al Marin kautta: 15 päivittäistä lähtöä, ensimmäiset klo 5.00 ja 5.30, sen jälkeen tunnin välein klo 18.00 asti; hinta COP 40 000."
   }
  ],
  "airport": {
-  "name": "El Doradon kansainvälinen lentoasema"
+  "name": "El Doradon kansainvälinen lentokenttä"
  },
  "photos": {
   "transport-colombia-1": {
@@ -147,12 +307,12 @@
    "caption": "TransMilenio-bussi pysäkillä Avenida Caracasilla Bogotássa."
   },
   "transport-colombia-2": {
-   "alt": "Köysiradan vaunu lähestyy Santo Domingon asemaa Medellínissä",
-   "caption": "Köysiradan vaunu lähestyy Santo Domingon asemaa Medellínissä."
+   "alt": "Köysiratavaunu lähestyy Santo Domingon asemaa Medellínissä",
+   "caption": "Köysiratavaunu lähestyy Santo Domingon asemaa Medellínissä."
   },
   "transport-colombia-3": {
-   "alt": "Busseja kulkemassa La Alpujarran rakennusten ohi Medellínissä",
-   "caption": "Busseja kulkemassa La Alpujarran rakennusten ohi Medellínissä."
+   "alt": "Bussit ohittavat La Alpujarran rakennukset Medellínissä",
+   "caption": "Bussit ohittavat La Alpujarran rakennukset Medellínissä."
   },
   "transport-colombia-4": {
    "alt": "Bussi Carrera Quintalla Santa Martan katedraalin vieressä",
@@ -161,9 +321,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

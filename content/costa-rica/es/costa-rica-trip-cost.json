@@ -1,182 +1,431 @@
 {
  "lang": "es",
  "source": "costa-rica-trip-cost",
- "sourceModifiedAt": "2026-11-30",
- "name": "Coste de un viaje a Costa Rica",
+ "sourceModifiedAt": "2026-12-02",
+ "name": "Costo de un viaje a Costa Rica",
  "province": "Costa Rica",
- "title": "Cuánto cuestan diez noches en La Fortuna y Monteverde",
- "description": "Calcula dos habitaciones sucesivas, tres traslados compartidos, dos salidas al bosque, comida y datos para una pareja, más un ejemplo aparte de vuelo desde Londres.",
- "searchIntent": "Calcula dos habitaciones sucesivas, tres traslados compartidos, dos salidas al bosque, comida y datos para una pareja, más un ejemplo aparte de vuelo desde Londres.",
- "intro": "Viaja por carretera de SJO a La Fortuna, pasa cinco noches al pie del Arenal, cruza el lago y duerme otras cinco en Santa Elena. Con las mismas dos excursiones y plazas de transporte en los tres presupuestos, la mayor diferencia está en cambiar una doble estándar por una cabaña en el bosque nuboso.",
- "answer": "Para diez noches, calcula unos **1660 USD, 1930 USD o 2400 USD por persona** para dos adultos que comparten habitación. La gama media cuesta unos 3860 USD por pareja e incluye hoteles, comidas, dos visitas a parques, traslados, datos y un margen del 10%. Añade tu vuelo internacional.",
- "duration": "11 días (10 noches) para dos adultos que comparten habitación",
- "base": "Cinco noches en La Fortuna y cinco en Santa Elena, con llegada y salida por SJO",
- "season": "Del 3 al 13 de diciembre de 2026. Ajusta el primer y el último traslado a los horarios de tus vuelos.",
- "stayText": "Compara el precio de cinco noches de habitación en las dos paradas de {places}.",
+ "title": "Costo de un viaje a Costa Rica: diez días de Arenal a Manuel Antonio para dos",
+ "description": "Diez días de San José a Arenal, Monteverde y Manuel Antonio, con precios en tres niveles para dos: habitaciones, comidas, shuttles, parques y vuelo.",
+ "searchIntent": "Diez días de San José a Arenal, Monteverde y Manuel Antonio, con precios en tres niveles para dos: habitaciones, comidas, shuttles, parques y vuelo.",
+ "intro": "Unos primeros diez días en Costa Rica suelen seguir una sola línea a lo largo del país: una noche en San José, tres bajo el volcán Arenal en La Fortuna, dos en el bosque nuboso de Santa Elena y tres en el Pacífico, en Manuel Antonio, con shuttles compartidos entre unos y otros y una travesía en lago a mitad de camino. Esta guía calcula el costo de esa ruta, la que recomienda nuestra [guía del primer viaje](costa-rica/first-trip-costa-rica), en tres niveles, para dos personas que comparten habitación entre semana en temporada seca. Cada habitación, comida, shuttle y entrada está incluida en los totales.",
+ "answer": "Diez días en la ruta Arenal, Monteverde y Manuel Antonio cuestan unos **US$1.350 por persona con presupuesto ajustado**, **US$1.860 en nivel medio** o **US$3.070 en nivel confort**, para dos personas que comparten habitación, sin contar el vuelo. Eso incluye nueve noches de hotel, todas las comidas, cuatro shuttles compartidos, los taxis, las entradas a los parques, los puentes colgantes de Místico, una tarde en aguas termales, dos eSIM y un margen del 10 %. Dos precios que conviene conocer: la travesía en van, lancha y van de Green Road de La Fortuna a Monteverde cuesta **US$45** por persona, y el Parque Nacional Manuel Antonio, **US$18,08** para un adulto extranjero. Reserva primero las habitaciones y la entrada al parque de Manuel Antonio, y después los shuttles compartidos. Un billete de ida y vuelta desde Londres suma unas £650 a £900 por persona.",
+ "duration": "10 días, 9 noches: 1 en San José, 3 en La Fortuna, 2 en Santa Elena (Monteverde) y 3 en la carretera a Manuel Antonio",
+ "base": "San José (Paseo Colón y La Sabana), La Fortuna, Santa Elena y la carretera de la colina entre Quepos y Manuel Antonio",
+ "season": "Precios para noches entre semana en temporada seca, de enero a marzo de 2027, con tarifas medias de hotel entre semana y tarifas publicadas.",
+ "stayText": "Reserva estas habitaciones en {places} para tus propias fechas; los totales de arriba usan sus tarifas.",
  "keywords": [
-  "Coste de un viaje a Costa Rica",
-  "Viajar a Costa Rica",
-  "Cinco noches en La Fortuna y cinco en Santa Elena, con llegada y salida por SJO"
+  "costo de un viaje a Costa Rica",
+  "presupuesto para diez días en Costa Rica",
+  "cuánto cuesta un viaje a Costa Rica"
  ],
  "sections": [
   {
-   "title": "Diez noches en tres gamas de precios",
+   "title": "Los totales",
    "paragraphs": [
-    "Estos costes corresponden a dos visitantes internacionales adultos en una habitación del 3 al 13 de diciembre de 2026. Ambos duermen en La Fortuna del 3 al 8 y en Santa Elena del 8 al 13. Incluso la opción económica incluye baño privado y una excursión guiada. Calcula aparte el seguro, las tasas según el pasaporte, las excursiones adicionales y el equipaje aéreo.",
-    "| Dólares estadounidenses para dos personas | Económico | Gama media | Más comodidad |\n| --- | ---: | ---: | ---: |\n| Diez noches compartiendo habitación | 1690 | 1990 | 2500 |\n| Comida y bebida, desayuno incluido en la habitación | 700 | 870 | 1180 |\n| Tres traslados interurbanos por persona | 310 | 310 | 310 |\n| Trayectos locales con taxímetro, por vehículo | 60 | 60 | 60 |\n| Dos excursiones de pago y su transporte local | 230 | 230 | 230 |\n| Dos planes de datos | 40 | 50 | 70 |\n| Subtotal calculado | 3030 | 3510 | 4360 |\n| 10% para imprevistos | 300 | 350 | 440 |\n| Total para dos | 3330 | 3860 | 4790 |\n| Por persona compartiendo habitación | 1660 | 1930 | 2400 |",
-    "Cada fila se redondea por separado a los 10 USD más cercanos. Para comparar reservas concretas, utiliza los precios publicados de las habitaciones y excursiones que se detallan a continuación."
+    "Diez días en la ruta para dos personas que comparten habitación cuestan aproximadamente esto, sin contar el vuelo a Costa Rica:",
+    "| Nivel | Por persona, aprox. | Para dos, aprox. | Habitaciones incluidas, para dos |\n|---|---:|---:|---:|\n| Económico | US$1.350 (£1.030) | US$2.700 (£2.070) | US$710 |\n| Medio | US$1.860 (£1.430) | US$3.730 (£2.850) | US$1.430 |\n| Confort | US$3.070 (£2.350) | US$6.140 (£4.700) | US$3.180 |",
+    "Los totales cubren nueve noches de hotel; tres comidas al día, con el desayuno comprado en una cafetería cuando el hotel no lo incluye; cuatro shuttles compartidos; el traslado del aeropuerto, los taxis locales, incluido el taxi a Místico, y el autobús del parque; el Parque Nacional Volcán Arenal, los puentes colgantes de Místico, la catarata de La Fortuna, una tarde en aguas termales, la reserva del bosque nuboso de Santa Elena y el Parque Nacional Manuel Antonio; una caminata nocturna guiada en los dos niveles superiores; dos eSIM; y un margen del 10 % para bebidas, tentempiés y propinas, que se suma a todo menos a las habitaciones. Sin las habitaciones, el viaje cuesta unos US$1.000, US$1.150 o US$1.480 por persona.",
+    "Repartido en diez días, eso son unos US$130, US$190 o US$310 por persona al día con la habitación, o US$100, US$110 o US$150 sin ella. Los precios en colones se han convertido al tipo de cambio de referencia del Banco Central de Costa Rica, de ₡439,39 por dólar estadounidense, y la libra esterlina a unas £0,77 por dólar, según los tipos del Banco Central Europeo; en nuestra [guía de dinero](costa-rica/money-costa-rica) encontrarás lo relativo a tarjetas y efectivo. Cada línea se redondea por separado a US$10, así que puede diferir de los totales en US$10 a US$20."
    ]
   },
   {
-   "title": "Qué cambia con la habitación",
+   "title": "El viaje que cubre este presupuesto",
    "paragraphs": [
-    "Del 3 al 8 de diciembre, la oferta de Black Friday del Hotel Magic Mountain en La Fortuna incluía una Superior para dos con desayuno a 144 USD por noche en tarifa no reembolsable, más un 13% de impuesto. Son 813,60 USD por cinco noches. Los otros dos presupuestos utilizan la tarifa promocional con desayuno de 160 USD, 904 USD con impuestos por cinco noches, que también cobra el 100% si cancelas. La promoción puede terminar. Comprueba que siga disponible todas las noches antes de pagar.",
-    "En Arco Iris Lodge, en Santa Elena, diciembre es temporada alta. La Standard para dos cuesta 176 USD por noche, la Superior 217 USD y la cabaña Honeymoon 320 USD. Cinco noches suman 880 USD, 1085 USD o 1600 USD, respectivamente, con desayuno y un 13% de impuesto. Son las tarifas publicadas por el hotel. Comprueba por separado la disponibilidad del 8 al 13 de diciembre."
+    "La ruta es la de diez días de nuestra guía del primer viaje y de nuestro [itinerario de diez días](costa-rica/costa-rica-10-days). El día 1 aterrizas en SJO y pasas la noche en los alrededores de Paseo Colón y La Sabana, al oeste del centro. El día 2 tomas el shuttle de las 08:00 de Volcano Travel a La Fortuna, de unas 2½ a 3 horas, y pasas la tarde en los puentes colgantes de Místico; el día 3 recorres los senderos de lava del Parque Nacional Volcán Arenal y el día 4 la catarata de La Fortuna, con la tarde en aguas termales. El día 5, la van, la lancha y la van de Green Road de las 08:00 cruzan el lago Arenal hasta Santa Elena en unas 3½ a 4 horas. El día 6 es una mañana en la reserva del bosque nuboso de Santa Elena, con una caminata nocturna guiada en Bajo del Tigre en los dos niveles superiores. El día 7 tomas el shuttle de las 08:00 de Easy Ride a Manuel Antonio, de unas cuatro horas; el día 8 es para el parque nacional y el día 9 para la playa. El día 10, la salida de las 07:30 de Easy Ride llega a SJO en unas 3½ horas.",
+    "El modelo es un viaje de enero a marzo de 2027, la temporada seca en el lado del Pacífico. Las habitaciones son las tres franjas de nuestra [guía de dónde alojarse](costa-rica/where-to-stay-costa-rica) en cada parada, a precios típicos entre semana para esos hoteles; Arco Iris Lodge y Hotel Costa Verde figuran con sus propias tarifas de temporada alta. El desayuno va en la tarifa cuando el hotel así lo indica. Para Grano de Oro, San Bosco Inn, Las Tres Banderas, Costa Verde y Sí Como No sumamos el desayuno típico en Franco, en San José (₡5.600), en Rain Forest Café, en La Fortuna (₡3.800 más el 10 % de servicio) o en Mimosítico, en Manuel Antonio (₡4.150 más impuesto y servicio).",
+    "Los precios de los restaurantes salen de la carta de cada local, con el impuesto de ventas del 13 % y el cargo por servicio del 10 % añadidos cuando la carta no los incluye; el almuerzo en el aeropuerto del día 10 se estima en aproximadamente el precio del almuerzo de ese nivel en Mimosítico. Los precios de la reserva de Santa Elena y de Bajo del Tigre son sus tarifas de 2026, y las tarifas de 2026 de Paradise Hot Springs rigen hasta el 15 de diciembre de 2026.",
+    "Los taxis se calculan con la tarifa regulada por la ARESEP para los taxis rojos, ₡870 por kilómetro (los taxis naranja del aeropuerto cobran ₡750): 19 km por carretera de La Fortuna a la entrada del parque Arenal, o unos 12 km desde Arenal Manoa, 4,8 km hasta Paradise Hot Springs y 7 km de Santa Elena a la reserva. El autobús del parque cuesta ₡420, tarifa regulada, y un taxi del pueblo a la catarata, cerca de US$10 por trayecto. Místico está a unos 20 km del pueblo, 17,7 km por la ruta 142 y 2,2 km por un camino lateral hacia arriba, a unos ₡17.400 por trayecto en taxi, o ₡11.310 desde Arenal Manoa, a unos 13 km; Místico también organiza el transporte desde los hoteles del pueblo."
    ]
   },
   {
-   "title": "Dos comidas y bebidas después del desayuno",
+   "title": "Económico: unos US$2.700 para dos",
    "paragraphs": [
-    "Las habitaciones cubren los diez desayunos. Calcula diez almuerzos y diez cenas por persona, desde la cena de llegada hasta el almuerzo de salida. Cinco días con los precios de cada pueblo dan el presupuesto de esas veinte comidas, incluido el almuerzo del día del aeropuerto. Lleva comida preparada o sustituye esa partida por el precio del terminal.",
-    "En La Fortuna, el casado de mediodía de Rain Forest Café cuesta 3500 ₡ e incluye bebida de 11:00 a 14:00. Para la opción diaria económica añade un casado normal de 5000 ₡ y dos aguas de 1000 ₡. La opción media combina casado normal, arroz con pollo, agua y limonada con hierbabuena. La superior combina arroz con pollo, arroz con mariscos y dos limonadas con hierbabuena. Con el 10% de servicio del café, son 11 550 ₡, 14 850 ₡ o 17 435 ₡ por persona y día.",
-    "En Parrillero Monteverde empieza con ensalada de pollo, sándwich vegetariano y dos refrescos. Para la opción media elige el sándwich, corvina a la parrilla, un refresco y un jugo de fruta en agua. Para mayor comodidad, pollo en salsa de hongos, corvina con camarones, un jugo y una copa de vino. La carta incluye el impuesto de ventas. Calcula otro 10% de servicio pendiente de comprobar en la cuenta: 19 250 ₡, 23 320 ₡ o 34 705 ₡ por persona y día. La tabla convierte a 440,18 ₡ por dólar estadounidense, referencia de compra del banco central publicada por Banco General para el 29 de noviembre. El cambio en efectivo o con tarjeta puede variar."
+    "El hotel económico de cada parada, casados en sodas y restaurantes locales, y visitas a los parques por cuenta propia."
+   ],
+   "bullets": [
+    "**Habitaciones, unos US$710.** Una noche en Hotel Cacts, al norte de Paseo Colón (unos US$91, con desayuno indicado), tres en San Bosco Inn, en el centro de La Fortuna (unos US$87), dos en Pensión Santa Elena, junto al Banco Nacional (unos US$57, desayuno incluido) y tres en Hotel Las Tres Banderas, en la carretera a Manuel Antonio (unos US$80).",
+    "**Comida, unos US$750.** Para cada uno: una cena temprana el día 1 en Nuestra Tierra, frente a la Plaza de la Democracia, con ceviche de pescado (₡5.700) y media ración de patacones, unos ₡9.400 con impuesto y servicio. En La Fortuna, unos ₡9.350 al día: el casado del almuerzo de Rain Forest Café (₡3.500 con bebida, de 11:00 a 14:00, más servicio) y el casado tradicional de La Casona Los Rodríguez (₡5.500 con un refresco de fruta, impuesto y servicio incluidos). En Santa Elena, unos ₡32.400 por dos días: patacones y un batido de frutas en Monteverde Brewing Company, la ensalada de pollo de Parrillero, un casado (₡5.500) en el restaurante Selvaverde junto a la puerta de la reserva y el sándwich sabich de la cervecería. En Manuel Antonio, unos ₡19.900 al día: un casado de pollo (₡4.500) y un refresco de fruta en Mimosítico, y después sopa de frijoles negros y ceviche de pescado (₡5.600) en Ronny's Place. Además, los desayunos comprados en La Fortuna y Manuel Antonio.",
+    "**Desplazamientos, unos US$710.** El coche de Easy Ride desde el aeropuerto (US$49), Volcano Travel a La Fortuna (US$44 por persona), los taxis de ida y vuelta a Místico (unos ₡34.800), dos taxis de ida y vuelta a la entrada del parque Arenal (unos ₡33.100), los taxis a la catarata (unos US$20), los taxis a las aguas termales (unos ₡8.400), Green Road a través del lago (US$45 por persona), los taxis a la reserva de Santa Elena (unos ₡12.200), Easy Ride a Manuel Antonio (US$69 por persona), el autobús del parque (₡420 por viaje) y Easy Ride de vuelta a SJO (US$59 por persona).",
+    "**Atracciones, unos US$310.** Para cada uno: el Parque Nacional Volcán Arenal (US$16,95 con IVA), los puentes colgantes de Místico por cuenta propia por la tarde (US$28 más el 13 % de impuesto), la catarata de La Fortuna (US$20), el pase de día clásico de Paradise Hot Springs (US$47, toalla y casillero incluidos), la entrada a la reserva de Santa Elena por cuenta propia (₡10.000) y el Parque Nacional Manuel Antonio (US$18,08).",
+    "**eSIM, unos US$40.** El plan de 3 GB y 30 días para Costa Rica de Saily, a US$18,99 cada uno.",
+    "**Margen, unos US$180.**"
    ]
   },
   {
-   "title": "De SJO a los hoteles y de vuelta",
+   "title": "Nivel medio: unos US$3.730 para dos",
    "paragraphs": [
-    "Reserva Volcano Travel desde SJO a La Fortuna desde 44 USD por adulto. Recoge en el aeropuerto a las 09:00 y a las 14:30 y pide estar en el punto de encuentro 15 minutos antes. Usa la salida de la tarde solo si puedes completar los trámites de llegada a tiempo. Para el 8 de diciembre, el presupuesto usa la tarifa matinal de Green Road de 45 USD por persona, incluidas las tasas obligatorias. El servicio minibús–lancha–minibús de las 08:00 tarda unas 3½–4 horas. El de las 14:00 cuesta 50 USD. Confirma que ambos hoteles estén dentro de las zonas incluidas.",
-    "Para volver a SJO el 13 de diciembre se usa la salida anunciada por Easy Ride a las 08:00 desde la zona de Monteverde a 65 USD por plaza. Calcula unas cuatro horas por carretera y comprueba la disponibilidad de ambos traslados antes de reservar vuelos. Elige un vuelo internacional tardío y deja margen para retrasos y facturación. Para un vuelo temprano, cambia la última noche en Santa Elena por una cerca de SJO y vuelve a calcular habitación y traslado. Las tres plazas interurbanas juntas parten de 154 USD por viajero. El equipaje adicional, las recogidas perdidas y las direcciones alejadas pueden encarecerlo.",
-    "Para comidas locales y trayectos cortos, la tabla prevé 30 kilómetros con taxímetro en un sedán rojo regular para la pareja durante la estancia. ARESEP fija 870 ₡ por el primer kilómetro y 870 ₡ por cada kilómetro adicional, es decir, 26 100 ₡ por esa distancia sin contar el tiempo de espera. El taxímetro depende de la ruta y las demoras."
+    "El hotel de nivel medio de cada parada, cenas de pescado y marisco sentados a la mesa y la caminata nocturna guiada en Bajo del Tigre."
+   ],
+   "bullets": [
+    "**Habitaciones, unos US$1.430.** Una noche en Parque del Lago Boutique Hotel, en la Avenida 2 (unos US$143, con desayuno indicado), tres en Hotel Arenal Rabfer, en la Calle 468 de La Fortuna (unos US$115, desayuno incluido), dos en Arco Iris Lodge, en Santa Elena (US$176 por la habitación Standard con desayuno e impuesto) y tres en Hotel Costa Verde (la habitación Efficiency a US$174 más el 13 % de impuesto, US$196,62).",
+    "**Comida, unos US$910.** Para cada uno: filete de pescado a la Calipso en Nuestra Tierra el día 1 (₡15.900 antes de impuesto y servicio). En La Fortuna, unos ₡18.000 al día: el casado de La Casona, y después corvina con camarones (₡9.500) y una limonada con hierbabuena en Rain Forest Café, salvo el día 4, cuando la cena viene con el pase de las aguas termales. En Santa Elena, unos ₡40.200 por dos días: el sándwich y la hamburguesa de la cervecería con una pinta, la corvina al ajillo de Parrillero (₡8.900) y el casado de Selvaverde. En Manuel Antonio, unos ₡24.100 al día: arroz con camarones (₡7.250) en Mimosítico y atún a la parrilla (₡10.500) en Ronny's Place, además del desayuno en Mimosítico.",
+    "**Desplazamientos, unos US$680.** Igual que en el nivel económico, pero el traslado gratuito del aeropuerto de Parque del Lago, reservado con 36 horas de antelación, sustituye al coche; más el transporte desde el hotel de Bajo del Tigre para la caminata nocturna (US$8 por persona).",
+    "**Atracciones, unos US$450.** Las entradas a los parques del nivel económico para cada uno, con el pase de día de Paradise más almuerzo o cena (US$81) en lugar del pase clásico, y la caminata nocturna guiada en Bajo del Tigre (US$30 más el 13 % de impuesto).",
+    "**eSIM, unos US$50.** El plan de 5 GB de Saily, a US$26,99 cada uno.",
+    "**Margen, unos US$210.**"
    ]
   },
   {
-   "title": "Dos salidas al bosque y datos móviles",
+   "title": "Confort: unos US$6.140 para dos",
    "paragraphs": [
-    "En Arenal Ecological Park, 65 USD por persona cubren una caminata compartida de dos horas con guía y transporte de ida y vuelta desde hoteles de la zona 1. Da el nombre del hotel antes de reservar. Este parque privado tiene entrada propia. El Parque Nacional Volcán Arenal, público, cobra aparte: 15 USD más el 13% de IVA, es decir, 16,95 USD por adulto no residente.",
-    "En Monteverde, la Big Hike de El Tigre es un paseo autoguiado de 8 km entre cascadas sin almuerzo. Cuesta 33 USD por adulto más impuestos. El traslado hotelero de ida y vuelta se paga aparte, 12 USD por persona en la zona Monteverde–Santa Elena. Reserva la caminata y después el traslado. El Reino Unido y Francia aconsejan caminar en la selva con un guía experimentado y acreditado. El Tigre añade uno por 40 USD por persona, no incluido aquí. Se calculan 4,29 USD de impuesto por entrada, un 13% pendiente de confirmar al pagar. Con esa base, los dos parques y su transporte cuestan 114,29 USD por persona. Otras reservas forestales, aguas termales y guías privados cuestan más.",
-    "Cada viajero lleva una eSIM de datos para Costa Rica de 30 días. Saily publica 18,99 USD por 3 GB, 26,99 USD por 5 GB y 36,99 USD por 10 GB. Comprueba que tu teléfono admita eSIM y que el viaje empiece dentro del plazo de activación del proveedor.",
-    "Un día de gama media para dos en La Fortuna suma unos 380 USD sin contar el margen para imprevistos. La Superior y el desayuno cuestan 180,80 USD, el almuerzo, la cena y las bebidas suman 29 700 ₡ (unos 67 USD), y la visita guiada a Arenal Ecological Park con recogida en un hotel admitido cuesta 130 USD para dos. El taxi adicional para cenar sale de la partida separada de transporte local."
+    "El hotel de categoría superior de cada parada, cenas más largas, una caminata guiada por el bosque nuboso y la caminata nocturna. Las habitaciones suponen más de la mitad de la cuenta."
+   ],
+   "bullets": [
+    "**Habitaciones, unos US$3.180.** Una noche en Hotel Grano de Oro, en la Calle 30 (unos US$212), tres en Arenal Manoa Resort & Hot Springs, a 7 km de La Fortuna en dirección al volcán (unos US$420, con buffet de desayuno indicado), dos en Hotel & Spa Poco a Poco, en Santa Elena (unos US$256, con desayuno indicado) y tres en Sí Como No Resort & Wildlife Refuge, en la carretera de Manuel Antonio (unos US$397).",
+    "**Comida, unos US$1.530.** Para cada uno: un trío de ceviches y filete de pescado a la Pacífica en Nuestra Tierra (₡24.150 antes de impuesto y servicio), y el desayuno en Franco el día 2. En La Fortuna, unos ₡29.400 al día: arroz con camarones (₡6.200) en Rain Forest Café, y después robalo asado en hoja de plátano (₡17.900) y una cerveza en Don Rufino. En Santa Elena, unos ₡62.100 por dos días: la corvina con camarones (₡13.500) y el filete de atún (₡16.900) de Parrillero con una copa de vino, una ensalada y una pinta en la cervecería, y el casado de Selvaverde. En Manuel Antonio, unos ₡39.500 al día: ceviche y pescado al ajillo en Mimosítico, y después pargo rojo entero frito (₡12.500) y ceviche de atún en Ronny's Place, además del desayuno en Mimosítico.",
+    "**Desplazamientos, unos US$760.** Igual que en el nivel económico, sin los taxis a las aguas termales, más el transporte de Bajo del Tigre. En Arenal Manoa los taxis parten desde 7 km más lejos: unos 12 km por trayecto hasta la entrada del parque (₡20.900 en total), unos 13 km por trayecto hasta Místico (₡22.600 en total), la tarifa de la catarata más 7 km por trayecto, y un taxi de ida y de vuelta a cenar al pueblo tres noches (unos ₡36.500).",
+    "**Atracciones, unos US$330.** Las entradas a los parques y la caminata nocturna del nivel económico, con la caminata guiada de historia natural de 2½ horas de la reserva de Santa Elena (₡20.000 por persona) en lugar de la entrada por cuenta propia. Las aguas termales son las piscinas propias de Arenal Manoa, abiertas a sus huéspedes.",
+    "**eSIM, unos US$70.** El plan de 10 GB de Saily, a US$36,99 cada uno.",
+    "**Margen, unos US$270.**"
    ]
   },
   {
-   "title": "Añadir un vuelo de ida y vuelta desde Londres",
+   "title": "Un día en cada nivel",
    "paragraphs": [
-    "Iberia anunció un ida y vuelta Londres–San José (SJO) desde 657 GBP por persona del 12 de abril al 5 de mayo de 2027, un viaje de 23 noches. Para un presupuesto de diciembre en libras, los gastos en destino de gama media son unos 1470 GBP por persona al cambio de referencia del BCE del 27 de noviembre: 1,0957 USD y 0,83504 GBP por euro. Añade el vuelo de tus propias fechas.",
-    "Busca del 3 al 13 de diciembre para los dos pasajeros juntos y compara equipaje, precio final y horarios con los traslados compartidos. Falta confirmar el precio de un vuelo que coincida con esas diez noches de diciembre. La [ruta de siete días](costa-rica/costa-rica-7-days) y la [ruta de diez días](costa-rica/costa-rica-10-days) tienen otras pernoctaciones y sus propios costes parciales."
+    "El día 8 es el día de Manuel Antonio: desayuno, el autobús al parque y de vuelta, la entrada al parque, almuerzo y cena. Los costos son por persona e incluyen la mitad de la habitación de esa noche."
+   ],
+   "bullets": [
+    "**Económico, unos US$125.** El desayuno en Mimosítico (unos ₡5.100), el autobús (₡840), la entrada (US$18,08) y las comidas en Mimosítico y Ronny's Place (unos ₡19.900) suman unos US$77, US$85 con el margen, más la mitad de la habitación de Las Tres Banderas (US$40).",
+    "**Nivel medio, unos US$195.** El mismo desayuno, autobús y entrada, con arroz con camarones y atún a la parrilla (unos ₡24.100), suman unos US$86, US$95 con el margen, más la mitad de la habitación de Costa Verde (US$98).",
+    "**Confort, unos US$330.** El mismo desayuno, autobús y entrada, con ceviche, pescado al ajillo y el pargo entero (unos ₡39.500), suman unos US$121, US$134 con el margen, más la mitad de la habitación de Sí Como No (US$199)."
+   ]
+  },
+  {
+   "title": "Vuelos, el total con el vuelo y el viaje de siete días",
+   "paragraphs": [
+    "Desde Londres, British Airways vuela directo de Heathrow a San José (SJO) en unas 11½ horas, y otras aerolíneas conectan a través de sus hubs. La página de KAYAK de Londres a San José da £674 a £918 como precio típico de un billete de ida y vuelta, así que calcula unas **£650 a £900 por persona**. Sumado a los totales, el viaje de diez días sale así:",
+    "| Nivel | Por persona, £ | Para dos, £ |\n|---|---:|---:|\n| Económico | 1.680-1.930 | 3.370-3.870 |\n| Medio | 2.080-2.330 | 4.150-4.650 |\n| Confort | 3.000-3.250 | 6.000-6.500 |",
+    "La tasa de salida de US$29 va incluida en la mayoría de los billetes de avión; si el tuyo indica que no lo está, págala en el aeropuerto en efectivo o con tarjeta. Reserva un vuelo de regreso a última hora de la tarde o por la noche: el shuttle de las 07:30 desde Manuel Antonio llega hacia las 11:00, antes de los retrasos de la carretera.",
+    "Nuestro [itinerario de siete días](costa-rica/costa-rica-7-days) conserva San José, La Fortuna y Santa Elena y regresa a SJO desde Monteverde el día 7 con el shuttle de las 08:00 de Easy Ride (US$65 por persona, unas cuatro horas). Calculado del mismo modo, con los mismos hoteles, comidas y entradas y sin las tres noches en Manuel Antonio, cuesta unos **US$950, US$1.260 o US$2.050 por persona** para dos que comparten habitación, sin contar el vuelo."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "¿Es este el presupuesto del itinerario de diez días?",
-   "a": "El itinerario de diez días tiene nueve noches de hotel e incluye Manuel Antonio. Este presupuesto tiene diez noches en dos pueblos, cinco en cada uno."
+   "q": "¿Cuánto cuesta un viaje de diez días a Costa Rica?",
+   "a": "En la ruta Arenal, Monteverde y Manuel Antonio, para dos personas que comparten habitación, unos US$1.350 por persona con presupuesto ajustado (£1.030), US$1.860 en nivel medio (£1.430) o US$3.070 en nivel confort (£2.350), con nueve noches de hotel, todas las comidas, los shuttles, los taxis y las entradas a los parques. Un billete de ida y vuelta desde Londres suma unas £650 a £900 por persona."
   },
   {
-   "q": "¿Los totales de los hoteles incluyen desayuno e impuestos?",
-   "a": "Sí. Los totales de La Fortuna añaden el 13% y las tarifas de Santa Elena ya lo incluyen. Ambos alojamientos incluyen desayuno."
+   "q": "¿Cuánto debo presupuestar por día en Costa Rica?",
+   "a": "En esta ruta, unos US$130 por persona al día con presupuesto ajustado, US$190 en nivel medio y US$310 en nivel confort con la habitación, o US$100, US$110 y US$150 sin ella, como promedio de los diez días."
   },
   {
-   "q": "¿El presupuesto del bosque incluye un coche o un guía cada día?",
-   "a": "Cubre dos excursiones, una caminata guiada y un paseo por libre, con el transporte local indicado. Calcula aparte otras actividades."
+   "q": "¿Cuánto cuestan los shuttles?",
+   "a": "US$217 por persona por los cuatro tramos: Volcano Travel a La Fortuna (desde US$44), la travesía del lago de Green Road (US$45 a las 08:00, US$50 a las 14:00), Easy Ride de Monteverde a Manuel Antonio (US$69) y Easy Ride de vuelta a SJO (US$59). La [guía de transporte](costa-rica/transport-costa-rica) los compara con el autobús y el coche de alquiler."
   },
   {
-   "q": "¿Qué vuelo debo añadir?",
-   "a": "Usa un ida y vuelta a SJO con tiempo suficiente para ambos traslados compartidos del aeropuerto. La tarifa desde Londres es una comparación de primavera para una estancia más larga."
+   "q": "¿Cuánto cuestan los parques nacionales?",
+   "a": "El Parque Nacional Volcán Arenal cobra a un adulto no residente US$15 más el 13 % de IVA, es decir, US$16,95, que se paga con tarjeta en la entrada. Manuel Antonio cuesta US$18,08 para un adulto extranjero, que se reserva en línea con el SINAC; cierra los martes. La catarata de La Fortuna, gestionada por una asociación local, cobra US$20 a los visitantes extranjeros."
+  },
+  {
+   "q": "¿El viaje de siete días es mucho más barato?",
+   "a": "Sí. Sin las tres noches en Manuel Antonio y regresando de Monteverde a SJO el día 7, cuesta unos US$950 por persona con presupuesto ajustado, US$1.260 en nivel medio o US$2.050 en nivel confort, para dos que comparten habitación."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "La Fortuna",
-   "note": "Cinco noches, del 3 al 8 de diciembre. En los tres presupuestos se comparte una Superior con desayuno."
+   "name": "San José",
+   "note": "Noche 1, al oeste del centro, para el shuttle de las 08:00 a La Fortuna.",
+   "hotels": [
+    {
+     "note": "La noche en San José del nivel económico, con desayuno indicado.",
+     "rate": "Unos US$91 por noche en KAYAK (precio medio entre semana de este hotel), 2 de diciembre de 2026"
+    },
+    {
+     "note": "La noche en San José del nivel medio, cerca del parque La Sabana.",
+     "rate": "Unos US$143 por noche en KAYAK (precio medio entre semana de este hotel), 2 de diciembre de 2026"
+    },
+    {
+     "note": "La noche en San José del nivel confort, en una casa restaurada con restaurante propio.",
+     "rate": "Unos US$212 por noche en KAYAK (precio medio entre semana de este hotel), 2 de diciembre de 2026"
+    }
+   ]
   },
   {
-   "name": "Santa Elena",
-   "note": "Cinco noches, del 8 al 13 de diciembre. Las tarifas Standard, Superior y Honeymoon Cabin incluyen desayuno e impuestos."
+   "name": "La Fortuna",
+   "note": "Noches 2 a 4, para el parque Arenal y la catarata.",
+   "hotels": [
+    {
+     "note": "Las tres noches del nivel económico, en el centro del pueblo.",
+     "rate": "Unos US$87 por noche en KAYAK (precio medio entre semana de este hotel), 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las tres noches del nivel medio, en el pueblo, con desayuno incluido.",
+     "rate": "Unos US$115 por noche en KAYAK (precio medio entre semana de este hotel), 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las tres noches del nivel confort, con aguas termales y vistas al volcán.",
+     "rate": "Unos US$420 por noche en KAYAK (precio medio entre semana de este hotel), 2 de diciembre de 2026"
+    }
+   ]
+  },
+  {
+   "name": "Santa Elena (Monteverde)",
+   "note": "Noches 5 y 6, para la mañana en el bosque nuboso y la caminata nocturna.",
+   "hotels": [
+    {
+     "note": "Las dos noches del nivel económico, en el centro del pueblo, con desayuno incluido.",
+     "rate": "Unos US$57 por noche en KAYAK (precio medio entre semana de este hotel), 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las dos noches del nivel medio, en jardines a una cuadra de la carretera principal.",
+     "rate": "US$176 por noche para dos en una habitación Standard en temporada alta (US$166 en temporada baja), con desayuno y 13 % de impuesto incluidos, en el sitio del propio hotel, 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las dos noches del nivel confort, con spa y desayuno buffet.",
+     "rate": "Unos US$256 por noche en KAYAK (precio medio entre semana de este hotel), 2 de diciembre de 2026"
+    }
+   ]
+  },
+  {
+   "name": "Manuel Antonio",
+   "note": "Noches 7 a 9, para el parque nacional y la playa.",
+   "hotels": [
+    {
+     "note": "Las tres noches del nivel económico, en la carretera de la colina, con piscina.",
+     "rate": "Unos US$80 por noche en KAYAK (precio medio entre semana de este hotel), 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las tres noches del nivel medio, una habitación Efficiency con cocina.",
+     "rate": "US$174 más el 13 % de impuesto por noche por una habitación Efficiency, del 3 de enero al 30 de abril de 2027 (US$128 más impuesto hasta el 24 de diciembre de 2026), en el sitio del propio hotel, 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las tres noches del nivel confort, en la colina sobre el parque.",
+     "rate": "Unos US$397 por noche en KAYAK (precio medio entre semana de este hotel), 2 de diciembre de 2026"
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Hotel Magic Mountain · reserva directa para dos",
-   "supports": "Oferta de la Superior del 3 al 8 de diciembre, desayuno, cancelación y 13% de impuesto de ventas."
-  },
-  {
-   "label": "Arco Iris Lodge · precios de habitaciones",
-   "supports": "Ocupación doble de temporada alta en Standard, Superior y Honeymoon Cabin, con desayuno e impuestos."
+   "label": "Arco Iris Lodge · tarifas de habitaciones",
+   "supports": "Tarifa de temporada alta de la habitación Standard para dos, con tarifas que incluyen el 13 % de impuesto."
   },
   {
    "label": "Rain Forest Café · carta de La Fortuna",
-   "supports": "Almuerzos, cenas, bebidas y cargo por servicio indicado por separado."
+   "supports": "Desayunos, casado del almuerzo con bebida, platos de arroz y pescado, bebidas; el 10 % de servicio no está incluido."
   },
   {
    "label": "Parrillero Monteverde · carta del restaurante",
-   "supports": "Ensalada, sándwich, carnes, pescados, bebidas e impuesto de ventas incluido."
+   "supports": "Ensaladas, platos de pescado y atún, refrescos de fruta, bebidas sin alcohol y vino, con el impuesto de ventas incluido."
   },
   {
    "label": "Volcano Travel · de SJO a La Fortuna",
-   "supports": "Salidas compartidas, precio mínimo de adulto y requisitos de recogida."
+   "supports": "Salidas compartidas desde San José ciudad y SJO, tarifa de adulto desde US$44, duración del trayecto y equipaje permitido."
   },
   {
    "label": "Green Road · travesía del lago Arenal",
-   "supports": "Tarifas por persona en salidas compartidas por la mañana y la tarde, duración, zonas hoteleras y cargos obligatorios."
+   "supports": "Tarifas por persona de las salidas compartidas de las 08:00 y las 14:00, duración del trayecto y tasas obligatorias incluidas."
   },
   {
    "label": "Easy Ride · desde Monteverde",
-   "supports": "Salida de Santa Elena a SJO, unidad de cobro y duración aproximada."
+   "supports": "De Monteverde a Manuel Antonio y a SJO: salidas, tarifas y duración de los trayectos."
   },
   {
-   "label": "ARESEP · tarifas de taxi regular",
-   "supports": "Banderazo, kilómetro y espera para sedanes regulares desde el 27 de octubre de 2026."
+   "label": "ARESEP · tarifas de taxis regulares",
+   "supports": "Taxis sedán rojos: ₡870 de bajada de bandera y ₡870 por kilómetro, vigentes desde el 27 de octubre de 2026; el taxímetro marca la tarifa máxima."
   },
   {
-   "label": "Arenal Ecological Park · entrada y paseo guiado",
-   "supports": "Servicios de la caminata guiada, impuesto y zona de transporte."
+   "label": "Saily · planes eSIM de Costa Rica",
+   "supports": "Planes de datos de 30 días para Costa Rica y sus precios."
   },
   {
-   "label": "El Tigre Waterfalls · caminatas y transporte de hotel",
-   "supports": "Precio base de Big Hike más impuestos, longitud, comidas y transporte hotelero subcontratado."
-  },
-  {
-   "label": "Saily · planes eSIM para Costa Rica",
-   "supports": "Volúmenes y precios de datos para 30 días."
-  },
-  {
-   "label": "Banco General · tabla histórica de cambio",
-   "supports": "Tipo de compra de referencia del BCCR el 29 de noviembre de 2026."
-  },
-  {
-   "label": "Banco Central Europeo · tipos de referencia del 27 de noviembre",
-   "supports": "GBP y USD por euro el 27 de noviembre de 2026."
-  },
-  {
-   "label": "Iberia · de Londres a San José, Costa Rica",
-   "supports": "Ida y vuelta anunciado a SJO y fechas de viaje en primavera."
+   "label": "Banco General · tabla histórica de tipos de cambio",
+   "supports": "Tipo de cambio de referencia de compra del BCCR el 1 de diciembre de 2026."
   },
   {
    "label": "Instituto Costarricense de Turismo · planificación de Arenal",
-   "supports": "Tarifa de adulto sin IVA del parque nacional, que se paga aparte."
+   "supports": "Tarifa de entrada del Parque Nacional Volcán Arenal para adultos no residentes antes del IVA y horario de apertura."
   },
   {
-   "label": "Ministerio de Hacienda · IVA turístico",
-   "supports": "IVA del 13% desde julio de 2023 en servicios turísticos registrados."
+   "label": "Banco Central Europeo · tipos de cambio de referencia del euro",
+   "supports": "USD y GBP por euro el 1 de diciembre de 2026."
   },
   {
-   "label": "Ministerio británico de Asuntos Exteriores · seguridad en Costa Rica",
-   "supports": "Entrada en zonas de selva con un guía local experimentado."
+   "label": "Hotel Costa Verde · habitación Efficiency",
+   "supports": "Habitación Efficiency: dos camas dobles, cocina y tarifas por temporada de 2026 y 2027 más el 13 %."
   },
   {
-   "label": "Ministerio francés para Europa y de Asuntos Exteriores · seguridad en Costa Rica",
-   "supports": "Guía acreditado para excursiones a selvas y volcanes."
+   "label": "KAYAK · Hotel Cacts",
+   "supports": "Precio medio entre semana, dirección al norte de Paseo Colón y desayuno de cortesía."
+  },
+  {
+   "label": "KAYAK · Parque del Lago Boutique Hotel",
+   "supports": "Precio medio entre semana, dirección y desayuno gratuito."
+  },
+  {
+   "label": "KAYAK · Hotel Grano de Oro",
+   "supports": "Precio medio entre semana y dirección."
+  },
+  {
+   "label": "KAYAK · San Bosco Inn",
+   "supports": "Precio medio entre semana y dirección al norte del Banco Nacional."
+  },
+  {
+   "label": "KAYAK · Hotel Arenal Rabfer",
+   "supports": "Precio medio entre semana."
+  },
+  {
+   "label": "KAYAK · Arenal Manoa Resort & Hot Springs",
+   "supports": "Precio medio entre semana, buffet de desayuno de cortesía y ubicación a 7 km de La Fortuna."
+  },
+  {
+   "label": "KAYAK · Pensión Santa Elena",
+   "supports": "Precio medio entre semana."
+  },
+  {
+   "label": "KAYAK · Hotel & Spa Poco a Poco",
+   "supports": "Precio medio entre semana, desayuno buffet gratuito y dirección al este del Ranario."
+  },
+  {
+   "label": "KAYAK · Hotel Las Tres Banderas",
+   "supports": "Precio medio entre semana y dirección en la carretera a Manuel Antonio."
+  },
+  {
+   "label": "KAYAK · Sí Como No Resort & Wildlife Refuge",
+   "supports": "Precio medio entre semana y dirección a 4 km por la carretera hacia el parque."
+  },
+  {
+   "label": "KAYAK · vuelos de Londres a San José",
+   "supports": "Rango de precios típico de ida y vuelta (£674 a £918 según la consulta del 2 de diciembre de 2026), vuelos directos de British Airways desde Heathrow y su duración, y aerolíneas con conexión."
+  },
+  {
+   "label": "Instituto Costarricense de Turismo · guía de las Llanuras del Norte",
+   "supports": "Ruta 142 durante 17 km y el desvío de 2 km hasta la entrada del parque Arenal."
+  },
+  {
+   "label": "ADIFORT · preguntas sobre la catarata de La Fortuna",
+   "supports": "Tarifa para visitantes extranjeros y precio del taxi hasta la catarata."
+  },
+  {
+   "label": "Instituto Costarricense de Turismo · reserva de Santa Elena",
+   "supports": "Distancia desde el pueblo de Santa Elena."
+  },
+  {
+   "label": "Reserva Bosque Nuboso Santa Elena · tarifas",
+   "supports": "Tarifas de adultos para la visita por cuenta propia y la guiada, vigentes en 2026."
+  },
+  {
+   "label": "Reserva Santa Elena · restaurante Selvaverde",
+   "supports": "Precios del casado y de los batidos de fruta, y horario de apertura."
+  },
+  {
+   "label": "Liga para la Conservación de Monteverde · Bajo del Tigre",
+   "supports": "Tarifa de la caminata nocturna antes de impuestos, mínimo de dos personas y precio del transporte desde el hotel."
+  },
+  {
+   "label": "Reserva Biológica Bosque Nuboso Monteverde · visitas",
+   "supports": "Visitas con horario desde el Centro de Visitantes."
+  },
+  {
+   "label": "Easy Ride · de Manuel Antonio a SJO",
+   "supports": "Salidas, tarifa y duración del trayecto a SJO."
+  },
+  {
+   "label": "La Casona Los Rodríguez · carta",
+   "supports": "Casado con un refresco de fruta; los precios incluyen IVA y servicio."
+  },
+  {
+   "label": "Don Rufino · carta",
+   "supports": "Platos fuertes y cerveza, con servicio e impuesto incluidos."
+  },
+  {
+   "label": "Monteverde Brewing Company · carta",
+   "supports": "Patacones, sándwiches, ensaladas, hamburguesas, batidos y cerveza, con impuestos incluidos."
+  },
+  {
+   "label": "Mimosítico · carta",
+   "supports": "Desayunos, casados, arroz con camarones, ceviche, pescado y bebidas, sin impuestos incluidos."
+  },
+  {
+   "label": "Ronny's Place · carta",
+   "supports": "Sopas, ceviches, atún a la parrilla y pargo entero, más el 13 % de impuesto y el 10 % de servicio."
+  },
+  {
+   "label": "Nuestra Tierra · carta",
+   "supports": "Ceviches, patacones y platos de pescado, con precios antes de impuestos."
+  },
+  {
+   "label": "Franco · carta",
+   "supports": "Precio del desayuno típico y la sucursal de la Nunciatura."
+  },
+  {
+   "label": "Instituto Costarricense de Turismo · consejos de viaje",
+   "supports": "IVA del 13 % y servicio del 10 % en los restaurantes; la tasa de salida de US$29."
+  },
+  {
+   "label": "FCDO del Reino Unido · requisitos de entrada",
+   "supports": "Tasa de salida de US$29, normalmente incluida en el billete."
+  },
+  {
+   "label": "Instituto Costarricense de Turismo · preguntas de los visitantes de Arenal",
+   "supports": "Entradas en la entrada del parque solo con tarjeta de crédito o débito."
+  },
+  {
+   "label": "Sistema costarricense de información jurídica · días de apertura de Manuel Antonio",
+   "supports": "Abre los lunes y cierra los martes desde el 1 de abril de 2021."
+  },
+  {
+   "label": "Easy Ride · SJO Airport Express",
+   "supports": "US$49 por trayecto, hasta cuatro personas, entre SJO y un hotel de San José."
+  },
+  {
+   "label": "Instituto Costarricense de Turismo · preguntas sobre Manuel Antonio",
+   "supports": "Tarifa de adulto extranjero y entradas solo en línea."
+  },
+  {
+   "label": "Hotel Arenal Rabfer · ubicación y habitaciones",
+   "supports": "Dirección en la Calle 468 y desayuno incluido en todas las tarifas."
+  },
+  {
+   "label": "Pensión Santa Elena",
+   "supports": "Ubicación junto al Banco Nacional y desayuno incluido."
+  },
+  {
+   "label": "ARESEP · tarifas reguladas de autobús (registro de datos abiertos)",
+   "supports": "Ruta 653, Quepos–Playas de Manuel Antonio, tarifa regular de ₡420, vigente desde el 28 de octubre de 2026."
+  },
+  {
+   "label": "Instituto Costarricense de Turismo · Parque Nacional Volcán Arenal",
+   "supports": "Ruta 142 durante 17 km y después 2 km hasta la entrada del parque."
+  },
+  {
+   "label": "Paradise Hot Springs · pases de día y precios",
+   "supports": "Tarifas de 2026: pase de día clásico US$47 por adulto, pase de día + comida US$81 (almuerzo de 12:30 a 15:30 o cena de 17:30 a 20:30 en Azalia), acceso de 11:00 a 21:00, toalla y casillero incluidos. Estas tarifas son válidas hasta el 15 de diciembre de 2026."
+  },
+  {
+   "label": "Paradise Hot Springs",
+   "supports": "Ubicación a 4,8 km al noroeste del parque de La Fortuna."
+  },
+  {
+   "label": "ARESEP · tarifas de taxis del aeropuerto",
+   "supports": "Taxis sedán del aeropuerto (naranja): ₡750 de bajada de bandera y ₡750 por kilómetro, vigentes desde el 27 de octubre de 2026."
+  },
+  {
+   "label": "Parque del Lago Boutique Hotel",
+   "supports": "Traslado de cortesía de SJO al hotel, de 04:00 a 22:00, reservado al menos 36 horas antes de la llegada."
+  },
+  {
+   "label": "Arenal Manoa Hot Springs Resort · aguas termales",
+   "supports": "Dos zonas de aguas termales dentro del resort para sus huéspedes."
+  },
+  {
+   "label": "Místico Park · recorrido por cuenta propia",
+   "supports": "Recorrido por cuenta propia desde US$28 más impuestos por la tarde (US$32 por la mañana); horarios cada 30 minutos de 06:00 a 15:50; servicio de transporte al centro de La Fortuna y a hoteles cercanos."
+  },
+  {
+   "label": "Ministerio de Hacienda · IVA",
+   "supports": "Tasa de IVA del 13 %, usada para el precio de Místico con impuesto."
   }
  ],
  "airport": {
   "name": "Aeropuerto Internacional Juan Santamaría",
-  "onward": "Usa el punto de recogida en el aeropuerto que te asigne el transportista o el hotel."
+  "onward": "El coche privado de Easy Ride, o el traslado gratuito de Parque del Lago en el nivel medio, hasta los hoteles de San José el día 1; el shuttle compartido de Easy Ride de Manuel Antonio de vuelta a SJO el día 10."
  },
  "photos": {
   "costa-rica-trip-cost-1": {
-   "alt": "Estatua en un vestíbulo dorado entre altos vanos con cortinajes",
+   "alt": "Estatua en un vestíbulo dorado entre puertas altas con cortinas",
    "caption": "El vestíbulo del Teatro Nacional de San José."
   },
   "costa-rica-trip-cost-2": {
@@ -184,19 +433,19 @@
    "caption": "El Museo del Jade de San José."
   },
   "costa-rica-trip-cost-3": {
-   "alt": "Recipientes de especias molidas rojas y amarillas tras un escaparate",
+   "alt": "Recipientes con especias molidas rojas y amarillas tras el escaparate de una tienda",
    "caption": "Un puesto de especias en el Mercado Central de San José."
   },
   "costa-rica-trip-cost-4": {
-   "alt": "Una hilera de aerogeneradores sobre colinas con niebla en el lago Arenal",
-   "caption": "Aerogeneradores en una cresta cerca del lago Arenal."
+   "alt": "Una hilera de aerogeneradores sobre colinas brumosas junto al lago Arenal",
+   "caption": "Aerogeneradores en una loma cerca del lago Arenal."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
