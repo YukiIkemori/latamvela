@@ -63,6 +63,7 @@ COMPARE = json.loads((SITE / 'compare.json').read_text())
 CONTACT = json.loads((SITE / 'contact.json').read_text())
 PRIVACY = json.loads((SITE / 'privacy.json').read_text())
 CLARITY = json.loads((SITE / 'clarity.json').read_text())
+STAY_PICKS = {k: v for k, v in json.loads((SITE / 'stay-picks.json').read_text()).items() if not k.startswith('_')}   # destination -> stay-guide districts
 PARTNERS = json.loads((SITE / 'partners.json').read_text())   # account IDs (empty = not set yet; see the file's note)
 CLARITY_PROJECT = PARTNERS['clarityProject']
 ALERTS = json.loads((SITE / 'alerts.json').read_text())['alerts']   # service alerts above the short answer
@@ -498,13 +499,75 @@ def named_hotels(a):
     return out
 
 
+def _stay_guide(lang, ref, country):
+    """A guide with named hotels, as (the version `lang` serves, its English, translated); `ref` is a slug or country/slug."""
+    gc, gs = ref.split('/', 1) if '/' in ref else (country, ref)
+    cd = COUNTRIES.get(gc)
+    if not cd:
+        return None
+    g = cd['byLang'].get(lang, {}).get(gs)
+    en_g = (g or {}).get('_en') or cd['bySlug'].get(gs)
+    if not en_g:
+        return None
+    return dict(g or en_g, _country=gc), en_g, lang == 'en' or bool(g)
+
+
+def _districts(g, en_g):
+    """The Stay22 districts with named hotels of a guide: (English, served version, campaign base index)."""
+    en_c = [b for b in en_g.get('hotelBases', []) if not b.get('officialBookingUrl')]
+    g_c = [b for b in g.get('hotelBases', []) if not b.get('officialBookingUrl')]
+    return [(eb, g_c[k], 100 + k * 10) for k, eb in enumerate(en_c) if eb.get('hotels') and k < len(g_c) and g_c[k].get('hotels')]
+
+
+def stay_picks(lang, country, a):
+    """Yuki, 6 December 2026: named hotels another guide of the site already picked, shown where this guide sends the
+    reader to sleep, as (districts [(district, campaign base index, guide, translated)]). A destination gets the districts
+    site/stay-picks.json names (a where-to-stay or trip-cost guide, in its own or another country). An itinerary gets,
+    for each stop hotel, the district of the stay guide or trip-cost guide that also picked that hotel, so the reader
+    sees the budget and upper choices next to it. Districts are found by their English name (or hotel name) in the
+    version the page's language serves (a frozen English copy included), so a rewritten guide drops a stale entry
+    instead of showing the wrong town. `translated` is False when that guide has no translation in `lang`: then only
+    names, bands and buttons are shown, no English notes."""
+    out = []
+    if a.get('kind', 'destination') == 'destination':
+        entry = STAY_PICKS.get(f'{country}/{a["slug"]}')
+        own = [b for b in a.get('hotelBases', []) if not b.get('officialBookingUrl')]
+        if entry and 'hotels' in entry and entry['base'] < len(own):   # hotels picked for this destination's own district
+            k = entry['base']
+            return [({**own[k], 'hotels': entry['hotels']}, 200 + k * 10, None, True)]   # no hotel notes; the district keeps its own
+        sg = entry and entry.get('guide') and _stay_guide(lang, entry['guide'], country)
+        if sg:
+            ds = {eb['name']: (b, i) for eb, b, i in _districts(sg[0], sg[1])}
+            out = [(*ds[n], sg[0], sg[2]) for n in entry['bases'] if n in ds]
+    elif a.get('kind') == 'itineraries' and COUNTRIES.get(country):
+        cd = COUNTRIES[country]
+        refs = sorted((s for s in cd['bySlug'] if s.startswith('where-to-stay')), key=lambda s: s != f'where-to-stay-{country}') + [f'{country}-trip-cost']
+        guides = [sg for r in refs if (sg := _stay_guide(lang, r, country))]
+        seen = set()
+        for stop in a.get('hotelBases', []):
+            if not stop.get('hotel') or stop.get('officialBookingUrl'):
+                continue
+            name = stop.get('hotelName') or stop['name']
+            hit = next(((b, i, sg[0], sg[2]) for sg in guides for eb, b, i in _districts(sg[0], sg[1])
+                        if any(h['name'] == name for h in eb['hotels'])), None)
+            if hit and (hit[2]['slug'], hit[1]) not in seen:
+                seen.add((hit[2]['slug'], hit[1]))
+                out.append(hit)
+    return out or None
+
+
+SUFFIX_LANGS = ('fi', 'hu')
+
+
 def link_hotel_names(html_in, lang, country, a, hotels, linked):
     """Yuki, 6 December 2026: a hotel the guide names is a disclosed Stay22 link where the reader meets it. The first
     mention of each named hotel in the body (paragraphs, tables, bullets) becomes a sponsored link to that property;
     later mentions stay text. Only text outside tags and links is touched; `linked` carries the done names across
     sections. Hotel names are not translated, so translated pages get the same links."""
-    todo = sorted({(h.get('hotelName') or h['name']): (h, i) for h, i, _ in hotels if (h.get('hotelName') or h['name']) not in linked}.items(),
-                  key=lambda kv: -len(kv[0]))
+    first = {}
+    for h, i, _ in hotels:   # the guide's own entry wins over the same hotel picked by another guide (an itinerary stop keeps its nights)
+        first.setdefault(h.get('hotelName') or h['name'], (h, i))
+    todo = sorted(((n, v) for n, v in first.items() if n not in linked), key=lambda kv: -len(kv[0]))
     if not todo:
         return html_in
     out, depth = [], 0
@@ -516,9 +579,13 @@ def link_hotel_names(html_in, lang, country, a, hotels, linked):
             for name, (h, idx) in todo:
                 if name in linked:
                     continue
-                m = re.search(r'(?<![\w&])' + re.escape(e(name)) + r'(?!\w)', part)
+                # Finnish and Hungarian attach case endings to the name (Hotel Milanissa, Hotel Milanban): the name is linked, the ending follows
+                m = re.search(r'(?<![\w&])' + re.escape(e(name)) + ('' if lang in SUFFIX_LANGS else r'(?!\w)'), part)
                 if m:
-                    links.append(ext(hotel_url(lang, country, a['slug'], h, idx, 'inline'), m.group(0), 'hotel-link', True, lang))
+                    link = ext(hotel_url(lang, country, a['slug'], h, idx, 'inline'), m.group(0), 'hotel-link', True, lang)
+                    if h.get('nights') and not h.get('checkin'):   # an itinerary stop: site.js adds its dates on click, as on its button
+                        link = link.replace('<a ', f'<a data-stay-nights="{int(h["nights"])}" ', 1)
+                    links.append(link)
                     part = f'{part[:m.start()]}\x00{len(links) - 1}\x00{part[m.end():]}'   # a marker, so the link text is not searched again
                     linked.add(name)
             part = re.sub(r'\x00(\d+)\x00', lambda mm: links[int(mm.group(1))], part)
@@ -1529,6 +1596,13 @@ def answer_booking(lang, country, a):
     # "Quick picks" (Yuki, 4 November 2026): the first district's named hotels by price band, else up to three
     # bases (Stay22 only since 1 December 2026); the label above is the box's only disclosure (rules section 9).
     commercial = [b for b in a.get('hotelBases', []) if not b.get('officialBookingUrl')]
+    picked = stay_picks(lang, country, a)
+    if picked and a.get('kind', 'destination') == 'destination':   # a destination's quick picks are the stay guide's named hotels for it (6 December 2026)
+        b, base_i = picked[0][:2]
+        btns = ''.join(hotel_button(lang, country, a['slug'], h, base_i + j, f'{e(u["hotelBands"].get(h.get("band"), u["hotelButton"]))}{colon(lang)} {e(h["name"])} ↗', 'answer')
+                       for j, h in enumerate(b['hotels'][:3]))
+        return (f'<aside class="answer-booking" aria-label="{e(u["advertising"])}" data-pagefind-ignore><p class="kicker">{e(u["advertising"])}</p>'
+                f'<p class="answer-booking-title"><strong>{e(u["quickPicks"])}</strong></p><div class="booking-actions">{btns}</div></aside>')
     if commercial[0].get('hotels'):
         picks = [(h, f'{e(u["hotelBands"].get(h.get("band"), u["hotelButton"]))}{colon(lang)} {e(h["name"])} ↗') for h in commercial[0]['hotels'][:3]]
     else:
@@ -1706,15 +1780,17 @@ def article_page(lang, data, a):
     # practical guides put a key point, not a duration or a hotel area, in the three facts
     fact_labels = COMPARE['practicalFacts'][lang] if a.get('kind') == 'planning' and lang in COMPARE['practicalFacts'] else (u['recommendedTime'], u['base'], u['season'])
 
-    def district_hotels(b, k):
-        """A district of a where-to-stay guide with its named hotels, one per price band (rules section 9)."""
+    def district_hotels(b, k, base=None, notes=True):
+        """A district of a where-to-stay guide with its named hotels, one per price band (rules section 9). A destination
+        shows its stay guide's districts too (`base` is their campaign index; `notes` False leaves out English notes)."""
         bands = u['hotelBands']
+        base = k * 10 if base is None else base
         rows = ''.join(
-            f'<li class="named-hotel"><p><span class="hotel-band">{e(bands[h["band"]])}</span> <strong>{e(h["name"])}</strong></p>'   # the street address only feeds the Stay22 search (review 11/5)
-            + (f'<p>{text(h["note"], lang)}</p>' if h.get('note') else '') + (f'<p class="small">{text(h["rate"], lang)}</p>' if h.get('rate') else '')
-            + hotel_button(lang, country, a['slug'], h, k * 10 + j, f'{e(u["hotelButton"])}{colon(lang)} {e(h["name"])} ↗') + '</li>'
+            f'<li class="named-hotel"><p>' + (f'<span class="hotel-band">{e(bands[h["band"]])}</span> ' if h.get('band') else '') + f'<strong>{e(h["name"])}</strong></p>'   # the street address only feeds the Stay22 search (review 11/5)
+            + (f'<p>{text(h["note"], lang)}</p>' if notes and h.get('note') else '') + (f'<p class="small">{text(h["rate"], lang)}</p>' if notes and h.get('rate') else '')
+            + hotel_button(lang, country, a['slug'], h, base + j, f'{e(u["hotelButton"])}{colon(lang)} {e(h["name"])} ↗') + '</li>'
             for j, h in enumerate(b['hotels']))
-        return (f'<li class="district"><strong>{e(b["name"])}</strong>' + (f' — {text(b["note"], lang)}' if b.get('note') else '')
+        return (f'<li class="district"><strong>{e(b["name"])}</strong>' + (f' — {text(b["note"], lang)}' if notes and b.get('note') else '')
                 + f'<ul class="district-hotels">{rows}</ul></li>')
 
     def stay_block():
@@ -1731,14 +1807,25 @@ def article_page(lang, data, a):
                           + f'<div class="booking-actions">{buttons}</div></aside>')
         if commercial:
             places = ' / '.join(b['name'] for b in commercial)
+            pick_source = ''
             plain = [b for b in commercial if not b.get('hotels')]
             buttons = ''.join(hotel_button(lang, country, a['slug'], b, k, f'{e(u["hotelButton"])}{colon(lang)} {e(b["name"])} ↗') for k, b in enumerate(commercial) if not b.get('hotels'))
-            notes = ''.join(f'<li><strong>{e(b["name"])}</strong> — {text(b["note"], lang)}</li>' for b in plain if b.get('note'))
+            own_picked = {b['name'] for b, _, g, _ in (picked or []) if g is None}   # listed once, with its hotels, below
+            notes = ''.join(f'<li><strong>{e(b["name"])}</strong> — {text(b["note"], lang)}</li>' for b in plain if b.get('note') and b['name'] not in own_picked)
             notes += ''.join(district_hotels(b, k) for k, b in enumerate(commercial) if b.get('hotels'))
+            if picked:   # named hotels another guide picked for this place, with a link to that guide
+                links = []
+                stops = {x.get('hotelName') or x['name'] for x in commercial if x.get('hotel')}   # an itinerary's own stop hotels keep their own button
+                for b, base_i, g, translated in picked:
+                    notes += district_hotels({**b, 'hotels': [h for h in b['hotels'] if h['name'] not in stops]}, 0, base_i, translated)
+                    link = text(f'[{g["name"]}]({g["_country"]}/{g["slug"]})', lang) if translated and g else ''
+                    if '<a ' in link and link not in links:
+                        links.append(link)
+                pick_source = f'<p class="small stay-picks-source">{" · ".join(links)}</p>' if links else ''
             profile = (a.get('stayText') or u['profiles'][a.get('stayProfile', 'city')]).replace('{places}', places)
             block_id = '' if official else ' id="accommodation"'
             blocks.append(f'<aside class="booking-box"{block_id} data-pagefind-ignore><p class="kicker">{e(u["advertising"])} · Stay22</p><h2>{e(u["hotelTitle"])}</h2>'
-                          f'<p>{e(profile)}</p>' + (f'<ul class="base-notes">{notes}</ul>' if notes else '') 
+                          f'<p>{e(profile)}</p>' + (f'<ul class="base-notes">{notes}</ul>' if notes else '') + pick_source
                           + (f'<div class="booking-actions">{buttons}</div>' if buttons else '') + f'<p class="small">{e(u["hotelCheck"])}</p></aside>')
         return ''.join(blocks)
 
@@ -1812,7 +1899,8 @@ def article_page(lang, data, a):
     # positions come from the English guide, so they apply only while the page has the same sections
     same = len(en_guide['sections']) == n and a.get('kind') == 'itineraries'
     itin = glance_info(en_guide) if same else (set(), None, [], None, None)
-    hotels = named_hotels(a)
+    picked = stay_picks(lang, country, a)
+    hotels = named_hotels(a) + [(h, base_i + j, None) for b, base_i, *_ in (picked or []) for j, h in enumerate(b['hotels'])]
     linked = set()
     # Yuki, 6 December 2026: each district of a stay guide also gets its three Stay22 buttons right after the section
     # that discusses its hotels (the one naming most of them), not only in the box after `staySection`.
@@ -1869,7 +1957,7 @@ def article_page(lang, data, a):
     parts.append(plan_links(lang, data, a))
     parts.append(festival_links(lang, data, a))
     parts.append(month_links(lang, data, a))
-    parts.append(f'<section id="questions" class="faq"><h2>{e(u["questions"])}</h2>' + ''.join(f'<div><h3>{e(f["q"])}</h3><p>{text(f["a"], lang)}</p></div>' for f in a['faqs']) + '</section>')
+    parts.append(f'<section id="questions" class="faq"><h2>{e(u["questions"])}</h2>' + ''.join(f'<div><h3>{e(f["q"])}</h3><p>{link_hotel_names(text(f["a"], lang), lang, country, a, hotels, linked)}</p></div>' for f in a['faqs']) + '</section>')
     src_items = ''.join(f'<li>{ext(s["url"], e(s["label"]) + " ↗", lang=lang)}<span class="source-meta">' + (f'{e(u["supports"])}{colon(lang)} {e(body_dates(s["supports"], lang))}' if s.get('supports') else '') + (f' · {e(u["checked"])} {e(fmt_date(lang, s["checkedOn"]))}' if s.get('checkedOn') else (f' · {e(u["officialLink"])}' if s.get('supports') else '')) + '</span></li>' for s in a['sources'])
     # Sources and photo credits are collapsed by default; the advice line stays visible (Yuki, 2026-10-30).
     sources_html = (f'<section id="sources" class="sources" data-pagefind-ignore><details class="refs"><summary><h2>{e(u["sourcesTitle"])}</h2><span class="refs-count">({len(a["sources"])})</span></summary>'

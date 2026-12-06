@@ -75,6 +75,15 @@ class MoreFalsePositiveTests(unittest.TestCase):
     def test_figure_space_grouping(self):
         self.assertEqual(checker.nums('1\u2007392 km'), Counter({1392: 1}))
 
+    def test_bis_zu_range_and_polish_line_price(self):
+        self.ok('de', 'fares about MXN 700–800 an hour for the boat', 'Tarife von etwa MXN 700 bis zu 800 pro Stunde für das Boot')
+        self.ok('pl', 'BOB 3 first line, BOB 2 transfer', 'pierwsza linia 3 BOB, przesiadka 2 BOB')
+        self.ok('pl', 'about US$950 on a budget and US$2,050 in comfort', 'około 950 USD w wersji budżetowej i 2050 USD w komfortowej')
+
+    def test_day_number_year_after_from_and_addresses(self):
+        self.ok('pt', 'the same back on day 4, and MXN 6 for a taxi', 'o mesmo no dia 4, e MXN 6 de táxi')
+        self.ok('pl', 'S/163 from 2027 and S/152 in 2026', 'S/163 od 2027 i S/152 w 2026')
+
     def test_dates(self):
         self.ok('da', 'BOB 12.09 for 5 to 7 December. Until April 2026 it was held.',
                 'BOB 12,09 fra den 5. december til den 7. december. Indtil april 2026 blev den holdt.')
