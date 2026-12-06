@@ -1,248 +1,451 @@
 {
  "lang": "hu",
  "source": "ecuador-trip-cost",
- "sourceModifiedAt": "2026-11-30",
- "name": "Ecuadori utazás költségei",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Ecuador utazási költségei",
  "province": "Ecuador",
- "title": "Mennyibe kerül tíz éjszaka Ecuadorban: Quito, Otavalo és Santa Cruz",
- "description": "Egy tizenegy napos, kétfős út költségei: hat éj Quitóban, otavalói kirándulás, négy éj Puerto Ayorában, galápagosi belépő és repülés a szigetekre.",
- "searchIntent": "Számolja ki egy tizenegy napos, kétfős út költségét: hat quitói éjszaka, egy otavalói kirándulás és négy éj Puerto Ayorában, a galápagosi belépővel és a szigetekre tartó repülésekkel együtt.",
- "intro": "Öt quitói éjszaka elég időt hagy az óvárosra és egy otavalói piacnapra. Ezután repüljön Baltrára, töltsön négy éjszakát Santa Cruz szigetén, majd a nemzetközi járat előtt aludjon még egyszer Quitóban. Ez az utazás tíz szállodai éjszakából áll. A külön [tíznapos útvonal](ecuador/ecuador-10-days) kilenc éjszakát tartalmaz, és egy második szigetet is magában foglal.",
- "answer": "Középkategóriában a repülőjegyek nélkül számoljon fejenként körülbelül 1420 USD-vel, két főre 2830 USD-vel, 10% tartalékkal együtt. Kérjen árajánlatot a Quito–Baltra oda-vissza útra mindkét utazóra, a poggyásszal együtt, a tartózkodási kategóriájuknak megfelelően. Az árajánlatot 10%-kal megnövelve adja hozzá a földi költségkerethez. A nemzetközi repülés külön tétel.",
- "duration": "11 nap (10 éjszaka)",
- "base": "Quito 5 éjszaka, Puerto Ayora 4, Quito 1",
- "season": "Az otavalói napot keddre vagy szombatra időzítse. Az utazás hónapjára kérjen új árat egyszerre az összes repülésre és mindkét szállodára.",
- "stayText": "Az első öt éjszakát és az utolsó szárazföldi éjszakát külön foglalja le, köztük négy éjszakával Santa Cruz szigetén.",
+ "title": "Mennyibe kerül tíz nap Ecuadorban: Quito és két Galápagos-sziget két főre",
+ "description": "Quito, Santa Cruz és San Cristóbal tíz nap alatt, szigeti repüléssel és parkdíjjal: fejenként kb. USD 1390 takarékosan, USD 2120 közepesen, USD 3460 komfortosan.",
+ "searchIntent": "Mennyibe kerül tíz nap Ecuadorban: teljes költségvetés Quitóra és a Galápagosra (Santa Cruz és San Cristóbal) takarékos, közepes és komfortos szinten, szállodai szobákkal, étkezéssel, szigeti repülőjegyekkel, parkbelépőkkel, komppal, túrákkal, SIM-kártyával és a Londonból induló repülőjeggyel.",
+ "intro": "Az első ecuadori út klasszikus programja három éjszaka Quitóban, majd hat éjszaka a Galápagos-szigeteken: négy Puerto Ayorában (Santa Cruz), kettő Puerto Baquerizo Morenóban (San Cristóbal), Baltrára érkezve és San Cristóbalról hazaindulva. Ez az útikalauz három szinten árazza be az utat két, szobán osztozó utazóra, a [tíznapos útiterv](ecuador/ecuador-10-days) éjszakáit követve; a végösszegekben minden étkezés, szigeti repülőjegy, parkbelépő, komp és hajós nap benne van, majd a szárazföldi hetet is beárazza. A végén csak az otthonról induló repülőjegyet kell hozzáadni.",
+ "answer": "Tíz nap Ecuadorban a quitói és galápagosi útvonalunkon fejenként kb. **USD 1390 takarékosan**, **USD 2120 közepes** vagy **USD 3460 komfortos szinten** kerül két, szobán osztozó utazóra, az otthonról induló repülőjegy nélkül. Ebben benne van kilenc szállodai éjszaka, minden étkezés, mindkét szigeti repülőút, a komp, a North Seymour-i hajós nap és 10% tartalék. Két tétel minden szinten ugyanannyi: **USD 200** fejenként a Galápagos-nemzeti park belépője, és **USD 240** a North Seymour-i nap. Először a két szigeti repülőjegyet foglalja le, azután a négy puerto ayorai éjszakát. Ha egy hetet inkább a szárazföldön töltene, Quitóban, a Cotopaxinál és Bañosban, az fejenként kb. USD 560, 850 vagy 1280. Egy londoni retúrjegy fejenként kb. GBP 900-1330-cel növeli a költséget.",
+ "duration": "10 nap, 9 éjszaka: 3 Quitóban, 4 Puerto Ayorában (Santa Cruz) és 2 Puerto Baquerizo Morenóban (San Cristóbal).",
+ "base": "Quito, Puerto Ayora és Puerto Baquerizo Moreno, a North Seymour-i hajós nappal és Santa Cruz felföldjével.",
+ "season": "Karácsonyon, farsangon és húsvéti héten kívüli, hétköznapi éjszakákra számolva.",
+ "stayText": "Foglaljon szobát itt: {places}, a saját időpontjaira; a fenti összegek ezek árával számolnak.",
  "keywords": [
-  "ecuadori utazás költségei",
-  "ecuadori utazás",
-  "Quito 5 éjszaka, Puerto Ayora 4, Quito 1"
+  "Ecuador utazási költségei",
+  "Ecuador költségvetés",
+  "mennyibe kerül Ecuador",
+  "Galápagos utazás költsége",
+  "Ecuador 10 nap költség",
+  "Ecuador napi utazási költségvetés"
  ],
  "sections": [
   {
-   "title": "Három költségkeret két felnőttnek",
+   "title": "A végösszegek",
    "paragraphs": [
-    "| Utazás | Földi költség fejenként | Földi költség két főre | Két főre, ha a belföldi repülések összesen 540,94 USD-be kerülnek |\n| --- | ---: | ---: | ---: |\n| Takarékos | 1050 USD | 2090 USD | 2690 USD |\n| Középkategóriás | 1420 USD | 2830 USD | 3430 USD |\n| Kényelmes | 1890 USD | 3780 USD | 4380 USD |",
-    "Az árak amerikai dollárban értendők, két nem rezidens brit felnőttre, akik egy szobán osztoznak. Az első napon vacsoraidőre érkeznek Quitóba, és a tizenegyedik napon reggeli után indulnak el. Az első öt éjszaka után mind a négy szigeti éjszaka Puerto Ayorában telik. Az utolsó quitói éjszaka egy szárazföldi csatlakozási napot biztosít. A végösszegeket a legközelebbi tíz dollárra kerekítettük. Mindkét kétfős oszlop 10% tartalékot tartalmaz az általa lefedett költségekre. Az utolsó oszlop a meghirdetett legalacsonyabb viteldíjakkal számol; az első kettő a repülőjegyeket egyáltalán nem tartalmazza."
+    "Tíz nap két, szobán osztozó utazónak nagyjából ennyibe kerül, az otthonról induló repülőjegy nélkül:",
+    "| Szint | Fejenként, kb. | Kettőre, kb. | Ebből szobák, kettőre |\n| --- | ---: | ---: | ---: |\n| Takarékos | USD 1390 (GBP 1060) | USD 2780 (GBP 2130) | USD 440 |\n| Közepes | USD 2120 (GBP 1620) | USD 4230 (GBP 3240) | USD 1480 |\n| Komfortos | USD 3460 (GBP 2650) | USD 6910 (GBP 5290) | USD 3220 |",
+    "Ebben benne van kilenc szállodai éjszaka, minden étkezés, mindkét szigeti repülőút, a parkbelépők, minden transzfer és komp, a túrák, fejenként egy eSIM, valamint 10% tartalék mindenre, kivéve a szobákat, a repülőjegyeket és a belépődíjakat. Ez napi kb. USD 140, 210 vagy 350 fejenként; a szobák nélkül kb. USD 1170, 1370 vagy 1840 fejenként. A font az Európai Központi Bank keresztárfolyamán szerepel, kb. USD 1,31 fontonként."
    ]
   },
   {
-   "title": "Milyen szobákat kap ezért az árért?",
+   "title": "Az útvonal, amelyet ez a költségvetés fed le",
    "paragraphs": [
-    "Mindhárom változat a quitói Hotel Seis de Diciembre reggelit is tartalmazó, 65 USD-s kétszemélyes szobájával számol. Santa Cruzon a takarékos lehetőség a Costa del Sol Guest House szobánként 50 USD-ért, plusz 12 USD két reggeliért. Középkategóriában a Hotel Mainao 159,99 USD-s kétszemélyes szobája, kényelmes szinten pedig ugyanennek a szállodának privát erkélyes, king méretű ágyas superior szobája jár 292,99 USD-ért. A Mainao mindkét ára tartalmazza az adót és a reggelit.",
-    "Tíz éjszakára ez két főre 638, 1029,96 vagy 1561,96 USD szállás- és reggeliköltséget jelent. A Seis de Diciembre és a Costa del Sol ezeken az árlistaoldalakon nem tünteti fel külön az adókat. Kérje el az utazási dátumaira szóló végleges szobaszámlát; minden további szállodai díj kívül esik ezeken az összegeken."
+    "Két felnőtt a [Ecuador 10 nap alatt](ecuador/ecuador-10-days) útvonalunk éjszakáit követi: három éjszaka Quito óvárosában, a 4. napon repülés Baltrára, négy éjszaka Puerto Ayorában a North Seymour-i és a felföldi kirándulással, a 8. napon komp San Cristóbalra, két éjszaka Puerto Baquerizo Morenóban, majd a 10. napon repülés vissza Quitóba, az útiterv TelefériQo-s fel- és lejutása (két főre USD 18) nélkül. Az árak 2026 novemberének végi, hétköznapi éjszakákra szólnak, karácsonyon, farsangon és húsvéti héten kívül. Hogy az egyes tételek mire épülnek:"
+   ],
+   "bullets": [
+    "**Szobák:** a [hol szálljunk meg útikalauzunk](ecuador/where-to-stay-ecuador) szállodái, saját áraikon vagy a KAYAK átlagos hétköznapi éjszakai árán. A reggeli benne van az árban vagy be van számolva, kivéve a Plaza Grande Hotelben, a Golden Bay Galápagosban és a szárazföldi héten a Cotopaxi melletti Los Mortiños kivételével mindenhol: foglaláskor kérdezze meg a reggelit.",
+    "**Étkezések:** Quitóban két ebéd és három vacsora, Santa Cruzon három ebéd és négy vacsora, San Cristóbalon három ebéd és két vacsora; a North Seymour-i és a Kicker Rock-i hajón ebédet adnak. A quitói árak két étterem étlapjából valók; a szigeti étkezések egy helyi szervező 2026-os sávjainak nagyjából a közepét követik: USD 6,50 egy napi menüs ebéd, USD 10 hal vagy ceviche egy helyi étkezdében, USD 23 egy turistaétteremben, USD 3,25 egy helyi sör (USD 6 egy turistaétteremben).",
+    "**Szigeti repülőjegyek:** a KAYAK jellemző retúrjegyárainak fele (USD 309-439 Quito-Baltra, USD 325-391 San Cristóbal-Quito), szintenként az alsó, a középső és a felső érték.",
+    "**Díjak, transzferek és túrák:** hivatalos díjak és a szervezők saját viteldíjai; vízumdíj nincs, mert a brit útlevél birtokosainak, többek között, nem kell vízum ([beutazási útikalauz](ecuador/entry-ecuador))."
    ]
   },
   {
-   "title": "A négy quitói reptéri transzfer",
+   "title": "Takarékos szint: kb. USD 2780 két főre",
    "paragraphs": [
-    "Számoljon négy transzferrel: a nemzetközi érkezéskor, a Baltrára induló járathoz, a Baltráról való visszaérkezéskor és a nemzetközi induláshoz. A Ruta Shuttle a repülőtér és a város közötti utat járművenként 35 USD-től hirdeti, legfeljebb három főre. Ezen az induló áron a négy út a párnak 140 USD-be kerül. A városban töltött napokra adjon hozzá fejenként hat metróutat a 0,45 USD-s normál viteldíjjal.",
-    "A LATAM ecuadori útvonaloldalai egy irányra 122,79 USD-től kezdődő viteldíjat mutattak Quitóból Baltrára, és 147,68 USD-t az ellenkező irányban. Ez két főre 540,94 USD lenne poggyász nélkül. A meghirdetett árakból nem derül ki, hogy két nem rezidens utas megveheti-e ezeket a viteldíjakat egymáshoz illő dátumokra. A földi költségkeret nem tartalmazza a repüléseket."
+    "Egyszerű szállodák és vendégházak, levesek és menüs ebédek, a nyilvános busz Baltráról és a parki díjszabású hajó a szigetek között."
+   ],
+   "bullets": [
+    "**Szobák, kb. USD 440.** Hostal Viena Internacional, Flores 600, Quito (kb. USD 42 reggelivel), Costa del Sol Guest House Puerto Ayorában (USD 50, plusz USD 12 a reggeli két főre) és Casa de Jeimy, Colón és Avenida 12 de Febrero, Puerto Baquerizo Moreno (kb. USD 35).",
+    "**Szigeti repülőjegyek, kb. USD 630.** Fejenként kb. USD 317 a két útra.",
+    "**Parkbelépő és tranzitkártya, USD 440.** Fejenként USD 200 és USD 20.",
+    "**Étkezés, kb. USD 370.** Quitóban fejenként napi kb. USD 23 a Hasta la Vuelta, Señorban: ebédre humita és tamal de gallina gyümölcslével, vacsorára locro quiteño, a burgonyás-sajtos leves (USD 6,99) empanadas de verdével (USD 5,99). Puerto Ayorában napi kb. USD 18: napi menüs ebéd a halkikötő melletti Mercado Municipalban (kb. USD 6,50), és a nap grillezett hala vízzel a Calle Charles Binford bódéinál, amelyek este elfoglalják az utcát (kb. USD 11,50). San Cristóbalon napi kb. USD 25: encebollado, a tonhalas-yucás leves (kb. USD 3,50) vagy reggelire bolón de verde, napi menüs ebéd, és grillezett hal rizzsel és babbal az El Sabor Costeñóban (kb. USD 10).",
+    "**Helyi közlekedés, kb. USD 240.** A Ruta Shuttle repülőtéri autója kétszer (USD 35 autónként); a Lobito busz (USD 5), az Itabaca kompja (USD 1) és a busz Puerto Ayorába (kb. USD 5) fejenként; a parki díjszabású hajó San Cristóbalra (USD 30, plusz USD 0,80 a vízitaxi); valamint a Taxi Express háromórás felföldi útja (USD 84 autónként). A tartalék fedezi a San Cristóbal-i repülőtérre menő buszt vagy taxit (USD 2-3).",
+    "**Látnivalók és túrák, kb. USD 490.** A La Compañía templom (USD 6 külföldi felnőtteknek) és a Feeling Galápagos North Seymour-i napja (USD 240) mindkettőjüknek.",
+    "**SIM-kártyák, kb. USD 50.** Fejenként egy 15 napos Airalo eSIM (USD 23).",
+    "**Tartalék, kb. USD 110.**"
    ]
   },
   {
-   "title": "Baltráról a szállásig és vissza",
+   "title": "Közepes szint: kb. USD 4230 két főre",
    "paragraphs": [
-    "A repülőtér üzemeltetője 5 USD-re becsüli a Lobito buszt, 1 USD-re a csatornán átkelő bárkát és 2,50 USD-re a Puerto Ayorába tartó közúti buszt. A takarékos és a középkategóriás változat felnőttenként ezzel a 8,50 USD-s odaúti viszonyítási összeggel számol. A kényelmes változat megtartja a buszt és a bárkát, a csatornától pedig a Taxi Express 42 USD-s autójával számol a pár számára.",
-    "A visszaút más szolgáltatással történik. Az Ecuador Trails a szállodától Baltráig tartó transzfert személyenként 60 USD-től hirdeti, és közli, hogy sofőrje intézi a szállítási díjakat, a kompot is beleértve. Erre az irányra két főre 120 USD-t tervezzen. A Santa Cruz-i árvízi vészhelyzet után az Egyesült Királyság útlezárásokról és a Baltra repülőtérre vezető közlekedés zavarairól számolt be. Mielőtt megvenné bármelyik vissza nem téríthető repülőjegyet, kérdezze meg a szigeti szolgáltatóját, hogy az út, a bárka és a repülőtéri csatlakozások mindkét irányban működni fognak-e. Ha nem tudják biztosítani az átjutását, halassza el a [Santa Cruz-i tartózkodást](ecuador/galapagos)."
+    "Egy butikszálloda a La Rondán, étteremben elfogyasztott étkezések, a szállodai felvétellel járó komp és egy öbölkörút."
+   ],
+   "bullets": [
+    "**Szobák, kb. USD 1480.** La Casona de la Ronda a Calle Moralesen (kb. USD 132), Hotel Mainao Puerto Ayorában (USD 159,99 adókkal) és a Casa Opuntia a Playa de Oro mellett (kb. USD 224), mind reggelivel.",
+    "**Szigeti repülőjegyek, kb. USD 730.** Fejenként kb. USD 366.",
+    "**Parkdíjak, USD 440.**",
+    "**Étkezés, kb. USD 490.** Quitóban fejenként napi kb. USD 27: ebédre llapingachos, a sajttal töltött burgonyalepény (USD 7,99), vacsorára seco de pollo (USD 11,99) vagy fritada chichával a Hasta la Vuelta, Señorban, egy vacsora pedig hornado Cantuña, sült sertéshús (USD 16,09) a La Capillában. Puerto Ayorában napi kb. USD 27: ebédre ceviche helyi sörrel egy helyi étkezdében, vacsorára a nap fogása sörrel a Charles Binford bódéinál (fejenként kb. USD 13). San Cristóbalon napi kb. USD 36: napi menüs ebéd, és a nap fogása sörrel az El Descanso Marineróban (főételek kb. USD 15-25).",
+    "**Helyi közlekedés, kb. USD 290.** Mint a takarékos szinten, de a GPS Ferry hajójával (USD 55, szállodai felvétellel).",
+    "**Látnivalók és túrák, kb. USD 610.** La Compañía, a Museo de la Ciudad (USD 8), North Seymour és a Feeling Galápagos öbölkörútja (USD 50) a Playa de los Perrosra, a Tintoreras kilátóhoz és a Las Grietas snorkelezésre alkalmas medencéjéhez.",
+    "**SIM-kártyák, kb. USD 50.**",
+    "**Tartalék, kb. USD 140.**"
    ]
   },
   {
-   "title": "Mennyit tesz hozzá a múzeum, a piac és a szigetek?",
+   "title": "Komfortos szint: kb. USD 6910 két főre",
    "paragraphs": [
-    "A Galápagos Nemzeti Park belépője ebben a látogatói kategóriában felnőttenként 200 USD, az elektronikus tranzitkártya pedig további 20 USD fejenként. Quitóban a Museo de la Ciudad a Latin-Amerikán kívülről érkező felnőtt látogatóktól 8 USD-t kér.",
-    "Mindhárom változat tartalmazza a Day Tours Ecuador keddi vagy szombati, Quitóból induló otavalói kirándulását fejenként 55 USD-ért. Az ebéd és a képesített idegenvezető benne van az árban. Felnőttenként vigyen 5 USD készpénzt a quitsatói napóra belépőjére.",
-    "A takarékos változat a Santa Cruzon töltött napokat a városra és a part menti helyekre hagyja. A középkategóriás változat hozzáadja a Feeling Galapagos idegenvezetéses öböltúráját, fejenként 50 USD-től. Ez a túra Las Grietast is érinti, ahová az idegenvezető csak akkor viheti be Önt, ha egy bejegyzett galápagosi utazási iroda előbb időpontot foglalt. A túra foglalásakor kérje el a visszaigazolt időpontot. A kényelmes változat ezt a túrát és a Taxi Express Los Gemelos-i oda-vissza útját is tartalmazza, járművenként 56 USD-ért, legfeljebb négy főre. Ez utóbbi csak szállítás; egy külön előírt idegenvezető vagy helyszíni díj további költséget jelentene."
+    "A nagy szálloda Quito főterén, egy vízparti fogadó Puerto Ayorában, vízparti éttermi étkezések, taxi az Itabaca-csatornától és egy hajós nap a Kicker Rockhoz. A szobák a számla majdnem felét teszik ki."
+   ],
+   "bullets": [
+    "**Szobák, kb. USD 3220.** Plaza Grande Hotel a Plaza de la Independencián (kb. USD 329), az Angermeyer Waterfront Inn a Punta Estradán, vízitaxival megközelítve (kb. USD 364 reggelivel) és a Golden Bay Galápagos a Calle Charles Darwinen (kb. USD 391).",
+    "**Szigeti repülőjegyek, kb. USD 830.** Fejenként kb. USD 415.",
+    "**Parkdíjak, USD 440.**",
+    "**Étkezés, kb. USD 810.** Quitóban fejenként napi kb. USD 42: ebédre Jipijapa-ceviche halból mogyoróval (USD 13,99) vagy hornado a La Capillában, vacsorára seco de chivo, báránypörkölt uvilla-szószban (USD 16,99), vagy tengeri sügér garnélarák-szószban kézműves sörrel és desszerttel a Hasta la Vuelta, Señorban. Puerto Ayorában napi kb. USD 51: ebédre Ceviche Lab halból, polipból és garnélarákból (USD 17,99) gyümölcslével az 1835 Restaurant & Coffee-ban, vacsorára grillezett hal sörrel az Avenida Charles Darwin vízpartján álló egyik étteremben (kb. USD 29). San Cristóbalon ceviche-ebéd a The Pierben, a Jesús de los Mares mólónál (kb. USD 18,50), és grillezett hal sörrel a malecónon (kb. USD 29).",
+    "**Helyi közlekedés, kb. USD 320.** Mint a közepes szinten, de taxival az Itabaca-csatornától (USD 30 autónként) és vízitaxikkal az Angermeyerhez (USD 0,80 átkelésenként).",
+    "**Látnivalók és túrák, kb. USD 1020.** Mint a közepes szinten, plusz a Perfect Destiny hétórás Kicker Rock-i snorkelezős napja fejenként USD 208-ért, ebéddel és felszereléssel (a neoprénruha külön fizetendő).",
+    "**SIM-kártyák, kb. USD 50.**",
+    "**Tartalék, kb. USD 220.**"
    ]
   },
   {
-   "title": "Tizenkilenc ebéd és vacsora, plusz reggeli",
+   "title": "Egy nap minden szinten",
    "paragraphs": [
-    "Minden utazóra kilenc ebéd és tíz vacsora jut. Négy ebéd és négy vacsora Santa Cruzon van. Az öt szárazföldi ebéd egyike már benne van az otavalói túra árában. Mind a tíz reggeli szerepel a szobaköltségekben. Az alábbi árak alapján más ételeket is választhat nagyjából ugyanakkora összegért.",
-    "A quitói Hasta la Vuelta, Señor étteremben a takarékos ételpár a 6,99 USD-s locro leves és a 7,99 USD-s llapingachos tojással és chorizóval. A középkategóriás változat egy 8,99 USD-s csirkés szendviccsel és egy 11,99 USD-s seco de pollóval számol. A kényelmes változat a 14,99 USD-s fritadával és a 16,99 USD-s seco de chivóval számol. Az első összeget négy fizetős szárazföldi ebédre, a másodikat hat vacsorára számítsa.",
-    "A Puerto Ayora-i 1835 Restaurant & Coffee étlapjáról egy könnyebb nap árazásához egy 8,99 USD-s reggeliszendvicset és egy 12,99 USD-s zöldséges parmigianát vegyen alapul. A középkategóriás változat a 15,99 USD-s Bahía Gardner burgert párosítja a 17,99 USD-s puttanescával. A kényelmes változat egy 17,99 USD-s cevichét párosít egy közepes, 31,99 USD-s brujo hallal. Az étkezési becslések az adott étlapokat helyi árszintként használják, és nem ígérik, hogy minden étel a nap minden órájában kapható.",
-    "Az extra italokra számoljon fejenként hat quitói kávéval 2,05 USD-ért és négy szigeti kávéval 3,75 USD-ért. A takarékos utazásnál adjon hozzá 23 USD-t egy 15 napos, 5 GB-os ecuadori eSIM-ért egy kompatibilis telefonra, a többi változatnál pedig utazónként egyet. A szigeti repülés előtt töltse le a térképeket; az adatcsomag ára független attól, hogy az egyes látogatói helyszíneken van-e lefedettség."
+    "A 7. nap a felföldi nap: reggel taxival az El Chato teknőseihez és a Los Gemelos Scalesia-erdejébe, majd a díjtalan Charles Darwin Kutatóállomás. Fejenként, a taxi felével (USD 42) és a szoba felével, a tartalékkal együtt:"
+   ],
+   "bullets": [
+    "**Takarékos, kb. USD 100:** piaci ebéd és bódés vacsora (kb. USD 18), Costa del Sol (USD 31).",
+    "**Közepes, kb. USD 160:** ceviche-ebéd és bódés vacsora (kb. USD 27), Hotel Mainao (USD 80).",
+    "**Komfortos, kb. USD 290:** ebéd az 1835-ben és vacsora a vízparton (kb. USD 51), két vízitaxi, az Angermeyer (kb. USD 182)."
    ]
   },
   {
-   "title": "Hogyan adódnak össze a számlák?",
+   "title": "Hét nap a szárazföldön",
    "paragraphs": [
-    "| Két főre, USD | Takarékos | Középkategóriás | Kényelmes |\n| --- | ---: | ---: | ---: |\n| Szobák és reggelik | 638,00 | 1029,96 | 1561,96 |\n| Ebédek és vacsorák | 327,64 | 487,64 | 723,64 |\n| Földi közlekedés | 282,40 | 282,40 | 319,40 |\n| Látogatások és szigeti díjak | 576,00 | 676,00 | 732,00 |\n| Italok és mobilinternet | 77,60 | 100,60 | 100,60 |\n| Földi részösszeg | 1901,64 | 2576,60 | 3437,60 |\n| 10% harapnivalókra, borravalókra és változásokra | 190,16 | 257,66 | 343,76 |",
-    "A középkategóriás földi költségek a tartalék nélkül két főre 2576,60 USD-t tesznek ki. Az új végösszeghez szorozza meg 1,10-zel ezeknek a költségeknek és a szigetekre szóló tényleges repülőjegyeinek az összegét. Adja hozzá a személyes utasbiztosítást és a foglalásán szereplő esetleges további szállodai adót."
+    "A [hétnapos útvonalunk](ecuador/ecuador-7-days) kihagyja a szigeteket: három éjszaka Quitóban egy otavalói nappal, egy éjszaka a Cotopaxi melletti lodge-ban és kettő Bañosban, minden szakaszra előre lefoglalt autóval. Két, szobán osztozó utazóra, a Cotopaxi-lodge vacsorája nélkül:",
+    "| Szint | Fejenként, kb. | Kettőre, kb. | Ebből szobák, kettőre |\n| --- | ---: | ---: | ---: |\n| Takarékos | USD 560 (GBP 430) | USD 1130 | USD 280 |\n| Közepes | USD 850 (GBP 650) | USD 1690 | USD 740 |\n| Komfortos | USD 1280 (GBP 980) | USD 2550 | USD 1450 |",
+    "Quito ugyanaz, mint fent. A Cotopaxi közelében: Chuquiragua Lodge (kb. USD 102), Hacienda Los Mortiños (kb. USD 152 reggelivel) vagy Hacienda El Porvenir (kb. USD 175); Bañosban Hostal Timara (kb. USD 24), La Floresta Hotel (kb. USD 95) vagy Sangay Spa Hotel (kb. USD 143), a KAYAK átlagos hétköznapi éjszakai árán. A négy autó járművenként USD 35, 110, 140 és 110: a repülőtértől Quitóba, tovább a lodge-hoz, Bañosba és vissza a repülőtérre; ha a USD 140-os transzfer helyett az útiterv USD 170-os egész napos, nemzeti parkon átvezető autóját választja, a közepes szintű hét kb. USD 1730-ra jön ki két főre.",
+    "Minden szint tartalmazza a Day Tours Ecuador otavalói napját (fejenként USD 55 ebéddel, plusz USD 5 készpénzben a Quitsato napórájánál), a La Compañíát, a Termas de la Virgent (USD 4), a Pailón del Diablót (USD 3), egy eSIM-et és a 10% tartalékot, amely a Río Verdébe vezető utat is fedezi. A bañosi ebédek hornado vagy llapingachos piaci tányérok (kb. USD 3), vagy a vízeséses napon a Río Verde-i Llanganatesben (napi menü USD 17,50, pisztráng USD 18,50, gyümölcslé USD 4). A vacsorák és a komfortos szint többi ebédje kb. USD 8, 12 vagy 15, a quitói Hasta la Vuelta, Señor llapingachosa, seco de pollója vagy fritadája szerint beárazva. A lodge vacsorája külön költség, és nincs benne ezekben az összegekben."
    ]
   },
   {
-   "title": "Adja hozzá a hazai indulású repülést",
+   "title": "Repülőjegyek és a végösszeg a repülőjeggyel",
    "paragraphs": [
-    "Az Iberia egy London–Quito oda-vissza jegyet 1015 GBP-től mutatott 2027. május 23-tól június 14-ig, ami hosszabb utazás. Két ilyen árú jegy 2030 GBP-vel növelné az ecuadori kiadásait. Ha a belföldi repülések is a meghirdetett legalacsonyabb viteldíjaknak felelnének meg, az összesített középkategóriás példa két főre nagyjából 3430 USD plusz 2030 GBP lenne. Kérjen árat a nemzetközi oda-vissza útra a saját tíz éjszakájához, utazási osztályához és poggyászához."
+    "A szigeti repülőjegyeket foglalja le először, mert ezek rögzítik az egész útvonal időpontjait. Az Avianca és a LATAM Quitóból közvetlenül repül Baltrára, kb. 2 óra 15 perc alatt; Quitón keresztül csatlakozzon, ne Guayaquilon ([Galápagos útikalauz](ecuador/galapagos)). A parkbelépőt készpénz dollárban fizesse Baltrán. A Santa Cruz-i áradások után 2026. október 31-én rendkívüli állapotot hirdettek, és az Egyesült Királyság úttorlaszokról és a baltrai repülőtérre vezető utazás zavarairól számolt be, ezért indulás előtt győződjön meg róla, hogy az Itabaca-Puerto Ayora út járható.",
+    "Londonból a KAYAK egyszer átszállós összeköttetéseket mutat Bogotán, Madridon vagy Amszterdamon át, az elmúlt évben GBP 902-1333-ért oda-vissza, ezért számoljon **fejenként kb. GBP 900-1330-cel**. A tíznapos végösszegekkel együtt:",
+    "| Szint | Fejenként, GBP | Kettőre, GBP |\n| --- | ---: | ---: |\n| Takarékos | 1970-2400 | 3930-4790 |\n| Közepes | 2520-2950 | 5040-5910 |\n| Komfortos | 3550-3980 | 7100-7960 |",
+    "A 10. napon a San Cristóbal-i járat Quito repülőterére érkezik, ahonnan a hazafelé induló járat is indul. Ha tudja, foglalja mindkettőt egy jegyen; külön jegyek esetén iktasson be egy quitói éjszakát, és másnap repüljön haza."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Megoszlik a négy szigeti éjszaka több sziget között?",
-   "a": "Nem. Mind a négy éjszaka Puerto Ayorában, Santa Cruz szigetén telik. Ebben a költségtervben nincs szigetek közötti gyorshajós viteldíj."
+   "q": "Mennyibe kerül egy tíznapos ecuadori út?",
+   "a": "A quitói és galápagosi útvonalunkon fejenként kb. USD 1390 takarékosan, USD 2120 közepes vagy USD 3460 komfortos szinten, két, szobán osztozó utazóra, minden éjszakával, étkezéssel, szigeti repülőjeggyel és parkdíjjal. Egy londoni retúrjegy fejenként kb. GBP 900-1330-cel növeli ezt."
   },
   {
-   "q": "A szigeti költségek mekkora része kötelező ennek a párnak?",
-   "a": "A nemzeti parki belépő és a tranzitellenőrző kártyák két nem rezidens brit felnőttnek összesen 440 USD-be kerülnek. Más látogatói kategóriák eltérő parkdíjat fizetnek."
+   "q": "Mennyi napi költségvetéssel számoljak Ecuadorban?",
+   "a": "Fejenként napi kb. USD 140 takarékosan, USD 210 közepes és USD 350 komfortos szinten, a szobával együtt, tíz napra átlagolva, amelyből hat a Galápagoson telik. A szárazföldi hét napi kb. USD 80, 120 vagy 180."
   },
   {
-   "q": "Egyedül utazva minden tételt elfelezhetek?",
-   "a": "Nem. Egyedül utazóként nem osztozhat senkivel a szoba árán, a quitói reptéri transzfer ára pedig járművenként értendő."
+   "q": "A költségek mekkora része a Galápagos?",
+   "a": "A legnagyobb része. Fejenként a parkbelépő és a tranzitkártya (USD 220), a két szigeti repülőút (szinttől függően kb. USD 317-415), a North Seymour-i nap (USD 240), a szigetek közötti hajó (USD 30-55, plusz a vízitaxi USD 0,80), valamint a baltrai busz, komp és busz vagy taxi együtt kb. USD 820-960, a szigeti szobák nélkül; a szigeti étkezések a hat nap alatt kb. USD 120-280-nal növelik."
   },
   {
-   "q": "Miért drágább a visszaúti transzfer?",
-   "a": "Az odaúti költségkeret tömegközlekedéssel számol. A visszaútra egy név szerint megadott, előre szervezett szolgáltatást vesz a szállodától a repülőtérig."
+   "q": "Benne vannak a Galápagos-i repülőjegyek a végösszegben?",
+   "a": "Igen. A Quito-Baltra és a San Cristóbal-Quito járat ára a KAYAK jellemző viteldíjain alapul az adott útvonalon: a két útra együtt szinttől függően fejenként kb. USD 317, 366 vagy 415. Csak az otthonról induló repülőjegy külön tétel."
+  },
+  {
+   "q": "Megfelezhetem a végösszeget egyedül utazóként?",
+   "a": "Nem. Az egyedül utazó a teljes szobát, a repülőtéri autót (USD 35 útonként) és a felföldi taxit (USD 84) is egyedül fizeti."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "Hotel Seis de Diciembre",
-   "note": "Öt éjszaka a Baltrára tartó repülés előtt."
+   "name": "Quito történelmi központja",
+   "note": "1-3. éjszaka, a Baltrára induló repülés előtt.",
+   "hotels": [
+    {
+     "note": "A takarékos szint három quitói éjszakája, háromcsillagos szálloda a Santo Domingo-templomtól néhány utcányira.",
+     "rate": "Kb. USD 42 éjszakánként reggelivel, a KAYAK átlagos hétköznapi éjszakai ára, 2026. december 2."
+    },
+    {
+     "note": "A közepes szint három quitói éjszakája, La Ronda macskaköves utcájában.",
+     "rate": "Kb. USD 132 éjszakánként büféreggelivel, a KAYAK átlagos hétköznapi éjszakai ára, 2026. december 2."
+    },
+    {
+     "note": "A komfortos szint három quitói éjszakája, a főtéren.",
+     "rate": "Kb. USD 329 éjszakánként, a KAYAK átlagos hétköznapi éjszakai ára, 2026. december 2.; kérdezze meg, hogy a reggeli benne van-e az árban"
+    }
+   ]
   },
   {
-   "name": "Hotel Mainao",
-   "note": "A középkategóriás kétszemélyes és a kényelmes king szoba is ebben a szállodában van."
+   "name": "Puerto Ayora",
+   "note": "4-7. éjszaka, a kutatóállomás, a North Seymour és a felföld miatt.",
+   "hotels": [
+    {
+     "note": "A takarékos szint négy szigeti éjszakája, egy 1940 óta Santa Cruzon letelepedett család vezeti.",
+     "rate": "USD 50 éjszakánként a franciaágyas szobáért plusz USD 12 a reggeliért két főre, a szálloda saját oldala, 2026. december 2."
+    },
+    {
+     "note": "A közepes szint négy szigeti éjszakája, egy csendes utcában a fő éttermek közelében.",
+     "rate": "USD 159,99 éjszakánként kétágyas szobáért reggelivel és adókkal, a szálloda saját oldala, 2026. december 2."
+    },
+    {
+     "note": "A komfortos szint négy szigeti éjszakája, csak vízitaxival megközelíthető.",
+     "rate": "Kb. USD 364 éjszakánként reggelivel, a KAYAK átlagos hétköznapi éjszakai ára, 2026. december 2."
+    }
+   ]
   },
   {
-   "name": "Hotel Seis de Diciembre",
-   "note": "Egy külön éjszaka a nemzetközi indulás előtt."
+   "name": "Puerto Baquerizo Moreno",
+   "note": "8-9. éjszaka, a San Cristóbalról Quitóba induló repülés előtt.",
+   "hotels": [
+    {
+     "note": "A takarékos szint két San Cristóbal-i éjszakája, háromcsillagos vendégház a városban; a reggeli nincs benne az árban.",
+     "rate": "Kb. USD 35 éjszakánként, a KAYAK átlagos hétköznapi éjszakai ára, 2026. december 2."
+    },
+    {
+     "note": "A közepes szint két San Cristóbal-i éjszakája, a Playa de Oro mellett.",
+     "rate": "Kb. USD 224 éjszakánként reggelivel, a KAYAK átlagos hétköznapi éjszakai ára, 2026. december 2."
+    },
+    {
+     "note": "A komfortos szint két San Cristóbal-i éjszakája, négycsillagos szálloda a Calle Charles Darwinen.",
+     "rate": "Kb. USD 391 éjszakánként, a KAYAK átlagos hétköznapi éjszakai ára, 2026. december 2.; kérdezze meg, hogy a reggeli benne van-e az árban"
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Registro Oficial · Galápagosi látogatói szabályok, 6. cikk",
-   "supports": "A Las Grietas-i előzetes foglalást bejegyzett galápagosi utazási iroda intézi, és a naturalista idegenvezető belépés előtt bemutatja a foglalást."
+   "label": "KAYAK · Quito-Baltra repülőjáratok",
+   "supports": "Jellemző retúrárak USD 309-439; közvetlen járatok az Avianca és a LATAM üzemeltetésében; átlagos menetidő 2 óra 14 perc."
   },
   {
-   "label": "Hotel Seis de Diciembre · Árak",
-   "supports": "Kétszemélyes szoba ára, reggeli és cím Quitóban."
+   "label": "KAYAK · San Cristóbal-Quito repülőjáratok",
+   "supports": "A San Cristóbal-Quito retúrjáratok jellemző ára USD 325-391."
+  },
+  {
+   "label": "KAYAK · London-Quito repülőjáratok",
+   "supports": "A London-Quito retúrjegyek ára az elmúlt 12 hónapban GBP 902 és GBP 1333 között mozgott; az átszállások többek között Madridon, Amszterdamon és Bogotán át vezetnek."
+  },
+  {
+   "label": "Európai Központi Bank · amerikai dollár referenciaárfolyam",
+   "supports": "USD 1,0907 euronként 2026. december 1-jén."
+  },
+  {
+   "label": "Európai Központi Bank · angol font referenciaárfolyam",
+   "supports": "GBP 0,83543 euronként 2026. december 1-jén (kb. USD 1,31 fontonként, keresztárfolyamon)."
+  },
+  {
+   "label": "KAYAK · Hostal Viena Internacional",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 42; 3 csillag; Flores 600, Esq. Chile; ingyenes reggeli; a legközelebbi nevezetesség a Santo Domingo-templom."
+  },
+  {
+   "label": "KAYAK · La Casona de la Ronda",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 132; cím: La Ronda, Calle Morales OE1-160."
+  },
+  {
+   "label": "La Casona de la Ronda · Szobák",
+   "supports": "A szobák árában büféreggeli is benne van."
+  },
+  {
+   "label": "KAYAK · Plaza Grande Hotel",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 329; cím: García Moreno N5-16 y Chile."
   },
   {
    "label": "Costa del Sol Guest House · Szobák",
-   "supports": "Egy éjszakára szóló ár kétszemélyes szobára és kétfős reggelifelár Puerto Ayorában."
+   "supports": "Franciaágyas szoba USD 50 éjszakánként reggeli nélkül, a reggeli két főre USD 12; Islas Plaza, Puerto Ayora."
   },
   {
    "label": "Hotel Mainao · Szobaárak",
-   "supports": "Kétszemélyes és superior szobaárak adóval és reggelivel."
+   "supports": "Kétágyas vagy franciaágyas szoba USD 159,99 adókkal és reggelivel együtt."
   },
   {
-   "label": "Hotel Mainao · Superior szoba",
-   "supports": "King méretű ágy, privát erkély és szobaár."
+   "label": "Hotel Mainao · Cím",
+   "supports": "Calle Matazarnos e Indefatigable, Puerto Ayora."
   },
   {
-   "label": "Ruta Shuttle · Quitói reptéri transzfer",
-   "supports": "Járművenkénti induló ár, utaskapacitás, repülőtéri és városi végpontok."
+   "label": "KAYAK · Angermeyer Waterfront Inn",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 364; a Punta Estradán található, Puerto Ayorában; ingyenes, rendelésre készített reggeli."
   },
   {
-   "label": "Visit Quito · Közlekedés a városban",
-   "supports": "Normál felnőtt metróviteldíj és QR-kódos jegyek."
+   "label": "KAYAK · Casa de Jeimy",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 35; 3 csillag; Colón y Av. 12 de Febrero."
   },
   {
-   "label": "LATAM Ecuador · Quitóból Baltrára",
-   "supports": "Meghirdetett egyirányú induló ár Quitóból Baltrára."
+   "label": "KAYAK · Golden Bay Galápagos",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 391; 4 csillag; Calle Charles Darwin, Lote 3."
   },
   {
-   "label": "LATAM Ecuador · Baltráról Quitóba",
-   "supports": "Külön egyirányú induló ár Baltráról Quitóba."
+   "label": "KAYAK · Casa Opuntia",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 224; az Avenida Charles Darwinen található, Puerto Baquerizo Morenóban."
   },
   {
-   "label": "Ecogal · Baltráról Puerto Ayorába",
-   "supports": "Becsült odaúti busz- és bárkadíj, valamint a Santa Cruz szigeti közúti viteldíj."
+   "label": "Casa Opuntia · San Cristóbal",
+   "supports": "Tengerparti szálloda a Playa de Oro mellett; a reggeli az árban van."
   },
   {
-   "label": "Ecuador Trails · Puerto Ayorából Baltrára",
-   "supports": "A visszaúti reptéri transzfer utasonkénti induló ára, a komp és a szállítási díjak."
+   "label": "Hasta la Vuelta, Señor · Étlap",
+   "supports": "Étterem a történelmi központban, hétfőtől szombatig 12:00-tól 22:00-ig, vasárnap 12:00-tól 21:00-ig nyitva; a locro quiteño, a locro de quinua, az empanadas, a humita, a tamal, a llapingachos, a seco de pollo, a fritada, a seco de chivo, a ceviche Jipijapa, a corvina és a desszertek áfás árai. A hétnapos szakasz a bañosi vacsorákat a llapingachosa (USD 7,99), a seco de pollója (11,99) és a fritadája (14,99) szerint árazza be."
+  },
+  {
+   "label": "Hasta la Vuelta, Señor · 2026-os étlap (PDF)",
+   "supports": "Italárak: víz USD 2,50, frissen facsart gyümölcslé 3,50, mentás limonádé 3,80, chicha 2,99, Pilsener 3,99, kézműves sör 5,99."
+  },
+  {
+   "label": "La Capilla · Étterem",
+   "supports": "Étterem a San Francisco-templommal szemben; hornado Cantuña USD 16,09-ért."
+  },
+  {
+   "label": "1835 Restaurant & Coffee · Reggeli és ebéd étlap",
+   "supports": "Puerto Ayora-i árak: Bahía Gardner burger USD 15,99, Ceviche Lab 17,99."
+  },
+  {
+   "label": "1835 Restaurant & Coffee · Itallap",
+   "supports": "A nap gyümölcsleve USD 4,50, a víz 3,50."
+  },
+  {
+   "label": "Ruta Shuttle · Quito repülőtéri transzfer",
+   "supports": "Privát transzfer a repülőtér és a város között járművenként USD 35-től, szedán vagy SUV legfeljebb három utasnak."
+  },
+  {
+   "label": "Galápagos-nemzeti park · Érkezés a szigetekre",
+   "supports": "A parkbelépő külföldi felnőtteknek USD 200; tranzitkártya USD 20; a Baltra-Itabaca busz USD 5, a komp USD 1, a busz Puerto Ayorába kb. USD 5, vagy fehér pickup-taxi USD 30 legfeljebb négy főre; a San Cristóbal-i repülőtér 10 percre van a várostól. A San Cristóbal-i repülőtértől a városig busszal vagy taxival kb. USD 2-3."
+  },
+  {
+   "label": "Galápagos-nemzeti park · Belépődíj",
+   "supports": "Természetvédelmi belépődíjak látogatói kategóriánként."
+  },
+  {
+   "label": "Galápagos Kormányzótanács · Digitális tranzitkártya",
+   "supports": "Online TCT-regisztráció, USD 20 bankkártyás fizetéssel és QR-kód érvényesítéssel a szárazföldi indulási repülőtéren."
+  },
+  {
+   "label": "Galápagos-nemzeti park · Szigetek közötti hajók",
+   "supports": "Személyszállító hajók a lakott szigetek között, kb. 2-3 óra, útvonalanként fejenként USD 30, a móló közelében működő irodáknál."
+  },
+  {
+   "label": "GPS Ferry Transfers · Viteldíjak",
+   "supports": "Santa Cruz-San Cristóbal ülőhely fejenként USD 55."
+  },
+  {
+   "label": "GPS Ferry Transfers · Gyakori kérdések az utasoknak",
+   "supports": "Az indulás előtt 60 perccel történő szállodai felvétel az árban van; a vízitaxi a hajóhoz Santa Cruzon USD 0,80, készpénzben fizetendő."
+  },
+  {
+   "label": "Ecogal · Szállítás a baltrai repülőtérről",
+   "supports": "A Lobito busz a repülőtértől az Itabaca-csatornáig kb. USD 5 és 10 perc; a komp USD 1 és 10 perc."
   },
   {
    "label": "Taxi Express Galápagos · Santa Cruz-i transzferek",
-   "supports": "Járművenkénti ár az itabacai közúti transzferre és a Los Gemelos-i kirándulásra."
+   "supports": "Szálloda-El Chato rezervátum-szálloda út a Los Gemelosszal és a lávaalagutakkal, USD 84 egy-négy főre, kb. 3 óra."
   },
   {
-   "label": "Galápagosi Kormányzótanács · Digitális tranzitkártya",
-   "supports": "20 USD-s tranzitellenőrző kártya és repülőtéri érvényesítés."
+   "label": "Feeling Galápagos · North Seymour",
+   "supports": "Egynapos kirándulás fejenként USD 240-től: 08:00-kor felvétel, kb. 7 óra, kétnyelvű idegenvezető, ebéd, snorkelfelszerelés, North Seymour és Bachas."
   },
   {
-   "label": "Galápagos Nemzeti Park · Látogatói díjak",
-   "supports": "Általános külföldi felnőtt látogatói díj és egyéb kategóriák."
+   "label": "Feeling Galápagos · Öbölkörút",
+   "supports": "Öbölkörút USD 50, kb. 3 óra 30 perc, kétnyelvű idegenvezető; sóbányák, Playa de los Perros, Tintoreras kilátó, Canal del Amor és Las Grietas."
   },
   {
-   "label": "Quitói Múzeumi Rendszer · Museo de la Ciudad",
-   "supports": "Belépő a Latin-Amerikán kívülről érkező felnőtt látogatóknak."
+   "label": "Perfect Destiny Salvatravel · Kicker Rock egész napos",
+   "supports": "Hétórás Kicker Rock (León Dormido) snorkelezős kirándulás San Cristóbalról USD 208-ért, ebéddel és snorkelfelszereléssel, a neoprénruha nélkül."
   },
   {
-   "label": "Day Tours Ecuador · Otavalo",
-   "supports": "Indulási napok, személyenkénti ár, idegenvezető, szállítás, a benne foglalt ebéd és a külön fizetendő napóra-belépő."
+   "label": "Fundación Iglesia de la Compañía · Látogatói tudnivalók",
+   "supports": "Külföldi felnőtteknek USD 6 (ecuadori felnőtteknek USD 3)."
   },
   {
-   "label": "Feeling Galapagos · Tour de Bahía",
-   "supports": "Az öböltúra utasonkénti induló ára, idegenvezető és útvonal."
+   "label": "Quito Múzeumi Rendszer · Museo de la Ciudad",
+   "supports": "A belépő USD 8 a Latin-Amerikán kívülről érkező külföldi látogatóknak."
   },
   {
-   "label": "Hasta la Vuelta, Señor · Quitói étlap",
-   "supports": "Adót tartalmazó quitói ebéd- és vacsoraárak."
+   "label": "Charles Darwin Alapítvány · A szigetek meglátogatása",
+   "supports": "A kutatóállomás belépése díjtalan, naponta 08:00-tól 18:00-ig nyitva; óriásteknősök az El Chatón és a Rancho Manzanillón; Scalesia-erdő a Los Gemelosnál."
   },
   {
-   "label": "Italo Café · Quitói étlap",
-   "supports": "Egy americano ára Quitóban."
+   "label": "Airalo · Ecuador eSIM-ek",
+   "supports": "15 napos, 5 GB-os Ecuador eSIM USD 23-ért."
   },
   {
-   "label": "1835 Restaurant & Coffee · Ebéd",
-   "supports": "Szendvics-, burger- és cevicheárak Puerto Ayorában."
+   "label": "UK FCDO · Ecuador beutazási szabályai",
+   "supports": "Vízummentes tartózkodás legfeljebb 90 napig bármely 12 hónapos időszakban; a Galápagosra utazóknak szállásigazolás, visszarepülőjegy és egészségbiztosítás szükséges."
   },
   {
-   "label": "1835 Restaurant & Coffee · Vacsora",
-   "supports": "A zöldséges parmigiana, a puttanesca és a közepes brujo hal ára."
+   "label": "UK FCDO · Santa Cruz-i áradás",
+   "supports": "Rendkívüli állapot október 31-től a Santa Cruz-i áradás miatt; úttorlaszok, áramszünetek és a baltrai repülőtérre vezető utazás zavarai."
   },
   {
-   "label": "1835 Restaurant & Coffee · Italok",
-   "supports": "Egy americano ára Puerto Ayorában."
+   "label": "Galápagos Land Tours · Galápagos ételek és árak",
+   "supports": "Jellemző 2026-os sávok a lakott szigeteken: napi menüs ebéd USD 5-8; helyi reggeli bolónnal vagy tojással és kávéval 3-6; ceviche 8-12 egy helyi étkezdében; grillezett halas tányér 8-12 helyi, 18-28 turistaétteremben; helyi sör 2,50-4 helyi, 5-7 turista; palackozott víz 1-2; encebollado kb. 3,50; a Calle Charles Binford bódéi, amelyek este lezárják az utcát, és a Mercado Municipal almuerzója Puerto Ayorában; az El Sabor Costeño, az El Descanso Marinero (főételek 15-25) és a The Pier Puerto Baquerizo Morenóban."
   },
   {
-   "label": "Airalo · Ecuadori adatcsomagok",
-   "supports": "15 napos, 5 GB-os ecuadori adatcsomag amerikai dollárban."
+   "label": "KAYAK · Chuquiragua Lodge & Spa",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 102; Calle Principal Vía al Pucará, Machachi közelében."
   },
   {
-   "label": "Iberia · Londonból Quitóba",
-   "supports": "Dátumhoz kötött, font sterlingben megadott oda-vissza példa egy hosszabb utazásra."
+   "label": "KAYAK · Hacienda Los Mortiños",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 152; Santa Ana del Pedregal; ingyenes teljes reggeli."
   },
   {
-   "label": "Európai Központi Bank · Dollár-referencia-árfolyam",
-   "supports": "Egy euró értéke amerikai dollárban 2026. november 27-én, a devizák összehasonlításához."
+   "label": "KAYAK · Hacienda El Porvenir",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 175; 4 km-re a Cotopaxi Nemzeti Park északi bejáratától."
   },
   {
-   "label": "Brit külügyminisztérium · Árvíz Santa Cruzon",
-   "supports": "A Santa Cruz-i árvízi vészhelyzet, az útlezárások és a Baltra repülőtérre vezető közlekedés zavarai."
+   "label": "KAYAK · Hostal Timara",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 24; Pedro Vicente Maldonado y Luis A. Martínez, Baños."
+  },
+  {
+   "label": "KAYAK · La Floresta Hotel",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 95; Montalvo y Thomás Halflants, Baños."
+  },
+  {
+   "label": "KAYAK · Sangay Spa Hotel",
+   "supports": "Átlagos hétköznapi éjszakai ár USD 143; Plaza Isidro Ayora 100, Baños."
+  },
+  {
+   "label": "Ruta Shuttle · Quito-Cotopaxi",
+   "supports": "Privát autó quitói szállodától vagy a repülőtértől a Cotopaxi Nemzeti Parkhoz vagy egy közeli haciendához járművenként USD 110-től."
+  },
+  {
+   "label": "TelefériQo · Gyakori kérdések",
+   "supports": "Felnőttjegy USD 9 ecuadori személyi igazolvány nélkül (a tíznapos útiterv fel- és lejutása, amely nincs benne ezekben az összegekben)."
+  },
+  {
+   "label": "Discover Baños · Privát transzferek",
+   "supports": "Szedán a Cotopaxi szálláshelyi övezetéből Bañosba USD 140, kb. 3 óra; Bañosból a quitói repülőtérre USD 110, kb. 3½ óra; más városok vagy útvonalak (a hétnapos útiterv egész napos útja a parkon át) esetén szedán USD 170."
+  },
+  {
+   "label": "Day Tours Ecuador · Otavalo-i egynapos túra",
+   "supports": "Fejenként USD 55, 12 órás csoportos túra Quitóból keddenként és szombatonként; az otavalói piac, a Cuicocha kráter-tó és az ebéd benne van. A Quitsato napóra belépője USD 5, készpénzben fizetendő, nincs benne."
+  },
+  {
+   "label": "Discover Baños · Termálforrások",
+   "supports": "Termas de la Virgen, a hagyományos fürdők a központban: felnőtteknek USD 4."
+  },
+  {
+   "label": "Cascada El Pailón · Látogatás",
+   "supports": "Bejárat Río Verdében, kb. 20 percre a Baños-Puyo úton; felnőtteknek nappal USD 3."
+  },
+  {
+   "label": "Hotel Spa Miramelindo · Llanganates étterem",
+   "supports": "Río Verde-i étterem, 2026-os étlap adóval: menú del día USD 17,50, trucha a la plancha 18,50, természetes gyümölcslé pohárként 4,00."
+  },
+  {
+   "label": "Quito Trips · Látnivalók Bañosban",
+   "supports": "Helyi szervező, frissítve 2026. október 27-én: a központi piacon llapingachos vagy egy tányér hornado két-három dollárért."
   }
  ],
  "airport": {
-  "name": "Mariscal Sucre nemzetközi repülőtér"
+  "name": "Mariscal Sucre nemzetközi repülőtér",
+  "onward": "A költségvetésbe vett út a quitói repülőtéren indul, és a 10. napon ott ér véget, a San Cristóbalról érkező járat után. A [közlekedési útikalauz](ecuador/transport-ecuador) a repülőtéri fuvart és a szigeti összeköttetéseket tárgyalja."
  },
  "photos": {
   "ecuador-trip-cost-1": {
-   "alt": "Templomtorony és széles, kövezett tér kék ég alatt",
+   "alt": "Templomtorony és széles, kővel burkolt tér kék ég alatt",
    "caption": "A Plaza de Santo Domingo Quitóban."
   },
   "ecuador-trip-cost-2": {
-   "alt": "A quitói repülőtéri terminál előtti útszakasz a járdánál",
-   "caption": "A Mariscal Sucre repülőtér felé vezető út."
+   "alt": "A járda a quitói repülőtér termináljánál",
+   "caption": "A Mariscal Sucre repülőtér megközelítője."
   },
   "ecuador-trip-cost-3": {
-   "alt": "Oroszlánfóka a Puerto Ayora-i halpiac nedves padlóján",
+   "alt": "Oroszlánfóka a puerto ayorai halpiac nedves padlóján",
    "caption": "A halpiac Santa Cruz vízpartján."
   },
   "ecuador-trip-cost-4": {
    "alt": "Szárazföldi leguán egy kaktusz mellett Baltrán",
-   "caption": "Galápagosi szárazföldi leguán a Seymour repülőtéren."
+   "caption": "Galápagos-i szárazföldi leguán a Seymour repülőtéren."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)"
  }
 }
