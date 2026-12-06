@@ -35,3 +35,8 @@ main の全219本の英語記事（content/<国>/en/）を da に翻訳し直す
 - 機械翻訳サービスは使わない。翻訳者が直接書く。
 - 14言語は第3波英語のあとで翻訳し直す（ユウキさん 12/6）。1言語1スレッド、Sonnet・medium、サブエージェント並列。
 - 今回の作業で分かったこと: サブエージェントの同時実行は20本まで。1チャンク約45,000英語文字なら1本あたり3〜5分で終わる。
+
+## 更新 2026-12-06（停止時点）
+- ブランチ `claude/project-thread-hggd02`（4hjk4k の続き）。全219本の da 翻訳が済み、keywords 復元済み。translation_check の残りエラーは既知の誤検出のみ（住所・日付の年なし・Route/住所の数字・whereToLook が英語と同一）。
+- 独立した全文照合（fidelity）は93グループ全部が一度ずつ完了し、修正を反映済み（コミット済み）。
+- 残り: (1) 全国横断のパターン掃除。ワーカーが他国で未修正と報告したもの: 「middag/middagstid/omkring middag」を正午の意味で使っている所（正しくは kl. 12 / frokosttid / midt på dagen）、「natten til」（X夜を前夜と誤訳）、「International Airport」の英語残り（airport.name と本文・ソース）、「Holy Week」英語残り、「kuttelgrød」→kallun、「pebersteg」→pebersteak、「pizza i stykker」→pr. stykke、「tømmerlimning」→træsamlinger、「ummurede」→ommurede、「airside」、「Cocoradalen」、「Caribisk/Caribien-siden」、「uregistreret alkohol」「sparesort」（mexico health）、「Allehelgensdag」（best-time-ecuador）、「elevatorer」（chile、ascensores＝kabelbaner）、「guanaco」→guanako、stray " | |"。grep して全 da で直す。(2) latamvela-precheck-translation の残りサンプル（translation_sample.py、新しいワーカー、150文字列、合格＝実エラー5行以下・予約関連1以下）、(3) translation_numbers、qa short/register、(4) status を reviewed→published（段階を守る）、docs/editions 更新、(5) generate/validate/unittest、draft PR、ready。_frozen は消さない。マージ前にユウキさんの確認。
