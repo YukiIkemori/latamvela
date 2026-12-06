@@ -89,8 +89,8 @@ def nums(s, end_punct=False, lang='en'):
                lambda m: m.group().replace(',', ''), s)
     # Mixed separators: the last one is the decimal point, so "1,756.062" and "1 756,062" are 1756 and 062, not
     # a thousands group followed by another group.
-    s = re.sub(r'(?<![\d.,])(\d{1,3})((?:[,.\u00a0\u202f\u2009 ]\d{3})+)([.,])(\d+)(?!\d)(?![.,]\d)',
-               lambda m: (m.group(1) + re.sub(r'[,.\u00a0\u202f\u2009 ]', '', m.group(2)) + '.' + m.group(4))
+    s = re.sub(r'(?<![\d.,])(\d{1,3})((?:[,.\u00a0\u202f\u2009\u2007 ]\d{3})+)([.,])(\d+)(?!\d)(?![.,]\d)',
+               lambda m: (m.group(1) + re.sub(r'[,.\u00a0\u202f\u2009\u2007 ]', '', m.group(2)) + '.' + m.group(4))
                if m.group(3) not in m.group(2) else m.group(0), s)
     # Italian "l'Ottocento" is the 19th century (the English check counts 19).
     if lang == 'it':
@@ -101,7 +101,7 @@ def nums(s, end_punct=False, lang='en'):
     # 6,982 = 6.982 = 6 982 = 6982 and 1,000,000 = 1.000.000 = 1 000 000 (one separator per number); after the
     # last group a decimal part with the other separator may follow (1,098.75 = 1.098,75 = 1098,75).
     end = r'(?!\d)(?!\2\d{3}(?!\d))(?![.,]\d{3}(?!\d))' + ('' if end_punct else r'(?![.,](?!\d))')
-    s = re.sub(r'(?<![\d.,])(\d{1,3})([,.\u00a0\u202f\u2009 ])(\d{3}(?:\2\d{3})*)' + end,
+    s = re.sub(r'(?<![\d.,])(\d{1,3})([,.\u00a0\u202f\u2009\u2007 ])(\d{3}(?:\2\d{3})*)' + end,
                lambda m: m.group(1) + m.group(3).replace(m.group(2), ''), s)
     found = [int(x) for x in re.findall(r'\d+', s)]
     found += [roman(x) for x in re.findall(r'(?<![A-Za-z])[XVI]{2,6}(?![a-z]{3})', s)]

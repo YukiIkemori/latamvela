@@ -72,6 +72,9 @@ class MoreFalsePositiveTests(unittest.TestCase):
     def test_italian_ottocento_is_the_19th_century(self):
         self.ok('it', '19th-century European immigrant architecture', "Architettura degli immigrati europei dell'Ottocento")
 
+    def test_figure_space_grouping(self):
+        self.assertEqual(checker.nums('1\u2007392 km'), Counter({1392: 1}))
+
     def test_dates(self):
         self.ok('da', 'BOB 12.09 for 5 to 7 December. Until April 2026 it was held.',
                 'BOB 12,09 fra den 5. december til den 7. december. Indtil april 2026 blev den holdt.')
