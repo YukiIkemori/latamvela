@@ -1,126 +1,297 @@
 {
  "lang": "cs",
  "source": "money-argentina",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Peníze v Argentině",
  "province": "Buenos Aires",
  "title": "Peníze v Argentině: zahraniční karty, směnárny a kurz MEP",
- "description": "Porovnejte platbu zahraniční kartou s hotovostní směnou v Argentině podle částky v pesech na účtence.",
+ "description": "Peníze v Argentině: jak se píší ceny, jaký kurz dostanete s cizí kartou a ve směnárně, bankomaty, vrácení DPH v hotelu, slevy za hotovost a ceny běžných věcí.",
  "searchIntent": "Průvodce penězi v Argentině",
- "intro": "V restauraci jsou ceny na jídelním lístku v pesech. Účtenku s částkou v pesech si nechte, dokud vám nepřijde výpis z karty.",
- "answer": "Při porovnávání cen ponechte částku v argentinských pesech. Visa uvádí po dobu platnosti svého programu u způsobilých karet vydaných v zahraničí kurz mírně pod kurzem MEP odvozeným z obchodování s cennými papíry. U hotovosti se zeptejte na oprávněné přepážce, kolik vám ten den za bankovky vyplatí.",
- "duration": "Porovnejte částku v pesech, kterou dostanete nebo zaplatíte",
+ "intro": "Argentina uvádí všechno v pesech, v tisících: café con leche se dvěma medialunas stojí v historické kavárně v Buenos Aires ARS 7 800 a největší bankovka má hodnotu asi USD 12. Pro návštěvníka je otázkou, jaký směnný kurz dostane. Karta Visa vydaná v zahraničí je zúčtována kurzem o něco nižším, než je dolar MEP, a každá banka i směnárna si pro vaše bankovky stanoví kurz vlastní. Tento průvodce pojednává o tom, jak se píší ceny, o kurzech, placení kartou, DPH, které v hotelech neplatíte, hotovosti, spropitném, tabulce běžných cen a o hotovostních limitech na hranici.",
+ "answer": "Většinu věcí plaťte kartou: argentinské obchody uvádějí ceny v pesech a Visa zúčtuje karty vydané v zahraničí kurzem o něco nižším než dolar MEP, tedy burzovní dolar. Hotely plaťte také kartou vydanou v zahraničí a hotel registrovaný k DPH vynechá z ceny pokoje 21% DPH. Noste s sebou nějaká pesa na drobné obchody, tržní stánky a provozovatele, kteří dávají slevu za hotovost, například den ve vysokých horách z Mendozy za **ARS 89 900** v hotovosti nebo převodem, asi o 8 % pod cenou při platbě kartou. Bankovky měňte jen v bankách a směnárnách, nikdy na ulici; 4. prosince 2026 Banco Nación skupovala dolarové bankovky za **ARS 1 595**. Za obsluhu u stolu nechte asi 10 %.",
+ "duration": "Většinu plateb provádějte kartou; pesa mějte na drobné obchody, autobusy mimo hlavní město a slevy za hotovost",
  "base": "Argentina",
- "season": "Použijte kurz ze dne transakce.",
+ "season": "Ceny se v Argentině často mění; jízdné a vstupenky jsou zde datovány v každé části.",
  "keywords": [
   "Peníze v Argentině",
-  "cestování po Argentině",
-  "kurz pesa při platbě kartou"
+  "směnný kurz v Argentině pro turisty",
+  "kurz MEP Argentina",
+  "bankomat Argentina",
+  "vrácení DPH za hotel Argentina",
+  "cestování po Argentině"
  ],
  "sections": [
   {
-   "title": "Platba kartou",
+   "title": "Pesa, bankovky a jak se píší ceny",
    "paragraphs": [
-    "Visa Argentina popisuje program pro způsobilé kreditní, debetní a předplacené karty vydané mimo Argentinu. Její výpočet používá směnné kurzy z 15. prosince 2022. Ověřte aktuální pravidla sítě, kterou skutečně používáte, a porovnejte částku na výpisu se součtem v pesech na účtence."
+    "Měnou je argentinské peso (ARS). Ceny se píší se znakem $ a s tečkou jako oddělovačem tisíců, takže $20,000 na jídelním lístku je dvacet tisíc pesos, ne dvacet; tento průvodce stejnou částku píše ARS 20 000. Centrální banka uvádí bankovky v hodnotách $20,000, $10,000, $2000, $1000, $500, $200, $100, $50, $20 a $10 a mince do $10. Bankovka $20,000, největší, má hodnotu asi USD 12, takže večeře se steakem pro dva si jich vyžádá několik.",
+    "Podle zákona musí každý obchod, restaurace a služba uvádět ceny v pesech; může přidat i cenu v amerických dolarech nebo jiné měně a podniky, které prodávají služby do zahraničí, ze zahraničí nebo zahraničním zákazníkům, je mohou uvádět jen v dolarech, což je důvod, proč některé hotely a cestovní agentury uvádějí ceny v dolarech. Každá cena musí menším písmem uvádět také částku bez DPH a dalších národních daní s popiskem „precio sin impuestos nacionales“. V kavárně Los 36 Billares na Avenida de Mayo je na jídelním lístku café con leche se dvěma medialunas za ARS 7 800 a vedle toho ARS 6 162 bez národních daní: platíte první číslo. Na stejném jídelním lístku je uvedeno, že se neúčtuje žádné cubierto, poplatek za nákrytí stolu."
    ]
   },
   {
-   "title": "Prodej zahraniční měny za pesa",
+   "title": "Jaký kurz dostanete: referenční, směnárenský a kartou",
    "paragraphs": [
-    "Banky stanovují vlastní nákupní a prodejní kurzy. Pokud měníte zahraniční bankovky za pesa, potřebujete kurz, za který je od vás instituce nakoupí. Vyvěšený prodejní kurz platí pro opačný směr. Než peníze předáte, zeptejte se, kolik pes obdržíte. Limity hotovosti platí v obou směrech a za každého cestujícího: při vstupu přiznáváte 10 000 USD nebo více, při výjezdu musí být vaše zahraniční hotovost nižší než 10 000 USD. U dítěte mladšího 16 let, které právně nenabylo zletilosti (emancipací), jsou obě částky poloviční, tedy 5 000 USD."
+    "V Argentině se uvádí několik kurzů dolaru a ten, na kterém záleží, závisí na tom, jak platíte. Centrální banka zveřejňuje denní referenční kurz: ARS 1 617 za americký dolar, 2 105 za libru a 1 756 za euro dne 1. prosince 2026, tedy kurz, kterým tento průvodce a náš [průvodce náklady na cestu](argentina/argentina-trip-cost) přepočítávají ceny. Její velkoobchodní kurz, o kterém se píše ve zprávách, je měřítkem pro obchody mezi bankami, nikoli cena, kterou dostanete u přepážky. Banky a směnárny si stanoví vlastní nákupní a prodejní kurzy bankovek a rozdíl mezi nimi je vaším nákladem:",
+    "| Kurz | Co to je | ARS za americký dolar |\n| --- | --- | ---: |\n| Referenční kurz centrální banky, 1. prosince 2026 | kurz, kterým tento průvodce přepočítává | 1 617 |\n| Referenční kurz centrální banky, 4. prosince 2026 | stejný referenční kurz o tři dny později | 1 621 |\n| Banco Nación, nákup bankovek, 4. prosince 2026 | co vám banka zaplatí za dolarové bankovky | 1 595 |\n| Banco Nación, prodej bankovek, 4. prosince 2026 | co platíte bance za dolary | 1 645 |",
+    "Téhož dne Banco Nación skupovala eurové bankovky za ARS 1 715 a brazilské realy za ARS 269 za kus. Když měníte peníze, platí pro vás vyvěšený nákupní kurz (compra), nikoli prodejní (venta): USD 100 v bankovkách vyneslo toho dne v Banco Nación ARS 159 500.",
+    "Karta funguje jinak. Visa Argentina uvádí, že její kreditní, debetní a předplacené karty vydané mimo Argentinu se zúčtovávají v pesech kurzem o něco nižším, než je dolar MEP, kurz stanovený obchodováním s dluhopisy na burze, dokud tento systém zůstane v platnosti. Devizová pravidla centrální banky se vztahují na všechny sítě stejně: platby v Argentině neobyvateli debetními, kreditními nebo předplacenými kartami vydanými v zahraničí jsou osvobozeny od povinnosti vypořádat je na oficiálním devizovém trhu, takže Mastercard ze zahraničí je na tom stejně jako Visa. Vaše vlastní banka poté přepočte částku v pesech svým kurzem a může přidat poplatek za zahraniční transakci a u pokladny byste měli platit v pesech, nikoli ve své domácí měně."
    ]
   },
   {
-   "title": "Jak číst referenční kurz",
+   "title": "Placení kartou a místa, která berou jen pesa",
    "paragraphs": [
-    "Dne 27. listopadu 2026 činil velkoobchodní referenční kurz centrální banky 1 600,8752 ARS za americký dolar. Datovaný kurz použijte na porovnání záznamů z cesty. Při směně malé částky u přepážky s velkoobchodním číslem nepočítejte. Maloobchodní referenční kurz vychází z nabídek zapojených institucí.",
-    "Například vynásobením 100 USD velkoobchodním referenčním kurzem z 27. listopadu vyjde přibližně 160 088 ARS. U hotovosti násobte částku v dolarech nákupním kurzem dolaru u přepážky. Při použití karty Visa vydané v zahraničí porovnejte účtenku v pesech s výpisem a případnými poplatky vydavatele karty."
+    "Zahraniční karty se přijímají široce, zejména v Buenos Aires a dalších hlavních městech, ale na cesty mimo ně noste dost hotovosti. Noste s sebou pas nebo jeho kopii, protože obchod si ho může při platbě kreditní kartou vyžádat.",
+    "V Buenos Aires platí jízdu autobusem a metrem subte stejná bezkontaktní karta Visa nebo Mastercard: přiložte ji ke čtečce a bude vám účtováno jízdné registrované karty SUBE bez nutnosti kupovat kartu, jak vysvětluje [průvodce dopravou](argentina/transport-argentina). Některé vstupenky mají vlastní pravidla. Teatro Colón prodává prohlídky v pesech, kartou nebo v hotovosti, a cizí měnu nebere. V Los Glaciares prodávají brány stezek v El Chaltén vstupenky jen online a jen kreditní nebo debetní kartou, zatímco brána Río Mitre na silnici k ledovci Perito Moreno bere karty i pesa. Park Iguazú prodává vstupenky online nebo na pokladně v pesech, kartou nebo v hotovosti. Stezka Laguna de Horcones u Aconcagua se musí rezervovat a zaplatit v pesech před cestou, přes Mercado Pago nebo na přepážce Pago Fácil, vstupenky se u vchodu neprodávají."
    ]
   },
   {
-   "title": "Použití karty a hotovosti ve městě",
+   "title": "DPH v hotelu a vrácení Tax Free",
    "paragraphs": [
-    "Kanada doporučuje mít v restauracích a barech kartu stále na očích. Německé pokyny varují také před padělanými bankovkami. Kanada doporučuje oficiální směnárny a bankomaty uvnitř budov, například hotelů nebo supermarketů, a nedoporučuje vybírat v noci. Pachatelé někdy čekají venku nebo sledují osoby, které právě vybraly či směnily peníze. Před odchodem rozdělte hotovost na dvě místa a jízdné na další spoj mějte po ruce, abyste na nádraží nemuseli otevírat hlavní peněženku."
+    "Zahraniční turisté neplatí 21% DPH za ubytování a za snídani zahrnutou v ceně pokoje nikde v Argentině, pokud platí tři podmínky: hotel, penzion nebo kemp je registrován k DPH; platíte kreditní nebo debetní kartou vydanou v zahraničí nebo převodem z banky v zahraničí; a při příjezdu na recepci ukážete zahraniční pas. Hotel pak vystaví fakturu třídy T bez daně, což platí i při rezervaci přes argentinskou cestovní kancelář. Při platbě v hotovosti nebo z argentinského účtu se DPH platí. Ceny pokojů se často uvádějí bez ní; náš [průvodce ubytováním](argentina/where-to-stay-argentina) uvádí ceny každého hotelu právě takto.",
+    "Nákupy se vracejí zvlášť. V obchodech s logem Tax Free se DPH za zboží vyrobené v Argentině vrací při odjezdu: obchod vám dá šek na vrácení a fakturu třídy B uvádějící jen zboží vyrobené v Argentině, kterou před odletem potvrdíte na letišti nebo v přístavu. Vrácení se vyplácí v hotovosti nebo na kreditní kartu vydanou v zahraničí a [průvodce vstupem](argentina/entry-argentina) uvádí postup na letišti."
+   ]
+  },
+  {
+   "title": "Hotovost: bankomaty, směnárny a padělané bankovky",
+   "paragraphs": [
+    "Bankomaty vydávají pesa na zahraniční debetní a kreditní karty, ale s nízkými limity na výběr i na den, maximem, které se často mění, a vysokými poplatky u karet vydaných mimo Argentinu. Levnější může být služba pro převod peněz: například Western Union přijme převod zaslaný online z domova a vyplatí jej v pesech k vyzvednutí v hotovosti u svých agentů v Argentině, mezi jejichž partnery tam patří Banco Nación a Pago Fácil. Bankomaty používejte uvnitř, v hotelech či supermarketech, a ve dne, protože zloději někdy číhají před bankomaty a směnárnami (casas de cambio) nebo sledují lidi, kteří právě vybrali nebo vyměnili peníze.",
+    "Chcete-li vyměnit bankovky, které si přivezete, jděte do banky nebo do oficiální směnárny, nikdy ke směnárníkovi na ulici. Přivezte měnu, kterou prodáte nejlépe: banky vyvěšují kurzy pro americké dolary a eura a Banco Nación také pro brazilské realy.",
+    "Zkontrolujte každou bankovku, kterou dostanete. V oběhu je velké množství padělaných bankovek; lze je rozpoznat kontrolou obvyklých ochranných prvků, ale hlavním rizikem je trik, při kterém vám někdo vezme pravou bankovku a vrátí falešnou s tím, že nemá drobné. Ve vzácných případech bankomat vydal padělané bankovky; stane-li se to, jděte ihned do banky, která automat provozuje. V taxících plaťte přesnou částkou, kdykoli to jde, protože někteří řidiči vyměňují dobrou bankovku za padělek."
+   ]
+  },
+  {
+   "title": "Kde se hotovost stále vyplatí",
+   "paragraphs": [
+    "Někteří provozovatelé stanoví za hotovost a bankovní převody nižší ceny než při platbě kartou a na dlouhé cestě se rozdíl nasčítá. Sdílený den ve vysokých horách z Mendozy od Wolcen Viajes stojí ARS 97 600 na osobu kartou nebo ARS 89 900 v hotovosti či převodem a Taqsa dává slevu za hotovost u svého okénka na autobus z El Calafate do El Chaltén, ARS 70 000 jedním směrem. V malých místech je hotovost jednodušší, proto přijeďte s nějakými pesy: El Chaltén má bankomat a [průvodce El Chaltén](argentina/el-chalten) uvádí zbytek. Drobné bankovky se hodí na taxíky, kiosky, tržní stánky a spropitné."
+   ]
+  },
+  {
+   "title": "Spropitné a cubierto",
+   "paragraphs": [
+    "Spropitné zákon v Argentině nevyžaduje, ale je pevným zvykem v barech, restauracích a kavárnách a obvyklá částka je 10 % účtu, jak vysvětluje argentinský národní úřad cestovního ruchu. Nechte je v hotovosti na stole nebo je podejte číšníkovi; při platbě kartou se číšník někdy zeptá, zda přidat spropitné k celkové částce, a nemáte-li hotovost ani tuto možnost, můžete požádat o alias číšníka a poslat je převodem. Neformální kavárny mají u pokladny sklenici na mince a bankovky.",
+    "Spropitné je odlišné od poplatku cubierto, pevné částky na osobu za obsluhu u stolu, kterou některé restaurace uvádějí na jídelním lístku: ve Felisa, parrille v Colegiales, činí ARS 3 800 na osobu, zatímco Los 36 Billares jej neúčtuje. [Průvodce Buenos Aires](argentina/buenos-aires) uvádí ceny z obou jídelních lístků."
+   ]
+  },
+  {
+   "title": "Kolik věci stojí",
+   "paragraphs": [
+    "Běžné ceny z jídelních lístků, tabulek jízdného a pokladen uvedených v našich průvodcích po Argentině, s dolarovou částkou podle referenčního kurzu z 1. prosince 2026 ARS 1 617:",
+    "| Položka | Cena | Asi |\n| --- | ---: | ---: |\n| Café con leche a dvě medialunas, Los 36 Billares | ARS 7 800 | USD 5 |\n| Dvě empanady a nealkoholický nápoj, Los 36 Billares | ARS 9 700 | USD 6 |\n| 500 g bife de chorizo ve Felisa, plus cubierto ARS 3 800 | ARS 90 000 | USD 56 |\n| Jízda metrem subte s bezkontaktní kartou nebo registrovanou SUBE | ARS 1 966 | USD 1,20 |\n| Městský autobus do 3 km, bezkontaktní karta | ARS 996,60 | USD 0,60 |\n| Karta SUBE | ARS 1 500 | USD 0,90 |\n| Z Ezeizy do centra, autobus Tienda León, online | ARS 16 500 | USD 10 |\n| Prohlídka Teatro Colón s průvodcem | ARS 37 000 | USD 23 |\n| Národní park Iguazú, zahraniční návštěvníci | ARS 60 000 | USD 37 |\n| Národní park Los Glaciares, obecné vstupné | ARS 50 000 | USD 31 |\n| Vinařský autobus v Mendoze, půl dne, od ledna 2027 | ARS 52 000 | USD 32 |\n| Autobus z El Calafate do El Chaltén, jedním směrem | ARS 70 000 | USD 43 |\n| Dobití předplacené SIM Personal, 2 GB na 30 dní | ARS 9 000 | USD 5,60 |",
+    "Národní parky dávají 50% slevu na druhý den ve stejném parku do 72 hodin. Pro celou cestu náš [průvodce náklady na cestu](argentina/argentina-trip-cost) odhaduje deset dní na trase Buenos Aires a Mendoza asi na ARS 120 000, 200 000 nebo 340 000 na osobu a den na úrovni nízkého rozpočtu, střední třídy a komfortu, při sdílení pokoje dvěma."
+   ]
+  },
+  {
+   "title": "Dovoz a vývoz hotovosti",
+   "paragraphs": [
+    "Hotovostní limity platí na jednoho cestujícího. Při příjezdu je nutné deklarovat hotovost, cestovní šeky a podobné nástroje v celkové hodnotě USD 10 000 nebo více; při odjezdu musí cizí hotovost, kterou vezete, činit celkem méně než USD 10 000. Obě částky jsou USD 5 000 pro dítě mladší 16 let, které není emancipované. Vyšší částky mohou vycestovat jen přes oprávněnou finanční instituci. [Průvodce vstupem](argentina/entry-argentina) uvádí celní formuláře a pravidla pro pesa."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Mohu z účtu odečíst starou procentní slevu?",
-   "a": "Ne. Vycházejte z částky v pesech a z kurzu platného pro vaši kartu."
+   "q": "Mám do Argentiny vzít dolary, nebo platit kartou?",
+   "a": "Většinu věcí plaťte kartou: Visa zúčtuje karty vydané v zahraničí kurzem o něco nižším, než je dolar MEP, a karta vám ušetří vozit velké částky. Přivezte si trochu amerických dolarů nebo eur na výměnu v bance nebo směnárně pro potřeby hotovosti: 4. prosince 2026 platila Banco Nación ARS 1 595 za každou dolarovou bankovku."
   },
   {
-   "q": "Který kurz je důležitý, když u přepážky dávám dolary?",
-   "a": "Nákupní kurz přepážky pro vaše dolary."
+   "q": "Co je kurz MEP?",
+   "a": "Dolar MEP je směnný kurz stanovený nákupem a prodejem dluhopisů na argentinské burze. Visa zúčtuje své karty vydané v zahraničí kurzem o něco nižším, dokud je tento systém v platnosti. Liší se od referenčního kurzu centrální banky, ARS 1 617 za dolar dne 1. prosince 2026, i od nákupního kurzu banky pro bankovky."
   },
   {
-   "q": "Je velkoobchodní reference nabídkou na hotovostní směnu pro turisty?",
-   "a": "Jde o měřítko pro porovnání. Konkrétní přepážka vám sdělí vlastní cenu."
+   "q": "Mohu v Argentině platit americkými dolary?",
+   "a": "Obchody musí uvádět ceny v pesech a mohou přidat cenu v dolarech a hotely a cestovní agentury prodávající zahraničním návštěvníkům mohou ceny uvádět v dolarech. Mnoho pokladen bere jen pesa, mezi nimi Teatro Colón, proto plaťte v pesech, kartou nebo v hotovosti."
   },
   {
-   "q": "Co dělat, když si obsluha vezme mou kartu?",
-   "a": "Mějte kartu na očích. Požádejte obsluhu, aby přinesla terminál ke stolu, nebo k němu dojděte s kartou sami."
+   "q": "Platím DPH za hotelové pokoje v Argentině?",
+   "a": "Ne, pokud platíte kreditní nebo debetní kartou vydanou v zahraničí, nebo převodem ze zahraničí, v hotelu registrovaném k DPH a při příjezdu ukážete zahraniční pas: 21% DPH za pokoj a zahrnutou snídani je na faktuře třídy T vynecháno. Při platbě v hotovosti se DPH platí."
+  },
+  {
+   "q": "Kolik dát v Argentině spropitné?",
+   "a": "Asi 10 % účtu v barech, restauracích a kavárnách. Je to zvyk, nikoli povinnost; lze je nechat v hotovosti, přidat k platbě kartou, když to číšník nabídne, nebo poslat převodem, a je odlišné od jakéhokoli poplatku cubierto uvedeného na jídelním lístku."
+  },
+  {
+   "q": "Kolik hotovosti mohu do Argentiny dovézt?",
+   "a": "Libovolnou částku, ale při příjezdu deklarujte hotovost a podobné nástroje v hodnotě USD 10 000 nebo více. Cizí hotovost, kterou s sebou vyvezete, musí činit celkem méně než USD 10 000 na cestujícího, nebo USD 5 000 pro dítě mladší 16 let."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Banco Central de la República Argentina · Údaj o velkoobchodním kurzu",
-   "supports": "Zveřejněná hodnota řady 5 za 27. listopad 2026."
+   "label": "Banco Central de la República Argentina — referenční kurzy, 1. prosince 2026",
+   "supports": "Referenční kotace k 1. prosinci 2026: USD 1,617.0, GBP 2,104.6872 a EUR 1,756.062 pesa."
   },
   {
-   "label": "Banco Central de la República Argentina · Popis datové řady",
+   "label": "Banco Central de la República Argentina — referenční kurzy, 4. prosince 2026",
+   "supports": "Referenční kotace k 4. prosinci 2026: USD 1 621,0 pesa."
+  },
+  {
+   "label": "Banco Central de la República Argentina — metadata řady",
    "supports": "Definice velkoobchodního referenčního kurzu pro řadu 5."
   },
   {
-   "label": "Visa Argentina · Kurz při platbě zahraniční kartou",
-   "supports": "Kurz vůči MEP u způsobilých kreditních, debetních a předplacených karet vydaných v zahraničí po dobu platnosti programu."
+   "label": "Banco Central de la República Argentina — maloobchodní kurzy",
+   "supports": "Zúčastněné instituce si stanoví vlastní nákupní a prodejní kotace, na přepážce i elektronicky; centrální banka z nich sestavuje referenční kurz a nestanoví je."
   },
   {
-   "label": "Banco Central de la República Argentina · Maloobchodní kurzy",
-   "supports": "Jak zapojené instituce stanovují směnárenské kurzy a jak banka sestavuje maloobchodní referenční kurz."
+   "label": "Banco Central de la República Argentina — bankovky a mince v oběhu",
+   "supports": "V oběhu jsou bankovky $20,000, $10,000, $2000, $1000, $500, $200, $100, $50, $20 a $10 a mince do $10, se zápisem, jaký používá centrální banka."
   },
   {
-   "label": "Německé spolkové ministerstvo zahraničí · Argentina",
-   "supports": "Kriminalita v davech a při přepravě, padělané peníze a narušení dopravy včetně horských silnic."
+   "label": "Banco de la Nación Argentina — směnné kurzy",
+   "supports": "Kotace bankovek ke 4. prosinci 2026, aktualizováno v 17:03: americký dolar nákup 1 595 a prodej 1 645; euro 1 715 a 1 825; brazilský real 26 900 a 29 900 za 100."
   },
   {
-   "label": "Kanadská vláda · Cestovní doporučení pro Argentinu",
-   "supports": "Běžná obezřetnost v zemi, zvýšená opatrnost ve Velkém Buenos Aires a Rosariu, drobná kriminalita a krádeže vytržením, chůze po setmění, bankomaty a směnárny, taxi v Ezeize, cennosti v dálkových autobusech, překročení hranice v oblasti trojmezí před setměním, odjezd nezletilých z Argentiny a doložení další cesty a finančních prostředků."
+   "label": "Visa Argentina — směnný kurz pro zahraniční karty",
+   "supports": "Kreditní, debetní a předplacené karty Visa vydané mimo Argentinu se zúčtují kurzem o něco nižším, než je dolar MEP, kurz z obchodování s dluhopisy, dokud je systém v platnosti (od 15. prosince 2022)."
   },
   {
-   "label": "ARCA · Hotovost při příjezdu a odjezdu",
-   "supports": "Usnesení 5659/2025, články 1, 2 a 5: hranice pro ohlášení při příjezdu, výjezdní limit zahraniční hotovosti a nižší částky pro děti mladší 16 let."
+   "label": "Boletín Oficial — usnesení 4/2025 o uvádění cen",
+   "supports": "Ceny pro konečné spotřebitele uváděné v pesech a volitelně také v amerických dolarech nebo jiné měně; služby poskytované do zahraničí, ze zahraničí nebo zahraničním zákazníkům lze oceňovat v amerických dolarech; čistá cena bez DPH a dalších národních nepřímých daní uvedená menším písmem s nápisem „PRECIO SIN IMPUESTOS NACIONALES“."
+  },
+  {
+   "label": "Los 36 Billares — jídelní lístek jídelny, listopad 2026 (PDF)",
+   "supports": "Ceny v pesech se sloupcem ceny bez národních daní: café con leche se dvěma medialunas ARS 7 800 (ARS 6 162 bez národních daní); dvě empanady a nealkoholický nápoj ARS 9 700; žádný poplatek cubierto."
+  },
+  {
+   "label": "Felisa Parrilla — jídelní lístek a otevírací doba",
+   "supports": "Zapiola 1353, Colegiales; dry-aged bife de chorizo 500 g ARS 90 000; cubierto ARS 3 800 na osobu."
+  },
+  {
+   "label": "ARCA — vrácení DPH za ubytování pro zahraniční turisty (RG 3971)",
+   "supports": "Vrácení DPH za ubytování a za snídani zahrnutou v ceně pokoje pro zahraniční turisty v celé zemi, v hotelech registrovaných k DPH a podobných zařízeních nebo prostřednictvím oprávněných cestovních kanceláří, při platbě kreditní nebo debetní kartou vydanou v zahraničí nebo převodem ze zahraničí; zahraniční pas ukázán při příjezdu na recepci."
+  },
+  {
+   "label": "ARCA — vrácení DPH za ubytování",
+   "supports": "Hotely, penziony, kempy a podobná zařízení registrovaná k DPH mohou vrácení poskytovat; faktury třídy T povinné od 1. září 2017."
+  },
+  {
+   "label": "ARCA — vrácení daní pro turisty",
+   "supports": "Vrácení DPH za zboží vyrobené v Argentině v obchodech Tax Free: šek na vrácení a faktura třídy B, dovezené zboží fakturované zvlášť, potvrzení na letišti nebo v přístavu, vrácení v hotovosti nebo na kreditní kartu vydanou v zahraničí."
+  },
+  {
+   "label": "Spolkové ministerstvo zahraničí SRN — Argentina",
+   "supports": "Výběry z bankomatů na debetní a kreditní karty s vysokými poplatky a maximem, které se rychle mění; online převodní služby levná alternativa; přijímání karet rozšířené, zejména v Buenos Aires, mimo ně se doporučuje dostatek hotovosti; mnoho padělaných bankovek, trik s „výměnou“, ojedinělé padělané bankovky z bankomatů (jděte do banky); nikdy neměňte peníze na ulici; noste jen hotovost na den, v jednoduché druhé peněžence."
+  },
+  {
+   "label": "Vláda Kanady — cestovní doporučení pro Argentinu",
+   "supports": "Zahraniční kreditní a debetní karty přijímány ve velkých městech; kartu mějte na očích, terminál přinesený ke stolu; při platbě kreditní kartou může být vyžadován doklad totožnosti s fotografií nebo fotokopie pasu; výběry z bankomatů na zahraniční karty s nízkými limity a vysokými poplatky za službu; bankomaty uvnitř, žádné v noci, oficiální směnárny; zloději číhající před bankomaty a směnárnami; taxikáři vyměňující bankovky za padělky."
+  },
+  {
+   "label": "Britské ministerstvo zahraničí — bezpečnost v Argentině",
+   "supports": "Při platbě kreditní kartou můžete být požádáni o předložení pasu."
+  },
+  {
+   "label": "France Diplomatie — bezpečnostní doporučení pro Argentinu",
+   "supports": "Nikdy neměňte peníze u pouličního směnárníka; ve dne i v noci buďte u bankomatů ostražití; používejte hotelové trezory."
+  },
+  {
+   "label": "ARCA — hotovost při příjezdu a odjezdu",
+   "supports": "Usnesení 5659/2025, články 1, 2 a 5: práh deklarace při příjezdu, limit vývozu cizí hotovosti při odjezdu, převody nad limit přes oprávněné instituce a nižší částky pro děti mladší 16 let."
+  },
+  {
+   "label": "Argentina — otevřené platby SUBE",
+   "supports": "Bezkontaktní karty Visa a Mastercard, včetně karet vydaných v zahraničí, přijímané v autobusech za jízdné registrovaného uživatele bez registrace."
+  },
+  {
+   "label": "Argentina — veřejné jízdné v metropolitní oblasti Buenos Aires",
+   "supports": "Městský autobus 0–3 km ARS 996,60 registrovaná; metro subte ARS 1 966 registrovaná pro jízdy 1 až 20 v měsíci."
+  },
+  {
+   "label": "Argentina — jak získat kartu SUBE",
+   "supports": "Karta SUBE stojí ARS 1 500."
+  },
+  {
+   "label": "Tienda León — autobusy z letišť",
+   "supports": "Z Ezeizy do Terminal Pellegrini ARS 16 500 online."
+  },
+  {
+   "label": "Teatro Colón — prohlídky s průvodcem",
+   "supports": "Obecná vstupenka ARS 37 000; platba v hotovosti, debetní nebo kreditní kartou na pokladně; cizí měna se nepřijímá."
+  },
+  {
+   "label": "Národní parky — sazby Los Glaciares",
+   "supports": "Od 1. června 2026: obecná ARS 50 000; brány Río Mitre a Punta Bandera přijímají karty, hotovost v pesech nebo online vstupenky; severní brány v El Chaltén jen online, kreditní nebo debetní kartou, bez hotovosti."
+  },
+  {
+   "label": "Administración de Parques Nacionales — vstupné",
+   "supports": "Přístupové sazby platné od 1. června 2026; 50% sleva na druhý den návštěvy ve stejném parku do 72 hodin od prvního vstupu."
+  },
+  {
+   "label": "Iguazú Argentina — sazby",
+   "supports": "Vstup do parku ARS 60 000 pro mezinárodní návštěvníky."
+  },
+  {
+   "label": "Koncesionář parku Iguazú Argentina — dotazy návštěvníků",
+   "supports": "Vstupenky online nebo na pokladně, v pesech, kartou nebo v hotovosti."
+  },
+  {
+   "label": "Vláda Mendozy — provinční park Aconcagua",
+   "supports": "Vstupenka Laguna de Horcones rezervovaná online na časový úsek a zaplacená v pesech před cestou, přes Mercado Pago nebo Pago Fácil; u vchodu do parku se vstupenky neprodávají."
+  },
+  {
+   "label": "Wolcen Viajes — výlet do vysokých hor",
+   "supports": "Sdílený den ve vysokých horách z Mendozy: ARS 97 600 běžná cena, ARS 89 900 v hotovosti nebo převodem, na osobu."
+  },
+  {
+   "label": "Obec El Chaltén — pravidelné autobusy (PDF)",
+   "supports": "Autobusy z El Calafate do El Chaltén za ARS 70 000; sleva Taqsa za hotovost u okénka."
+  },
+  {
+   "label": "Turistické informace obce El Chaltén — plánování pobytu",
+   "supports": "Obec uvádí mezi svými službami bankomat."
+  },
+  {
+   "label": "Bus Vitivinícola — trasy a jízdné",
+   "supports": "Půl dne ARS 52 000 od ledna 2027."
+  },
+  {
+   "label": "Personal — předplacené linky",
+   "supports": "Dobití od ARS 9 000 přináší 2 GB dat na 30 dní."
+  },
+  {
+   "label": "InfoLEG — zákon o DPH, konsolidované znění (vyhláška 280/97)",
+   "supports": "Článek 28: obecná sazba DPH je 21 %."
+  },
+  {
+   "label": "Banco Central de la República Argentina — Exterior y Cambios (uspořádané znění)",
+   "supports": "Bod 2.2.2.3: platby v Argentině neobyvateli debetními, kreditními, charge nebo předplacenými kartami vydanými v zahraničí jsou osvobozeny od povinnosti vypořádat je na devizovém trhu (verze z 15. září 2026, poslední sdělení A 8512)."
+  },
+  {
+   "label": "Visit Argentina (INPROTUR) — spropitné v barech a restauracích",
+   "supports": "Spropitné zákon nevyžaduje, ale je rozšířeným zvykem v barech, restauracích a kavárnách; obvykle 10 % účtu; v hotovosti na stole nebo číšníkovi, přidáno k platbě kartou, když je nabídnuto, nebo převodem na alias číšníka; sklenice u pokladny v neformálních kavárnách (zveřejněno 5. října 2026)."
+  },
+  {
+   "label": "Western Union — poslat peníze do Argentiny",
+   "supports": "Převody zaslané online do Argentiny přijaty v pesech (ARS); vyzvednutí v hotovosti u agentů; partneři v Argentině zahrnují Banco de la Nación Argentina, Banco de la Provincia, Banco Macro, Pago Fácil a Brubank."
   }
  ],
  "airport": {
   "name": "Mezinárodní letiště Ministro Pistarini",
-  "onward": "Další cestu do Buenos Aires plánujte podle příletového letiště uvedeného na letence."
+  "onward": "Další cestu do Buenos Aires si naplánujte podle letiště příletu uvedeného na vaší letence."
  },
  "photos": {
   "money-argentina-1": {
-   "alt": "Ulice lemovaná stromy v San Telmu v Buenos Aires",
-   "caption": "Ulice lemovaná stromy v San Telmu v Buenos Aires."
+   "alt": "Stromy lemovaná ulice v San Telmo, Buenos Aires",
+   "caption": "Stromy lemovaná ulice v San Telmo, Buenos Aires."
   },
   "money-argentina-2": {
-   "alt": "Skleněné sifonové láhve na trhu Mercado San Telmo v Buenos Aires",
-   "caption": "Skleněné sifonové láhve na trhu Mercado San Telmo v Buenos Aires."
+   "alt": "Skleněné sifony na sodovku vystavené na Mercado San Telmo, Buenos Aires",
+   "caption": "Skleněné sifony na sodovku vystavené na Mercado San Telmo, Buenos Aires."
   },
   "money-argentina-3": {
-   "alt": "Prosklený strop a lampy v Café Retiro v Buenos Aires",
-   "caption": "Prosklený strop a lampy v Café Retiro v Buenos Aires."
+   "alt": "Prosklený strop a lampy v Café Retiro, Buenos Aires",
+   "caption": "Prosklený strop a lampy v Café Retiro, Buenos Aires."
   },
   "money-argentina-4": {
-   "alt": "Cihlová průčelí ve čtvrti Puerto Madero v Buenos Aires",
-   "caption": "Cihlová průčelí ve čtvrti Puerto Madero v Buenos Aires."
+   "alt": "Cihlové fasády ve čtvrti Puerto Madero v Buenos Aires",
+   "caption": "Cihlové fasády ve čtvrti Puerto Madero v Buenos Aires."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

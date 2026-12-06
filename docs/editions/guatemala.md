@@ -234,3 +234,8 @@ guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `ed
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
 
 **Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): trip-cost all-in for the Tuesday start, with the Chichicastenango market lunch out of the totals (no local price): ten days GTQ 6,530 / 9,470 / 15,350 a person, seven days 3,950 / 6,460 / 11,000 (trip-cost, first-trip); the week ends with an evening flight, night 6 by the airport for an earlier one (first-trip, where-to-stay); malaria only in Petén (first-trip); Antigua menu prices re-read (antigua-guatemala, volcano-hikes-near-antigua); airport-Panajachel by ATITRANS shuttle via Antigua from USD 35 (lake-atitlan, where-to-stay).
+
+
+## Czech retranslation (2026-12-06, PR #82)
+
+Czech (cs) was retranslated from the current wave 1-3 English, read in full against the English by fresh workers (not the translators; about 500 fixes across the 11 countries), and marked reviewed and published. `translation_check guatemala cs` reports 0 errors. Residual sample (150 rows, seed 61, rows with a real error / booking-critical): 2/0. The other 13 languages are unchanged and still stale (English fallback, noindex). Handover: `docs/handover/cs-retranslation.md`.
