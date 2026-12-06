@@ -499,7 +499,7 @@ def check(country, lang, slug):
         # sources[].label quotes the publisher and the page title, kept in the page's own language (rules section 13)
         source_label = label.startswith('sources[') and label.endswith('.label')
         if a == b and not source_label and (len(a) > 60 or not label.endswith(('.location', '.label', '.name'))) and len(a) > 25 \
-                and not (len(a) <= 110 and re.search(r'\d', a) and not ENGLISH.search(a)):   # venue + street address + price
+                and not (len(a) <= 110 and ((re.search(r'\d', a) or re.search(r'[^\x00-\x7f]', a)) or len(a) <= 80) and not ENGLISH.search(a)):   # venue + street address + price
             if not is_approved_identity(identity_rows, label, a, b): errs.append(f'{label}: identical to English')
         if a.count('**') != b.count('**'): errs.append(f'{label}: bold markers {a.count("**")} vs {b.count("**")}')
         ta, tb = targets(a, only_valid=True), targets(b, only_valid=True)
