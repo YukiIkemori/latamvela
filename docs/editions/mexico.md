@@ -179,3 +179,6 @@ Czech (cs) was retranslated from the current wave 1-3 English, read in full agai
 ## Spanish (es) wave-2 overlays published, 2026-12-06 (branch claude/es-wave2)
 
 Independent review (not the translator): checker round 4 clean (0 ERROR), automated number/weekday/negation/qualifier parity over every string, plus a 170-row fidelity read across the 27 held overlays (1 minor fix: Bariloche Turisur age boundary "13 or over"; 0 booking-critical). Marked reviewed then published via `--mark`: first-trip-mexico, mexico-city, mexico-trip-cost, transport-mexico.
+## French wave 2 (2026-12-06, claude/fr-wave2)
+
+4 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check mexico fr` 0 errors; marked reviewed, then published.
