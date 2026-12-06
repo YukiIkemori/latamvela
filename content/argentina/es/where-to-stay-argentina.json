@@ -1,205 +1,573 @@
 {
  "lang": "es",
  "source": "where-to-stay-argentina",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-02",
  "name": "Dónde alojarse en Argentina",
- "province": "Buenos Aires, Mendoza y Río Negro",
- "title": "Dónde alojarse en Argentina: San Telmo, el centro de Mendoza o los lagos",
- "description": "Compara una estancia urbana en Buenos Aires, salidas a bodegas desde Mendoza y días de lago en Bariloche. Elige la dirección según tu regreso nocturno y primera salida.",
- "searchIntent": "Guía de alojamiento en Argentina",
- "intro": "Una cama en un viñedo, otra junto a un restaurante de Mendoza y otra a poca distancia en coche de un teatro porteño responden a necesidades distintas. Empieza por la primera mañana. Si un conductor te recoge para las degustaciones, un hotel urbano con dirección de recogida clara encaja mejor que una finca remota elegida por sus vistas.",
- "answer": "San Telmo funciona para una estancia porteña centrada en el mercado y las calles antiguas. El centro de Mendoza conviene para combinar días urbanos y de bodegas. En Bariloche, decide entre los restaurantes de la ciudad y la salida al lago antes de elegir hotel. Una habitación anunciada como situada en Bariloche puede quedar muy lejos de tu siguiente excursión.",
- "duration": "Elige una base antes de fijar el traslado de llegada",
- "base": "San Telmo, Mendoza y Bariloche",
- "season": "Compara habitaciones para las mismas fechas de viaje",
+ "province": "Buenos Aires, Mendoza, Río Negro, Misiones, Santa Cruz, Salta y Tierra del Fuego",
+ "title": "Dónde alojarse en Argentina: Buenos Aires, Mendoza, Bariloche e Iguazú",
+ "description": "Nueve bases para un primer viaje a Argentina, de San Telmo y Palermo a Mendoza, Bariloche, Iguazú, El Calafate, El Chaltén, Salta y Ushuaia, con tres hoteles en cada una.",
+ "searchIntent": "Dónde alojarse en Argentina: guía de viaje",
+ "intro": "Argentina es demasiado grande para una sola base. Un primer viaje suele aterrizar en Buenos Aires y añadir una o dos regiones en avión: los viñedos de Mendoza, los lagos de los alrededores de Bariloche, las cataratas del Iguazú en el norte subtropical, los glaciares de las afueras de El Calafate y los senderos de El Chaltén, el noroeste colonial en torno a Salta o Ushuaia, en el canal Beagle. Esta guía te da el barrio donde dormir en cada base, las noches que necesita y tres hoteles con nombre en cada una, de sencillos a cómodos.",
+ "answer": "Reserva primero Buenos Aires: tres o cuatro noches en San Telmo para el casco antiguo y el Mercado San Telmo, o en Palermo para parques, museos y cenas tardías. Suma tres o cuatro noches en el centro de Mendoza, cerca de la Plaza Independencia, para un día de bodegas; tres en el centro de Bariloche para el lago; dos en cada una de Puerto Iguazú y El Calafate para las cataratas y el glaciar; tres en El Chaltén para los senderos; dos en el centro de Salta antes de dos en la Quebrada de Humahuaca; o tres en el centro de Ushuaia para el canal Beagle. Una habitación doble en los hoteles de abajo cuesta **unos USD 40 a 300** por noche entre semana, y la entrada general de un día al parque del Iguazú para visitantes del extranjero es de **ARS 60.000**. Paga con una tarjeta emitida en el extranjero: los hoteles inscriptos en el IVA te descuentan entonces el 21 % de IVA de la habitación.",
+ "duration": "De dos a cuatro noches por base",
+ "base": "Buenos Aires, Mendoza, Bariloche, Puerto Iguazú, El Calafate, El Chaltén, Salta y Ushuaia",
+ "season": "Reserva primero Buenos Aires y tu segunda base; compara habitaciones para las mismas fechas",
+ "stayText": "Tres hoteles por cada base, de económicos a superiores. Compara las habitaciones para tus fechas en {places}.",
  "keywords": [
   "Dónde alojarse en Argentina",
-  "viajar a Argentina",
-  "alojamiento en San Telmo"
+  "Viajar a Argentina"
  ],
  "sections": [
   {
-   "title": "Dormir cerca del Mercado San Telmo",
+   "title": "Nueve bases y cómo se encadenan en un viaje",
    "paragraphs": [
-    "Circus Hostel & Hotel tiene habitaciones con baño privado en Chacabuco 1020. Athos, en Avenida San Juan 1171, anuncia una recepción atendida a cualquier hora. Elige la categoría de habitación antes de organizar una llegada tardía. Francia alerta sobre carteristas en San Telmo y desaconseja enérgicamente las inmediaciones de las estaciones de Constitución y Retiro por la noche."
+    "Los vuelos internacionales aterrizan en Ezeiza y la mayoría de los vuelos de cabotaje salen de Aeroparque, el aeropuerto de la ciudad, así que en un primer viaje las primeras noches se pasan en Buenos Aires y desde allí se sigue en avión. La [ruta de diez días](argentina/argentina-10-days) reserva cuatro noches en la capital, cuatro en Mendoza y una última noche de vuelta en Buenos Aires antes del vuelo a casa; la [ruta de siete días](argentina/argentina-7-days) da tres a cada una y termina en Mendoza. Si prefieres cataratas o hielo en lugar de vino, cambia Mendoza por Puerto Iguazú o El Calafate, añade Bariloche para los lagos, o vuela al norte, a Salta, para el noroeste andino, o al sur, a Ushuaia, para el canal Beagle. Reserva cada base como una estancia aparte, y reserva primero las noches de Buenos Aires y tu segunda base.",
+    "Las nueve bases se comparan así, con el precio medio de una noche entre semana de un hotel con nombre como ejemplo y la forma habitual de llegar desde el aeropuerto:",
+    "| Base | Noches | Dónde dormir | Habitación para dos, por noche | Desde el aeropuerto | Ideal para |\n| --- | --- | --- | --- | --- | --- |\n| San Telmo, Buenos Aires | Tres o cuatro | Alrededor de la Plaza Dorrego y del Mercado San Telmo | Hotel Patios de San Telmo, unos USD 73 | Micro de Tienda León de Ezeiza a la Terminal Pellegrini, aproximadamente 1 hora, ARS 16.500 en línea, y luego un taxi | El mercado, los cafés antiguos y La Boca de día |\n| Palermo, Buenos Aires | Tres o cuatro | Palermo Soho y Palermo Hollywood | Hotel Clasico, unos USD 135 | El mismo micro desde Ezeiza y luego un taxi; Palo Santo organiza traslados privados | Parques, el Jardín Japonés, el MALBA y cenas tardías |\n| Mendoza | Tres o cuatro | El centro de la ciudad, alrededor de la Plaza Independencia | Huentala Hotel, unos USD 119 | Auto privado hasta un hotel céntrico, desde ARS 34.900 para hasta tres personas | Un día de bodegas y la ruta de los Andes |\n| Bariloche | Tres | El centro del pueblo, cerca del Centro Cívico | Hotel Cristal, unos USD 117 | Colectivo de la línea 72 al centro, ARS 7.144 con tarjeta SUBE, de 07:15 a 22:20 desde el aeropuerto | El lago Nahuel Huapi, la isla Victoria y las chocolaterías |\n| Puerto Iguazú | Dos | El centro del pueblo | Raíces Esturión, unos USD 84 | Taxis, remises y agencias de traslados en el aeropuerto; pregunta la tarifa a tu hotel | Una salida temprana a las cataratas, a 18 km |\n| El Calafate | Dos, tres con un paseo en barco o una caminata sobre hielo | El centro del pueblo | Hotel Kosten Aike, unos USD 184 | Servicio de traslado de Chaltén Travel hasta tu hotel, ARS 14.000 por persona | Las pasarelas del Perito Moreno, a 80 km |\n| El Chaltén | Tres | El pueblo, donde empiezan los senderos | Fitz Roy Hostería de Montaña, unos USD 128 | Micro desde la terminal de ómnibus de El Calafate, algunos pasan por el aeropuerto: unas 3 horas, ARS 70.000 | Excursiones de un día, como la laguna Capri |\n| Salta | Dos, y luego dos en la Quebrada | El centro histórico, alrededor de la catedral y del Cabildo | Ayres de Salta, unos USD 79 | Taxi o remís desde el aeropuerto Güemes, por la ruta nacional 51 | El MAAM, el Tren a las Nubes y las peñas |\n| Ushuaia | Tres, cuatro con los pingüinos | Entre la avenida San Martín y la costanera | Hotel Cap Polonio, unos USD 104 | Taxi, remise o traslado, 5 km; no hay colectivo público | El Parque Nacional Tierra del Fuego y el canal Beagle |",
+    "Lee las recomendaciones de tu propio gobierno y nuestra [guía de salud y seguridad](argentina/health-and-safety-argentina) antes de elegir una calle. Francia desaconseja formalmente los alrededores de las estaciones de Constitución y Retiro, en Buenos Aires, por la noche. Si llegas tarde a cualquier destino, ve en taxi o en un viaje reservado hasta la puerta del hotel en lugar de caminar desde una estación o terminal de ómnibus."
    ]
   },
   {
-   "title": "Palermo y una llegada tardía",
+   "title": "San Telmo: el mercado, la Plaza Dorrego y los cafés antiguos",
    "paragraphs": [
-    "Para otra base en Buenos Aires, Palo Santo ofrece ayuda a cualquier hora para organizar traslados. Francia incluye Palermo y Recoleta en sus recomendaciones de vigilancia para Buenos Aires. Si llegas tarde, una recogida acordada y una dirección exacta importan más que una lista de barrios según su reputación."
+    "San Telmo es el barrio antiguo de Buenos Aires, y el motivo para alojarse allí es lo que hay al salir por la puerta: el Mercado San Telmo, un mercado cubierto donde los puestos de antigüedades comparten los pasillos con los mostradores de comida; la pequeña Plaza Dorrego; y cafés históricos como El Federal, en la esquina de Carlos Calvo y Perú, con su mostrador bajo de madera bajo un arco de vitral. Es ideal para quien quiere recorrer la ciudad vieja a pie, con el Teatro Colón y La Boca a un trayecto en taxi. El micro de Tienda León desde Ezeiza llega a la Terminal Pellegrini en una hora aproximadamente, y un taxi cubre el último tramo.",
+    "Para una estancia económica con piscina, **Circus Hostel & Hotel**, en Chacabuco 1020, a tres cuadras de la Plaza Dorrego, tiene una piscina climatizada al aire libre y baño privado y aire acondicionado en todas las habitaciones, también en los dormitorios compartidos; en su propia página de reservas, una doble privada cuesta ARS 62.410 la noche, solo habitación, por cuatro noches desde el 30 de enero de 2027, antes del 21 % de IVA. **Hotel Patios de San Telmo**, un hotel art déco de cuatro estrellas más arriba en la misma calle, en Chacabuco 752, es apropiado para una estancia de gama media, con piscina al aire libre, terraza en la azotea y jacuzzi, por unos USD 73 la noche entre semana. **Anselmo Buenos Aires, Curio Collection by Hilton**, en Anselmo Aieta 1069, da a la propia Plaza Dorrego, con Café Anselmo y un gimnasio, por unos USD 168. Nuestra [guía de Buenos Aires](argentina/buenos-aires) recoge los lugares de interés que hay entre ellos."
    ]
   },
   {
-   "title": "Mendoza para una jornada de bodegas",
+   "title": "Palermo: parques, museos y cenas tardías",
    "paragraphs": [
-    "Casa Reconquista, en Reconquista 31, tiene diez habitaciones y piscina en la ciudad de Mendoza. Alamo Hostel & Suites, en Necochea 740, anuncia tanto habitaciones con baño dentro como habitaciones privadas con baño exterior. Una degustación en el Valle de Uco requiere organizar su propio transporte de ida y vuelta, sea cual sea el hotel.",
-    "Hostel Plaza ofrece habitaciones privadas para dos con baño propio y literas o cama doble. El desayuno está incluido. La edad habitual de admisión de adultos es de 18 a 45 años. Los menores de 18 pueden alojarse en habitación privada con un progenitor o tutor legal. El albergue suma un 10% por pagar con tarjeta."
+    "Palermo es el Buenos Aires de los parques y las cenas tardías. El Parque 3 de Febrero alberga el Jardín Japonés (avenida Casares 3500, abierto de 10:00 a 18:45, ARS 24.000 para visitantes que no son residentes), y el MALBA, el museo de arte latinoamericano de la avenida Figueroa Alcorta 3415, abre de jueves a lunes de 12:00 a 20:00 y los miércoles de 11:00 a 20:00. Palermo Soho y Palermo Hollywood son las calles de restaurantes y bares.",
+    "**Cristoforo Colombo**, en Fray Justo Santa María de Oro 2747, es la opción económica para mañanas de parque: un hotel de cuatro estrellas a 300 m de la avenida del Libertador, con piscina al aire libre, desayuno buffet y un gimnasio con vistas a los Bosques de Palermo, por unos USD 64 la noche entre semana. **Hotel Clasico**, en Costa Rica 5480, en Palermo Hollywood, está a poca distancia a pie de Palermo Soho y Las Cañitas para salir a cenar, con terraza en la azotea y gimnasio, por unos USD 135. **Palo Santo Hotel**, en Bonpland 2275, a 10 minutos a pie de la estación Ministro Carranza, tiene piscina al aire libre, jacuzzi y terraza en la azotea, incluye el desayuno y organiza traslados al aeropuerto, por unos USD 231."
    ]
   },
   {
-   "title": "Bariloche y la carretera del lago",
+   "title": "Mendoza: la base urbana para la región del vino",
    "paragraphs": [
-    "Hotel Tierra Gaucha y Hostería Suiza son dos opciones en la ciudad para quien quiera habitación privada. Hostería Suiza describe la disposición de sus camas individuales, útil si viajas con un amigo. Puerto Pañuelo, frente al Hotel Llao Llao, queda a unos 25 km del centro de Bariloche. Antes de comprar un crucero por el lago, compara la ubicación de la habitación con su punto de salida."
+    "Mendoza es la base urbana para la región del vino y para la ruta que cruza los Andes. Su centro se organiza alrededor de la Plaza Independencia, y el gran Parque General San Martín queda en su borde. Un hotel en el centro te da la mayor variedad de cenas, un punto de recogida cómodo para un día de bodegas en Maipú o en el Valle de Uco, y un trayecto corto hasta la terminal de ómnibus para la ruta a Chile. Llega en avión desde Buenos Aires, o en micro, que Andesmar estima en unas 14 horas. Reserva tres noches para la ciudad y una zona de vinos, cuatro si quieres añadir la ruta de montaña; nuestra [guía de Mendoza](argentina/mendoza) planifica los días.",
+    "**Hotel Laerte**, un hotel de tres estrellas con 20 habitaciones en Aguirre 19, a unos 600 m de la Plaza Independencia, es apropiado para una estancia económica con desayuno incluido, por unos USD 44 la noche entre semana. **Huentala Hotel**, en Primitivo de la Reta 1007, añade piscina al aire libre, spa y desayuno completo, por unos USD 119. **Park Hyatt Mendoza Hotel Casino & Spa**, un hotel de cinco estrellas tras una fachada colonial restaurada del siglo XIX en Chile 1124, cerca de la Plaza Independencia, tiene piscina, spa y casino, por unos USD 206."
+   ]
+  },
+  {
+   "title": "Bariloche: el pueblo a orillas del lago Nahuel Huapi",
+   "paragraphs": [
+    "San Carlos de Bariloche es el pueblo lacustre del norte de la Patagonia, a orillas del lago Nahuel Huapi. El centro, alrededor del Centro Cívico, concentra las chocolaterías, los restaurantes y los puntos de salida de las excursiones. La mayoría de los visitantes duermen en el pueblo, porque las noches son más cómodas allí y los barcos a la isla Victoria tienen un traslado desde Mitre 150. Una hostería junto al lago es apropiada para una estancia más pausada, pero Puerto Pañuelo, el muelle frente al Hotel Llao Llao, está a unos 25 km del centro, así que comprueba en qué orilla queda la habitación antes de reservar. Tres noches cubren el pueblo y una navegación; la [guía de Bariloche](argentina/bariloche) detalla los barcos.",
+    "**Hotel Tirol**, en Libertad 175, junto al Centro Cívico, es la opción económica para una estancia a pie, con 33 habitaciones y desayuno buffet incluido, por unos USD 79 la noche entre semana. **Hotel Cristal**, en Mitre 355, en la misma calle que el traslado al barco en Mitre 150, tiene piscinas cubierta y al aire libre y sauna, por unos USD 117. **NH Bariloche Edelweiss**, en la avenida San Martín 202, a pasos del Centro Cívico y del lago, tiene piscina en el último piso y se presenta como punto de recogida para excursiones, por unos USD 159."
+   ]
+  },
+  {
+   "title": "Puerto Iguazú: dos noches para las cataratas",
+   "paragraphs": [
+    "Puerto Iguazú es el pueblo argentino junto a las cataratas, donde Argentina se encuentra con Brasil y Paraguay. Su función son las cataratas: la entrada argentina al parque está a 18 km por las rutas nacionales 12 y 101, el parque abre de 08:00 a 18:00, y los colectivos de Río Uruguay salen de la terminal de ómnibus del pueblo hacia las cataratas cada 20 minutos. Dos noches dan un día completo de parque con salida temprana; una tercera añade el parque brasileño, que vende sus propias entradas solo en línea (R$134 a la tarifa completa de 2026, con R$3 voluntarios incluidos). Canadá desaconseja los viajes no esenciales a menos de 20 km de la frontera de Brasil con Paraguay, una franja que abarca Foz do Iguaçu y el parque brasileño, de modo que los viajeros canadienses deben quedarse en el lado argentino. La [guía de Puerto Iguazú](argentina/puerto-iguazu) recoge las entradas y los circuitos. Duerme en el centro, a poca distancia de la terminal. Los taxis, remises y agencias de traslados esperan en el aeropuerto; pregunta a tu hotel el precio de su traslado al reservar.",
+    "**Hotel Lilian**, un hotel sencillo de dos estrellas con 24 habitaciones en Fray Luis Beltrán 183, tiene piscina al aire libre y desayuno incluido, por unos USD 37 la noche entre semana. **Raíces Esturión Hotel**, en la avenida Tres Fronteras 650, a unos 1,5 km del centro, es apropiado para familias, con piscina al aire libre, piscina infantil, restaurante y desayuno incluido, por unos USD 84. **Hotel Saint George**, en la avenida Córdoba 148, en el centro, tiene piscina al aire libre, jacuzzi y desayuno buffet incluido, por unos USD 154. El único hotel dentro del parque nacional, el Gran Meliá Iguazú, cuesta de media unos USD 923 la noche entre semana."
+   ]
+  },
+  {
+   "title": "El Calafate y El Chaltén: el glaciar y los senderos",
+   "paragraphs": [
+    "El Calafate es el pueblo de entrada al sector sur del Parque Nacional Los Glaciares, a 44 km de la ruta 40, y un lugar para dormir, comer y reservar excursiones más que una atracción en sí mismo. El motivo para venir es el glaciar Perito Moreno, cuyas pasarelas están a 80 km por la ruta provincial 11; la entrada de un día cuesta ARS 50.000, y hay micros regulares desde la terminal de ómnibus del pueblo. Dos noches dan un día completo de glaciar; una tercera añade un paseo en barco hasta la pared de hielo o una caminata sobre el glaciar. El servicio de traslado de Chaltén Travel hasta tu hotel cuesta ARS 14.000 por persona y trayecto. Nuestra [guía de El Calafate](argentina/el-calafate) recoge las pasarelas y el paseo en barco.",
+    "**Hotel Kapenke**, un hotel de tres estrellas en 9 de Julio 112, a unos 600 m del museo regional y a 1 km de la laguna Nimez, incluye desayuno, por unos USD 79 la noche entre semana. **Hotel Kosten Aike**, en Gobernador Moyano 1243, en el centro, tiene 80 habitaciones, spa, sauna y desayuno incluido, por unos USD 184. **Xelena Hotel & Suites**, un hotel de cinco estrellas en René Favaloro, a unos 2 km del centro, cerca de la laguna Nimez, tiene piscina cubierta y spa, y ofrece un servicio de traslado gratuito al centro comercial, por unos USD 283.",
+    "El Chaltén, a 220 km al norte y a unas tres horas en micro desde la terminal de ómnibus de El Calafate (ARS 70.000 solo de ida con Cal-Tur, Chaltén Travel o Taqsa, algunos con parada en el aeropuerto), es el pueblo de trekking del sector norte del parque: los senderos empiezan en el propio pueblo, y la laguna Capri está a 4 km, a 1 h 45 min a pie solo de ida. Sus servicios suelen abrir de octubre a Semana Santa. Tres noches dan para dos excursiones largas, o para una con un día de reserva por el viento y las nubes que a menudo ocultan el Fitz Roy. **Tranqueras de El Chaltén**, una hostería de 13 habitaciones en Lionel Terray 211, incluye desayuno, por unos USD 113 la noche entre semana. **Fitz Roy Hostería de Montaña**, en la avenida San Martín 520, tiene 30 habitaciones y desayuno buffet, por unos USD 128. **Los Cerros Boutique Hotel**, en Las Loicas 01, añade spa, sauna y jacuzzi para después del sendero, por unos USD 299. Nuestra [guía de El Chaltén](argentina/el-chalten) recoge los senderos."
+   ]
+  },
+  {
+   "title": "Salta: el centro colonial y luego la Quebrada",
+   "paragraphs": [
+    "Salta, a 1.187 m en el Valle de Lerma, es la puerta del noroeste andino de Argentina. Está a 1.510 km de Buenos Aires por carretera, así que conviene volar: el vuelo directo dura unas 2 horas 15 minutos. Duerme en el centro histórico, alrededor de la Catedral Basílica y del Cabildo colonial, que alberga el Museo Histórico del Norte; así, las iglesias, el MAAM, donde se conservan los niños incas del Llullaillaco, y el histórico Mercado San Miguel quedan a pie, y el Tren a las Nubes hace el registro a las 06:15 frente a la estación de ferrocarril. Dos noches cubren la ciudad y el tren. Después sube por la Quebrada de Humahuaca para pasar dos noches en Tilcara o Purmamarca, y añade una o dos en Cafayate para el valle del vino; nuestra [guía de Salta y Jujuy](argentina/salta-and-jujuy) planifica la ruta.",
+    "**Hotel Plaza**, un hotel de tres estrellas con 49 habitaciones en Facundo de Zuviría 135, a unos 300 m del centro, es apropiado para una estancia económica con desayuno incluido, por unos USD 47 la noche entre semana. **Ayres de Salta**, en General Güemes 650, a tres cuadras de la Plaza 9 de Julio, tiene una piscina en la azotea con vistas a la ciudad y al valle de Lerma y un gimnasio en la terraza, por unos USD 79. **Hotel Alejandro I**, un hotel de cinco estrellas con 167 habitaciones en Balcarce 252, cerca de la catedral, añade piscina cubierta, spa y sauna, por unos USD 122."
+   ]
+  },
+  {
+   "title": "Ushuaia: entre la calle principal y el canal Beagle",
+   "paragraphs": [
+    "Ushuaia, la capital de Tierra del Fuego, es la base para su parque nacional y para los barcos del canal Beagle. Duerme en el centro, entre la avenida San Martín, la calle principal de restaurantes, agencias y tiendas, y la costanera, que pasa junto a las antiguas casas de los colonos hasta el muelle comercial. Tres noches dan para un día de parque, un día de canal y un día para el museo del presidio y la costanera; una cuarta añade los pingüinos de la isla Martillo o la caminata a la laguna Esmeralda. El aeropuerto está a 5 km de la ciudad y no tiene transporte público, así que toma un taxi, un remise o un traslado. Nuestra [guía de Ushuaia](argentina/ushuaia) recoge los barcos y los senderos.",
+    "**Hotel Mustapic**, un hotel sencillo de una estrella con 20 habitaciones en Piedrabuena 230, incluye un desayuno de autoservicio, por unos USD 46 la noche entre semana. **Hotel Cap Polonio**, en la avenida San Martín 746, en la calle principal, tiene 30 habitaciones, restaurante y desayuno buffet, por unos USD 104. **Canal Beagle Hotel**, en la avenida Maipú 547, cerca de la oficina de turismo, añade piscina cubierta, spa y sauna a su desayuno buffet, por unos USD 198."
+   ]
+  },
+  {
+   "title": "Impuestos, pago y la temporada alta de verano",
+   "paragraphs": [
+    "Las tarifas de las habitaciones en Argentina suelen aparecer sin el 21 % de IVA. Los turistas extranjeros no lo pagan por la habitación, ni por el desayuno incluido en la tarifa, cuando se alojan en un hotel inscripto en el IVA y pagan con una tarjeta de crédito o débito emitida en el extranjero o con una transferencia en moneda extranjera; en ese caso el hotel emite una factura especial. Muestra tu pasaporte en el check-in y paga con tu propia tarjeta extranjera. La [guía de dinero](argentina/money-argentina) explica las tarjetas, el efectivo y los tipos de cambio.",
+    "Las tarifas de esta guía son los precios medios de KAYAK para una noche entre semana a lo largo de dos semanas, o el presupuesto del propio hotel cuando se indica, de modo que varían con la temporada y el día de la semana. En la Patagonia el verano austral sale más caro: según los datos mensuales de KAYAK, enero es el mes más caro en el Hotel Kapenke de El Calafate, un 12 % por encima de su media, y en la Fitz Roy Hostería de El Chaltén, un 37 % por encima, mientras que el Hotel Tirol de Bariloche es más caro en julio. Reserva primero esos pueblos si viajas entre diciembre y febrero."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "¿Basta alojarse en San Telmo para volver a pie tarde?",
-   "a": "No. Canadá desaconseja caminar a solas después de anochecer, especialmente por el centro y los parques. Planifica el traslado de regreso aparte de la elección del hotel."
+   "q": "¿Me alojo en San Telmo o en Palermo?",
+   "a": "San Telmo para recorrer la ciudad vieja a pie, el mercado y los cafés históricos; Palermo para parques, museos y restaurantes abiertos hasta tarde. Están a un trayecto en taxi, así que cualquiera de los dos sirve para una primera visita."
   },
   {
-   "q": "¿Debería organizar el traslado antes del vuelo?",
-   "a": "Así tendrás tiempo para comprobar el punto de encuentro y las instrucciones del hotel para llegadas tardías."
+   "q": "¿Cuántas noches debo reservar en cada base?",
+   "a": "Tres o cuatro en Buenos Aires, tres o cuatro en Mendoza, tres en Bariloche, dos en cada una de Puerto Iguazú y El Calafate (tres en El Calafate con un paseo en barco o una caminata sobre hielo), tres en El Chaltén, dos en Salta y dos en la Quebrada de Humahuaca, y tres en Ushuaia. Añade una última noche en Buenos Aires antes de un vuelo internacional."
   },
   {
-   "q": "¿Puedo usar un hotel en el centro de Mendoza para visitar viñedos?",
-   "a": "Sí. Confirma con tu conductor u organizador la recogida en ese alojamiento concreto y el regreso."
+   "q": "¿Es mejor dormir en la ciudad o entre viñedos en Mendoza?",
+   "a": "En la ciudad, para una primera visita: tienes más opciones para cenar, un punto de recogida cómodo para un día de bodegas y un trayecto corto hasta la terminal de ómnibus. Alojarse en un viñedo es apropiado para un viaje más pausado, con coche o con traslados reservados."
   },
   {
-   "q": "¿Un hotel junto al lago garantiza la cercanía a una salida en barco?",
-   "a": "Busca el puerto concreto. El lago se extiende mucho más allá del centro."
+   "q": "¿Me alojo en el pueblo o en Llao Llao, en Bariloche?",
+   "a": "En el pueblo, por los restaurantes, las tiendas y las salidas de las excursiones; Puerto Pañuelo y la zona de Llao Llao están a unos 25 km, algo adecuado para una estancia tranquila junto al lago."
+  },
+  {
+   "q": "¿Se paga IVA en las habitaciones de hotel en Argentina?",
+   "a": "No, si eres turista extranjero y pagas con una tarjeta emitida en el extranjero o con una transferencia en moneda extranjera en un hotel inscripto en el IVA: el 21 % de IVA de la habitación y del desayuno incluido se descuenta en la factura."
+  },
+  {
+   "q": "¿Puedo visitar Iguazú o el Perito Moreno en una excursión de un día desde Buenos Aires?",
+   "a": "No. Ambos están lejos de Buenos Aires, y las cataratas están a 18 km y las pasarelas del glaciar a 80 km del pueblo más cercano. Reserva dos noches en Puerto Iguazú o en El Calafate."
   }
  ],
  "food": [],
  "hotelBases": [
   {
    "name": "San Telmo",
-   "note": "Compara una habitación privada con el hotel que ofrece servicios y atención.",
+   "note": "Tres o cuatro noches alrededor de la Plaza Dorrego y del Mercado San Telmo, para recorrer la ciudad vieja a pie.",
    "hotels": [
     {
-     "note": "Opciones con baño privado.",
-     "rate": "Del 30 de enero al 3 de febrero de 2027, la página de reserva de Circus cotizaba la habitación doble privada en ARS 62.410 por noche, sin comidas ni el 21% de IVA. Consulta la tarifa de tus fechas."
+     "note": "A tres cuadras de la Plaza Dorrego, con piscina climatizada al aire libre y baño privado en todas las habitaciones: una base económica con piscina.",
+     "rate": "ARS 62.410 la noche por una doble privada, solo habitación, con el 21 % de IVA indicado aparte, del 30 de enero al 3 de febrero de 2027 en la página de reservas del propio hotel, consultada el 29 de noviembre de 2026"
     },
     {
-     "note": "Recepción atendida a cualquier hora.",
-     "rate": "Athos anuncia ARS 85.000 por noche para una doble con desayuno e impuestos. La tarifa no especifica fechas de viaje."
+     "note": "Hotel art déco de cuatro estrellas en la misma calle que Circus, con piscina al aire libre, terraza en la azotea y jacuzzi.",
+     "rate": "Unos USD 73 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
     },
     {
-     "note": "El restaurante del hotel y el servicio de habitaciones permiten comer sin salir.",
-     "rate": "Pregunta por la tarifa de la habitación doble en tus fechas."
+     "note": "Da a la Plaza Dorrego, con Café Anselmo y un gimnasio, para tener la plaza a la puerta.",
+     "rate": "Unos USD 168 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    }
+   ]
+  },
+  {
+   "name": "Palermo",
+   "note": "Tres o cuatro noches en Palermo Soho o Palermo Hollywood, para parques, museos y cenas tardías.",
+   "hotels": [
+    {
+     "note": "A 300 m de la avenida del Libertador, con piscina, desayuno buffet y un gimnasio con vistas a los Bosques de Palermo: para mañanas de parque.",
+     "rate": "Unos USD 64 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "A poca distancia a pie de Palermo Soho y Las Cañitas, con terraza en la azotea: para salir a cenar.",
+     "rate": "Unos USD 135 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "A 10 minutos a pie de la estación Ministro Carranza, con piscina, jacuzzi, desayuno y traslados al aeropuerto.",
+     "rate": "Unos USD 231 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
     }
    ]
   },
   {
    "name": "Centro de Mendoza",
-   "note": "Compara una base urbana para las excursiones de un día.",
+   "note": "Tres o cuatro noches cerca de la Plaza Independencia, para un día de bodegas y la terminal de ómnibus.",
    "hotels": [
     {
-     "note": "Hay habitaciones privadas disponibles.",
-     "rate": "Las tarifas de habitación mostradas vencieron en octubre de 2026."
+     "note": "20 habitaciones a unos 600 m de la Plaza Independencia, desayuno incluido: una base económica para un día de bodegas.",
+     "rate": "Unos USD 44 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
     },
     {
-     "note": "En el centro de la ciudad, cerca de Avenida San Martín.",
-     "rate": "Pregunta por la tarifa de la habitación doble en tus fechas."
+     "note": "Piscina al aire libre, spa y desayuno completo, cerca de la Plaza España.",
+     "rate": "Unos USD 119 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
     },
     {
-     "note": "Diez habitaciones y una piscina.",
-     "rate": "Solicita la tarifa para tus fechas."
+     "note": "Hotel de cinco estrellas cerca de la Plaza Independencia con piscina, spa y casino.",
+     "rate": "Unos USD 206 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
     }
    ]
   },
   {
    "name": "Centro de Bariloche",
-   "note": "Ten cerca de la habitación los restaurantes para cenar y las visitas urbanas.",
+   "note": "Tres noches en el centro del pueblo, para restaurantes, chocolaterías y los traslados a los barcos.",
    "hotels": [
     {
-     "note": "Para mayores de 18 años. Las habitaciones con cama doble tienen baño privado y la habitación de dos plazas en litera tiene baño compartido.",
-     "rate": "Pregunta por la tarifa de la habitación doble en tus fechas."
+     "note": "Junto al Centro Cívico, con desayuno buffet incluido: para una estancia a pie.",
+     "rate": "Unos USD 79 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
     },
     {
-     "note": "Habitaciones dobles privadas cerca del lago y consigna de equipaje.",
-     "rate": "Pregunta por la tarifa de la habitación doble en tus fechas."
+     "note": "En Mitre, la calle del traslado al barco, con piscinas cubierta y al aire libre y sauna.",
+     "rate": "Unos USD 117 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
     },
     {
-     "note": "El desayuno caliente está incluido y hay un restaurante en el establecimiento.",
-     "rate": "Pregunta por la tarifa de la habitación doble en tus fechas."
+     "note": "A pasos del Centro Cívico y del lago, con piscina en el último piso y recogida para excursiones.",
+     "rate": "Unos USD 159 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    }
+   ]
+  },
+  {
+   "name": "Puerto Iguazú",
+   "note": "Dos noches en el centro del pueblo, por el colectivo a las cataratas cada 20 minutos.",
+   "hotels": [
+    {
+     "note": "24 habitaciones en el centro con piscina al aire libre y desayuno incluido: la base económica.",
+     "rate": "Unos USD 37 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "Piscinas al aire libre e infantil y desayuno, a unos 1,5 km del centro: para familias.",
+     "rate": "Unos USD 84 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "En el centro, con piscina al aire libre, jacuzzi y desayuno buffet.",
+     "rate": "Unos USD 154 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    }
+   ]
+  },
+  {
+   "name": "El Calafate",
+   "note": "Dos noches cerca de la calle principal, para un día completo en el glaciar Perito Moreno; tres con un paseo en barco o una caminata sobre hielo.",
+   "hotels": [
+    {
+     "note": "A unos 600 m del museo regional, desayuno incluido: una base económica para el día del glaciar.",
+     "rate": "Unos USD 79 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "En el centro, con spa, sauna y desayuno incluido.",
+     "rate": "Unos USD 184 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "A unos 2 km del centro, cerca de la laguna Nimez, con piscina cubierta, spa y un servicio de traslado gratuito al centro comercial.",
+     "rate": "Unos USD 283 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    }
+   ]
+  },
+  {
+   "name": "El Chaltén",
+   "note": "Tres noches en el pueblo donde empiezan los senderos del sector norte de Los Glaciares, para dos días de senderos, cuatro si quieres prever mal tiempo; abierto de octubre a Semana Santa.",
+   "hotels": [
+    {
+     "note": "Una hostería de 13 habitaciones con desayuno incluido.",
+     "rate": "Unos USD 113 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "30 habitaciones en la avenida principal, con desayuno buffet.",
+     "rate": "Unos USD 128 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "Spa, sauna y jacuzzi para después de un día de senderos.",
+     "rate": "Unos USD 299 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    }
+   ]
+  },
+  {
+   "name": "Centro de Salta",
+   "note": "Dos noches en el centro histórico, alrededor de la catedral y del Cabildo, antes de dos en la Quebrada de Humahuaca.",
+   "hotels": [
+    {
+     "note": "Hotel de tres estrellas de 49 habitaciones en el centro, con desayuno incluido: una base sencilla para ir a pie a los museos.",
+     "rate": "Unos USD 47 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "A tres cuadras de la Plaza 9 de Julio, con piscina en la azotea con vistas a la ciudad y al valle de Lerma.",
+     "rate": "Unos USD 79 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "Hotel de cinco estrellas cerca de la catedral, con piscina cubierta, spa y sauna.",
+     "rate": "Unos USD 122 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    }
+   ]
+  },
+  {
+   "name": "Centro de Ushuaia",
+   "note": "Tres noches entre la avenida San Martín y la costanera, cuatro con los pingüinos o la laguna Esmeralda.",
+   "hotels": [
+    {
+     "note": "Hotel sencillo de 20 habitaciones en el centro con desayuno de autoservicio, para una estancia de barcos y parque.",
+     "rate": "Unos USD 46 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "En la calle principal, con restaurante y desayuno buffet, a pocos pasos de la costanera.",
+     "rate": "Unos USD 104 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
+    },
+    {
+     "note": "Cerca de la oficina de turismo, con piscina cubierta, spa y sauna para después de un día de frío al aire libre.",
+     "rate": "Unos USD 198 la noche entre semana en KAYAK (promedio de dos semanas), 2 de diciembre de 2026"
     }
    ]
   }
  ],
  "sources": [
   {
-   "label": "France Diplomatie — Seguridad en Argentina",
-   "supports": "Delincuencia y precauciones en Buenos Aires, Rosario y Mendoza, con barrios concretos, Caminito y la advertencia sobre los parques de noche."
+   "label": "France Diplomatie — recomendaciones de seguridad sobre Argentina",
+   "supports": "Vigilancia en todos los barrios de Buenos Aires, atención especial en Recoleta, Puerto Madero, Palermo y Belgrano; carteristas y agresiones violentas denunciadas en San Telmo; las estaciones de Constitución y Retiro por la noche; robos de carteristas en la terminal de ómnibus de Mendoza y senderos sin iluminar en el Parque General San Martín por la noche."
+  },
+  {
+   "label": "Parque Nacional Nahuel Huapi — excursiones por el lago",
+   "supports": "Distancia desde el centro de Bariloche hasta Puerto Pañuelo y la zona de Llao Llao."
+  },
+  {
+   "label": "Bariloche Turismo — Puerto Pañuelo",
+   "supports": "El muelle está frente al Hotel Llao Llao, en la avenida Bustillo."
+  },
+  {
+   "label": "Hilton — información del hotel Anselmo Buenos Aires",
+   "supports": "Dirección, restaurante, servicio de habitaciones y disponibilidad de desayuno con cargo."
+  },
+  {
+   "label": "Circus — reserva directa, del 30 de enero al 3 de febrero de 2027",
+   "supports": "Doble privada solo habitación mostrada a ARS 62.410 la noche para la estancia de cuatro noches (consultado el 29 de noviembre de 2026); la página de reservas indica el 21 % de IVA por separado (vuelto a consultar el 2 de diciembre de 2026)."
   },
   {
    "label": "Circus Hostel & Hotel — Buenos Aires",
-   "supports": "Dirección en San Telmo, Chacabuco 1020, y baños privados, incluso en dormitorios compartidos."
+   "supports": "Dirección en San Telmo, Chacabuco 1020, a tres cuadras de la Plaza Dorrego; baño privado y aire acondicionado en todas las habitaciones, también en los dormitorios compartidos."
   },
   {
-   "label": "Athos Hotel — Buenos Aires",
-   "supports": "Dirección en San Telmo, Avenida San Juan 1171, y recepción a cualquier hora."
+   "label": "Palo Santo Hotel — servicios para huéspedes",
+   "supports": "Hotel boutique de diseño verde en Bonpland 2275, Palermo Hollywood; recepción abierta las 24 horas; traslados privados al aeropuerto."
   },
   {
-   "label": "Palo Santo Hotel — Servicios para huéspedes",
-   "supports": "Ayuda a cualquier hora para organizar traslados."
+   "label": "ARCA — devolución del IVA del alojamiento a turistas extranjeros",
+   "supports": "Los hoteles y establecimientos similares inscriptos en el IVA pueden conceder la devolución del IVA del alojamiento a turistas extranjeros, con facturas de clase T."
   },
   {
-   "label": "Alamo Hostel & Suites — Habitaciones",
-   "supports": "Dirección céntrica en Necochea 740 y categorías de habitaciones privadas y compartidas, incluida una con baño privado exterior."
+   "label": "AFIP — Resolución General 3971/2016",
+   "supports": "Artículo 2: el IVA del alojamiento, y del desayuno incluido en el precio, se devuelve a los turistas extranjeros en todo el país cuando se paga con una tarjeta de crédito o débito internacional emitida en el extranjero o con una transferencia en moneda extranjera."
   },
   {
-   "label": "Casa Reconquista — Mendoza",
-   "supports": "Hotel urbano de diez habitaciones, piscina, dirección y acceso a las visitas por Mendoza y sus bodegas."
+   "label": "Turismo de la Ciudad de Buenos Aires — Mercado San Telmo",
+   "supports": "Arquitectura del mercado cubierto, antigüedades y comercios de comida."
   },
   {
-   "label": "Hotel Tierra Gaucha — Bariloche",
-   "supports": "Hotel de Bariloche, recepción y alojamiento en el establecimiento."
+   "label": "Gobierno de la Ciudad de Buenos Aires — Bares Notables",
+   "supports": "El Federal, pp. 32-37: Carlos Calvo 599, esquina Perú, mostrador y vitrales."
   },
   {
-   "label": "Hostel Inn Bariloche",
-   "supports": "Alojamiento en Bariloche y características de las habitaciones disponibles."
+   "label": "Tienda León — micros al aeropuerto",
+   "supports": "Micro Ezeiza–Terminal Pellegrini: aproximadamente una hora, ARS 20.000 de tarifa de lista y ARS 16.500 en línea."
   },
   {
-   "label": "Hostería Suiza — Habitaciones",
-   "supports": "Alojamiento privado y distribución de la habitación con dos camas en Bariloche."
+   "label": "Gobierno de Argentina — cómo llegar a Buenos Aires",
+   "supports": "Servicios de cabotaje en Aeroparque y terminal internacional separada en Ezeiza."
   },
   {
-   "label": "Gobierno de Canadá — Consejos para viajar a Argentina",
-   "supports": "Precauciones normales en el país y mayor cautela en el área metropolitana de Buenos Aires y Rosario. Riesgos concretos en ciudades y fronteras, seguridad de las mujeres, caminar sola después de anochecer, taxis, salud y senderismo."
+   "label": "Jardín Japonés — Buenos Aires",
+   "supports": "Dentro del Parque 3 de Febrero, Palermo; entrada por la avenida Casares 3500; abierto de 10:00 a 18:45; ARS 24.000 para no residentes."
   },
   {
-   "label": "Parque Nacional Nahuel Huapi — Excursiones lacustres",
-   "supports": "Distancia del centro de Bariloche a Puerto Pañuelo y la zona de Llao Llao."
+   "label": "MALBA — visitas",
+   "supports": "Museo de arte latinoamericano en la avenida Figueroa Alcorta 3415; abierto de jueves a lunes de 12:00 a 20:00 y los miércoles de 11:00 a 20:00."
   },
   {
-   "label": "Hilton — Información del hotel Anselmo Buenos Aires",
-   "supports": "Dirección, restaurante, servicio de habitaciones y desayuno disponible por un suplemento."
+   "label": "Andesmar — Buenos Aires a Mendoza",
+   "supports": "Viaje en micro de unas 14 horas aproximadamente."
   },
   {
-   "label": "Hilton — Información del hotel Hampton Bariloche",
-   "supports": "Dirección, desayuno caliente y restaurante del hotel."
+   "label": "Bariloche Turismo — gastronomía local",
+   "supports": "Chocolaterías y casas de té a lo largo de la avenida Bustillo."
   },
   {
-   "label": "Hostel Plaza Mendoza — Tipos de habitación y tarifas",
-   "supports": "Habitaciones privadas para dos, incluida una con literas y otra con cama doble, ambas con baño propio."
+   "label": "Turisur — tarifas publicadas de excursiones por el lago",
+   "supports": "Barcos a la isla Victoria desde Puerto Pañuelo con traslado a hora fija desde Mitre 150."
   },
   {
-   "label": "Hostel Plaza Mendoza — Preguntas de los huéspedes",
-   "supports": "Desayuno para todos los huéspedes y límites de edad para registrarse."
+   "label": "Parque Nacional Iguazú — horarios y acceso",
+   "supports": "Abierto todos los días de 08:00 a 18:00; acceso por las rutas nacionales 12 y 101; Puerto Iguazú a 18 km; taxis, remises, agencias de traslados y agencias de excursiones desde el aeropuerto."
   },
   {
-   "label": "Hostel Plaza — Condiciones de reserva",
-   "supports": "Buscador público de habitaciones, condiciones de pago y disponibilidad por fecha."
+   "label": "Concesionaria del parque Iguazú Argentina — preguntas de los visitantes",
+   "supports": "Colectivos de Río Uruguay desde la terminal de ómnibus de Puerto Iguazú cada 20 minutos."
   },
   {
-   "label": "Asociación de Hoteles de Turismo — Ficha del asociado Huentala",
-   "supports": "Dirección en el centro de Mendoza y proximidad a la Avenida San Martín."
+   "label": "Administración de Parques Nacionales — tarifas de ingreso",
+   "supports": "Tarifas generales de un día: Iguazú ARS 60.000 y Los Glaciares ARS 50.000 para visitantes del extranjero, vigentes desde junio de 2026."
   },
   {
-   "label": "Circus — Reserva directa, del 30 de enero al 3 de febrero de 2027",
-   "supports": "Habitación doble privada sin comidas anunciada en ARS para las cuatro noches. La página de reserva indica el IVA por separado."
+   "label": "Parques Nacionales — accesos y horarios de Los Glaciares",
+   "supports": "El Calafate a 44 km de la ruta 40 por la RP 11; pasarelas del Perito Moreno a 80 km de El Calafate; El Chaltén a 220 km de El Calafate; aeropuerto internacional Comandante Armando Tola en El Calafate."
   },
   {
-   "label": "Turismo de Bariloche — Puerto Pañuelo",
-   "supports": "El muelle está frente al Hotel Llao Llao en la Avenida Bustillo."
+   "label": "Cal-Tur — cómo llegar al Perito Moreno",
+   "supports": "Salida del micro desde la terminal de ómnibus de El Calafate."
+  },
+  {
+   "label": "KAYAK: Hotel Patios de San Telmo",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 73; 4 estrellas; Chacabuco 752, San Telmo. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Anselmo Buenos Aires, Curio Collection by Hilton",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 168; 4 estrellas; Anselmo Aieta 1069, San Telmo; mes más barato abril, más caro noviembre. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Cristoforo Colombo",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 64; 4 estrellas; Fray Justo Santa María de Oro 2747, Palermo; La Exposición Rural como referencia más cercana. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Hotel Clasico",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 135; 4 estrellas; Costa Rica 5480, Palermo. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Palo Santo Hotel",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 231; 4 estrellas; Bonpland 2275, Palermo. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Hotel Laerte",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 44; 3 estrellas; Aguirre 19, centro de la ciudad; Plaza Chile como referencia más cercana. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Huentala Hotel",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 119; 4 estrellas; Primitivo de la Reta 1007, centro de la ciudad; Plaza España como referencia más cercana; mes más barato febrero, más caro julio. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Park Hyatt Mendoza Hotel Casino & Spa",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 206; 5 estrellas; Chile 1124, centro de la ciudad. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Hotel Tirol",
+   "supports": "Dirección, 33 habitaciones, desayuno buffet, precio medio por noche entre semana y julio como mes más caro."
+  },
+  {
+   "label": "KAYAK: Hotel Cristal",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 117; 4 estrellas; Mitre 355. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: NH Bariloche Edelweiss",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 159; 4 estrellas; San Martín 202; Casino de Bariloche como referencia más cercana. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Hotel Lilian",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 37; 2 estrellas; Fray Luis Beltrán 183, a 0,3 millas del centro. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Raíces Esturión Hotel",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 84; 4 estrellas; Avenida Tres Fronteras 650, a 0,9 millas del centro. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Hotel Saint George",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 154; 4 estrellas; Avenida Córdoba 148, a 0,2 millas del centro. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Gran Meliá Iguazú",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 923; 5 estrellas; dentro del Parque Nacional Iguazú. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Hotel Kapenke",
+   "supports": "Dirección, tres estrellas, desayuno, distancias cercanas, precio medio por noche entre semana y enero como mes más caro (un 12 % por encima de la media)."
+  },
+  {
+   "label": "KAYAK: Hotel Kosten Aike",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 184; 4 estrellas; Gobernador Moyano 1243, a 0,5 millas del centro. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "KAYAK: Xelena Hotel & Suites",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 283; 5 estrellas; René Favaloro; laguna Nimez como referencia más cercana. Direcciones y estrellas según figuran en la ficha del hotel."
+  },
+  {
+   "label": "Wolcen Viajes — traslados al aeropuerto de Mendoza",
+   "supports": "Auto privado entre el aeropuerto Francisco Gabrielli y un hotel céntrico de Mendoza desde ARS 34.900 por vehículo para hasta tres pasajeros."
+  },
+  {
+   "label": "Bariloche Turismo — transporte público",
+   "supports": "La línea 72 va desde el centro, pasando por la terminal de ómnibus, hasta el aeropuerto, de 07:15 a 22:20 desde el aeropuerto; se paga con SUBE."
+  },
+  {
+   "label": "KAYAK: Circus Hotel & Hostel",
+   "supports": "Circus tiene una piscina climatizada al aire libre (la tarifa de la guía es el presupuesto del propio hotel)."
+  },
+  {
+   "label": "Municipalidad de San Carlos de Bariloche — Resolución 2283-I-2026",
+   "supports": "Tarifa de la línea 72 entre el centro de la ciudad y el aeropuerto, ARS 7.144,09 con SUBE, desde el 8 de julio de 2026."
+  },
+  {
+   "label": "Chaltén Travel — traslados al aeropuerto",
+   "supports": "Servicio de traslado entre el aeropuerto y el hotel en El Calafate, ARS 14.000 por persona y trayecto, válido del 1 de enero de 2026 al 30 de abril de 2027."
+  },
+  {
+   "label": "Cal-Tur — micro regular a El Chaltén",
+   "supports": "Micro desde la terminal de ómnibus de El Calafate hasta El Chaltén."
+  },
+  {
+   "label": "Municipalidad de El Chaltén — mapa de caminatas",
+   "supports": "Laguna Capri a 4 km, 1 h 45 min solo de ida, desde el pueblo."
+  },
+  {
+   "label": "Turismo municipal de El Chaltén — cómo planificar la estancia",
+   "supports": "Los servicios turísticos suelen funcionar de octubre a Semana Santa."
+  },
+  {
+   "label": "Parque nacional Los Glaciares — planifica tu visita",
+   "supports": "Los senderos del sector norte empiezan en El Chaltén."
+  },
+  {
+   "label": "KAYAK: Tranqueras de El Chaltén",
+   "supports": "Dirección, 13 habitaciones, desayuno y precio medio por noche entre semana."
+  },
+  {
+   "label": "KAYAK: Fitz Roy Hostería de Montaña",
+   "supports": "Dirección, 30 habitaciones, desayuno buffet, precio medio por noche entre semana y enero como mes más caro (un 37 % por encima de la media)."
+  },
+  {
+   "label": "KAYAK: Los Cerros Boutique Hotel",
+   "supports": "Dirección, spa, sauna y jacuzzi, y precio medio por noche entre semana."
+  },
+  {
+   "label": "Gobierno de Argentina — cómo llegar a Salta",
+   "supports": "Distancia por carretera de Buenos Aires a Salta 1.510 km; aeropuerto internacional Martín Miguel de Güemes en la ruta nacional 51, km 5."
+  },
+  {
+   "label": "Ministerio de Turismo de Salta — ciudad de Salta",
+   "supports": "Salta en el Valle de Lerma a 1.187 m; paseos por el centro histórico; Mercado San Miguel; el MAAM con los niños incas del Llullaillaco; el Museo Histórico del Norte en el Cabildo; la Catedral Basílica; peñas."
+  },
+  {
+   "label": "KAYAK — vuelos de Buenos Aires a Salta",
+   "supports": "Vuelos directos, duración media de 2 h 15 min."
+  },
+  {
+   "label": "Tren a las Nubes — recorrido",
+   "supports": "Registro a las 06:15 en la Plazoleta Antofagasta, frente a la estación de ferrocarril de Salta."
+  },
+  {
+   "label": "KAYAK: Hotel Plaza, Salta",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 47; 3 estrellas; Facundo de Zuviría 135, a 0,2 millas del centro; 49 habitaciones; desayuno continental incluido."
+  },
+  {
+   "label": "KAYAK: Ayres de Salta",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 79; 4 estrellas; General Güemes 650, en el centro histórico, a tres cuadras de la Plaza 9 de Julio; piscina en la azotea con vistas a la ciudad y al valle de Lerma; gimnasio en la terraza."
+  },
+  {
+   "label": "KAYAK: Hotel Alejandro I, Affiliated by Meliá",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 122; 5 estrellas; Balcarce 252, catedral de Salta como referencia más cercana; 167 habitaciones; piscina cubierta, spa y sauna."
+  },
+  {
+   "label": "Secretaría de Turismo de Ushuaia — la ciudad",
+   "supports": "La avenida San Martín es la calle principal de restaurantes, agencias y tiendas; costanera desde la Bahía Encerrada, pasando por las antiguas casas de los colonos, hasta el muelle comercial."
+  },
+  {
+   "label": "Secretaría de Turismo de Ushuaia — cómo llegar",
+   "supports": "Aeropuerto a 5 km de la ciudad, sin transporte público hasta él: taxi, remise o traslado."
+  },
+  {
+   "label": "KAYAK: Hotel Mustapic",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 46; 1 estrella; Piedrabuena 230; 20 habitaciones; desayuno de autoservicio incluido."
+  },
+  {
+   "label": "KAYAK: Hotel Cap Polonio",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 104; 3 estrellas; Avenida San Martín 746; 30 habitaciones; restaurante; desayuno buffet incluido."
+  },
+  {
+   "label": "KAYAK: Canal Beagle Hotel",
+   "supports": "Solo la tarifa, consultada el 2 de diciembre de 2026: precio medio por noche entre semana USD 198; 4 estrellas; Avenida Maipú 547, la oficina de información turística como referencia más cercana; piscina cubierta, spa y sauna; desayuno buffet incluido."
+  },
+  {
+   "label": "Urbia+Cataratas — precios de entradas de 2026",
+   "supports": "Entrada completa al parque brasileño R$134 en 2026."
+  },
+  {
+   "label": "Gobierno de Canadá — recomendaciones de viaje sobre Brasil",
+   "supports": "Evitar los viajes no esenciales a menos de 20 km de la frontera de Brasil con Paraguay."
+  },
+  {
+   "label": "Municipalidad de El Chaltén — micros regulares",
+   "supports": "Chaltén Travel, Cal-Tur y Taqsa entre El Calafate y El Chaltén a ARS 70.000 solo de ida; los micros de Chaltén Travel y de Cal-Tur paran en el aeropuerto."
+  },
+  {
+   "label": "Cal-Tur — micro regular a El Chaltén",
+   "supports": "Salidas diarias por la mañana y por la tarde desde la terminal de ómnibus de El Calafate; unas 3 horas; algunas salidas paran en el aeropuerto."
+  },
+  {
+   "label": "Parques Nacionales — actividades en Los Glaciares",
+   "supports": "A la zona del Perito Moreno se llega en auto particular o de alquiler, en micros regulares desde la terminal de ómnibus, en remises o en excursiones organizadas."
   }
  ],
  "airport": {
   "name": "Aeropuerto Internacional Ministro Pistarini",
-  "onward": "Organiza el traslado a Buenos Aires según el aeropuerto de llegada que figura en tu billete."
+  "onward": "Organiza el traslado hasta Buenos Aires con el aeropuerto de llegada que figura en tu billete."
  },
  "photos": {
   "where-to-stay-argentina-1": {
@@ -207,23 +575,21 @@
    "caption": "Café La Poesía en una esquina de San Telmo, Buenos Aires."
   },
   "where-to-stay-argentina-2": {
-   "alt": "Calle Junín en Recoleta, Buenos Aires",
-   "caption": "Calle Junín en Recoleta, Buenos Aires."
+   "alt": "La calle Junín en Recoleta, Buenos Aires",
+   "caption": "La calle Junín en Recoleta, Buenos Aires."
   },
   "where-to-stay-argentina-3": {
-   "alt": "Soportes de hierro del techo en el interior del Mercado San Telmo, Buenos Aires",
-   "caption": "Soportes de hierro del techo en el interior del Mercado San Telmo, Buenos Aires."
+   "alt": "Vigas de hierro del techo dentro del Mercado San Telmo, Buenos Aires",
+   "caption": "Vigas de hierro del techo dentro del Mercado San Telmo, Buenos Aires."
   },
   "where-to-stay-argentina-4": {
-   "alt": "Escudo iluminado de la ciudad en la Plaza Independencia de Mendoza",
-   "caption": "Escudo iluminado de la ciudad en la Plaza Independencia de Mendoza."
+   "alt": "Emblema iluminado de la ciudad en la Plaza Independencia de Mendoza",
+   "caption": "Emblema iluminado de la ciudad en la Plaza Independencia de Mendoza."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }
