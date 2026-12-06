@@ -1,184 +1,457 @@
 {
  "lang": "cs",
  "source": "peru-trip-cost",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Kolik stojí deset dní v Peru",
- "province": "Lima",
- "title": "Kolik stojí deset dní v Peru: Lima a Arequipa pro dva",
- "description": "Porovnejte tři rozpočty na deset dní v Limě a Arequipě se společným pokojem, jídlem, jedním vnitrostátním letem, nočním autobusem a dvěma návštěvami muzeí.",
- "searchIntent": "Porovnejte tři rozpočty na deset dní v Limě a Arequipě se společným pokojem, jídlem, jedním vnitrostátním letem, nočním autobusem a dvěma návštěvami muzeí.",
- "intro": "Čtyři noci v hotelu v Limě, čtyři v Arequipě a jedna v autobuse umožní dvěma lidem strávit deset dní na cestě bez nákupu dvou vnitrostátních letů. Největší rozdíl mezi třemi celkovými částkami dělá výběr pokoje. Sedadlo v autobuse a dvě hlavní vstupenky představují ve všech úrovních podobnou volbu.",
- "answer": "Na deset dní mohou dva dospělí sdílející jeden pokoj počítat přibližně s 2 250 PEN na osobu v úsporné variantě, s 2 750 PEN ve střední a s 3 970 PEN v komfortní. Každá částka zahrnuje vnitrostátní let, noční autobus a 10% rezervu. Jednosměrná jízdenka autobusem z Arequipy do Limy začíná na 132 PEN za osobu.",
- "duration": "10 dní (9 nocí): osm nocí v hotelu a jedna v autobuse",
- "base": "Čtyři hotelové noci v Limě a čtyři v Arequipě",
- "season": "Počítejte s běžnými zveřejněnými cenami mimo sváteční příplatky. Dostupnost v konkrétním termínu mění celkovou částku.",
- "stayText": "Porovnejte pokoje pro osm hotelových nocí na této trase v těchto místech: {places}.",
+ "province": "Cusco",
+ "title": "Kolik stojí deset dní v Peru: Cusco a Machu Picchu pro dva",
+ "description": "Tři rozpočty všechno v ceně na deset dní v Limě, Posvátném údolí, Machu Picchu a Cuscu pro dva: hotely s názvy, jídlo, lety, vlaky a vstupenky.",
+ "searchIntent": "Tři rozpočty všechno v ceně na deset dní v Limě, Posvátném údolí, Machu Picchu a Cuscu pro dva: hotely s názvy, jídlo, lety, vlaky a vstupenky.",
+ "intro": "První desetidenní cesta po Peru, po andské trase z našeho [průvodce první cestou](peru/first-trip-peru): z Limy se letí do Cusca a hned se sestupuje do Posvátného údolí. Dvě noci v Limě, dvě v Ollantaytambu, jedna v Machu Picchu Pueblo pod citadelou, tři v Cuscu a poslední noc opět v Limě. Tento průvodce tuto trasu oceňuje na třech úrovních pro dva lidi sdílející pokoj, a to na noci ve všední dny v březnu 2027. V součtech je každý pokoj, jídlo, jízdné i vstupné, u hotelů, restaurací a provozovatelů uvedených jménem; let z Londýna je až na konci. Průvodce uzavírá levnější cesta po Limě a Arequipě.",
+ "answer": "Deset dní na andské trase přes Limu, Posvátné údolí, Machu Picchu Pueblo a Cusco stojí asi **S/3 170 na osobu při nízkém rozpočtu**, **S/4 610 ve střední třídě** nebo **S/8 650 v komfortu**, pro dva lidi sdílející pokoj, na noci ve všední dny v březnu 2027, bez letenky z domova. V tom je devět nocí v hotelu, všechna jídla, lety Lima–Cusco, vlaky a autobusy do Machu Picchu a zpět, vstupenky na Machu Picchu a do Cusca, transfery, SIM karty a rezerva 10 %. Dvě ceny, které je dobré znát: vstupenka na Machu Picchu stojí v roce 2027 pro dospělého cizince **S/163** a vlak Inca Rail z Ollantaytamba začíná na **USD 62** jedním směrem. Nejdřív si rezervujte vstupenku na Machu Picchu, potom vlak a lety. Zpáteční letenka z Londýna přidá asi GBP 700 až 1 050 na osobu.",
+ "duration": "10 dní, 9 nocí: 2 v Limě, 2 v Ollantaytambu, 1 v Machu Picchu Pueblo, 3 v Cuscu a ještě 1 v Limě",
+ "base": "Miraflores v Limě, Ollantaytambo, Machu Picchu Pueblo a centrum Cusca",
+ "season": "Ceny platí pro noci ve všední dny v březnu 2027, tedy v období dešťů v Andách, při průměrných hotelových sazbách ve všední dny a typických cenách dopravy.",
+ "stayText": "Rezervujte si tyto pokoje v lokalitách {places} na vlastní termíny; součty výše vycházejí z jejich sazeb.",
  "keywords": [
   "Kolik stojí deset dní v Peru",
-  "cestování po Peru",
-  "kolik stojí cesta do Peru"
+  "cena cesty do Peru",
+  "rozpočet na den v Peru",
+  "rozpočet cesty na Machu Picchu",
+  "cena Cusco a Machu Picchu"
  ],
  "sections": [
   {
-   "title": "Přehled celkových částek",
+   "title": "Součty",
    "paragraphs": [
-    "| Úroveň cesty | Za osobu (PEN) | Pro dva (PEN) |\n|---|---:|---:|\n| Úsporná | 2 250 | 4 500 |\n| Střední | 2 750 | 5 500 |\n| Komfortní | 3 970 | 7 940 |",
-    "Dva dospělí s nárokem na bezvízový vstup sdílejí jeden soukromý pokoj. Čtvrtý den letí z Limy do Arequipy a osmou noc jedou zpět nočním autobusem. První až třetí a devátou noc tráví v Limě, čtvrtou až sedmou v Arequipě. Plán zahrnuje deset snídaní, obědů a večeří. Poslední noc v Limě odděluje příjezd autobusu od mezinárodního letu."
+    "Deset dní na andské trase pro dva lidi sdílející pokoj stojí zhruba tolik, bez letenky do Peru:",
+    "| Úroveň | Na osobu, asi | Pro dva, asi | Pokoje v tom, pro dva |\n|---|---:|---:|---:|\n| Nízký rozpočet | S/3 170 (GBP 700) | S/6 340 (GBP 1 390) | S/1 790 |\n| Střední třída | S/4 610 (GBP 1 010) | S/9 230 (GBP 2 020) | S/3 250 |\n| Komfort | S/8 650 (GBP 1 900) | S/17 290 (GBP 3 800) | S/7 310 |",
+    "Součty zahrnují devět nocí v hotelu (tři v Limě, dvě na začátku a jednu na konci, dvě v Ollantaytambu, jednu v Machu Picchu Pueblo a tři v Cuscu); tři jídla denně; zpáteční let mezi Limou a Cuscem; vlaky a autobusy do Machu Picchu a zpět do Cusca; čtyři vstupenky (Machu Picchu, turistickou vstupenku do Cusca, solné terasy Maras a Museo Larco); transfery, taxi a dvě auta v údolí; dvě SIM karty; a rezervu 10 % na nápoje, drobné občerstvení a spropitné. Rezerva se přičítá ke všemu kromě pokojů. Bez pokojů stojí cesta asi S/2 270, S/2 990 nebo S/4 990 na osobu.",
+    "Rozloženo na deset dní to vychází asi na S/320, S/460 nebo S/860 na osobu a den s pokojem, nebo S/230, S/300 a S/500 bez něj. Ceny v dolarech jsou přepočteny mezibankovním kurzem peruánské centrální banky, přibližně S/3,48 za americký dolar, a libry kurzem asi S/4,56 za libru, zkříženým s kurzy Evropské centrální banky; o kartách, hotovosti a kurzu, který skutečně dostanete, píše náš [průvodce penězi](peru/money-peru). Součty jsou zaokrouhleny na S/10 a GBP 10, takže se jednotlivé řádky mohou od součtů lišit o S/10."
    ]
   },
   {
-   "title": "Co zahrnují náklady na cestu v Peru",
+   "title": "Cesta, kterou tento rozpočet pokrývá",
    "paragraphs": [
-    "| Deset dní pro dva (PEN) | Úsporná | Střední | Komfortní |\n|---|---:|---:|---:|\n| Pokoje | 940 | 1 520 | 3 120 |\n| Jídlo a pití | 1 880 | 2 170 | 2 720 |\n| Doprava | 1 060 | 1 080 | 1 110 |\n| Památky | 190 | 190 | 200 |\n| SIM a další výdaje | 30 | 40 | 70 |\n| 10% rezerva | 410 | 500 | 720 |\n| Celkem | 4 500 | 5 500 | 7 940 |",
-    "Částky jsou jednotlivě zaokrouhleny na nejbližších deset solů. Dvěma placenými návštěvami jsou Museo Larco v Limě a Santa Catalina v Arequipě. Na trase zbývá také čas na pěší prohlídku centra Arequipy."
+    "Trasa je andská trasa z našeho [průvodce první cestou](peru/first-trip-peru). Den 2 patří Museo Larco a historickému centru Limy. Den 3 se letí do Cusca a jede se dolů kolem zřícenin v Pisacu do Ollantaytamba; den 4 patří Moray, solným terasám Maras a pevnosti v Ollantaytambu. Den 5 se jede ranním vlakem do Machu Picchu Pueblo; v den 6 vstoupíte do citadely brzy ráno a autobusem a vlakem se vrátíte do Cusca na starý střed, trh San Pedro a Saqsaywaman. Den 9 se letí zpět do Limy a den 10 domů.",
+    "Model počítá s cestou na noci ve všední dny v březnu 2027. Březen patří do období dešťů: od ledna do dubna provozuje PeruRail všechny své spoje z Cusca jako kombinaci autobusu a vlaku a nejsušší měsíce v Cuscu jsou od května do září. Od 1. ledna 2027 SERNANP přidává k vstupence na Machu Picchu S/11, takže pro dospělého cizince stojí celkem S/163. Pokoje vycházejí z vlastních ceníků hotelů v Limě a jinde z průměrné ceny KAYAK za noc ve všední den za dva týdny do 2. prosince 2026, takže si své termíny přepočítejte. Mezi Limou a Cuscem létají LATAM, SKY a JetSMART, asi 1 hodinu 15 minut ve vzduchu; úrovně používají spodní, střední a horní hodnotu typické zpáteční ceny podle KAYAK, USD 89 až 128. Základní zpáteční letenky SKY na březen 2027 začínají na USD 85, jen s příručním zavazadlem. Vlaky vycházejí ze zveřejněných výchozích cen Inca Rail; PeruRail provozuje na stejné trati vlaky Expedition a Vistadome, takže porovnejte jeho cenu na svůj termín.",
+    "Snídaně je v ceně pokoje v andských hotelech, jejichž nabídka to uvádí; u Gringo Bill's, El MaPi a Novotelu, které ji neuvádějí, přičítáme asi S/40 na osobu, tedy cenu vajec (S/25) a kávy (S/12) v Museo Larco Café. V Limě se každá snídaně kupuje zvlášť. Oběd v andských městech je pevné menú del día za asi S/20, což je náš odhad z limského menú v D'Casa Food za S/14 plus nápoj. Auta a taxi jsou odhadnuty podle taxitarifů PeruRail z centra Cusca (S/70 až 85 do Ollantaytamba, S/5 až 10 na jeho městská nádraží): asi S/150 za auto na každý den v údolí se zastávkami a asi S/10 a S/20 za dvě taxi v Cuscu. Jakoukoli cenu si domluvte předem, než vyrazíte."
    ]
   },
   {
-   "title": "Úsporná varianta: pokoj a jídlo plaťte zvlášť",
+   "title": "Nízký rozpočet: asi S/6 340 pro dva",
    "paragraphs": [
-    "Hotel Panamericano v Limě uvádí pokoj s manželskou postelí za 115 PEN bez snídaně. Hotel del Sur v Arequipě nabízí pokoj s manželskou postelí od 120 PEN a snídani uvádí jako doplňkovou službu. V této variantě se všechny snídaně počítají zvlášť: šest v Limě po 18 PEN a čtyři v Arequipě po 27 PEN na osobu.",
-    "Úsporný den stravování v Limě stojí 95 PEN na osobu: kontinentální snídaně v Hotel Panamericano, kukuřice s omáčkou huancaína a grilované kuře za ceny restaurace La Red a dvě vody. V Arequipě pokryje 92 PEN americkou snídani, polévku z quinoy, sendvič lomo saltado a dvě vody podle cen v Lo’kantě. Celková částka počítá se šesti dny za ceny z Limy a čtyřmi za ceny z Arequipy včetně jídel ve dnech přesunů.",
-    "Levnější oběd v Limě nabízí D’Casa Food formou menú del día od 14 PEN od pondělí do soboty. Zahrnuje předkrm, hlavní chod a nápoj. Rozvoz do Miraflores se připlácí podle adresy."
+    "Tato úroveň znamená levný hotel z našeho [průvodce ubytováním](peru/where-to-stay-lima) v Miraflores a jednoduché hotely se snídaní v Andách, tamales, pevné obědy a polévky, spodní hranici typické ceny letenky, vlak Voyager od Inca Rail a Airport Express v Limě."
+   ],
+   "bullets": [
+    "**Pokoje, asi S/1 790.** Tři noci v La Casa del Viajero v Miraflores (S/185 za manželský pokoj), dvě v Las Orquídeas na Avenida Ferrocarril v Ollantaytambu (asi USD 40), jedna v Hostal Pakarina v Machu Picchu Pueblo (asi USD 39) a tři v Amaru Inca na Cuesta de San Blas v Cuscu (asi USD 79). Tyto tři andské hotely uvádějí snídani zdarma.",
+    "**Jídlo, asi S/1 120.** Asi S/64 denně na osobu ve čtyřech dnech v Limě: tamal v El Chinito (S/12), menú del día s donáškou z D'Casa Food (od S/14), sendvič s chicharrónem z El Chinito s chichou (S/31,90) a láhev vody (S/6). V Andách asi S/49 až 60 denně: pevný oběd (asi S/20), pak polévka dne v El Albergue v Ollantaytambu (S/29), andská polévka ve Full House v Machu Picchu Pueblo (S/40) nebo grilované kuřecí prsíčko v Águeda v Cuscu (S/29).",
+    "**Doprava, asi S/2 210.** Zpáteční let Lima–Cusco za asi USD 89 na osobu (S/620 za dva); Voyager od Inca Rail z Ollantaytamba (USD 62), autobus CONSETTUR nahoru a dolů (USD 24) a autobus a vlak zpět do Cusca (od USD 75), S/1 120 za dva; Airport Express čtyřikrát na osobu (S/15); čtyři jízdy Metropolitanem na osobu (S/3,20); auto z letiště v Cuscu přes Pisac do Ollantaytamba a další na Moray a Maras (asi S/150 každé); a dvě taxi v Cuscu (asi S/10 a S/20).",
+    "**Památky, asi S/730.** Pro každého z vás: vstupenka na Machu Picchu (S/163), turistická vstupenka do Cusca (S/130 na deset dní, mezi jejími 16 místy jsou Pisac, Moray, Ollantaytambo a Saqsaywaman), solné terasy Maras (S/25) a Museo Larco koupené online (S/45).",
+    "**SIM karty, S/70.** Dva předplacené čipy Claro po S/5, s dobitím S/30 na každý.",
+    "**Rezerva, asi S/410.**"
    ]
   },
   {
-   "title": "Střední varianta: ověřte si, kdy je v ceně snídaně",
+   "title": "Střední třída: asi S/9 230 pro dva",
    "paragraphs": [
-    "San Isidro Inn uvádí pokoj s manželskou postelí za 190 PEN včetně americké snídaně a daní. Santa Marta v Arequipě uvádí svůj pokoj s manželskou postelí od 190 PEN. Výpočet odečítá čtyři snídaně v Limě. Čtyři snídaně v Arequipě počítá zvlášť, protože snídaňový bufet uvedený mezi hotelovými službami nemusí být zahrnutý v každé ceně. Pokud ho vaše potvrzená sazba zahrnuje, odečtěte 216 PEN za dva.",
-    "Ve střední variantě počítá den v Limě s grilovaným kuřetem a tacu tacu (37 a 45 PEN), vodou a sklenicí limonády (6 a 8 PEN). V Arequipě stojí lomo saltado v Lo’kantě 33 PEN v sendviči nebo 44 PEN jako hlavní chod. Voda a limonáda přidají 14 PEN. Běžné vstupné do Museo Larco při nákupu online činí 45 PEN na osobu."
+    "Tato úroveň znamená hotel střední třídy z našeho průvodce ubytováním u Parque Kennedy, větší hotely v Andách, večeře v restauraci, letenku střední ceny a vlak The 360° od Inca Rail."
+   ],
+   "bullets": [
+    "**Pokoje, asi S/3 250.** Tři noci v Miraflores City Hotel (S/300 za pokoj Superior s manželskou postelí queen), dvě v Hotel Tierra Inka Sacred Valley v Ollantaytambu (asi USD 107, snídaně uvedena jako zdarma), jedna v Gringo Bill's v Machu Picchu Pueblo (asi USD 97) a tři v Hotel Arqueólogo na Calle Pumacurco v Cuscu (asi USD 122, snídaně uvedena jako zdarma).",
+    "**Jídlo, asi S/2 170.** Asi S/123 denně na osobu v Limě: sendvič s chicharrónem z El Chinito k snídani (S/25,90), kuřecí causa (S/39) s chicha morada (S/13) v Museo Larco Café a ají de gallina (S/35) s chicha morada (S/10) v La Red v Miraflores. V Ollantaytambu pevný oběd a pstruh opečený na pánvi v El Albergue (S/59). V Machu Picchu Pueblo snídaně (asi S/40), pevný oběd a pstruh s česnekem ve Full House (S/58) s chicha morada (S/20). V Cuscu pevný oběd, pak alpačí svíčková (S/47) a anticucho z hovězího srdce (S/32) v Águeda.",
+    "**Doprava, asi S/2 460.** Jako na úrovni nízkého rozpočtu, s letenkou za asi USD 108 na osobu (S/750 za dva) a vlakem The 360° z Ollantaytamba (USD 79).",
+    "**Památky, asi S/730.** Stejné čtyři vstupenky pro každého z vás.",
+    "**SIM karty, S/70.**",
+    "**Rezerva, asi S/540.**"
    ]
   },
   {
-   "title": "Komfortní varianta: cenu mění apartmá",
+   "title": "Komfort: asi S/17 290 pro dva",
    "paragraphs": [
-    "Miraflores City Hotel uvádí apartmá Premium Suite za 500 PEN za noc. Apartmá s manželskou postelí v Hotel Santa Marta začíná na 280 PEN. Tato varianta v obou městech počítá snídani zvlášť ve stejné výši jako úsporná, tedy 18 a 27 PEN. V Limě zahrnuje tacu tacu, rýži s hřebenatkami, limonádu a chichu moradu z La Red. V Arequipě počítá s lomo saltado na talíři, pstruhem a dvěma limonádami v Lo’kantě. Zahrnuje běžnou vstupenku za 50 PEN zakoupenou na pokladně Museo Larco."
+    "Tato úroveň znamená hotel u moře z našeho průvodce ubytováním, lepší hotely v Andách, delší jídla, oficiální taxi v Limě, horní hranici typické ceny letenky a První třídu Inca Rail. Pokoje a vlak tvoří víc než polovinu účtu."
+   ],
+   "bullets": [
+    "**Pokoje, asi S/7 310.** Tři noci v JW Marriott Hotel Lima na Malecón de la Reserva (asi USD 327), dvě v El Albergue Ollantaytambo u nádraží, s plnou snídaní v ceně (asi USD 213), jedna v El MaPi by Inkaterra v Machu Picchu Pueblo (asi USD 210) a tři v Novotel Cusco na San Agustín (asi USD 162): asi USD 2 100 za devět nocí.",
+    "**Jídlo, asi S/4 160.** Asi S/224 denně na osobu v Limě: sendvič a chicha z El Chinito (S/31,90), lomo saltado (S/72) s pisco sour (S/35) v Museo Larco Café a rýže s hřebenatkami (S/55), sklenka domácího vína (S/16) a suspiro de limeña (S/14) v La Red. V Ollantaytambu pevný oběd, pak ceviche z pstruha (S/51) a chicharrón z selete (S/59) v El Albergue. V Machu Picchu Pueblo snídaně (asi S/40), pak tiradito (S/46) s chicha morada (S/20) a později lomo saltado (S/59) s andskou polévkou (S/40) ve Full House. V Cuscu snídaně (asi S/40), lomo saltado (S/47) a anticucho (S/32) v Águeda a rybí sudado (S/120, obsluha v ceně) v Illary v Belmond Monasterio.",
+    "**Doprava, asi S/4 120.** Let za asi USD 128 na osobu (S/890 za dva); První třída Inca Rail z Ollantaytamba (USD 292, s autobusem nahoru v ceně), autobus CONSETTUR dolů (USD 12) a autobus a vlak zpět (S/2 640 za dva); oficiální taxi z letiště v Limě a na něj za asi S/60 za jízdu, čtyřikrát; a stejné jízdy Metropolitanem, auta v údolí a taxi v Cuscu jako na ostatních úrovních.",
+    "**Památky, asi S/730.** Stejné čtyři vstupenky pro každého z vás.",
+    "**SIM karty, S/70.**",
+    "**Rezerva, asi S/910.**"
    ]
   },
   {
-   "title": "Vnitrostátní přesuny a další výdaje",
+   "title": "Jeden den na každé úrovni",
    "paragraphs": [
-    "LATAM nabízí let Lima–Arequipa od 69,24 USD. Při mezibankovním referenčním kurzu z 26. listopadu 2026 jde přibližně o 241 PEN za sedadlo. Přehled trasy Cruz del Sur z 20. listopadu 2026 uvádí jednosměrné jízdné z Arequipy do Limy od 132 PEN. Připočtěte případný poplatek za zavazadlo uvedený u vašeho letu. Několik vlád nedoporučuje noční autobusy. Jejich stanoviska vysvětluje náš [průvodce dopravou v Peru](peru/transport-peru). Při návratu letadlem počítejte s druhým letem a další nocí v hotelu v Arequipě.",
-    "Dva cestující sdílejí v Limě čtyři jízdy taxíkem: z letiště do hotelu, z hotelu na letiště, z autobusového terminálu do hotelu a opět z hotelu na letiště. Na každou limskou jízdu počítejte 45 PEN podle odhadu qp Hotels pro jejich vlastní trasu mezi letištěm a Miraflores. V Arequipě rozpočet počítá s cenou 30 PEN za každou ze dvou jízd, tedy za příjezd z letiště i za jízdu z hotelu k autobusu, s využitím ceny letištního odvozu Le Foyer až pro čtyři osoby jako měřítka. Jízdy z autobusových terminálů a k nim jsou odhady. V Limě jednotlivé varianty zahrnují 10, 14 nebo 18 jízd autobusem na osobu po 3,50 PEN. ATU uvádí toto jízdné pro integrovanou cestu návaznou a páteřní linkou do Villa El Salvador. Skutečné jízdné závisí na trase. V příkladu se severní návazné linky napojují na páteřní spoj v Naranjalu.",
-    "Dvě předplacené SIM karty Claro stojí 5 PEN za kus. Tři varianty připočítávají dobití 10, 15 nebo 30 PEN na osobu. Rezerva 10 % se počítá z celého mezisoučtu nákladů v Peru. Cestovní pojištění a nákupy se hradí navíc. Částky platí pro cestující s nárokem na bezvízový vstup."
+    "Den 6 je den Machu Picchu: brzký vstup, oběd v Machu Picchu Pueblo a odpoledne autobus a vlak zpět do Cusca. Částky jsou na osobu a zahrnují polovinu pokoje v Cuscu na tu noc."
+   ],
+   "bullets": [
+    "**Nízký rozpočet, asi S/750.** Vstupenka (S/163), autobus (asi S/83), pevný oběd (asi S/20), autobus a vlak do Cusca (asi S/261), půl taxi (S/5) a večeře v Águeda (S/29) dávají S/561, S/617 s rezervou, plus polovina pokoje v Amaru Inca (S/137).",
+    "**Střední třída, asi S/990.** Snídaně (S/40), pstruh s česnekem s chicha morada ve Full House (S/78) a večeře v Águeda (S/79) při stejném jízdném dávají S/709, S/780 s rezervou, plus polovina pokoje v Arqueólogo (S/212).",
+    "**Komfort, asi S/1 050.** Snídaně (S/40), tiradito s chicha morada ve Full House (S/66) a večeře v Illary (S/120), se stejnou vstupenkou, vlakem zpět a taxi a s jediným autobusem dolů k zaplacení (asi S/42), protože První třída zahrnovala autobus nahoru, dávají S/697, S/766 s rezervou, plus polovina pokoje v Novotelu (S/282)."
    ]
   },
   {
-   "title": "Připočítejte mezinárodní let v librách",
+   "title": "Lety z domova a cesta po Limě a Arequipě",
    "paragraphs": [
-    "Iberia inzerovala zpáteční let Londýn–Lima od 699 £ pro cestu od 13. ledna do 7. února 2027. Inzerovaný pobyt je delší než tento itinerář. Při této ceně vycházejí orientační součty na osobu přibližně na 1 190 £, 1 300 £ a 1 570 £ podle kurzů ECB a peruánské centrální banky z 26. listopadu 2026. Pro vlastní desetidenní cestu porovnejte cenu zpáteční letenky podle svých termínů, cestovní třídy, přestupů a zavazadel."
+    "Z Londýna ukazuje KAYAK do Limy jen lety s přestupem, mimo jiné přes Madrid nebo Bogotu. Stránka KAYAK Londýn–Lima uvádí jako typickou cenu zpáteční letenky GBP 714 až 1 052, počítejte tedy asi s **GBP 700 až 1 050 na osobu**. Po přičtení k součtům vychází andská cesta takto:",
+    "| Úroveň | Na osobu, GBP | Pro dva, GBP |\n|---|---:|---:|\n| Nízký rozpočet | 1 400 až 1 750 | 2 790 až 3 490 |\n| Střední třída | 1 710 až 2 060 | 3 420 až 4 120 |\n| Komfort | 2 600 až 2 950 | 5 200 až 5 900 |",
+    "Nižší trasa z našeho [průvodce první cestou](peru/first-trip-peru) vymění Andy za Arequipu: tři noci v Miraflores, pak let do Arequipy a pět nocí tam, tři pro město a dvě pro kaňon Colca s nocí v Chivay, let zpět do Limy a poslední noc v Limě. Letí se oběma směry na každé úrovni, protože britské úřady radí vyhýbat se nočnímu cestování, kdykoli je to možné. Oceněno stejným způsobem (čtyři noci v Arequipě v Hotel del Sur od S/120, Hotel Santa Marta od S/190 s bufetovou snídaní nebo Casa Andina Premium Arequipa za asi USD 156; Lo'kanta a pevné obědy; spodní, střední a horní hodnota typické zpáteční ceny KAYAK do Arequipy USD 104 až 156, kde základní zpáteční letenky SKY na březen 2027 začínají na USD 92; dvoudenní výlet do Colcy od Puno Tours za USD 80 na osobu, se základním hotelem v Chivay, dvěma obědy, jednou večeří a jednou snídaní; turistická vstupenka do Colcy za S/70, termální prameny La Calera za S/15 a Santa Catalina za S/50) stojí asi **S/2 390, S/3 210 nebo S/6 550 na osobu**."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Zahrnuje střední varianta dva pokoje?",
-   "a": "Ne. Dva dospělí sdílejí jeden pokoj na osm nocí a každý má sedadlo v nočním autobuse."
+   "q": "Kolik stojí deset dní v Peru?",
+   "a": "Na andské trase přes Posvátné údolí, Machu Picchu Pueblo a Cusco, pro dva lidi sdílející pokoj, asi S/3 170 na osobu při nízkém rozpočtu (GBP 700), S/4 610 ve střední třídě (GBP 1 010) nebo S/8 650 v komfortu (GBP 1 900), s devíti nocemi v hotelu, všemi jídly, lety Lima–Cusco, vlaky a vstupenkami. Zpáteční letenka z Londýna přidá asi GBP 700 až 1 050 na osobu."
   },
   {
-   "q": "Co zahrnuje částka na stravování?",
-   "a": "Deset snídaní, obědů a večeří na osobu plus nápoje. Ve střední variantě jsou odečteny čtyři snídaně v Limě zahrnuté v ubytování."
+   "q": "Kolik z rozpočtu připadne na Machu Picchu?",
+   "a": "Na osobu asi S/720 při nízkém rozpočtu: vstupenka (S/163 v roce 2027), Voyager od Inca Rail z Ollantaytamba (USD 62), autobus CONSETTUR nahoru a dolů (USD 24) a autobus a vlak zpět do Cusca (od USD 75). S vlakem The 360° je to asi S/780 a s První třídou, která zahrnuje autobus nahoru, asi S/1 480."
   },
   {
-   "q": "Proč se cena letenky nepřepočítává kurzem mé karty?",
-   "a": "Datovaný referenční kurz slouží ke srovnání zveřejněných cen. Při platbě porovnejte konverzi nabízenou obchodníkem s podmínkami vaší karty."
+   "q": "Kolik mám v Peru počítat na den?",
+   "a": "Na andské trase asi S/320 na osobu a den při nízkém rozpočtu, S/460 ve střední třídě a S/860 v komfortu s pokojem, nebo S/230, S/300 a S/500 bez něj, v průměru za deset dní."
   },
   {
-   "q": "Mohu k této částce přidat Machu Picchu?",
-   "a": "Machu Picchu neleží na tomto itineráři mezi Limou a Arequipou. Cestu k areálu a vstupenku na vybraný okruh si spočítejte zvlášť."
+   "q": "Je cesta po Limě a Arequipě levnější?",
+   "a": "Ano. Bez vlaku a vstupenky na Machu Picchu stojí deset dní v Limě a Arequipě, se dvěma dny v kaňonu Colca, asi S/2 390 na osobu při nízkém rozpočtu, S/3 210 ve střední třídě nebo S/6 550 v komfortu, pro dva sdílející pokoj a létající oběma směry."
+  },
+  {
+   "q": "Co zahrnuje turistická vstupenka do Cusca?",
+   "a": "Integrální vstupenka stojí S/130 na deset dní a zahrnuje 16 míst v Cuscu a okolí a v údolí, mimo jiné Saqsaywaman, Pisac, Ollantaytambo a Moray; COSITUC prodává také jednodenní a dvoudenní dílčí vstupenky za S/70. Solné terasy Maras účtují vlastních S/25."
   }
  ],
  "food": [],
  "hotelBases": [
   {
    "name": "Lima",
-   "note": "Čtyři noci rozdělené do dvou pobytů: tři na začátku a jedna po nočním autobusu."
+   "note": "Noci 1 až 2 a noc 9, před letem domů.",
+   "hotels": [
+    {
+     "note": "Tři noci v Limě na úrovni nízkého rozpočtu.",
+     "rate": "S/185 za noc za manželský pokoj podle vlastního ceníku hotelu, 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Limě na úrovni střední třídy, vedle Parque Kennedy.",
+     "rate": "S/300 za noc za pokoj Superior s manželskou postelí queen podle webu hotelu, 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Limě na úrovni komfortu, u moře naproti Larcomaru.",
+     "rate": "Asi USD 327 za noc na rezervačních webech (průměrná cena KAYAK za noc ve všední den u tohoto hotelu), 2. prosince 2026"
+    }
+   ]
+  },
+  {
+   "name": "Ollantaytambo",
+   "note": "Noci 3 až 4, pro Pisac, Moray, Maras a ranní vlak do Machu Picchu Pueblo.",
+   "hotels": [
+    {
+     "note": "Dvě noci v údolí na úrovni nízkého rozpočtu, na třídě k nádraží; snídaně uvedena jako zdarma.",
+     "rate": "Asi USD 40 za noc pro dva na rezervačních webech (průměrná cena KAYAK za noc ve všední den u tohoto hotelu), 2. prosince 2026"
+    },
+    {
+     "note": "Dvě noci v údolí na úrovni střední třídy; snídaně uvedena jako zdarma.",
+     "rate": "Asi USD 107 za noc pro dva na rezervačních webech (průměrná cena KAYAK za noc ve všední den u tohoto hotelu), 2. prosince 2026"
+    },
+    {
+     "note": "Dvě noci v údolí na úrovni komfortu, u nádraží, s plnou snídaní v ceně.",
+     "rate": "Asi USD 213 za noc pro dva na rezervačních webech (průměrná cena KAYAK za noc ve všední den u tohoto hotelu), 2. prosince 2026"
+    }
+   ]
+  },
+  {
+   "name": "Machu Picchu Pueblo",
+   "note": "Noc 5, pro brzký vstup do citadely v den 6.",
+   "hotels": [
+    {
+     "note": "Noc pod citadelou na úrovni nízkého rozpočtu; snídaně uvedena jako zdarma.",
+     "rate": "Asi USD 39 za noc pro dva na rezervačních webech (průměrná cena KAYAK za noc ve všední den u tohoto hotelu), 2. prosince 2026"
+    },
+    {
+     "note": "Noc pod citadelou na úrovni střední třídy.",
+     "rate": "Asi USD 97 za noc pro dva na rezervačních webech (průměrná cena KAYAK za noc ve všední den u tohoto hotelu), 2. prosince 2026"
+    },
+    {
+     "note": "Noc pod citadelou na úrovni komfortu.",
+     "rate": "Asi USD 210 za noc pro dva na rezervačních webech (průměrná cena KAYAK za noc ve všední den u tohoto hotelu), 2. prosince 2026"
+    }
+   ]
+  },
+  {
+   "name": "Cusco",
+   "note": "Noci 6 až 8, po návratu vlakem z Machu Picchu Pueblo.",
+   "hotels": [
+    {
+     "note": "Tři noci v Cuscu na úrovni nízkého rozpočtu, v San Blas; snídaně uvedena jako zdarma.",
+     "rate": "Asi USD 79 za noc pro dva na rezervačních webech (průměrná cena KAYAK za noc ve všední den u tohoto hotelu), 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Cuscu na úrovni střední třídy, nad Plaza de Armas; snídaně uvedena jako zdarma.",
+     "rate": "Asi USD 122 za noc pro dva na rezervačních webech (průměrná cena KAYAK za noc ve všední den u tohoto hotelu), 2. prosince 2026"
+    },
+    {
+     "note": "Tři noci v Cuscu na úrovni komfortu, v centru.",
+     "rate": "Asi USD 162 za noc pro dva na rezervačních webech (průměrná cena KAYAK za noc ve všední den u tohoto hotelu), 2. prosince 2026"
+    }
+   ]
   },
   {
    "name": "Arequipa",
-   "note": "Čtyři noci v hotelu před cestou zpět do Limy nočním autobusem."
+   "note": "Pro cestu po Limě a Arequipě místo andské trasy: čtyři noci, kolem noci v Chivay na dvoudenním výletu do Colcy.",
+   "hotels": [
+    {
+     "note": "Úroveň nízkého rozpočtu na cestě do Arequipy, v centru.",
+     "rate": "Od S/120 za noc za manželský pokoj podle webu hotelu, 2. prosince 2026"
+    },
+    {
+     "note": "Úroveň střední třídy na cestě do Arequipy, tři bloky od Santa Catalina.",
+     "rate": "Od S/190 za noc za manželský pokoj podle webu hotelu, 2. prosince 2026"
+    },
+    {
+     "note": "Úroveň komfortu na cestě do Arequipy, v historickém centru.",
+     "rate": "Asi USD 156 za noc na rezervačních webech (průměrná cena KAYAK za noc ve všední den u tohoto hotelu), 2. prosince 2026"
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Hotel Panamericano · Ceny pokojů a snídaní v Limě",
-   "supports": "Pokoj s manželskou postelí a samostatně účtované kontinentální a americké snídaně."
+   "label": "La Casa del Viajero · Hotel a sazby",
+   "supports": "Calle Schell 589, Miraflores; tři až čtyři bloky od Parque Kennedy; manželský pokoj S/185."
   },
   {
-   "label": "San Isidro Inn · Ceny pokojů",
-   "supports": "Cena pokoje s manželskou postelí a zahrnutí snídaně a daní."
+   "label": "Miraflores City Hotel · Rezervace pokoje",
+   "supports": "Calle Berlín 120 u Parque Kennedy; pokoj Superior s manželskou postelí queen S/300 za noc."
   },
   {
-   "label": "Miraflores City Hotel · Apartmá",
-   "supports": "Cena Premium Suite a manželská postel velikosti king."
+   "label": "JW Marriott Lima · Přehled hotelu",
+   "supports": "Adresa Malecón de la Reserva 615 a poloha u vody."
   },
   {
-   "label": "Hotel del Sur · Arequipa",
-   "supports": "Inzerovaná nejnižší cena pokoje a uvedená snídaně."
+   "label": "KAYAK · JW Marriott Hotel Lima",
+   "supports": "Průměrná cena za noc ve všední den USD 327. Jen sazba; adresy a vybavení pocházejí z webů samotných hotelů."
+  },
+  {
+   "label": "Hotel del Sur · Manželský pokoj",
+   "supports": "Calle San Camilo 104, Arequipa; manželský pokoj od S/120 za noc; snídaně uvedena mezi službami."
   },
   {
    "label": "Hotel Santa Marta · Arequipa",
-   "supports": "Nejnižší ceny pokoje a apartmá s manželskou postelí a snídaně formou bufetu."
+   "supports": "Calle Santa Marta 207; čtyři bloky od Plaza de Armas a tři od Santa Catalina; manželský pokoj od S/190; uvedena bufetová snídaně."
+  },
+  {
+   "label": "KAYAK · Casa Andina Premium Arequipa",
+   "supports": "Průměrná cena za noc ve všední den USD 156; Calle Ugarte 403 v historickém centru, jak je tam uvedeno (web řetězce nemá čitelnou stránku hotelu)."
+  },
+  {
+   "label": "El Chinito · Jídelní lístek z října 2026",
+   "supports": "Tamal S/12; sendvič s chicharrónem S/25,90; Combo Taypá (sendvič s chicharrónem a osobní chicha) S/31,90."
+  },
+  {
+   "label": "D'Casa Food · Menú del día",
+   "supports": "Menú del día od S/14, od pondělí do soboty od 07:30 do 15:00, s donáškou do Miraflores, San Isidro, Barranca a dalších čtvrtí. Základ odhadu pevného oběda za asi S/20 v andských městech."
   },
   {
    "label": "La Red · Jídelní lístek v Limě",
-   "supports": "Ceny kukuřice s omáčkou huancaína, grilovaného kuřete, tacu tacu, rýže s hřebenatkami, vody, limonády a nápoje chicha morada."
+   "supports": "Cebiche de pejerrey S/45, tiradito de la casa S/45, ají de gallina S/35, arroz con conchas de abanico S/55, limonáda S/8, chicha morada S/10, minerální voda S/6, Cusqueña S/12, domácí víno na sklenku S/16, suspiro de limeña S/14."
   },
   {
-   "label": "Lo’kanta · Jídelní lístek v Arequipě",
-   "supports": "Ceny místních snídaní, sendvičů, hlavních jídel a nápojů."
+   "label": "Lo'kanta · Jídelní lístek v Arequipě",
+   "supports": "Americká snídaně S/27, quinoová polévka S/24, soltero de queso S/27, sendvič lomo saltado S/33, lomo saltado na talíři S/44, rocoto relleno S/36, pstruh v omáčce z marakuji S/45, limonáda nebo chicha morada S/10, ledová limonáda S/14, voda San Luis S/4."
   },
   {
-   "label": "LATAM · Z Limy do Arequipy",
-   "supports": "Inzerovaná nejnižší jednosměrná cena z Limy do Arequipy."
+   "label": "KAYAK · Lety z Limy do Arequipy",
+   "supports": "Typické ceny zpáteční letenky USD 104 až 156; typické ceny jedním směrem USD 63 až 114."
   },
   {
-   "label": "Cruz del Sur · Z Arequipy do Limy",
-   "supports": "Délka zpáteční cesty autobusem, nejnižší cena, cestovní třídy a zastávky."
+   "label": "Airport Express Lima · Jízdní řády",
+   "supports": "Odjezdy z letiště každou hodinu od 07:00 do 22:00; nastupte nejpozději šest hodin před mezinárodním letem."
   },
   {
-   "label": "qp Hotels Lima · Odvoz",
-   "supports": "Odhad ceny letištního taxi pro konkrétní hotel."
+   "label": "Airport Express Lima · Často kladené otázky",
+   "supports": "Odjezdy z Miraflores na letiště každou hodinu od 07:00 do 21:00."
   },
   {
-   "label": "Le Foyer Arequipa · Odvoz",
-   "supports": "Cena vyzvednutí na letišti a odvozu do hotelu v Arequipě až pro čtyři cestující."
+   "label": "Lima Airport Partners · Letištní autobusy",
+   "supports": "Airport Express Lima S/20 pro jednoho cestujícího, S/15 na osobu pro dva a více."
   },
   {
-   "label": "ATU · Integrovaná cesta autobusem",
-   "supports": "Integrované jízdné Metropolitano na uvedené příkladové trase."
+   "label": "Le Foyer Arequipa · Informace pro hosty",
+   "supports": "Vyzvednutí na letišti k jeho ubytování v Arequipě S/30 až pro čtyři osoby."
   },
   {
-   "label": "Peruánská centrální rezervní banka · Mezibankovní prodejní kurz",
-   "supports": "Referenční kurz PEN za americký dolar (USD) k danému datu pro přepočet dolarové ceny vnitrostátní letenky. Nejde o kurz pro drobné klienty."
-  },
-  {
-   "label": "Evropská centrální banka · Referenční kurzy USD a GBP",
-   "supports": "Kurzy USD a GBP za jedno EUR z 26. listopadu 2026 v kombinaci s referenčním kurzem peruánské centrální banky pro příklad v librách."
+   "label": "Líbero · Jízdné Metropolitana (květen 2026)",
+   "supports": "Jízdné ATU od 30. května 2026: jen hlavní linka S/3,20 (jízda z Miraflores nebo Barranca do centra); přivaděč plus hlavní linka S/3,50."
   },
   {
    "label": "Museo Larco · Informace pro návštěvníky",
-   "supports": "Základní vstupné a cena při nákupu online."
+   "supports": "Základní vstupné S/50, nebo S/45 online; denně od 09:00 do 19:00."
   },
   {
-   "label": "Monasterio de Santa Catalina · Ceník",
-   "supports": "Vstupné pro dospělé ze zahraničí."
+   "label": "Monasterio de Santa Catalina · Otevírací doba a ceny",
+   "supports": "Dospělý cizinec S/50."
   },
   {
-   "label": "Claro Perú · Předplacené mobilní služby",
-   "supports": "Cena předplacené SIM a příklady částek na dobití."
+   "label": "Claro Perú · Předplacený mobil",
+   "supports": "Předplacený čip S/5; dobití od S/5, s bonusovými daty od dobití za S/15."
   },
   {
-   "label": "Iberia · Zpáteční letenky z Londýna do Limy",
-   "supports": "Inzerovaná nejnižší cena zpátečního letu z Londýna. Termíny nabídky jsou nezávislé na příkladu itineráře v Peru."
+   "label": "Centrální rezervní banka Peru · Mezibankovní prodejní kurz",
+   "supports": "PEN za americký dolar, mezibankovní prodejní kurz, 26. listopadu 2026 (3,4776); není to směnárenský kurz pro veřejnost."
   },
   {
-   "label": "D’Casa Food · Polední nabídka v Limě",
-   "supports": "Menú del día od 14 PEN od pondělí do soboty, jeho složení a cena bez rozvozu."
+   "label": "Evropská centrální banka · Referenční kurzy USD a GBP",
+   "supports": "26. listopadu 2026: USD 1,0975 a GBP 0,83755 za euro, zkříženo s kurzem peruánské centrální banky u libry."
+  },
+  {
+   "label": "KAYAK · Lety z Londýna do Limy",
+   "supports": "Typické ceny zpáteční letenky GBP 714 až 1 052; přímé lety nejsou uvedeny; spojení se ukazují mimo jiné přes Madrid a Bogotu."
+  },
+  {
+   "label": "Ministerstvo zahraničí, Společenství a rozvoje Spojeného království · Bezpečnost v Peru",
+   "supports": "Nehody autobusů jsou časté, zejména v noci; pokud je to možné, vyhněte se nočnímu cestování."
+  },
+  {
+   "label": "KAYAK · Las Orquídeas Ollantaytambo",
+   "supports": "Průměrná cena za noc ve všední den USD 40; Avenida Ferrocarril 406, Ollantaytambo; bufetová snídaně zdarma."
+  },
+  {
+   "label": "KAYAK · Hotel Tierra Inka Sacred Valley",
+   "supports": "Průměrná cena za noc ve všední den USD 107; Urb. San Isidro, Calle Turistas, Ollantaytambo; kontinentální snídaně zdarma."
+  },
+  {
+   "label": "KAYAK · El Albergue Ollantaytambo",
+   "supports": "Průměrná cena za noc ve všední den USD 213; na nádraží v Ollantaytambu."
+  },
+  {
+   "label": "El Albergue · Pokoje",
+   "supports": "Sazba zahrnuje plnou snídani (bufet a jídla na objednávku)."
+  },
+  {
+   "label": "El Albergue · Jídelní lístek restaurace",
+   "supports": "Jídelní lístek je odkazován ze stránky restaurace; restaurace na nádraží v Ollantaytambu od roku 1925; polévka dne S/29, pstruh opečený na pánvi S/59, ceviche z pstruha S/51, chicharrón de la huerta S/59; daně v ceně."
+  },
+  {
+   "label": "KAYAK · Hostal Pakarina",
+   "supports": "Průměrná cena za noc ve všední den USD 39; Avenida Pachacuteq 803, Machu Picchu; bufetová snídaně zdarma."
+  },
+  {
+   "label": "KAYAK · Gringo Bill's Boutique Hotel",
+   "supports": "Průměrná cena za noc ve všední den USD 97; Jirón Colla Raymi 104, Machu Picchu."
+  },
+  {
+   "label": "KAYAK · El MaPi by Inkaterra",
+   "supports": "Průměrná cena za noc ve všední den USD 210."
+  },
+  {
+   "label": "Inkaterra · El MaPi",
+   "supports": "Adresa Av. Pachacutec 109, Machu Picchu Pueblo."
+  },
+  {
+   "label": "KAYAK · Amaru Inca",
+   "supports": "Průměrná cena za noc ve všední den USD 79; Cuesta de San Blas 541, Cusco; anglická snídaně zdarma."
+  },
+  {
+   "label": "KAYAK · Hotel Arqueólogo",
+   "supports": "Průměrná cena za noc ve všední den USD 122; Calle Pumacurco 408, Cusco; anglická snídaně zdarma."
+  },
+  {
+   "label": "KAYAK · Novotel Cusco",
+   "supports": "Průměrná cena za noc ve všední den USD 162; San Agustín 239, Cusco."
+  },
+  {
+   "label": "Museo Larco Café · Jídelní lístek z října 2026",
+   "supports": "Pokrm causa de pollo S/39, lomos saltados S/72, chicha morada S/13, pisco sour S/35."
+  },
+  {
+   "label": "Museo Larco Café · Brunchový jídelní lístek z října 2026",
+   "supports": "Huevos a tu gusto S/25; káva (espresso nebo americano) S/12; základ odhadu snídaně za asi S/40."
+  },
+  {
+   "label": "Águeda · Jídelní lístek",
+   "supports": "Pokrm lomo saltado clásico S/47, lomo de alpaca S/47, anticucho de corazón S/32, pechuga a la parrilla S/29."
+  },
+  {
+   "label": "Full House · Jídelní lístek",
+   "supports": "Polévka sopa andina S/40, trucha al ajo S/58, tiradito S/46, lomo saltado S/59, chicha morada S/20."
+  },
+  {
+   "label": "Belmond Monasterio · Jídelní lístek Illary",
+   "supports": "Sudado z úlovku dne S/120; ceny zahrnují DPH a 10% poplatek za obsluhu."
+  },
+  {
+   "label": "KAYAK · Lety z Limy do Cusca",
+   "supports": "Typické ceny zpáteční letenky USD 89 až 128."
+  },
+  {
+   "label": "SKY Airline · Jízdné z Limy do Cusca",
+   "supports": "Základní zpáteční jízdné od USD 85 na březen 2027; základní tarif zahrnuje jen příruční zavazadlo."
+  },
+  {
+   "label": "JetSMART · Jízdné z Limy do Cusca",
+   "supports": "JetSMART létá na trase Lima–Cusco."
+  },
+  {
+   "label": "CORPAC · Provozní doba letiště v Cuscu (27. listopadu 2025)",
+   "supports": "LATAM Airlines Perú provozuje lety na letiště v Cuscu a z něj."
+  },
+  {
+   "label": "PROMPERÚ · Průvodce návštěvníka Cusca",
+   "supports": "Let Lima–Cusco asi 1 h 15 min."
+  },
+  {
+   "label": "Inca Rail · Otázky k vlaku na Machu Picchu",
+   "supports": "K listopadu 2026: Ollantaytambo–Machu Picchu Pueblo od USD 62 jedním směrem; The Voyager USD 62, The 360° USD 79, The Prime USD 79, The First Class USD 292; bimodální spoj z Cusca od USD 75 jedním směrem. The First Class už zahrnuje autobus k citadele."
+  },
+  {
+   "label": "PeruRail · Autobusová a vlaková doprava",
+   "supports": "Od ledna do dubna: každý spoj společnosti do Cusca a z Cusca jede jako autobus a vlak."
+  },
+  {
+   "label": "PeruRail · Plánování Machu Picchu na vlastní pěst",
+   "supports": "Odhady cen taxi z centra Cusca: nádraží San Pedro 10 min S/5 až 8, Wánchaq 10 min S/7 až 10, Ollantaytambo 1 h 30 min S/70 až 85; autobus CONSETTUR USD 12 jedním směrem, USD 24 zpáteční."
+  },
+  {
+   "label": "PeruRail · Vstupenky na Machu Picchu a poplatky pro rok 2027",
+   "supports": "Dospělý cizinec S/163 na běžných trasách (S/152 plus SERNANP S/11, odpuštěno do 31. prosince 2026 a od 1. ledna 2027 opět účtováno)."
+  },
+  {
+   "label": "COSITUC · Ceny turistické vstupenky do Cusca",
+   "supports": "Integrální vstupenka S/130 na deset dní a 16 míst, mezi nimi Saqsaywaman, Pisac, Ollantaytambo a Moray; dílčí vstupenky S/70."
+  },
+  {
+   "label": "MARASAL · Vstupné do solných teras Maras",
+   "supports": "Vstupné pro zahraniční návštěvníky S/25."
+  },
+  {
+   "label": "WMO · Klima v Cuscu",
+   "supports": "Dlouhodobé měsíční srážky: květen 8,7 mm, červen 1,5 mm, oproti 145,3 mm v lednu; nejsušší je období od května do září."
+  },
+  {
+   "label": "PUCP · Poznámka o dopravě na kongres (květen 2026)",
+   "supports": "Taxi Green, oficiální letištní taxislužba, účtuje z letiště do Miraflores asi S/60."
+  },
+  {
+   "label": "Lima Airport Partners · Taxi",
+   "supports": "Přepážky oficiálních taxi v příletových halách vnitrostátních i mezinárodních letů."
+  },
+  {
+   "label": "PeruRail · Cíl Machu Picchu",
+   "supports": "Vlaky Expedition, Vistadome a Vistadome Observatory do Machu Picchu."
+  },
+  {
+   "label": "SKY Airline · Jízdné z Limy do Arequipy",
+   "supports": "Základní zpáteční jízdné od USD 92 na březen 2027; základní tarif zahrnuje jen příruční zavazadlo."
+  },
+  {
+   "label": "Puno Tours · Kaňon Colca, dva dny",
+   "supports": "USD 80 na osobu; v ceně základní ubytování v Chivay, snídaně 2. dne, 2 bufetové obědy a bufetová večeře s představením; turistická vstupenka do Colcy (cizinci S/70) a termální prameny La Calera (S/15, volitelné) nejsou v ceně; návrat do Arequipy 2. dne kolem 17:30."
   }
  ],
  "airport": {
   "name": "Mezinárodní letiště Jorge Chávez",
-  "onward": "Ještě před odchodem z terminálu si domluvte registrované taxi nebo odvoz přes své ubytování."
+  "onward": "Jeďte autobusem Airport Express nebo taxíkem od oficiálních přepážek v příletové hale."
  },
  "photos": {
   "peru-trip-cost-1": {
@@ -186,23 +459,23 @@
    "caption": "Calle Santa Catalina vede podél zdí kláštera v Arequipě."
   },
   "peru-trip-cost-2": {
-   "alt": "Nakupující mezi stánky pod střechou trhu San Camilo",
-   "caption": "Uvnitř trhu Mercado San Camilo v Arequipě."
+   "alt": "Nakupující mezi stánky pod střechou tržnice San Camilo",
+   "caption": "Uvnitř arequipské tržnice Mercado San Camilo."
   },
   "peru-trip-cost-3": {
-   "alt": "Silnice kopírující limské útesy u Tichého oceánu v Punta Roquitas",
-   "caption": "Silnice Costa Verde u Punta Roquitas v Limě."
+   "alt": "Silnice vedoucí podél útesů Limy u Pacifiku na Punta Roquitas",
+   "caption": "Silnice Costa Verde podél Punta Roquitas v Limě."
   },
   "peru-trip-cost-4": {
-   "alt": "Krytý chodník před trhem Mercado Central v Limě",
-   "caption": "Před trhem Mercado Central v centru Limy."
+   "alt": "Zastřešený chodník před Mercado Central v Limě",
+   "caption": "Před Mercado Central v centru Limy."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

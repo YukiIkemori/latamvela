@@ -31,3 +31,11 @@
 ## 実装上の注意（エージェントから出た知見）
 - 説明文は50〜170字、タイトルは80字以内。VIP は大文字で書くとローマ数字扱いされる。「jaren 1980」のように年代を数字で書くとチェックが通る。
 - 用語統一: Colcacanyon、middenklasse、Panama-Stad、Guna Yala、Goede Week、Nationaal Park Vulkaan Arenal 等。
+
+## 2026-12-06 status (finished)
+- All 219 nl overlays retranslated; independent fidelity review of every country, residual samples (seed 11) on argentina, chile, mexico, peru all passed (2, 2, 4, 3 of 150, 0 booking-critical).
+- 209 overlays `published`. 10 stay at main's published overlay because `translation_check` has false positives on them (English "1,050" read as 1 and 50, "MXN 700–800", "Tuesday 2 March" read as 2028): bariloche, transport-argentina, brazil-10-days, puerto-varas-and-frutillar, health-and-safety-costa-rica, where-to-stay-costa-rica, health-and-safety-ecuador, mexico-city, first-trip-panama, panama-trip-cost. Their new translations (status translated) are on branch `claude/nl-held-overlays`; publish them when the checker is fixed. `content/_frozen/` nl copies are kept (4 still used).
+- No indexable page of main is lost (compared built output).
+
+## Acceptance samples (150 long strings, native proofreaders that did not translate or review)
+Seed 11: argentina 2, chile 2, mexico 4, peru 3. Seed 21: brazil 2, colombia 0, costa-rica 5 (of 140 current rows; 10 rows came from the two held, stale overlays), ecuador 0, bolivia 0, guatemala 2, panama 0 (6 stale rows excluded). All PASS (at most 5, 0 booking-critical). Note: the sample packet pairs strings with the current English, not the `_frozen` copy, so rows of frozen guides need comparing against the frozen file.

@@ -1,0 +1,604 @@
+{
+  "_note": "Yuki, 6 December 2026: a destination guide also shows the named hotels that the country's where-to-stay guide picked for the same place, with Stay22 buttons, after its own stay box, and the first district's hotels become its Quick picks. Key: country/destination slug. Value: the slug of a guide with named hotels (a where-to-stay or trip-cost guide; country/slug for another country's) and the English names of its hotelBases districts (at most two). Read by site/generate.py; tools/test_hotel_links.py checks every entry resolves. An entry may instead carry `base` (the index of the destination's own hotelBases district) and `hotels`: named hotels picked for that district alone (Yuki, 6 December 2026), each with `name`, street `address`, `band` (left out where price bands do not apply, as on the Pantanal's full-board lodges) and `source` (the booking-site page that gave the address and the price used for the band, read on `checkedOn`). These show name, band and a Stay22 button only, so they need no translation and state no price.",
+  "argentina/bariloche": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Central Bariloche"
+    ]
+  },
+  "argentina/buenos-aires": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Palermo",
+      "San Telmo"
+    ]
+  },
+  "argentina/el-calafate": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "El Calafate"
+    ]
+  },
+  "argentina/el-chalten": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "El Chaltén"
+    ]
+  },
+  "argentina/mendoza": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Central Mendoza"
+    ]
+  },
+  "argentina/puerto-iguazu": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Puerto Iguazú"
+    ]
+  },
+  "argentina/salta-and-jujuy": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Central Salta"
+    ]
+  },
+  "argentina/ushuaia": {
+    "guide": "where-to-stay-argentina",
+    "bases": [
+      "Central Ushuaia"
+    ]
+  },
+  "bolivia/copacabana-and-isla-del-sol": {
+    "guide": "where-to-stay-bolivia",
+    "bases": [
+      "Copacabana"
+    ]
+  },
+  "bolivia/la-paz": {
+    "guide": "where-to-stay-bolivia",
+    "bases": [
+      "La Paz historic centre",
+      "Sopocachi and Plaza Isabel La Católica"
+    ]
+  },
+  "bolivia/potosi": {
+    "guide": "where-to-stay-bolivia",
+    "bases": [
+      "Potosí historic centre"
+    ]
+  },
+  "bolivia/salar-de-uyuni": {
+    "guide": "where-to-stay-bolivia",
+    "bases": [
+      "Uyuni town"
+    ]
+  },
+  "bolivia/sucre": {
+    "guide": "where-to-stay-bolivia",
+    "bases": [
+      "Sucre historic centre"
+    ]
+  },
+  "brazil/florianopolis": {
+    "base": 0,
+    "checkedOn": "2026-12-06",
+    "hotels": [
+      {
+        "name": "Iate Hotel Florianópolis",
+        "address": "Rua Silva Jardim 830, Centro, Florianópolis, Brazil",
+        "band": "budget",
+        "source": "https://www.kayak.com/Florianopolis-Hotels-Iate-Hotel-Florianopolis.722564.ksp"
+      },
+      {
+        "name": "Valerim Florianópolis",
+        "address": "Rua Felipe Schmidt 705, Centro, Florianópolis, Brazil",
+        "band": "mid",
+        "source": "https://www.kayak.com/Florianopolis-Hotels-Hotel-Valerim-Florianopolis.348294.ksp"
+      },
+      {
+        "name": "Faial Prime Suítes",
+        "address": "Rua Felipe Schmidt 603, Centro, Florianópolis, Brazil",
+        "band": "upper",
+        "source": "https://www.kayak.com/Florianopolis-Hotels-Faial-Prime-Suites.200981.ksp"
+      }
+    ]
+  },
+  "brazil/foz-do-iguacu": {
+    "guide": "argentina/where-to-stay-argentina",
+    "bases": [
+      "Puerto Iguazú"
+    ]
+  },
+  "brazil/lencois-maranhenses": {
+    "base": 0,
+    "checkedOn": "2026-12-06",
+    "hotels": [
+      {
+        "name": "Hotel Rio Preguiças",
+        "address": "Avenida Brasília 80, Barreirinhas, Maranhão, Brazil",
+        "band": "budget",
+        "source": "https://www.kayak.com/Barreirinhas-Hotels-Hotel-Rio-Preguicas.829928.ksp"
+      },
+      {
+        "name": "Encantes Do Nordeste",
+        "address": "Rua Boa Vista 950, Barreirinhas, Maranhão, Brazil",
+        "band": "mid",
+        "source": "https://www.kayak.com/Barreirinhas-Hotels-Encantes-Do-Nordeste.400770.ksp"
+      },
+      {
+        "name": "Porto Preguiças Resort",
+        "address": "Estrada do Carnaubal, Barreirinhas, Maranhão, Brazil",
+        "band": "upper",
+        "source": "https://www.kayak.com/Barreirinhas-Hotels-Porto-Preguicas-Resort.669871.ksp"
+      }
+    ]
+  },
+  "brazil/manaus": {
+    "guide": "where-to-stay-brazil",
+    "bases": [
+      "Centro, Manaus"
+    ]
+  },
+  "brazil/pantanal": {
+    "base": 0,
+    "checkedOn": "2026-12-06",
+    "hotels": [
+      {
+        "name": "Pousada Piuval",
+        "address": "Rodovia Transpantaneira km 10, Poconé, Mato Grosso, Brazil",
+        "source": "https://ph.trip.com/hotels/pocone-hotel-detail-8426295/pousada-piuval"
+      },
+      {
+        "name": "Pousada Araras Pantanal Ecolodge",
+        "address": "Rodovia Transpantaneira km 32, Poconé, Mato Grosso, Brazil",
+        "source": "https://www.ca.kayak.com/Pocone-Hotels-Pousada-Araras-Pantanal-Ecolodge.450281.ksp"
+      },
+      {
+        "name": "Pantanal Mato Grosso Hotel",
+        "address": "Rodovia Transpantaneira km 65, Poconé, Mato Grosso, Brazil",
+        "source": "https://www.expedia.com/Pocone.dx602203"
+      }
+    ]
+  },
+  "brazil/paraty": {
+    "guide": "where-to-stay-brazil",
+    "bases": [
+      "Paraty historic centre"
+    ]
+  },
+  "brazil/rio-de-janeiro": {
+    "guide": "where-to-stay-brazil",
+    "bases": [
+      "Copacabana",
+      "Botafogo"
+    ]
+  },
+  "brazil/salvador": {
+    "guide": "where-to-stay-brazil",
+    "bases": [
+      "Barra, Salvador"
+    ]
+  },
+  "brazil/sao-paulo": {
+    "guide": "where-to-stay-brazil",
+    "bases": [
+      "Paraíso"
+    ]
+  },
+  "chile/chilean-wine-valleys": {
+    "base": 0,
+    "checkedOn": "2026-12-06",
+    "hotels": [
+      {
+        "name": "Hotel Vendimia",
+        "address": "Ismael Valdés 92, Santa Cruz, Chile",
+        "band": "budget",
+        "source": "https://www.kayak.com/Santa-Cruz-Hotels-Hotel-Boutique-Vendimia-Premium.380170.ksp"
+      },
+      {
+        "name": "La Perla Hotel",
+        "address": "Camino Isla del Guindo s/n, Santa Cruz, Chile",
+        "band": "mid",
+        "source": "https://www.kayak.com/Santa-Cruz-Hotels-La-Perla-Hotel.2760894.ksp"
+      },
+      {
+        "name": "Santa Cruz Plaza",
+        "address": "Plaza de Armas 286, Santa Cruz, Chile",
+        "band": "upper",
+        "source": "https://www.kayak.com/Santa-Cruz-Hotels-Santa-Cruz-Plaza.373099.ksp"
+      }
+    ]
+  },
+  "chile/chiloe": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Castro, Chiloé"
+    ]
+  },
+  "chile/puerto-natales-and-torres-del-paine": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Central Puerto Natales"
+    ]
+  },
+  "chile/puerto-varas-and-frutillar": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Puerto Varas"
+    ]
+  },
+  "chile/rapa-nui": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Hanga Roa, Rapa Nui"
+    ]
+  },
+  "chile/san-pedro-de-atacama": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "San Pedro de Atacama village"
+    ]
+  },
+  "chile/santiago": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Lastarria and Bellas Artes",
+      "Providencia"
+    ]
+  },
+  "chile/valparaiso": {
+    "guide": "where-to-stay-chile",
+    "bases": [
+      "Cerro Alegre and Cerro Concepción"
+    ]
+  },
+  "colombia/barranquilla": {
+    "base": 0,
+    "checkedOn": "2026-12-06",
+    "hotels": [
+      {
+        "name": "Hotel Torre del Prado",
+        "address": "Carrera 59 # 70-137, El Prado, Barranquilla, Colombia",
+        "band": "budget",
+        "source": "https://www.kayak.com/Barranquilla-Hotels-Hotel-Torre-del-Prado.403062.ksp"
+      },
+      {
+        "name": "Hotel El Prado",
+        "address": "Carrera 54 No. 70-10, El Prado, Barranquilla, Colombia",
+        "band": "mid",
+        "source": "https://www.kayak.com/Barranquilla-Hotels-Hotel-El-Prado.49663.ksp"
+      },
+      {
+        "name": "Hotel Estelar En Alto Prado",
+        "address": "Calle 76 No. 56-29, Alto Prado, Barranquilla, Colombia",
+        "band": "upper",
+        "source": "https://www.kayak.com/Barranquilla-Hotels-Hotel-Estelar-En-Alto-Prado.389491.ksp"
+      }
+    ]
+  },
+  "colombia/bogota": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "La Candelaria, Bogotá",
+      "Usaquén, Bogotá"
+    ]
+  },
+  "colombia/cartagena": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "Walled city, Cartagena",
+      "Getsemaní, Cartagena"
+    ]
+  },
+  "colombia/medellin": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "El Poblado, Medellín",
+      "Laureles, Medellín"
+    ]
+  },
+  "colombia/salento-and-cocora": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "Salento"
+    ]
+  },
+  "colombia/san-andres": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "Town centre, San Andrés"
+    ]
+  },
+  "colombia/santa-marta": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "Historic centre, Santa Marta"
+    ]
+  },
+  "colombia/tayrona": {
+    "guide": "where-to-stay-colombia",
+    "bases": [
+      "Historic centre, Santa Marta"
+    ]
+  },
+  "costa-rica/corcovado-and-drake-bay": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "Drake Bay (Agujitas)"
+    ]
+  },
+  "costa-rica/la-fortuna-and-arenal": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "La Fortuna"
+    ]
+  },
+  "costa-rica/manuel-antonio": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "Manuel Antonio road"
+    ]
+  },
+  "costa-rica/monteverde": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "Santa Elena (Monteverde)"
+    ]
+  },
+  "costa-rica/puerto-viejo-and-cahuita": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "Puerto Viejo de Talamanca"
+    ]
+  },
+  "costa-rica/san-jose": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "San José: Paseo Colón and La Sabana",
+      "Alajuela, by the airport"
+    ]
+  },
+  "costa-rica/tortuguero": {
+    "guide": "where-to-stay-costa-rica",
+    "bases": [
+      "Tortuguero"
+    ]
+  },
+  "ecuador/banos": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Central Baños"
+    ]
+  },
+  "ecuador/cotopaxi-and-quilotoa": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Near Cotopaxi",
+      "Quilotoa Loop villages"
+    ]
+  },
+  "ecuador/cuenca": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Historic Cuenca"
+    ]
+  },
+  "ecuador/galapagos": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Puerto Ayora, Santa Cruz",
+      "Puerto Baquerizo Moreno, San Cristóbal"
+    ]
+  },
+  "ecuador/otavalo": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Central Otavalo"
+    ]
+  },
+  "ecuador/quito": {
+    "guide": "where-to-stay-ecuador",
+    "bases": [
+      "Quito: historic centre",
+      "Quito: La Carolina"
+    ]
+  },
+  "guatemala/antigua-guatemala": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Antigua"
+    ]
+  },
+  "guatemala/chichicastenango": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Chichicastenango"
+    ]
+  },
+  "guatemala/flores-and-tikal": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Flores island",
+      "Tikal National Park"
+    ]
+  },
+  "guatemala/lake-atitlan": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Panajachel",
+      "San Pedro La Laguna"
+    ]
+  },
+  "guatemala/semuc-champey": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Lanquín"
+    ]
+  },
+  "guatemala/volcano-hikes-near-antigua": {
+    "guide": "where-to-stay-guatemala",
+    "bases": [
+      "Antigua"
+    ]
+  },
+  "mexico/bacalar": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Bacalar · town and lagoon shore"
+    ]
+  },
+  "mexico/cancun": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Cancún · Hotel Zone"
+    ]
+  },
+  "mexico/chichen-itza-and-valladolid": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Valladolid · Centro"
+    ]
+  },
+  "mexico/merida": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Mérida · Centro"
+    ]
+  },
+  "mexico/mexico-city": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Mexico City · Roma Norte and Condesa"
+    ]
+  },
+  "mexico/oaxaca": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Oaxaca · Centro"
+    ]
+  },
+  "mexico/playa-del-carmen": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Playa del Carmen · Centro"
+    ]
+  },
+  "mexico/puebla": {
+    "base": 0,
+    "checkedOn": "2026-12-06",
+    "hotels": [
+      {
+        "name": "Hotel Isabel",
+        "address": "5 Poniente 125, Centro, Puebla, Mexico",
+        "band": "budget",
+        "source": "https://www.kayak.com/Puebla-City-Hotels-Hotel-Isabel.4798178.ksp"
+      },
+      {
+        "name": "NH Puebla Centro Histórico",
+        "address": "Calle 5 Sur 105, Centro, Puebla, Mexico",
+        "band": "mid",
+        "source": "https://www.kayak.com/Puebla-City-Hotels-NH-Puebla-Centro-Historico.105273.ksp"
+      },
+      {
+        "name": "Quinta Real Puebla",
+        "address": "7 Poniente 105, Centro, Puebla, Mexico",
+        "band": "upper",
+        "source": "https://www.kayak.com/Puebla-City-Hotels-Quinta-Real-Puebla.41147.ksp"
+      }
+    ]
+  },
+  "mexico/teotihuacan": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Mexico City · Roma Norte and Condesa"
+    ]
+  },
+  "mexico/tulum": {
+    "guide": "where-to-stay-mexico",
+    "bases": [
+      "Tulum · Town and beach road"
+    ]
+  },
+  "panama/bocas-del-toro": {
+    "guide": "where-to-stay-panama",
+    "bases": [
+      "Bocas Town, Isla Colón"
+    ]
+  },
+  "panama/boquete": {
+    "guide": "where-to-stay-panama",
+    "bases": [
+      "Bajo Boquete"
+    ]
+  },
+  "panama/guna-yala-san-blas": {
+    "guide": "where-to-stay-panama",
+    "bases": [
+      "Guna Yala western islands"
+    ]
+  },
+  "panama/panama-canal": {
+    "guide": "where-to-stay-panama",
+    "bases": [
+      "Banking district, Panama City",
+      "El Cangrejo, Panama City"
+    ]
+  },
+  "panama/panama-city": {
+    "guide": "where-to-stay-panama",
+    "bases": [
+      "Banking district, Panama City",
+      "El Cangrejo, Panama City"
+    ]
+  },
+  "peru/arequipa": {
+    "guide": "peru-trip-cost",
+    "bases": [
+      "Arequipa"
+    ]
+  },
+  "peru/cusco": {
+    "guide": "peru-trip-cost",
+    "bases": [
+      "Cusco"
+    ]
+  },
+  "peru/lima": {
+    "guide": "where-to-stay-lima",
+    "bases": [
+      "Miraflores",
+      "Barranco"
+    ]
+  },
+  "peru/machu-picchu": {
+    "guide": "peru-trip-cost",
+    "bases": [
+      "Machu Picchu Pueblo"
+    ]
+  },
+  "peru/puno-and-lake-titicaca": {
+    "base": 0,
+    "checkedOn": "2026-12-06",
+    "hotels": [
+      {
+        "name": "Casona Plaza Hotel Centro",
+        "address": "Jirón Lima 787, Puno, Peru",
+        "band": "budget",
+        "source": "https://www.kayak.com/Puno-Hotels-Casona-Plaza-Hotel-Centro.752468.ksp"
+      },
+      {
+        "name": "Hacienda Plaza de Armas",
+        "address": "Jirón Puno 419, Puno, Peru",
+        "band": "mid",
+        "source": "https://www.kayak.com/Puno-Hotels-Hacienda-Plaza-De-Armas.668555.ksp"
+      }
+    ]
+  },
+  "peru/sacred-valley": {
+    "guide": "peru-trip-cost",
+    "bases": [
+      "Ollantaytambo"
+    ]
+  }
+}
