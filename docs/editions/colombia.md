@@ -275,3 +275,8 @@ guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `ed
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
 
 **Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): first-trip and trip-cost give the itineraries' totals (ten days COP 2,780,000 / 4,480,000 / 6,250,000 a person, seven days 1,860,000 / 2,870,000 / 3,580,000); COMBUSES airport bus 35 to 45 minutes (first-trip, medellin, where-to-stay); Monserrate not on the first day at altitude (first-trip); Bogotá-Cartagena about 1 hour 30 minutes and FICCI 6-11 April 2027 (cartagena); El Ocaso tour COP 70,000 (salento-and-cocora); yellow-fever line as in health-and-safety (san-andres); Teyuna closure 1-15 October (santa-marta); Casa Deco's room named (where-to-stay).
+
+
+## Czech retranslation (2026-12-06, PR #82)
+
+Czech (cs) was retranslated from the current wave 1-3 English, read in full against the English by fresh workers (not the translators; about 500 fixes across the 11 countries), and marked reviewed and published. `translation_check colombia cs` reports 0 errors. Residual sample (150 rows, seed 61, rows with a real error / booking-critical): 0/0. The other 13 languages are unchanged and still stale (English fallback, noindex). Handover: `docs/handover/cs-retranslation.md`.

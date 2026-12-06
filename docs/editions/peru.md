@@ -229,3 +229,8 @@ guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `ed
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
 
 **Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): Arequipa's plan as in the itinerary (three nights in the centre, Puno Tours' two-day Colca trip with a night in Chivay, a last night in the centre; Colca ticket S/70, S/40 for South Americans, also in first-trip); Lima-Arequipa mid-range total S/3,330 -> S/3,210, since Hotel Santa Marta's rate includes breakfast (trip-cost, first-trip); La Red's causa at its menu price and El Chinito's unconfirmed address cut (lima); Candelaria 2027 from 30 January to 9 February (puno-and-lake-titicaca).
+
+
+## Czech retranslation (2026-12-06, PR #82)
+
+Czech (cs) was retranslated from the current wave 1-3 English, read in full against the English by fresh workers (not the translators; about 500 fixes across the 11 countries), and marked reviewed and published. `translation_check peru cs` reports 0 errors. Residual sample (150 rows, seed 61, rows with a real error / booking-critical): 2/0. The other 13 languages are unchanged and still stale (English fallback, noindex). Handover: `docs/handover/cs-retranslation.md`.
