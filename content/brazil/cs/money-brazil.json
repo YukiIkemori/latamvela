@@ -1,17 +1,17 @@
 {
  "lang": "cs",
  "source": "money-brazil",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Peníze v Brazílii",
  "province": "Brazílie",
- "title": "Peníze v Brazílii: realy, platební terminály a bezpečné výběry",
- "description": "Vyznáte se v cenách v realech, zkontrolujete terminál, porovnáte kurz banky s PTAX a zjistíte, kdy při příjezdu či odjezdu ohlásit hotovost.",
- "searchIntent": "Peníze při cestě po Brazílii na vlastní pěst",
- "intro": "U plážového kiosku si všimněte dvou čísel: dohodnuté ceny a částky na terminálu. Ověřte obě před přiložením karty. Přepočet kurzu z domova vám nepomůže, pokud obchodník zadá nulu navíc.",
- "answer": "Běžné výdaje plánujte v realech, náhradní platební prostředek uložte zvlášť a kartu nespouštějte z očí. Hotovost vybírejte ve dne v bance s personálem. U pokoje či výletu porovnejte konečnou částku v realech s účtenkou. Dolarový referenční kurz centrální banky nezaručuje skutečný přepočet.",
+ "title": "Peníze v Brazílii: reály, karty, bankomaty a ceny věcí",
+ "description": "Reál a jeho kurz, kde fungují karty a kde stačí jen Pix nebo hotovost, které bankomaty používat, podvody s platebními terminály, bufety na váhu a spropitné.",
+ "searchIntent": "Peníze v Brazílii na vlastní cestě po Brazílii",
+ "intro": "V brazilských městech většinu práce zastane karta. Bezkontaktní karta otevře turnikety metra v Riu a restaurace i obchody ji přijímají, ale pokladna botanické zahrady, městský autobus nebo plážový stánek mohou chtít Pix, brazilský okamžitý bankovní převod, nebo bankovky. Druhou věcí, na kterou si dát pozor, je platební terminál, kde prodavač může zadat nulu navíc. Tento průvodce uvádí kurz, které karty a bankomaty fungují, jak číst cenu v jídelním lístku nebo na váze a kolik stojí hlavní věci na první cestě.",
+ "answer": "V městech plaťte kartou a nechte si nějaké reály v drobných bankovkách na stánky, taxíky a místa, která berou jen Pix nebo hotovost. Dne 1. prosince 2026 byl referenční kurz centrální banky asi **R$5,57 za americký dolar** (asi R$7,25 za libru). Hotovost vybírejte z bankomatů uvnitř bank nebo nákupních center ve všední dny přes den, vezměte si druhou kartu uloženou odděleně od první a před přiložením karty si přečtěte částku na každém terminálu. Deset dní v Riu a São Paulu stojí asi **R$330 na den** na osobu v úsporném režimu, včetně ubytování.",
  "duration": "Před rezervací a znovu před odjezdem",
  "base": "Brazílie",
- "season": "Celoročně, ověřte termíny pro konkrétní trasu.",
+ "season": "Celoročně",
  "keywords": [
   "Peníze v Brazílii",
   "Cestování po Brazílii",
@@ -19,75 +19,232 @@
  ],
  "sections": [
   {
-   "title": "Přečtěte si cenu na tabuli",
+   "title": "Reál a jeho hodnota",
    "paragraphs": [
-    "R$ označuje brazilské realy. V Riô ve čtvrti Catete v Riu se polední bufet účtuje podle váhy, večerní rodízio za osobu a nápoje zvlášť. Pokud zaměníte cenu za kilo za pevnou cenu oběda, může vás velký talíř vyjít dráž, než jste čekali.",
-    "Při ceně R$89,90 za kilogram stojí ve všední den 400 g v Catete R$35,96 bez dalších položek. Částku porovnejte s displejem platebního terminálu. Kreditní a debetní karty jsou běžné ve městech, restauracích a obchodech, méně na venkovských či neformálních trzích. Hotovost vyberte z bankomatu uvnitř banky."
+    "Měnou Brazílie je reál (BRL), v množném čísle reais, zapisovaný R$ před číslem; na brazilských cenovkách odděluje čárka centavos, stejně jako v češtině, takže R$89,90 znamená 89 reálů a 90 centavos (R$89,90). Referenční kurz centrální banky, PTAX, byl 1. prosince 2026 R$5,5686 za americký dolar a kurzy Evropské centrální banky ten den dávaly euro asi R$6,06 a libru asi R$7,25. Při těchto kurzech je R$100 asi US$18, €16,50 nebo £13,80.",
+    "PTAX je orientační kurz pro daný den, nikoli kurz, který dostanete. Vydavatel vaší karty uplatňuje vlastní kurz a poplatky a bankovní přepážka nebo směnárna uvádí vlastní kurz, proto je před volbou s PTAX porovnejte. Když vám platební terminál nebo bankomat nabídne účtování ve vaší domácí měně, odmítněte a plaťte v reálech: tento přepočet, známý jako dynamický přepočet měny, přidává vlastní kurz a poplatky poskytovatele a Visa vyžaduje, aby byl kurz zobrazen a volba byla ponechána na vás. Ceny v našich průvodcích jsou v reálech tak, jak je účtují hotely, provozovatelé a muzea; [průvodce náklady na cestu](brazil/brazil-trip-cost) přepočítává součty podle stejných kurzů z 1. prosince."
    ]
   },
   {
-   "title": "Co říká referenční kurz",
+   "title": "Karty: kde fungují a kde ne",
    "paragraphs": [
-    "Závěrečný prodejní kurz PTAX brazilské centrální banky byl R$5,54300 za americký dolar dne 27. listopadu 2026. Před platbou porovnejte kurz a poplatky své karty s nabídkou směnárny. Rozpočet veďte v měně, ve které hotel či muzeum účtuje."
+    "Kreditní a debetní karty se široce přijímají ve městech, restauracích a obchodech, méně ve venkovských oblastech a na neformálních trzích. Obvyklé mezinárodní kreditní karty se přijímají v celé zemi, ale karty V-Pay mimo Evropu nefungují. V Riu otevře turnikety metra bezkontaktní karta Visa, Mastercard nebo Elo nebo telefon za R$7,90 za jízdu, takže tam nepotřebujete dopravní kartu. eSIM společnosti Claro pro návštěvníky, R$44,90 za 20 GB na 15 dní, se platí jen kreditní kartou.",
+    "Některé každodenní platby karty vynechávají. Pix je brazilský okamžitý převod mezi bankovními účty, prováděný z aplikace v telefonu, a některé pokladny a stánky berou jen Pix nebo hotovost. Jardim Botânico v Riu prodává vstupenku pro zahraniční návštěvníky za R$80 u brány za hotovost nebo přes Pix, ne kartou, a jeho online prodej vyžaduje brazilské číslo CPF. Ve Florianópolis berou městské autobusy QR kód nebo Pix, R$7,70 na lince z letiště, a řidiči hotovost nepřijímají; v průběhu roku 2026 se hotovost stále přijímá v pokladnách integračních terminálů. Návštěvník obvykle nemůže platit přes Pix: každá platba odepisuje peníze z účtu vedeného u brazilské banky nebo platební instituce zapojené do Pixu, takže tam, kde je Pix jedinou možností, plaťte hotově.",
+    "Vezměte si druhou kartu k jinému účtu a uložte ji odděleně od první, aby vás ztracená nebo zablokovaná karta nenechala bez peněz."
    ]
   },
   {
-   "title": "Neplaťte částku, na níž jste se nedohodli",
+   "title": "Bankomaty: které, kdy a kolik",
    "paragraphs": [
-    "Britské ministerstvo zahraničí varuje před kopírováním karet v obchodech a u bankomatů a nesprávně zadávanými částkami na terminálech. Mějte kartu na očích, zkontrolujte částku a vyžádejte účtenku. Pokud se zdá, že někdo s přístrojem manipuloval, odejděte. Náhradní kartu uložte mimo běžnou peněženku."
+    "Zahraniční karty fungují v bankomatech k tomu určených, mezi nimi Citibank, Banco24Horas, Banco do Brasil a Bradesco, ačkoli mnoho cestovatelů hlásí potíže. Denní limity výběru R$500 až R$2 500 jsou obvyklé, podle banky a regionu, proto nepočítejte s tím, že týdenní hotovost vyberete naráz. Vybírejte debetní kartou: vydavatelé karet obvykle účtují vysoké poplatky a úroky za hotovost vybranou kreditní kartou a většina přidává poplatek ke každé zahraniční transakci.",
+    "Používejte bankomat v hale bankovní pobočky nebo v nákupním centru, ve všední den za denního světla, spíše než bankomat na ulici. Odejděte od každého bankomatu, který vypadá pozměněně nebo má neobvyklý nástavec. Pokud se výběr nepodaří, ponechte si potvrzení, které vytiskne: účet vám někdy přesto bývá zatížen a potvrzení je váš důkaz. Pokud bankovky vyjdou s růžovými značkami, mohly být označeny jako poškozené nebo padělané: ihned se obraťte na banku nebo policii, aby vám je vyměnily.",
+    "Bankomatů je ve venkovských oblastech málo. Hotovost na lodge v Pantanalu, na amazonskou říční lodge nebo na duny Lençóis Maranhenses si vyberte v Cuiabá, Campo Grande, Manausu nebo São Luís, než vyrazíte, a vezměte si hotovost na drobné nákupy tam."
    ]
   },
   {
-   "title": "Hotovost při překročení hranice",
+   "title": "Výměna peněz a kontrola bankovek",
    "paragraphs": [
-    "Pokud vaše bankovky přesahují protihodnotu US$10 000, vyplňte brazilské elektronické prohlášení cestujícího (e-DBV) a při příjezdu je předložte celnici. Sečtěte tuzemské i zahraniční bankovky. Šeky, cestovní šeky a úvěrové nástroje se nezahrnují. Stejná hranice platí při odjezdu z Brazílie. Vyplňte e-DBV a vezměte si vstupní prohlášení, doklad oprávněné směnárny či banky nebo doklad o výběru mezinárodní kartou či o platebním příkazu."
+    "Peníze měňte jen v oprávněné bance nebo v instituci s licencí k obchodování s devizami, nikdy s lidmi, kteří na ulici nabízejí lepší kurz, a ponechte si doklad: celnice ho přijímá jako důkaz původu peněz, pokud opouštíte Brazílii s více než US$10 000. Kanadské dolary se v Brazílii těžko mění, proto by se Kanaďané měli spolehnout na karty. Směnárny na letištích a v hotelech bývají nejdražším místem pro výměnu peněz.",
+    "Bezpečnostní leták centrální banky uvádí dvě rychlé kontroly. U bankovek R$10 a R$20 nakloněním bankovky změní číslo v rohu barvu z modré na zelenou; u bankovek R$50 a R$100 holografický proužek střídá hodnotu se slovem REAIS. Pokud máte podezření na padělek, nepřijímejte ho ani ho nepředávejte dál, protože předávání padělané bankovky je trestný čin; banka ji zadrží k přezkoumání a vystaví vám potvrzení, a padělky se nevyměňují.",
+    "Noste malé bankovky, nejvýše R$50: pokladny metra v São Paulu například vracejí drobné jen do R$20."
+   ]
+  },
+  {
+   "title": "Platební terminály a podvody, které je třeba znát",
+   "paragraphs": [
+    "Podvody s kartami jsou v Brazílii časté: karty se klonují v bankomatech i v obchodech a do platebních terminálů se zadávají nesprávné částky, zejména v rušných turistických oblastech. Obvyklým dějištěm je pláž. Prodejci a taxikáři používali terminály, jejichž displej nezobrazuje částku, přidržovali displej proti slunci nebo tvrdili, že přístroj nefunguje, zatímco jiný prodejce nabízí svůj, a poté účtovali několikanásobek dohodnuté ceny. Čtečky na blízko se také používaly k strhávání plateb z karet mimochodem.",
+    "Obrana je jednoduchá. Mějte kartu na očích, před přiložením nebo zadáním PIN si přečtěte částku na terminálu a požádejte o doklad. Na plážových stáncích a v taxících na ulici plaťte hotově a kartu si nechte pro restaurace, obchody a aplikace. Zvažte vypnutí bezkontaktní funkce karty, kterou nosíte, a v metru dál používejte peněženku v telefonu. Kartu ihned zablokujte, pokud se vám platba zdá chybná."
+   ]
+  },
+  {
+   "title": "Pix a noční limit",
+   "paragraphs": [
+    "Při expresním únosu jsou oběti drženy několik hodin a nuceny vybírat hotovost nebo posílat peníze z bankovních aplikací; [průvodce zdravím a bezpečností](brazil/health-and-safety-brazil) popisuje, jak se mu vyhnout. Aby se škoda omezila, centrální banka vyžaduje, aby banky a platební instituce omezily převody a platby mezi účty jednotlivců, včetně Pixu, na celkem R$1 000 mezi 20:00 a 06:00. Noste jen hotovost na jeden den a jednu kartu, druhou nechte v hotelovém trezoru."
+   ]
+  },
+  {
+   "title": "Čtení jídelního lístku: bufety na kila, rodízio a 10 %",
+   "paragraphs": [
+    "V restauraci se samoobsluhou (comida a quilo) se talíř váží a cena se počítá za kilogram. V Riô ve čtvrti Catete v Riu se oběd podává každý den od 11:00 do 16:00 za R$89,90 za kilogram ve všední dny a R$109,90 o víkendech a svátcích, takže talíř o hmotnosti 400 g stojí ve všední den R$35,96, bez nápojů. Rodízio je pravý opak: jedna cena na osobu za tolik, kolik číšníci donesou. Večerní pizza rodízio v Riô stojí R$54,90 od úterý do čtvrtka a R$64,90 od pátku do neděle a o svátcích, přičemž děti ve věku od 4 do 7 let platí polovinu; nápoje a dezerty se platí zvlášť.",
+    "V churrascarii jídelní lístek uvádí cenová pásma. Fogo de Chão v Botafogu účtuje R$249 za plné rodízio nebo R$149 za salátový bar s fraldinhou nebo alcatrou a R$16 za láhev minerální vody; jeho nepovinný 13% poplatek za obsluhu není zahrnut a filtrovaná voda se nabízí, jak vyžaduje zákon. Účet může přidat 10 % za obsluhu (serviço). Zaplacení této částky, nebo jakéhokoli jiného procenta, je podle brazilského spotřebitelského zákoníku na uvážení zákazníka a restaurace vám to musí sdělit; pokud byla obsluha špatná, požádejte, aby se poplatek odečetl."
+   ]
+  },
+  {
+   "title": "Kolik co stojí",
+   "paragraphs": [
+    "Toto jsou ceny uvedené v našich průvodcích po Riu, São Paulu a trasách, s americkým dolarem podle referenčního kurzu z 1. prosince:",
+    "| Položka | Cena | Přibližně |\n| --- | ---: | ---: |\n| Jízda metrem, Rio | R$7,90 | US$1,40 |\n| Jízda metrem nebo CPTM, São Paulo | R$5,40 | US$1 |\n| Městský autobus nebo tramvaj VLT, Rio | R$5 | US$0,90 |\n| Předplacený taxík, Galeão – Botafogo (ve dne) | R$101 | US$18 |\n| Let, Santos Dumont – Congonhas, jedním směrem | R$274–654 | US$49–117 |\n| Dálkový autobus, Rio – Paraty, jedním směrem | R$79,20 | US$14 |\n| Dodávka k soše Krista, zpáteční | R$132 | US$24 |\n| Lanovka na Sugarloaf | od R$210 | US$38 |\n| Národní park Iguaçu (Brazílie) | R$134 | US$24 |\n| MASP, São Paulo | R$85 | US$15 |\n| Museu do Amanhã, Rio | R$40 | US$7 |\n| eSIM pro návštěvníky, 20 GB na 15 dní | R$44,90 | US$8 |",
+    "Pro celou cestu [průvodce náklady na cestu](brazil/brazil-trip-cost) oceňuje deset dní v Riu a São Paulu pro dvě osoby sdílející pokoj: asi R$330 na den na osobu v úsporném režimu, R$570 ve střední třídě a R$900 v komfortním režimu, včetně ubytování, tedy R$3 330, R$5 710 a R$9 000 za deset dní, před mezinárodním letem. Přidává 10% rezervu na spropitné a drobné výdaje."
+   ]
+  },
+  {
+   "title": "Hotovost při vstupu do země a při odjezdu",
+   "paragraphs": [
+    "Každý cestující, který vezme s sebou bankovky v celkové hodnotě přes US$10 000, v reálech a cizích měnách dohromady, musí vyplnit elektronické prohlášení cestujícího (e-DBV) na edbv.receita.fazenda.gov.br a předložit je celnici, při příjezdu i znovu při odjezdu. Šeky a cestovní šeky se do limitu nezapočítávají.",
+    "Pokud odjíždíte s více než US$10 000, mějte u sebe také doklad o původu peněz: prohlášení z příjezdu, potvrzení od oprávněné banky nebo směnné instituce, nebo záznam o výběru mezinárodní kartou. [Průvodce vstupem](brazil/entry-brazil) popisuje celní kanály a zbytek příjezdu."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Platí se v bufetu na váhu za osobu?",
-   "a": "Talíř se váží. V Riô má naopak večerní rodízio cenu za osobu a nápoje se platí zvlášť."
+   "q": "Přijímají se v Brazílii karty?",
+   "a": "Ano, široce ve městech, restauracích a obchodech, méně ve venkovských oblastech a na neformálních trzích. Některé pokladny, stánky a autobusy berou jen Pix nebo hotovost."
   },
   {
-   "q": "Použije moje zahraniční karta zveřejněný kurz PTAX?",
-   "a": "Jde o tržní referenci ke konkrétnímu dni. Zkontrolujte kurz a poplatky své karty."
+   "q": "Které bankomaty berou zahraniční karty?",
+   "a": "Bankomaty označené pro mezinárodní karty, mezi nimi Citibank, Banco24Horas, Banco do Brasil a Bradesco. Denní limity R$500 až R$2 500 jsou obvyklé."
   },
   {
-   "q": "Co když bankomat vydá růžově označené bankovky?",
-   "a": "Britské ministerstvo zahraničí doporučuje kvůli výměně bankovek okamžitě kontaktovat banku či policii."
+   "q": "Kolik stojí reál?",
+   "a": "Dne 1. prosince 2026 byl referenční kurz centrální banky R$5,5686 za americký dolar a kurzy Evropské centrální banky dávaly libru asi R$7,25 a euro asi R$6,06. Vaše karta uplatňuje vlastní kurz a poplatky."
   },
   {
-   "q": "Sčítají se při ohlášení hotovosti různé měny?",
-   "a": "Ano. Brazílie vztahuje přepočtenou hranici na bankovky každého jednotlivého cestujícího, při příjezdu i odjezdu."
+   "q": "Musím platit 10% poplatek za obsluhu?",
+   "a": "Ne. Když účet přidá 10 % za obsluhu, zaplacení je podle spotřebitelského zákoníku na vaší úvaze. Nepovinný poplatek ve Fogo de Chão je 13 %."
+  },
+  {
+   "q": "Mohou návštěvníci používat Pix?",
+   "a": "Ne bez účtu u brazilské banky nebo platební instituce, protože každá platba přes Pix odepisuje peníze z takového účtu. Tam, kde pokladna nebo autobus bere jen Pix nebo hotovost, plaťte hotově."
+  },
+  {
+   "q": "Kolik hotovosti mohu vzít do Brazílie?",
+   "a": "Libovolnou částku, ale bankovky v celkové hodnotě přes US$10 000 se musí deklarovat v e-DBV, při příjezdu i při odjezdu."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Britské ministerstvo zahraničí (FCDO)",
-   "supports": "Kopírování karet, nesprávné částky při platbě a postup u růžově označených bankovek."
+   "label": "Banco Central do Brasil: PTAX",
+   "supports": "PTAX z 1. prosince 2026: nákup 5,56800 a prodej 5,56860 reálu za americký dolar."
   },
   {
-   "label": "Banco Central do Brasil",
-   "supports": "Referenční nákupní a prodejní kurz PTAX na 27. listopadu 2026."
+   "label": "Evropská centrální banka: referenční kurzy eura",
+   "supports": "Kurzy z 1. prosince 2026: EUR 1 = BRL 6,0606 a GBP 0,83543."
+  },
+  {
+   "label": "Global Affairs Canada: Brazílie",
+   "supports": "Peníze: kanadské bankovní karty obvykle fungují v bankomatech; karty se široce přijímají ve městech, restauracích a obchodech, méně na venkově nebo na neformálních trzích; bankomatů je na venkově málo; noste hotovost na drobné transakce a do odlehlých oblastí; kanadské dolary se těžko mění. Podvody s kartami a v bankomatech: čtečky na blízko, prodejci předstírající, že čtečka nefunguje; zakrývejte PIN, vyhýbejte se nepravidelným čtečkám, používejte bankomaty uvnitř banky nebo podniku, zvažte vypnutí bezkontaktní funkce, kontrolujte částku na displeji. Expresní únos s výběry z bankomatů nebo převody v aplikacích; jídlo a nápoje s přimíchanou drogou na plážích v Riu a v barech v São Paulu."
+  },
+  {
+   "label": "Německé federální ministerstvo zahraničí: cestovní a bezpečnostní doporučení pro Brazílii",
+   "supports": "Mezinárodní kreditní karty přijímané v celé zemi; výběry v označených bankomatech včetně Citibank, Banco24Horas, Banco do Brasil a Bradesco, ačkoli mnoho cestovatelů hlásí potíže; denní limity obvykle R$500 až R$2 500 podle banky a regionu; V-Pay se mimo Evropu nepřijímá; po neúspěšném výběru ponechte potvrzení; před odjezdem se zeptejte své banky; nespoléhejte jen na bankomaty; bankomaty používejte ve všední dny ve dne uvnitř hal bank; vezměte si druhou kartu uloženou odděleně; zkontrolujte částku na terminálu a trvejte na dokladu; plážoví prodejci a taxikáři s manipulovanými terminály; v taxících a u stánků plaťte hotově; dávejte přednost bezhotovostní platbě a noste jen hotovost na den; noste malou částku, kterou lze vydat."
+  },
+  {
+   "label": "France Diplomatie: bezpečnostní doporučení pro Brazílii",
+   "supports": "Pix popsán jako okamžité převody mezi jednotlivci přes mobilní aplikaci; „expresní únosy přes Pix“ zaměřené na uživatele taxi a přepravních aplikací; limit centrální banky R$1 000 na transakci od 20:00 do 06:00; noste jen malé bankovky, nejvýše 50 BRL; klonování karet časté; dávejte přednost bankomatům uvnitř nákupních center nebo bankovních poboček."
+  },
+  {
+   "label": "UK FCDO: bezpečnost a ochrana",
+   "supports": "Expresní únos s odvozem k bankomatům; klonování karet v bankomatech a v obchodech; podvody s platebními přístroji a plážovými prodejci s nesprávnými částkami v rušných turistických oblastech; mějte kartu na očích, kontrolujte částku na terminálu, žádejte doklad, sledujte výpisy; nepoužívejte bankomat, pokud cokoli vypadá podezřele; bankovky s růžovými značkami: obraťte se na banku nebo policii, aby je vyměnily; seznamovací aplikace používané k přimíchávání drog a ke krádežím z bankovních účtů."
+  },
+  {
+   "label": "Banco Central do Brasil: bezpečnostní prvky bankovek (leták)",
+   "supports": "Leták k bankovkám R$2, 5, 10, 20, 50 a 100; číslo měnící barvu na bankovkách R$10 a R$20; holografický proužek na bankovkách R$50 a R$100 střídající hodnotu a REAIS; podezření na padělky: nepřijímejte a nepředávejte dál (trestný čin), odneste do banky k přezkoumání s potvrzením o zadržení; padělky centrální banka nevyměňuje."
+  },
+  {
+   "label": "MetrôRio: jízdné a platba",
+   "supports": "Jednotlivé jízdné R$7,90; na turniketech se přijímají bezkontaktní karty Visa, Mastercard a Elo a zařízení NFC."
+  },
+  {
+   "label": "Metrô de São Paulo: jízdenky",
+   "supports": "Jednotlivá jízdenka s QR kódem R$5,40, platná v metru a v CPTM; pokladny vracejí drobné do R$20."
+  },
+  {
+   "label": "Claro: flex pass pro návštěvníky",
+   "supports": "eSIM pro mezinárodní návštěvníky; 20 GB na 15 dní R$44,90; jen kreditní kartou."
+  },
+  {
+   "label": "Jardim Botânico do Rio de Janeiro: prodej vstupenek",
+   "supports": "Platba v pokladně přes PIX a hotově; online prodej přes PIX nebo kreditní kartou."
+  },
+  {
+   "label": "Jardim Botânico do Rio de Janeiro: vstupenky",
+   "supports": "Zahraniční návštěvníci R$80."
+  },
+  {
+   "label": "Consórcio Fênix: autobus z letiště 431",
+   "supports": "Jízdné letiště–TICEN R$7,70 přes QR kód nebo Pix; hotově v pokladně."
+  },
+  {
+   "label": "Consórcio Fênix: placení jízdného",
+   "supports": "Hotovost se v městských autobusech již nepřijímá; v integračních terminálech se v průběhu roku 2026 stále přijímá."
   },
   {
    "label": "Riô Restaurante",
-   "supports": "Ceny váženého oběda a večerního rodízio v restauraci v Catete, nápoje a otevírací dny."
+   "supports": "Ceny psané jako R$ 89,90; vážený oběd denně 11:00–16:00, R$89,90/kg od pondělí do pátku a R$109,90/kg o víkendech a svátcích; večerní pizza rodízio R$54,90 od úterý do čtvrtka, R$64,90 v pátek, sobotu, neděli a o svátcích; děti 4–7 let poloviční cena; nápoje a dezerty nejsou v ceně."
   },
   {
-   "label": "Receita Federal",
-   "supports": "Celní prohlášení při příjezdu s bankovkami převyšujícími protihodnotu USD 10 000."
+   "label": "Fogo de Chão Botafogo: jídelní lístek",
+   "supports": "Rodízio completo R$249; salátový bar s fraldinhou nebo alcatrou R$149; minerální voda R$16; nepovinný 13% poplatek za obsluhu není zahrnut; filtrovaná voda se nabízí podle státního zákona 7047/2015."
   },
   {
-   "label": "Kanadské ministerstvo zahraničí",
-   "supports": "Přijímání karet ve městech, restauracích a obchodech oproti venkovským a neformálním trhům."
+   "label": "Procon-MG (veřejný žalobce Minas Gerais): kontrolní seznam inspekce barů a restaurací",
+   "supports": "Restaurace musí zákazníky informovat, že zaplacení 10 %, nebo jakéhokoli jiného procenta, jako spropitného je na uvážení spotřebitele (Zákoník na ochranu spotřebitele)."
   },
   {
-   "label": "Receita Federal",
-   "supports": "Celní prohlášení při odjezdu s bankovkami převyšujícími protihodnotu USD 10 000 a podpůrné dokumenty."
+   "label": "Městský dopravní sekretariát Rio de Janeiro: usnesení 3898 (kopie Normas Brasil)",
+   "supports": "Předplacený taxík Galeão – Botafogo R$101 (tarif 1)."
+  },
+  {
+   "label": "Rio Ônibus (sdružení provozovatelů autobusů v Rio de Janeiro): jízdné",
+   "supports": "Jízdné v městském autobusu R$5,00."
+  },
+  {
+   "label": "VLT Carioca",
+   "supports": "Jednotlivé jízdné R$5,00."
+  },
+  {
+   "label": "KAYAK Brazil: Santos Dumont – Congonhas",
+   "supports": "Typické ceny jedním směrem R$274–654."
+  },
+  {
+   "label": "Costa Verde Transportes: jízdné",
+   "supports": "Rio – Paraty jedním směrem R$79,20 včetně poplatku za nástup."
+  },
+  {
+   "label": "Národní park Tijuca: jak navštívit Corcovado",
+   "supports": "Dodávka Paineiras-Corcovado z Largo do Machado nebo Copacabany R$132 za dospělého, zpáteční jízda a vstup k soše v ceně."
+  },
+  {
+   "label": "Parque Bondinho Pão de Açúcar: vstupenky",
+   "supports": "Vstupenka od R$210."
+  },
+  {
+   "label": "Urbia+Cataratas: ceny vstupenek 2026",
+   "supports": "Plná vstupenka R$134 od 19. prosince 2025."
+  },
+  {
+   "label": "Museu de Arte de São Paulo: návštěva",
+   "supports": "Plné vstupné R$85."
+  },
+  {
+   "label": "Museu do Amanhã: otevírací doba a vstupenky",
+   "supports": "Plné vstupné R$40."
+  },
+  {
+   "label": "Receita Federal: hotovost při příjezdu",
+   "supports": "Každý cestující vstupující s více než US$10 000 nebo ekvivalentem musí vyplnit e-DBV a předložit ho celnici; počítají se národní i zahraniční bankovky; šeky a cestovní šeky jsou vyloučeny; e-DBV na edbv.receita.fazenda.gov.br."
+  },
+  {
+   "label": "Receita Federal: hotovost při odjezdu",
+   "supports": "Stejná hranice US$10 000 při odjezdu; doklad: prohlášení z příjezdu, potvrzení od oprávněné banky nebo licencované směnné instituce, nebo záznam o výběru mezinárodní kartou či platebním příkazu."
+  },
+  {
+   "label": "Visa: dynamický přepočet měny",
+   "supports": "Obchodníci nebo bankomaty mohou nabídnout převod transakce do vaší domácí měny (DCC), který zahrnuje jejich směnný kurz a další poplatky; Visa vyžaduje, aby byl kurz zobrazen a držiteli karty byla ponechána volba; odmítněte, pokud chybějí podrobnosti nebo cítíte nátlak."
+  },
+  {
+   "label": "Global Affairs Canada: cestování a peníze",
+   "supports": "Vydavatelé kreditních karet obvykle účtují poplatky za mezinárodní transakce; nevybírejte hotovost z bankomatu kreditní kartou, protože poplatky a úroky jsou obvykle velmi vysoké; směnárny na letištích a v hotelech účtují velmi vysoké poplatky, jsou nejdražšími místy pro výměnu peněz; pouliční směnárníci a směna na černém trhu jsou nezákonné a používají se k podvodům; využijte oprávněnou agenturu nebo banku."
+  },
+  {
+   "label": "Banco Central do Brasil: usnesení BCB 142 (prevence podvodů)",
+   "supports": "Instituce musí stanovit maximum R$1 000 na účet pro celkový součet platebních transakcí mezi různými jednotlivci od 20:00 do 06:00, včetně Pixu."
+  },
+  {
+   "label": "Banco Central do Brasil: úprava Pixu (usnesení BCB 1)",
+   "supports": "Pix odepisuje peníze z transakčního účtu platícího uživatele, vkladového, spořicího nebo předplaceného platebního účtu vedeného u instituce zapojené do Pixu."
   }
  ],
  "airport": {
@@ -95,27 +252,27 @@
  },
  "photos": {
   "money-brazil-1": {
-   "alt": "Vystavené ovoce v městské tržnici v São Paulu",
-   "caption": "Vystavené ovoce v městské tržnici v São Paulu."
+   "alt": "Vitríny s ovocem na městském trhu v São Paulu",
+   "caption": "Vitríny s ovocem na městském trhu v São Paulu."
   },
   "money-brazil-2": {
-   "alt": "Uzeniny zavěšené nad pultem v tržnici v São Paulu",
-   "caption": "Uzeniny zavěšené nad pultem v tržnici v São Paulu."
+   "alt": "Uzeniny zavěšené nad pultem na trhu v São Paulu",
+   "caption": "Uzeniny zavěšené nad pultem na trhu v São Paulu."
   },
   "money-brazil-3": {
-   "alt": "Tabule s polední nabídkou v tržnici v São Paulu",
-   "caption": "Jídelní lístek v městské tržnici v São Paulu z ledna 2017 s tehdejšími cenami."
+   "alt": "Tabule s obědovým menu na trhu v São Paulu",
+   "caption": "Jídelní lístek městského trhu v São Paulu v lednu 2017, s tehdejšími cenami."
   },
   "money-brazil-4": {
-   "alt": "Červený vstup k bankomatu Banco24Horas v Riu",
-   "caption": "Bankomat Banco24Horas ve čtvrti Laranjeiras v Riu de Janeiro."
+   "alt": "Červený vchod k bankomatu Banco24Horas v Riu",
+   "caption": "Bankomat Banco24Horas v Laranjeiras, Rio de Janeiro."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
