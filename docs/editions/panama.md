@@ -154,6 +154,9 @@ The editor scores are from the blind read before the writers' fix round; every f
 
 **Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): France's advice on Casco Antiguo in one shared wording (San Felipe and Santa Ana, by day; panama-city, first-trip, where-to-stay); operator fares of 5 December: Boquete-Bocas van US$40.95, Old Bank boat US$9, Bocas airport taxi US$6, David van US$25.95, Playa Estrella and Zapatilla boats (bocas-del-toro, boquete, first-trip, where-to-stay, trip-cost); Bocas flight 50 minutes with Copa, 45 with Air Panamá; trip-cost totals re-run (US$2,330 / 3,300 / 5,240 for two).
 
+## Italian (it) re-translation, 2026-12-06
+
+Re-translated from the expanded English (wave 1-3) in six chunks by Sonnet 5.5 workers, then checked by separate workers: full fidelity read of every guide (two groups per country), checker triage, and two residual samples (seeds 7391 and 4417, 14 rows per country). Samples: 2/154 and 5/154 rows with a real error, 0 booking-critical (pass). Overlays that pass `translation_check` are `published`; the rest stay `translated` (checker false positives on Italian number format, or English-side "fewer than 3 keywords").
 
 ## Czech retranslation (2026-12-06, PR #82)
 

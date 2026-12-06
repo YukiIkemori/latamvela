@@ -1,141 +1,301 @@
 {
  "lang": "hu",
  "source": "transport-colombia",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Közlekedés Kolumbiában",
  "province": "Kolumbia",
- "title": "Közlekedés Kolumbiában: reptéri busz, belföldi járatok és parkkapuk",
- "description": "Keresse meg Bogotá reptéri buszcsatlakozását, különítse el Medellínt Rionegrótól, és válasszon megfelelő tayronai kaput a transzfer foglalása előtt.",
- "searchIntent": "Keresse meg Bogotá reptéri buszcsatlakozását, különítse el Medellínt Rionegrótól, és válasszon megfelelő tayronai kaput a transzfer foglalása előtt.",
- "intro": "A jegyen szereplő városnév után még az út jelentős részét magának kell megszerveznie. Bogotá reptéri busza közlekedési csomóponton át csatlakozik, Medellín nemzetközi repülőtere Rionegróban van, a Santa Martába szóló jegy pedig a városba visz, nem egy tayronai ösvényhez.",
- "answer": "Bogotában nappali érkezéskor kevés csomaggal válassza a tömegközlekedést, vagy foglaljon előre autót a bejáratig. A háromvárosos útvonalon repüljön Bogotából Medellínbe, majd Medellínből Cartagenába. Santa Martából adja meg a sofőrnek a parkkapu nevét.",
- "duration": "Szállásváltáskor szánjon egy napot az utazásra",
+ "title": "Közlekedés Kolumbiában: járatok, repülőtéri buszok, kisbuszok, taxik",
+ "description": "Hogyan repüljön Bogotá, Medellín és Cartagena között, jusson be a városba a repülőterekről, utazzon kisbusszal Santa Martába és Tayronába, és hívjon biztonságosan taxit.",
+ "searchIntent": "Hogyan repüljön Bogotá, Medellín és Cartagena között, hogyan jusson be a városba az egyes repülőterekről, hogyan utazzon a tengerparti kisbuszokkal Santa Martába és Tayronához, és hogyan foglaljon biztonságosan taxit.",
+ "intro": "Kolumbia nagyvárosai messze fekszenek egymástól: Cartagena légvonalban nagyjából 650 km-re van Bogotától, és csak a Bogotából Armeniába, a kávéövezetbe vezető út is 316 km és nagyjából hat óra. A klasszikus útvonalon ezért repülni kell, a buszok és kisbuszok pedig a rövidebb szakaszokon kapnak szerepet, a karibi parton és Medellínből kifelé. Ez az útmutató megadja a belföldi járatokat és jegyáraikat, a bejutást a városba az útvonal minden repülőteréről, a tengerparti kisbuszokat, a Tayrona-kapukat, a kávéövezeti buszokat, valamint azt, hogyan foglaljon taxit és hogyan utazzon biztonságosan közúton.",
+ "answer": "A régiók között repüljön, és ezeket a járatokat foglalja le először: a Wingo Bogotából Medellínbe közvetlen járata nagyjából egy óráig tart, és 2026 decemberének közepére nagyjából **167 000 COP** volt, a poggyász külön fizetendő. Bogotá El Dorado repülőteréről az M86-os busz az 1-es és 8-as kapu előtti megállóból indul a Museo Nacional és La Candelaria felé; a medellíni repülőtéren, Rionegróban a COMBUSES a belváros felé éjjel-nappal 15 percenként indul, **20 000 COP**-tól. A parton a Berlinastur kisbuszai kötik össze Cartagenát, Barranquillát és Santa Martát. Taxit alkalmazáson vagy a szálláson keresztül foglaljon, és soha ne állítson meg egyet az utcán.",
+ "duration": "Számoljon egy átutazós délelőttel, valahányszor szállást vált",
  "base": "El Dorado, Rionegro, Cartagena és Santa Marta",
- "season": "A parti transzferek rögzítése előtt nézze meg a parkzárásokat és a közleményeket.",
+ "season": "A belföldi jegyárak évszaktól függően változnak, karácsonykor és szilveszterkor meredeken emelkednek.",
  "keywords": [
-  "Közlekedés Kolumbiában",
-  "kolumbiai utazás",
-  "Rionegro reptéri busz"
+  "közlekedés Kolumbiában",
+  "kolumbiai belföldi járatok",
+  "Bogotá repülőtér a városba",
+  "Medellín repülőtéri busz",
+  "Cartagena Santa Marta"
  ],
  "sections": [
   {
-   "title": "Bogotá: keresse meg az első átszállást",
+   "title": "Repüljön a régiók között",
    "paragraphs": [
-    "Az El Dorado repülőtér a Portal El Doradón át irányítja az utasokat a TransMilenio hálózatába. Feltölthető TuLlave kártyát az egyes terminál első szintjén, az egyes ajtóval szemközti kioszkban vegyen. Felszállás előtt nézze meg a városrészéhez vezető következő szakaszt. Csomaggal vagy későn érkezve válasszon előre foglalt autót, ellenőrizze a járművet a foglalás alapján, vagy csak engedélyezett taxit vegyen igénybe a terminálnál. A városokban alkalmazásban, telefonon vagy a szállodán keresztül rendeljen taxit, az utcán ne intsen le kocsit.",
-    "A normál bogotái viteldíj 2026-ban felszállásonként 3550 COP, az alap TuLlave ára 8000 COP. A névtelen kártya nem biztosítja a személyre szóló kártya átszállási kedvezményét."
+    "Kolumbia hegyes és hatalmas, ezért az ország repül: a belföldi hálózatot az Avianca, a LATAM, a Wingo és a SATENA fedi le, a kávéövezetet pedig a JetSMART és a Clic is kiszolgálja. Az [első utazás útmutatónk](colombia/first-trip-colombia) klasszikus útvonalán két rövid járat köti össze Bogotát, Medellínt és Cartagenát, és ennek az útmutatónak minden más állomása is valamelyikükről járattal vagy közúton érhető el. A repülési idők és a Wingo egyirányú jegyárai 2026 decemberének közepén a következők voltak:",
+    "| Útvonal | Repülési idő | Wingo jegyár, egy irány |\n| --- | --- | --- |\n| Bogotá–Medellín | Nagyjából 1 óra | Nagyjából 167 000 COP, 2026. december 12-én |\n| Medellín–Cartagena | Nagyjából 1 óra 15 perc | Nagyjából 198 000 COP, 2026. december 15-én |\n| Bogotá–Cartagena | Nagyjából 1 óra 30 perc | Nagyjából 230 000–375 000 COP, 2026. december 12–17-én |\n| Bogotá–Santa Marta | Nagyjából 1 óra 30 perc | Nagyjából 213 000 COP-tól, 2026 decemberében |\n| Bogotá–Armenia | 1 óra 6 perc | Nagyjából 123 000 COP-tól, 2026 decemberében |",
+    "A Wingo jegyárai csak az ülésre vonatkoznak: a poggyász és más választható szolgáltatások külön fizetendők. A jegyárak karácsonykor és szilveszterkor meredeken emelkednek: a Medellín–Cartagena járat 2026. december 28-án és 31-én nagyjából 718 000 COP-ig ment fel. Az ünnepekre egy-két hónappal előre foglaljon, és ha a nemzetközi jegye Bogotában ér véget, vegye hozzá a Cartagenából visszafelé tartó járatot is, amely a Wingónál 2026. december 18-án nagyjából 231 000 COP volt. A [költségútmutató](colombia/colombia-trip-cost) az egész útvonalat beárazza.",
+    "Távolsági busszal ugyanezek a szakaszok a nap nagy részét elviszik. A Rápido Ochoa buszai Medellín Terminal del Norte pályaudvaráról 10–11 óra alatt érnek Bogotába, 130 000 COP-tól, Cartagenába pedig 12 óra 10 perc és 15 óra 40 perc alatt, 162 000 COP-tól; még az első reggeli indulás is sötétedés után ér Cartagenába, ezért repül az útvonal."
    ]
   },
   {
-   "title": "Medellín: jegyezze fel Rionegro nevét",
+   "title": "Bogotá: az El Doradótól a városba",
    "paragraphs": [
-    "Medellínt Rionegróból szolgálja ki a José María Córdova repülőtér, buszok és taxik kötik össze a várossal. Transzferhez adja meg a szállodának a járatszámát. Visszafelé különítse el a reptéri transzfert a medellíni metrószakasztól. A belvárosi metrómenetrendből nem derül ki a repülőig tartó utolsó szakasz.",
-    "A COMBUSES járata Rionegro repülőtere és San Diego között személyenként és irányonként 20 000 COP-tól indul. A feltüntetett mintajáratok menetideje mindkét irányban 45 perc. Hagyjon további időt a forgalomra, valamint a San Diego és a szálloda közötti külön fuvarra.",
-    "Medellínben az alkalmi Cívica Eventual ára a feltöltött egyenleg nélkül 12 100 COP. A metróüzemeltető a bemutatóra szóló vagy alkalmi profilhoz 4400 COP-ot ad meg az 1–4. integrációs csoportban, más csoportokban magasabb díjjal. A B vonal Estadio állomása szolgálja ki a Hotel Villa Realt. Franciaország futballmeccsek napján az Estadio metró melletti Atanasio Girardot stadion környékének kerülését javasolja. E napokon használjon másik állomást, és maradjon távol a stadion környékétől."
+    "Az M86-os busz az 1-es és 8-as kapu előtti, „Bus satélite aeroportuario” feliratú megállókból indul, a Calle 26-on halad a Museo Nacional megállóig, amely La Candelariához a legközelebb esik, majd a Carrera 7-en megy tovább: egy út 3550 COP, hétköznap 7 percenként jár 04:30 és 22:00 között (szombaton 05:00-tól 22:00-ig, vasárnap és ünnepnapokon 06:00-tól 21:00-ig). TuLlave kártyával fizet, amely 8000 COP a repülőtér első emeletén a 4-es bejáratnál lévő TuLlave-pontnál vagy bármely TransMilenio-állomáson. A látogatónak az anonim kártya is elég.",
+    "Poggyásszal vagy sötétedés után vegyen igénybe szállása által foglalt autót, vagy sárga taxit a hivatalos állomásról: az El Dorado termináljainál csak engedélyezett taxik vehetnek fel utasokat, sárga színűek, fehér rendszámmal, és a rendszám az ajtókon és a tetőn is rajta van. A taxióra 4500 COP-nál indul, 100 méterenként 159 COP-ot ad hozzá, ehhez jön a 8000 COP repülőtéri pótdíj, éjszaka (19:00–06:00), vasárnap és ünnepnapokon pedig még 3800 COP. A városban a TransMilenio saját sávon közlekedő buszai ugyanazzal a kártyával és ugyanazon a viteldíjon járnak.",
+    "A távolsági buszok három pályaudvart használnak: a Diagonal 23 No. 69-11 alatti Salitre a legfontosabb, mellette a Terminal Sur és a Terminal Norte. A zipaquirái sókatedrálisba induló buszok a Salitréből vagy a Portal Norte-ból indulnak, egy irányban 10 500 COP-ért; a [bogotái útmutatónk](colombia/bogota) a hétvégi turistavonatot is ismerteti."
    ]
   },
   {
-   "title": "Előbb a belföldi szakaszokat válassza ki, aztán a szállásokat",
+   "title": "Medellín: a rionegói repülőtér, a metró és a drótkötélpályák",
    "paragraphs": [
-    "A LATAM Bogotá–Medellín, Bogotá–Cartagena és Medellín–Cartagena járatokat kínál. A Wingo szerint a közvetlen Bogotá–Medellín repülés nagyjából egy óra. A LATAM szerint a közvetlen Medellín–Cartagena járat körülbelül egy óra és 28 perc. Adja hozzá a reptéren töltött időt és a Medellín–Rionegro közúti transzfert. Nézze meg a választott ár poggyászszabályait. Külön jegyeknél csatlakozásválasztás előtt tisztázza, fel kell-e venni a poggyászt és újra bejelentkezni. Az érkezés estéjét hagyja szabadon, ha késés miatt elmaradhatna egy előre kifizetett program."
+    "Medellín José María Córdova repülőtere egyáltalán nem Medellínben van, hanem Rionegróban, a hegyeken túl, nagyjából 35 km-re. A COMBUSES a repülőtér és a város három megállója között közlekedik: a Paradero San Diegóba éjjel-nappal 15 percenként, a Plaza Botero melletti, Carrera 50A-n lévő megállóba 15 percenként, és az Exposiciones metróállomás északi bejáratához 20 percenként 04:00-tól 18:00-ig. A társaság San Diegótól 35 percet hirdet, a menetrendje 45 percet enged. Egy ülés 20 000 COP-tól kapható, a digitális jegy ugyanarra az útvonalra 30 napig érvényes, és egy kézipoggyász meg egy legfeljebb 23 kg-os csomag ingyen utazik. San Diegóból a taxi El Poblado felé rövid úton jár: 5900 COP az induló díj, 82 méterenként 200 COP, a minimum 8300 COP.",
+    "A városból a repülőtérre menő taxi autónként fix 132 000 COP, amelyet a város 2026-ra állapított meg. A metró nem megy a repülőtérig, ezért hagyjon tartalékot a hegyi útra.",
+    "A városban a metró a leggyorsabb mód a látnivalókhoz. Egy Cívica Eventual kártya bármely állomáson 12 100 COP, egy út 4400 COP; az A és B vonal hétfőtől szombatig 04:30-tól 23:00-ig, vasárnap és ünnepnapokon 05:00-tól 22:00-ig jár. A Metrocable vonalai a metrótól a domboldali negyedekbe vezetnek, az L vonal pedig tovább megy a Parque Arvíig, külföldi látogatóknak útonként 26 700 COP-ért, kedd kivételével minden nap. Franciaország azt tanácsolja, hogy az Atanasio Girardot stadion körüli negyedeket, az Estadio állomásnál, focimeccsnapokon kerülje.",
+    "Egynapos kirándulásokra Medellínnek két busz-pályaudvara van. A Caribe metróállomás melletti Terminal del Norte Guatapé felé szolgál: a Sotrapeñol 30 percenként indul 05:00-tól 20:00-ig, 20 000 COP-ért. A Terminal del Sur a kávéövezetet szolgálja ki, lásd lejjebb. A [medellíni útmutatónk](colombia/medellin) az Arví drótkötélpálya keddi zárva tartása köré tervezi a napokat."
    ]
   },
   {
-   "title": "Santa Marta: név szerint kérje a bejáratot",
+   "title": "Cartagena és a tengerparti út",
    "paragraphs": [
-    "Tayrona keleti strandjaihoz Zainón át induljon. Calabazo másik gyalogos útvonalat szolgál ki, Bahía Concha külön bejáratú. Mindkét irányban adja meg a szervezőnek a szükséges kaput. A felvétel szervezése előtt kérje el a kapu szezonális nyitási és kilépési idejét.",
-    "Cartagenában egy privát transzferszolgáltató járművenként 50 000 COP-ot ad meg egy–négy főre a repülőtértől egy városi szállodáig, 15–30 perces menetidővel. Visszafelé külön megerősített ajánlatra van szükség.",
-    "A közúti utakat nappalra tervezze: a brit útmutató buszos fegyveres rablásokat említ, és ellenzi az éjszakai utazást. A határvidékekre vonatkozó figyelmeztetésekért olvassa el a [területi biztonsági útmutatót](colombia/health-and-safety-colombia)."
+    "A Rafael Núñez repülőtér közúton 15–30 percre van Cartagena óvárosától, és egy transzfercég magánautója az óvárosi vagy bocagrandei szállodáig legfeljebb négy személyre 50 000 COP. A falakon belül és Getsemaníban mindenhová gyalog megy. A távolsági buszok a Terminal de Transportét használják, amely közúton nagyjából 45 percre van a történelmi központtól, így a part mentén az alábbi kisbuszok egyszerűbbek.",
+    "A Berlinastur kisbuszai a karibi úton járnak a három part menti város között, a viteldíj egy kézipoggyászt és egy feladott csomagot tartalmaz; testvérmárkája, a Berlitur naponta legfeljebb 23 közvetlen indulást üzemeltet Barranquilla és Cartagena között 16 férőhelyes kisbuszokkal:",
+    "| Kisbuszvonal (Berlinastur) | Egyirányú viteldíj |\n| --- | --- |\n| Cartagena–Barranquilla | 45 000 COP-tól |\n| Barranquilla–Santa Marta | 45 000 COP-tól |\n| Cartagena–Santa Marta | 90 000 COP-tól |",
+    "Ezek az utak közúton két-négy órát vesznek igénybe. Barranquilla és Cartagena között az Expreso Brasilia Línea Mar minibuszai is óránként indulnak 05:00-tól 18:00-ig a parti úton, 40 000 COP-ért.",
+    "Cartagenából a Rosario-szigetekre a hajók az Avenida Blas de Lezón lévő Muelle Turístico La Bodeguitáról indulnak, ahol az engedélyezett szolgáltatók dolgoznak, 08:00 és 10:00 között, egy-két órás átkeléssel; a szolgáltató csomagján felül ki kell fizetnie a 13 500 COP park belépődíjat, és balesetbiztosításra is szüksége van, amelyet a park a jóváhagyott biztosítóinál javasol megkötni. Kanada engedély nélküli kirándulóhajókkal történt balesetekről számol be Cartagena, San Andrés és Santa Marta környékén, ezért csak az engedélyezett mólónál szálljon fel. A [cartagenai útmutatónk](colombia/cartagena) tartalmazza a szigeti napot."
+   ]
+  },
+  {
+   "title": "Santa Marta és a Tayrona kapui",
+   "paragraphs": [
+    "A Simón Bolívar repülőtér nagyjából 15 percre van Santa Marta történelmi központjától, és a taxi a város 2026-os fix viteldíja szerint nagyjából 40 000 COP. A városban 2026 januárja óta kötelező a taxióra, a minimális viteldíj 8600 COP, és az a sofőr, aki nem hajlandó használni, csak ezt a minimumot kérheti. A városi busz 2950 COP, légkondicionálttal 3050 COP.",
+    "A [Tayrona Nemzeti Park](colombia/tayrona) a város szélén kezdődik, szárazföldi bejáratai pedig a Riohacha felé vezető Troncal del Caribe mentén különböző pontokon találhatók. Azt a kaput válassza, amelyik a kívánt tengerpartra vezet, és mondja meg a sofőrnek a nevét; a városi busz a városi viteldíjért eljut Calabazóig:",
+    "| Kapu | Hol van | Odajutás Santa Martából | Miért érdemes |\n| --- | --- | --- | --- |\n| Bahía Concha | A Bastidas és az Altos de Bahía Concha negyeden át | Közúton nagyjából 15 perc, utána nagyjából 20 perc gyalog; taxi nagyjából 97 000 COP | Az öböl partja és a Waikikibe és Bonito Gordóba induló hajók |\n| Palangana | A Troncal 5. kilométerénél, a fizetőkapu előtt | Közúton még 5 perc a jegypénztárig | Gayraca és Neguanje, csak napi látogatás |\n| Calabazo | A Troncal 20. kilométerénél | Autóval vagy városi busszal nagyjából 35 perc | A séta a Playa Bravához és a Cabo San Juanhoz |\n| Zaino | 32 km-re a Troncalon | Autóval nagyjából 45 perc; taxi a park bejáratáig nagyjából 138 000 COP | Cañaveral, Arrecifes és Cabo San Juan del Guía |",
+    "A jegyeket csak a kapunál, naponta árulják, foglalás nélkül, és a belépési idők rövidek: a Zaino a látogatókat főszezonban 07:00-tól 15:00-ig, holtszezonban 08:00-tól engedi be, a Calabazo 06:00-tól 13:00-ig. Mióta a park 2026 márciusában újra megnyílt, a Bahía Conchához vezető út a javításáig csak gyalogosoknak és könnyű elektromos kocsiknak nyitott. Hajók Santa Martából, El Rodaderóból és Taganga településről is indulnak Bahía Conchára, Neguanjéba, Cintóba és Cabo San Juanra; tengeren érkezve az indulás előtt vegye meg a látogatói balesetbiztosítást, és fizesse ki a park belépődíját. A park február 1–15., június 1–15. és október 19.–november 2. között zárva tart. Útlezárások a múltban lezárták a Troncal del Caribét, jegyzi meg Kanada; az indulás reggelén mobilról tárcsázza a 767-es számot az autópálya-rendőrség útinformációiért (spanyolul)."
+   ]
+  },
+  {
+   "title": "A kávéövezet és San Andrés",
+   "paragraphs": [
+    "[Salentóba és a Cocora-völgybe](colombia/salento-and-cocora) Armeniába repüljön: a Wingo Bogotából induló közvetlen járata 1 óra 6 percig tart, szemben a 316 km-es közúti út nagyjából hat órájával. Armenia El Edén repülőtere a várostól 15 km-re délre, La Tebaida közelében van, Salento pedig Armeniától közúton 25 km-re, nagyjából 25 percre fekszik; vegyen taxit vagy szállodai transzfert, és az árat előre beszélje meg. Pereira Matecaña repülőtere, amely Armeniától egy órára északra van, szakaszosan nyílik újra, mióta a polgári repülési hatóság 2026. augusztus 22-én jóváhagyta, az augusztus 10-i földrengés után. Salentóban a Willys dzsipek a főtérről indulnak a Cocora-völgybe.",
+    "Medellínből a kávéövezet közúti kirándulás. A Flota Occidental a Terminal del Sur 13-as jegypénztáránál Pereirába 60 000 COP-tól, Armeniába 72 000 COP-tól, Salentóba pedig 78 000 COP-ért árul helyeket. A Pereirába vezető hegyi út nagyjából három és fél órás, Armenia egy órával délebbre van.",
+    "[San Andrés](colombia/san-andres) a szárazföldről repülővel érhető el; a San Andrés-útmutatónk felsorolja az útvonalakat. Minden turistának szüksége van a sziget turistakártyájára, amely 2026-ban 153 000 COP a turisztikai infrastruktúra-hozzájárulással együtt; lehet, hogy benne van a repülőjegyében vagy az utazási csomagban, és ha nincs, a repülés napján a repülőtéri pultnál kell készpénzzel kifizetnie. A SATENA naponta tovább repül Providenciába."
+   ]
+  },
+  {
+   "title": "Taxik, alkalmazások és az út nappal",
+   "paragraphs": [
+    "Soha ne állítson meg taxit az utcán: az Egyesült Királyság expressz emberrablásokról, támadásokról és rablásokról számol be az engedély nélküli taxikban, Németország pedig a bogotái repülőtér szabályos, sárga taxijaiban is jelentett rablásokat. Engedélyezett taxit telefonon vagy alkalmazáson, esetleg a szálláson keresztül foglaljon; sok étterem is hív egyet Önnek. Az utazási alkalmazások az Uber, a Cabify, a DiDi és a Taxis Libres. Kanada azt tanácsolja állampolgárainak, hogy egyáltalán kerüljék a tömegközlekedést; nekik egy alkalmazáson keresztüli út vagy a szálláson foglalt autó helyettesíti a buszt.",
+    "A városok között csak nappal utazzon, és tartsa magát a főutakhoz. Az Egyesült Királyság több közelmúltbeli fegyveres rablásról számol be buszokon, Németország pedig azt tanácsolja, hogy éjszaka ne utazzon, a távolsági buszokkal sem, és ne álljon meg a fizetőkapuknál sem, ahol 2026 októbere óta robbantásos támadások érték a városok közötti utakat. Buszon tartsa magánál a táskáját, ne a fej feletti csomagtartóban hagyja, ahogy Kanada tanácsolja, és ne fogadjon el ételt vagy italt útitársaktól.",
+    "Bérautó a kávéövezetben a legjobb. Az Egyesült Királyságban kiállított fényképes jogosítvány érvényes, Kanada pedig a kanadai jogosítványt is elfogadja a megengedett tartózkodás idejére, de az autókölcsönzők gyakran kérnek nemzetközi vezetői engedélyt, útlevelet és hitelkártyát. Kanada arra figyelmeztet, hogy az esős évszakok, április–május és október–november, különösen veszélyessé teszik az utakat. Baleset után maradjon a helyszínen: az elhagyása bűnösségi beismerésnek számíthat. Vidéki területeken a főutakon kívül aknák továbbra is veszélyt jelentenek, ezért maradjon az aszfalton. Az [egészségügyi és biztonsági útmutatónk](colombia/health-and-safety-colombia) régiónként ismerteti az egyes kormányok tanácsait."
+   ]
+  },
+  {
+   "title": "Mit foglaljon, és milyen sorrendben",
+   "paragraphs": [
+    "A járatokat foglalja le először: ezek szabják meg a napokat, és áruk emelkedik a leggyorsabban. Ha sötétedés után száll le, a szálláson foglaltassa le az első éjszakára a repülőtéri fuvart. A COMBUSES jegy, a tengerparti kisbusz és a Tayrona-szállítás várhat az utazás előtti egy-két napig, mert a parkban töltött nap az időjárástól függ. Tervezzen az Arví drótkötélpálya keddi zárva tartása és a Tayrona zárási időszakai köré."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Vehetek TuLlave kártyát Bogotá repülőterén?",
-   "a": "A repülőtér az 1-es terminál 1. szintjén, az 1-es ajtóval szemben jelöl értékesítési kioszkot."
+   "q": "Hogyan jutok el a bogotái repülőtérről La Candelariába?",
+   "a": "Szálljon az M86-os buszra az 1-es és 8-as kapu előtti megállókban, amely a Calle 26-on a Museo Nacional megállóig megy, egy út 3550 COP egy 8000 COP-os TuLlave kártyával, onnan pedig rövid taxival; vagy vegyen a hivatalos állomásról engedélyezett sárga taxit, az órán felül 8000 COP repülőtéri pótdíjjal."
   },
   {
-   "q": "Medellín nemzetközi repülőtere a központban van?",
-   "a": "Nem. A José María Córdova Rionegróban fekszik."
+   "q": "Hogyan jutok el a medellíni repülőtérről El Poblado negyedbe?",
+   "a": "A COMBUSES éjjel-nappal 15 percenként jár a Paradero San Diegóig, 20 000 COP-tól, 35–45 perc alatt; onnan a taxi El Poblado felé rövid úton jár. A repülőtérre menő taxi a város fix viteldíját, autónként 132 000 COP-ot kéri."
   },
   {
-   "q": "Cartagena útba esik a Bogotá–Medellín járaton?",
-   "a": "Külön szakasz. A LATAM mindkét városból kínál járatot Cartagenába."
+   "q": "Repüljek, vagy busszal menjek Bogotá, Medellín és Cartagena között?",
+   "a": "Repüljön. A Bogotá–Medellín út nagyjából egy óra, a Medellín–Cartagena nagyjából egy és negyed óra, szemben a hegyeken át tartó, 10 óra vagy annál hosszabb buszúttal."
   },
   {
-   "q": "Melyik parkkapu szerepeljen a Tayrona-transzferen?",
-   "a": "A meglátogatni kívánt ösvényhez vagy öbölhöz válasszon kaput. Zaino és Bahía Concha más programokhoz vezet."
+   "q": "Hogyan jutok el Cartagenából Santa Martába?",
+   "a": "Vegyen Berlinastur kisbuszt, személyenként 90 000 COP-tól; közúton az út két-négy órát vesz igénybe."
+  },
+  {
+   "q": "Használhatom az Ubert Kolumbiában?",
+   "a": "Igen. Az utazási alkalmazások az Uber, a Cabify, a DiDi és a Taxis Libres, és az alkalmazáson foglalt út biztonságosabb, mint az utcán megállított taxi."
+  },
+  {
+   "q": "Melyik Tayrona-bejáratot használjam?",
+   "a": "A Santa Martától 32 km-re lévő Zainót Cañaveralhoz, Arrecifeshez és Cabo San Juanhoz; a 20. kilométernél lévő Calabazót a Playa Bravát érintő sétához; a Palanganát Gayracához és Neguanjéhoz; a Bahía Conchát a saját öbléhez."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "El Dorado nemzetközi repülőtér – tömegközlekedés",
-   "supports": "Portal El Dorado, feltölthető közlekedési kártya és vásárlási hely az 1-es terminálon."
+   "label": "ProColombia, közlekedés és mobilitás",
+   "supports": "Az El Dorado a legnagyobb és legforgalmasabb repülőtér; az Avianca, a LATAM Airlines és a SATENA a belföldi légitársaságok között; egy-két hónappal előre foglaljon; TuLlave kártya a TransMilenióhoz; Cívica kártya Medellín metrójához; Uber és Cabify; engedélyezett taxiállomások a repülőtereken és a pályaudvarokon."
   },
   {
-   "label": "ProColombia – Bogotá",
-   "supports": "La Candelaria, Plaza de Bolívar, hegyi kegyhelyek, tengerszint feletti magasság, múzeumok, megközelítés és helyi ételek."
+   "label": "ProColombia, Cartagena (spanyol)",
+   "supports": "Cartagena légvonalban nagyjából 650 km-re van Bogotától; közvetlen járatok nagyjából 1 óra 30 perc alatt Bogotából és nagyjából 1 óra 15 perc alatt Medellínből; közúton Barranquillából és Santa Martából 2–4 órás utak."
   },
   {
-   "label": "ProColombia – Medellín",
-   "supports": "Az antioquiai és a modern művészeti múzeum, Parque Explora, a virágfesztivál időszaka, helyi fogások, El Poblado és Rionegro repülőtere."
+   "label": "ProColombia, Salento és a viaszpálmák",
+   "supports": "Közúton 316 km Bogotától Armeniáig, nagyjából 6 óra; Armeniától Salentóig 25 km, nagyjából 25 perc; Willys dzsipek Salento főteréről a Cocora-völgybe."
   },
   {
-   "label": "ProColombia – Cartagena",
-   "supports": "Erődítmények, óváros, partvidék, légi és közúti megközelítés, valamint helyi konyha."
+   "label": "ProColombia, Armenia",
+   "supports": "A repülőtér a várostól 15 km-re délre, La Tebaida közelében, közvetlen járatokkal Bogotába; Pereira egy órára északra."
   },
   {
-   "label": "LATAM – Bogotából Medellínbe",
-   "supports": "A légitársaság a két város között kínál jegyet."
+   "label": "MinCIT, a Matecaña repülőtér újranyitása (2026. augusztus 29.)",
+   "supports": "A Matecaña fokozatos újranyitása az augusztus 10-i földrengés után, a polgári repülési hatóság augusztus 22-én hagyta jóvá."
   },
   {
-   "label": "LATAM – Medellínből Cartagenába",
-   "supports": "A légitársaság a két város között kínál jegyet."
+   "label": "Wingo, Bogotá–Medellín",
+   "supports": "Közvetlen járat nagyjából 1 óra; 166 999 COP 2026. december 12-én; a poggyász külön fizetendő."
   },
   {
-   "label": "LATAM – Bogotából Cartagenába",
-   "supports": "A légitársaság a két város között kínál jegyet."
+   "label": "Wingo, Medellín–Cartagena",
+   "supports": "Jegyár 197 703 COP-tól 2026. december 15-én; a decemberi napi jegyárak legfeljebb 717 733 COP-ig."
   },
   {
-   "label": "Parques Nacionales Naturales – Tayrona",
-   "supports": "Belépési körzetek, díjak, zárási időszakok, biztosítás, fürdőhelyek és belépési feltételek."
+   "label": "Wingo, Bogotá–Cartagena",
+   "supports": "230 128–375 651 COP 2026. december 12–17-én; a poggyász és a választható szolgáltatások külön fizetendők."
   },
   {
-   "label": "Brit külügyminisztérium – közbiztonság",
-   "supports": "Taxizási tanácsok, engedélyezett taxik az El Doradónál, fegyveres buszrablások és éjszakai közúti utazás."
+   "label": "Wingo, Bogotá–Santa Marta",
+   "supports": "Közvetlen járat nagyjából másfél óra; egyirányú jegyárak 212 553 COP-tól 2026 decemberében."
   },
   {
-   "label": "COMBUSES – San Diego reptéri járat",
-   "supports": "San Diego reptéri járata, legalacsonyabb egyirányú ár és menetrendi példák mindkét irányba."
+   "label": "Wingo, Bogotá–Armenia",
+   "supports": "Közvetlen járat 1 óra 6 perc; 2026. decemberi jegyárak 122 733 COP-tól."
   },
   {
-   "label": "TransMilenio – 2026-os viteldíj",
-   "supports": "A városi közlekedés normál egyszeri felszállási díja 3550 COP."
+   "label": "Wingo, Cartagena–Bogotá",
+   "supports": "Jegyár 231 128 COP 2026. december 18-án."
   },
   {
-   "label": "TuLlave – kártyatípusok",
-   "supports": "Névtelen kártya 8000 COP-ért, valamint az átszállási kedvezmény korlátai."
+   "label": "Bogotá városháza, SITP-vonalak az El Doradóhoz",
+   "supports": "Az M86-os vonal a Calle 26-on, a Museo Nacionalnál megállóval és a Carrera 7-en; hétfőtől péntekig 7 percenként; M86 a repülőtértől hétfőtől péntekig 04:30–22:00, szombaton 05:00–22:00, vasárnap és ünnepnapokon 06:00–21:00."
   },
   {
-   "label": "Cartagena Indias – privát reptéri transzfer",
-   "supports": "Érkező privát transzfer egy–négy utasra és a szolgáltató szerinti menetidőtartomány."
+   "label": "Bogotá városháza, TransMilenio első látogatóknak",
+   "supports": "A „Bus satélite aeroportuario” feliratú repülőtéri buszmegállók az 1-es és 8-as bejáratnál; a TuLlave személyre szabási pont, amely az alapkártyát árulja, a 4-es bejáratnál az El Dorado első emeletén."
   },
   {
-   "label": "Metro de Medellín – utasdíjak",
-   "supports": "A Cívica Eventual ára 12 100 COP. A bemutatóra szóló és alkalmi kártyák díja az integrációtól függ, az 1–4. integrációs kategóriában 4400 COP."
+   "label": "TransMilenio, 2026-os viteldíj",
+   "supports": "A 2026-os egységes viteldíj 3550 COP a TransMilenio törzs-, zonális és drótkötélpálya-szolgáltatásaira."
   },
   {
-   "label": "Hotel Villa Real – elhelyezkedés",
-   "supports": "Cím, közeli Estadio állomás és 24 órás recepció."
+   "label": "TuLlave, kártyatípusok",
+   "supports": "Anonim kártya 8000 COP, a TransMilenio-állomásokon árulják, átszállás nélkül; személyre szóló kártya 8000 COP átszállással."
   },
   {
-   "label": "France Diplomatie – biztonsági tanácsok Medellínhez",
-   "supports": "Labdarúgó-mérkőzések napján az Estadio metró melletti Atanasio Girardot stadion környékének kerülése."
+   "label": "Bogotá jogi nyilvántartása, a 2026. évi 042. rendelet",
+   "supports": "Taxióra 4500 COP induló díj és 100 méterenként 159 COP; repülőtéri pótdíj 8000 COP; éjszakai (19:00–06:00), vasárnapi és ünnepnapi pótdíj 3800 COP."
   },
   {
-   "label": "Wingo – Bogotából Medellínbe",
-   "supports": "A közvetlen járat hozzávetőleges repülési ideje."
+   "label": "Terminal de Transporte de Bogotá",
+   "supports": "A Terminal Salitre a Diagonal 23 No. 69-11 alatt, a Terminal Sur a Calle 57Q No. 75F-82 alatt, a Terminal Norte a Calle 192 No. 19-43 alatt."
+  },
+  {
+   "label": "Noticias Caracol, Cundinamarca városok közötti viteldíjai 2026-ra",
+   "supports": "Bogotá–Zipaquirá 10 500 COP 2026 januárjától."
+  },
+  {
+   "label": "Catedral de Sal de Zipaquirá, díjszabás",
+   "supports": "Buszok a Salitre pályaudvarról vagy a Portal Norte-ból."
+  },
+  {
+   "label": "COMBUSES, medellíni repülőtéri szolgáltatás",
+   "supports": "A rionegói repülőtér nagyjából 35 km-re van Medellíntől; Paradero San Diego 15 percenként, 24 órában; megálló a Carrera 50A-n, a Plaza Botero mellett, 15 percenként; Metro Exposiciones északi bejárata 20 percenként, 04:00–18:00; 35 perc hirdetve, a mintamenetrend 45 perc; 20 000 COP-tól; a jegyek 30 napig érvényesek; egy kézipoggyász és egy 23 kg-os feladott csomag benne van."
+  },
+  {
+   "label": "Alcaldía de Medellín, 2026-os taxidíjak",
+   "supports": "Alap taxi 5900 COP induló díj, 82 méterenként 200 COP, minimális viteldíj 8300 COP; viteldíj a José María Córdova repülőtérre 132 000 COP."
+  },
+  {
+   "label": "Metro de Medellín, utasdíjszabás",
+   "supports": "Cívica Eventual 12 100 COP; az egyszeri és alkalmi viteldíj 4400 COP; az L vonal külföldi és általános viteldíja 26 700 COP; az A és B vonal 04:30–23:00."
+  },
+  {
+   "label": "France Diplomatie, biztonság Kolumbiában",
+   "supports": "Kerülje az Atanasio Girardot stadion (Metro Estadio) környékét meccsnapokon; csak nappal és főutakon vezessen; taxit alkalmazáson foglaljon (Uber, Cabify, Taxis Libres, DiDi). Megnevezett alkalmazások: Cabify, Uber, DiDi; Uber, Cabify, Taxis Libres."
+  },
+  {
+   "label": "Terminales Medellín, Guatapé",
+   "supports": "Sotrapeñol Guatapéba 05:00–20:00 között 30 percenként, 20 000 COP, a Terminal del Nortéról."
+  },
+  {
+   "label": "Terminales Medellín, Pereira és Armenia",
+   "supports": "Flota Occidental a Terminal del Suron, 13-as jegypénztár: Medellín–Pereira 60 000 COP-tól, Medellín–Armenia 72 000 COP-tól, Medellín–Salento 78 000 COP."
+  },
+  {
+   "label": "Cartagena de Indias utazási portál, repülőtéri transzfer",
+   "supports": "Magántranszfer a repülőtérről egy-négy személynek 50 000 COP; 15–30 perc."
+  },
+  {
+   "label": "Fortificaciones de Cartagena, Cartagena falai",
+   "supports": "A történelmi központ 45 percre van a busz-pályaudvartól."
+  },
+  {
+   "label": "Berlinas del Fonce, Berlinastur kisbuszok",
+   "supports": "Cartagena–Barranquilla és Barranquilla–Santa Marta 45 000 COP; Cartagena–Santa Marta 90 000 COP; utasonként egy kézipoggyász és egy feladott csomag; a Berlitur naponta legfeljebb 23 indulással Barranquilla–Cartagena között 16 férőhelyes kisbuszokkal."
+  },
+  {
+   "label": "Parques Nacionales Naturales, Corales del Rosario y de San Bernardo",
+   "supports": "Hajók a Muelle La Bodeguitáról az Avenida Blas de Lezón, ahol az engedélyezett szolgáltatók vannak, indulás 08:00–10:00, 1–2 óra; balesetbiztosítás a park szövetséges biztosítóinál."
+  },
+  {
+   "label": "Parques Nacionales Naturales, a 2025. évi 551. határozat (2026-os belépődíjak)",
+   "supports": "Corales del Rosario y San Bernardo: belépődíj 13 500 COP."
+  },
+  {
+   "label": "El Espectador, Santa Marta 2026-os busz- és taxidíjai (2026. január 28.)",
+   "supports": "Busz 2950 COP, légkondicionálttal 3050 COP; taxi minimális viteldíj 8600 COP; fix viteldíjak a repülőtérre 40 136 COP, Bahía Conchára 96 930 COP, a Tayrona bejáratáig 138 408 COP."
+  },
+  {
+   "label": "Radio Nacional de Colombia, Santa Marta taxirendeletek (2026. január 27.)",
+   "supports": "A taxióra kötelező; az a sofőr, aki nem hajlandó használni, csak a minimális viteldíjat kérheti."
+  },
+  {
+   "label": "ProColombia, Santa Marta",
+   "supports": "A Simón Bolívar repülőtér 15 percre van a történelmi központtól."
+  },
+  {
+   "label": "Parques Nacionales Naturales, Tayrona",
+   "supports": "Bahía Concha a Bastidason és az Altos de Bahía Conchán át, közúton 15 perc a kapuig és 20 perc gyalog; Palangana az 5. km-nél a fizetőkapu előtt, még 5 perc a jegypénztárig; Calabazo a 20. km-nél, 35 perc autóval vagy városi busszal; Zaino 32 km, 45 perc autóval; hajók Bahía Conchától Waikikibe és Bonito Gordóba; Palangana Gayracához és Neguanjéhoz (napi látogatás); Calabazo séta a Playa Bravához, Boca del Sacóhoz és Cabo San Juanhoz; Zaino Cañaveralhoz, Arrecifeshez és Cabo San Juan del Guíához; hajók Santa Martából, El Rodaderóból és Tagangából, a biztosítás és a díj a látogatás előtt; zárások február 1–15., június 1–15., október 19.–november 2. Tayronára nincs foglalás: a jegyeket naponta a jegypénztárnál árulják; Calabazo 35 perc magánjárművel vagy városi busszal; belépés Zaino 07:00–15:00 (főszezon), 08:00-tól (holtszezon); Calabazo 06:00–13:00."
+  },
+  {
+   "label": "Parques Nacionales Naturales, a 2026. évi 112. határozat (a Tayrona újranyitása)",
+   "supports": "Újranyitás 2026. március 5-től; a Bahía Concha megközelítése csak gyalogosoknak és könnyű elektromos járműveknek nyitott az út javításáig."
+  },
+  {
+   "label": "A Szigetcsoport kormányzója, a 2026. évi 0010. rendelet",
+   "supports": "2026-os turistakártya és infrastruktúra-hozzájárulás, összesen 153 000 COP; benne van a légi vagy tengeri jegyben vagy utazási csomagban."
+  },
+  {
+   "label": "ProColombia, San Andrés-sziget",
+   "supports": "A turisták a turistakártyát a repülés napján a repülőtéri pultnál vásárolják meg, készpénzzel fizetve."
+  },
+  {
+   "label": "Satena, járatok Providenciába",
+   "supports": "San Andrés és Providencia között a hét minden napján közlekedik járat."
+  },
+  {
+   "label": "UK FCDO, biztonság",
+   "supports": "Expressz emberrablások és rablások engedély nélküli taxikban; engedélyezett telefonos vagy internetes taxik vagy szállodai foglalás; az éttermek taxit hívnak; ne állítson meg taxit az utcán; az El Doradón csak engedélyezett taxik, sárgák, fehér rendszámmal; Uber és Cabify; fegyveres rablások buszokon; kerülje az éjszakai utazást; az Egyesült Királyságban kiállított fényképes jogosítvány; az autókölcsönzők követelményei (nemzetközi vezetői engedély, egyéves gyakorlat, útlevél, hitelkártya); aknák vidéki területeken; 767, az autópálya-rendőrség."
+  },
+  {
+   "label": "Kanada kormánya, Kolumbia utazási tanácsok",
+   "supports": "Kerülje a tömegközlekedést; ne tárolja a táskákat a fej feletti csomagtartóban; megbízható taxik a szálláson keresztül vagy közösségi fuvar alkalmazással; csónakbalesetek engedély nélküli kirándulóhajókkal Cartagenában, San Andrésban és Santa Martában; útlezárások a 90-es úton; tárcsázza a 767-et; agresszív sofőrök; esős évszakok április–május és október–november; kanadai jogosítvány elfogadott; baleset helyszínén maradni."
+  },
+  {
+   "label": "Német Szövetségi Külügyi Hivatal, Kolumbia",
+   "supports": "Rablások még a bogotái repülőtér szabályos, sárga taxijaiban is; az alkalmazással foglalt fuvarok biztonságosabbak; kerülje az éjszakai utazást, a buszokat is; 2026 októbere óta robbantásos támadások a városok közötti utak fizetőkapui ellen; ne álljon meg fizetőkapuknál."
+  },
+  {
+   "label": "Rápido Ochoa, Medellín–Bogotá",
+   "supports": "A Terminal Nortéról 10–11 óra az indulástól függően; 130 000 COP-tól egy irányban (a viteldíjakat 2026. december 4-én olvasták le a következő hétre)."
+  },
+  {
+   "label": "Rápido Ochoa, Medellín–Cartagena",
+   "supports": "A Terminal Nortéról 12 óra 10 perc és 15 óra 40 perc az indulástól függően; az első indulás 05:30, érkezés 18:30; 162 000 COP-tól egy irányban."
+  },
+  {
+   "label": "ProColombia, Pereira",
+   "supports": "Medellínből hegyi úton nagyjából három és fél óra."
+  },
+  {
+   "label": "Expreso Brasilia, Línea Mar (2026. november 13.)",
+   "supports": "Közvetlen minibuszok Barranquilla és Cartagena között a Vía al Maron: naponta 15 indulás, az első 05:00-kor és 05:30-kor, utána óránként 18:00-ig; viteldíj 40 000 COP."
   }
  ],
  "airport": {
@@ -143,27 +303,27 @@
  },
  "photos": {
   "transport-colombia-1": {
-   "alt": "TransMilenio busz egy megállóban Bogotá Avenida Caracas sugárútján",
-   "caption": "TransMilenio busz egy megállóban Bogotá Avenida Caracas sugárútján."
+   "alt": "TransMilenio busz egy megállóban az Avenida Caracason, Bogotában",
+   "caption": "TransMilenio busz egy megállóban az Avenida Caracason, Bogotában."
   },
   "transport-colombia-2": {
-   "alt": "Felvonókabin közeledik a medellíni Santo Domingo állomáshoz",
-   "caption": "Felvonókabin közeledik a medellíni Santo Domingo állomáshoz."
+   "alt": "Drótkötélpályás kabin közeledik a Santo Domingo állomáshoz Medellínben",
+   "caption": "Drótkötélpályás kabin közeledik a Santo Domingo állomáshoz Medellínben."
   },
   "transport-colombia-3": {
-   "alt": "Buszok a medellíni La Alpujarra épületei mellett",
-   "caption": "Buszok a medellíni La Alpujarra épületei mellett."
+   "alt": "Buszok haladnak el a La Alpujarra épületei mellett Medellínben",
+   "caption": "Buszok haladnak el a La Alpujarra épületei mellett Medellínben."
   },
   "transport-colombia-4": {
-   "alt": "Busz a Carrera Quintán Santa Marta katedrálisa mellett",
-   "caption": "Busz a Carrera Quintán Santa Marta katedrálisa mellett."
+   "alt": "Busz a Carrera Quintán, Santa Marta katedrálisa mellett",
+   "caption": "Busz a Carrera Quintán, Santa Marta katedrálisa mellett."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

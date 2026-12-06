@@ -219,6 +219,9 @@ The editor scores are from the blind read before the writers' fix round; every f
 
 **Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): seven-day totals CLP 360,000 / 570,000 / 1,300,000 a person (trip-cost, first-trip); SKY's dated Basic return of 16-20 December at CLP 83,980 in place of 'from' fares no longer on SKY's page (first-trip, san-pedro-de-atacama); FlixBus Santiago-Valparaíso CLP 3,999 (valparaiso, where-to-stay, first-trip, trip-cost); Bus-Sur's last Punta Arenas-Natales bus 21:00 from October to April, 19:00 from May to September (puerto-natales-and-torres-del-paine, where-to-stay); Puñihuil 25 km from Ancud (chiloe); Pargua kept at 60 km from Puerto Montt, sourced to Chile Travel (first-trip).
 
+## Italian (it) re-translation, 2026-12-06
+
+Re-translated from the expanded English (wave 1-3) in six chunks by Sonnet 5.5 workers, then checked by separate workers: full fidelity read of every guide (two groups per country), checker triage, and two residual samples (seeds 7391 and 4417, 14 rows per country). Samples: 2/154 and 5/154 rows with a real error, 0 booking-critical (pass). Overlays that pass `translation_check` are `published`; the rest stay `translated` (checker false positives on Italian number format, or English-side "fewer than 3 keywords").
 
 ## Czech retranslation (2026-12-06, PR #82)
 
