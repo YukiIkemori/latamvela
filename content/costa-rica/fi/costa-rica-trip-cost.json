@@ -1,202 +1,451 @@
 {
  "lang": "fi",
  "source": "costa-rica-trip-cost",
- "sourceModifiedAt": "2026-11-30",
- "name": "Costa Rican matkan hinta",
+ "sourceModifiedAt": "2026-12-02",
+ "name": "Costa Rican matkabudjetti",
  "province": "Costa Rica",
- "title": "Mitä kymmenen yötä La Fortunassa ja Monteverdessä maksaa?",
- "description": "Laske parille peräkkäisten hotellihuoneiden, kolmen yhteiskyydin, kahden metsäretken, ruoan ja datan hinta. Vertaa erillistä lentohintaesimerkkiä Lontoosta.",
- "searchIntent": "Laske parille peräkkäisten hotellihuoneiden, kolmen yhteiskyydin, kahden metsäretken, ruoan ja datan hinta. Vertaa erillistä lentohintaesimerkkiä Lontoosta.",
- "intro": "Matkusta SJO:lta maanteitse La Fortunaan ja vietä viisi yötä Arenalin juurella. Ylitä sitten järvi ja yövy viisi yötä Santa Elenassa. Kun retket ja kuljetukset pysyvät samoina, suurin hintaero syntyy vaihdettaessa tavallinen kahden hengen huone pilvimetsän mökkiin.",
- "answer": "Varaa kymmeneksi yöksi noin **1 660, 1 930 tai 2 400 USD henkilöltä**, kun kaksi aikuista jakaa huoneen. Keskihintainen vaihtoehto maksaa kahdelle noin 3 860 USD. Summaan sisältyvät hotellit, ateriat, kaksi puistoretkeä, kuljetukset, mobiilidata ja 10 %:n vararaha. Lisää omat kansainväliset lentosi.",
- "duration": "11 päivää (10 yötä) kahdelle huoneen jakavalle aikuiselle",
- "base": "Viisi yötä La Fortunassa ja viisi Santa Elenassa, saapuminen ja lähtö SJO:lta",
- "season": "3.–13. joulukuuta 2026. Sovita ensimmäinen ja viimeinen yhteiskuljetus lentoihisi.",
- "stayText": "Vertaa viiden yön huonehintoja reitin kahdessa kohteessa ({places}).",
+ "title": "Costa Rican matkabudjetti: kymmenen päivää Arenalista Manuel Antonioon kahdelle",
+ "description": "Kymmenen päivää San Josésta Arenaliin, Monteverdeen ja Manuel Antonioon, hinnoiteltuna kolmella tasolla kahdelle: huoneet, ateriat, shuttlet, puistot ja lento.",
+ "searchIntent": "Kymmenen päivää San Josésta Arenaliin, Monteverdeen ja Manuel Antonioon, hinnoiteltuna kolmella tasolla kahdelle: huoneet, ateriat, shuttlet, puistot ja lento.",
+ "intro": "Ensimmäiset kymmenen päivää Costa Ricassa kulkevat yleensä yhtä linjaa halki maan: yksi yö San Joséssa, kolme Arenalin tulivuoren juurella La Fortunassa, kaksi Santa Elenan pilvimetsässä ja kolme Tyynenmeren rannalla Manuel Antoniossa, välillä yhteiskuljetuksia ja keskellä järviylitys. Tämä opas hinnoittelee tämän reitin, jota [ensimmäisen matkan oppaamme](costa-rica/first-trip-costa-rica) suosittelee, kolmella tasolla kahdelle huonetta jakavalle matkailijalle arki-iltoina kuivalla kaudella. Jokainen huone, ateria, shuttle ja lippu on mukana loppusummissa.",
+ "answer": "Kymmenen päivää Arenalin, Monteverden ja Manuel Antonion reitillä maksaa noin **US$1 350 henkilöltä edullisella tasolla**, **US$1 860 keskitasolla** tai **US$3 070 ylellisellä tasolla** kahdelle huonetta jakavalle, ennen lentoa. Summassa on yhdeksän hotelliyötä, kaikki ateriat, neljä yhteiskuljetusta, taksit, puistojen liput, Místicon riippusillat, ilta kuumissa lähteissä, kaksi eSIMiä ja 10 %:n varaus. Kaksi hintaa kannattaa tietää: Green Roadin pakettiauto-vene-pakettiauto-ylitys La Fortunasta Monteverdeen maksaa **US$45** henkilöltä ja Manuel Antonion kansallispuisto **US$18,08** ulkomaalaiselta aikuiselta. Varaa ensin huoneet ja Manuel Antonion puiston lippu, sitten yhteiskuljetukset. Lontoon meno-paluulento lisää noin £650-900 henkilöltä.",
+ "duration": "10 päivää, 9 yötä: 1 San Josessa, 3 La Fortunassa, 2 Santa Elenassa (Monteverde) ja 3 Manuel Antonion tien varrella",
+ "base": "San José (Paseo Colón ja La Sabana), La Fortuna, Santa Elena sekä Quepos ja Manuel Antonio yhdistävä mäkitie",
+ "season": "Hinnoiteltu arki-illoille kuivalla kaudella, tammikuun ja maaliskuun 2027 välisenä aikana, hotellien keskimääräisillä arki-iltahinnoilla ja julkaistuilla lipunhinnoilla.",
+ "stayText": "Varaa nämä huoneet kohteissa {places} omille päivämäärillesi; yllä olevat loppusummat perustuvat niiden hintoihin.",
  "keywords": [
-  "Costa Rican matkan hinta",
-  "Costa Rican matkailu",
-  "Viisi yötä La Fortunassa ja viisi Santa Elenassa, saapuminen ja lähtö SJO:lta"
+  "Costa Rican matkabudjetti",
+  "Costa Rican budjetti kymmeneksi päiväksi",
+  "Paljonko matka Costa Ricaan maksaa"
  ],
  "sections": [
   {
-   "title": "Kymmenen yötä kolmessa hintaluokassa",
+   "title": "Loppusummat",
    "paragraphs": [
-    "Hinnat koskevat kahta ulkomaalaista aikuista yhdessä huoneessa 3.–13. joulukuuta 2026. Molemmat yöpyvät La Fortunassa 3.–8. ja Santa Elenassa 8.–13. joulukuuta. Edullisimpaan vaihtoehtoon kuuluu oma kylpyhuone ja opastettu retki. Varaa lisäksi rahaa matkavakuutukseen, passista riippuviin maksuihin, ylimääräisiin retkiin ja lentoyhtiön matkatavaramaksuihin.",
-    "| Yhdysvaltain dollaria kahdelta | Edullinen | Keskihintainen | Mukavuus |\n| --- | ---: | ---: | ---: |\n| Kymmenen yötä kahden hengen huoneessa | 1 690 | 1 990 | 2 500 |\n| Ruoat ja juomat, aamiainen huonehinnassa | 700 | 870 | 1 180 |\n| Kolme kaupunkien välistä yhteiskuljetusta henkeä kohti | 310 | 310 | 310 |\n| Paikalliset mittarikyydit, autokohtainen hinta | 60 | 60 | 60 |\n| Kaksi maksullista retkeä paikalliskuljetuksineen | 230 | 230 | 230 |\n| Kaksi dataliittymää | 40 | 50 | 70 |\n| Hinnoiteltu välisumma | 3 030 | 3 510 | 4 360 |\n| 10 %:n vararaha | 300 | 350 | 440 |\n| Yhteensä kahdelta | 3 330 | 3 860 | 4 790 |\n| Henkeä kohti jaetussa huoneessa | 1 660 | 1 930 | 2 400 |",
-    "Jokainen rivi on pyöristetty erikseen lähimpään 10 USD:n tarkkuuteen. Vertaile yksittäisiä varauksia alla olevilla julkaistuilla huone- ja retkihinnoilla."
+    "Kymmenen päivää reitillä maksaa kahdelle huonetta jakavalle suunnilleen seuraavasti, ennen lentoa Costa Ricaan:",
+    "| Taso | Henkilöltä, noin | Kahdelle, noin | Huoneet siitä, kahdelle |\n|---|---:|---:|---:|\n| Edullinen | US$1 350 (£1 030) | US$2 700 (£2 070) | US$710 |\n| Keskitaso | US$1 860 (£1 430) | US$3 730 (£2 850) | US$1 430 |\n| Ylellinen | US$3 070 (£2 350) | US$6 140 (£4 700) | US$3 180 |",
+    "Loppusummiin kuuluvat yhdeksän hotelliyötä; kolme ateriaa päivässä, aamiainen ostettuna kahvilasta, jos hotelli ei sisällytä sitä hintaan; neljä yhteiskuljetusta; lentokenttäkuljetus, paikalliset taksit, myös taksi Místicolle, sekä puistobussi; Arenalin tulivuoren kansallispuisto, Místicon riippusillat, La Fortunan vesiputous, ilta kuumissa lähteissä, Santa Elenan pilvimetsäsuojelualue ja Manuel Antonion kansallispuisto; opastettu yökävely kahdella ylemmällä tasolla; kaksi eSIMiä; sekä 10 %:n varaus juomiin, välipaloihin ja juomarahoihin, lisättynä kaikkeen paitsi huoneisiin. Ilman huoneita matka maksaa noin US$1 000, US$1 150 tai US$1 480 henkilöltä.",
+    "Kymmenelle päivälle jaettuna se tekee noin US$130, US$190 tai US$310 henkilöltä päivässä huoneen kanssa tai US$100, US$110 tai US$150 ilman sitä. Colón-hinnat on muunnettu Costa Rican keskuspankin viitekurssilla ₡439,39 yhtä Yhdysvaltain dollaria kohti ja punta noin £0,77 dollaria kohti Euroopan keskuspankin kursseista; kortteja ja käteistä käsittelee [rahaopas](costa-rica/money-costa-rica). Rivit on pyöristetty erikseen US$10:n tarkkuuteen, joten ne voivat poiketa loppusummista US$10-20."
    ]
   },
   {
-   "title": "Huonevalinnan vaikutus",
+   "title": "Matka, jonka tämä budjetti kattaa",
    "paragraphs": [
-    "La Fortunan Hotel Magic Mountainin Black Friday -tarjouksessa kahden hengen Superior-huone aamiaisineen maksoi 144 USD yöltä ajalle 3.–8. joulukuuta sekä 13 % veroa ilman palautusoikeutta. Viisi yötä tekee 813,60 USD. Kahdessa muussa budjetissa käytetään tarjouksen 160 USD:n aamiaishintaa, jolloin viisi yötä maksaa veroineen 904 USD. Myös siitä veloitetaan peruutettaessa 100 %. Tarjoushinnat voivat päättyä: tarkista ennen maksua, että tarjous on voimassa jokaisena yönä.",
-    "Santa Elenan Arco Iris Lodgessa joulukuu on sesonkia. Standard-huone kahdelle maksaa 176 USD yöltä, Superior-huone 217 USD ja Honeymoon Cabin 320 USD. Viisi yötä maksaa vastaavasti 880, 1 085 tai 1 600 USD sisältäen aamiaiset ja 13 %:n veron. Nämä ovat hotellin julkaisemat hinnat. Tarkista saatavuus 8.–13. joulukuuta erikseen."
+    "Reitti on ensimmäisen matkan oppaamme kymmenen päivän reitti ja [kymmenen päivän matkaohjelmamme](costa-rica/costa-rica-10-days). Päivä 1 laskeudutaan SJO:lle ja yö vietetään Paseo Colónin ja La Sabanan seudulla keskustan länsipuolella. Päivä 2 on Volcano Travelin shuttle La Fortunaan klo 8.00, noin 2½-3 tuntia, ja iltapäivä Místicon riippusilloilla; päivä 3 Arenalin tulivuoren kansallispuiston laavapoluilla ja päivä 4 La Fortunan vesiputouksella, ja ilta kuumissa lähteissä. Päivänä 5 Green Roadin pakettiauto, vene ja pakettiauto ylittävät Arenal-järven Santa Elenaan klo 8.00 lähtien noin 3½-4 tunnissa. Päivä 6 on aamu Santa Elenan pilvimetsäsuojelualueella ja opastettu yökävely Bajo del Tigressä kahdella ylemmällä tasolla. Päivä 7 on Easy Riden shuttle Manuel Antonioon klo 8.00, noin neljä tuntia; päivä 8 kansallispuisto ja päivä 9 ranta. Päivänä 10 Easy Riden klo 7.30 lähtevä kyyti saapuu SJO:lle noin 3½ tunnissa.",
+    "Malli on matka tammikuun ja maaliskuun 2027 välisenä aikana, jolloin Tyynenmeren puolella on kuiva kausi. Huoneet ovat [majoitusoppaamme](costa-rica/where-to-stay-costa-rica) kolme hintaluokkaa kussakin kohteessa, kyseisten hotellien tyypillisillä arki-iltahinnoilla; Arco Iris Lodge ja Hotel Costa Verde on laskettu omilla korkean kauden hinnoillaan. Aamiainen kuuluu hintaan, kun hotelli niin ilmoittaa. Hotelleille Grano de Oro, San Bosco Inn, Las Tres Banderas, Costa Verde ja Sí Como No lisäämme desayuno típicon Francossa San Josessa (₡5 600), Rain Forest Cafésta La Fortunassa (₡3 800 plus 10 % palvelumaksu) tai Mimosíticosta Manuel Antoniossa (₡4 150 plus vero ja palvelumaksu).",
+    "Ravintolahinnat ovat kunkin paikan omalta ruokalistalta, ja 13 %:n myyntivero ja 10 %:n palvelumaksu on lisätty, jos ruokalista ei sisällä niitä; lounas lentokentällä päivänä 10 on arvioitu suunnilleen kyseisen tason Mimosíticon lounaan hintaiseksi. Santa Elenan suojelualueen ja Bajo del Tigren hinnat ovat niiden vuoden 2026 hinnastoja, ja Paradise Hot Springsin vuoden 2026 hinnat ovat voimassa 15. joulukuuta 2026 asti.",
+    "Taksit on laskettu ARESEPin säännellyllä hinnalla punaisille takseille, ₡870 kilometriltä (oranssit lentokenttätaksit veloittavat ₡750): 19 km tietä pitkin La Fortunasta Arenalin puiston sisäänkäynnille tai noin 12 km Arenal Manoalta, 4,8 km Paradise Hot Springsille ja 7 km Santa Elenasta suojelualueelle. Puistobussi maksaa säännellyn ₡420, ja taksi kaupungista vesiputoukselle lähes US$10 suuntaansa. Místico on noin 20 km:n päässä kaupungista, 17,7 km tietä 142 pitkin ja 2,2 km sivutietä ylös, noin ₡17 400 suuntaansa taksilla tai ₡11 310 Arenal Manoalta, noin 13 km:n päästä; Místico järjestää myös kuljetuksen kaupungin hotelleista."
    ]
   },
   {
-   "title": "Kaksi ateriaa juomineen aamiaisen lisäksi",
+   "title": "Edullinen: noin US$2 700 kahdelle",
    "paragraphs": [
-    "Huonehintoihin sisältyvät kaikki kymmenen aamiaista. Laske henkeä kohti kymmenen lounasta ja kymmenen illallista saapumisillan illallisesta lähtöpäivän lounaaseen. Viisi päivää kummankin kaupungin ruokalistahinnoilla kattaa kaksikymmentä ateriaa lentokenttäpäivän lounas mukaan lukien. Ota eväät tai korvaa kyseinen hinta terminaalin hinnalla.",
-    "La Fortunan Rain Forest Cafén 3 500 ₡:n lounascasadoon kuuluu juoma klo 11–14. Edullisimpaan päiväbudjettiin lisätään tavallinen casado (5 000 ₡) ja kaksi vettä (1 000 ₡ kappale). Keskivaihtoehdossa ovat tavallinen casado, kanariisi, vesi ja minttulimonadi. Kalliimmassa kanariisin lisäksi tulevat äyriäisriisi ja kaksi minttulimonadia. Kahvilan 10 %:n palvelumaksulla hinnaksi tulee 11 550, 14 850 tai 17 435 ₡ henkeä ja päivää kohti.",
-    "Parrillero Monteverdessä edullisin vaihtoehto sisältää kanasalaatin, kasvisvoileivän ja kaksi virvoitusjuomaa. Keskivaihtoehdossa ovat voileipä, grillattu meribassi, virvoitusjuoma ja veteen tehty hedelmämehu. Mukavuusvaihtoehdossa ovat kana sienikastikkeessa, meribassi katkaravuilla, mehu ja viinilasillinen. Ruokalistan hinnat sisältävät myyntiveron. Varaa lisäksi 10 % palvelumaksuun, kunnes näet laskun. Päivähinta on 19 250, 23 320 tai 34 705 ₡ henkeä ja päivää kohti. Taulukon vaihtokurssi on 440,18 ₡ dollarilta eli Banco Generalin julkaisema keskuspankin ostokurssi 29. marraskuuta. Käteis- tai korttikurssisi voi poiketa siitä."
+    "Edullinen hotelli kussakin kohteessa, casadot sodissa ja paikallisissa ravintoloissa sekä omatoimiset puistokäynnit."
+   ],
+   "bullets": [
+    "**Huoneet, noin US$710.** Yksi yö Hotel Cactsissa Paseo Colónin pohjoispuolella (noin US$91, aamiainen mainittu), kolme San Bosco Innissä La Fortunan keskustassa (noin US$87), kaksi Pensión Santa Elenassa Banco Nacionalin vieressä (noin US$57, aamiainen sisältyy) ja kolme Hotel Las Tres Banderasissa Manuel Antonioon vievän tien varrella (noin US$80).",
+    "**Ruoka, noin US$750.** Kummallekin: päivänä 1 aikainen illallinen Nuestra Tierrassa Plaza de la Democracian edessä, kalaceviche (₡5 700) ja puoli annosta pataconeja, yhteensä noin ₡9 400 veroineen ja palvelumaksuineen. La Fortunassa noin ₡9 350 päivässä: Rain Forest Cafén lounas-casado (₡3 500 juoman kanssa, klo 11.00-14.00, plus palvelumaksu) ja La Casona Los Rodríguezin casado tradicional (₡5 500 hedelmäjuoman kanssa, vero ja palvelumaksu sisältyvät). Santa Elenassa noin ₡32 400 kahdelta päivältä: patacones ja hedelmäsmoothie Monteverde Brewing Companyssa, Parrilleron kanasalaatti, casado (₡5 500) suojelualueen portin viereisessä Selvaverde-ravintolassa ja panimoravintolan sabich-leipä. Manuel Antoniossa noin ₡19 900 päivässä: kanacasado (₡4 500) ja hedelmäjuoma Mimosíticossa, sitten mustapapukeitto ja kalaceviche (₡5 600) Ronny's Placessa. Lisäksi La Fortunassa ja Manuel Antoniossa ostetut aamiaiset.",
+    "**Liikkuminen, noin US$710.** Easy Riden auto lentokentältä (US$49), Volcano Travel La Fortunaan (US$44 per henkilö), taksit Místicolle ja takaisin (noin ₡34 800), kaksi taksia Arenalin puiston sisäänkäynnille ja takaisin (noin ₡33 100), vesiputouksen taksit (noin US$20), kuumien lähteiden taksit (noin ₡8 400), Green Road järven yli (US$45 per henkilö), Santa Elenan suojelualueen taksit (noin ₡12 200), Easy Ride Manuel Antonioon (US$69 per henkilö), puistobussi (₡420 kerta) ja Easy Ride takaisin SJO:lle (US$59 per henkilö).",
+    "**Nähtävyydet, noin US$310.** Kummallekin: Arenalin tulivuoren kansallispuisto (US$16,95 arvonlisäveroineen), Místicon omatoimiset riippusillat iltapäivällä (US$28 plus 13 % vero), La Fortunan vesiputous (US$20), Paradise Hot Springsin perinteinen päiväpassi (US$47, pyyhe ja kaappi sisältyvät), Santa Elenan suojelualueen omatoiminen sisäänpääsy (₡10 000) ja Manuel Antonion kansallispuisto (US$18,08).",
+    "**eSIMit, noin US$40.** Sailyn 3 gigatavun, 30 päivän Costa Rica -paketti, US$18,99 per henkilö.",
+    "**Varaus, noin US$180.**"
    ]
   },
   {
-   "title": "SJO:lta hotelleihin ja takaisin",
+   "title": "Keskitaso: noin US$3 730 kahdelle",
    "paragraphs": [
-    "Varaa Volcano Travelin kuljetus SJO:lta La Fortunaan alkaen 44 USD aikuiselta. Lentokenttänoudot ovat klo 09.00 ja 14.30, ja tapaamispaikalle pitää saapua 15 minuuttia etukäteen. Valitse iltapäivän nouto vain, jos ehdit saapumismuodollisuuksien läpi. Joulukuun 8. päivän budjetissa on Green Roadin aamuhinta 45 USD henkeä kohti pakollisine maksuineen. Klo 08.00 lähtevä pikkubussi–vene–pikkubussi-yhteys kestää noin 3½–4 tuntia. Klo 14.00 lähtö maksaa 50 USD. Varmista, että molemmat hotellit kuuluvat hintaan sisältyville alueille.",
-    "Joulukuun 13. päivän paluuseen SJO:lle budjetissa on Easy Riden klo 08.00 lähtö Monteverden alueelta hintaan 65 USD paikalta. Varaa maantielle noin neljä tuntia ja tarkista molempien kuljetusten saatavuus ennen lentojen varaamista. Valitse myöhäinen kansainvälinen lento ja jätä aikaa ruuhkiin ja lähtöselvitykseen. Jos lentosi lähtee aikaisin, vaihda viimeinen yö Santa Elenassa yöhön SJO:n lähellä ja laske huoneen ja kyydin hinnat uudelleen. Kolme kaupunkien välistä matkaa maksaa yhteensä alkaen 154 USD matkailijalta. Lisälaukut, myöhästyminen noudosta ja syrjäiset osoitteet voivat nostaa hintaa.",
-    "Taulukossa on parille ateria- ja asiointimatkoja varten 30 mittarikilometriä tavallisella punaisella sedanilla koko oleskelun ajalle. ARESEPin taksa on 870 ₡ ensimmäiseltä ja 870 ₡ jokaiselta seuraavalta kilometriltä eli yhteensä 26 100 ₡ ilman odotusaikaa. Mittarilukema riippuu reitistä ja viivästyksistä."
+    "Keskitason hotelli kussakin kohteessa, istumaillalliset kalaa ja merenelävää sekä opastettu yökävely Bajo del Tigressä."
+   ],
+   "bullets": [
+    "**Huoneet, noin US$1 430.** Yksi yö Parque del Lago Boutique Hotelissa Avenida 2:lla (noin US$143, aamiainen mainittu), kolme Hotel Arenal Rabferissä Calle 468:lla La Fortunassa (noin US$115, aamiainen sisältyy), kaksi Arco Iris Lodgessa Santa Elenassa (US$176 Standard-huoneesta aamiaisen ja veron kanssa) ja kolme Hotel Costa Verdessä (Efficiency-huone hintaan US$174 plus 13 % vero, US$196,62).",
+    "**Ruoka, noin US$910.** Kummallekin: kalafile a la Calipso Nuestra Tierrassa päivänä 1 (₡15 900 ennen veroa ja palvelumaksua). La Fortunassa noin ₡18 000 päivässä: La Casonan casado, sitten meribassia ja katkarapuja (₡9 500) ja minttulimonadi Rain Forest Cafessa, paitsi päivänä 4, jolloin illallinen sisältyy kuumien lähteiden passiin. Santa Elenassa noin ₡40 200 kahdelta päivältä: panimoravintolan voileipä ja hampurilainen tuopin kera, Parrilleron valkosipulimeribassi (₡8 900) ja Selvaverden casado. Manuel Antoniossa noin ₡24 100 päivässä: katkarapuriisi (₡7 250) Mimosíticossa ja grillattu tonnikala (₡10 500) Ronny's Placessa, sekä aamiainen Mimosíticossa.",
+    "**Liikkuminen, noin US$680.** Kuten edullisella tasolla, mutta Parque del Lagon ilmainen lentokenttäkuljetus, joka varataan 36 tuntia etukäteen, korvaa auton; lisäksi Bajo del Tigren hotellikuljetus yökävelylle (US$8 per henkilö).",
+    "**Nähtävyydet, noin US$450.** Edullisen tason puistoliput kummallekin, mutta perinteisen passin sijaan Paradisen päiväpassi lounaan tai illallisen kanssa (US$81), sekä opastettu yökävely Bajo del Tigressä (US$30 plus 13 % vero).",
+    "**eSIMit, noin US$50.** Sailyn 5 gigatavun paketti, US$26,99 per henkilö.",
+    "**Varaus, noin US$210.**"
    ]
   },
   {
-   "title": "Kaksi metsäretkeä ja mobiilidata",
+   "title": "Ylellinen: noin US$6 140 kahdelle",
    "paragraphs": [
-    "Arenal Ecological Parkissa 65 USD henkeä kohti kattaa kahden tunnin opastetun ryhmäkävelyn ja edestakaisen kuljetuksen vyöhykkeen 1 hotelleista. Anna hotellin nimi järjestäjälle ennen varaamista. Yksityispuistolla on oma lippunsa. Julkinen Arenalin tulivuoren kansallispuisto veloittaa erikseen 15 USD ja 13 % arvonlisäveroa eli 16,95 USD maassa asumattomalta aikuiselta.",
-    "Monteverden El Tigren Big Hike on 8 km:n omatoiminen vesiputouskävely ilman lounasta. Se maksaa 33 USD aikuiselta sekä veron. Erillinen edestakainen hotellikuljetus Monteverden ja Santa Elenan alueelta maksaa 12 USD henkilöltä. Varaa vaellus ensin ja järjestä sitten kuljetus. Britannia ja Ranska neuvovat kulkemaan sademetsässä kokeneen, hyväksytyn oppaan kanssa. El Tigren lisäopas maksaa 40 USD henkeä kohti, eikä se sisälly tähän. Budjetissa on veroa varten 4,29 USD lippua kohti eli 13 %:n arvio ennen maksuvaihetta. Tällöin molemmat puistot kuljetuksineen maksavat 114,29 USD henkeä kohti. Lisäsuojelualueet, kuumat lähteet ja yksityisoppaat maksavat erikseen.",
-    "Kullekin matkailijalle on laskettu 30 päivän Costa Rican data-eSIM. Sailyn hinnat ovat 18,99 USD / 3 Gt, 26,99 USD / 5 Gt ja 36,99 USD / 10 Gt. Tarkista, että puhelimesi tukee eSIMiä ja matka alkaa palveluntarjoajan sallimalla aktivointijaksolla.",
-    "Keskihintainen päivä kahdelle La Fortunassa maksaa noin 380 USD ilman vararahaa. Superior-huone aamiaisineen maksaa 180,80 USD, lounas, illallinen ja juomat yhteensä 29 700 ₡ (noin 67 USD) ja opastettu käynti Arenal Ecological Parkissa noutoineen palvelualueen hotellista 130 USD kahdelta. Mahdollinen erillinen taksi illalliselle maksetaan paikallismatkojen määrärahasta."
+    "Ylempi hotelli kussakin kohteessa, pidemmät illalliset, opastettu pilvimetsäkävely ja yökävely. Huoneet ovat yli puolet laskusta."
+   ],
+   "bullets": [
+    "**Huoneet, noin US$3 180.** Yksi yö Hotel Grano de Orossa Calle 30:llä (noin US$212), kolme Arenal Manoa Resort & Hot Springsissä, 7 km:n päässä La Fortunasta tulivuorta kohti (noin US$420, aamiaisbuffet mainittu), kaksi Hotel & Spa Poco a Pocossa Santa Elenassa (noin US$256, aamiainen mainittu) ja kolme Sí Como No Resort & Wildlife Refugessa Manuel Antonion tien varrella (noin US$397).",
+    "**Ruoka, noin US$1 530.** Kummallekin: kolmen cevichen maistelu ja kalafile a la Pacífica Nuestra Tierrassa (₡24 150 ennen veroa ja palvelumaksua) sekä aamiainen Francossa päivänä 2. La Fortunassa noin ₡29 400 päivässä: katkarapuriisi (₡6 200) Rain Forest Cafessa, sitten banaaninlehdessä paistettu snook (₡17 900) ja olut Don Rufinossa. Santa Elenassa noin ₡62 100 kahdelta päivältä: Parrilleron meribassi katkarapujen kera (₡13 500) ja tonnikalapihvi (₡16 900) lasillisen viiniä kanssa, salaatti ja tuoppi panimoravintolassa sekä Selvaverden casado. Manuel Antoniossa noin ₡39 500 päivässä: ceviche ja valkosipulikala Mimosíticossa, sitten kokonaisena paistettu punasnapperi (₡12 500) ja tonnikalaceviche Ronny's Placessa, sekä aamiainen Mimosíticossa.",
+    "**Liikkuminen, noin US$760.** Kuten edullisella tasolla, ilman kuumien lähteiden takseja, mutta Bajo del Tigren kuljetuksen kanssa. Arenal Manoalta taksimatkat alkavat 7 km:n päästä: noin 12 km suuntaansa puiston sisäänkäynnille (₡20 900 yhteensä), noin 13 km suuntaansa Místicolle (₡22 600 yhteensä), vesiputouksen hinta plus 7 km suuntaansa sekä taksi suuntaansa illalliselle kaupunkiin kolmena iltana (noin ₡36 500).",
+    "**Nähtävyydet, noin US$330.** Edullisen tason puistoliput ja yökävely, mutta omatoimisen sisäänpääsyn sijaan Santa Elenan suojelualueen 2½ tunnin opastettu luontokävely (₡20 000 per henkilö). Kuumat lähteet ovat Arenal Manoan omat altaat, jotka ovat vieraiden käytössä.",
+    "**eSIMit, noin US$70.** Sailyn 10 gigatavun paketti, US$36,99 per henkilö.",
+    "**Varaus, noin US$270.**"
    ]
   },
   {
-   "title": "Menopaluulento Lontoosta",
+   "title": "Yksi päivä kullakin tasolla",
    "paragraphs": [
-    "Iberia ilmoitti Lontoo–San José (SJO) -menopaluun hinnaksi alkaen 657 GBP henkeä kohti 12. huhtikuuta – 5. toukokuuta 2027 eli 23 yön matkalle. Joulukuun keskihintaisen matkan kustannukset ilman lentoja ovat noin 1 470 GBP henkilöltä EKP:n 27. marraskuuta ilmoittamilla viitekursseilla 1,0957 USD ja 0,83504 GBP eurolta. Lisää omien matkapäiviesi lentohinta.",
-    "Hae 3.–13. joulukuuta molemmille matkustajille yhdessä ja sovita matkatavarat, lopullinen hinta ja ajat yhteiskuljetuksiin. Näille kymmenelle yölle ei ole vielä vahvistettua joulukuun lentohintaa. [Seitsemän päivän](costa-rica/costa-rica-7-days) ja [kymmenen päivän](costa-rica/costa-rica-10-days) reiteillä on eri yöpymispaikat ja omat osittaiset hintalaskelmansa."
+    "Päivä 8 on Manuel Antonion päivä: aamiainen, bussi puistoon ja takaisin, puiston lippu, lounas ja illallinen. Kustannukset ovat henkilöltä ja sisältävät puolet kyseisen yön huoneesta."
+   ],
+   "bullets": [
+    "**Edullinen, noin US$125.** Aamiainen Mimosíticossa (noin ₡5 100), bussi (₡840), lippu (US$18,08) sekä Mimosíticon ja Ronny's Placen ateriat (noin ₡19 900) tekevät noin US$77, varauksen kanssa US$85, plus puolet Las Tres Banderasin huoneesta (US$40).",
+    "**Keskitaso, noin US$195.** Sama aamiainen, bussi ja lippu sekä katkarapuriisi ja grillattu tonnikala (noin ₡24 100) tekevät noin US$86, varauksen kanssa US$95, plus puolet Costa Verden huoneesta (US$98).",
+    "**Ylellinen, noin US$330.** Sama aamiainen, bussi ja lippu sekä ceviche, valkosipulikala ja kokonainen snapperi (noin ₡39 500) tekevät noin US$121, varauksen kanssa US$134, plus puolet Sí Como No -huoneesta (US$199)."
+   ]
+  },
+  {
+   "title": "Lennot, loppusumma lennon kanssa ja seitsemän päivän matka",
+   "paragraphs": [
+    "Lontoosta British Airways lentää suoraan Heathrow'lta San Joséhon (SJO) noin 11½ tunnissa, ja muut lentoyhtiöt yhdistävät vaihtolentojen kautta. KAYAKin Lontoo-San José-sivu ilmoittaa meno-paluulennon tyypilliseksi hinnaksi £674-918, joten varaa **noin £650-900 henkilöltä**. Loppusummiin lisättynä kymmenen päivän matka tulee maksamaan:",
+    "| Taso | Henkilöltä, £ | Kahdelle, £ |\n|---|---:|---:|\n| Edullinen | 1 680-1 930 | 3 370-3 870 |\n| Keskitaso | 2 080-2 330 | 4 150-4 650 |\n| Ylellinen | 3 000-3 250 | 6 000-6 500 |",
+    "Lähtövero US$29 sisältyy useimpiin lentolippuihin; jos omassasi lukee, ettei se sisälly, maksa se lentokentällä käteisellä tai kortilla. Varaa kotimatkan lento iltapäivän loppuun tai illaksi: klo 7.30 lähtevä shuttle Manuel Antoniosta saapuu noin klo 11.00 ennen mahdollisia tieviivytyksiä.",
+    "[Seitsemän päivän matkaohjelmamme](costa-rica/costa-rica-7-days) pitää mukana San Josén, La Fortunan ja Santa Elenan ja palaa SJO:lle Monteverdesta päivänä 7 Easy Riden shuttlella klo 8.00 (US$65 henkilöltä, noin neljä tuntia). Samalla tavalla hinnoiteltuna, samoilla hotelleilla, aterioilla ja lipuilla mutta ilman kolmea yötä Manuel Antoniossa, se maksaa noin **US$950, US$1 260 tai US$2 050 henkilöltä** kahdelle huonetta jakavalle, ennen lentoa."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Onko tämä kymmenen päivän reitin budjetti?",
-   "a": "Kymmenen päivän reitillä on yhdeksän hotelliyötä ja mukana Manuel Antonio. Tässä budjetissa on kymmenen yötä kahdessa kaupungissa, viisi kummassakin."
+   "q": "Paljonko kymmenen päivän matka Costa Ricaan maksaa?",
+   "a": "Arenalin, Monteverden ja Manuel Antonion reitillä kahdelle huonetta jakavalle noin US$1 350 henkilöltä edullisella tasolla (£1 030), US$1 860 keskitasolla (£1 430) tai US$3 070 ylellisellä tasolla (£2 350), sisältäen yhdeksän hotelliyötä, kaikki ateriat, shuttlet, taksit ja puistojen liput. Lontoon meno-paluulento lisää noin £650-900 henkilöltä."
   },
   {
-   "q": "Sisältävätkö hotellisummat aamiaisen ja veron?",
-   "a": "Kyllä. La Fortunan summiin on lisätty 13 %, ja Santa Elenan hinnoissa se on valmiina. Kummassakin majapaikassa aamiainen sisältyy hintaan."
+   "q": "Paljonko pitäisi budjetoida päivässä Costa Ricassa?",
+   "a": "Tällä reitillä noin US$130 henkilöltä päivässä edullisella tasolla, US$190 keskitasolla ja US$310 ylellisellä tasolla huoneen kanssa tai US$100, US$110 ja US$150 ilman sitä, keskiarvona kymmenen päivän ajalta."
   },
   {
-   "q": "Kattaako metsäbudjetti auton tai oppaan joka päivälle?",
-   "a": "Se kattaa kaksi retkeä, yhden opastetun vaelluksen ja yhden omatoimikävelyn mainittuine paikalliskuljetuksineen. Laske lisäretkille omat hinnat."
+   "q": "Paljonko shuttlet maksavat?",
+   "a": "US$217 henkilöltä neljältä osuudelta: Volcano Travel La Fortunaan (alk. US$44), Green Roadin järviylitys (US$45 klo 8.00, US$50 klo 14.00), Easy Ride Monteverdestä Manuel Antonioon (US$69) ja Easy Ride takaisin SJO:lle (US$59). [Liikenneopas](costa-rica/transport-costa-rica) vertailee niitä bussiin ja vuokra-autoon."
   },
   {
-   "q": "Minkä lentohinnan lisään?",
-   "a": "Käytä SJO:n menopaluuhintaa ajankohdalle, jolloin ehdit molempiin yhteiskuljetuksiin. Lontoon keväthinta koskee pidempää matkaa ja toimii vertailuna."
+   "q": "Paljonko kansallispuistot maksavat?",
+   "a": "Arenalin tulivuoren kansallispuisto veloittaa ulkomailla asuvalta aikuiselta US$15 plus 13 % arvonlisävero, eli US$16,95, kortilla sisäänkäynnillä. Manuel Antonio maksaa ulkomaalaiselta aikuiselta US$18,08, ja liput varataan verkossa SINACin kautta; puisto on suljettu tiistaisin. La Fortunan vesiputous, jota paikallinen yhdistys hallinnoi, veloittaa ulkomaalaisilta vierailijoilta US$20."
+  },
+  {
+   "q": "Onko seitsemän päivän matka paljon halvempi?",
+   "a": "Kyllä. Ilman kolmea yötä Manuel Antoniossa ja paluulla Monteverdesta SJO:lle päivänä 7 se maksaa noin US$950 henkilöltä edullisella tasolla, US$1 260 keskitasolla tai US$2 050 ylellisellä tasolla, kahdelle huonetta jakavalle."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "La Fortuna",
-   "note": "Viisi yötä 3.–8. joulukuuta. Kaikissa kolmessa hintaluokassa on sama Superior-huone ja aamiainen."
+   "name": "San José",
+   "note": "Yö 1, keskustan länsipuolella, klo 8.00 lähtevää shuttlea varten La Fortunaan.",
+   "hotels": [
+    {
+     "note": "Edullisen tason yö San Joséssa, aamiainen mainittu.",
+     "rate": "Noin US$91 yöltä KAYAKissa (tämän hotellin keskimääräinen arki-iltahinta), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskitason yö San Joséssa, La Sabanan puiston lähellä.",
+     "rate": "Noin US$143 yöltä KAYAKissa (tämän hotellin keskimääräinen arki-iltahinta), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Ylellisen tason yö San Joséssa, entisöidyssä talossa, jossa on oma ravintola.",
+     "rate": "Noin US$212 yöltä KAYAKissa (tämän hotellin keskimääräinen arki-iltahinta), 2. joulukuuta 2026"
+    }
+   ]
   },
   {
-   "name": "Santa Elena",
-   "note": "Viisi yötä 8.–13. joulukuuta. Standard- ja Superior-huoneiden sekä Honeymoon Cabinin hintoihin sisältyvät aamiainen ja vero."
+   "name": "La Fortuna",
+   "note": "Yöt 2-4, Arenalin puistoa ja vesiputousta varten.",
+   "hotels": [
+    {
+     "note": "Edullisen tason kolme yötä kaupungin keskustassa.",
+     "rate": "Noin US$87 yöltä KAYAKissa (tämän hotellin keskimääräinen arki-iltahinta), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskitason kolme yötä kaupungissa, aamiainen sisältyy.",
+     "rate": "Noin US$115 yöltä KAYAKissa (tämän hotellin keskimääräinen arki-iltahinta), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Ylellisen tason kolme yötä, kuumat lähteet ja näkymät tulivuorelle.",
+     "rate": "Noin US$420 yöltä KAYAKissa (tämän hotellin keskimääräinen arki-iltahinta), 2. joulukuuta 2026"
+    }
+   ]
+  },
+  {
+   "name": "Santa Elena (Monteverde)",
+   "note": "Yöt 5-6, pilvimetsässä vietettävää aamua ja yökävelyä varten.",
+   "hotels": [
+    {
+     "note": "Edullisen tason kaksi yötä kaupungin keskustassa, aamiainen sisältyy.",
+     "rate": "Noin US$57 yöltä KAYAKissa (tämän hotellin keskimääräinen arki-iltahinta), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskitason kaksi yötä puutarhoissa korttelin päässä pääkadulta.",
+     "rate": "US$176 yöltä kahdelle Standard-huoneesta korkealla kaudella (US$166 matalalla kaudella), aamiainen ja 13 %:n vero sisältyvät, hotellin omilla sivuilla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Ylellisen tason kaksi yötä, kylpylä ja buffet-aamiainen.",
+     "rate": "Noin US$256 yöltä KAYAKissa (tämän hotellin keskimääräinen arki-iltahinta), 2. joulukuuta 2026"
+    }
+   ]
+  },
+  {
+   "name": "Manuel Antonio",
+   "note": "Yöt 7-9, kansallispuistoa ja rantaa varten.",
+   "hotels": [
+    {
+     "note": "Edullisen tason kolme yötä mäkitien varrella, uima-allas.",
+     "rate": "Noin US$80 yöltä KAYAKissa (tämän hotellin keskimääräinen arki-iltahinta), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskitason kolme yötä, huoneena keittiöllä varustettu Efficiency-huone.",
+     "rate": "US$174 plus 13 % vero yöltä Efficiency-huoneesta 3. tammikuuta-30. huhtikuuta 2027 (US$128 plus vero 24. joulukuuta 2026 asti), hotellin omilla sivuilla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Ylellisen tason kolme yötä, kukkulalla puiston yläpuolella.",
+     "rate": "Noin US$397 yöltä KAYAKissa (tämän hotellin keskimääräinen arki-iltahinta), 2. joulukuuta 2026"
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Hotel Magic Mountain · suora varaus kahdelle",
-   "supports": "Superior-huoneen tarjoushinnat 3.–8. joulukuuta, aamiainen, peruutusehdot ja 13 %:n myyntivero."
-  },
-  {
    "label": "Arco Iris Lodge · huonehinnat",
-   "supports": "Sesongin hinnat kahdelle Standard- ja Superior-huoneissa sekä Honeymoon Cabinissa aamiaisineen ja veroineen."
+   "supports": "Standard-huoneen korkean kauden hinta kahdelle, hintoihin sisältyy 13 %:n vero."
   },
   {
    "label": "Rain Forest Café · La Fortunan ruokalista",
-   "supports": "Lounas- ja illallisannokset, juomat ja eritelty palvelumaksu."
+   "supports": "Aamiaiset, lounas-casado juomalla, riisi- ja kala-annokset, juomat; 10 %:n palvelumaksu ei sisälly."
   },
   {
    "label": "Parrillero Monteverde · ravintolan ruokalista",
-   "supports": "Salaatti, voileipä, liha- ja kalaruoat, juomat sekä hintaan sisältyvä myyntivero."
+   "supports": "Salaatit, kala- ja tonnikala-annokset, hedelmäjuomat, virvoitusjuomat ja viini, myyntivero sisältyy."
   },
   {
-   "label": "Volcano Travel · SJO:lta La Fortunaan",
-   "supports": "Yhteiskuljetusten lähtöajat, aikuisen lähtöhinta ja noutoehdot."
+   "label": "Volcano Travel · SJO - La Fortuna",
+   "supports": "Yhteiskuljetusten lähdöt San Josén keskustasta ja SJO:lta, aikuisen hinta alk. US$44, matka-aika ja matkatavaraoikeus."
   },
   {
-   "label": "Green Road · Arenaljärven ylitys",
-   "supports": "Aamun ja iltapäivän yhteiskuljetusten yksikköhinnat, kesto, hotellivyöhykkeet ja pakolliset maksut."
+   "label": "Green Road · Arenal-järven ylitys",
+   "supports": "Yhteiskuljetuksen hinnat henkilöltä klo 8.00 ja klo 14.00 lähtöihin, matka-aika ja hintaan sisältyvät pakolliset maksut."
   },
   {
-   "label": "Easy Ride · lähdöt Monteverdestä",
-   "supports": "Lähtö Santa Elenasta SJO:lle, hinnan yksikkö ja arvioitu matka-aika."
+   "label": "Easy Ride · Monteverdestä",
+   "supports": "Monteverde - Manuel Antonio ja SJO: lähdöt, hinnat ja matka-ajat."
   },
   {
-   "label": "ARESEP · tavalliset taksitaksat",
-   "supports": "Tavallisen sedanin lähtö-, kilometri- ja odotustaksat 27. lokakuuta 2026 alkaen."
-  },
-  {
-   "label": "Arenal Ecological Park · pääsymaksu ja opastettu kävely",
-   "supports": "Opastetun kävelyn sisältö, vero ja kuljetusvyöhyke."
-  },
-  {
-   "label": "El Tigre Waterfalls · vaellukset ja hotellikuljetus",
-   "supports": "Big Hiken pohjahinta veroineen eriteltynä, pituus, ateriat ja ulkopuolinen hotellikuljetus."
+   "label": "ARESEP · tavallisten taksien hinnat",
+   "supports": "Punaiset sedan-taksit: ₡870 perusmaksu ja ₡870 kilometriltä, voimassa 27. lokakuuta 2026 alkaen; mittari on enimmäishinta."
   },
   {
    "label": "Saily · Costa Rican eSIM-paketit",
-   "supports": "30 päivän datamäärät ja hinnat."
+   "supports": "30 päivän datapaketit Costa Ricaan ja niiden hinnat."
   },
   {
-   "label": "Banco General · historiallinen valuuttataulukko",
-   "supports": "BCCR:n viitteellinen ostokurssi 29. marraskuuta 2026."
+   "label": "Banco General · historiallinen valuuttakurssitaulukko",
+   "supports": "BCCR:n viiteostokurssi 1. joulukuuta 2026."
   },
   {
-   "label": "Euroopan keskuspankki · 27. marraskuuta julkaistut viitekurssit",
-   "supports": "GBP ja USD euroa kohti 27. marraskuuta 2026."
+   "label": "Costa Rican matkailulautakunta · Arenalin matkasuunnittelu",
+   "supports": "Arenalin tulivuoren kansallispuiston ulkomailla asuvan aikuisen maksu ennen arvonlisäveroa ja aukioloajat."
   },
   {
-   "label": "Iberia · Lontoosta Costa Rican San Joséen",
-   "supports": "Ilmoitettu SJO:n menopaluuhinta ja siihen liittyvät kevään matkapäivät."
+   "label": "Euroopan keskuspankki · euron viitekurssit",
+   "supports": "USD ja GBP euroa kohti 1. joulukuuta 2026."
   },
   {
-   "label": "Costa Rican matkailuvirasto · Arenalin matkan suunnittelu",
-   "supports": "Erillisen kansallispuiston aikuisten maksu ilman arvonlisäveroa."
+   "label": "Hotel Costa Verde · Efficiency-huone",
+   "supports": "Efficiency-huone: kaksi parisänkyä, keittiö sekä kausihinnat vuosille 2026 ja 2027 plus 13 %."
   },
   {
-   "label": "Ministerio de Hacienda · matkailun arvonlisävero",
-   "supports": "Rekisteröityjen matkailupalvelujen arvonlisävero 13 % heinäkuusta 2023 alkaen."
+   "label": "KAYAK · Hotel Cacts",
+   "supports": "Keskimääräinen arki-iltahinta, osoite Paseo Colónin pohjoispuolella ja ilmainen aamiainen."
   },
   {
-   "label": "Britannian ulkoministeriö · Costa Rican turvallisuus",
-   "supports": "Viidakkoon meneminen kokeneen paikallisoppaan kanssa."
+   "label": "KAYAK · Parque del Lago Boutique Hotel",
+   "supports": "Keskimääräinen arki-iltahinta, osoite ja ilmainen aamiainen."
   },
   {
-   "label": "Ranskan ulkoministeriö · Costa Rican turvallisuusohjeet",
-   "supports": "Hyväksytty opas sademetsä- ja tulivuoriretkille."
+   "label": "KAYAK · Hotel Grano de Oro",
+   "supports": "Keskimääräinen arki-iltahinta ja osoite."
+  },
+  {
+   "label": "KAYAK · San Bosco Inn",
+   "supports": "Keskimääräinen arki-iltahinta ja osoite Banco Nacionalin pohjoispuolella."
+  },
+  {
+   "label": "KAYAK · Hotel Arenal Rabfer",
+   "supports": "Keskimääräinen arki-iltahinta."
+  },
+  {
+   "label": "KAYAK · Arenal Manoa Resort & Hot Springs",
+   "supports": "Keskimääräinen arki-iltahinta, ilmainen aamiaisbuffet ja sijainti 7 km:n päässä La Fortunasta."
+  },
+  {
+   "label": "KAYAK · Pensión Santa Elena",
+   "supports": "Keskimääräinen arki-iltahinta."
+  },
+  {
+   "label": "KAYAK · Hotel & Spa Poco a Poco",
+   "supports": "Keskimääräinen arki-iltahinta, ilmainen buffet-aamiainen ja osoite Ranarion itäpuolella."
+  },
+  {
+   "label": "KAYAK · Hotel Las Tres Banderas",
+   "supports": "Keskimääräinen arki-iltahinta ja osoite Manuel Antonioon vievän tien varrella."
+  },
+  {
+   "label": "KAYAK · Sí Como No Resort & Wildlife Refuge",
+   "supports": "Keskimääräinen arki-iltahinta ja osoite 4 km:n päässä puistoon vievällä tiellä."
+  },
+  {
+   "label": "KAYAK · Lontoo - San José -lennot",
+   "supports": "Meno-paluulennon tyypillinen hintahaarukka (£674-918 luettuna 2. joulukuuta 2026), British Airwaysin suorat lennot Heathrow'lta ja niiden kesto sekä vaihtolentoja tarjoavat lentoyhtiöt."
+  },
+  {
+   "label": "Costa Rican matkailulautakunta · Pohjoisten tasankojen opas",
+   "supports": "Tie 142 17 km:n matkan ja 2 km:n risteys Arenalin puiston sisäänkäynnille."
+  },
+  {
+   "label": "ADIFORT · La Fortunan vesiputouksen kysymykset",
+   "supports": "Ulkomaalaisten vierailijoiden maksu ja taksin hinta vesiputoukselle."
+  },
+  {
+   "label": "Costa Rican matkailulautakunta · Santa Elenan suojelualue",
+   "supports": "Etäisyys Santa Elenan kaupungista."
+  },
+  {
+   "label": "Reserva Bosque Nuboso Santa Elena · maksut",
+   "supports": "Omatoimisen ja opastetun käynnin aikuisten maksut vuonna 2026."
+  },
+  {
+   "label": "Reserva Santa Elena · Selvaverde-ravintola",
+   "supports": "Casadon ja hedelmäsmoothien hinnat sekä aukioloajat."
+  },
+  {
+   "label": "Monteverde Conservation League · Bajo del Tigre",
+   "supports": "Yökävelyn maksu ennen veroa, kahden hengen vähimmäisryhmäkoko ja hotellikuljetuksen hinta."
+  },
+  {
+   "label": "Monteverde Cloud Forest Preserve · käynnit",
+   "supports": "Aikaan sidotut käynnit vierailijakeskuksesta."
+  },
+  {
+   "label": "Easy Ride · Manuel Antonio - SJO",
+   "supports": "Lähdöt, hinta ja matka-aika SJO:lle."
+  },
+  {
+   "label": "La Casona Los Rodríguez · ruokalista",
+   "supports": "Casado hedelmäjuoman kanssa; hinnat sisältävät arvonlisäveron ja palvelumaksun."
+  },
+  {
+   "label": "Don Rufino · ruokalista",
+   "supports": "Pääruoat ja olut, palvelumaksu ja vero sisältyvät."
+  },
+  {
+   "label": "Monteverde Brewing Company · ruokalista",
+   "supports": "Patacones, voileivät, salaatit, hampurilaiset, smoothiet ja olut, verot sisältyvät."
+  },
+  {
+   "label": "Mimosítico · ruokalista",
+   "supports": "Aamiaiset, casadot, katkarapuriisi, ceviche, kala ja juomat, verot eivät sisälly."
+  },
+  {
+   "label": "Ronny's Place · ruokalista",
+   "supports": "Keitot, cevichet, grillattu tonnikala ja kokonainen snapperi, plus 13 %:n vero ja 10 %:n palvelumaksu."
+  },
+  {
+   "label": "Nuestra Tierra · ruokalista",
+   "supports": "Cevichet, patacones ja kala-annokset, hinnat ennen veroja."
+  },
+  {
+   "label": "Franco · ruokalista",
+   "supports": "Desayuno típicon hinta ja Nunciaturan toimipiste."
+  },
+  {
+   "label": "Costa Rican matkailulautakunta · matkavinkit",
+   "supports": "13 %:n arvonlisävero ja 10 %:n palvelumaksu ravintoloissa; US$29:n lähtövero."
+  },
+  {
+   "label": "UK FCDO · maahantulovaatimukset",
+   "supports": "US$29:n lähtövero, yleensä sisältyy lippuun."
+  },
+  {
+   "label": "Costa Rican matkailulautakunta · Arenalin vierailijakysymykset",
+   "supports": "Liput puiston sisäänkäynnillä vain luotto- tai pankkikortilla."
+  },
+  {
+   "label": "Costa Rican oikeudellinen tietojärjestelmä · Manuel Antonion aukiolopäivät",
+   "supports": "Avoinna maanantaisin ja suljettu tiistaisin 1. huhtikuuta 2021 alkaen."
+  },
+  {
+   "label": "Easy Ride · SJO Airport Express",
+   "supports": "US$49 yhteen suuntaan enintään neljälle hengelle SJO:n ja San Josén hotellin välillä."
+  },
+  {
+   "label": "Costa Rican matkailulautakunta · Manuel Antonion kysymykset",
+   "supports": "Ulkomaalaisen aikuisen maksu ja liput vain verkosta."
+  },
+  {
+   "label": "Hotel Arenal Rabfer · sijainti ja huoneet",
+   "supports": "Osoite Calle 468:lla ja aamiainen kaikissa hinnoissa."
+  },
+  {
+   "label": "Pensión Santa Elena",
+   "supports": "Sijainti Banco Nacionalin vieressä ja aamiainen sisältyy."
+  },
+  {
+   "label": "ARESEP · säännellyt bussihinnat (avoimen datan rekisteri)",
+   "supports": "Reitti 653, Quepos - Playas de Manuel Antonio, tavallinen hinta ₡420, voimassa 28. lokakuuta 2026 alkaen."
+  },
+  {
+   "label": "Costa Rican matkailulautakunta · Arenalin tulivuoren kansallispuisto",
+   "supports": "Tie 142 17 km:n matkan, sitten 2 km puiston sisäänkäynnille."
+  },
+  {
+   "label": "Paradise Hot Springs · päiväpassit ja hinnat",
+   "supports": "Vuoden 2026 hinnat: Classic Day Pass US$47 aikuiselta, Day Pass + Meal US$81 (lounas kello 12.30 ja 15.30 välillä tai illallinen kello 17.30 ja 20.30 välillä Azaliassa), sisäänpääsy kello 11.00 ja 21.00 välillä, pyyhe ja kaappi sisältyvät. Nämä hinnat ovat voimassa 15. joulukuuta 2026 asti."
+  },
+  {
+   "label": "Paradise Hot Springs",
+   "supports": "Sijainti 4,8 km La Fortunan puiston luoteispuolella."
+  },
+  {
+   "label": "ARESEP · lentokenttätaksien hinnat",
+   "supports": "Lentokentän (oranssit) sedan-taksit: ₡750 perusmaksu ja ₡750 kilometriltä, voimassa 27. lokakuuta 2026 alkaen."
+  },
+  {
+   "label": "Parque del Lago Boutique Hotel",
+   "supports": "Ilmainen kuljetus SJO:lta hotellille kello 4.00 ja 22.00 välillä, varattava vähintään 36 tuntia ennen saapumista."
+  },
+  {
+   "label": "Arenal Manoa Hot Springs Resort · kuumat lähteet",
+   "supports": "Kaksi kuumien lähteiden aluetta lomakeskuksessa sen vieraille."
+  },
+  {
+   "label": "Místico Park · omatoiminen kävely",
+   "supports": "Omatoiminen kävely alk. US$28 plus verot iltapäivällä (US$32 aamulla); aikavälit 30 minuutin välein kello 6.00 ja 15.50 välillä; kuljetuspalvelu La Fortunan keskustaan ja lähihotelleihin."
+  },
+  {
+   "label": "Ministerio de Hacienda · arvonlisävero",
+   "supports": "13 %:n arvonlisäveron määrä, jota on käytetty Místicon veroineen hintaan."
   }
  ],
  "airport": {
-  "name": "Juan Santamarían kansainvälinen lentoasema",
-  "onward": "Käytä kuljetusyrityksesi tai hotellisi osoittamaa noutopaikkaa lentoasemalla."
+  "name": "Juan Santamaríán kansainvälinen lentokenttä",
+  "onward": "Easy Riden yksityisauto tai keskitasolla Parque del Lagon ilmainen kuljetus San Josén hotelleihin päivänä 1; Easy Riden yhteiskuljetus Manuel Antoniosta takaisin SJO:lle päivänä 10."
  },
  "photos": {
   "costa-rica-trip-cost-1": {
-   "alt": "Patsas kullatussa aulassa korkeiden, verhojen reunustamien oviaukkojen välissä",
-   "caption": "San Josén Teatro Nacionalin aula."
+   "alt": "Patsas kullatussa aulassa korkeiden, verhoin koristeltujen oviaukkojen välissä",
+   "caption": "Teatro Nacionalin aula San Josessa."
   },
   "costa-rica-trip-cost-2": {
-   "alt": "Museo del Jaden nimi kohokirjaimin museon ulkoseinässä",
-   "caption": "San Josén Museo del Jade."
+   "alt": "Koholla oleva Museo del Jade -teksti museon ulkoseinällä",
+   "caption": "Museo del Jade San Josessa."
   },
   "costa-rica-trip-cost-3": {
-   "alt": "Punaisia ja keltaisia jauhettuja mausteita astioissa näyteikkunan takana",
-   "caption": "Maustetiski San Josén Mercado Centralissa."
+   "alt": "Punaisia ja keltaisia jauhettuja mausteita sisältäviä laatikoita myymäläikkunan takana",
+   "caption": "Mausteosasto San Josén Mercado Centralissa."
   },
   "costa-rica-trip-cost-4": {
-   "alt": "Rivi tuulivoimaloita sumuisten kukkuloiden yllä Arenaljärvellä",
-   "caption": "Tuulivoimaloita harjanteella Arenaljärven lähellä."
+   "alt": "Rivi tuulivoimaloita sumuisten kukkuloiden yläpuolella Arenal-järvellä",
+   "caption": "Tuulivoimaloita harjanteella Arenal-järven lähellä."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

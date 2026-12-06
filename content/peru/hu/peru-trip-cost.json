@@ -1,197 +1,470 @@
 {
  "lang": "hu",
  "source": "peru-trip-cost",
- "sourceModifiedAt": "2026-11-29",
- "name": "Mennyibe kerül tíz nap Peruban?",
- "province": "Lima",
- "title": "Tíz nap Peruban: Lima és Arequipa költségei két főre",
- "description": "Három tíznapos költségterv Limára és Arequipára két fő által megosztott szobával, étkezésekkel, egy belföldi repüléssel, éjszakai busszal és két múzeumlátogatással.",
- "searchIntent": "Három tíznapos költségterv Limára és Arequipára két fő által megosztott szobával, étkezésekkel, egy belföldi repüléssel, éjszakai busszal és két múzeumlátogatással.",
- "intro": "Négy limai és négy arequipai szállodai éjszakával, valamint egy buszon töltött éjszakával két ember tíz napig utazhat anélkül, hogy két belföldi repülőjegyet kellene vennie fejenként. A három végösszeg közötti különbséget leginkább a szobaválasztás adja. A buszülés és a két fő belépő mindegyik árszinten nagyjából ugyanazt a döntést jelenti.",
- "answer": "Tíz napra két, egy szobán osztozó felnőtt fejenként körülbelül 2250 PEN-nel számolhat takarékos, 2750 PEN-nel középkategóriás és 3970 PEN-nel kényelmesebb utazásnál. Mindegyik végösszeg tartalmaz egy belföldi repülést, az éjszakai buszt és 10% tartalékot. Arequipából Limába az egyirányú buszjegy személyenként 132 PEN-től indul.",
- "duration": "10 nap (9 éjszaka): nyolc éj szállodában, egy a buszon",
- "base": "Négy szállodai éjszaka Limában és négy Arequipában",
- "season": "A rendes, ünnepi felár nélküli díjakból induljon ki. Az adott napokra elérhető ajánlatok módosítják a végösszeget.",
- "stayText": "Hasonlítsa össze a szobákat az útvonal nyolc szállodai éjszakájára: {places}.",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Mennyibe kerül tíz nap Peruban",
+ "province": "Cusco",
+ "title": "Mennyibe kerül tíz nap Peruban: Cusco és Machu Picchu két főre",
+ "description": "Három teljes költségterv tíz napra Limában, a Szent-völgyben, Machu Picchun és Cuscóban két főre: megnevezett szállodák, étkezések, repülőjegyek, vonatok és belépők.",
+ "searchIntent": "Három teljes költségterv tíz napra Limában, a Szent-völgyben, Machu Picchun és Cuscóban két főre: megnevezett szállodák, étkezések, repülőjegyek, vonatok és belépők.",
+ "intro": "Peru első tíz napja az [első utat bemutató kalauzunk](peru/first-trip-peru) Andok-útvonalán így telik: Limából Cuscóba repül, majd rögtön lemegy a Szent-völgybe. Két éjszaka Limában, kettő Ollantaytambóban, egy Machu Picchu Pueblóban a fellegvár alatt, három Cuscóban és egy utolsó éjszaka ismét Limában. Ez a kalauz három szinten árazza ezt az útvonalat két, szobát megosztó személyre, 2027 márciusának hétköznapi éjszakáin. Minden szoba, étkezés, menetjegy és belépő benne van a végösszegekben, megnevezett szállodákkal, éttermekkel és szolgáltatókkal; a londoni repülőjegy a végén következik. A kalauzt egy olcsóbb, Limát és Arequipát bejáró út zárja.",
+ "answer": "A tíz napos Andok-útvonal Limán, a Szent-völgyön, Machu Picchu Pueblón és Cuscón át két, szobát megosztó személynek 2027 márciusának hétköznapi éjszakáin, az otthoni repülőjegy előtt körülbelül **S/3170 fejenként takarékos szinten**, **S/4610 középkategóriában** vagy **S/8650 kényelmes szinten**. Ebben benne van kilenc szállodai éjszaka, minden étkezés, a Lima–Cusco repülőjegyek, a Machu Picchuba és vissza vivő vonatok és buszok, a Machu Picchu és a Cusco belépői, a transzferek, a SIM-kártyák és 10% tartalék. Két árat érdemes tudni: a Machu Picchu jegye 2027-ben **S/163** egy külföldi felnőttnek, az Inca Rail vonata Ollantaytambóból pedig **USD 62**-től indul egy útra. Először a Machu Picchu jegyét foglalja le, utána a vonatot és a repülőjegyeket. Egy londoni oda-vissza jegy fejenként körülbelül GBP 700 és 1050 között adódik hozzá.",
+ "duration": "10 nap, 9 éjszaka: 2 Limában, 2 Ollantaytambóban, 1 Machu Picchu Pueblóban, 3 Cuscóban és még 1 Limában",
+ "base": "Miraflores Limában, Ollantaytambo, Machu Picchu Pueblo és Cusco központja",
+ "season": "2027 márciusának hétköznapi éjszakáira árazva, az Andok esős évszakában, átlagos hétköznapi szállodai díjakkal és szokásos viteldíjakkal.",
+ "stayText": "Foglalja le ezeket a szobákat itt: {places}, a saját időpontjaira; a fenti végösszegek az ő áraikkal számolnak.",
  "keywords": [
-  "Mennyibe kerül tíz nap Peruban?",
-  "perui utazás",
-  "perui utazás költségei"
+  "Mennyibe kerül tíz nap Peruban",
+  "perui utazás költsége",
+  "Peru költségvetés naponta",
+  "Machu Picchu utazás költségvetése",
+  "Cusco és Machu Picchu költségei"
  ],
  "sections": [
   {
-   "title": "A végösszegek áttekintése",
+   "title": "A végösszegek",
    "paragraphs": [
-    "| Utazási kategória | Fejenként (PEN) | Két főre (PEN) |\n|---|---:|---:|\n| Takarékos | 2250 | 4500 |\n| Középkategóriás | 2750 | 5500 |\n| Kényelmes | 3970 | 7940 |",
-    "Két vízummentesen utazó felnőtt közös, külön használatú szobában alszik. A negyedik napon Limából Arequipába repülnek, a nyolcadik éjjel éjszakai busszal jönnek vissza. Az első három és a kilencedik éjszakát Limában, a negyediktől a hetedikig tartó négy éjszakát Arequipában töltik. A terv tíz reggelit, ebédet és vacsorát foglal magában. Az utolsó limai éj választja el a buszt a nemzetközi repüléstől."
+    "A tíz napos Andok-útvonal két, szobát megosztó személynek a Peruba szóló repülőjegy előtt nagyjából ennyibe kerül:",
+    "| Szint | Fejenként, kb. | Két főre, kb. | Ebből a szobák, két főre |\n|---|---:|---:|---:|\n| Takarékos | S/3170 (GBP 700) | S/6340 (GBP 1390) | S/1790 |\n| Középkategória | S/4610 (GBP 1010) | S/9230 (GBP 2020) | S/3250 |\n| Kényelmes | S/8650 (GBP 1900) | S/17 290 (GBP 3800) | S/7310 |",
+    "A végösszegek kilenc szállodai éjszakát tartalmaznak (háromat Limában, kettőt az út elején és egyet a végén, kettőt Ollantaytambóban, egyet Machu Picchu Pueblóban és hármat Cuscóban); napi háromszori étkezést; a Lima és Cusco közötti oda-vissza repülőjegyet; a Machu Picchuba és vissza Cuscóba vivő vonatokat és buszokat; négy belépőt (Machu Picchu, a cuscói turistajegy, a marasi sóteraszok és a Museo Larco); a transzfereket, taxikat és két völgyi autót; két SIM-kártyát; valamint 10% tartalékot italokra, nasira és borravalóra. A tartalék mindenhez hozzáadódik, a szobák kivételével. A szobák nélkül az út fejenként körülbelül S/2270, S/2990 vagy S/4990.",
+    "A tíz napra elosztva ez fejenként naponta körülbelül S/320, S/460 vagy S/860 a szobával együtt, illetve S/230, S/300 vagy S/500 nélküle. A dollárárakat Peru központi bankjának körülbelül S/3,48-as dollár-bankközi árfolyamán számoltuk át, a fontot körülbelül S/4,56-os árfolyamon, az Európai Központi Bank árfolyamaival keresztezve; a [pénzügyi kalauzunk](peru/money-peru) a kártyákról, a készpénzről és az Ön által ténylegesen kapott árfolyamról szól. A végösszegeket S/10-re és GBP 10-re kerekítettük, ezért a sorok összege S/10-zel eltérhet a végösszegtől."
    ]
   },
   {
-   "title": "Miből állnak a nemzetközi repülőjegyen felüli költségek?",
+   "title": "Az utazás, amelyre ez a költségterv vonatkozik",
    "paragraphs": [
-    "| Tíz nap két főre (PEN) | Takarékos | Középkategóriás | Kényelmes |\n|---|---:|---:|---:|\n| Szobák | 940 | 1520 | 3120 |\n| Étel és ital | 1880 | 2170 | 2720 |\n| Közlekedés | 1060 | 1080 | 1110 |\n| Látnivalók | 190 | 190 | 200 |\n| SIM és egyéb | 30 | 40 | 70 |\n| 10% tartalék | 410 | 500 | 720 |\n| Összesen | 4500 | 5500 | 7940 |",
-    "Az összegeket egyenként a legközelebbi tíz solra kerekítettük. A két fizetős látogatás a limai Museo Larco és az arequipai Santa Catalina. Az útvonalon Arequipa belvárosának gyalogos felfedezésére is marad idő."
+    "Az útvonal az [első utat bemutató kalauzunk](peru/first-trip-peru) Andok-útvonala. A 2. nap a Museo Larcóé és Lima történelmi központjáé. A 3. napon repül Cuscóba, és a Pisac romjai mellett autózik le Ollantaytambóba; a 4. nap a Moray, a marasi sóteraszok és Ollantaytambo erődje napja. Az 5. napon a reggeli vonattal utazik Machu Picchu Pueblóba; a 6. napon korán belép a fellegvárba, majd busszal és vonattal tér vissza Cuscóba, hogy megnézze az óvárost, a San Pedro piacot és a Saqsaywamant. A 9. napon visszarepül Limába, a 10. napon pedig haza.",
+    "A modell egy 2027 márciusi, hétköznapi éjszakákból álló utazás. A március az esős évszakban van: januártól áprilisig a PeruRail minden cuscói járatát busz és vonat kombinációjaként üzemelteti, Cusco legszárazabb hónapjai pedig a május és a szeptember között vannak. 2027. január 1-jétől a SERNANP S/11-et ad a Machu Picchu jegyéhez, így egy külföldi felnőttnek összesen S/163 az ára. A limai szállodáknál a szálloda saját díjszabását használtuk, máshol a KAYAK átlagos hétköznapi árát a 2026. december 2-ig tartó két hétre, ezért a saját időpontjaira számolja ki az árakat. A LATAM, a SKY és a JetSMART repül Lima és Cusco között, a levegőben kb. 1 óra 15 perc; a szintek a KAYAK szokásos, USD 89 és 128 közötti oda-vissza árának alját, közepét és tetejét használják. A SKY alapdíjas, 2027. márciusi oda-vissza jegyei USD 85-től indulnak, csak kézitáskával. A vonatoknál az Inca Rail közzétett induló viteldíjait használtuk; a PeruRail ugyanezen a vonalon Expedition és Vistadome vonatokat közlekedtet, ezért az Ön dátumára hasonlítsa össze az ő viteldíját is.",
+    "A reggeli az andoki szállodák szobaárában benne van, ahol a hirdetésük ezt mondja; a Gringo Bill'snél, az El MaPinál és a Novotelnél, ahol nincs benne, fejenként körülbelül S/40-et számítunk, ami a Museo Larco Caféban a tojás (S/25) és egy kávé (S/12) ára. Limában minden reggelit külön kell megvenni. Az ebéd az andoki városokban egy fix menú del día körülbelül S/20-ért, ez a mi becslésünk a D'Casa Food S/14-es limai menüjéből egy itallal együtt. Az autók és taxik becslése a PeruRail Cusco központjából induló taxidíjain alapul (S/70–85 Ollantaytambóig, S/5–10 a város állomásaiig): körülbelül S/150 autónként minden megállókkal tarkított völgyi napra, valamint körülbelül S/10 és S/20 a két cuscói taxira. Indulás előtt mindig egyezzen meg a viteldíjban."
    ]
   },
   {
-   "title": "Takarékos utazás: külön fizesse a szobát és az étkezéseket",
+   "title": "Takarékos szint: körülbelül S/6340 két főre",
    "paragraphs": [
-    "A limai Hotel Panamericano franciaágyas szobája reggeli nélkül 115 PEN. Az arequipai Hotel del Sur franciaágyas szobát 120 PEN-től hirdet, a reggelit kiegészítő szolgáltatásként sorolja fel. Ez az árszint végig külön számol a reggelivel: fejenként hat limai reggeli darabonként 18 PEN, négy arequipai reggeli pedig darabonként 27 PEN.",
-    "Egy takarékos limai nap étkezése fejenként 95 PEN: kontinentális reggeli a Hotel Panamericanóban, kukorica huancaína szósszal és grillezett csirke a La Red étlapi árain, valamint két víz. Arequipában 92 PEN-ből amerikai reggeli, quinoaleves, lomo saltado szendvics és két víz jön ki a Lo’kanta étlapja alapján. Az összesítés hat napot limai, négyet arequipai étlapi árakon számol, az utazási napokon elfogyasztott ételekkel együtt.",
-    "Olcsóbb limai ebédhez a D’Casa Food hétfőtől szombatig 14 PEN-től hirdet napi menüt előétellel, főétellel és itallal. A mirafloresi kiszállítás címfüggő felárral jár."
+    "Ez a szint azt jelenti, hogy a [szálláskalauzunk](peru/where-to-stay-lima) olcsó szállodáját választja Miraflores-ben, az Andokban pedig egyszerű, reggelit adó szállodákat; tamalét, fix ebédmenüket és leveseket eszik; a szokásos repülőjegyár aljával repül; az Inca Rail Voyager vonatán utazik, Limában pedig az Airport Expresszel."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül S/1790.** Három éjszaka a miraflores-i La Casa del Viajeróban (S/185 a matrimonial szobáért), kettő a Las Orquídeasban az ollantaytambói Avenida Ferrocarrilon (körülbelül USD 40), egy a Hostal Pakarinában Machu Picchu Pueblóban (körülbelül USD 39) és három az Amaru Incában a cuscói Cuesta de San Blason (körülbelül USD 79). A három andoki szálloda ingyenes reggelit hirdet.",
+    "**Étkezés, körülbelül S/1120.** Négy limai napon fejenként körülbelül S/64 naponta: egy tamal az El Chinitóban (S/12), egy menú del día a D'Casa Food kiszállításában (S/14-től), az El Chinito chicharrón szendvicse chichával (S/31,90) és egy üveg víz (S/6). Az Andokban körülbelül S/49–60 naponta: egy fix ebéd (körülbelül S/20), majd a napi leves az ollantaytambói El Albergue-ben (S/29), az andoki leves a Full House-ban Machu Picchu Pueblóban (S/40) vagy grillezett csirkemell az Águedában Cuscóban (S/29).",
+    "**Közlekedés, körülbelül S/2210.** A Lima–Cusco oda-vissza jegy fejenként körülbelül USD 89 (S/620 két főre); az Inca Rail Voyagere Ollantaytambóból (USD 62), a CONSETTUR busz fel és le (USD 24) és a busz és vonat vissza Cuscóba (USD 75-től), együtt S/1120 két főre; az Airport Express fejenként négyszer (S/15); fejenként négy Metropolitano-út (S/3,20); egy autó a cuscói repülőtérről Pisacon át Ollantaytambóba és egy másik Moray és Maras felé (egyenként körülbelül S/150); valamint két taxi Cuscóban (körülbelül S/10 és S/20).",
+    "**Látnivalók, körülbelül S/730.** Mindkettejüknek fejenként: a Machu Picchu jegye (S/163), a cuscói turistajegy (S/130 tíz napra, 16 helyszínnel, köztük Pisac, Moray, Ollantaytambo és Saqsaywaman), a marasi sóteraszok (S/25) és az online megvásárolt Museo Larco (S/45).",
+    "**SIM-kártyák, S/70.** Két Claro előre fizetett kártya S/5-ért, mindegyikre S/30 feltöltéssel.",
+    "**Tartalék, körülbelül S/410.**"
    ]
   },
   {
-   "title": "Középkategória: mikor tartalmazza az ár a reggelit?",
+   "title": "Középkategória: körülbelül S/9230 két főre",
    "paragraphs": [
-    "A San Isidro Inn franciaágyas szobája amerikai reggelivel és adókkal 190 PEN. Az arequipai Santa Marta franciaágyas szobát 190 PEN-től kínál. A számítás négy limai reggelit levon. A négy arequipai reggelit külön árazza, mert a szálloda szolgáltatásai között felsorolt svédasztal nem feltétlenül jár minden szobaárhoz. Ha a visszaigazolt ár mégis tartalmazza ezeket a reggeliket, két főre vonjon le 216 PEN-t.",
-    "Középkategóriában egy limai napra grillezett csirkével és tacu tacuval (37, illetve 45 PEN), vízzel és egy pohár limonádéval (6, illetve 8 PEN) számolunk. Arequipában a Lo’kanta lomo saltadója szendvicsként 33 PEN, főételként 44 PEN. Egy víz és egy limonádé további 14 PEN. A Museo Larco teljes árú online belépője személyenként 45 PEN."
+    "Ez a szint azt jelenti, hogy a szálláskalauzunk középkategóriás szállodáját választja a Parque Kennedy mellett, nagyobb andoki szállodákat, ülős vacsorákat, közepes árú repülőjegyet és az Inca Rail The 360° vonatát."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül S/3250.** Három éjszaka a Miraflores City Hotelben (S/300 a queen méretű ágyas Superior szobáért), kettő a Hotel Tierra Inka Sacred Valleyben Ollantaytambóban (körülbelül USD 107, a reggeli ingyenesként feltüntetve), egy a Gringo Bill'sben Machu Picchu Pueblóban (körülbelül USD 97) és három a Hotel Arqueólogóban a cuscói Calle Pumacurcón (körülbelül USD 122, a reggeli ingyenesként feltüntetve).",
+    "**Étkezés, körülbelül S/2170.** Limában fejenként körülbelül S/123 naponta: reggelire az El Chinito chicharrón szendvicse (S/25,90), a Museo Larco Caféban csirkés causa (S/39) chicha moradával (S/13), a miraflores-i La Redben pedig ají de gallina (S/35) chicha moradával (S/10). Ollantaytambóban egy fix ebéd és az El Albergue serpenyős pisztránga (S/59). Machu Picchu Pueblóban reggeli (körülbelül S/40), egy fix ebéd és a Full House fokhagymás pisztránga (S/58) chicha moradával (S/20). Cuscóban egy fix ebéd, majd alpakaszűz (S/47) és marhaszív-anticucho (S/32) az Águedában.",
+    "**Közlekedés, körülbelül S/2460.** Mint a takarékos szinten, de a repülőjegy fejenként körülbelül USD 108 (S/750 két főre), és a The 360° vonat Ollantaytambóból (USD 79).",
+    "**Látnivalók, körülbelül S/730.** Ugyanaz a négy belépő mindkettejüknek fejenként.",
+    "**SIM-kártyák, S/70.**",
+    "**Tartalék, körülbelül S/540.**"
    ]
   },
   {
-   "title": "Kényelmesebb utazás: a lakosztály emeli meg a számlát",
+   "title": "Kényelmes szint: körülbelül S/17 290 két főre",
    "paragraphs": [
-    "A Miraflores City Hotel Premium Suite lakosztálya éjszakánként 500 PEN. A Hotel Santa Marta franciaágyas lakosztálya 280 PEN-től indul. Ez a terv mindkét városban külön számolja a reggelit, a takarékos változat 18 és 27 PEN-es áraival. Limában a La Red tacu tacuja, fésűkagylós rizse, limonádéja és chicha moradája szerepel a számításban. Arequipában a Lo’kanta tányéron kínált lomo saltadója, pisztrángja és két limonádé. A terv a Museo Larco helyszíni pénztárában vásárolt, 50 PEN-es teljes árú jegyet tartalmazza."
+    "Ez a szint azt jelenti, hogy a szálláskalauzunk tengerparti szállodáját választja, felsőkategóriás andoki szállodákat, hosszabb étkezéseket, hivatalos taxikat Limában, a szokásos repülőjegyár tetejét és az Inca Rail First Class osztályát. A szobák és a vonat együtt a számla felénél is többet tesznek ki."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül S/7310.** Három éjszaka a JW Marriott Hotel Limában a Malecón de la Reserván (körülbelül USD 327), kettő az El Albergue Ollantaytamboban az állomásnál, teljes reggelivel a szobaárban (körülbelül USD 213), egy az El MaPi by Inkaterrában Machu Picchu Pueblóban (körülbelül USD 210) és három a Novotel Cuscóban a San Agustín utcában (körülbelül USD 162): a kilenc éjszaka együtt körülbelül USD 2100.",
+    "**Étkezés, körülbelül S/4160.** Limában fejenként körülbelül S/224 naponta: az El Chinito szendvicse és chichája (S/31,90), a Museo Larco Caféban lomo saltado (S/72) pisco sourral (S/35), a La Redben pedig fésűskagylós rizs (S/55), egy pohár házi bor (S/16) és egy suspiro de limeña (S/14). Ollantaytambóban egy fix ebéd, majd pisztrángceviche (S/51) és malacsült-chicharrón (S/59) az El Albergue-ben. Machu Picchu Pueblóban reggeli (körülbelül S/40), majd egy tiradito (S/46) chicha moradával (S/20), később lomo saltado (S/59) andoki levessel (S/40) a Full House-ban. Cuscóban reggeli (körülbelül S/40), lomo saltado (S/47) és egy anticucho (S/32) az Águedában, valamint egy halsudado (S/120, a felszolgálási díjjal együtt) az Illaryban a Belmond Monasterióban.",
+    "**Közlekedés, körülbelül S/4120.** A repülőjegy fejenként körülbelül USD 128 (S/890 két főre); az Inca Rail First Class osztálya Ollantaytambóból (USD 292, a felfelé menő busszal együtt), a CONSETTUR busz lefelé (USD 12) és a busz és vonat vissza (S/2640 két főre); hivatalos taxik a limai repülőtérre és onnan, menetenként körülbelül S/60, négyszer; valamint ugyanazok a Metropolitano-utak, völgyi autók és cuscói taxik, mint a többi szinten.",
+    "**Látnivalók, körülbelül S/730.** Ugyanaz a négy belépő mindkettejüknek fejenként.",
+    "**SIM-kártyák, S/70.**",
+    "**Tartalék, körülbelül S/910.**"
    ]
   },
   {
-   "title": "Belföldi utak és egyéb kiadások",
+   "title": "Egy nap minden szinten",
    "paragraphs": [
-    "A LATAM 69,24 USD-től hirdeti a Lima–Arequipa járatot. A 2026. november 26-i bankközi referenciaárfolyamon ez ülőhelyenként nagyjából 241 PEN. A Cruz del Sur 2026. november 20-i útvonal-összefoglalója szerint az Arequipa–Lima jegy egy útra 132 PEN-től indul. Adja hozzá a repülőjegyénél feltüntetett poggyászdíjat. Több kormány ellenzi az éjszakai buszozást. A [perui közlekedési útmutató](peru/transport-peru) részletezi a tanácsokat. Ha inkább visszarepül, számoljon még egy repülőjeggyel és egy további arequipai szállodai éjszakával.",
-    "A két utazó négy limai taxin osztozik: a repülőtérről a szállodába, onnan a repülőtérre, a buszpályaudvarról a szállodába, majd ismét onnan a repülőtérre utaznak. Limai fuvaronként 45 PEN-nel számoljon a qp Hotels saját mirafloresi reptéri útjára adott becslése alapján. Arequipában az érkezési reptéri fuvar és a szállodától a buszhoz vezető út egyenként 30 PEN-es becslés, a Le Foyer legfeljebb négyfős reptéri fuvarjának árából kiindulva. A pályaudvari fuvarok árai becslések. A limai buszokra fejenként 10, 14 vagy 18 úttal számolnak a tervek, útonként 3,50 PEN áron. Az ATU ezt a díjat a Villa El Salvadorba tartó, ráhordó és törzsjáratot egyesítő útra adja meg. A tényleges viteldíj az útvonaltól függ. Ebben a példában az északi ráhordók Naranjalnál csatlakoznak a törzsjárathoz.",
-    "Két feltöltőkártyás Claro SIM darabonként 5 PEN. A három terv fejenként 10, 15 vagy 30 PEN feltöltést ad hozzá. A 10% tartalékot a teljes, nemzetközi repülőjegy nélküli részösszegre számítjuk. A személyes utasbiztosítás és a vásárlás ezen felül fizetendő. Az összegek vízummentes utazókra vonatkoznak."
+    "A 6. nap a Machu Picchu napja: korai belépés, ebéd Machu Picchu Pueblóban, délután pedig busszal és vonattal vissza Cuscóba. Az összegek fejenként értendők, és tartalmazzák az aznapi cuscói szoba felét."
+   ],
+   "bullets": [
+    "**Takarékos szint, körülbelül S/750.** A jegy (S/163), a busz (körülbelül S/83), egy fix ebéd (körülbelül S/20), a busz és vonat Cuscóba (körülbelül S/261), fél taxi (S/5) és a vacsora az Águedában (S/29) együtt S/561, a tartalékkal S/617, ehhez jön az Amaru Inca szobájának fele (S/137).",
+    "**Középkategória, körülbelül S/990.** A reggeli (S/40), a Full House fokhagymás pisztrángja chicha moradával (S/78) és a vacsora az Águedában (S/79) ugyanazokkal a viteldíjakkal együtt S/709, a tartalékkal S/780, ehhez jön a Hotel Arqueólogo szobájának fele (S/212).",
+    "**Kényelmes szint, körülbelül S/1050.** A reggeli (S/40), egy tiradito chicha moradával a Full House-ban (S/66) és a vacsora az Illaryban (S/120), ugyanazzal a jeggyel, visszavonattal és taxival, és csak a lefelé menő buszt kell fizetni (körülbelül S/42), mert a First Class a felfelé menő buszt is tartalmazta, együtt S/697, a tartalékkal S/766, ehhez jön a Novotel szobájának fele (S/282)."
    ]
   },
   {
-   "title": "A nemzetközi repülőjegy hozzáadása fontban",
+   "title": "Repülőjegyek otthonról, valamint a Lima és Arequipa út",
    "paragraphs": [
-    "Az Iberia 699 GBP-től hirdetett London–Lima retúrt 2027. január 13. és február 7. közötti utazásra. A hirdetett tartózkodás hosszabb ennél az útitervnél. Ezzel a viteldíjjal a szemléltető végösszegek személyenként körülbelül 1190 GBP-t, 1300 GBP-t és 1570 GBP-t tesznek ki, az EKB és a perui jegybank 2026. november 26-i árfolyamain. Saját tíznapos útjára a saját dátumai, utazási osztálya, csatlakozásai és poggyásza szerinti oda-vissza árat hasonlítsa össze."
+    "Londonból a KAYAK Limába csak átszállásos járatokat mutat, többek között Madridon vagy Bogotán át. A KAYAK London–Lima oldala GBP 714 és 1052 közötti összeget ad meg oda-vissza jegy szokásos áraként, ezért számoljon **fejenként körülbelül GBP 700 és 1050 között**. A végösszegekhez hozzáadva az andoki út így alakul:",
+    "| Szint | Fejenként, GBP | Két főre, GBP |\n|---|---:|---:|\n| Takarékos | 1400–1750 | 2790–3490 |\n| Középkategória | 1710–2060 | 3420–4120 |\n| Kényelmes | 2600–2950 | 5200–5900 |",
+    "Az [első utat bemutató kalauzunk](peru/first-trip-peru) alsó útvonala az Andokat Arequipára cseréli: három éjszaka Miraflores-ben, majd repülés Arequipába és öt éjszaka ott, három a városra és kettő a Colca-kanyonra egy chivayi éjszakával, repülés vissza Limába és egy utolsó éjszaka Limában. Minden szinten mindkét irányban repül, mert az Egyesült Királyság azt tanácsolja, hogy ahol lehet, kerülje az éjszakai utazást. Ugyanígy árazva (négy arequipai éjszaka a Hotel del Surban S/120-tól, a Hotel Santa Martában S/190-tól svédasztalos reggelivel, vagy a Casa Andina Premium Arequipában körülbelül USD 156-ért; Lo'kanta és fix ebédek; a KAYAK szokásos, USD 104 és 156 közötti arequipai oda-vissza jegyének alja, közepe és teteje, ahol a SKY alapdíjas, 2027. márciusi oda-vissza jegyei USD 92-től indulnak; a Puno Tours kétnapos colcai útja fejenként USD 80-ért, egyszerű chivayi szállodával, két ebéddel, egy vacsorával és egy reggelivel; a colcai turistajegy S/70-ért, a La Calera termálforrások S/15-ért és a Santa Catalina S/50-ért), ez fejenként körülbelül **S/2390, S/3210 vagy S/6550**."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "A középső végösszeg két szobát tartalmaz?",
-   "a": "Nem. Két felnőtt nyolc éjszakán át egy szobát használ, az éjszakai buszon pedig mindkettőjüknek külön ülőhelye van."
+   "q": "Mennyibe kerül tíz nap Peruban?",
+   "a": "A Szent-völgyön, Machu Picchu Pueblón és Cuscón át vezető Andok-útvonalon, két, szobát megosztó személynek fejenként körülbelül S/3170 takarékos szinten (GBP 700), S/4610 középkategóriában (GBP 1010) vagy S/8650 kényelmes szinten (GBP 1900), kilenc szállodai éjszakával, minden étkezéssel, a Lima–Cusco repülőjegyekkel, a vonatokkal és a belépőkkel. Egy londoni oda-vissza jegy fejenként körülbelül GBP 700 és 1050 között adódik hozzá."
   },
   {
-   "q": "Mit tartalmaz az étkezési összeg?",
-   "a": "Fejenként tíz reggelit, ebédet és vacsorát, valamint italokat. A középső változatban levontuk a szobaárban foglalt négy limai reggelit."
+   "q": "A költségvetés mekkora részét viszi el a Machu Picchu?",
+   "a": "Fejenként takarékos szinten körülbelül S/720: a jegy (S/163 2027-ben), az Inca Rail Voyagere Ollantaytambóból (USD 62), a CONSETTUR busz fel és le (USD 24) és a busz és vonat vissza Cuscóba (USD 75-től). A The 360° vonattal ez körülbelül S/780, a First Classszal, amely a felfelé menő buszt is tartalmazza, körülbelül S/1480."
   },
   {
-   "q": "Miért nem a kártyám árfolyamán szerepel a repülőjegy?",
-   "a": "A dátumhoz kötött referenciaárfolyam a közzétett árak összevetésére szolgál. Fizetéskor vesse össze a kereskedő által kínált átváltást a bankkártyája feltételeivel."
+   "q": "Mennyit érdemes naponta költeni Peruban?",
+   "a": "Az Andok-útvonalon fejenként naponta körülbelül S/320 takarékos szinten, S/460 középkategóriában és S/860 kényelmes szinten a szobával együtt, illetve S/230, S/300 és S/500 nélküle, tíz napra átlagolva."
   },
   {
-   "q": "Hozzáadhatom a Machu Picchut ehhez a végösszeghez?",
-   "a": "A Machu Picchu kívül esik ezen a limai és arequipai útvonalon. A megközelítést és a bejárási kör jegyét külön tervezze be."
+   "q": "Olcsóbb a Lima és Arequipa út?",
+   "a": "Igen. A Machu Picchu vonatja és jegye nélkül tíz nap Limában és Arequipában, két nappal a Colca-kanyonban, fejenként körülbelül S/2390 takarékos szinten, S/3210 középkategóriában vagy S/6550 kényelmes szinten, két, szobát megosztó és mindkét irányban repülő személynek."
+  },
+  {
+   "q": "Mit tartalmaz a cuscói turistajegy?",
+   "a": "A tíz napra szóló integral jegy S/130-ba kerül, és Cuscóban, környékén és a völgyben összesen 16 helyszínre érvényes, köztük a Saqsaywamanra, Pisacra, Ollantaytambóra és Morayra; a COSITUC egy- és kétnapos részjegyeket is árul S/70-ért. A marasi sóteraszok külön S/25-öt kérnek."
   }
  ],
  "food": [],
  "hotelBases": [
   {
    "name": "Lima",
-   "note": "Négy éjszaka két tartózkodásra osztva: három induláskor és egy az éjszakai busz után."
+   "note": "Az 1–2. és a 9. éjszaka, a hazarepülés előtt.",
+   "hotels": [
+    {
+     "note": "A takarékos szint három limai éjszakája.",
+     "rate": "Éjszakánként S/185 a matrimonial szobáért a szálloda saját díjszabása szerint, 2026. december 2."
+    },
+    {
+     "note": "A középkategóriás szint három limai éjszakája, a Parque Kennedy mellett.",
+     "rate": "Éjszakánként S/300 a queen méretű ágyas Superior szobáért a szálloda saját oldalán, 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint három limai éjszakája, a tengerparton, a Larcomarral szemben.",
+     "rate": "Éjszakánként körülbelül USD 327 a foglalási oldalakon (a KAYAK átlagos hétköznapi ára erre a szállodára), 2026. december 2."
+    }
+   ]
+  },
+  {
+   "name": "Ollantaytambo",
+   "note": "A 3–4. éjszaka Pisachoz, Morayhoz, Marashoz és a Machu Picchu Pueblóba induló reggeli vonathoz.",
+   "hotels": [
+    {
+     "note": "A takarékos szint két völgyi éjszakája, az állomásra vezető sugárúton; a reggeli ingyenesként feltüntetve.",
+     "rate": "Éjszakánként körülbelül USD 40 két főre a foglalási oldalakon (a KAYAK átlagos hétköznapi ára erre a szállodára), 2026. december 2."
+    },
+    {
+     "note": "A középkategóriás szint két völgyi éjszakája; a reggeli ingyenesként feltüntetve.",
+     "rate": "Éjszakánként körülbelül USD 107 két főre a foglalási oldalakon (a KAYAK átlagos hétköznapi ára erre a szállodára), 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint két völgyi éjszakája, az állomásnál, teljes reggelivel a szobaárban.",
+     "rate": "Éjszakánként körülbelül USD 213 két főre a foglalási oldalakon (a KAYAK átlagos hétköznapi ára erre a szállodára), 2026. december 2."
+    }
+   ]
+  },
+  {
+   "name": "Machu Picchu Pueblo",
+   "note": "Az 5. éjszaka, hogy a 6. napon korán beléphessen a fellegvárba.",
+   "hotels": [
+    {
+     "note": "A takarékos szint éjszakája a fellegvár alatt; a reggeli ingyenesként feltüntetve.",
+     "rate": "Éjszakánként körülbelül USD 39 két főre a foglalási oldalakon (a KAYAK átlagos hétköznapi ára erre a szállodára), 2026. december 2."
+    },
+    {
+     "note": "A középkategóriás szint éjszakája a fellegvár alatt.",
+     "rate": "Éjszakánként körülbelül USD 97 két főre a foglalási oldalakon (a KAYAK átlagos hétköznapi ára erre a szállodára), 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint éjszakája a fellegvár alatt.",
+     "rate": "Éjszakánként körülbelül USD 210 két főre a foglalási oldalakon (a KAYAK átlagos hétköznapi ára erre a szállodára), 2026. december 2."
+    }
+   ]
+  },
+  {
+   "name": "Cusco",
+   "note": "A 6–8. éjszaka, a Machu Picchu Pueblóból visszatérő vonat után.",
+   "hotels": [
+    {
+     "note": "A takarékos szint három cuscói éjszakája, San Blasban; a reggeli ingyenesként feltüntetve.",
+     "rate": "Éjszakánként körülbelül USD 79 két főre a foglalási oldalakon (a KAYAK átlagos hétköznapi ára erre a szállodára), 2026. december 2."
+    },
+    {
+     "note": "A középkategóriás szint három cuscói éjszakája, a Plaza de Armas fölött; a reggeli ingyenesként feltüntetve.",
+     "rate": "Éjszakánként körülbelül USD 122 két főre a foglalási oldalakon (a KAYAK átlagos hétköznapi ára erre a szállodára), 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint három cuscói éjszakája, a központban.",
+     "rate": "Éjszakánként körülbelül USD 162 két főre a foglalási oldalakon (a KAYAK átlagos hétköznapi ára erre a szállodára), 2026. december 2."
+    }
+   ]
   },
   {
    "name": "Arequipa",
-   "note": "Négy szállodai éjszaka a Limába visszavivő éjszakai busz előtt."
+   "note": "A Lima és Arequipa útnál helyette: négy éjszaka, a kétnapos Colca-túra chivayi éjszakája körül.",
+   "hotels": [
+    {
+     "note": "Az arequipai út takarékos szintje, a központban.",
+     "rate": "Éjszakánként S/120-tól a matrimonial szobáért a szálloda saját oldalán, 2026. december 2."
+    },
+    {
+     "note": "Az arequipai út középkategóriás szintje, három háztömbnyire a Santa Catalinától.",
+     "rate": "Éjszakánként S/190-től a matrimonial szobáért a szálloda saját oldalán, 2026. december 2."
+    },
+    {
+     "note": "Az arequipai út kényelmes szintje, a történelmi központban.",
+     "rate": "Éjszakánként körülbelül USD 156 a foglalási oldalakon (a KAYAK átlagos hétköznapi ára erre a szállodára), 2026. december 2."
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Hotel Panamericano · Limai szoba- és reggeliárak",
-   "supports": "Franciaágyas szoba és külön árazott kontinentális, illetve amerikai reggeli."
+   "label": "La Casa del Viajero · Szálloda és díjak",
+   "supports": "Calle Schell 589, Miraflores; három-négy háztömbnyire a Parque Kennedytől; matrimonial szoba S/185."
   },
   {
-   "label": "San Isidro Inn · Szobaárak",
-   "supports": "Franciaágyas szoba ára, a reggeli és az adók feltüntetése a díjban."
+   "label": "Miraflores City Hotel · Szobafoglalás",
+   "supports": "Calle Berlín 120, a Parque Kennedy mellett; queen méretű ágyas Superior szoba éjszakánként S/300."
   },
   {
-   "label": "Miraflores City Hotel · Lakosztályok",
-   "supports": "A Premium Suite díja és king size ágya."
+   "label": "JW Marriott Lima · A szálloda áttekintése",
+   "supports": "A Malecón de la Reserva 615 alatti cím és a tengerparti fekvés."
   },
   {
-   "label": "Hotel del Sur · Arequipa",
-   "supports": "Meghirdetett induló szobaár és felsorolt reggeli."
+   "label": "KAYAK · JW Marriott Hotel Lima",
+   "supports": "Átlagos hétköznapi ár: USD 327. Csak a díj; a címek és a szolgáltatások a szállodák saját oldaláról származnak."
+  },
+  {
+   "label": "Hotel del Sur · Matrimonial szoba",
+   "supports": "Calle San Camilo 104, Arequipa; matrimonial szoba éjszakánként S/120-tól; a reggeli a felsorolt szolgáltatások között szerepel."
   },
   {
    "label": "Hotel Santa Marta · Arequipa",
-   "supports": "Franciaágyas szoba és lakosztály indulóára, valamint svédasztalos reggeli."
+   "supports": "Calle Santa Marta 207; négy háztömbnyire a Plaza de Armastól és hárommal a Santa Catalinától; matrimonial szoba S/190-tól; svédasztalos reggeli feltüntetve."
+  },
+  {
+   "label": "KAYAK · Casa Andina Premium Arequipa",
+   "supports": "Átlagos hétköznapi ár: USD 156; Calle Ugarte 403 a történelmi központban, ahogyan ott szerepel (a lánc oldala nem ad olvasható szállodai oldalt)."
+  },
+  {
+   "label": "El Chinito · 2026. októberi étlap",
+   "supports": "Tamal S/12; chicharrón szendvics S/25,90; Combo Taypá (chicharrón szendvics és egy személyes chicha) S/31,90."
+  },
+  {
+   "label": "D'Casa Food · Menú del día",
+   "supports": "Menú del día S/14-től, hétfőtől szombatig 07:30-tól 15:00-ig, kiszállítással Miraflores-be, San Isidróba, Barrancóba és más kerületekbe. Ez az alapja az andoki városokra becsült, körülbelül S/20-es fix ebédnek."
   },
   {
    "label": "La Red · Limai étlap",
-   "supports": "Kukorica huancaína szósszal, grillezett csirke, tacu tacu, fésűkagylós rizs, víz, limonádé és chicha morada árai."
+   "supports": "Cebiche de pejerrey S/45, tiradito de la casa S/45, ají de gallina S/35, arroz con conchas de abanico S/55, limonádé S/8, chicha morada S/10, ásványvíz S/6, Cusqueña S/12, házi bor pohárban S/16, suspiro de limeña S/14."
   },
   {
-   "label": "Lo’kanta · Arequipai étlap",
-   "supports": "Helyi reggelik, szendvicsek, főételek és italok árai."
+   "label": "Lo'kanta · Arequipai étlap",
+   "supports": "Amerikai reggeli S/27, quinoaleves S/24, soltero de queso S/27, lomo saltado szendvics S/33, tányéron tálalt lomo saltado S/44, rocoto relleno S/36, pisztráng maracujaszószban S/45, limonádé vagy chicha morada S/10, fagyasztott limonádé S/14, San Luis víz S/4."
   },
   {
-   "label": "LATAM · Limából Arequipába",
-   "supports": "Limából Arequipába meghirdetett egyirányú induló viteldíj."
+   "label": "KAYAK · Lima–Arequipa repülőjáratok",
+   "supports": "Szokásos oda-vissza árak: USD 104–156; szokásos egyirányú árak: USD 63–114."
   },
   {
-   "label": "Cruz del Sur · Arequipából Limába",
-   "supports": "A visszaúti busz menetideje, indulóára, szolgáltatási osztályai és megállói."
+   "label": "Airport Express Lima · Menetrend",
+   "supports": "Óránkénti indulás a repülőtérről 07:00-tól 22:00-ig; nemzetközi járat előtt legalább hat órával szálljon fel."
   },
   {
-   "label": "qp Hotels Lima · Transzferek",
-   "supports": "A szálloda saját reptéri taxiútjára adott becslés."
+   "label": "Airport Express Lima · Gyakori kérdések",
+   "supports": "Indulás Miraflores-ből a repülőtérre óránként 07:00-tól 21:00-ig."
   },
   {
-   "label": "Le Foyer Arequipa · Transzferek",
-   "supports": "Reptéri felvétel ára legfeljebb négy utasnak az arequipai szállásig."
+   "label": "Lima Airport Partners · Repülőtéri buszok",
+   "supports": "Az Airport Express Lima S/20 egy utasnak, S/15 fejenként két vagy több utasnak."
   },
   {
-   "label": "ATU · Összevont buszutazás",
-   "supports": "A Metropolitano összevont viteldíja a megnevezett példaútvonalon."
+   "label": "Le Foyer Arequipa · Tájékoztató a vendégeknek",
+   "supports": "Felvétel a repülőtéren az arequipai szállásra S/30, legfeljebb négy személynek."
   },
   {
-   "label": "Perui központi bank · Bankközi eladási árfolyam",
-   "supports": "Dátumhoz kötött PEN/USD referencia a dollárban árazott belföldi repülőjegy összevetéséhez. Lakossági fizetésnél más árfolyam érvényesülhet."
-  },
-  {
-   "label": "Európai Központi Bank · USD- és GBP-referenciaárfolyamok",
-   "supports": "Az euró (EUR) dollárban (USD) és fontban (GBP) megadott árfolyama 2026. november 26-án, a perui jegybanki referenciával együtt alkalmazva a fontban adott példához."
+   "label": "Líbero · A Metropolitano viteldíjai (2026. május)",
+   "supports": "Az ATU viteldíjai 2026. május 30-tól: csak a törzsbusz S/3,20 (az út Miraflores-ből vagy Barrancóból a központba); betápláló járat és törzsbusz együtt S/3,50."
   },
   {
    "label": "Museo Larco · Látogatói tájékoztató",
-   "supports": "Általános és online belépődíjak."
+   "supports": "Általános belépő S/50, online S/45; naponta 09:00-tól 19:00-ig."
   },
   {
-   "label": "Monasterio de Santa Catalina · Díjszabás",
-   "supports": "Külföldi felnőttek belépődíja."
+   "label": "Monasterio de Santa Catalina · Nyitva tartás és árak",
+   "supports": "Külföldi felnőtt S/50."
   },
   {
-   "label": "Claro Perú · Feltöltőkártyás mobil",
-   "supports": "A feltöltőkártyás SIM ára és példák a feltöltési összegekre."
+   "label": "Claro Perú · Előre fizetett mobil",
+   "supports": "Előre fizetett kártya S/5; feltöltés S/5-től, adatbónusszal az S/15-ös feltöltésektől."
   },
   {
-   "label": "Iberia · London–Lima oda-vissza jegyek",
-   "supports": "Londonból hirdetett oda-vissza indulóár. Az ajánlati dátumok függetlenek a belföldi útiterv példájától."
+   "label": "Perui központi bank · Bankközi eladási árfolyam",
+   "supports": "PEN egy amerikai dollárra, bankközi eladási árfolyam, 2026. november 26. (3,4776); nem a lakossági árfolyam."
   },
   {
-   "label": "D’Casa Food · Limai ebédmenü",
-   "supports": "Napi menü 14 PEN-től hétfőtől szombatig, a menü tartalma és a kiszállítás előtti ár."
+   "label": "Európai Központi Bank · USD- és GBP-referenciaárfolyamok",
+   "supports": "2026. november 26.: USD 1,0975 és GBP 0,83755 euróként, a font esetében a perui központi bank árfolyamával keresztezve."
+  },
+  {
+   "label": "KAYAK · London–Lima repülőjáratok",
+   "supports": "Szokásos oda-vissza árak: GBP 714–1052; közvetlen járat nincs feltüntetve; az átszállások többek között Madridon és Bogotán át vannak megjelenítve."
+  },
+  {
+   "label": "Az Egyesült Királyság Külügyi, Nemzetközösségi és Fejlesztési Hivatala · Biztonság Peruban",
+   "supports": "A buszbalesetek gyakoriak, különösen éjszaka; ahol lehet, kerülje az éjszakai utazást."
+  },
+  {
+   "label": "KAYAK · Las Orquídeas Ollantaytambo",
+   "supports": "Átlagos hétköznapi ár: USD 40; Avenida Ferrocarril 406, Ollantaytambo; svédasztalos reggeli ingyenes."
+  },
+  {
+   "label": "KAYAK · Hotel Tierra Inka Sacred Valley",
+   "supports": "Átlagos hétköznapi ár: USD 107; Urb. San Isidro, Calle Turistas, Ollantaytambo; ingyenes kontinentális reggeli."
+  },
+  {
+   "label": "KAYAK · El Albergue Ollantaytambo",
+   "supports": "Átlagos hétköznapi ár: USD 213; az ollantaytambói vasútállomásnál."
+  },
+  {
+   "label": "El Albergue · Szobák",
+   "supports": "A szobaár teljes reggelit tartalmaz (svédasztal és rendelésre készülő ételek)."
+  },
+  {
+   "label": "El Albergue · Éttermi étlap",
+   "supports": "Az étlap az étterem oldaláról érhető el; az étterem 1925 óta működik az ollantaytambói állomáson; napi leves S/29, serpenyős pisztráng S/59, pisztrángceviche S/51, chicharrón de la huerta S/59; az adók benne vannak."
+  },
+  {
+   "label": "KAYAK · Hostal Pakarina",
+   "supports": "Átlagos hétköznapi ár: USD 39; Avenida Pachacuteq 803, Machu Picchu; ingyenes svédasztalos reggeli."
+  },
+  {
+   "label": "KAYAK · Gringo Bill's Boutique Hotel",
+   "supports": "Átlagos hétköznapi ár: USD 97; Jirón Colla Raymi 104, Machu Picchu."
+  },
+  {
+   "label": "KAYAK · El MaPi by Inkaterra",
+   "supports": "Átlagos hétköznapi ár: USD 210."
+  },
+  {
+   "label": "Inkaterra · El MaPi",
+   "supports": "Cím: Av. Pachacutec 109, Machu Picchu Pueblo."
+  },
+  {
+   "label": "KAYAK · Amaru Inca",
+   "supports": "Átlagos hétköznapi ár: USD 79; Cuesta de San Blas 541, Cusco; ingyenes angol reggeli."
+  },
+  {
+   "label": "KAYAK · Hotel Arqueólogo",
+   "supports": "Átlagos hétköznapi ár: USD 122; Calle Pumacurco 408, Cusco; ingyenes angol reggeli."
+  },
+  {
+   "label": "KAYAK · Novotel Cusco",
+   "supports": "Átlagos hétköznapi ár: USD 162; San Agustín 239, Cusco."
+  },
+  {
+   "label": "Museo Larco Café · 2026. októberi étlap",
+   "supports": "Ételek és italok: causa de pollo S/39, lomos saltados S/72, chicha morada S/13, pisco sour S/35."
+  },
+  {
+   "label": "Museo Larco Café · 2026. októberi brunch-étlap",
+   "supports": "Huevos a tu gusto S/25; kávé (eszpresszó vagy americano) S/12; ez az alapja a körülbelül S/40-es reggelibecslésnek."
+  },
+  {
+   "label": "Águeda · Étlap",
+   "supports": "Ételek: lomo saltado clásico S/47, lomo de alpaca S/47, anticucho de corazón S/32, pechuga a la parrilla S/29."
+  },
+  {
+   "label": "Full House · Étlap",
+   "supports": "Ételek és italok: sopa andina S/40, trucha al ajo S/58, tiradito S/46, lomo saltado S/59, chicha morada S/20."
+  },
+  {
+   "label": "Belmond Monasterio · Az Illary étlapja",
+   "supports": "A nap fogásának sudadója S/120; az árak tartalmazzák az áfát és a 10% felszolgálási díjat."
+  },
+  {
+   "label": "KAYAK · Lima–Cusco repülőjáratok",
+   "supports": "Szokásos oda-vissza árak: USD 89–128."
+  },
+  {
+   "label": "SKY Airline · Lima–Cusco viteldíjak",
+   "supports": "Alapdíjas oda-vissza viteldíjak USD 85-től 2027 márciusára; az alapdíj csak kézitáskát tartalmaz."
+  },
+  {
+   "label": "JetSMART · Lima–Cusco viteldíjak",
+   "supports": "A JetSMART repül Lima és Cusco között."
+  },
+  {
+   "label": "CORPAC · A cuscói repülőtér nyitva tartása (2025. november 27.)",
+   "supports": "A LATAM Airlines Perú járatokat üzemeltet a cuscói repülőtérre és onnan."
+  },
+  {
+   "label": "PROMPERÚ · Cuscói látogatói kalauz",
+   "supports": "A Lima–Cusco repülőút kb. 1 óra 15 perc."
+  },
+  {
+   "label": "Inca Rail · Kérdések a Machu Picchu vonatról",
+   "supports": "2026 novemberi állapot szerint: Ollantaytambo–Machu Picchu Pueblo USD 62-től egy útra; The Voyager USD 62, The 360° USD 79, The Prime USD 79, The First Class USD 292; cuscói bimodális szolgáltatás USD 75-től egy útra. A The First Class már tartalmazza a fellegvárhoz vivő buszt."
+  },
+  {
+   "label": "PeruRail · Busz és vonat szolgáltatás",
+   "supports": "Januártól áprilisig: a társaság minden Cuscóba és onnan induló járata busz és vonat kombinációként közlekedik."
+  },
+  {
+   "label": "PeruRail · Machu Picchu önálló megtervezése",
+   "supports": "Taxibecslések Cusco központjából: San Pedro állomás 10 perc S/5–8, Wánchaq 10 perc S/7–10, Ollantaytambo 1 óra 30 perc S/70–85; CONSETTUR busz egy útra US$12, oda-vissza US$24."
+  },
+  {
+   "label": "PeruRail · Machu Picchu jegyek és a 2027-es díjak",
+   "supports": "Külföldi felnőtt S/163 a szokásos útvonalakon (S/152 plusz S/11 SERNANP-díj, amelyet 2026. december 31-ig elengednek, és 2027. január 1-jétől ismét felszámítanak)."
+  },
+  {
+   "label": "COSITUC · A cuscói turistajegy árai",
+   "supports": "Integral jegy S/130 tíz napra és 16 helyszínre, köztük a Saqsaywaman, Pisac, Ollantaytambo és Moray; részjegyek S/70."
+  },
+  {
+   "label": "MARASAL · A marasi sóteraszok belépője",
+   "supports": "Nemzetközi belépő S/25."
+  },
+  {
+   "label": "WMO · Cusco éghajlata",
+   "supports": "Hosszú távú havi csapadék: május 8,7 mm, június 1,5 mm, szemben a januári 145,3 mm-rel; májustól szeptemberig a legszárazabb."
+  },
+  {
+   "label": "PUCP · A Kongresszus közlekedési feljegyzése (2026. május)",
+   "supports": "A Taxi Green, egy hivatalos repülőtéri taxitársaság, körülbelül S/60-t kér a repülőtértől Miraflores-ig."
+  },
+  {
+   "label": "Lima Airport Partners · Taxik",
+   "supports": "Hivatalos taxipultok a belföldi és a nemzetközi érkezési csarnokban."
+  },
+  {
+   "label": "PeruRail · Machu Picchu úti cél",
+   "supports": "Expedition, Vistadome és Vistadome Observatory vonatok Machu Picchuba."
+  },
+  {
+   "label": "SKY Airline · Lima–Arequipa viteldíjak",
+   "supports": "Alapdíjas oda-vissza viteldíjak USD 92-től 2027 márciusára; az alapdíj csak kézitáskát tartalmaz."
+  },
+  {
+   "label": "Puno Tours · Colca-kanyon, két nap",
+   "supports": "Fejenként USD 80; egyszerű szállás Chivayban, reggeli a 2. napon, két svédasztalos ebéd és egy svédasztalos vacsora műsorral benne van; a colcai turistajegy (külföldieknek S/70) és a La Calera termálforrások (S/15, választható) nincs benne; a 2. napon kb. 17:30-ra érnek vissza Arequipába."
   }
  ],
  "airport": {
   "name": "Jorge Chávez nemzetközi repülőtér",
-  "onward": "Még a terminál elhagyása előtt intézzen hivatalos taxit, vagy egyeztessen transzfert a szállásával."
+  "onward": "Menjen az Airport Expresszel, vagy vegyen taxit az érkezési csarnok hivatalos pultjainál."
  },
  "photos": {
   "peru-trip-cost-1": {
-   "alt": "Kőfal és fák az arequipai Calle Santa Catalinán",
-   "caption": "A Calle Santa Catalina a kolostor falát követi Arequipában."
+   "alt": "Kőfal és fák az arequipai Calle Santa Catalina mentén",
+   "caption": "A Calle Santa Catalina a kolostor falait követi Arequipában."
   },
   "peru-trip-cost-2": {
-   "alt": "Vásárlók a San Camilo piac fedett standjai között",
+   "alt": "Vásárlók a San Camilo piac tetője alatti standok között",
    "caption": "Az arequipai Mercado San Camilo belseje."
   },
   "peru-trip-cost-3": {
-   "alt": "Út a limai sziklafalak mentén a Csendes-óceánnál, Punta Roquitas közelében",
-   "caption": "A Costa Verde út Lima Punta Roquitas partszakasza mellett."
+   "alt": "A limai sziklákat követő út a Csendes-óceán mellett a Punta Roquitasnál",
+   "caption": "A Costa Verde út a Punta Roquitas mellett Limában."
   },
   "peru-trip-cost-4": {
    "alt": "Fedett járda a limai Mercado Central előtt",
@@ -200,9 +473,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

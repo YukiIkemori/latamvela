@@ -41,7 +41,7 @@ _WEEKDAY = (
     r'lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|'
     r'Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag|'
     r'maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|'
-    r'måndag|tisdag|onsdag|torsdag|fredag|lördag|söndag|'
+    r'måndag|tisdag|onsdag|torsdag|fredag|lördag|söndag|mandag|tirsdag|lørdag|søndag|'
     r'segunda-feira|terça-feira|quarta-feira|quinta-feira|sexta-feira|'
     r'lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica|'
     r'lunes|martes|miércoles|jueves|viernes|sábado|domingo|'
@@ -82,7 +82,7 @@ _GERMAN_YEAR_INTRO_AFTER = re.compile(
 _GERMAN_PAREN_YEAR_INTRO_AFTER = re.compile(r'\s+(?:am|der)\s+\d', re.I)
 _MONTH_YEAR_JOINERS = r'(?:roku|roce|v|termínech|termíny|týdnu|týden|jízdním|řádu|operaci|operace|běžných)'
 _QUANTITY_AFTER = re.compile(
-    r'^\s*(?:[$€£¥₩₹]|hours?|minutes?|seconds?|days?|nights?|people|persons?|'
+    r'^\s*(?:[$€£¥₩₹]|°|hours?|minutes?|seconds?|days?|nights?|people|persons?|'
     r'km|miles?|jours?|heures?|minuten?|stunden?|tage[n]?|nächte|giorni|ore|'
     r'días?|horas?|dag(?:ar|en|e)?|timer?|timmar|päivää|tuntia|minuuttia|'
     r'dni|godzin|dní|hodin|nap|óra|perc|zile|ore|túrázó|látogató|fő|visitors?|tourists?)\b', re.I)
@@ -399,6 +399,13 @@ def _date_spans(lang, text):
             is_list = bool(_LIST_GAP.fullmatch(gap))
             from_suffix = not gap.strip() and text[a[0]:a[1]].endswith(('tól', 'től'))
             if gap and not from_suffix and (not _RANGE_GAP.fullmatch(gap) or (lang == 'en' and is_list)):
+                continue
+            # "25 April 2027, Tuesday 2 March": a comma before a weekday starts a separate, earlier or later
+            # date of the same list; it does not continue a range, so the year must not roll over to 2028.
+            if re.match(r'^\s*,\s*' + _WEEKDAY + r'\b', gap, re.I):
+                continue
+            # "5 to 7 December. Until April 2026": a sentence boundary ends a range ("Until" is a connector word).
+            if re.match(r'^[.!?;]\s', gap) or (text[a[0]:a[1]].endswith('.') and gap.strip()[:1].isupper()):
                 continue
             ay, am, ad = a[2]
             by, bm, bd = b[2]

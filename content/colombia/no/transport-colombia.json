@@ -1,141 +1,301 @@
 {
  "lang": "no",
  "source": "transport-colombia",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Slik reiser du rundt i Colombia",
  "province": "Colombia",
- "title": "Transport i Colombia: flybuss, innenriksfly og parkinnganger",
- "description": "Finn flybussforbindelsen i Bogotá, skill mellom Medellín og Rionegro, og velg riktig inngang til Tayrona før du bestiller transport.",
- "searchIntent": "Finn flybussforbindelsen i Bogotá, skill mellom Medellín og Rionegro, og velg riktig inngang til Tayrona før du bestiller transport.",
- "intro": "Reisemålet på billetten kan være et godt stykke fra dit du faktisk skal. Flybussen i Bogotá går via et kollektivknutepunkt, Medellíns internasjonale flyplass ligger i Rionegro, og en billett til Santa Marta tar deg til byen, med egen reise videre til en sti i Tayrona.",
- "answer": "Bruk kollektivtransport i Bogotá ved ankomst i dagslys med håndterlig bagasje, eller forhåndsbestill bil helt til døren. Fly Bogotá–Medellín og Medellín–Cartagena på trebyruten. Fra Santa Marta må du gi sjåføren navnet på parkinngangen.",
- "duration": "Sett av en reisedag hver gang du bytter overnattingssted",
+ "title": "Reise i Colombia: fly, flybusser, kystbusser og drosjer",
+ "description": "Slik flyr du mellom Bogotá, Medellín og Cartagena, kommer deg inn til byen fra hver flyplass, tar kystbussene til Santa Marta og Tayrona og bestiller drosje trygt.",
+ "searchIntent": "Slik flyr du mellom Bogotá, Medellín og Cartagena, kommer deg inn til byen fra hver flyplass, tar kystbussene til Santa Marta og Tayrona og bestiller drosje trygt.",
+ "intro": "Colombias store byer ligger langt fra hverandre: Cartagena ligger omtrent 650 km fra Bogotá i luftlinje, og veien fra Bogotá til Armenia, porten til kaffeområdet, er alene 316 km og tar omtrent seks timer. Den klassiske ruten går derfor med fly, mens busser og minibusser har sin plass på de kortere strekningene, langs Karibiskysten og ut fra Medellín. Denne guiden tar for seg innenriksflyene og prisene, veien inn til byen fra hver flyplass på ruten, kystbussene, inngangene til Tayrona, bussene i kaffeområdet og hvordan du bestiller drosje og reiser trygt på vei.",
+ "answer": "Fly mellom regionene og bestill flyene først: Wingos direkteflyging fra Bogotá til Medellín tar omtrent en time og kostet omtrent **COP 167 000** for en dato midt i desember 2026, med bagasje som tillegg. Fra Bogotás El Dorado går buss M86 fra utenfor dørene 1 og 8 til Museo Nacional og La Candelaria. Ved Medellíns flyplass i Rionegro går COMBUSES hvert 15. minutt døgnet rundt til sentrum, fra **COP 20 000**. Langs kysten binder Berlinasturs minibusser sammen Cartagena, Barranquilla og Santa Marta. Bestill drosje via app eller gjennom hotellet, og stopp aldri en drosje på gaten.",
+ "duration": "Regn med en overføringsmorgen hver gang du bytter base",
  "base": "El Dorado, Rionegro, Cartagena og Santa Marta",
- "season": "Sjekk parkstengninger og meldinger før du bestiller transport ved kysten.",
+ "season": "Innenrikspriser varierer med sesongen og stiger kraftig i jula og nyttårshelgen.",
  "keywords": [
-  "Slik reiser du rundt i Colombia",
-  "reise til Colombia",
-  "Flybuss i Bogotá og Medellín"
+  "reise i Colombia",
+  "innenriksfly Colombia",
+  "Bogotá flyplass til sentrum",
+  "Medellín flyplassbuss",
+  "Cartagena til Santa Marta"
  ],
  "sections": [
   {
-   "title": "Bogotá: finn første byttepunkt",
+   "title": "Fly mellom regionene",
    "paragraphs": [
-    "El Dorado viser passasjerer inn i TransMilenio-nettet via Portal El Dorado. Kjøp et oppladbart TuLlave-kort i kiosken på plan én i terminal én, rett overfor dør én. Sjekk neste etappe til bydelen din før du går om bord. Med bagasje eller sen ankomst kan du bruke forhåndsbestilt bil og sjekke den mot bestillingen, eller ta kun autorisert drosje ved terminalen. I byene bør du bestille drosje på app, telefon eller via hotellet fremfor å praie en på gaten.",
-    "I 2026 er ordinær takst i Bogotá COP 3 550 per påstigning, og et enkelt TuLlave-kort koster COP 8 000. Det anonyme kortet gir ikke overgangsfordelen til det personlige kortet."
+    "Colombia er fjellrikt og stort, så landet flyr: Avianca, LATAM, Wingo og SATENA dekker innenrikstrafikken, og JetSMART og Clic flyr også til kaffeområdet. På den klassiske ruten i [guiden til første tur](colombia/first-trip-colombia) binder to korte flyginger sammen Bogotá, Medellín og Cartagena, og alle andre stopp i denne guiden er en flyging eller en veistrekning fra en av dem. Flytid og Wingos enveispriser midt i desember 2026 var disse:",
+    "| Rute | Flytid | Wingo-pris, enkeltbillett |\n| --- | --- | --- |\n| Bogotá–Medellín | Omtrent 1 time | Omtrent COP 167 000 den 12. desember 2026 |\n| Medellín–Cartagena | Omtrent 1 time og 15 minutter | Omtrent COP 198 000 den 15. desember 2026 |\n| Bogotá–Cartagena | Omtrent 1 time og 30 minutter | Omtrent COP 230 000 til 375 000 fra 12. til 17. desember 2026 |\n| Bogotá–Santa Marta | Omtrent 1 time og 30 minutter | Fra omtrent COP 213 000 i desember 2026 |\n| Bogotá–Armenia | 1 time og 6 minutter | Fra omtrent COP 123 000 i desember 2026 |",
+    "Wingos priser gjelder setet alene: bagasje og andre tilleggstjenester koster ekstra. Prisene stiger kraftig i jula og nyttårshelgen: Medellín–Cartagena nådde omtrent COP 718 000 den 28. og 31. desember 2026. Bestill én til to måneder i forveien til høytidene, og hvis den internasjonale billetten din ender i Bogotá, legg til flyet tilbake fra Cartagena, omtrent COP 231 000 med Wingo den 18. desember 2026. [Guiden til reisekostnader](colombia/colombia-trip-cost) setter pris på hele ruten.",
+    "Med buss tar de samme strekningene det meste av en dag. Rápido Ochoas busser fra Medellíns Terminal del Norte bruker 10 til 11 timer til Bogotá, fra COP 130 000, og 12 timer og 10 minutter til 15 timer og 40 minutter til Cartagena, fra COP 162 000. Selv den første morgenavgangen kommer til Cartagena etter mørkets frembrudd, og derfor flyr ruten."
    ]
   },
   {
-   "title": "Medellín: husk navnet Rionegro",
+   "title": "Bogotá: fra El Dorado inn til byen",
    "paragraphs": [
-    "José María Córdova betjener Medellín fra Rionegro. Buss og drosje forbinder flyplassen med byen. Gi hotellet flynummeret ditt, slik at det kan ordne henting. På returen må du skille mellom metroreisen i Medellín og transporten til flyplassen. En rutetabell for sentrum forteller lite om siste etappe til flyet.",
-    "COMBUSES tar fra COP 20 000 per person hver vei mellom Rionegro lufthavn og San Diego. Eksempelavgangene beregner 45 minutter i hver retning. Legg til tid for trafikk og den separate turen mellom San Diego og hotellet.",
-    "I Medellín koster et Cívica Eventual-kort for sporadiske reiser COP 12 100, og påfyllet kommer i tillegg. Metrooperatøren oppgir en takst på COP 4 400 per tur for upersonlig/sporadisk profil i overgangsgruppe 1–4, med høyere takster i andre grupper. Estadio på linje B betjener Hotel Villa Real. Frankrike anbefaler å unngå Atanasio Girardot-stadionområdet rundt Estadio metro på fotballkampdager. Bruk en annen stasjon og hold deg unna stadionområdet disse dagene."
+    "Buss M86 går fra stoppene merket «Bus satélite aeroportuario» utenfor dørene 1 og 8 og kjører langs Calle 26 til stoppet Museo Nacional, det nærmeste til La Candelaria, og deretter langs Carrera 7: COP 3 550 per tur, hvert 7. minutt på hverdager fra 04:30 til 22:00 (på lørdager fra 05:00 til 22:00, på søndager og helligdager fra 06:00 til 21:00). Du betaler med et TuLlave-kort, COP 8 000 ved TuLlave-skranken ved inngang 4 i første etasje på flyplassen eller på en hvilken som helst TransMilenio-stasjon. Det anonyme kortet er alt en besøkende trenger.",
+    "Har du bagasje, eller er det etter mørkets frembrudd, ta en bil bestilt gjennom hotellet eller en gul drosje fra den offisielle drosjeholdeplassen: bare godkjente drosjer får hente passasjerer ved El Dorados terminaler, gule med hvite skilt og skiltnummeret på dørene og taket. Taksametret starter på COP 4 500 og legger til COP 159 for hver 100 meter, pluss et flyplasstillegg på COP 8 000 og COP 3 800 til om natten (fra 19:00 til 06:00), på søndager og på helligdager. I byen går TransMilenios busser i egne felt, med samme kort og samme billettpris.",
+    "Langdistansebussene bruker tre terminaler: Salitre på Diagonal 23 nr. 69-11, den viktigste, i tillegg til Terminal Sur og Terminal Norte. Bussene til Saltkatedralen i Zipaquirá går fra Salitre eller Portal Norte for COP 10 500 hver vei. [Bogotá-guiden](colombia/bogota) har også med turisttoget i helgene."
    ]
   },
   {
-   "title": "Velg innenriksetappene før du bestiller hotell",
+   "title": "Medellín: Rionegro flyplass, metroen og taubanene",
    "paragraphs": [
-    "LATAM selger Bogotá–Medellín, Bogotá–Cartagena og Medellín–Cartagena. Wingo oppgir omtrent én time for direkteflyet Bogotá–Medellín. LATAM oppgir omtrent én time og 28 minutter for direkteflyet Medellín–Cartagena. Legg til tid på flyplassen og veitransport mellom Medellín og Rionegro. Les bagasjereglene for billettypen du velger. Med separate billetter bør du sjekke om du må hente bagasjen og sjekke inn på nytt før du velger forbindelse. Hold ankomstkvelden fri hvis en forsinkelse kan ødelegge en forhåndsbetalt utflukt."
+    "Medellíns José María Córdova flyplass ligger slett ikke i Medellín, men i Rionegro, omtrent 35 km unna på andre siden av fjellene. COMBUSES kjører mellom flyplassen og tre stopp i byen: Paradero San Diego, hvert 15. minutt døgnet rundt, stoppet i Carrera 50A ved Plaza Botero, hvert 15. minutt, og nordinngangen til metrostasjonen Exposiciones, hvert 20. minutt fra 04:00 til 18:00. Selskapet oppgir 35 minutter fra San Diego, og rutetabellen regner med 45. Et sete koster fra COP 20 000, den digitale billetten gjelder i 30 dager på samme rute, og én håndbagasje pluss én bag på opptil 23 kg følger med gratis. Fra San Diego er det kort vei med drosje med taksameter til El Poblado: COP 5 900 i startpris, COP 200 for hver 82 meter og en minstepris på COP 8 300.",
+    "En drosje fra byen til flyplassen koster en fast pris på COP 132 000 per bil, fastsatt av byen for 2026. Metroen går ikke til flyplassen, så legg inn en margin for fjellveien.",
+    "I byen er metroen den raskeste veien til severdighetene. Et Cívica Eventual-kort koster COP 12 100 på alle stasjoner, og en tur koster COP 4 400. Linje A og B går fra 04:30 til 23:00 fra mandag til lørdag og fra 05:00 til 22:00 på søndager og helligdager. Metrocable-linjene klatrer fra metroen opp til bydelene i åssidene, og linje L fortsetter til Parque Arví for COP 26 700 per tur for utenlandske besøkende, hver dag unntatt tirsdag. Frankrike fraråder å oppholde seg i bydelene rundt Atanasio Girardot-stadion, ved Estadio stasjon, på kampdager.",
+    "Til dagsturer har Medellín to bussterminaler. Terminal del Norte, ved metrostasjonen Caribe, trafikkerer Guatapé: Sotrapeñol går hvert 30. minutt fra 05:00 til 20:00 for COP 20 000. Terminal del Sur trafikkerer kaffeområdet, se under. [Medellín-guiden](colombia/medellin) legger dagene rundt tirsdagsstengingen av Arví-taubanen."
    ]
   },
   {
-   "title": "Santa Marta: oppgi inngangen ved navn",
+   "title": "Cartagena og kystveien",
    "paragraphs": [
-    "Til de østlige strendene i Tayrona bruker du Zaino. Calabazo gir en annen gangrute, og Bahía Concha har egen adkomst. Si fra til operatøren hvilken inngang du trenger på turen dit og tilbake. Sjekk tidene for innslipp og utgang i din sesong før du avtaler henting.",
-    "For Cartagena oppgir en privat transportør COP 50 000 per kjøretøy for én til fire personer fra flyplassen til et byhotell og en reisetid på 15–30 minutter. For returtransport må du få en separat bekreftet pris.",
-    "Legg veireiser til dagslys. Storbritannia melder om væpnede bussran og fraråder reiser om natten. Se [de regionale sikkerhetsrådene](colombia/health-and-safety-colombia) for grenseområdene."
+    "Rafael Núñez flyplass ligger 15 til 30 minutter med bil fra Cartagenas gamleby, og en privatbil fra et transportfirma til et hotell i gamlebyen eller i Bocagrande koster COP 50 000 for opptil fire personer. Innenfor murene og i Getsemaní går du overalt. Langdistansebussene bruker Terminal de Transporte, omtrent 45 minutter med bil fra det historiske sentrum, så til kysten er minibussene under enklere.",
+    "Berlinasturs minibusser kjører Karibiveien mellom de tre kystbyene, med én håndbagasje og én innsjekket bag inkludert i prisen. Søstermerket Berlitur har opptil 23 direkteavganger om dagen mellom Barranquilla og Cartagena i minibusser med 16 seter:",
+    "| Minibussrute (Berlinastur) | Pris, enkeltbillett |\n| --- | --- |\n| Cartagena–Barranquilla | Fra COP 45 000 |\n| Barranquilla–Santa Marta | Fra COP 45 000 |\n| Cartagena–Santa Marta | Fra COP 90 000 |",
+    "På vei tar disse turene to til fire timer. Mellom Barranquilla og Cartagena går også Expreso Brasilias Línea Mar-minibusser hver time fra 05:00 til 18:00 langs kystveien, for COP 40 000.",
+    "Fra Cartagena går båtene til Rosario-øyene fra Muelle Turístico La Bodeguita ved Avenida Blas de Lezo, der de godkjente operatørene holder til, mellom 08:00 og 10:00, med en overfart på én til to timer. I tillegg til operatørens pakke betaler du parkavgiften på COP 13 500, og du trenger ulykkesforsikring, som parken anbefaler at du kjøper hos de godkjente forsikringsselskapene. Canada melder om ulykker med tilbydere uten tillatelse rundt Cartagena, San Andrés og Santa Marta, så gå bare ombord ved den godkjente kaia. [Cartagena-guiden](colombia/cartagena) har øydagen."
+   ]
+  },
+  {
+   "title": "Santa Marta og portene til Tayrona",
+   "paragraphs": [
+    "Simón Bolívar flyplass ligger omtrent 15 minutter fra Santa Martas historiske sentrum, og en drosje koster omtrent COP 40 000 etter byens faste pris for 2026. I byen har taksameter vært påbudt siden januar 2026, med en minstepris på COP 8 600, og en sjåfør som ikke vil bruke det, kan bare ta denne minsteprisen. En bybuss koster COP 2 950, eller COP 3 050 med klimaanlegg.",
+    "[Tayrona nasjonale naturpark](colombia/tayrona) begynner ved kanten av byen, og landinngangene ligger på ulike steder langs Troncal del Caribe mot Riohacha. Velg porten for stranda du vil til, og si navnet på den til sjåføren. En bybuss kommer til Calabazo for byprisen:",
+    "| Port | Hvor | Slik kommer du dit fra Santa Marta | For |\n| --- | --- | --- | --- |\n| Bahía Concha | Gjennom bydelene Bastidas og Altos de Bahía Concha | Omtrent 15 minutter med bil, deretter omtrent 20 minutter til fots; drosje omtrent COP 97 000 | Stranda i bukta og båtene til Waikiki og Bonito Gordo |\n| Palangana | Kilometer 5 på Troncal, før bomstasjonen | 5 minutter til med bil til billettkontoret | Gayraca og Neguanje, bare dagsbesøk |\n| Calabazo | Kilometer 20 på Troncal | Omtrent 35 minutter med bil eller bybuss | Turen til Playa Brava og Cabo San Juan |\n| Zaino | 32 km langs Troncal | Omtrent 45 minutter med bil; drosje til parkinngangen omtrent COP 138 000 | Cañaveral, Arrecifes og Cabo San Juan del Guía |",
+    "Billetter selges bare ved porten samme dag, uten reservasjon, og åpningstidene for innslipp er korte: Zaino slipper inn besøkende fra 07:00 til 15:00 i høysesongen og fra 08:00 i lavsesongen, Calabazo fra 06:00 til 13:00. Siden parken åpnet igjen i mars 2026 er veien til Bahía Concha bare åpen for fotgjengere og lette elektriske vogner til den er utbedret. Båter går også fra Santa Marta, El Rodadero og Taganga til Bahía Concha, Neguanje, Cinto og Cabo San Juan. Kommer du sjøveien, må du kjøpe ulykkesforsikring for besøkende og betale parkavgiften før du går ombord. Parken er stengt fra 1. til 15. februar, fra 1. til 15. juni og fra 19. oktober til 2. november. Veisperringer har stengt Troncal del Caribe tidligere, opplyser Canada. Ring 767 fra mobil om morgenen du skal dit, for trafikkinformasjon fra veipolitiet (på spansk)."
+   ]
+  },
+  {
+   "title": "Kaffeområdet og San Andrés",
+   "paragraphs": [
+    "Til [Salento og Cocora-dalen](colombia/salento-and-cocora) flyr du til Armenia: Wingos direkteflyging fra Bogotá tar 1 time og 6 minutter, mot omtrent seks timer for de 316 km på vei. Armenias flyplass El Edén ligger 15 km sør for byen, nær La Tebaida, og Salento ligger 25 km, omtrent 25 minutter, bortenfor Armenia på vei. Ta drosje eller en hotelltransport og avtal prisen først. Pereiras flyplass Matecaña, en time nord for Armenia, har åpnet gradvis igjen siden luftfartsmyndigheten godkjente det den 22. august 2026, etter jordskjelvet den 10. august. I Salento går Willys-jeepene fra hovedtorget til Cocora-dalen.",
+    "Fra Medellín er kaffeområdet en biltur. Flota Occidental, i billettluke 13 på Terminal del Sur, selger seter til Pereira fra COP 60 000, til Armenia fra COP 72 000 og til Salento for COP 78 000. Fjellveien til Pereira tar omtrent tre og en halv time, og Armenia ligger en time lenger sør.",
+    "[San Andrés](colombia/san-andres) nås med fly fra fastlandet. San Andrés-guiden lister rutene. Alle turister trenger øyas turistkort, COP 153 000 i 2026 med bidraget til turistinfrastruktur. Det kan være inkludert i flybilletten eller pakken din, og hvis det ikke er det, betaler du det kontant i skranken på flyplassen samme dag som flyet går. SATENA flyr videre til Providencia hver dag."
+   ]
+  },
+  {
+   "title": "Drosjer, apper og veien på dagtid",
+   "paragraphs": [
+    "Stopp aldri en drosje på gaten: Storbritannia melder om ekspresskidnappinger, overfall og ran i drosjer uten tillatelse, og Tyskland melder om ran selv i vanlige gule drosjer ved Bogotás flyplass. Bestill en drosje med tillatelse over telefon eller app, eller gjennom hotellet. Mange restauranter ringer etter en for deg. Skyssappene er Uber, Cabify, DiDi og Taxis Libres. Canada råder sine borgere til å unngå offentlig transport helt. For dem erstatter en tur bestilt i app eller en bil bestilt gjennom hotellet bussen.",
+    "Mellom byene bør du bare reise på dagtid og holde deg til hovedveiene. Storbritannia melder om flere væpnede ran på busser den siste tiden, og Tyskland fraråder nattereiser, bussreiser inkludert, og å stoppe ved bomstasjoner, der eksplosive angrep har rammet veiene mellom byene siden oktober 2026. På bussen bør du ha vesken hos deg i stedet for i hattehyllen, slik Canada råder til, og du bør ikke ta imot mat eller drikke fra medpassasjerer.",
+    "En leiebil passer best i kaffeområdet. Et britisk kortførerkort er gyldig, og Canada godtar et kanadisk førerkort for den tillatte oppholdstiden, men utleiefirmaer ber ofte om et internasjonalt førerkort, pass og kredittkort. Canada advarer om at regntidene, fra april til mai og fra oktober til november, gjør veiene spesielt farlige. Etter en ulykke må du bli på stedet: å forlate det kan regnes som en innrømmelse av skyld. Landminer er fortsatt en risiko i landlige områder utenfor hovedveiene, så hold deg til asfalten. [Guiden til helse og sikkerhet](colombia/health-and-safety-colombia) gjengir hver regjerings råd etter region."
+   ]
+  },
+  {
+   "title": "Hva du bør bestille, og i hvilken rekkefølge",
+   "paragraphs": [
+    "Bestill flyene først: de bestemmer dagene, og prisene deres stiger raskest. Lander du etter mørkets frembrudd, la hotellet bestille flyplassturen for første natt. COMBUSES-billetten, kystbussen og transporten til Tayrona kan vente til en dag eller to i forveien, siden parkdagen avhenger av været. Planlegg rundt tirsdagsstengingen av Arví-taubanen og stengeperiodene i Tayrona."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Kan jeg kjøpe TuLlave-kort på flyplassen i Bogotá?",
-   "a": "Flyplassen oppgir en salgskiosk i terminal 1, plan 1, rett overfor dør 1."
+   "q": "Hvordan kommer jeg meg fra Bogotás flyplass til La Candelaria?",
+   "a": "Ta buss M86 fra stoppene utenfor dørene 1 og 8 langs Calle 26 til stoppet Museo Nacional, COP 3 550 per tur med et TuLlave-kort til COP 8 000, og deretter en kort drosjetur. Eller ta en godkjent gul drosje fra den offisielle drosjeholdeplassen, etter taksameter pluss et flyplasstillegg på COP 8 000."
   },
   {
-   "q": "Ligger Medellíns internasjonale flyplass i sentrum?",
-   "a": "Nei. José María Córdova ligger i Rionegro."
+   "q": "Hvordan kommer jeg meg fra Medellíns flyplass til El Poblado?",
+   "a": "COMBUSES går hvert 15. minutt døgnet rundt til Paradero San Diego, fra COP 20 000, på 35 til 45 minutter. Derfra er det kort vei til El Poblado med drosje med taksameter. En drosje til flyplassen koster byens faste pris på COP 132 000 per bil."
   },
   {
-   "q": "Er Cartagena et stopp på flyet Bogotá–Medellín?",
-   "a": "Det er en egen etappe. LATAM selger ruter til Cartagena fra begge byer."
+   "q": "Bør jeg fly eller ta buss mellom Bogotá, Medellín og Cartagena?",
+   "a": "Fly. Bogotá–Medellín tar omtrent en time og Medellín–Cartagena omtrent en time og et kvarter, mot 10 timer eller mer med buss over fjellene."
   },
   {
-   "q": "Hvilken inngang bør stå på transportbestillingen til Tayrona?",
-   "a": "Velg inngang etter stien eller bukten du vil besøke. Zaino og Bahía Concha passer for ulike utflukter."
+   "q": "Hvordan kommer jeg meg fra Cartagena til Santa Marta?",
+   "a": "Ta en Berlinastur-minibuss, fra COP 90 000 per person. På vei tar turen to til fire timer."
+  },
+  {
+   "q": "Kan jeg bruke Uber i Colombia?",
+   "a": "Ja. Skyssappene er Uber, Cabify, DiDi og Taxis Libres, og en tur bestilt i app er tryggere enn en drosje du har stoppet på gaten."
+  },
+  {
+   "q": "Hvilken inngang til Tayrona bør jeg bruke?",
+   "a": "Zaino, 32 km fra Santa Marta, til Cañaveral, Arrecifes og Cabo San Juan. Calabazo, ved kilometer 20, til turen via Playa Brava. Palangana til Gayraca og Neguanje. Bahía Concha til sin egen bukt."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "El Dorado internasjonale lufthavn – kollektivtransport",
-   "supports": "Portal El Dorado, oppladbart reisekort og utsalgssted i terminal 1."
+   "label": "ProColombia, transport og mobilitet",
+   "supports": "El Dorado den største og travleste flyplassen; Avianca, LATAM Airlines og SATENA blant innenriksselskapene; bestill én til to måneder i forveien; TuLlave-kort til TransMilenio; Cívica-kort til Medellíns metro; Uber og Cabify; godkjente drosjeholdeplasser ved flyplasser og terminaler."
   },
   {
-   "label": "ProColombia – Bogotá",
-   "supports": "La Candelaria, Plaza de Bolívar, helligdommer i åsene, høyde, museer, adkomst og regional mat."
+   "label": "ProColombia, Cartagena (spansk)",
+   "supports": "Cartagena omtrent 650 km fra Bogotá i luftlinje; direkteflyginger på omtrent 1 time og 30 minutter fra Bogotá og omtrent 1 time og 15 minutter fra Medellín; på vei fra Barranquilla og Santa Marta, turer på 2 til 4 timer."
   },
   {
-   "label": "ProColombia – Medellín",
-   "supports": "Museo de Antioquia og museet for moderne kunst, Parque Explora, sesongen for blomsterfesten, lokale retter, El Poblado og Rionegro lufthavn."
+   "label": "ProColombia, Salento og voksspalmene",
+   "supports": "På vei 316 km fra Bogotá til Armenia, omtrent 6 timer; Armenia til Salento 25 km, omtrent 25 minutter; Willys-jeeper fra torget i Salento til Cocora-dalen."
   },
   {
-   "label": "ProColombia – Cartagena",
-   "supports": "Befestninger, gamleby, kyst, adkomst med fly og bil samt lokalt kjøkken."
+   "label": "ProColombia, Armenia",
+   "supports": "Flyplass 15 km sør for byen nær La Tebaida, med direkteflyginger til Bogotá; Pereira en time mot nord."
   },
   {
-   "label": "LATAM – Bogotá til Medellín",
-   "supports": "Flyselskapet selger billetter mellom byene."
-  },
-  {
-   "label": "LATAM – Medellín til Cartagena",
-   "supports": "Flyselskapet selger billetter mellom byene."
-  },
-  {
-   "label": "LATAM, Bogotá til Cartagena",
-   "supports": "Flyselskapet selger billetter mellom byene."
-  },
-  {
-   "label": "Parques Nacionales Naturales – Tayrona",
-   "supports": "Adkomstsektorer, priser, stengeperioder, forsikring, badeområder og inngangsvilkår."
-  },
-  {
-   "label": "Det britiske utenriksdepartementet – sikkerhet",
-   "supports": "Drosjeråd, autoriserte drosjer på El Dorado, væpnede bussran og veireiser om natten."
-  },
-  {
-   "label": "COMBUSES – flybussen mellom San Diego og lufthavnen",
-   "supports": "Flybussen mellom San Diego og lufthavnen, laveste enveispris og eksempler på rutetid i begge retninger."
-  },
-  {
-   "label": "TransMilenio, priser i 2026",
-   "supports": "Vanlig påstigning på kollektivtransport i byen koster COP 3 550."
-  },
-  {
-   "label": "TuLlave, korttyper",
-   "supports": "Anonymt kort til COP 8 000 og unntak fra overgangsordningen."
-  },
-  {
-   "label": "Cartagena Indias, privat flyplasstransport",
-   "supports": "Privat transport fra flyplassen for én til fire reisende og operatørens anslag for kjøretid."
-  },
-  {
-   "label": "Metro de Medellín – reisendes takster",
-   "supports": "Cívica Eventual koster COP 12 100. Priser for upersonlige kort og kort til sporadisk bruk varierer etter overgangsgruppe. COP 4 400 gjelder gruppe 1–4."
-  },
-  {
-   "label": "Hotel Villa Real – beliggenhet",
-   "supports": "Gateadresse, nærliggende Estadio stasjon og resepsjon åpen 24 timer i døgnet."
-  },
-  {
-   "label": "France Diplomatie – sikkerhetsråd for Medellín",
-   "supports": "Unngå området ved Atanasio Girardot stadion rundt Estadio metrostasjon på fotballkampdager."
+   "label": "MinCIT, gjenåpning av Matecaña flyplass (29. august 2026)",
+   "supports": "Gradvis gjenåpning av Matecaña etter jordskjelvet den 10. august, godkjent av luftfartsmyndigheten den 22. august."
   },
   {
    "label": "Wingo, Bogotá til Medellín",
-   "supports": "Omtrentlig flytid for selskapets direkteforbindelse."
+   "supports": "Direkteflyging omtrent 1 time; COP 166 999 den 12. desember 2026; bagasje som tillegg."
+  },
+  {
+   "label": "Wingo, Medellín til Cartagena",
+   "supports": "Pris fra COP 197 703 den 15. desember 2026; daglige desemberpriser opptil COP 717 733."
+  },
+  {
+   "label": "Wingo, Bogotá til Cartagena",
+   "supports": "COP 230 128 til 375 651 fra 12. til 17. desember 2026; bagasje og tilleggstjenester som tillegg."
+  },
+  {
+   "label": "Wingo, Bogotá til Santa Marta",
+   "supports": "Direkteflyging på omtrent en time og en halv; enveispriser fra COP 212 553 i desember 2026."
+  },
+  {
+   "label": "Wingo, Bogotá til Armenia",
+   "supports": "Direkteflyging på 1 time og 6 minutter; priser i desember 2026 fra COP 122 733."
+  },
+  {
+   "label": "Wingo, Cartagena til Bogotá",
+   "supports": "Pris på COP 231 128 den 18. desember 2026."
+  },
+  {
+   "label": "Bogotá kommune, SITP-ruter til El Dorado",
+   "supports": "Rute M86 langs Calle 26 med stopp ved Museo Nacional og langs Carrera 7; hvert 7. minutt mandag til fredag; M86 fra flyplassen mandag–fredag 04:30–22:00, lørdag 05:00–22:00, søndager og helligdager 06:00–21:00."
+  },
+  {
+   "label": "Bogotá kommune, TransMilenio for førstegangsbesøkende",
+   "supports": "Flybussholdeplasser merket «Bus satélite aeroportuario» ved inngang 1 og 8; TuLlave-skranken for personalisering, som selger grunnkortet, ved inngang 4 i første etasje på El Dorado."
+  },
+  {
+   "label": "TransMilenio, pris for 2026",
+   "supports": "Samlet pris for 2026 på COP 3 550 for TransMilenios hovedlinjer, matebusser og taubaner."
+  },
+  {
+   "label": "TuLlave, korttyper",
+   "supports": "Anonymt kort COP 8 000, solgt på TransMilenio-stasjoner, uten overganger; personalisert kort COP 8 000 med overganger."
+  },
+  {
+   "label": "Bogotás rettsregister, dekret 042 av 2026",
+   "supports": "Drosjetaksameter COP 4 500 i startpris og COP 159 per enhet på 100 meter; flyplasstillegg COP 8 000; tillegg for natt (19:00–06:00), søndag og helligdag COP 3 800."
+  },
+  {
+   "label": "Terminal de Transporte de Bogotá",
+   "supports": "Terminal Salitre på Diagonal 23 nr. 69-11, Terminal Sur på Calle 57Q nr. 75F-82, Terminal Norte på Calle 192 nr. 19-43."
+  },
+  {
+   "label": "Noticias Caracol, priser for bussreiser i Cundinamarca for 2026",
+   "supports": "Bogotá til Zipaquirá COP 10 500 fra januar 2026."
+  },
+  {
+   "label": "Catedral de Sal de Zipaquirá, priser",
+   "supports": "Busser fra Salitre-terminalen eller Portal Norte."
+  },
+  {
+   "label": "COMBUSES, flyplasstjeneste i Medellín",
+   "supports": "Flyplass i Rionegro omtrent 35 km fra Medellín; Paradero San Diego hvert 15. minutt, 24 timer; stopp i Carrera 50A ved Plaza Botero hvert 15. minutt; Metro Exposiciones nordinngang hvert 20. minutt, 04:00–18:00; 35 minutter oppgitt, eksempel på rutetabell 45 minutter; fra COP 20 000; billetter gyldige i 30 dager; én håndbagasje og én innsjekket bag på 23 kg inkludert."
+  },
+  {
+   "label": "Alcaldía de Medellín, drosjepriser 2026",
+   "supports": "Vanlig drosje COP 5 900 i startpris, COP 200 for hver 82 meter, minstepris COP 8 300; pris til José María Córdova flyplass COP 132 000."
+  },
+  {
+   "label": "Metro de Medellín, brukerpriser",
+   "supports": "Cívica Eventual COP 12 100; pris for kortinnehaver og enkeltreise COP 4 400; linje L pris for utlendinger og allmennheten COP 26 700; linje A og B 04:30–23:00."
+  },
+  {
+   "label": "France Diplomatie, sikkerhet i Colombia",
+   "supports": "Unngå bydelene rundt Atanasio Girardot-stadion (Metro Estadio) på kampdager; kjør bare på dagtid og på hovedveier; bestill drosje via app (Uber, Cabify, Taxis Libres, DiDi). Apper nevnt: Cabify, Uber, DiDi; Uber, Cabify, Taxis Libres."
+  },
+  {
+   "label": "Terminales Medellín, Guatapé",
+   "supports": "Sotrapeñol til Guatapé 05:00–20:00 hvert 30. minutt, COP 20 000, fra Terminal del Norte."
+  },
+  {
+   "label": "Terminales Medellín, Pereira og Armenia",
+   "supports": "Flota Occidental på Terminal del Sur, billettluke 13: Medellín–Pereira fra COP 60 000, Medellín–Armenia fra COP 72 000, Medellín–Salento COP 78 000."
+  },
+  {
+   "label": "Reiseportalen for Cartagena de Indias, flyplasstransport",
+   "supports": "Privat transport fra flyplassen for én til fire personer COP 50 000; 15–30 minutter."
+  },
+  {
+   "label": "Fortificaciones de Cartagena, Cartagenas bymurer",
+   "supports": "Historisk sentrum 45 minutter fra bussterminalen."
+  },
+  {
+   "label": "Berlinas del Fonce, Berlinastur-minibusser",
+   "supports": "Cartagena–Barranquilla og Barranquilla–Santa Marta COP 45 000; Cartagena–Santa Marta COP 90 000; én håndbagasje og én innsjekket bag per passasjer; Berlitur opptil 23 daglige avganger Barranquilla–Cartagena i minibusser med 16 seter."
+  },
+  {
+   "label": "Parques Nacionales Naturales, Corales del Rosario y de San Bernardo",
+   "supports": "Båter fra Muelle La Bodeguita ved Avenida Blas de Lezo, der de godkjente operatørene er, avganger 08:00–10:00, 1–2 timer; ulykkesforsikring fra parkens samarbeidende forsikringsselskaper."
+  },
+  {
+   "label": "Parques Nacionales Naturales, resolusjon 551 av 2025 (inngangsavgifter 2026)",
+   "supports": "Corales del Rosario y San Bernardo: inngangsavgift COP 13 500."
+  },
+  {
+   "label": "El Espectador, Santa Martas buss- og drosjepriser for 2026 (28. januar 2026)",
+   "supports": "Buss COP 2 950, COP 3 050 med klimaanlegg; drosje minstepris COP 8 600; faste priser til flyplassen COP 40 136, Bahía Concha COP 96 930 og Tayrona-inngangen COP 138 408."
+  },
+  {
+   "label": "Radio Nacional de Colombia, Santa Martas drosjedekreter (27. januar 2026)",
+   "supports": "Taksameter påbudt; en sjåfør som nekter å bruke det, kan bare ta minsteprisen."
+  },
+  {
+   "label": "ProColombia, Santa Marta",
+   "supports": "Simón Bolívar flyplass 15 minutter fra det historiske sentrum."
+  },
+  {
+   "label": "Parques Nacionales Naturales, Tayrona",
+   "supports": "Bahía Concha gjennom Bastidas og Altos de Bahía Concha, 15 minutter med bil til porten og 20 minutter til fots; Palangana ved km 5 før bomstasjonen, 5 minutter til billettkontoret; Calabazo ved km 20, 35 minutter med bil eller bybuss; Zaino 32 km, 45 minutter med bil; båter fra Bahía Concha til Waikiki og Bonito Gordo; Palangana til Gayraca og Neguanje (dagsbesøk); tur fra Calabazo til Playa Brava, Boca del Saco og Cabo San Juan; Zaino til Cañaveral, Arrecifes og Cabo San Juan del Guía; båter fra Santa Marta, El Rodadero og Taganga, forsikring og avgift før besøket; stengte perioder 1–15 februar, 1–15 juni, 19 oktober–2 november. Ingen reservasjoner til Tayrona: billetter selges daglig ved billettkontoret; Calabazo 35 minutter med privat kjøretøy eller bybuss; inngang Zaino 07:00-15:00 (høysesong), fra 08:00 (lavsesong); Calabazo 06:00-13:00."
+  },
+  {
+   "label": "Parques Nacionales Naturales, resolusjon 112 av 2026 (gjenåpning av Tayrona)",
+   "supports": "Gjenåpning fra 5. mars 2026; adkomsten til Bahía Concha bare åpen for fotgjengere og lette elektriske kjøretøy til veien er utbedret."
+  },
+  {
+   "label": "Guvernøren for øygruppen, dekret 0010 av 2026",
+   "supports": "COP 153 000 til sammen for turistkort og infrastrukturbidrag i 2026; inkludert i fly- eller sjøbilletten eller pakken."
+  },
+  {
+   "label": "ProColombia, San Andrés-øya",
+   "supports": "Turister kjøper turistkortet i skranken på flyplassen samme dag som flyet går, betalt kontant."
+  },
+  {
+   "label": "Satena, flyginger til Providencia",
+   "supports": "Flyginger mellom San Andrés og Providencia alle ukedager."
+  },
+  {
+   "label": "Storbritannia FCDO, sikkerhet og trygghet",
+   "supports": "Ekspresskidnappinger og ran i drosjer uten tillatelse; drosjer med tillatelse bestilt per telefon eller internett eller via hotell; restauranter bestiller drosjer; ikke slå av drosjer på gaten; bare godkjente drosjer ved El Dorado, gule med hvite skilt; Uber og Cabify; væpnede ran på busser; unngå å reise om natten; britisk kortførerkort; utleiefirmaenes krav (internasjonalt førerkort, ett års erfaring, pass, kredittkort); landminer i landlige områder; 767 veipolitiet."
+  },
+  {
+   "label": "Canadas regjering, reiseråd for Colombia",
+   "supports": "Unngå offentlig transport; ikke legg bagasje i hattehyllen; pålitelige drosjer gjennom hoteller eller en skyssapp; båtulykker med turbåter uten tillatelse i Cartagena, San Andrés og Santa Marta; veisperringer på Route 90; ring 767; aggressive sjåfører; regntider april–mai og oktober–november; kanadisk førerkort godtas; bli på ulykkesstedet."
+  },
+  {
+   "label": "Tysklands utenriksdepartement, Colombia",
+   "supports": "Ran selv i vanlige gule drosjer ved Bogotás flyplass; turer bestilt i app tryggere; unngå nattereiser, busser inkludert; siden oktober 2026 eksplosive angrep på bomstasjoner på veier mellom byer; ikke stopp ved bomstasjoner."
+  },
+  {
+   "label": "Rápido Ochoa, Medellín til Bogotá",
+   "supports": "Fra Terminal Norte, 10 til 11 timer avhengig av avgang; fra COP 130 000 enkeltbillett (priser lest 4. desember 2026 for uken etter)."
+  },
+  {
+   "label": "Rápido Ochoa, Medellín til Cartagena",
+   "supports": "Fra Terminal Norte, 12 t 10 min til 15 t 40 min avhengig av avgang; første avgang 05:30 med ankomst 18:30; fra COP 162 000 enkeltbillett."
+  },
+  {
+   "label": "ProColombia, Pereira",
+   "supports": "Fra Medellín via en fjellrute på omtrent tre og en halv time."
+  },
+  {
+   "label": "Expreso Brasilia, Línea Mar (13. november 2026)",
+   "supports": "Direkte minibusser mellom Barranquilla og Cartagena via Vía al Mar: 15 daglige avganger, første kl. 05:00 og 05:30, deretter hver time til 18:00; pris COP 40 000."
   }
  ],
  "airport": {
@@ -143,27 +303,27 @@
  },
  "photos": {
   "transport-colombia-1": {
-   "alt": "TransMilenio-buss ved en holdeplass på Avenida Caracas i Bogotá",
-   "caption": "TransMilenio-buss ved en holdeplass på Avenida Caracas i Bogotá."
+   "alt": "TransMilenio-buss ved et stopp på Avenida Caracas i Bogotá",
+   "caption": "TransMilenio-buss ved et stopp på Avenida Caracas i Bogotá."
   },
   "transport-colombia-2": {
-   "alt": "Taubanevogn på vei mot Santo Domingo stasjon i Medellín",
-   "caption": "Taubanevogn på vei mot Santo Domingo stasjon i Medellín."
+   "alt": "Gondol på vei inn mot Santo Domingo stasjon i Medellín",
+   "caption": "Gondol på vei inn mot Santo Domingo stasjon i Medellín."
   },
   "transport-colombia-3": {
-   "alt": "Busser ved bygningene i La Alpujarra i Medellín",
-   "caption": "Busser ved bygningene i La Alpujarra i Medellín."
+   "alt": "Busser som passerer byggene ved La Alpujarra i Medellín",
+   "caption": "Busser som passerer byggene ved La Alpujarra i Medellín."
   },
   "transport-colombia-4": {
-   "alt": "Buss på Carrera Quinta ved katedralen i Santa Marta",
-   "caption": "Buss på Carrera Quinta ved katedralen i Santa Marta."
+   "alt": "Buss i Carrera Quinta ved siden av katedralen i Santa Marta",
+   "caption": "Buss i Carrera Quinta ved siden av katedralen i Santa Marta."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
