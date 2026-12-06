@@ -84,6 +84,13 @@ class MoreFalsePositiveTests(unittest.TestCase):
         self.ok('pt', 'the same back on day 4, and MXN 6 for a taxi', 'o mesmo no dia 4, e MXN 6 de táxi')
         self.ok('pl', 'S/163 from 2027 and S/152 in 2026', 'S/163 od 2027 i S/152 w 2026')
 
+    def test_round3(self):
+        self.ok('pl', 'half-day trip ARS 47,400, full day ARS 52,000', 'wycieczka na pół dnia 47 400 ARS, cały dzień 52 000 ARS')
+        self.ok('it', 'crema del día CLP 10,000; pisco sour CLP 7,000', 'crema del día 10.000 CLP; pisco sour 7.000 CLP')
+        self.ok('no', 'ARS 47,400 in 2026, ARS 52,000 from January 2027', 'ARS 47 400 i 2026, ARS 52 000 fra januar 2027')
+        self.ok('it', 'USD 37 by car for up to 3 and USD 45 by van for up to 6', 'USD 37 in auto per un massimo di 3 persone e USD 45 in furgone per un massimo di 6 persone')
+        self.ok('it', 'from USD 35, 4½ to 6½ hours', 'da USD 35, 4½ - 6½ ore')
+
     def test_dates(self):
         self.ok('da', 'BOB 12.09 for 5 to 7 December. Until April 2026 it was held.',
                 'BOB 12,09 fra den 5. december til den 7. december. Indtil april 2026 blev den holdt.')
