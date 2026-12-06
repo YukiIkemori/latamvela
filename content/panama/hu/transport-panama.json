@@ -1,166 +1,311 @@
 {
  "lang": "hu",
  "source": "transport-panama",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Közlekedés Panamában",
  "province": "Panama",
- "title": "Közlekedés Panamában: két városi repülőtér, távolsági buszok és szigeti hajók",
- "description": "Találja meg a megfelelő panamavárosi indulási pontot Davidba, Bocas del Toróba vagy Cartíba, és igazítsa a hajójegyet ahhoz a szigethez, ahol aludni fog.",
- "searchIntent": "Találja meg a megfelelő panamavárosi indulási pontot Davidba, Bocas del Toróba vagy Cartíba, és igazítsa a hajójegyet ahhoz a szigethez, ahol aludni fog.",
- "intro": "Az Albrook név egy metrómegállón, egy távolsági buszpályaudvaron és egy repülőtéren is szerepel. Ezek közül csak az egyikhez tartozik járatszám. Induljon ki a jegyén szereplő kódból, és onnan, az indulási pulttól visszafelé haladva tervezze meg az utat a szálloda ajtajáig.",
- "answer": "Először a repülőjáratot vagy a távolsági buszt foglalja le, a jegyen szereplő repülőtéri kód vagy terminálnév alapján. Az albrooki repülőtér kódja PAC, a Tocumené PTY. A davidi távolsági busz az albrooki buszpályaudvarról indul. A metró viteldíja a két vonalra együtt US$0,85. A boquetei transzferbusz és a hajó Bocas Townba fejenként US$45,85 a foglalási díjjal együtt.",
- "duration": "A nyugati szálláshelyek között hagyjon egy utazási napot",
- "base": "Tocumen és Albrook Panamavárosban; David és Almirante nyugaton",
- "season": "A tengeri viszonyok megváltoztathatják a szigeti transzfer utolsó szakaszát.",
+ "title": "Közlekedés Panamában: két városi repülőtér, autóbuszok és szigeti hajók",
+ "description": "Találja meg a megfelelő panamavárosi indulási pontot Davidba, Bocas del Toróba vagy Cartíba, és párosítsa a hajójegyet azzal a szigettel, ahol alszik.",
+ "searchIntent": "Találja meg a megfelelő panamavárosi indulási pontot Davidba, Bocas del Toróba vagy Cartíba, és párosítsa a hajójegyet azzal a szigettel, ahol alszik.",
+ "intro": "Panama keskeny, és a legtöbb út egy vonalat követ: a Pánamerikai országút nyugatra a fővárosból Davidig és a costa ricai határig, a karibi szigeteket pedig repülővel, mikrobusszal és hajóval lehet elérni. Az Albrook név egy metróállomást, az országos autóbusz-pályaudvart és egy belföldi repülőteret is jelent, és csak a repülőtérre szól járatszám.",
+ "answer": "A tíznapos útvonalhoz először a két repülőjegyet foglalja le: a Copát Tocumenből Davidba (egy útra kb. **US$80**), valamint az Air Panamát vagy a Flytripet Bocas del Toróból vissza az albrooki repülőtérre, amely a várost átszelve Tocumentől távol van. A kettő között a Panama Shuttles mikrobusza és vízitaxija Boquetéből Bocas Townba személyenként **US$40,95**. Az Expreso Bocas, az Almirantéig tartó autóbusz a bocasi hajókhoz, Albrookból csak 22:00-kor indul, és Kanada figyelmeztet a Pánamerikai országút éjszakai útépítéseire, ezért inkább repüljön, mint hogy éjszaka utazzon. Guna Yalába a szolgáltató közös 4×4-ese Cartíig és a hajó a szigeti tartózkodással együtt jár: vigye magával az eredeti útlevelét és a belépődíjat készpénzben. Tocumenből vegye az érkezési csarnok előtti hivatalos taxiállomás taxiját, vagy könnyű poggyásszal a metróhoz induló járatot.",
+ "duration": "Egy utazási nap a nyugati éjszakai bázisok között",
+ "base": "Tocumen és Albrook Panamavárosban; David, Almirante és Cartí",
+ "season": "A tengeri viszonyok megállíthatják a szigeti hajókat, a tüntetések pedig rövid időn belül lezárhatják a Pánamerikai országutat.",
  "keywords": [
   "Közlekedés Panamában",
-  "panamai utazás",
-  "közlekedés Panama"
+  "Panama utazás",
+  "közlekedés panama"
  ],
  "sections": [
   {
-   "title": "A Tocumen repülőtérről a városba",
+   "title": "Két útvonal, öt szakasz: mindegyik hogyan teszi meg",
    "paragraphs": [
-    "Az 1-es terminálról menjen a 2-es kijárathoz a metróhoz közlekedő repülőtéri transzferbuszhoz. A 2-es terminálról a 18-as kijáratot használja. A repülőtéri szárnyvonal a Corredor Surnál csatlakozik a 2-es vonalhoz. Ott szálljon át San Miguelito felé, ahol az 1-es vonal kiszolgálja a banknegyedet, és továbbmegy Albrookig. A viteldíj csak a 2-es vonalra US$0,50, a két vonalra együtt US$0,85; a külön, feltölthető utazókártya US$2. A Tocumen repülőtér a Visa- és Mastercard-fizetést is feltünteti.",
-    "Nehéz csomagokkal vagy a metró üzemideje után utazik? Foglaljon autót a Tocumen repülőtérről a szállodába. Ha a következő jegyén PAC szerepel, a sofőrnek a Marcos A. Gelabert repülőteret adja meg. Ha PTY áll rajta, a Tocumen repülőtérről indul. Az albrooki metróállomás a távolsági buszpályaudvarhoz csatlakozik; ha ehhez a pályaudvarhoz megy, az nem helyettesíti a belföldi járatok utasfelvételi pultjához vezető utat."
+    "Panama első útjai háromféle közlekedést használnak: rövid belföldi járatokat a nagy távolságokra, közös mikrobuszt és vízitaxikat a nyugati oldalon, valamint 4×4-est és kis hajót Guna Yalához. A táblázat az [első utazási útmutatónk](panama/first-trip-panama) két útvonalának minden szakaszát megadja, az utazás sorrendjében, egy felnőtt viteldíjával:",
+    "| Szakasz | Hogyan | Idő | Viteldíj |\n| --- | --- | --- | --- |\n| Tocumen (PTY) – David (DAV) | Copa, közvetlen | kb. 50 perc | kb. US$80 |\n| A davidi repülőtértől Bajo Boquetébe | Taxi, 40 km | kb. 50 perc | kb. US$45 autónként |\n| Boquete – Bocas Town | Panama Shuttles mikrobusz, majd vízitaxi Almirantéból | 3½–4½ óra | US$40,95 |\n| Bocas del Toro – Albrook (PAC) | Air Panamá vagy Flytrip | menetrend szerint 1 óra | kb. US$131–171 |\n| Panamaváros – egy guna yalai sziget | A szolgáltató közös 4×4-ese Cartíig, majd egy kis hajó | kb. 2½ óra közúton, majd a hajó | a szigeti csomagban, plusz US$22–23 készpénzes díjak |",
+    "Két tény alakítja a tervet. Az Air Panamá és a Flytrip az albrooki Marcos A. Gelabert repülőtérről (PAC) indul, nem Tocumenből, az Expreso Bocas, az Almirantéig tartó autóbusz a bocasi hajókhoz, pedig csak éjszaka jár. Ezért a tíznapos útvonal Copával indul Tocumenből, Albrookba repül vissza, és egy utolsó éjszakát a városban tart; a hétnapos útvonalhoz nem kell repülés."
    ]
   },
   {
-   "title": "Davidba busszal vagy repülővel",
+   "title": "Érkezés Tocumenbe: taxiállomás, metrójárat vagy előre foglalt autó",
    "paragraphs": [
-    "A Terminales Panamá David a Gran Terminal Nacional de Transporte B-29 és B-30 pultjánál árusítja távolsági buszjegyeit. A busz indulását a pultnál ellenőrizze; a nyitvatartás a jegyárusításra vonatkozik. A turisztikai hivatal tájékoztatása szerint a közúti út a fővárosból Boquetébe nagyjából hét-nyolc órát vesz igénybe. Számoljon a davidi átszállással, és ahol lehet, válasszon nappali indulást: az éjszakai közúti utazásról a [biztonsági útmutató](panama/health-and-safety-panama) szól.",
-    "Rövidebb utazási naphoz a Copa a Tocumen (PTY)–David (DAV) járatot árusítja, az Air Panamá menetrendje pedig 45 percet ad meg az Albrookból (PAC) Davidba tartó járatára. Davidból Boquetéig körülbelül 50 perc közúton. Mielőtt repülőjáratot választana, hasonlítsa össze a városi transzfert és a feladható poggyászkeretet."
+    "A repülőtéri szövetkezet taxijai hivatalos állomásokon várnak közvetlenül az érkezési csarnokok előtt mindkét terminálon, éjjel-nappal, rögzített viteldíjjal legfeljebb két főre: US$30 Panamaváros központjába (Panamá Centro a szövetkezet listáján), US$35 Albrookba és US$38 Amadorba. A sofőrök a szövetkezet ingét és egy fényképes igazolványt viselnek az egységszámukkal, amelyet az autó hivatalos matricái megismételnek. Németország ezt az állomást vagy egy online foglalt autót sokkal biztonságosabbnak mondja, mint az úton megállított taxit.",
+    "Könnyű poggyásszal vegye a repülőtér metróhoz induló járatát: az 1. terminálon a 2. kapunál, a 2. terminálon a 18. kapunál indul a 2-es vonal repülőtéri ágához, amely a Corredor Surnál csatlakozik a fő vonalhoz. San Miguelitónál szálljon át az 1-es vonalra, amely a központon át Albrookig megy. A viteldíj US$0,50 csak a 2-es vonalon, vagy US$0,85 a két vonalon át, egy újratölthető kártyán, amelyet minden állomáson US$2-ért árulnak, és legfeljebb 100 × 75 × 65 cm-es bőröndök vihetők. A vonatok hétköznap 5:00-tól 23:00-ig, szombaton 5:00-tól 22:00-ig, vasárnap és ünnepnapokon 7:00-tól 22:00-ig közlekednek, ezért késői landolásnál a taxi marad.",
+    "Ha bent szeretné, hogy fogadják, az Encounter Panama US$35-t kér Tocumen és egy panamavárosi szálloda között egy vagy két személyre."
    ]
   },
   {
-   "title": "Boquetéből egy szigeti ágyig",
+   "title": "Panamaváros körül: metró, buszok, taxik és alkalmazások",
    "paragraphs": [
-    "A Parque Centraltól a Panama Shuttles fejenként US$45-öt kér a kisbuszért és a hajóért Bocas Townba, plusz US$0,85 foglalási díjat. A visszaigazolás után foglalóként fizessen fejenként US$10,85-öt, a sofőrnek pedig US$35-öt készpénzben. A reggeli indulás 7 órakor van, a becsült érkezés 11:30; a délutáni járat 13 órától körülbelül 16:30-ig tart. A közúti és vízi szakasz közötti átszállás Almirantéban van. Az első hajó Isla Colónon köt ki.",
-    "Panamavárosból egyenesen busszal utazik? A Transporte Expreso Bocas a K-05-ös pultnál árusít jegyeket az Almirantét is kiszolgáló szárazföldi útvonalára. Az átkelést külön foglalja le. A Bocas Water Taxi fejenként US$8-at ad meg Almirantéból a Bocas Town-i kikötőig Isla Colónon, ez körülbelül 25–30 perc a vízen. Az almirantei mólónál a visszaigazolásában szereplő találkozási pontot használja. Ha a szobája Bastimentoson van, számoljon még egy átkeléssel: ennél a szolgáltatónál egy közös út a városból Old Bankba US$8, a Red Froghoz US$11. Az indulásokat az időjárás és a tenger állapota határozza meg."
+    "A metró 1-es vonala a látogatók vonala: a központon át Albrookig megy, ahol az állomás az országos autóbusz-pályaudvarhoz csatlakozik, a Vía Argentina állomás pedig El Cangrejót szolgálja ki, a banknegyedtől kb. 13 perces sétára. Egy út csak az 1-es vonalon US$0,35; egy harmadik vonal épül. A [panamavárosi útmutatónk](panama/panama-city) a városi napokat e megállók köré tervezi.",
+    "A buszok betöltik a hézagokat. A Metrobus viteldíja az útvonaltól függően US$0,25 és US$1,25 között van egy útra, legfeljebb két átszállással együtt, és újratölthető kártyával fizetik, ugyanazzal, mint a metrót, amelyet mindkét tocumeni terminálon is árulnak; a buszok 5:00-tól 23:00-ig járnak. Az Albrook metróállomástól az Albrook–Amador busz 30 percenként megy az Amador Causeway-hez és a Biomuseóhoz, a C810-es busz pedig az albrooki pályaudvartól a miraflores-i zsilipekhez; a [Panama-csatorna útmutatónk](panama/panama-canal) mindkét látogatást ismerteti. Kanada megjegyzi, hogy a városi buszok nem mindig tartják a rendszeres útvonalat, és tolvajok dolgoznak rajtuk, ezért tartsa maga előtt a táskáját.",
+    "A városi taxik sárgák, és nincs taxaméterük: a viteldíj az átszelt zónáktól függ, ezért indulás előtt egyezzen meg, és legyen Önnél apró pénz. Kanada azt tanácsolja, hogy regisztrált taxikat vegyen igénybe bevásárlóközpontok, szállodák és közlekedési csomópontok állomásairól, a hátsó ülésen üljön, és utasítsa vissza a megosztást; Franciaország hozzáteszi, hogy kerülje a sötétített ablakú taxit és azt, amelyben már ül utas. A fuvarmegosztó alkalmazásokat az egész országban általánosan használják, az Egyesült Királyság pedig a taxik helyett ezeket vagy a szálloda által szervezett fuvart ajánlja; beszállás előtt ellenőrizze, hogy a sofőr és a rendszám egyezik az alkalmazással, ahogy Kanada tanácsolja.",
+    "Az Air Panamához és a Flytriphez az Avenida Canfielden lévő albrooki Marcos A. Gelabert repülőtérre menjen: a metróállomás az autóbusz-pályaudvart szolgálja ki, nem a repülőteret, ezért vegyen taxit, alkalmazásos autót vagy ajtótól ajtóig transzfert. Az Encounter Panama US$20-t kér egy városi szálloda és az albrooki repülőtér között egy vagy két személyre."
    ]
   },
   {
-   "title": "Védje a hazautazó járatát",
+   "title": "Belföldi járatok: David, Bocas del Toro és a poggyászszabályok",
    "paragraphs": [
-    "A Flytrip és az Air Panamá egyórás járatokat hirdet Isla Colón és a főváros között. A Flytrip a bocasi járatokhoz az albrooki Marcos A. Gelabert repülőtér főterminálját használja. A menetrendje szerint a 16 órai Panamaváros–Bocas járat csak bizonyos napokon közlekedik. Ha másnap reggel a Tocumen repülőtérről szeretne elrepülni, az előző éjszakát töltse a fővárosban. Ha a PAC-ra szóló repülőjegye van, a városon át vezető transzfert Önnek kell megszerveznie."
+    "A Copa közvetlenül repül Tocumenből (PTY) Davidba (DAV), a 2027 eleji időpontokra egy útra kb. US$80-ért, így a tíznapos útvonal első szakasza sosem hagyja el a nemzetközi repülőteret. Az Air Panamá Albrookból 7:15-kor, 13:30-kor és 16:15-kor repül Davidba, menetrend szerint 45 perc alatt, vissza pedig 8:30-kor, 14:45-kor és 17:30-kor.",
+    "Bocas del Toróba az Air Panamá naponta repül Albrookból 6:45-kor, 9:45-kor, 12:45-kor és 16:00-kor, vissza 8:15-kor, 11:15-kor, 14:15-kor és 17:30-kor. A Flytrip naponta legfeljebb négy járatot tesz hozzá Albrook főtermináljáról, keddenként, csütörtökönként és szombatonként kevesebbet. Mindkettő egy órásra ütemezi az utat, és az Albrookba visszavezető egyutas viteldíjak kb. US$131–171.",
+    "Az Air Panamá három viteldíjat árul, és a legolcsóbbhoz nem tartozik feladott poggyász:",
+    "| Air Panamá viteldíj | Feladott poggyász | Kézipoggyász | Módosítás | Visszatérítés |\n| --- | --- | --- | --- | --- |\n| Basic | Díj ellenében | 1 darab legfeljebb 6 kg | Új viteldíj plusz büntetés | Nincs |\n| Plus | 1 darab 18 kg | 1 darab legfeljebb 6 kg | Az első módosítás ingyenes | Jóváírás, levonva egy büntetést |\n| Premier | 2 darab 18 kg | 1 darab legfeljebb 6 kg | Legfeljebb 3 ingyenes | Visszatéríthető, levonva a foglalási díjat |",
+    "Egy extra, legfeljebb 18 kg-os darab US$35 plusz ITBMS, Panama forgalmi adója, a túlsúly pedig kilogrammonként US$5 legfeljebb 25 kg-ig; egy legfeljebb 7 láb és 10 kg-os szörfdeszka US$25 plusz ITBMS, ha van hely. A Flytrip arra kéri az utasokat, hogy egy órával az indulás előtt érkezzenek meg, az Air Panamá pedig figyelmeztet, hogy az időjárás vagy egy hirtelen repülőtér-lezárás módosíthat vagy törölhet egy járatot, ami még egy ok, hogy hazarepülés előtt Panamavárosban aludjon."
    ]
   },
   {
-   "title": "Guna Yalába a cartí úton",
+   "title": "Autóbuszok az Albrook Gran Terminaljáról",
    "paragraphs": [
-    "Foglaljon a közösség által engedélyezett transzfert Panamavárosból négykerék-meghajtású járművel Cartíba, majd egy kis csónakkal a szigetére. Csak a közúti szakaszra számoljon körülbelül 2½ órával. A wailidubi szolgáltató tájékoztatása szerint a külföldi látogatók a csomagon felül US$20 comarca-belépőt és US$3 kikötői díjat fizetnek, készpénzben.",
-    "Adja meg a szolgáltatónak a városi felvételi címét és a sziget nevét. Guna Yala nyugati részébe a cartí útvonalat kövesse, és mielőtt elfogadná egy másik kikötő használatát, nézze át a [regionális utazási tanácsokat](panama/health-and-safety-panama). Ha az átkelést felfüggesztik, maradjon Panamavárosban, és hozza előre a csatornalátogatást."
+    "A távolsági autóbuszok a Gran Terminal Nacional de Transporte-ról indulnak Albrookban, a metróállomás mellett. Minden társaság a saját pultjánál árul jegyet:",
+    "| Hová | Társaság | Pult | Pult nyitva |\n| --- | --- | --- | --- |\n| David | Terminales Panamá David | B-29, B-30 | 5:00–24:00 |\n| Paso Canoas, a costa ricai határon | Transporte Panamá Chiriquí Frontera | B-27, B-28 | 5:00–24:00 |\n| Changuinola | Transporte Panamá Chiriquí Frontera | B-31 | 6:00–19:00 |\n| Almirante, Bocas del Toróhoz | Transporte Expreso Bocas | K-05 | 10:00–23:00 |\n| Costa Rica, Nicaragua és Mexikó | Tica Bus | B-32, B-32a | 8:00–18:00 |",
+    "A davidi autóbusz hét–nyolc órát tart, plusz kb. egy órát tovább Boquetébe helyi busszal vagy taxival. Az Expreso Bocas éjszakánként egyszer, 22:00-kor indul, és kb. kilenc órával később ér Almirantéba US$38-ért, a vízitaxi előtt. Kanada figyelmeztet, hogy a rosszul megvilágított Pánamerikai országúton éjszaka gyakoriak az útépítések, ezért a nappali választás a repülés: a Copa Davidig, majd a mikrobusz a hegyeken át, vagy az Air Panamá egyenesen Bocasba.",
+    "A Tica Bus 7:00-kor indul Costa Ricába, két 15 kg-os táskát enged, és a határformaságok US$5–7-ba kerülnek; a [beutazási útmutató](panama/entry-panama) elmagyarázza a két pecsétet Paso Canoasnál. Az utak figyelmeztetés nélkül lezárulhatnak: az Egyesült Királyság és Németország megjegyzi, hogy a tüntetések blokkolják a Pánamerikai országutat, néha napokig, elvágva Paso Canoast és a repülőtereket."
+   ]
+  },
+  {
+   "title": "Boquetéből Bocas del Toróba, és hajók a szigetek között",
+   "paragraphs": [
+    "A felföld és a Karib-tenger között a legtöbb utazó a Panama Shuttles közös mikrobuszát veszi. Boquete Parque Centraljától 7:00-kor és 13:00-kor indul, a Fortuna rezervátum felhőerdején át megy fel a kontinentális vízválasztón az almirantei dokkig, és kb. 11:30-ra vagy 16:30-ra ér Bocas Townba, a vízitaxival együtt. A viteldíj személyenként US$40,95: miután a cég elfogadja a foglalást, US$10,95 előleg PayPalon, Wise-on vagy kártyás linken, amely lemondás vagy a felvétel elmulasztása esetén elvész, a US$30-t pedig készpénzben a sofőrnek. A visszaút mikrobusza az Express Isla Colónnál veszi fel Bocas Townban 8:00-kor vagy 14:00-kor.",
+    "Ugyanennek a cégnek a Boquetéből Davidba induló mikrobusza személyenként US$25,95, ebből US$15 készpénzben a sofőrnek, és a járatához igazítják; egy taxi a davidi repülőtértől Boquetébe, 40 km és kb. 50 perc, kb. US$45. A [Boquete útmutatónk](panama/boquete) a várost és a farmokat tárgyalja.",
+    "A szigetvilágban a hajók a buszok. A Bocas Water Taxi közös hajója Almirantéből Bocas Townba 25–30 perc alatt megy személyenként US$8-ért. Bocas Townból egy közös hely US$9 az Isla Bastimentos-i Old Bankhoz és US$11 a Red Frog Beachhez, egy legfeljebb négy fős privát hajó US$34 és US$58, a cég taxija a bocasi repülőtérről pedig személyenként US$6. Ha az időjárás vagy a tenger töröl egy indulást, másik időpontot vagy visszatérítést választhat; ha Ön mond le kevesebb mint 24 órával előtte, semmi sem jár vissza. A [Bocas del Toro útmutatónk](panama/bocas-del-toro) ismerteti a hajós napokat.",
+    "Costa Ricából a Bocas Water Taxi a Sixaola határátkelőtől Bocas Townba szóló utat személyenként US$22-ért árulja közös hajón, a határdíjak külön."
+   ]
+  },
+  {
+   "title": "Guna Yala: a 4×4 Cartíig és a hajó",
+   "paragraphs": [
+    "Guna Yalába közös 4×4-essel és egy kis hajóval lehet eljutni, amelyet a szigeti tartózkodással együtt árulnak. Az El Llanótól Cartíig vezető 40 km-es út csak a szárazföldi közlekedési hatóság és a Guna Általános Kongresszus által minősített 4×4-eseknek nyitott, ezért olyan szolgáltatónál foglaljon, amely jogosult belépni a guna területre. A legtöbb szolgáltató 4:45 és 5:30 között szedi fel Önt egy panamavárosi belvárosi szállodánál, kb. két és fél órás hegyi útra, olyan kanyargós úton, hogy a Guna Yala Explorer tengeribetegség elleni tablettát javasol.",
+    "A Kongresszus nusagandi ellenőrzőpontja 7:00-tól engedi be a forgalmat, és 16:00-ig ki, ezért indulnak a visszafelé tartó hajók kora délután. A comarcába lépés előtt a nemzeti határőrség minden külföldi látogatónál ellenőrzi az eredeti útlevelet és a beutazási pecsétet; a másolatot nem fogadják el. Ezután készpénzben fizeti a belépődíjat, külföldi látogatónak US$20-t, valamint a cartíi kikötői díjat, amely a szolgáltatótól függően US$2–3. Cartínál egy kis nyitott hajó visz tovább a szigetére, az utolsó napon pedig a visszaút hajója kb. 15:00–15:30-kor indul. A [Guna Yala útmutatónk](panama/guna-yala-san-blas) összeveti a szigeteket és csomagjaikat.",
+    "A Kongresszus leállítja a hajókat, ha a tenger nem biztonságos, ezért a szigeti éjszaka utáni éjszakát töltse Panamavárosban, ne repüljön haza még aznap este."
+   ]
+  },
+  {
+   "title": "Vezetés: jogosítvány, útdíjak, üzemanyag és a közlekedési szabályok",
+   "paragraphs": [
+    "Az első utazás egyik útvonalához sem kell autó, Bocason és Guna Yalában pedig szinte nincsenek utak. Egy bérautó segít Boquete Coffee Circuitjének birtokain, amelyek annyira távol vannak egymástól, hogy autó vagy taxi kell hozzájuk.",
+    "Az Egyesült Királyság a brit látogatóknak legfeljebb három hónapig engedi a vezetést fényképes kártya jogosítvánnyal, papíralapúval nem, és az útlevél keltezett beutazási pecsétet tartalmazó oldalának másolatát magukkal kell vinniük; Kanada legfeljebb 90 napig engedi a kanadai jogosítványt, és emellé nemzetközi vezetői engedélyt is tanácsol, Németország pedig legfeljebb 90 napig engedi a német jogosítványt. A vezetők és az első ülés utasai biztonsági övet viselnek, a négyéves és annál fiatalabb gyermekek gyermekülésben a hátsó ülésen utaznak, és bármilyen alkohol egy tesztben bírságot, a jogosítvány és az autó elvesztését vonhatja maga után.",
+    "A Panamaváros körüli gyorsforgalmi utak, a Corredorok, az ENA által működtetett Panapass számlán át szednek útdíjat, ezért kérdezze meg a kölcsönzőt, hogyan fizet az autója; a kútoszlopok árát a Secretaría Nacional de Energía korlátozza, amely 14 naponta újra beállítja. Az utak gyakran rosszul megvilágítottak, kátyúsak és félbehagyott javításokkal; Kanada azt tanácsolja, hogy tartsa csukva az ablakokat és zárva az ajtókat, és megjegyzi, hogy sok vezetőnek nincs biztosítása. Baleset után ne mozdítsa az autót, amíg egy közlekedési rendőr nem mondja, ahogy Kanada tanácsolja."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Mehetek metróval egyenesen a bocasi járathoz?",
-   "a": "A metró Albrookig a távolsági buszpályaudvar környékére visz. Az utolsó szakaszt a PAC-ig a légitársaság repülőtéri és terminálra vonatkozó adatai alapján szervezze meg."
+   "q": "Hogyan jutok el Panamavárosból Boquetébe?",
+   "a": "Repüljön a Copával Tocumenből Davidba, egy útra kb. US$80, vagy az Air Panamával Albrookból, majd vegyen taxit a 40 km-re lévő Boquetébe, kb. US$45. Az Albrookból induló autóbusz hét–nyolc órát tart Davidig, plusz kb. egy órát."
   },
   {
-   "q": "Hol szállnak át hajóra a boquetei transzferbuszról?",
-   "a": "Almirantéban. A Panama Shuttles kombinált jegye tartalmazza az első átkelést Bocas Townba."
+   "q": "Van autóbusz Panamavárosból Bocas del Toróba?",
+   "a": "Az Expreso Bocas 22:00-kor indul az Albrook Gran Terminaljának K-05 pultjától, és kb. kilenc órával később ér Almirantéba US$38-ért, majd jön a US$8-os vízitaxi. Mivel éjszaka utazik, a legtöbb látogató inkább az albrooki repülőtérről repül."
   },
   {
-   "q": "Melyik járat megy Davidba a Tocumen repülőtérről?",
-   "a": "A Copa a Panamaváros (PTY)–David (DAV) járatot hirdeti. Hagyjon időt a David és Boquete közötti szárazföldi útra."
+   "q": "Melyik panamavárosi repülőteret használják a belföldi járatok?",
+   "a": "Az Air Panamá és a Flytrip az albrooki Marcos A. Gelabert repülőteret (PAC) használja; a Copa davidi járatai Tocumenből (PTY) indulnak. Az Albrook metróállomás az autóbusz-pályaudvart szolgálja ki, nem a repülőteret."
   },
   {
-   "q": "A cartí autóút tartalmazza a szigeteken töltött időt?",
-   "a": "Nem. A közúti idő a kikötőben ér véget, ahol az utasok átszállnak a szolgáltatójuk csónakjára."
+   "q": "Mennyibe kerül egy taxi a Tocumen repülőtérről a városba?",
+   "a": "Az érkezési csarnokok előtti hivatalos állomásokról mindkét terminálon US$30 Panamaváros központjába, US$35 Albrookba és US$38 Amadorba, legfeljebb két utasra."
+  },
+  {
+   "q": "Használhatok fuvarmegosztó alkalmazásokat Panamában?",
+   "a": "Igen. Az egész országban általánosan használják őket, az Egyesült Királyság pedig a taxik helyett ezeket vagy a szálloda által szervezett fuvart ajánlja. A városi taxiknak nincs taxaméterük, ezért ha taxit vesz, előbb egyezzen meg a viteldíjban."
+  },
+  {
+   "q": "Mennyi poggyászt vihetek az Air Panamán?",
+   "a": "Minden viteldíj egy 6 kg-os kézipoggyászt enged. A Plus viteldíj egy 18 kg-os feladott táskát ad hozzá, a Premier kettőt; a Basic viteldíjnál minden feladott táska díjköteles. Egy extra darab US$35 plusz adó, a túlsúly pedig kilogrammonként US$5 legfeljebb 25 kg-ig."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Tocumen nemzetközi repülőtér, metró-hozzáférés",
-   "supports": "A transzferbuszok kijáratai mindkét terminálon és az elfogadott bankkártyák."
+   "label": "Tocumen Nemzetközi Repülőtér, taxiszolgáltatás",
+   "supports": "Hivatalos szövetkezeti állomások az 1. és 2. terminál érkezési kijáratánál, 24/7 személyzettel; a sofőrök egyenruhája, fényképes igazolvány egységszámmal és hivatalos járműmatricák; szabályozott viteldíjak legfeljebb két utasra: Panamá Centro US$30, Albrook US$35, Amador US$38."
+  },
+  {
+   "label": "Tocumen Nemzetközi Repülőtér, metró-hozzáférés",
+   "supports": "Külső járat a legközelebbi metróállomásra a 2. kapuról (1. terminál) és a 18. kapuról (2. terminál)."
+  },
+  {
+   "label": "Tocumen Nemzetközi Repülőtér, közlekedési lehetőségek",
+   "supports": "Taxi, metró, MetroBús, a repülőtéren belüli autókölcsönzők és egy ingyenes járat a terminálok között."
   },
   {
    "label": "Metro de Panamá, látogatói útmutató és hálózati térkép",
-   "supports": "1–2. oldal: viteldíjak, utazókártya, 1-es vonal, 2-es vonal, a Corredor Sur-i repülőtéri szárnyvonal és a San Miguelito-i csatlakozás."
+   "supports": "Viteldíjak: US$0,35 az 1-es vonalon, US$0,50 a 2-es vonalon, US$0,85 mindkettőn; utazókártya US$2; nyitvatartás hétfőtől péntekig 5:00–23:00, szombaton 5:00–22:00, vasárnap és ünnepnapokon 7:00–22:00; poggyász legfeljebb 100 × 75 × 65 cm; repülőtéri ág a Corredor Suron és San Miguelitón át; a Vía Argentina állomás és a gyalogidők."
   },
   {
-   "label": "Gran Terminal Nacional de Transporte, 1-es metróvonal",
-   "supports": "Az albrooki metróállomás csatlakozása a távolsági buszpályaudvarnál."
+   "label": "Metro de Panamá, honlap",
+   "supports": "A 3-as vonal építés alatt."
+  },
+  {
+   "label": "Gran Terminal Nacional de Transporte, Metró 1-es vonal",
+   "supports": "Az Albrook metróállomás csatlakozása az autóbusz-pályaudvarhoz."
   },
   {
    "label": "Gran Terminal Nacional de Transporte, David",
-   "supports": "A davidi szolgáltató és a jegypénztári pultok száma."
+   "supports": "Terminales Panamá David a B-29/B-30 pultoknál, nyitva 5:00-tól 24:00-ig."
   },
   {
    "label": "Gran Terminal Nacional de Transporte, Changuinola",
-   "supports": "Az Almirantét kiszolgáló útvonal a Transporte Expreso Bocas K-05-ös pultjánál."
+   "supports": "Transporte Panamá Chiriquí Frontera Changuinolába a B-31 pultnál (6:00–19:00); Transporte Expreso Bocas Changuinolába, Almirantéba és Chiriquí Grandéba a K-05 pultnál (10:00–23:00)."
   },
   {
-   "label": "Copa Airlines, Panama–David",
-   "supports": "A PTY–DAV útvonal."
+   "label": "Gran Terminal Nacional de Transporte, Chiriquí Frontera",
+   "supports": "Transporte Panamá Chiriquí Frontera a határhoz a B-27/B-28 pultoknál, 5:00-tól 24:00-ig."
   },
   {
-   "label": "Visit Panamá, Volcán Barú Nemzeti Park",
-   "supports": "A davidi repülőterek, a közúti utazás a fővárosból Boquetébe és Davidból Boquetébe."
+   "label": "Gran Terminal Nacional de Transporte, Közép-Amerika és Mexikó",
+   "supports": "Tica Bus a B-32/B-32a pultoknál, indulás 7:00, iroda 8:00–18:00; határformaságok US$5–7 az állampolgárságtól és a határátkelőtől függően; két 15 kg-os táska."
   },
   {
-   "label": "Air Panamá, járatútvonalak",
-   "supports": "A davidi és a bocasi járatok menetrend szerinti időtartama."
+   "label": "Transporte Expreso Bocas",
+   "supports": "Indulás az Albrook Terminálról, K-05 pult, 22:00-kor; Panamá–Almirante US$38, kb. 9 óra; Panamá–Changuinola US$40, kb. 10 óra."
+  },
+  {
+   "label": "KAYAK, Panamaváros (PTY) – David járatok",
+   "supports": "Közvetlen Copa-járatok; egyutas viteldíjak kb. US$80 2027 eleji időpontokra."
+  },
+  {
+   "label": "Air Panamá, menetrendek",
+   "supports": "Panama–David járatok 670, 972 és 970 7:15-kor, 13:30-kor és 16:15-kor (45 perc), visszaút 8:30-kor, 14:45-kor és 17:30-kor; Panama–Bocas del Toro naponta 6:45-kor, 9:45-kor, 12:45-kor és 16:00-kor (1 óra), visszaút 8:15-kor, 11:15-kor, 14:15-kor és 17:30-kor; Changuinola és Chitré útvonalak; az időjárás vagy a repülőtér lezárása módosíthat vagy törölhet járatokat; iroda a Marcos A. Gelabert repülőtéren, Ave. Canfield, Albrook."
+  },
+  {
+   "label": "Air Panamá, viteldíjak",
+   "supports": "Basic, Plus és Premier viteldíjak: feladott poggyász (felár ellenében / 1 darab 18 kg / 2 darab 18 kg), 6 kg kézipoggyász, módosítási és visszatérítési szabályok; további darab US$35 plusz ITBMS; túlsúly kilogrammonként US$5 legfeljebb 25 kg-ig."
+  },
+  {
+   "label": "Air Panamá, poggyászszabályzat",
+   "supports": "Szörfdeszkák legfeljebb 7 láb és 10 kg: az első deszka US$25 plusz ITBMS, a második US$15 plusz ITBMS, legfeljebb kettő egy tokban, hely függvényében."
   },
   {
    "label": "Flytrip, menetrendek és útvonalak",
-   "supports": "Az albrooki repülőtér főterminálja, a bocasi útvonal, a menetidők és a szezonális 16 órai indulás."
+   "supports": "Bocas-i járatok a Marcos A. Gelabert főterminálról; hétfői, szerdai, pénteki és vasárnapi indulás 7:00-kor, 11:00-kor, 14:00-kor és egy szezonális 16:00-kor, visszaút 8:30-kor, 12:30-kor, 15:30-kor és 17:30-kor; kedd, csütörtök és szombat 11:00 és 14:00, visszaút 12:30 és 15:30; egy órás menetrend; Pedasí és Contadora útvonalak; legalább 1 órával az indulás előtt érkezzen."
   },
   {
-   "label": "Panama Shuttles, Boquetéből Bocas del Toróba",
-   "supports": "Boquetei találkozási pont, indulási és becsült érkezési idők, viteldíj a vízitaxival együtt, foglalási díj, foglaló és a készpénzes hátralék."
+   "label": "Visit Panamá, Bocas del Toro",
+   "supports": "45 perces repülőút az albrooki Marcos A. Gelabert repülőtérről Bocas Townba."
   },
   {
-   "label": "Bocas del Toro Adventures, transzferek",
-   "supports": "Az almirantei csatlakozás Isla Colónra."
+   "label": "KAYAK, Bocas del Toro – Panamaváros (PAC) járatok",
+   "supports": "Jellemző egyutas ár US$131–171."
   },
   {
-   "label": "Bocas Water Taxi, közös utak árai",
-   "supports": "Közös ülőhelyek árai és feltételei: Almirante, Old Bank és Red Frog."
+   "label": "Visit Panamá, szállás Boquetében",
+   "supports": "50 perces járatok Tocumenből vagy Albrookból Davidba; autóbuszok Albrookból Davidba 7–8 óra alatt, és kb. egy óra tovább Boquetébe."
   },
   {
-   "label": "Visit Panamá, Gunayala",
-   "supports": "A Cartíba vezető, négykerék-meghajtást igénylő út, a közúti menetidő és a kis csónakok."
+   "label": "Spanish at Locations, Boquete, hogyan érhető el",
+   "supports": "Taxi a davidi repülőtérről a boqueteí szálláshoz US$45-ért."
   },
   {
-   "label": "Guna Yala Explorer, wailidubi transzfer",
-   "supports": "A külföldi látogatók belépő- és kikötői díjai, valamint a készpénzes fizetés a csomagon felül."
+   "label": "Panama Shuttles, Boquete–Bocas del Toro",
+   "supports": "Személyenként US$40,95; 7:00 (kb. 11:30) és 13:00 (kb. 16:30) a Central Parkból; 215 km, kb. 3,5–4,5 óra, pihenőhely, Fortuna erdőrezervátum, az Almirantéből induló vízitaxi benne van; US$10,95 előleg (US$10 az árból + US$0,95 foglalási díj) online fizetéssel vagy kártyás linkkel, US$30 készpénzben a sofőrnek; az előleg lemondás vagy meg nem jelenés esetén nem téríthető vissza, lezárt utak miatti elmaradt út esetén visszatérítik."
   },
   {
-   "label": "Bocas Water Taxi, Almirantéból Bocas Townba",
-   "supports": "Közös ülőhely, a szolgáltató által becsült menetidő és az egyéni találkozási pont megerősítésének módja."
+   "label": "Panama Shuttles, Boquete–David",
+   "supports": "Személyenként US$25,95, ebből US$15 készpénzben a sofőrnek; 40 km; a járathoz igazítva."
+  },
+  {
+   "label": "Panama Shuttles, menetrend és árak",
+   "supports": "Bocas del Toro – Boquete felvételek az Express Isla Colónnál 8:00-kor és 14:00-kor, US$40,95."
+  },
+  {
+   "label": "Bocas Water Taxi, árak",
+   "supports": "Közös helyek Almirante–Bocas Town US$8 (25–30 perc, ha megtelt, a következő hajó), Bocas Town–Red Frog US$11, –Old Bank US$9; privát Old Bank US$34, Red Frog US$58; repülőtéri taxi személyenként US$6; Sixaola–Isla Colón US$22 közös, US$38 félprivát; Puerto Viejo–Bocas Town US$38, kb. 4 óra, határdíjak külön; fizetés Visával és Mastercarddal; az indulások az időjárástól és a tengertől függenek."
+  },
+  {
+   "label": "Bocas Water Taxi, lemondási szabályzat",
+   "supports": "Visszatérítés a kártyadíjak levonásával legfeljebb 24 órával korábban; később nincs; időjárás, tenger, szolgáltató vagy hatóság miatti lemondás: másik időpont vagy teljes visszatérítés."
+  },
+  {
+   "label": "Biomuseo, látogatás",
+   "supports": "Albrook–Amador busz 30 percenként az Albrook metróállomástól."
+  },
+  {
+   "label": "Visit Panamá, múzeumok Panamavárosban",
+   "supports": "Miraflores-hez tömegközlekedéssel: bármelyik járat az albrooki pályaudvarig, majd a C810-es busz."
+  },
+  {
+   "label": "Encounter Panama, transzferszolgáltatás",
+   "supports": "US$35 Tocumen és egy panamavárosi szálloda között, valamint US$20 a város és az albrooki repülőtér között, egy vagy két személyre."
+  },
+  {
+   "label": "Guna Általános Kongresszus, hasznos információk",
+   "supports": "A 40 km-es Llano–Gardi út, amely csak a szárazföldi közlekedési hatóság és a Guna Általános Kongresszus által minősített 4×4-es járműveknek nyitott."
+  },
+  {
+   "label": "Guna Általános Kongresszus, közlemények",
+   "supports": "A nusagandi ellenőrzőpont szokásos nyitvatartása: belépés 7:00-tól, kilépés 16:00-ig."
+  },
+  {
+   "label": "Guna Yala Panama Travel, gyakran ismételt kérdések",
+   "supports": "Az eredeti útlevelet és a beutazási pecsétet a nemzeti határőrség ellenőrzi a comarca előtt; a másolatot nem fogadják el."
+  },
+  {
+   "label": "Guna Yala Explorer, Isla Wailidub",
+   "supports": "Felvétel Panamaváros központjában 4:45–5:30, kb. 2,5 óra 4×4-essel Cartíig, tengeribetegség elleni tabletta javasolt; visszaút hajóval 15:00–15:30; US$20 belépő és US$3 kikötői díj készpénzben; későbbi délutáni hajó 2026 decembere és 2027 áprilisa között a 4×4 elérhetőségétől függően."
+  },
+  {
+   "label": "San Blas Adventours, mennyibe kerül San Blas",
+   "supports": "Comarca-díj US$20 külföldieknek és US$2 cartíi dokkdíj, készpénzben."
+  },
+  {
+   "label": "UK FCDO, Panama biztonság",
+   "supports": "Útlezárással járó tüntetések, amelyek Paso Canoast és a repülőtereket érintik; fényképes kártya jogosítvány legfeljebb 3 hónapig az útlevél beutazási pecsétjének másolatával; biztonsági öv, gyermekülés 4 éves és fiatalabbaknak, ittas vezetés büntetései; rossz vezetési színvonal, rosszul megvilágított utak, kátyúk; baleset után a járműben kell várni; fuvarmegosztó alkalmazások vagy szálloda által szervezett fuvar a taxik helyett."
+  },
+  {
+   "label": "Kanada kormánya, Panama utazási tanácsok",
+   "supports": "Éjszakai építkezés a rosszul megvilágított Pánamerikai országúton; csukott ablakok, zárt ajtók, útzárak; városi buszok rendszeres útvonal nélkül és lopás; regisztrált taxik állomásokról, hátsó ülés, nincs megosztott fuvar; az egész országban általánosan használt fuvarmegosztó alkalmazások, ellenőrizze a sofőr személyazonosságát és a rendszámot; baleset után ne mozdítsa az autót, amíg egy rendőr nem mondja."
+  },
+  {
+   "label": "France Diplomatie, biztonság Panamában",
+   "supports": "Csak sárga taxik, nincs sötétített ablak, rendszám és engedélyszám látható, soha nem olyan taxi, amelyben másik utas ül."
+  },
+  {
+   "label": "Német Szövetségi Külügyminisztérium, Panama",
+   "supports": "Regisztrált vagy online foglalt taxik a tocumeni érkezési csarnok állomásán sokkal biztonságosabbak, mint az úton megállított taxik; útlezárások a Panamericanán órákig vagy napokig; a német jogosítvány legfeljebb 90 napig érvényes."
+  },
+  {
+   "label": "Secretaría Nacional de Energía, üzemanyagárak 2026. november 27. – december 11.",
+   "supports": "A benzinkutakon érvényes legmagasabb kiskereskedelmi üzemanyagárak, 14 naptári naponként frissítve."
+  },
+  {
+   "label": "ENA, Panapass",
+   "supports": "Panapass számlák és feltöltések az útdíjas korridorokhoz."
+  },
+  {
+   "label": "Tocumen Nemzetközi Repülőtér, Metrobus",
+   "supports": "A Metrobus viteldíjai az útvonaltól függően kb. B/.0,25–1,25 egy útra; két átszállás benne van; járat minden nap 5:00–23:00; a beszállókártyákat mindkét terminálon árulják."
+  },
+  {
+   "label": "Metro de Panamá, érintés nélküli fizetés",
+   "supports": "A Metro és Mi Bus kártya továbbra is érvényes a metrón az érintés nélküli bankkártyák mellett."
   }
  ],
  "airport": {
-  "name": "Tocumen nemzetközi repülőtér"
+  "name": "Tocumen Nemzetközi Repülőtér"
  },
  "photos": {
   "transport-panama-1": {
-   "alt": "Légi felvétel a Panamai-öböl és a szigetek között húzódó Amador Causeway-ről",
-   "caption": "Légi felvétel a Panamai-öböl és a szigetek között húzódó Amador Causeway-ről."
+   "alt": "Az Amador Causeway légi felvétele, amint a Panama-öböl és a szigetek között fut",
+   "caption": "Az Amador Causeway légi felvétele, amint a Panama-öböl és a szigetek között fut."
   },
   "transport-panama-2": {
-   "alt": "A csarnok és a jegypénztári pultok az albrooki buszpályaudvaron belül",
-   "caption": "A csarnok és a jegypénztári pultok az albrooki buszpályaudvaron belül."
+   "alt": "A csarnok és a jegypénztárak az albrooki autóbusz-pályaudvar belsejében",
+   "caption": "A csarnok és a jegypénztárak az albrooki autóbusz-pályaudvar belsejében."
   },
   "transport-panama-3": {
-   "alt": "Egy Air Panama repülőgép az albrooki repülőtér előterén",
-   "caption": "Egy Air Panama repülőgép az albrooki repülőtér előterén."
+   "alt": "Egy Air Panamá repülőgép az albrooki repülőtér előterén",
+   "caption": "Egy Air Panamá repülőgép az albrooki repülőtér előterén."
   },
   "transport-panama-4": {
-   "alt": "Áruval megrakott keskeny csónak Bocas del Toróban",
-   "caption": "Áruval megrakott keskeny csónak Bocas del Toróban."
+   "alt": "Egy keskeny, árukkal megrakott hajó Bocas del Toróban",
+   "caption": "Egy keskeny, árukkal megrakott hajó Bocas del Toróban."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)"
  }
 }

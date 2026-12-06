@@ -1,221 +1,391 @@
 {
  "lang": "hu",
  "source": "guatemala-trip-cost",
- "sourceModifiedAt": "2026-11-30",
- "name": "Guatemalai utazás költsége",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Guatemalai utazás költségei",
  "province": "Guatemala",
- "title": "Guatemalai utazás költsége két főre: tíz éjszaka Antiguától Tikalig",
- "description": "Tíz guatemalai éjszaka ára két főre étkezéssel, tavi hajókkal, tikali belépővel és Floresbe tartó járattal. Mérje fel, mennyivel drágább a visszaút Guatemalavároson át.",
- "searchIntent": "Árazza be két főre a tíz guatemalai éjszakát étkezéssel, tavi hajókkal, tikali belépővel és a Floresbe tartó repülőúttal. Mérje fel a Guatemalavároson át tartó visszaút többletköltségét is.",
- "intro": "Tíz éjszakából három reggel jut Antiguára, három az Atitlán-tóra és három Flores szigetére, közöttük egy éjszakát a repülőtér mellett tölt. A repülőjegyről az dönt, hogy Floresben fejezi-e be az utat, vagy vissza kell jutnia Guatemalavárosba a hazafelé tartó járathoz.",
- "answer": "Számoljon fejenként körülbelül **8920 GTQ-val alacsonyabb költségvetéssel**, **10 480 GTQ-val középkategóriában** vagy **11 000 GTQ-val kényelmes szinten**, ha tíz éjszakán át egy szobán osztoznak. A középkategória két főre 20 960 GTQ a La Aurora repülőtértől Floresig, egy egyirányú belföldi repülőjegyre szánt kerettel együtt. Ha Guatemalavároson át térnek vissza, a belföldi becslés két főre 22 420 GTQ-ra nő, a reptér melletti éjszaka nélkül. Az aznapi csatlakozáshoz külön ajánlatot kell kérni egyetlen, védett átszállásos jegyre. Külön jegyekkel két főre 23 160 GTQ-val számoljon a tizenegyedik éjszakával együtt, a nemzetközi repülőjegy nélkül.",
- "duration": "11 nap / 10 éjszaka, két felnőtt egy szobában",
- "base": "Antigua 3 éjszaka, Panajachel 3, Guatemalaváros, reptér környéke 1, Flores szigete 3",
- "season": "Modell 2026. december elejére, az ünnepi tarifák előtt; a későbbi időpontokat külön árazza be.",
- "stayText": "A fenti szobaárak minden megállóban egy közös szobával számolnak. Vesse össze ezeket a környékeket a saját időpontjaira.",
+ "title": "Guatemalai utazás költségei: tíz nap Antiguától Tikalig, három szint két főre",
+ "description": "Mennyibe kerül tíz nap Guatemalában két főre: Antigua, az Atitlán-tó és Tikal három szinten, szobákkal, étkezéssel, transzferekkel és a flores-i járattal.",
+ "searchIntent": "Mennyibe kerül tíz nap Guatemalában két főre: Antigua, az Atitlán-tó és Tikal három szinten, szobákkal, étkezéssel, transzferekkel és a flores-i járattal.",
+ "intro": "A klasszikus első guatemalai út, a [tíznapos útvonalunk](guatemala/guatemala-10-days), három éjszakát tölt Antiguában, hármat Panajachelben az Atitlán-tónál, egyet a La Aurora repülőtér mellett és kettőt Flores szigetén a Tikal miatt; Peténbe repüléssel megy, és repüléssel is tér vissza. Ez az útmutató három szinten árazza be az utat két, szobát megosztó személyre, továbbá a hétnapos felföldi hetet és a londoni repülőjegyet.",
+ "answer": "Tíz nap Guatemalában két, szobát megosztó személynek, a nemzetközi repülőjegy nélkül, körülbelül **GTQ 6530 fejenként fapados szinten**, **GTQ 9470 közepes szinten** vagy **GTQ 15 350 kényelmes szinten**. Ebben benne van kilenc szállodai éjszaka (három Antiguában, három Panajachelben, egy a repülőtér mellett, kettő Floresben), az étkezés, a flores-i oda-vissza repülőjegy, a transzferek, a Pacaya, a tavi hajó, a chichicastenangói piac és Tikal. A flores-i járat oda-vissza átlagosan USD 144 fejenként, Tikal külföldi felnőttnek GTQ 150. Először a repülőjegyeket foglalja le, utána az antiguai és a flores-i szobákat.",
+ "duration": "10 nap / 9 éjszaka, két felnőtt egy szobában",
+ "base": "Antigua 3 éjszaka, Panajachel 3, Guatemalaváros repülőtere (13. zóna) 1, Flores-sziget 2",
+ "season": "Az árak hétköznapi szállodai éjszakai díjakon alapulnak 2026 novemberének második feléből (KAYAK-átlagok, vagy a szálloda saját díja), a tó melletti pénteki és szombati éjszakák a KAYAK hétvégi átlagával számolva, a száraz évszak elején; hétvégén és márciusban Antiguában drágább; a belföldi járat az éves átlagáron.",
+ "stayText": "Foglalja le ezeket a szobákat itt: {places}, a saját időpontjaira; a fenti végösszegek ezek díjaival számolnak.",
  "keywords": [
   "guatemalai utazás költsége",
-  "utazás Guatemalába",
-  "guatemalai költségvetés két főre"
+  "guatemalai utazás költségvetése",
+  "guatemalai költségvetés két főre",
+  "mennyibe kerül Guatemala"
  ],
  "sections": [
   {
-   "title": "Mit kap a három költségkeretért?",
+   "title": "A végösszegek",
    "paragraphs": [
-    "| Tíz éjszaka, egy belföldi járat | Fejenként | Két főre |\n| --- | ---: | ---: |\n| Olcsóbb szobák | 8920 GTQ | 17 840 GTQ |\n| Középkategória | 10 480 GTQ | 20 960 GTQ |\n| Kényelmes | 11 000 GTQ | 21 990 GTQ |",
-    "A példa egy keddi nappal kezdődik, a december végi ünnepek előtt. Két külföldi felnőtt egy privát szobán osztozik, meglátogat egy kávétermelőt Antigua közelében, hajóval átkel San Juan La Lagunába, a vasárnapi piacra eljut Chichicastenangóba, és egy napot tölt Tikalban normál belépővel. Az első éjszaka Antiguában van, nappali érkezés után. A hetedik éjszaka Guatemalavárosban telik az északra tartó járat miatt. A tizedik éjszakát Floresben tölti. A [tíznapos útiterv](guatemala/guatemala-10-days) kilenc éjszakával számol, és mindkét irányban repül.",
-    "| Költségek két főre, GTQ | Olcsóbb | Középkategória | Kényelmes |\n| --- | ---: | ---: | ---: |\n| Tíz éjszaka közös szobában | 5850 | 8680 | 9620 |\n| Tizenegy nap étkezés és ital | 4480 | 4480 | 4480 |\n| Közúti, tavi és parki transzferek | 1890 | 1890 | 1890 |\n| Kávétúra és tikali jegyek | 1000 | 1000 | 1000 |\n| Két mobilnet-csomag | 230 | 230 | 230 |\n| Fejenként egy GUA–FRS járat, szakmai irányár | 3050 | 3050 | 3050 |\n| Harapnivalók, borravaló és tartalék | 1340 | 1630 | 1720 |",
-    "Az összegeket átváltás után a legközelebbi 10 GTQ-ra kerekítettük. A tartalék a helyszíni részösszeg 10%-a, az étkezést és a mobilnetet is beleértve. A repülőjegyeket a tartaléktól külön árazzuk; a poggyász és az utazási irodák felára módosíthatja a jegy árát. Ha egy ajánlatot újabbra cserél, az alábbi, kerekítetlen tételekből induljon ki."
+    "Minden szint tíz napra, a helyszíni költségeket teljes egészében tartalmazza, két, kétágyas szobát megosztó személyre:",
+    "| Szint | Fejenként, körülbelül | Két főre, körülbelül | Ebből a szobák, két főre | Antigua márciusban, fejenként felár |\n| --- | ---: | ---: | ---: | ---: |\n| Fapados | GTQ 6530 (GBP 650) | GTQ 13 060 (GBP 1310) | GTQ 3300 | GTQ 550 |\n| Közepes | GTQ 9470 (GBP 950) | GTQ 18 950 (GBP 1900) | GTQ 6450 | nincs megadva |\n| Kényelmes | GTQ 15 350 (GBP 1540) | GTQ 30 700 (GBP 3070) | GTQ 14 610 | GTQ 2530 |",
+    "A végösszegek kilenc szállodai éjszakát tartalmaznak, minden étkezést az első délutántól az utolsó reggeliig (kivéve a chichicastenangói piacon elköltött ebédet), a flores-i oda-vissza repülőjegyet, a transzfereket, a látnivalókat és a parkbelépőket, fejenként egy adat-eSIM-et, valamint 10% tartalékot rágcsálnivalóra, vízre, borravalóra és apró belépőkre, amelyet a szobák kivételével mindenre ráterheltünk. A szobák nélkül az utazás fejenként körülbelül GTQ 4880, 6250 vagy 8040.",
+    "A szobák csúcsidőben drágábbak. A KAYAK szerint a március magas szezon a Don Valentinóban és a Casa Santo Domingóban, átlagosan 114%-os, illetve 72%-os emelkedéssel (az utolsó oszlop, három éjszakára); a Las Marías egyetlen díjat közöl. Keddi kezdés esetén a tó melletti 4. és 5. éjszaka péntekre és szombatra esik, ezért a végösszegek ezeket a KAYAK hétvégi átlagával számolják: USD 57 az Utz Jayban, 151 a Regisben és 202 a Portában, szemben a hétköznapi 61, 92 és 160 dollárral. Antiguában a pénteki és szombati éjszaka átlagosan USD 72 a Don Valentinóban (hétköznap 42), a Casa Santo Domingóban pedig 343 (hétköznap 306). Ha a nagyhéten utazik, 2027-ben március 21. és 28. között, az antiguai szobákat mindennél előbb foglalja le.",
+    "Az átváltás a Banco de Guatemala 2026. december 1-jei referenciaárfolyamán történt (USD 1 = GTQ 7,64909), valamint az Európai Központi Bank aznapi árfolyamán (GBP 1 = körülbelül GTQ 9,99); a végösszegeket GTQ 10-re és GBP 10-re kerekítettük. Tíz napra ez szobával együtt naponta és fejenként körülbelül GTQ 650, 950 vagy 1530, szoba nélkül GTQ 490, 620 vagy 800."
    ]
   },
   {
-   "title": "Éjszakánként egy közös szoba, mind a tíz éjszakán",
+   "title": "Az út, amelyet ezek a költségvetések lefednek",
    "paragraphs": [
-    "| Éjszakánkénti alap két főre | Olcsóbb | Középkategória | Kényelmes |\n| --- | ---: | ---: | ---: |\n| Antigua, három éjszaka a Las Maríasban | 480 GTQ, két külön ágyas | 520 GTQ, franciaágyas | 640 GTQ, lakosztály |\n| Panajachel, három éjszaka | 142 USD, Regis | 234 USD, Porta del Lago standard | 244 USD, Porta del Lago deluxe |\n| Guatemalaváros, egy éjszaka a Villa Toscanában | 64 USD, két külön ágyas | 70 USD, franciaágyas (matrimonial) | 80 USD, lakosztály |\n| Flores, három éjszaka az El Peregrinóban | 150 GTQ, közös fürdőszoba | 300 GTQ, ventilátor, saját fürdőszoba | 370 GTQ, légkondicionálás, saját fürdőszoba |",
-    "A Las Marías ára tartalmazza a reggelit és az adókat. Panajachelre a Clark Tours nagykereskedelmi partnereinek közzétett 2026-os szobatarifája reggelivel és 22% adóval számol. A kétszemélyes (double) oszlop egy főre szóló ár megosztott szoba esetén: szorozza meg kettővel, mielőtt összevetné egy szálloda közvetlen ajánlatával. Ezek az árak az ünnepi kivételeken kívül érvényesek. Az itt beárazott tóparti szobák közül a Regis a legolcsóbb. Egy kisebb posada kevesebbet is kérhet.",
-    "A Villa Toscana ára tartalmazza a reggelit, de a szobaárakat adó nélkül tünteti fel. A modell 22%-ot ad a reptéri szoba árához, és ugyanekkora tartalékot képez a floresi szobára is, mert az El Peregrino nem bontja meg az adót. Hagyja el a floresi tartalékot, ha a szállás megerősíti, hogy a közzétett ár végleges."
+    "Két felnőtt a [Guatemala 10 nap alatt](guatemala/guatemala-10-days) útvonalat követi: a 2. napon Antigua és a Las Capuchinas (külföldi látogatóknak GTQ 40), közepes és kényelmes szinten egy kávéültetvénnyel; a 3. napon a Pacaya; a 4–6. napon Panajachel, a hajó San Juan La Lagunába és a vasárnapi chichicastenangói piac; a 7. napon egy 13. zónabeli repülőtéri szálloda; a 8. és 9. napon Flores és Tikal; a 10. napon pedig a Guatemalavárosba visszavezető járat, amelyet a hazafelé induló járattal azonos jegyen foglaltak. Külön jegyek esetén számoljon egy második repülőtéri éjszakával: közepes szinten, vacsorával együtt két főre körülbelül GTQ 810.",
+    "A szobákat a KAYAK minden szállodára számolt átlagos hétköznapi díján árazzuk a 2026. december 2. előtti két hétre, a tó melletti két, péntekre és szombatra eső éjszakát pedig a hétvégi átlagon, kivéve a Dos Lunast, a Hotel Las Maríast és az El Peregrinót, amelyeket a saját oldalukról árazunk; ezek a [szálláskeresési útmutatónk](guatemala/where-to-stay-guatemala) szállodái. A reggeli a 13. zónabeli szállodákban, a Hotel Las Maríasban és a Hotel Petén szállodában benne van az árban; máshol étkezésként számoltuk.",
+    "Az étkezések az antiguai Restaurante del Arco és ITZAM, a panajacheli és a san juani Atitlán Rest y Café, a 13. zónabeli Villa Toscana, valamint a flores-i El Peregrino, Café Mena és Hotel Isla de Flores étlapjáról származnak, adóval együtt. A chichicastenangói piacon elfogyasztott ebéd külön költség: ott egyetlen árus vagy étkezde sem közli az árait, ezért vigyen hozzá quetzalt.",
+    "A közös transzferek a Guatemala Transportation járatai, köztük a panajacheli piaci járat, valamint az ATITRANS tóról induló járata, amely egy órát áll Antiguában, és a 13. zónabeli szállodánál teszi ki. Minden szakasz nappal közlekedik, ahogyan Kanada a buszos utazásra tanácsolja, és ezért repül az útvonal Floresbe."
    ]
   },
   {
-   "title": "Az étkezést ott fizesse, ahol eszik",
+   "title": "Fapados: körülbelül GTQ 13 060 két főre",
    "paragraphs": [
-    "Fejenként számoljon 2088 GTQ plusz 20 USD összeggel ételre és italra. Ez tizenegy reggelit, tizenegy ebédet és tizenegy vacsorát fedez. Hét reggeli a lefoglalt szobával jár. Az első antiguai reggelit és a három floresi reggelit külön kell fizetni. A piaci és a tikali napon még a reggeli indulás előtt döntse el, hol ebédel.",
-    "| Fejenként | Mi kerül a keretbe |\n| --- | --- |\n| Antigua, 577 GTQ | Érkezéskor 35 GTQ zabkása és 20 GTQ eszpresszó. Három ebéd és három vacsora egyenként 75 GTQ-ért, ennyibe kerül a pepián, a jocón vagy a hilachas a Restaurante del Arcóban. Napi két palack víz egyenként 12 GTQ-ért. |\n| Tó, 565 GTQ | Két ebéd egyenként 80 GTQ-ért, három vacsora 90, 100 és 125 GTQ-ért, valamint hat palack víz darabonként 15 GTQ-ért. Az Atitlán Rest y Café ezeken az árakon kínál csirkés szendvicset, csípős paradicsomos tésztát, grillcsirkét és mojarrát, és Panajachelben és San Juanban is van étterme. |\n| Piaci ebéd, 20 USD | A Clark Tours szakmai kézikönyve partneri áron tüntet fel egy ebédet a chichicastenangói Hotel Santo Tomásban. Kérdezze meg a szállodától, mennyi az ár egyéni vendég számára. A vizet vigye magával Panajachelből. |\n| Reptéri szálloda, 197 GTQ | A Villa Toscana helyi házhozszállítási étlapján 90 GTQ-ért latin saláta és 95 GTQ-ért csirkés tál szerepel, mindkettő üdítővel, plusz 12 GTQ a palackozott vízért. Az esti ételt előre rendelje meg. |\n| Flores, 749 GTQ | Három reggeli 49, 53 és 45 GTQ-ért. Négy ebéd 45, 60, 65 és 60 GTQ-ért. Négy vacsora 67, 67, 69 és 89 GTQ-ért. Nyolc palack víz darabonként 10 GTQ-ért. Mind az El Peregrino étlapjáról. |",
-    "A parki napra kérje meg az El Peregrinót, hogy csomagolja be a 45 GTQ-s csirkés szendvicsét a 07:45-ös kisbuszhoz, útközben pedig tartsa hűvösen. A pepiánt a városba visszaérve rendelje meg. Egy középkategóriás nap két főre körülbelül 1340 GTQ: 366 GTQ a szoba az adótartalékkal, 362 GTQ két szokásos reggeli, a szendvicsek, a csirkés pepián és négy palack víz, 40 USD az oda-vissza kisbusz, és 306,90 GTQ két parki belépő nemzetközi kártyával fizetve. A mobilnet-csomag és az utazási tartalék már szerepel a teljes útiköltségben."
+    "Ez a szint kis szállodákat jelent központi helyen, egyszerű ételeket, közös transzfereket és egy önállóan bejárt tikali napot."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül GTQ 3300.** Három éjszaka a Hotel Don Valentinóban (5a Calle Poniente 28, Antigua; éjszakánként körülbelül USD 42), három a Hotel Utz Jayban (5a Calle 2-50, Panajachel; körülbelül USD 61, a pénteki és szombati éjszakán USD 57), egy a Dos Lunasban (21 Calle 10-92, 13. zóna; USD 52 reggelivel és 04:00-tól ingyenes repülőtéri fuvarral) és kettő ventilátoros, fürdőszobás kétágyas szobában az El Peregrinóban Flores szigetén (GTQ 300).",
+    "**Étkezés, körülbelül GTQ 3260.** Antiguában naponta fejenként körülbelül GTQ 180 a Restaurante del Arcóban: gyümölcsös zabkása (GTQ 39), enchiladas guatemaltecas (GTQ 45) és estofado, marha- és csirkehúsos pörkölt (GTQ 69). A tónál körülbelül GTQ 220 az Atitlán Rest y Caféban: tojás, bab és főzőbanán (GTQ 50), zöldségleves (GTQ 60) és csirkeszendvics (GTQ 80). Floresben körülbelül GTQ 180 az El Peregrinóban: a desayuno típico kávéval (GTQ 49), egy Tikalra becsomagolt csirkeszendvics (GTQ 45) és pepián, a nemzeti csirkepörkölt (GTQ 67).",
+    "**Közlekedés, körülbelül GTQ 4310.** A három felföldi transzfer és a piaci oda-vissza út (fejenként USD 103), a Guatemalaváros–Flores oda-vissza járat a KAYAK éves átlagán, USD 144-ért, a flores-i repülőtéri fuvar mindkét irányban (járművenként és irányonként USD 15), valamint az Adrenalina Tours oda-vissza transzferje Tikalra (USD 20).",
+    "**Látnivalók, körülbelül GTQ 1070.** A Pacaya Tours közös csoportos útja Antiguából (USD 25-tól, szállodai felvétellel és okleveles vezetővel, körülbelül hat óra) plusz a külföldieknek szóló GTQ 100 parkbelépő, a Las Capuchinas (GTQ 40), két hajójárat San Juanba, darabonként GTQ 25, valamint a tikali jegy, GTQ 150 plusz 2,30% felár nemzetközi kártyával.",
+    "**Adat, körülbelül GTQ 230.** A Nomad 3 GB-os guatemalai eSIM-je 30 napra, fejenként USD 15.",
+    "**Tartalék, körülbelül GTQ 890.**"
    ]
   },
   {
-   "title": "Utak, jegyek és az éjszaka a reptér mellett",
+   "title": "Közepes: körülbelül GTQ 18 950 két főre",
    "paragraphs": [
-    "A GUA–Antigua kisbuszt nappali időpontra foglalja. A GuateTur ára fejenként 150 GTQ-tól indul. Az Altiplano’s az Antigua–Panajachel utat ülőhelyenként 15 USD-ért hirdeti, csütörtöki és vasárnapi piacnapokon pedig a Panajachel–Chichicastenango utat ülőhelyenként és irányonként 10 USD-ért. Az ATITRANS a Panajachelből 09:00-kor Guatemalavárosba induló járatot 35 USD-tól hirdeti, antiguai átszállással és a 13. zónában történő kiszállással. Kérje a Sololán át vezető Pánamerikai főutat. Az Egyesült Királyság továbbítja a PROATUR figyelmeztetését, hogy kerülje a Patzúnon átvezető Godínez-elkerülőt. Kanada csak nappali buszozást tanácsol, Németország pedig azt, hogy tartsa szemmel a poggyászát, és lehetőleg ne a tetőn szállítsák. Ha a sofőr nem tudja megerősíteni az útvonalat és a nappali érkezést, tegye át a transzfert más időpontra.",
-    "San Juanba fejenként és irányonként 25 GTQ-val számoljon; ezt a viteldíjat a falu 2025. áprilisi hajós közleménye közli. A viteldíjról és a szélviszonyokról a San Juan Bautista hajósait kérdezze a panajacheli Tzanjuyú kikötőben, majd a San Juan-i mólóról induló nappali visszautat erősíttesse meg, mielőtt elhagyná a mólót. Ha a hajók leállnak, maradjon Panajachelben. Viselje a közlemény által kért mentőmellényt, ahogy a tavon történt halálos balesetek után Franciaország is tanácsolja; Kanada pedig az éjszakai hajózás ellen tanácsol. A Villa Toscana ára 05:00 és 19:00 között legfeljebb három fő részére tartalmazza a reptéri transzfert. Németország rablásokról számol be a 13. zóna forgalmában, a repülőtér közelében, ezért indulás előtt győződjön meg a sofőr kilétéről. A korábbi reptéri transzfer felárral jár.",
-    "A belföldi járat a Santa Elena-i Mundo Maya repülőtéren száll le. A Travel Mayan World járművenként 15 USD-t hirdet Flores szigetéig. Egyeztesse, hol éri el az autó a szigetet. A CDC malária elleni gyógyszert ajánl a Peténbe utazóknak (valamint Alta Verapaz, Baja Verapaz, Escuintla és Izabal területére), míg a brit NaTHNaC 1500 m alatt alacsonynak értékeli a kockázatot, és a csípések elkerülését javasolja; Antiguában, Guatemalavárosban és az Atitlán-tónál nincs terjedés. Foglalás előtt kérdezze meg egy utazásorvosi rendelőben, Önre melyik ajánlás vonatkozik. Az Adrenalina tikali kisbusza fejenként 20 USD, aznapi visszaúttal, a sziget bejáratától indulva. Legalább 48 órával előre foglaljon. Magáért a parkért a minisztérium a külföldi látogatóktól fejenként 150 GTQ-t kér, nemzetközi kártyás fizetésnél plusz 2,30%-ot. A napkelte külön díjas, és engedélyes vezetőt igényel. Az antiguai kávélátogatás fejenként 45 USD, a De La Gente találkozóhelyéről induló szállítással.",
-    "Mobilnetre számoljon fejenként 2393 JPY-nal a Nomad 3 GB-os, 30 napig érvényes guatemalai csomagjáért. Az átváltások a Banco de Guatemala (a guatemalai jegybank) november 29-i referenciaárfolyamát (7,65281 GTQ/USD), valamint az Európai Központi Bank november 27-i referenciaárfolyamait (EUR-onként 1,0957 USD, illetve 174,81 JPY) használják. A kártyakibocsátó eltérő árfolyamot alkalmazhat."
+    "Ez a szint a tíznapos útvonal kertes antiguai szállodáját jelenti, egy wellness-szállodát a tónál, egy medencés flores-i szállodát, a nemzeti ételeket és egy kávéültetvény-látogatást."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül GTQ 6450.** Három éjszaka a Hotel Las Maríasban (Lotificación Las Jacarandas 7, a San Bartolomé Becerra felé vezető úton; kétágyas szoba éjszakánként GTQ 520 a saját díjoldala szerint, adóval és reggelivel), három a Regis Hotel & Spában (3a Avenida 3-47, Panajachel; körülbelül USD 92, a pénteki és szombati éjszakán USD 151), egy a Hostal Villa Toscanában (16 Calle 8-20, 13. zóna; körülbelül USD 71, reggelivel és repülőtéri fuvarral 05:00 és 19:00 között) és kettő a Hotel Petén szállodában (Calle 30 de Junio, Flores-sziget; körülbelül USD 87, reggelivel).",
+    "**Étkezés, körülbelül GTQ 4540.** Antiguában naponta fejenként körülbelül GTQ 260: csirkepepián (GTQ 75) a Restaurante del Arcóban, majd az ITZAM churrasquitója, lassan főtt marhahús (GTQ 135). A tónál körülbelül GTQ 360: longaniza kolbászos reggeli (GTQ 70), a ház hamburgere (GTQ 100) és mojarra, egész sütött vagy grillezett hal (GTQ 125). Floresben bollitos de ixpelón, hússal és péteni babbal töltött kukoricatasakok (GTQ 35), valamint az El Peregrino churrasquitója egy Gallo sörrel.",
+    "**Közlekedés, körülbelül GTQ 4310.** Ugyanazok a transzferek, járatok és fuvarok.",
+    "**Látnivalók, körülbelül GTQ 2280.** Az OX Expeditions pacayai egynapos útja (USD 59, hat-hét óra ajtótól ajtóig) a csoportos út helyett, a fapados szint többi látnivalója, valamint a De La Gente kávétúrája San Miguel Escobarban (fejenként USD 45), a transzferrel együtt Antiguától 3½–4 óra, séta a termelők földjein, és a kávé minden feldolgozási lépése a babtól a csészéig.",
+    "**Adat, körülbelül GTQ 230.**",
+    "**Tartalék, körülbelül GTQ 1140.**"
    ]
   },
   {
-   "title": "Mennyibe kerül a hazarepülés?",
+   "title": "Kényelmes: körülbelül GTQ 30 700 két főre",
    "paragraphs": [
-    "A Clark Tours 2026-os nettó szállítási táblázata a GUA–FRS útra fejenként 199 USD-t, a GUA–FRS–GUA oda-vissza útra fejenként 287 USD-t tüntet fel. Ezek egy utazásszervező szakmai árai. Mielőtt kifizetné a szobákat, kérje el a légitársaságtól a két főre szóló végösszeget a szükséges poggyásszal együtt. Ezekre az éjszakákra sem ülőhely, sem nyilvános fogyasztói viteldíj nincs megerősítve.",
-    "Az egyetlen járattal számoló modell Floresben ér véget. Ha a tizenegyedik napon a GUA-n csatlakozik, kérjen ajánlatot egyetlen átszállásos jegyre, amelynek védelmét a légitársaság megerősíti. Az alábbi, önálló belföldi visszaút csak a belföldi költséget becsüli. A Clark Tours irányárai szerint a második irány két főre 176 USD-vel többe kerül, plusz 15 USD a sziget–FRS transzfer. Így a három, tíz éjszakás belföldi becslés két főre 19 300 GTQ, 22 420 GTQ és 23 450 GTQ. Ezek az összegek nem tartalmaznak utolsó, reptér melletti éjszakát.",
-    "Külön jegyekkel a tizenegyedik napon nappal térjen vissza a GUA-ra, szálljon meg a 13. zónában, és a tizenkettedik napon induljon a nemzetközi járattal. Két főre ez a tizenegy éjszakás változat körülbelül 19 970 GTQ, 23 160 GTQ vagy 24 290 GTQ, a nemzetközi repülőjegy nélkül. A további Villa Toscana-i szoba 64, 70 vagy 80 USD, plusz a 22%-os adókeret. Az utolsó floresi vacsorát és vizet (fejenként 89 GTQ + 10) cserélje le a reptéri szálloda csirkés ételére és vizére (fejenként 95 GTQ + 12). A többletköltségre 10% tartalék jut. A reggeli vagy a korai csomagolt reggeli benne van az árban. Mindkét reptéri utat a szálloda 05:00 és 19:00 közötti transzferidősávjában szervezze meg, és erősíttesse meg, hogy a foglalása tartalmazza őket; minden, ezen az idősávon kívül szükséges transzferért számoljon további 15 USD-vel. Ez az összehasonlítás az indulás napján, a reggeli után zárul.",
-    "Viszonyításképp az Iberia a Madrid–Guatemalaváros oda-vissza utat fejenként 745 EUR-tól mutatta 2027. április 21. és május 26. közötti utazásra. Ha a belföldi és a nemzetközi jegyet ezekkel az irányárakkal külön veszi meg, a reptéri éjszakát tartalmazó tizenegy éjszakás modellel számoljon. Két 745 EUR-s jeggyel két főre ez körülbelül 32 470 GTQ, 35 650 GTQ vagy 36 790 GTQ. A nemzetközi példa más időpontokra és hosszabb tartózkodásra szól. Mielőtt bármelyik összeget nyaralási költségvetésnek tekintené, kérje el a saját időpontjaira a nemzetközi oda-vissza jegy és a belföldi csatlakozás árát is."
+    "Ez a szint egy földrengésromok köré épült antiguai szállodát és múzeumot jelent, a tavi Porta Hotel del Lagót, magánautót a repülőtérről és egy vezetett csoportos túrát Tikalban. A szobák az összeg majdnem felét teszik ki."
+   ],
+   "bullets": [
+    "**Szobák, körülbelül GTQ 14 610.** Három éjszaka a Hotel Museo Casa Santo Domingóban (3a Calle Oriente 28 A, Antigua; éjszakánként körülbelül USD 306), három a Porta Hotel del Lagóban (2a Avenida 6-17, Panajachel; körülbelül USD 160, a pénteki és szombati éjszakán USD 202), egy az Ayariban (16 Calle 7-59, 13. zóna; körülbelül USD 94, reggelivel és ingyenes repülőtéri transzferrel) és kettő a Hotel Isla de Floresben (Avenida La Reforma; körülbelül USD 167, ingyenes repülőtéri transzferrel).",
+    "**Étkezés, körülbelül GTQ 6910.** Antiguában naponta fejenként körülbelül GTQ 460: huevos montados, tükörtojás grillezett szűzpecsenyán (GTQ 85), és jocón, csirke zöld tomatillós mártásban (GTQ 75) a Restaurante del Arcóban, majd az ITZAM tamal de codillója, 16 órán át lassan főtt sertéscsülök (GTQ 165) és egy koktél (GTQ 90). A tónál körülbelül GTQ 500: az Atitlán-különleges reggeli (GTQ 105), halceviche (GTQ 140) és importált szűzpecsenye (GTQ 170). Floresben a Café Menában, a Hotel Santana szigeti éttermében reggeli kávéval (GTQ 75–105) és vacsora, puyazo steak (GTQ 115) vagy tengeri gyümölcsös tészta (GTQ 105); az érkezéskor a szállodában elfogyasztott ebéd chiltepés csirke (GTQ 80).",
+    "**Közlekedés, körülbelül GTQ 3920.** A GuateTur magánautója a repülőtértől Antiguába (legfeljebb négy főre USD 55-tól), utána ugyanazok a transzferek és járatok; a Hotel Isla de Flores ingyenes repülőtéri transzfert üzemeltet, a tikali túra pedig a saját járművét hozza.",
+    "**Látnivalók, körülbelül GTQ 3560.** A közepes szint látnivalói, a transzfer és a jegy helyett a Tikal Go csoportos túrájával Floresből (USD 104): szállodai felvétel 07:30-kor, 3–4 órás vezetett látogatás legfeljebb tízfős csoportban, parkjegy és ebéd, visszaérkezés Floresbe 16:30-kor.",
+    "**Adat, körülbelül GTQ 230.**",
+    "**Tartalék, körülbelül GTQ 1460.**"
+   ]
+  },
+  {
+   "title": "Egy nap minden szinten",
+   "paragraphs": [
+    "A 9. nap a Floresből indított tikali nap. A költségek fejenként értendők, az adott éjszaka szobájának felével és a szoba kivételével mindenre számolt 10% tartalékkal."
+   ],
+   "bullets": [
+    "**Fapados, körülbelül GTQ 690.** Az Adrenalina 07:45-ös transzferje, visszaérkezés 15:00-kor (USD 20 oda-vissza, 48 órával előre foglalva), a jegy a kártyás felárral (körülbelül GTQ 153) és a nap étkezései az El Peregrinóban (GTQ 181) a tartalékkal együtt körülbelül GTQ 540-et tesznek ki; a szoba fele (GTQ 150) hozzáadva körülbelül GTQ 690.",
+    "**Közepes, körülbelül GTQ 850.** Ugyanaz a transzfer és jegy, a becsomagolt ebéd és egy churrasquito-vacsora (GTQ 164) a tartalékkal együtt körülbelül GTQ 520-at tesznek ki; a Hotel Petén szobájának fele (körülbelül GTQ 333) hozzáadva körülbelül GTQ 850.",
+    "**Kényelmes, körülbelül GTQ 1710.** A Tikal Go túrája (körülbelül GTQ 796) és a reggeli meg a vacsora a Café Menában (GTQ 180) a tartalékkal együtt körülbelül GTQ 1070-et tesznek ki; az Isla de Flores szobájának fele (körülbelül GTQ 639) hozzáadva körülbelül GTQ 1710."
+   ]
+  },
+  {
+   "title": "Helyette egy hét a felföldön",
+   "paragraphs": [
+    "A [hétnapos útvonal](guatemala/guatemala-7-days) megtartja az első hat éjszakát, hármat Antiguában és hármat Panajachelben, a 7. napon pedig az ATITRANS transzferével viszi a tótól a La Aurora repülőtérre, hogy este hazarepüljön; ha a járata körülbelül 17:30 előtt indul, a 6. éjszakát inkább a repülőtér mellett töltse. Ugyanazokkal a szállodákkal, étkezésekkel és felföldi látnivalókkal, a 4. napon a panajacheli Reserva Natural Atitlánnal (felnőtteknek GTQ 90) a költség:",
+    "| Szint | Fejenként, körülbelül | Két főre, körülbelül | Ebből a szobák, két főre |\n| --- | ---: | ---: | ---: |\n| Fapados | GTQ 3950 (GBP 400) | GTQ 7910 (GBP 790) | GTQ 2300 |\n| Közepes | GTQ 6460 (GBP 650) | GTQ 12 930 (GBP 1290) | GTQ 4570 |\n| Kényelmes | GTQ 11 000 (GBP 1100) | GTQ 22 000 (GBP 2200) | GTQ 11 340 |",
+    "Ha kihagyja Floresst, fejenként körülbelül GTQ 2580-at spórol fapados szinten és GTQ 3010-et közepesen; azt, hogy mit ad hozzá Tikal, az [első utazás útmutatója](guatemala/first-trip-guatemala) mérlegeli."
+   ]
+  },
+  {
+   "title": "Repülőjegyek és a végösszeg a repülőjeggyel",
+   "paragraphs": [
+    "A KAYAK londoni–guatemalavárosi oldala egy-két átszállásos oda-vissza jegyre GBP 663–844 közötti tipikus sávot ad, és a december a legdrágább hónapok közé tartozik. Számoljon **fejenként körülbelül GBP 650–850-nel**. A tíznapos végösszegekhez hozzáadva az utazás költsége:",
+    "| Szint | Fejenként, GBP | Két főre, GBP |\n| --- | ---: | ---: |\n| Fapados | 1300–1500 | 2610–3010 |\n| Közepes | 1600–1800 | 3200–3600 |\n| Kényelmes | 2190–2390 | 4370–4770 |",
+    "A TAG Airlines és az Avianca körülbelül egy óra alatt, közvetlenül repül Guatemalavárosból Floresbe; a KAYAK oda-vissza jegyre USD 110–190 közötti tipikus árat ad, átlagosan USD 144-et, decemberben USD 181-et, májusban USD 118-at. A tikali transzfert, amelyhez 48 óra kell, a járat rögzítése után foglalja le."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Tíz napról vagy tíz éjszakáról van szó?",
-   "a": "Tíz éjszakáról, tizenegy naptári nap alatt. Három Antiguában, három Panajachelben, egy a La Aurora repülőtér közelében és három Flores szigetén."
+   "q": "Mennyibe kerül egy 10 napos guatemalai utazás?",
+   "a": "Két, szobát megosztó személynek fejenként körülbelül GTQ 6530 fapados szinten (GBP 650), GTQ 9470 közepesen (GBP 950) vagy GTQ 15 350 kényelmesen (GBP 1540), kilenc szállodai éjszakával, étkezéssel, a flores-i járatokkal, transzferekkel, látnivalókkal és adattal. A londoni oda-vissza jegy fejenként körülbelül GBP 650–850-et tesz hozzá."
   },
   {
-   "q": "Mi változik, ha vissza kell térnünk Guatemalavárosba?",
-   "a": "Adja hozzá a második belföldi szakaszt és a szigetről a repülőtérre tartó transzfert. Már az elején vesse össze az oda-vissza viteldíjat, mert ha Floresbe érve vesz új egyirányú jegyet, az drágább lehet. Külön jegyekkel az előző napon térjen vissza Guatemalavárosba, és szálljon meg a repülőtér mellett."
+   "q": "Benne vannak a szállodai szobák a végösszegekben?",
+   "a": "Igen. A kilenc éjszaka megnevezett szállodákra van beárazva: két főre körülbelül GTQ 3300 fapados szinten, GTQ 6450 közepesen és GTQ 14 610 kényelmesen, többnyire a KAYAK átlagos hétköznapi díjain, a tó melletti pénteki és szombati éjszakával a hétvégi átlagon. Antigua hétvégén és márciusban drágább."
   },
   {
-   "q": "Fedezik-e a végösszegek a tikali napkeltés látogatást?",
-   "a": "A normál külföldi belépőt és egy nappali kisbuszt fedezik. A napkeltés jegy a normál belépőn felül 100 GTQ-ba kerül, az engedélyes vezetőt pedig külön kell megszerveznie és kifizetnie."
+   "q": "Drága Tikal?",
+   "a": "Nem: egy külföldi felnőtt GTQ 150-et fizet, plusz 2,30%-ot online, nemzetközi kártyával, a 10 év alatti gyerekek ingyen léphetnek be. A Floresből induló oda-vissza transzfer USD 20-ba kerül; a Tikal Go vezetett csoportos túrája jeggyel és ebéddel USD 104."
   },
   {
-   "q": "Használhatjuk ugyanezeket a szoba- és repülőárakat a nagyhétre vagy 2027-re?",
-   "a": "Kérjen új ajánlatokat. A Clark Tours modellben használt éves árai alól ünnepi kivételek vannak, a belföldi viteldíjak pedig szakmai irányárak. Az Iberia példája nem mutat elérhetőséget egy tizenegy napos útra."
+   "q": "Olcsóbb a busz Floresbe, mint a repülő?",
+   "a": "Igen: a Guatemalavárosból induló Pullman-ülések USD 45-tól kaphatók, szemben a repülővel, amely irányonként körülbelül USD 72, de az út nagyjából kilenc óra, és Kanada azt tanácsolja, hogy buszon csak nappal utazzon, ezért ezek a költségvetések repülővel számolnak."
+  },
+  {
+   "q": "Mennyi készpénzre van szükségem?",
+   "a": "Vigyen quetzalt a tavi hajókra (járatonként GTQ 25), a piacra, a borravalóra és a chichicastenangói ebédre; a transzferek, a szállodák és a tikali jegyek előre foglalhatók. A [pénzügyi útmutató](guatemala/money-guatemala) az ATM-ekről és a kártyákról szól."
   }
  ],
  "food": [],
  "hotelBases": [
   {
    "name": "Antigua",
-   "note": "Három éjszaka a Las Maríasban, két külön ágyas szobával, franciaágyas szobával vagy lakosztállyal."
+   "note": "1–3. éjszaka.",
+   "hotels": [
+    {
+     "note": "A fapados szint antiguai éjszakái, kertes szálloda rövid sétára a főtértől.",
+     "rate": "Körülbelül USD 42 éjszakánként, KAYAK átlagos hétköznapi díj, 2026. december 2."
+    },
+    {
+     "note": "A közepes szint antiguai éjszakái, a tíznapos útvonal kertes szállodája, reggelivel.",
+     "rate": "GTQ 520 éjszakánként queen vagy franciaágyas szobáért két főre, adóval és reggelivel, a szálloda saját díjoldala, 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint antiguai éjszakái, földrengésromok köré épült szálloda és múzeum, kertekkel.",
+     "rate": "Körülbelül USD 306 éjszakánként, KAYAK átlagos hétköznapi díj, 2026. december 2."
+    }
+   ]
   },
   {
    "name": "Panajachel",
-   "note": "Három éjszaka a Regisben vagy a Porta del Lagóban, a modellezett árban reggelivel."
+   "note": "4–6. éjszaka.",
+   "hotels": [
+    {
+     "note": "A fapados szint tavi éjszakái, az 5a Calle utcában, Panajachel központjában.",
+     "rate": "Körülbelül USD 61 éjszakánként, KAYAK átlagos hétköznapi díj (pénteken és szombaton USD 57), 2026. december 5."
+    },
+    {
+     "note": "A közepes szint tavi éjszakái, teljes körű wellnesszel és teraszra nyíló szobákkal rendelkező szálloda.",
+     "rate": "Körülbelül USD 92 éjszakánként, KAYAK átlagos hétköznapi díj (pénteken és szombaton USD 151), 2026. december 5."
+    },
+    {
+     "note": "A kényelmes szint tavi éjszakái, itt a három panajacheli szálloda közül a legdrágább.",
+     "rate": "Körülbelül USD 160 éjszakánként, KAYAK átlagos hétköznapi díj (pénteken és szombaton USD 202), 2026. december 5."
+    }
+   ]
   },
   {
-   "name": "Guatemalaváros, a reptér környéke, 13. zóna",
-   "note": "Egy éjszaka a Villa Toscanában a reggeli belföldi járat előtt."
+   "name": "Guatemalaváros repülőtere, 13. zóna",
+   "note": "7. éjszaka, a reggeli floresi járat előtt.",
+   "hotels": [
+    {
+     "note": "A fapados szint repülőtéri éjszakája, reggelit és ingyenes korai kivitelt adó panzió.",
+     "rate": "USD 52 éjszakánként fürdőszobás kétágyas szobáért reggelivel, a szálloda saját oldala, 2026. december 2."
+    },
+    {
+     "note": "A közepes szint repülőtéri éjszakája, reggelivel és repülőtéri transzferrel 05:00 és 19:00 között.",
+     "rate": "Körülbelül USD 71 éjszakánként, KAYAK átlagos hétköznapi díj, 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint repülőtéri éjszakája, reggelivel és ingyenes repülőtéri transzferrel.",
+     "rate": "Körülbelül USD 94 éjszakánként, KAYAK átlagos hétköznapi díj, 2026. december 2."
+    }
+   ]
   },
   {
-   "name": "Flores szigete",
-   "note": "Három éjszaka a szigeten, az El Peregrinóban, az északra tartó egyirányú repülőút után."
+   "name": "Flores-sziget",
+   "note": "8–9. éjszaka, a Tikal a 9. napon.",
+   "hotels": [
+    {
+     "note": "A fapados szint flores-i éjszakái, családi szálloda és étterem a szigeten.",
+     "rate": "GTQ 300 éjszakánként fürdőszobás, ventilátoros kétágyas szobáért, a szálloda saját oldala, 2026. december 2."
+    },
+    {
+     "note": "A közepes szint flores-i éjszakái, reggelivel és két medencével.",
+     "rate": "Körülbelül USD 87 éjszakánként, KAYAK átlagos hétköznapi díj, 2026. december 2."
+    },
+    {
+     "note": "A kényelmes szint flores-i éjszakái, tetőterasszal, medencével és ingyenes repülőtéri transzferrel.",
+     "rate": "Körülbelül USD 167 éjszakánként, KAYAK átlagos hétköznapi díj, 2026. december 2."
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Clark Tours of Guatemala, 2026-os utazásszervezői kézikönyv",
-   "supports": "A Regis és a Porta del Lago szállodai árai és a Hotel Santo Tomás ebédjének ára, a reggeli és az adók benne foglaltsága, az ünnepi kivételek, valamint a BP1 és BP2 nettó szállítási díj az egyirányú és az oda-vissza belföldi repülőutakra."
+   "label": "Guatemala Transportation, transzferek menetrendje",
+   "supports": "Közös transzferek: repülőtér–Antigua fejenként USD 18, Antigua–Panajachel USD 20, csütörtökön és vasárnap Panajachel–Chichicastenango oda-vissza USD 30 (08:00 oda, 14:00 vissza), Guatemalaváros–Flores Pullman-ülések USD 45-tól 10:30-kor, 14:30-kor, 20:00-kor és 22:00-kor."
   },
   {
-   "label": "Hotel Las Marías, szobaárak",
-   "supports": "Két külön ágyas és franciaágyas szobák és lakosztály árai, reggelivel és adókkal együtt."
+   "label": "ATITRANS, Panajachel–Guatemalaváros",
+   "supports": "Indulás a panajacheli szállodáktól vagy a Tzanjuyú-mólótól, USD 35-tól, egyórás várakozás Antiguában, kiszállás a 10. és a 13. zónában, valamint a La Aurora repülőtéren."
   },
   {
-   "label": "Hotel El Peregrino, szobák",
-   "supports": "Privát kétszemélyes szobák közös fürdőszobával vagy saját fürdőszobával, ventilátorral vagy légkondicionálással."
+   "label": "GuateTur, transzferek",
+   "supports": "Guatemalaváros–Antigua, körülbelül egy óra; magántranszfer 1–4 személynek járművenként USD 55-tól, a La Aurora repülőteret is beleértve."
   },
   {
-   "label": "Hostal Villa Toscana, szobák, étkezés és szállítás",
-   "supports": "Két külön ágyas és franciaágyas (matrimonial) szobák és lakosztály adó nélküli árai, a reggeli benne foglaltsága, valamint a transzferek időablakai és díjai."
-  },
-  {
-   "label": "Hostal Villa Toscana, 2026-os ebéd- és vacsoraétlap",
-   "supports": "A házhoz szállított ételek árai és a hozzájuk tartozó italok, köztük a latin saláta, a csirke és a palackozott víz."
-  },
-  {
-   "label": "Restaurante del Arco, antiguai étlap",
-   "supports": "A zabkása, a pepián, a jocón, a hilachas és a palackozott víz ára."
-  },
-  {
-   "label": "ITZAM, antiguai étlap",
-   "supports": "A dupla eszpresszó ára quetzalban."
-  },
-  {
-   "label": "Atitlán Rest y Café, tóparti étlapok",
-   "supports": "A panajacheli és a San Juan-i étlap, a megnevezett italok és ételek, az árak és az adók."
-  },
-  {
-   "label": "Hotel El Peregrino, floresi étlap",
-   "supports": "Az egyes reggelik, szendvicsek, ételek és a víz ára quetzalban."
-  },
-  {
-   "label": "GuateTur, közzétett transzferárak",
-   "supports": "A közös kisbusz viteldíja a La Aurora repülőtérről Antiguába."
-  },
-  {
-   "label": "Altiplano’s, közös kisbuszok",
-   "supports": "Az Antigua–Panajachel viteldíj és a piacnapi viteldíjak Panajachel és Chichicastenango között mindkét irányban."
-  },
-  {
-   "label": "ATITRANS, Panajachelből Guatemalavárosba",
-   "supports": "Reggeli indulás és ár, antiguai átszállás és kiszállás a 13. zónában."
-  },
-  {
-   "label": "San Juan La Laguna, a hajósok útvonala",
-   "supports": "A Tzanjuyú kikötő, a 2025-ös viteldíj és a szél miatti óvintézkedések."
-  },
-  {
-   "label": "Brit utazási tanácsok, térségi kockázatok",
-   "supports": "A PROATUR útmutatása a Sololán át vezető útvonalakról és a Godínez-elkerülőről."
-  },
-  {
-   "label": "Német Szövetségi Külügyminisztérium, Guatemala",
-   "supports": "Rablások a közúti forgalomban a 13. zónában, a repülőtér közelében, valamint a tanács, hogy a poggyászt tartsa szemmel, és ne a busz tetején szállítsák."
-  },
-  {
-   "label": "Travel Mayan World, a repülőtérről Floresbe",
-   "supports": "A Santa Elena-i repülőtér és a járművenkénti viteldíj Floresbe."
-  },
-  {
-   "label": "Travel Mayan World, Floresből a repülőtérre",
-   "supports": "Felvétel a szigeten és járművenkénti viteldíj a Mundo Maya repülőtérre."
-  },
-  {
-   "label": "Adrenalina Tours, Floresből Tikalba",
-   "supports": "Rendszeres indulások, találkozóhely a sziget bejáratánál és az aznapi oda-vissza út ára."
-  },
-  {
-   "label": "Kulturális és Sportminisztérium, külföldi látogatók jegyei",
-   "supports": "A normál és a napkeltés tikali belépő, a külön vezetőre vonatkozó szabály és a nemzetközi kártyás fizetés felára."
-  },
-  {
-   "label": "De La Gente, kávétúrák",
-   "supports": "A 45 USD-s ár, a legalább két felnőtt résztvevő és az oda-vissza szállítás az antiguai találkozóhelyről."
-  },
-  {
-   "label": "Nomad, guatemalai eSIM-csomagok",
-   "supports": "A Guatemala 3 GB, 30 napos csomag feltüntetett ára."
-  },
-  {
-   "label": "Banco de Guatemala, referenciaárfolyam",
-   "supports": "Az USD quetzalban kifejezett referenciaárfolyama 2026. november 29-én."
-  },
-  {
-   "label": "Európai Központi Bank, USD/EUR, 2026. november 27.",
-   "supports": "1,0957 USD/EUR."
-  },
-  {
-   "label": "Európai Központi Bank, JPY/EUR, 2026. november 27.",
-   "supports": "174,81 JPY/EUR."
-  },
-  {
-   "label": "Iberia, Madridból Guatemalavárosba",
-   "supports": "A feltüntetett oda-vissza kezdőár a külön nemzetközi összehasonlításban használt indulási és visszaérkezési dátumpárra."
-  },
-  {
-   "label": "Amerikai CDC · A Guatemalába utazók egészsége",
-   "supports": "Malária főként Alta Verapaz, Baja Verapaz, Escuintla, Izabal és Petén területén, ahol malária elleni gyógyszert ajánlanak; Antiguában, Guatemalavárosban és az Atitlán-tónál nincs terjedés."
-  },
-  {
-   "label": "Brit NaTHNaC (TravelHealthPro), Guatemala",
-   "supports": "Alacsony maláriakockázat 1500 m alatt, a csípések elkerülésével; nincs kockázat Guatemalavárosban, Antiguában, az Atitlán-tónál és 1500 m felett."
-  },
-  {
-   "label": "France Diplomatie, guatemalai biztonsági tanácsok",
-   "supports": "Halálos hajóbalesetek az Atitlán-tavon és a tanács, hogy ragaszkodjon a mentőmellényhez; csoportos látogatás a turisztikai helyszíneken."
+   "label": "Kulturális és Sportminisztérium, Tikal",
+   "supports": "Tikal 484 km-re (9 óra) van Guatemalavárostól és 63 km-re (1 óra) Floresztől."
   },
   {
    "label": "Kanada kormánya, guatemalai utazási tanácsok",
-   "supports": "Buszozás csak nappal; kerülje az éjszakai hajózást; kanadai dollárt nem lehet beváltani."
+   "supports": "Buszos utazás csak nappal."
+  },
+  {
+   "label": "San Juan La Laguna látogatói útmutató, hajójárat",
+   "supports": "2025. április 4-én frissített közlemény: a San Juan Bautista hajósai a panajacheli Tzanjuyúnál, Q25 járatonként az útvonal bármely városába, a hajók 20 percenként indulnak, Panajachelből 07:00 és 19:00 között, San Juanból 06:00 és 17:30 között."
+  },
+  {
+   "label": "Kulturális és Sportminisztérium, külföldi látogatók jegyei",
+   "supports": "Tikal külföldi belépő Q150, napkelte és napnyugta fejenként Q100 vezető nélkül, 2,30% felár nemzetközi kártyákkal, a 10 év alatti gyerekek ingyen."
+  },
+  {
+   "label": "Kulturális és Sportminisztérium, Tikal nyitvatartás",
+   "supports": "Rendes belépés 06:00 és 18:00 között az év minden napján, vezető nélkül a kijelölt útvonalakon; a napkeltéhez és a napnyugtához rendes belépés, a külön jegy és engedélyezett vezető kell."
+  },
+  {
+   "label": "Adrenalina Tours, Flores–Tikal transzfer",
+   "supports": "Fejenként USD 20 oda-vissza, USD 15 egy irányba, a belépő nem tartozik bele; indulás 06:00-kor, 07:45-kor és 10:00-kor, visszaindulás 13:00-kor, 15:00-kor és 16:00-kor; 48 órával előre foglalandó."
+  },
+  {
+   "label": "Tikal Go, Tikal csoportos túra Floresből",
+   "supports": "USD 104; legfeljebb 10 fős csoportok; felvétel a flores-i szállodánál 07:30-kor, Tikal 09:30, ebéd 13:30, visszaérkezés Floresbe 16:30; 3–4 órás vezetett túra; a vezető, a belépő és az ebéd az árban van."
+  },
+  {
+   "label": "Travel Mayan World, repülőtér–Flores",
+   "supports": "A Santa Elena-i Mundo Maya repülőtér és Flores-sziget között járművenként USD 15."
+  },
+  {
+   "label": "Travel Mayan World, Flores–repülőtér",
+   "supports": "Flores-sziget és a Mundo Maya repülőtér között járművenként USD 15."
+  },
+  {
+   "label": "KAYAK, Guatemalaváros–Flores járatok",
+   "supports": "Oda-vissza jegyek jellemzően USD 110–190, átlag USD 144 a 12 hónapra számítva, decemberben USD 181, májusban USD 118; a TAG Airlines és az Avianca közvetlenül repül, körülbelül 57 perc."
+  },
+  {
+   "label": "KAYAK UK, London–Guatemalaváros járatok",
+   "supports": "Oda-vissza jegyek jellemzően GBP 663–844; a február a legolcsóbb, a december és a július a legdrágább; átszállás Madridban, Mexikóvárosban, Bogotában és Montrealban."
+  },
+  {
+   "label": "OX Expeditions, pacayai egynapos túra",
+   "supports": "USD 59, 6–7 óra, 06:00-kor vagy 14:00-kor indul az antiguai irodától, bérelt felszerelés és egy kis harapnivaló az árban, a parkbelépő nem tartozik bele."
+  },
+  {
+   "label": "Pacaya látogatói tájékoztató, 2026-os díjak",
+   "supports": "Külföldi látogatók belépője 2026-ban Q100."
+  },
+  {
+   "label": "Guatemalai múzeumi szövetség, Museo de Capuchinas",
+   "supports": "Külföldi látogatóknak Q40; cím: 2a Avenida Norte y 2a Calle Oriente."
+  },
+  {
+   "label": "De La Gente, kávétúra",
+   "supports": "Fejenként USD 45, legalább két felnőtt, transzfer 08:45-kor vagy 13:45-kor az antiguai Casa Paraísótól, 3½–4 óra, séta a termelők földjein, és a kávé minden feldolgozási lépése a babtól a csészéig."
+  },
+  {
+   "label": "Nomad, guatemalai eSIM",
+   "supports": "3 GB 30 napra USD 15."
+  },
+  {
+   "label": "Banco de Guatemala, referencia-árfolyam",
+   "supports": "GTQ 7,64909 USD-nként 2026. december 1-jén."
+  },
+  {
+   "label": "Európai Központi Bank, USD EUR-onként, 2026. december 1.",
+   "supports": "USD 1,0907 EUR-onként."
+  },
+  {
+   "label": "Európai Központi Bank, GBP EUR-onként, 2026. december 1.",
+   "supports": "GBP 0,83543 EUR-onként."
+  },
+  {
+   "label": "Restaurante del Arco, antiguai étlap",
+   "supports": "Avena GTQ 39, enchiladas guatemaltecas GTQ 45, estofado de res y pollo rizzsel GTQ 69, pepián és jocón de pollo GTQ 75, huevos montados GTQ 85, café americano GTQ 12, agua pura GTQ 12, limonada GTQ 19, Gallo GTQ 29; 5a Avenida Norte."
+  },
+  {
+   "label": "ITZAM, antiguai étlap",
+   "supports": "Churrasquito, 16 órán át lassan főtt marhahús, GTQ 135; tamal de codillo de cerdo, 24 uncia 16 órán át lassan főtt sertéscsülök, GTQ 165; gyógynövényes üdítők GTQ 35; koktélok GTQ 90–99."
+  },
+  {
+   "label": "Atitlán Rest y Café, étlap",
+   "supports": "Éttermek az Embarcaderónál és a Playa Públicán Panajachelben, valamint San Juan La Lagunában; desayuno tradicional Q50 (+Q20 kolbász), Atitlán especial Q105, sopa de la huerta Q60, sándwich de pollo Q80, hamburguesa Q100, mojarra Q125, ceviche de pescado Q140, lomito importado Q170, agua pura Q15, italok Q30–40; az árak az adót tartalmazzák."
+  },
+  {
+   "label": "Hostal Villa Toscana, ebéd- és vacsoraétlap 2026",
+   "supports": "Három darab grillcsirke tortillával és üdítővel Q95, Philadelphia steak szendvics Q130, Gallo Q25, egy pohár bor Q45."
+  },
+  {
+   "label": "Hostal Villa Toscana, szobák és szolgáltatások",
+   "supports": "A reggeli a szobaárban van; a repülőtéri transzfer 05:00 és 19:00 között legfeljebb három főre az árban van, ezen az időszakon kívül USD 15 vagy Q100."
+  },
+  {
+   "label": "Hotel El Peregrino, étlap",
+   "supports": "Desayuno típico Q49, desayuno Itzá Q89, a reggelikhez fekete kávé jár, sándwich de pollo Q45, bollitos de ixpelón Q35, pepián Q67, churrasquito Q89, hilachas Q60, pescado mediano Q150, kávé Q15, agua purificada Q10, Gallo Q20, bor Q30, fresco de jamaica Q21."
+  },
+  {
+   "label": "Hotel El Peregrino, szobák",
+   "supports": "Kétágyas szoba saját fürdőszobával: ventilátoros Q300, klimatizált Q370."
+  },
+  {
+   "label": "Dos Lunas, kétágyas szoba",
+   "supports": "Fürdőszobás kétágyas szoba éjszakánként USD 52 ingyenes reggelivel, ingyenes repülőtéri felvétellel 23:00-ig és kivitellel 04:00-tól."
+  },
+  {
+   "label": "KAYAK, Hotel Don Valentino",
+   "supports": "Vasárnaptól csütörtökig az utolsó két hét átlagára éjszakánként: USD 42; péntek és szombat USD 72; a március a legdrágább hónap, átlagosan 114%-os emelkedéssel; kert, rövid séta a főtértől."
+  },
+  {
+   "label": "Hotel Las Marías, díjak",
+   "supports": "Standard szoba queen vagy franciaággyal, két főre GTQ 520; a díjak minden adót és a teljes vagy kontinentális reggelit tartalmazzák; szezonális díjakat nem közölnek."
+  },
+  {
+   "label": "KAYAK, Hotel Museo Casa Santo Domingo",
+   "supports": "Vasárnaptól csütörtökig az utolsó két hét átlagára éjszakánként: USD 306; péntek és szombat USD 343; a március a legdrágább hónap, átlagosan 72%-os emelkedéssel; a tervezésbe beépített földrengésromok, kertek."
+  },
+  {
+   "label": "KAYAK, Hotel Utz Jay",
+   "supports": "Vasárnaptól csütörtökig az utolsó két hét átlagára éjszakánként: USD 61; péntek és szombat USD 57."
+  },
+  {
+   "label": "KAYAK, Regis Hotel & Spa",
+   "supports": "Vasárnaptól csütörtökig az utolsó két hét átlagára éjszakánként: USD 92; péntek és szombat USD 151; teljes körű wellness, teraszra nyíló szobák."
+  },
+  {
+   "label": "KAYAK, Porta Hotel del Lago",
+   "supports": "Vasárnaptól csütörtökig az utolsó két hét átlagára éjszakánként: USD 160; péntek és szombat USD 202."
+  },
+  {
+   "label": "KAYAK, Hostal Villa Toscana",
+   "supports": "Vasárnaptól csütörtökig az utolsó két hét átlagára éjszakánként: USD 71."
+  },
+  {
+   "label": "KAYAK, Ayari",
+   "supports": "Vasárnaptól csütörtökig az utolsó két hét átlagára éjszakánként: USD 94; ingyenes teljes reggeli és ingyenes repülőtéri transzfer."
+  },
+  {
+   "label": "KAYAK, Hotel Petén",
+   "supports": "Vasárnaptól csütörtökig az utolsó két hét átlagára éjszakánként: USD 87; ingyenes, rendelésre készülő reggeli, beltéri és kültéri medence."
+  },
+  {
+   "label": "KAYAK, Hotel Isla de Flores",
+   "supports": "Vasárnaptól csütörtökig az utolsó két hét átlagára éjszakánként: USD 167; kültéri medence, tetőterasz, ingyenes repülőtéri transzfer."
+  },
+  {
+   "label": "Pacaya Tours, csoportos túra Antiguából",
+   "supports": "Közös csoportos túra fejenként USD 25-tól, szállodai felvétellel Antigua központjában és okleveles helyi vezetővel, indulás 06:00-kor vagy 14:00-kor, körülbelül hat óra; a Q100 parkbelépő nem tartozik bele."
+  },
+  {
+   "label": "Café Mena, Hotel Santana, étlap",
+   "supports": "A Hotel Santana étterme az Isla de Floresen, a Petén Itzá-tó partján; a reggelikhez a ház kávéja jár; Malecón 50 Q75, El Finquero Q105, Chico 50 Q115, Frutos del Mar Q105."
+  },
+  {
+   "label": "Hotel Isla de Flores, ételek és italok",
+   "supports": "A szálloda étterme és bárjai; pollo salsa chiltepe Q80."
+  },
+  {
+   "label": "Amerikai Katolikus Püspöki Konferencia, 2027-es liturgikus naptár",
+   "supports": "Virágvasárnap március 21., húsvétvasárnap 2027. március 28."
+  },
+  {
+   "label": "Reserva Natural Atitlán, látnivalók",
+   "supports": "Minden nap 08:00 és 17:00 között nyitva; felnőtteknek GTQ 90, 12 év alattiaknak GTQ 50; Antigua Finca San Buenaventura, Panajachel."
   }
  ],
  "airport": {
@@ -223,16 +393,16 @@
  },
  "photos": {
   "guatemala-trip-cost-1": {
-   "alt": "Flores szigete és a Petén Itzá-tavon átvezető töltésút",
-   "caption": "Flores szigete és a Petén Itzá-tavon átvezető töltésút."
+   "alt": "Flores-sziget és a Petén Itzá-tavon átívelő töltés",
+   "caption": "Flores-sziget és a Petén Itzá-tavon átívelő töltés."
   },
   "guatemala-trip-cost-2": {
    "alt": "Egy csésze kávé Antigua Guatemalában",
    "caption": "Egy csésze kávé Antigua Guatemalában."
   },
   "guatemala-trip-cost-3": {
-   "alt": "Fa stég Santiago Atitlánban",
-   "caption": "Fa stég Santiago Atitlánban."
+   "alt": "Fa móló Santiago Atitlánban",
+   "caption": "Fa móló Santiago Atitlánban."
   },
   "guatemala-trip-cost-4": {
    "alt": "A La Compañía de Jesús homlokzata Antigua Guatemalában",
@@ -240,10 +410,8 @@
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)"
  }
 }
