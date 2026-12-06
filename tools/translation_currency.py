@@ -308,7 +308,9 @@ def _non_money(number, text, lang):
         return True
     if lang == 'fi' and re.match(r'\s*peräkkäistä\s+päivää\b', after, re.I):
         return True
-    if _month_before(lang).search(before):
+    # "Avenida de Mayo 1265": a street named after a month is not a date.
+    street_month = re.search(r'\b(?:Avenida|Av\.?|Calle|Rua|Rue|Paseo|Plaza|Street|Avenue)\s+(?:del?\s+)?[^\W\d_]+\s*\Z', before, re.I)
+    if _month_before(lang).search(before) and not street_month:
         return True
     if re.search(r'\b(?:Level|Terminal|Line|Gates?|portes?|puertas?|Ausg(?:ang|änge(?:n)?)|utgang(?:er)?|Platform|buss?|autobus(?:u)?|autocarro|Phase|Fase|Faza|Fazele|aged|age|Routes?|Rutas?|Rutes?|Strecke|Highway|Autobahn|Ruta)\s*\Z', before, re.I):
         return True
@@ -379,7 +381,10 @@ def _non_money(number, text, lang):
     if re.fullmatch(r'(?:19|20)\d\d', number.group()) and lang in ('no', 'da', 'sv') and re.search(r'\bi\s*\Z', before):
         return True
     if re.fullmatch(r'(?:19|20)\d\d', number.group()) and re.search(
-            r'\b(?:from|since|until|by|before|after|seit|depuis|desde|dal|od|in|en|im|em|nel|nella|w|roku|v|ve|på|år|în|im\s+Jahr|dans|ab|bis|od|do|desde|hasta|da)\s*\Z', before, re.I):
+            r'\b(?:from|since|until|by|before|after|seit|depuis|desde|dal|od|in|en|im|em|nel|nella|w|roku|v|ve|på|år|în|im\s+Jahr|dans|ab|bis|od|do|desde|hasta|da|of|vuonna|vuoden|vuoteen|vuodesta|vuosina|anului|anul|year|évben|évi)\s*\Z', before, re.I):
+        return True
+    # "cheapest 3-star found $45, 4-star from $1,156": a hotel class is not an amount.
+    if re.match(r'\s*[-\u2010-\u2011]?\s*(?:stars?|étoiles?|estrellas?|stelle|sterne?|estrelas?|csillag\w*|stele|gwiazd\w*|hvězd\w*|stjerne\w*|stjärn\w*|tähti\w*|sterren)\b', after, re.I):
         return True
     # "Jimny 4x4 CLP 80,000": the second 4 of 4x4 is not a price.
     if re.search(r'\d\s*[x×]\s*\Z', before):
@@ -403,7 +408,7 @@ def _non_money(number, text, lang):
     # "2 h 55 and KGS 679" gives a duration and a separate fare. Keep
     # "2 h 55 GBP" eligible as an explicitly suffixed 55-pound price.
     if re.fullmatch(r'[0-5]?\d', number.group()) and re.search(r'\b\d+\s*(?:h|Std\.?)\s*\Z', before, re.I):
-        following = re.match(r'\s+(?:and|und|et|y|e|en)\s*', after, re.I)
+        following = re.match(r'\s*(?:[,;]|(?:and|und|et|y|e|en))\s*', after, re.I)
         currency = CURRENCY.match(after, following.end()) if following else None
         if currency and re.match(r'\s*\d', after[currency.end():]):
             return True
@@ -439,6 +444,10 @@ def _non_money(number, text, lang):
 
 def _inventory(text, lang, english=False, allowed_words=None):
     text = number_context_text(_plain(text), 'en' if english else lang)
+    if True:
+        # "USD or EUR 150" / "USD sau EUR 150" prices both currencies at 150.
+        pair = re.compile(r'\b(?P<a>' + CURRENCY.pattern + r')\s+(?P<w>or|and|oder|und|ou|et|sau|și|og|eller|tai|vagy|albo|lub|nebo)\s+(?P<b>' + CURRENCY.pattern + r')\s*(?P<n>\d[\d,.]*)')
+        text = pair.sub(lambda m: f"{m['a']} {m['n']} {m['w']} {m['b']} {m['n']}", text)
     if lang == 'hu':
         # Keep a plan ID separate from its space-grouped, suffix-code fare:
         # "HVN7 120 000 VND" is ID 7 followed by VND 120000.
@@ -450,7 +459,7 @@ def _inventory(text, lang, english=False, allowed_words=None):
             # Gulf abbreviations are prices only beside an amount. QR also
             # appears in QR codes and as the Qatar Airways flight prefix.
             before, after = text[:token.start()], text[token.end():]
-            if token.group() == 'QR' and (re.match(r'[-\s]+(?:codes?|tickets?|passes?|cards?|payments?|billet\w*|bilet\w*|bilhete\w*|biglietto|billete|fahrkarte\w*|kaartje|biljett\w*|lippu\w*|jízdenk\w*|jegy\w*|kód\w*|kod\w*|código|codice)', after, re.I)
+            if token.group() == 'QR' and (re.match(r'[-\s]+(?:codes?|tickets?|passes?|cards?|payments?|billet\w*|bilet\w*|bilhete\w*|biglietto|billete|fahrkarte\w*|kaartje|biljett\w*|lippu\w*|jízdenk\w*|jegy\w*|kód\w*|kod\w*|koodi\w*|código|codice)', after, re.I)
                                           or re.search(r'\bflights?\s*\Z', before, re.I)):
                 continue
             if not (re.match(r'[\s*]*\d', after) or re.search(r'\d[\s*]*\Z', before)):

@@ -111,6 +111,21 @@ class FinnishContextTests(unittest.TestCase):
                                     'Tarkistettiin 1. marraskuuta: Almaty 19:05.'))
         self.assertEqual(date_tokens('fi', 'Avoinna klo 1:30–12:58.'), [])
 
+    def test_elative_illative_month_range_shares_the_year(self):
+        source = 'For January to June 2027, fares started at USD 85.'
+        target = 'Tammikuusta kesäkuuhun 2027 hinnat alkoivat hinnasta 85 USD.'
+        self.assertEqual(date_issues('fi', source, target), [])
+        self.assertTrue(date_issues('fi', source, target.replace('2027', '2028')))
+        self.assertTrue(date_issues('fi', source, target.replace('kesäkuuhun', 'elokuuhun')))
+
+    def test_year_after_vuonna_is_not_an_amount_and_koodi_is_not_qatari_riyal(self):
+        self.assertEqual(currency_issues('fi', 'A day ticket costs ARS 90,000 in 2026.',
+                                         'Päivälippu maksaa ARS 90\u00a0000 vuonna 2026.'), [])
+        self.assertTrue(currency_issues('fi', 'A day ticket costs ARS 90,000 in 2026.',
+                                        'Päivälippu maksaa ARS 91\u00a0000 vuonna 2026.'))
+        self.assertEqual(currency_issues('fi', 'Above US$10,000 with a QR code.',
+                                         'Yli US$10\u00a0000 QR-koodilla.'), [])
+
 
 if __name__ == '__main__':
     unittest.main()
