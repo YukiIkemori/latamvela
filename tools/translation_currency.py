@@ -230,7 +230,7 @@ def _values(token, english):
 def _range_separator(text, lang):
     words = CONFIG['range_words'].get(lang, []) + CONFIG['list_words'].get(lang, [])
     # English source spelling may remain in a quoted operator's label.
-    alternatives = ['to', 'and', 'or', *words]
+    alternatives = ['to', 'and', 'or', 'bis\\s+zu', *words]
     if lang == 'es':
         alternatives.append('u')   # "o" becomes "u" before an /o/ sound: 1.000 u 800.
     if lang == 'nl':
@@ -310,7 +310,7 @@ def _non_money(number, text, lang):
         return True
     if _month_before(lang).search(before):
         return True
-    if re.search(r'\b(?:Level|Terminal|Line|Gates?|portes?|puertas?|Ausg(?:ang|änge(?:n)?)|utgang(?:er)?|Platform|buss?|autobus(?:u)?|autocarro|Phase|Fase|Faza|Fazele|aged|age)\s*\Z', before, re.I):
+    if re.search(r'\b(?:Level|Terminal|Line|Gates?|portes?|puertas?|Ausg(?:ang|änge(?:n)?)|utgang(?:er)?|Platform|buss?|autobus(?:u)?|autocarro|Phase|Fase|Faza|Fazele|aged|age|Routes?|Rutas?|Rutes?|Linie|Linea|Línea|Linha|Ligne|Trasa|Linka|Linia|Strecke|Highway|Autobahn|Ruta)\s*\Z', before, re.I):
         return True
     # A gate range immediately before a fare is still location information:
     # "between Gates 4 and 7, THB 50" / "entre les portes 4 et 7, THB 50".
@@ -367,6 +367,16 @@ def _non_money(number, text, lang):
         currency = CURRENCY.match(after, following.end())
         if currency and re.match(r'[\s*]*\d', after[currency.end():]):
             return True
+    # "in 2026, or ARS 94,500": a year after a preposition is not an amount.
+    if re.fullmatch(r'(?:19|20)\d\d', number.group()) and re.search(
+            r'\b(?:in|en|im|em|nel|nella|w|roku|v|ve|i|på|år|în|im\s+Jahr|dans|ab|bis|od|do|desde|hasta|da)\s*\Z', before, re.I):
+        return True
+    # "Jimny 4x4 CLP 80,000": the second 4 of 4x4 is not a price.
+    if re.search(r'\d\s*[x×]\s*\Z', before):
+        return True
+    # "13-17: CLP 4,500, 0-12: free": age bands introduced by a colon
+    if re.match(r'\s*(?:[-\u2010-\u2014]\s*\d+\s*)?:\s', after):
+        return True
     # "CLP 8,200, 13-17 CLP 4,500, 0-12 free": an age band beside a price or "free" is not itself an amount.
     if re.match(r'\s*[-\u2010-\u2014]\s*\d+\s*(?:' + CURRENCY.pattern + r')[\s*]*\d', after) \
             or (re.search(r'(?:^|[,;(]\s*)\d+\s*[-\u2010-\u2014]\s*\Z', before)
@@ -412,7 +422,7 @@ def _non_money(number, text, lang):
     # A comma can introduce the next overstay age/duration bracket rather than
     # another price: "VND 10,000,000, 30 to under 60 days ...".
     ro_range = r'la\s*|' if lang == 'ro' else ''
-    next_range = re.match(r'\s*[½¼¾]?\s*(?:' + ro_range + r'[-\u2010-\u2014]|to\s+(?:under\s+)?|à\s*|a\s*|až\s*|tot\s*|til\s*)'
+    next_range = re.match(r'\s*[½¼¾]?\s*(?:' + ro_range + r'[-\u2010-\u2014]|to\s+(?:under\s+)?|à\s*|a\s*|až\s*|tot\s*|til\s*|bis\s+|do\s+|até\s+|aż\s+|ig\s+|asti\s+|till\s+|al\s+|până\s+la\s+)'
                           r'\s*\d+(?:[.,]\d+)?', after, re.I)
     return bool(next_range and _non_money_unit(after[next_range.end():], lang))
 
@@ -430,7 +440,7 @@ def _inventory(text, lang, english=False, allowed_words=None):
             # Gulf abbreviations are prices only beside an amount. QR also
             # appears in QR codes and as the Qatar Airways flight prefix.
             before, after = text[:token.start()], text[token.end():]
-            if token.group() == 'QR' and (re.match(r'[-\s]+(?:codes?|tickets?|passes?|cards?|payments?)\b', after, re.I)
+            if token.group() == 'QR' and (re.match(r'[-\s]+(?:codes?|tickets?|passes?|cards?|payments?|billet\w*|bilet\w*|bilhete\w*|biglietto|billete|fahrkarte\w*|kaartje|biljett\w*|lippu\w*|jízdenk\w*|jegy\w*|kód\w*|kod\w*|código|codice)', after, re.I)
                                           or re.search(r'\bflights?\s*\Z', before, re.I)):
                 continue
             if not (re.match(r'[\s*]*\d', after) or re.search(r'\d[\s*]*\Z', before)):
