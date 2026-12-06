@@ -153,3 +153,8 @@ guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `ed
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
 
 **Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): France's advice on Casco Antiguo in one shared wording (San Felipe and Santa Ana, by day; panama-city, first-trip, where-to-stay); operator fares of 5 December: Boquete-Bocas van US$40.95, Old Bank boat US$9, Bocas airport taxi US$6, David van US$25.95, Playa Estrella and Zapatilla boats (bocas-del-toro, boquete, first-trip, where-to-stay, trip-cost); Bocas flight 50 minutes with Copa, 45 with Air Panamá; trip-cost totals re-run (US$2,330 / 3,300 / 5,240 for two).
+
+
+## Czech retranslation (2026-12-06, PR #82)
+
+Czech (cs) was retranslated from the current wave 1-3 English, read in full against the English by fresh workers (not the translators; about 500 fixes across the 11 countries), and marked reviewed and published. `translation_check panama cs` reports 0 errors. Residual sample (150 rows, seed 61, rows with a real error / booking-critical): 6/0 FAIL, then seed 62: 1/0 PASS (global fixes between). The other 13 languages are unchanged and still stale (English fallback, noindex). Handover: `docs/handover/cs-retranslation.md`.
