@@ -1,138 +1,285 @@
 {
  "lang": "es",
  "source": "transport-panama",
- "sourceModifiedAt": "2026-11-30",
- "name": "Moverse por Panamá",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Cómo moverse por Panamá",
  "province": "Panamá",
- "title": "Moverse por Panamá: dos aeropuertos urbanos, autobuses y lanchas a las islas",
- "description": "Encuentra la salida correcta desde Ciudad de Panamá hacia David, Bocas del Toro o Cartí, y ajusta el billete de lancha a la isla donde duermes.",
- "searchIntent": "Encontrar la salida correcta desde Ciudad de Panamá hacia David, Bocas del Toro o Cartí, y ajustar el billete de lancha a la isla donde duermes.",
- "intro": "El nombre Albrook aparece en una parada de metro, una terminal de autobuses y un aeropuerto. Solo uno de ellos lleva número de vuelo. Empieza por el código de tu billete y planifica hacia atrás, desde el mostrador de salida hasta la puerta del hotel.",
- "answer": "Reserva primero el vuelo o el autobús, fijándote en el código del aeropuerto o el nombre de la terminal que figura en el billete. El aeropuerto de Albrook es PAC; Tocumen es PTY. El autobús a David sale de la terminal de autobuses de Albrook. El billete de metro para las dos líneas cuesta US$0,85. El shuttle desde Boquete y la lancha a Bocas Town cuestan US$45,85 por persona, tarifa de reserva incluida.",
- "duration": "Cuenta con un día de viaje entre las bases del oeste",
- "base": "Tocumen y Albrook en Ciudad de Panamá; David y Almirante en el oeste",
- "season": "El estado del mar puede cambiar el último tramo de un traslado a las islas.",
+ "title": "Cómo moverse por Panamá: dos aeropuertos, autobuses y lanchas a las islas",
+ "description": "Averigua desde dónde salir en Ciudad de Panamá hacia David, Bocas del Toro o Cartí, y haz coincidir el billete de lancha con la isla donde duermes.",
+ "searchIntent": "Averigua desde dónde salir en Ciudad de Panamá hacia David, Bocas del Toro o Cartí, y haz coincidir el billete de lancha con la isla donde duermes.",
+ "intro": "Panamá es estrecho y casi todos los trayectos siguen una sola línea: la Carretera Panamericana hacia el oeste desde la capital hasta David y la frontera con Costa Rica, con las islas del Caribe a las que se llega en avión, furgoneta y lancha. El nombre Albrook abarca una estación de metro, la terminal nacional de autobuses y un aeropuerto nacional, y solo el aeropuerto tiene número de vuelo.",
+ "answer": "Para la ruta de diez días, reserva primero los dos vuelos: Copa de Tocumen a David (unos **US$80** el trayecto de ida) y Air Panamá o Flytrip de Bocas del Toro de vuelta al aeropuerto de Albrook, al otro lado de la ciudad desde Tocumen. Entre ambos, la furgoneta y el taxi acuático de Panama Shuttles de Boquete a Bocas Town cuestan **US$40,95** por persona. Expreso Bocas, el autobús a Almirante para las lanchas a Bocas, sale de Albrook solo a las 22:00, y Canadá advierte de obras nocturnas en la Carretera Panamericana, así que vuela en lugar de viajar de noche por carretera. Para Guna Yala, el 4×4 compartido del operador hasta Cartí y la lancha vienen con la estancia en la isla: lleva el pasaporte original y la tasa de entrada en efectivo. Desde Tocumen, toma el taxi oficial de la parada a la salida de llegadas, o el autobús lanzadera hasta el metro si viajas con poco equipaje.",
+ "duration": "Cuenta con un día de viaje entre las bases del oeste donde pasas la noche",
+ "base": "Tocumen y Albrook en Ciudad de Panamá; David, Almirante y Cartí",
+ "season": "El estado del mar puede impedir la salida de las lanchas a las islas, y las protestas pueden cortar la Carretera Panamericana con poco aviso.",
  "keywords": [
-  "moverse por Panamá",
-  "viajar a Panamá",
-  "transporte panamá"
+  "Cómo moverse por Panamá",
+  "viajar por Panamá",
+  "transporte en Panamá"
  ],
  "sections": [
   {
-   "title": "De Tocumen a la ciudad",
+   "title": "Dos rutas, cinco tramos: cómo se recorre cada uno",
    "paragraphs": [
-    "Desde la Terminal 1, ve a la puerta 2 para el shuttle del aeropuerto al metro. Desde la Terminal 2, usa la puerta 18. El ramal del aeropuerto se une a la Línea 2 en Corredor Sur. Cambia allí en dirección a San Miguelito, donde la Línea 1 da servicio al distrito bancario y continúa hasta Albrook. El billete cuesta US$0,50 solo para la Línea 2 o US$0,85 para las dos líneas; la tarjeta recargable, que se compra aparte, cuesta US$2. Tocumen indica también el pago con Visa y Mastercard.",
-    "¿Viajas con equipaje pesado o fuera del horario del metro? Reserva un coche de Tocumen al hotel. Si tu siguiente billete dice PAC, indica al conductor el aeropuerto Marcos A. Gelabert. Si dice PTY, sales de Tocumen. La estación de metro de Albrook conecta con la terminal de autobuses; un trayecto hasta esa terminal no sustituye a un trayecto hasta el mostrador de facturación de vuelos nacionales."
+    "Los primeros viajes a Panamá usan tres tipos de transporte: vuelos nacionales cortos para las largas distancias, una furgoneta compartida y taxis acuáticos en el lado occidental, y un 4×4 y una lancha pequeña para Guna Yala. La tabla recoge cada tramo de las dos rutas de nuestra [guía del primer viaje](panama/first-trip-panama), en el orden en que los recorres, con la tarifa de un adulto:",
+    "| Tramo | Cómo | Tiempo | Tarifa |\n| --- | --- | --- | --- |\n| Tocumen (PTY) a David (DAV) | Copa, sin escalas | unos 50 minutos | unos US$80 |\n| Aeropuerto de David a Bajo Boquete | Taxi, 40 km | unos 50 minutos | unos US$45 por coche |\n| Boquete a Bocas Town | Furgoneta de Panama Shuttles, y luego taxi acuático desde Almirante | de 3½ a 4½ horas | US$40,95 |\n| Bocas del Toro a Albrook (PAC) | Air Panamá o Flytrip | programado en 1 hora | unos US$131-171 |\n| Ciudad de Panamá a una isla de Guna Yala | 4×4 compartido del operador hasta Cartí, y luego una lancha pequeña | unas 2½ horas por carretera, más la lancha | incluido en el paquete de la isla, más US$22-23 en tasas en efectivo |",
+    "Dos hechos determinan el plan. Air Panamá y Flytrip vuelan desde el aeropuerto Marcos A. Gelabert de Albrook (PAC), no desde Tocumen, y Expreso Bocas, el autobús a Almirante para las lanchas a Bocas, circula solo de noche. Por eso la ruta de diez días sale con Copa desde Tocumen, vuelve en avión a Albrook y deja una última noche en la ciudad; la ruta de siete días no necesita ningún vuelo."
    ]
   },
   {
-   "title": "A David en autobús o en avión",
+   "title": "Llegada a Tocumen: parada de taxis, autobús lanzadera al metro o coche reservado",
    "paragraphs": [
-    "Terminales Panamá David vende sus billetes de autobús en los mostradores B-29 y B-30 de la Gran Terminal Nacional de Transporte. Consulta la salida del autobús en el mostrador; el horario de la oficina corresponde a la venta de billetes. Según la información de la autoridad de turismo, el viaje por carretera de la capital a Boquete dura unas siete u ocho horas. Ten en cuenta el transbordo en David y elige una salida de día siempre que puedas: la [guía de seguridad](panama/health-and-safety-panama) trata los viajes nocturnos por carretera.",
-    "Para un día de viaje más corto, Copa vende Tocumen (PTY)–David (DAV), mientras que el horario de Air Panamá da 45 minutos a su vuelo de Albrook (PAC) a David. Desde David, calcula unos 50 minutos por carretera hasta Boquete. Compara el traslado en la ciudad y la franquicia de equipaje facturado antes de elegir un vuelo."
+    "Los taxis de la cooperativa del aeropuerto esperan en paradas oficiales justo a la salida de llegadas de ambas terminales, a cualquier hora, con tarifas fijas para un máximo de dos personas: US$30 al centro de Ciudad de Panamá (Panamá Centro en la lista de la cooperativa), US$35 a Albrook y US$38 a Amador. Los conductores llevan la camiseta de la cooperativa y una identificación con foto y su número de unidad, que repiten las pegatinas oficiales del coche. Alemania considera esta parada, o un coche reservado por internet, mucho más segura que un taxi parado en la calle.",
+    "Si llevas poco equipaje, toma el autobús lanzadera del aeropuerto hasta el metro: sale de la puerta 2 en la Terminal 1 y de la puerta 18 en la Terminal 2 hacia el ramal del aeropuerto de la Línea 2, que se une a la línea principal en Corredor Sur. Haz transbordo en San Miguelito a la Línea 1, que atraviesa el centro hasta Albrook. La tarifa es de US$0,50 en la Línea 2 sola o de US$0,85 con las dos líneas, con una tarjeta recargable que se vende por US$2 en todas las estaciones, y se admiten maletas de hasta 100 × 75 × 65 cm. Los trenes circulan de 5:00 a 23:00 los días laborables, de 5:00 a 22:00 los sábados y de 7:00 a 22:00 los domingos y festivos, así que si aterrizas tarde, toma el taxi.",
+    "Si prefieres que te esperen dentro, Encounter Panama cobra US$35 entre Tocumen y un hotel de Ciudad de Panamá para una o dos personas."
    ]
   },
   {
-   "title": "De Boquete a una cama en la isla",
+   "title": "Por Ciudad de Panamá: metro, autobuses, taxis y aplicaciones",
    "paragraphs": [
-    "Desde el Parque Central, Panama Shuttles cobra US$45 por persona por la furgoneta y la lancha hasta Bocas Town, más una tarifa de reserva de US$0,85. Paga US$10,85 por persona para reservar tras la confirmación y US$35 en efectivo al conductor. Su salida de la mañana es a las 7:00, con llegada estimada a las 11:30; la de la tarde va de las 13:00 hasta aproximadamente las 16:30. El cambio de la carretera al agua se hace en Almirante. La primera lancha llega a Isla Colón.",
-    "¿Vas directamente desde Ciudad de Panamá en autobús? Transporte Expreso Bocas vende en el mostrador K-05 los billetes de su ruta por tierra firme que da servicio a Almirante. Reserva la travesía aparte. Bocas Water Taxi indica US$8 por persona desde Almirante hasta el desembarcadero de Bocas Town en Isla Colón, unos 25–30 minutos en el agua. Para el muelle de Almirante, usa el punto de encuentro que figure en tu confirmación. Si tu habitación está en Bastimentos, cuenta con otra travesía: US$8 por un trayecto compartido del pueblo a Old Bank o US$11 hasta Red Frog con ese proveedor. Las salidas dependen del tiempo y del estado del mar."
+    "La Línea 1 del metro es la línea del visitante: atraviesa el centro hasta Albrook, donde la estación conecta con la terminal nacional de autobuses, y la estación Vía Argentina da servicio a El Cangrejo, a unos 13 minutos a pie del distrito bancario. Un viaje solo en la Línea 1 cuesta US$0,35; hay una tercera línea en construcción. Nuestra [guía de Ciudad de Panamá](panama/panama-city) planifica los días en la ciudad en torno a estas paradas.",
+    "Los autobuses cubren el resto. Las tarifas del Metrobus van de US$0,25 a US$1,25 por viaje según la ruta, con hasta dos transbordos incluidos, y se pagan con una tarjeta recargable, la misma que la del metro, que también se vende en ambas terminales de Tocumen; los autobuses circulan de 5:00 a 23:00. Desde la estación de metro de Albrook, el autobús Albrook-Amador sale cada 30 minutos hacia la Calzada de Amador y el Biomuseo, y el autobús C810 va de la terminal de Albrook a las esclusas de Miraflores; nuestra [guía del Canal de Panamá](panama/panama-canal) cubre ambas visitas. Canadá señala que los autobuses urbanos no siempre siguen una ruta regular y que en ellos actúan ladrones, así que lleva el bolso por delante.",
+    "Los taxis de la ciudad son amarillos y no tienen taxímetro: la tarifa depende de las zonas que cruces, así que acuérdala antes de salir y lleva billetes pequeños. Canadá aconseja tomar taxis registrados en paradas de centros comerciales, hoteles y nodos de transporte, sentarse atrás y negarse a compartir; Francia añade que se evite los vidrios polarizados y cualquier taxi que ya lleve un pasajero. Las aplicaciones de transporte se usan habitualmente en todo el país, y el Reino Unido las recomienda, o el transporte organizado por el hotel, antes que los taxis; antes de subir, comprueba que el conductor y la placa coinciden con los de la aplicación, como aconseja Canadá.",
+    "Para Air Panamá y Flytrip, ve al aeropuerto Marcos A. Gelabert de Albrook, en la Avenida Canfield: la estación de metro da servicio a la terminal de autobuses, no al aeropuerto, así que toma un taxi, un coche de aplicación o un traslado hasta la puerta. Encounter Panama cobra US$20 entre un hotel de la ciudad y el aeropuerto de Albrook para una o dos personas."
    ]
   },
   {
-   "title": "Protege el vuelo de vuelta a casa",
+   "title": "Vuelos nacionales: David, Bocas del Toro y las normas de equipaje",
    "paragraphs": [
-    "Flytrip y Air Panamá publican vuelos de una hora entre Isla Colón y la capital. Flytrip usa la terminal principal del aeropuerto Marcos A. Gelabert de Albrook para Bocas. En su horario, la salida de las 16:00 de Ciudad de Panamá a Bocas solo opera en fechas seleccionadas. Si quieres volar desde Tocumen a la mañana siguiente, duerme en la capital la noche anterior. Con un billete de avión a PAC, el traslado de un extremo a otro de la ciudad corre de tu cuenta."
+    "Copa vuela sin escalas de Tocumen (PTY) a David (DAV), por unos US$80 solo ida en fechas de principios de 2027, de modo que el primer tramo de la ruta de diez días nunca sale del aeropuerto internacional. Air Panamá vuela a David desde Albrook a las 07:15, 13:30 y 16:15, programado en 45 minutos, y de vuelta a las 08:30, 14:45 y 17:30.",
+    "A Bocas del Toro, Air Panamá vuela todos los días desde Albrook a las 06:45, 09:45, 12:45 y 16:00, y de vuelta a las 08:15, 11:15, 14:15 y 17:30. Flytrip añade hasta cuatro vuelos al día desde la terminal principal de Albrook, menos los martes, jueves y sábados. Ambas programan el trayecto en una hora, y los billetes de ida de vuelta a Albrook cuestan unos US$131-171.",
+    "Air Panamá vende tres tarifas, y la más barata no incluye equipaje facturado:",
+    "| Tarifa de Air Panamá | Equipaje facturado | Equipaje de cabina | Cambios | Reembolsos |\n| --- | --- | --- | --- | --- |\n| Basic | De pago | 1 pieza de hasta 6 kg | Nueva tarifa más una penalización | Ninguno |\n| Plus | 1 pieza de 18 kg | 1 pieza de hasta 6 kg | El primer cambio es gratis | Nota de crédito, menos una penalización |\n| Premier | 2 piezas de 18 kg | 1 pieza de hasta 6 kg | Hasta 3 gratis | Reembolsable, menos el cargo de reserva |",
+    "Una pieza adicional de hasta 18 kg cuesta US$35 más ITBMS, el impuesto sobre las ventas de Panamá, y el exceso de peso US$5 por kilo hasta 25 kg; una tabla de surf de hasta 7 pies y 10 kg cuesta US$25 más ITBMS, si hay espacio. Flytrip pide a los pasajeros que lleguen una hora antes de la salida, y Air Panamá advierte de que el tiempo o un cierre repentino del aeropuerto pueden modificar o cancelar un vuelo, una razón más para dormir en Ciudad de Panamá antes de volar a casa."
    ]
   },
   {
-   "title": "A Guna Yala por la carretera de Cartí",
+   "title": "Autobuses de largo recorrido desde la Gran Terminal de Albrook",
    "paragraphs": [
-    "Reserva un traslado autorizado por la comunidad desde Ciudad de Panamá en vehículo 4×4 hasta Cartí y después una lancha pequeña hasta tu isla. Calcula unas 2½ horas solo para el trayecto por carretera. El operador de Wailidub indica para los visitantes extranjeros US$20 por la entrada a la comarca más US$3 por el puerto, en efectivo y fuera de su paquete.",
-    "Da al operador tu dirección de recogida en la ciudad y el nombre de tu isla. Sigue la ruta de Cartí para el oeste de Guna Yala y consulta las [recomendaciones de viaje por regiones](panama/health-and-safety-panama) antes de aceptar un cambio de puerto. Si se suspende la travesía, quédate en Ciudad de Panamá y adelanta la visita al canal."
+    "Los autobuses de largo recorrido salen de la Gran Terminal Nacional de Transporte de Albrook, junto a la estación de metro. Cada empresa vende los billetes en su propio mostrador:",
+    "| Destino | Empresa | Mostrador | Horario del mostrador |\n| --- | --- | --- | --- |\n| David | Terminales Panamá David | B-29, B-30 | de 5:00 a 24:00 |\n| Paso Canoas, en la frontera con Costa Rica | Transporte Panamá Chiriquí Frontera | B-27, B-28 | de 5:00 a 24:00 |\n| Changuinola | Transporte Panamá Chiriquí Frontera | B-31 | de 6:00 a 19:00 |\n| Almirante, para Bocas del Toro | Transporte Expreso Bocas | K-05 | de 10:00 a 23:00 |\n| Costa Rica, Nicaragua y México | Tica Bus | B-32, B-32a | de 8:00 a 18:00 |",
+    "El autobús a David tarda de siete a ocho horas, más cerca de una hora hasta Boquete en autobús local o taxi. Expreso Bocas sale una vez por noche, a las 22:00, y llega a Almirante unas nueve horas después por US$38, antes del taxi acuático. Canadá advierte de que las obras nocturnas son frecuentes en la Carretera Panamericana, mal iluminada, así que la opción para viajar de día es volar: Copa a David y la furgoneta por las montañas, o Air Panamá directo a Bocas.",
+    "Tica Bus sale hacia Costa Rica a las 7:00, permite dos maletas de 15 kg y fija los trámites fronterizos en US$5-7; la [guía de entrada](panama/entry-panama) explica los dos sellos en Paso Canoas. Las carreteras pueden cortarse sin aviso: el Reino Unido y Alemania señalan que las protestas bloquean la Carretera Panamericana, a veces durante días, y dejan incomunicados Paso Canoas y los aeropuertos."
+   ]
+  },
+  {
+   "title": "De Boquete a Bocas del Toro, y las lanchas entre las islas",
+   "paragraphs": [
+    "Entre las tierras altas y el Caribe, la mayoría de los viajeros toma la furgoneta compartida de Panama Shuttles. Sale del Parque Central de Boquete a las 7:00 y a las 13:00, sube por la divisoria continental a través del bosque nuboso de la reserva de Fortuna hasta el muelle de Almirante y llega a Bocas Town hacia las 11:30 o las 16:30, con el taxi acuático incluido. La tarifa es de US$40,95 por persona: una vez que la empresa acepta la reserva, un depósito de US$10,95 por PayPal, Wise o enlace de pago con tarjeta, que se pierde si cancelas o no te presentas a la recogida, y US$30 en efectivo al conductor. La furgoneta de vuelta recoge en Express Isla Colón, en Bocas Town, a las 8:00 o a las 14:00.",
+    "La furgoneta de la misma empresa de Boquete a David cuesta US$25,95 por persona, US$15 de ellos en efectivo al conductor, y se ajusta a tu vuelo; un taxi del aeropuerto de David a Boquete, 40 km y unos 50 minutos, cuesta unos US$45. Nuestra [guía de Boquete](panama/boquete) cubre el pueblo y las fincas.",
+    "En el archipiélago, las lanchas son los autobuses. La lancha compartida de Bocas Water Taxi de Almirante a Bocas Town tarda de 25 a 30 minutos por US$8 por persona. Desde Bocas Town, un asiento compartido cuesta US$9 hasta Old Bank, en Isla Bastimentos, y US$11 hasta Red Frog Beach, una lancha privada para hasta cuatro personas US$34 y US$58, y el taxi de la empresa desde el aeropuerto de Bocas US$6 por persona. Si el tiempo o el mar cancelan una salida, eliges otra fecha o un reembolso; si cancelas tú con menos de 24 horas de antelación, no se devuelve nada. Nuestra [guía de Bocas del Toro](panama/bocas-del-toro) detalla los días de lancha.",
+    "Desde Costa Rica, Bocas Water Taxi vende el trayecto desde la frontera de Sixaola hasta Bocas Town por US$22 por persona en lancha compartida, con las tasas fronterizas aparte."
+   ]
+  },
+  {
+   "title": "Guna Yala: el 4×4 hasta Cartí y la lancha",
+   "paragraphs": [
+    "A Guna Yala se llega en un 4×4 compartido y una lancha pequeña, que se venden con la estancia en la isla. La carretera de 40 km de El Llano a Cartí solo está abierta a 4×4 certificados por la autoridad del transporte terrestre y el Congreso General Guna, así que reserva con un operador autorizado para entrar en territorio guna. La mayoría te recoge en un hotel del centro de Ciudad de Panamá entre las 4:45 y las 5:30 para unas dos horas y media por las montañas, por una carretera lo bastante sinuosa como para que Guna Yala Explorer sugiera pastillas contra el mareo.",
+    "El control del Congreso en Nusagandi deja entrar el tráfico desde las 7:00 y salir hasta las 16:00, por lo que las lanchas de regreso salen a media tarde a más tardar. Antes de entrar en la comarca, el servicio nacional de fronteras comprueba el pasaporte original y el sello de entrada de todos los visitantes extranjeros; no se aceptan copias. Después pagas en efectivo la tasa de entrada, US$20 para un visitante extranjero, y una tasa de puerto en Cartí de US$2-3, según el operador. En Cartí, una pequeña lancha abierta te lleva a tu isla, y el último día la lancha de regreso sale hacia las 15:00-15:30. Nuestra [guía de Guna Yala](panama/guna-yala-san-blas) compara las islas y sus paquetes.",
+    "El Congreso detiene las lanchas cuando el mar no es seguro, así que pasa la noche después de la isla en Ciudad de Panamá en lugar de volar a casa esa misma tarde."
+   ]
+  },
+  {
+   "title": "Conducir: permisos, peajes, combustible y normas de circulación",
+   "paragraphs": [
+    "Ninguna de las dos rutas del primer viaje necesita coche, y Bocas y Guna Yala casi no tienen carreteras. Un coche de alquiler ayuda para las fincas del Circuito del Café de Boquete, lo bastante separadas como para necesitar coche o taxi.",
+    "El Reino Unido permite a los visitantes británicos conducir con un permiso en formato de tarjeta con foto durante un máximo de tres meses, no con uno en papel, llevando una copia de la página del pasaporte con el sello de entrada fechado; Canadá permite un permiso canadiense durante un máximo de 90 días y aconseja además un Permiso Internacional de Conducir, y Alemania permite un permiso alemán durante un máximo de 90 días. Los conductores y los pasajeros de los asientos delanteros llevan cinturón de seguridad, los niños de cuatro años o menos viajan atrás en asientos infantiles, y cualquier cantidad de alcohol en una prueba puede costar una multa, el permiso y el coche.",
+    "Las autopistas de los alrededores de Ciudad de Panamá, los Corredores, cobran peajes mediante una cuenta Panapass gestionada por ENA, así que pregunta a la empresa de alquiler cómo paga su coche; los precios en surtidor están limitados por la Secretaría Nacional de Energía, que los fija de nuevo cada 14 días. Las carreteras suelen estar mal iluminadas, con baches y reparaciones sin terminar; Canadá aconseja mantener las ventanillas cerradas y las puertas con seguro, y señala que muchos conductores no tienen seguro. Después de un accidente, no muevas el coche hasta que un agente de tráfico te lo indique, como aconseja Canadá."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "¿Puedo ir en metro directamente a un vuelo a Bocas?",
-   "a": "Un trayecto en metro hasta Albrook te deja en la zona de la terminal de autobuses. Usa los datos de aeropuerto y terminal de la aerolínea para organizar el último tramo hasta PAC."
+   "q": "¿Cómo llego de Ciudad de Panamá a Boquete?",
+   "a": "Vuela con Copa de Tocumen a David, por unos US$80 solo ida, o con Air Panamá desde Albrook, y luego toma un taxi por los 40 km hasta Boquete, por unos US$45. El autobús desde Albrook tarda de siete a ocho horas hasta David, más cerca de una hora."
   },
   {
-   "q": "¿Dónde se pasa del shuttle de Boquete a una lancha?",
-   "a": "En Almirante. Con el billete combinado de Panama Shuttles, la primera travesía hasta Bocas Town está incluida."
+   "q": "¿Hay autobús de Ciudad de Panamá a Bocas del Toro?",
+   "a": "Expreso Bocas sale de la Gran Terminal de Albrook (mostrador K-05) a las 22:00 y llega a Almirante unas nueve horas después por US$38, y luego viene el taxi acuático de US$8. Como viaja de noche, la mayoría de los visitantes prefiere volar desde el aeropuerto de Albrook."
   },
   {
-   "q": "¿Qué vuelo va a David desde Tocumen?",
-   "a": "Copa ofrece Ciudad de Panamá (PTY)–David (DAV). Deja tiempo para el trayecto por tierra entre David y Boquete."
+   "q": "¿Qué aeropuerto de Ciudad de Panamá usan los vuelos nacionales?",
+   "a": "Air Panamá y Flytrip usan el aeropuerto Marcos A. Gelabert de Albrook (PAC); los vuelos de Copa a David salen de Tocumen (PTY). La estación de metro de Albrook da servicio a la terminal de autobuses, no al aeropuerto."
   },
   {
-   "q": "¿El trayecto a Cartí incluye el tiempo en las islas?",
-   "a": "No. El tiempo de carretera termina en el puerto, donde los pasajeros pasan a la lancha de su operador."
+   "q": "¿Cuánto cuesta un taxi del aeropuerto de Tocumen a la ciudad?",
+   "a": "Desde las paradas oficiales a la salida de llegadas de ambas terminales, US$30 al centro de Ciudad de Panamá, US$35 a Albrook y US$38 a Amador, para un máximo de dos pasajeros."
+  },
+  {
+   "q": "¿Puedo usar aplicaciones de transporte en Panamá?",
+   "a": "Sí. Se usan habitualmente en todo el país, y el Reino Unido las recomienda, o el transporte organizado por el hotel, antes que los taxis. Los taxis de la ciudad no tienen taxímetro, así que si tomas uno, acuerda primero la tarifa."
+  },
+  {
+   "q": "¿Cuánto equipaje puedo llevar en Air Panamá?",
+   "a": "Todas las tarifas permiten un equipaje de cabina de 6 kg. La tarifa Plus añade una maleta facturada de 18 kg y la Premier dos; la tarifa Basic cobra cualquier maleta facturada. Una pieza adicional cuesta US$35 más impuesto, y el exceso de peso US$5 por kilo hasta 25 kg."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Aeropuerto Internacional de Tocumen, acceso al metro",
-   "supports": "Puertas del shuttle en ambas terminales y tarjetas de pago aceptadas."
+   "label": "Aeropuerto Internacional de Tocumen, servicio de taxis",
+   "supports": "Paradas oficiales de la cooperativa a la salida de llegadas de las Terminales 1 y 2, con personal 24/7; uniforme del conductor, identificación con foto y número de unidad y pegatinas oficiales en el vehículo; tarifas reguladas para un máximo de dos pasajeros: Panamá Centro US$30, Albrook US$35, Amador US$38."
   },
   {
-   "label": "Metro de Panamá, guía para visitantes y plano de la red",
-   "supports": "Páginas 1–2: tarifas, tarjeta de transporte, Línea 1, Línea 2, ramal del aeropuerto en Corredor Sur y conexión en San Miguelito."
+   "label": "Aeropuerto Internacional de Tocumen, acceso al metro",
+   "supports": "Autobús lanzadera externo a la estación de metro más cercana desde la puerta 2 (Terminal 1) y la puerta 18 (Terminal 2)."
+  },
+  {
+   "label": "Aeropuerto Internacional de Tocumen, opciones de transporte",
+   "supports": "Taxi, metro, MetroBús, empresas de alquiler de coches dentro del aeropuerto y un autobús lanzadera gratuito entre terminales."
+  },
+  {
+   "label": "Metro de Panamá, guía del visitante y plano de la red",
+   "supports": "Tarifas US$0,35 Línea 1, US$0,50 Línea 2, US$0,85 ambas; tarjeta de viaje US$2; horario de lunes a viernes de 5:00 a 23:00, sábado de 5:00 a 22:00, domingos y festivos de 7:00 a 22:00; equipaje de hasta 100 × 75 × 65 cm; ramal del aeropuerto por Corredor Sur y San Miguelito; estación Vía Argentina y tiempos a pie."
+  },
+  {
+   "label": "Metro de Panamá, página de inicio",
+   "supports": "Línea 3 en construcción."
   },
   {
    "label": "Gran Terminal Nacional de Transporte, Línea 1 del Metro",
-   "supports": "Conexión de la estación de metro de Albrook con la terminal de autobuses."
+   "supports": "Conexión con la estación de metro de Albrook en la terminal de autobuses."
   },
   {
    "label": "Gran Terminal Nacional de Transporte, David",
-   "supports": "Operador de la ruta a David y números de los mostradores de venta."
+   "supports": "Terminales Panamá David en los mostradores B-29/B-30, abiertos de 5:00 a 24:00."
   },
   {
    "label": "Gran Terminal Nacional de Transporte, Changuinola",
-   "supports": "Ruta a Almirante operada por Transporte Expreso Bocas en el mostrador K-05."
+   "supports": "Transporte Panamá Chiriquí Frontera a Changuinola en el mostrador B-31 (6:00-19:00); Transporte Expreso Bocas a Changuinola, Almirante y Chiriquí Grande en el mostrador K-05 (10:00-23:00)."
   },
   {
-   "label": "Copa Airlines, Panamá–David",
-   "supports": "Ruta PTY–DAV."
+   "label": "Gran Terminal Nacional de Transporte, Chiriquí Frontera",
+   "supports": "Transporte Panamá Chiriquí Frontera a la frontera en los mostradores B-27/B-28, de 5:00 a 24:00."
   },
   {
-   "label": "Visit Panamá, Parque Nacional Volcán Barú",
-   "supports": "Aeropuertos de David y trayectos por carretera de la capital a Boquete y de David a Boquete."
+   "label": "Gran Terminal Nacional de Transporte, Centroamérica y México",
+   "supports": "Tica Bus en los mostradores B-32/B-32a, salida a las 7:00, oficina de 8:00 a 18:00; trámites fronterizos US$5-7 según la nacionalidad y la frontera; dos maletas de 15 kg cada una."
   },
   {
-   "label": "Air Panamá, itinerarios de vuelo",
-   "supports": "Duraciones programadas de los vuelos a David y Bocas."
+   "label": "Transporte Expreso Bocas",
+   "supports": "Salida desde la Terminal de Albrook, mostrador K-05, a las 10:00 PM; Panamá-Almirante US$38, unas 9 horas; Panamá-Changuinola US$40, unas 10 horas."
+  },
+  {
+   "label": "KAYAK, vuelos de Ciudad de Panamá (PTY) a David",
+   "supports": "Vuelos sin escalas de Copa; tarifas de ida de unos US$80 en fechas de principios de 2027."
+  },
+  {
+   "label": "Air Panamá, itinerarios de vuelos",
+   "supports": "Vuelos Panamá-David 670, 972 y 970 a las 07:15, 13:30 y 16:15 (45 min), regresos a las 08:30, 14:45 y 17:30; Panamá-Bocas del Toro todos los días a las 06:45, 09:45, 12:45 y 16:00 (1 hora), regresos a las 08:15, 11:15, 14:15 y 17:30; rutas a Changuinola y Chitré; el tiempo o el cierre de aeropuertos pueden modificar o cancelar vuelos; oficina en el aeropuerto Marcos A. Gelabert, Ave. Canfield, Albrook."
+  },
+  {
+   "label": "Air Panamá, tarifas",
+   "supports": "Tarifas Basic, Plus y Premier: equipaje facturado (coste adicional / 1 pieza de 18 kg / 2 piezas de 18 kg), equipaje de mano de 6 kg, normas de cambio y reembolso; pieza adicional US$35 más ITBMS; exceso US$5 por kilo hasta 25 kg."
+  },
+  {
+   "label": "Air Panamá, política de equipaje",
+   "supports": "Tablas de surf de hasta 7 pies y 10 kg: primera tabla US$25 más ITBMS, segunda US$15 más ITBMS, hasta dos en una misma funda, según el espacio disponible."
   },
   {
    "label": "Flytrip, horarios y rutas",
-   "supports": "Terminal principal del aeropuerto de Albrook, ruta a Bocas, duraciones y salida de temporada de las 16:00."
+   "supports": "Vuelos a Bocas desde la terminal principal Marcos A. Gelabert; salidas los lunes, miércoles, viernes y domingos a las 7:00, 11:00, 14:00 y una de temporada a las 16:00, regresos a las 8:30, 12:30, 15:30 y 17:30; martes, jueves y sábados a las 11:00 y 14:00, regresos a las 12:30 y 15:30; horario de una hora; rutas a Pedasí y Contadora; llegar al menos 1 hora antes de la salida."
+  },
+  {
+   "label": "Visit Panamá, Bocas del Toro",
+   "supports": "Un vuelo de 45 minutos desde el aeropuerto Marcos A. Gelabert de Albrook hasta Bocas Town."
+  },
+  {
+   "label": "KAYAK, vuelos de Bocas del Toro a Ciudad de Panamá (PAC)",
+   "supports": "Precio habitual de ida de US$131-171."
+  },
+  {
+   "label": "Visit Panamá, dónde alojarse en Boquete",
+   "supports": "Vuelos de 50 minutos de Tocumen o Albrook a David; autobuses de Albrook a David de 7-8 horas y cerca de una hora más hasta Boquete."
+  },
+  {
+   "label": "Spanish at Locations, Boquete, cómo llegar",
+   "supports": "Taxi del aeropuerto de David al alojamiento en Boquete por US$45."
   },
   {
    "label": "Panama Shuttles, de Boquete a Bocas del Toro",
-   "supports": "Punto de encuentro en Boquete, horas de salida y de llegada estimada, tarifa con el taxi acuático incluido, tarifa de reserva, depósito y saldo en efectivo."
+   "supports": "US$40,95 por persona; 7:00 (hacia las 11:30) y 13:00 (hacia las 16:30) desde el Parque Central; 215 km, unas 3,5-4,5 horas, parada de descanso, reserva forestal de Fortuna, taxi acuático desde Almirante incluido; depósito de US$10,95 (US$10 de la tarifa + US$0,95 de gastos de reserva) por pago en línea o enlace de pago con tarjeta, US$30 en efectivo al conductor; depósito no reembolsable en caso de cancelación o de no presentarse, reembolsado si carreteras bloqueadas impiden el viaje."
   },
   {
-   "label": "Bocas del Toro Adventures, shuttles",
-   "supports": "Conexión de Almirante con Isla Colón."
+   "label": "Panama Shuttles, de Boquete a David",
+   "supports": "US$25,95 por persona, US$15 en efectivo al conductor; 40 km; ajustado a tu vuelo."
   },
   {
-   "label": "Bocas Water Taxi, precios de plazas compartidas",
-   "supports": "Tarifas y condiciones de las plazas compartidas de Almirante, Old Bank y Red Frog."
+   "label": "Panama Shuttles, horarios y precios",
+   "supports": "Recogidas de Bocas del Toro a Boquete en Express Isla Colón a las 8:00 y a las 14:00, US$40,95."
   },
   {
-   "label": "Visit Panamá, Gunayala",
-   "supports": "Carretera para 4×4 hasta Cartí, duración del trayecto y lanchas pequeñas."
+   "label": "Bocas Water Taxi, precios",
+   "supports": "Asientos compartidos Almirante-Bocas Town US$8 (25-30 min, la siguiente lancha si está llena), Bocas Town-Red Frog US$11, -Old Bank US$9; privada Old Bank US$34, Red Frog US$58; taxi del aeropuerto US$6 por persona; Sixaola-Isla Colón US$22 compartido, US$38 semiprivado; Puerto Viejo-Bocas Town US$38, unas 4 h, tasas fronterizas aparte; pago con Visa y Mastercard; las salidas dependen del tiempo y del mar."
   },
   {
-   "label": "Guna Yala Explorer, traslado a Wailidub",
-   "supports": "Cargos de entrada y de puerto para visitantes extranjeros y pago en efectivo fuera de su paquete."
+   "label": "Bocas Water Taxi, política de cancelación",
+   "supports": "Reembolso menos las comisiones de la tarjeta hasta 24 horas antes; ninguno después; cancelaciones por el tiempo, el mar, el operador o las autoridades: otra fecha o reembolso completo."
   },
   {
-   "label": "Bocas Water Taxi, de Almirante a Bocas Town",
-   "supports": "Plaza compartida, duración del trayecto estimada por el operador y cómo se confirma el punto de encuentro individual."
+   "label": "Biomuseo, visita",
+   "supports": "Autobús Albrook-Amador cada 30 minutos desde la estación de metro de Albrook."
+  },
+  {
+   "label": "Visit Panamá, museos de Ciudad de Panamá",
+   "supports": "A Miraflores en transporte público: cualquier ruta hasta la terminal de Albrook y luego el autobús C810."
+  },
+  {
+   "label": "Encounter Panama, servicio de traslado",
+   "supports": "US$35 entre Tocumen y un hotel de Ciudad de Panamá y US$20 entre la ciudad y el aeropuerto de Albrook, para una o dos personas."
+  },
+  {
+   "label": "Congreso General Guna, información útil",
+   "supports": "La carretera Llano-Gardi de 40 km, abierta solo a vehículos 4×4 certificados por la autoridad del transporte terrestre y el Congreso General Guna."
+  },
+  {
+   "label": "Congreso General Guna, boletines",
+   "supports": "Horario habitual del control de Nusagandi: entrada desde las 7:00, salida hasta las 16:00."
+  },
+  {
+   "label": "Guna Yala Panama Travel, preguntas frecuentes",
+   "supports": "Pasaporte original y sello de entrada comprobados por el servicio nacional de fronteras antes de la comarca; no se aceptan copias."
+  },
+  {
+   "label": "Guna Yala Explorer, Isla Wailidub",
+   "supports": "Recogida en el centro de Ciudad de Panamá de 4:45 a 5:30, unas 2,5 horas en 4×4 hasta Cartí, se sugieren pastillas contra el mareo; lancha de regreso de 15:00 a 15:30; US$20 de entrada y US$3 de puerto en efectivo; lancha de última hora de la tarde de diciembre de 2026 a abril de 2027 según la disponibilidad de 4×4."
+  },
+  {
+   "label": "San Blas Adventours, cuánto cuesta San Blas",
+   "supports": "Tasa de la comarca US$20 para extranjeros y US$2 de tasa del muelle de Cartí, en efectivo."
+  },
+  {
+   "label": "FCDO del Reino Unido, seguridad y protección en Panamá",
+   "supports": "Protestas con bloqueos de carreteras que afectan a Paso Canoas y a los aeropuertos; permiso en formato de tarjeta con foto durante un máximo de 3 meses con copia del sello de entrada del pasaporte; cinturones de seguridad, asientos infantiles para niños de 4 años o menos, sanciones por conducir bajo los efectos del alcohol; mala conducción, carreteras mal iluminadas, baches; esperar en el vehículo tras un accidente; aplicaciones de transporte o transporte organizado por el hotel en lugar de taxis."
+  },
+  {
+   "label": "Gobierno de Canadá, consejos de viaje sobre Panamá",
+   "supports": "Obras nocturnas en la Carretera Panamericana, mal iluminada; ventanillas cerradas, puertas con seguro, controles de carretera; autobuses urbanos sin rutas regulares y robos; taxis registrados en paradas, sentarse atrás, no compartir viaje; aplicaciones de transporte de uso habitual en todo el país, comprobar la identidad del conductor y la placa; no mover el coche tras un accidente hasta que lo indique un agente."
+  },
+  {
+   "label": "France Diplomatie, seguridad en Panamá",
+   "supports": "Solo taxis amarillos, sin vidrios polarizados, placa y número de licencia visibles, nunca un taxi con otro pasajero."
+  },
+  {
+   "label": "Ministerio Federal de Exteriores de Alemania (Auswärtiges Amt), Panamá",
+   "supports": "Taxis registrados o reservados por internet en la parada de la sala de llegadas de Tocumen, mucho más seguros que los taxis parados en la calle; bloqueos de carretera en la Panamericana durante horas o días; permiso alemán válido hasta 90 días."
+  },
+  {
+   "label": "Secretaría Nacional de Energía, precios de los combustibles del 27 de noviembre al 11 de diciembre de 2026",
+   "supports": "Precios máximos de venta de combustible en las estaciones de servicio, actualizados cada 14 días naturales."
+  },
+  {
+   "label": "ENA, Panapass",
+   "supports": "Cuentas Panapass y recargas para los corredores de peaje."
+  },
+  {
+   "label": "Aeropuerto Internacional de Tocumen, Metrobus",
+   "supports": "Tarifas de Metrobus de unos B/.0,25-1,25 por viaje según la ruta; dos transbordos incluidos; servicio de 5:00 a 23:00 todos los días; tarjetas de embarque vendidas en ambas terminales."
+  },
+  {
+   "label": "Metro de Panamá, pago sin contacto",
+   "supports": "La tarjeta del Metro y Mi Bus sigue siendo válida en el metro junto con las tarjetas bancarias sin contacto."
   }
  ],
  "airport": {
@@ -144,12 +291,12 @@
    "caption": "Vista aérea de la Calzada de Amador entre la bahía de Panamá y las islas."
   },
   "transport-panama-2": {
-   "alt": "El vestíbulo y los mostradores de venta dentro de la terminal de autobuses de Albrook",
-   "caption": "El vestíbulo y los mostradores de venta dentro de la terminal de autobuses de Albrook."
+   "alt": "El vestíbulo y los mostradores de venta de billetes en el interior de la terminal de autobuses de Albrook",
+   "caption": "El vestíbulo y los mostradores de venta de billetes en el interior de la terminal de autobuses de Albrook."
   },
   "transport-panama-3": {
-   "alt": "Un avión de Air Panama en la plataforma del aeropuerto de Albrook",
-   "caption": "Un avión de Air Panama en la plataforma del aeropuerto de Albrook."
+   "alt": "Un avión de Air Panamá en la plataforma del aeropuerto de Albrook",
+   "caption": "Un avión de Air Panamá en la plataforma del aeropuerto de Albrook."
   },
   "transport-panama-4": {
    "alt": "Una lancha estrecha cargada de mercancías en Bocas del Toro",
@@ -157,10 +304,8 @@
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }
