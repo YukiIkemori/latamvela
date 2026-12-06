@@ -1,143 +1,290 @@
 {
  "lang": "cs",
  "source": "entry-peru",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-02",
  "name": "Vstup do Peru",
  "province": "Lima",
- "title": "Vstup do Peru: bezvízový styk, platnost pasu a pozemní hranice",
- "description": "Najděte svůj pas v peruánské tabulce, spočítejte povolenou délku pobytu a zjistěte, jaký záznam uschovat po příletu či překročení pozemní hranice.",
- "searchIntent": "Najděte svůj pas v peruánské tabulce, spočítejte povolenou délku pobytu a zjistěte, jaký záznam uschovat po příletu či překročení pozemní hranice.",
- "intro": "Po příletu do Limy a po přejezdu pozemní hranice autobusem vám zůstanou odlišné doklady o vstupu. V obou případech jsou důležité při odjezdu. Než si cestu rezervujete, vyhledejte si turistický sloupec pro pas, na který pojedete, a poznámku vedle počtu dnů.",
- "answer": "Vstupujete-li do Peru na zahraniční pas, musí platit nejméně šest měsíců od příjezdu. Potřeba turistického víza závisí na vašem občanství. Na mezinárodním letišti zkontrolujte přiznanou délku pobytu v elektronickém imigračním záznamu. Na pozemní hranici si před odchodem z kontroly nechte dát vstupní razítko.",
- "duration": "Před nákupem jízdenek či letenek, znovu při příjezdu a před uplynutím povolené doby pobytu",
- "base": "Mezinárodní přílety v Limě nebo oprávněný pozemní hraniční přechod",
+ "title": "Vstup do Peru: bezvízový styk, platnost pasu a pozemní přechody",
+ "description": "Kdo vstoupí do Peru bez víza a na jak dlouho, virtuální TAM, který nahrazuje razítko v pasu, celnice na letišti v Limě, pozemní hranice a co musí zůstat doma.",
+ "searchIntent": "Přečtěte si tabulku Peru podle státní příslušnosti, spočítejte povolený pobyt a vězte, který záznam si po příjezdu letecky nebo přes pozemní hranici ponechat.",
+ "intro": "Většina návštěvníků přistává na Mezinárodním letišti Jorge Chávez v Limě bez víza a odlétá, aniž by měla v pase jediné razítko. Proto se snadno přehlédnou dvě věci: kolik dní vám imigrační úředník skutečně přidělil a co patří do celního prohlášení. Tento průvodce popisuje, kdo může cestovat bez víza a na jak dlouho, příjezd na letiště v Limě, virtuální Andskou migrační kartu (TAM), která nahrazuje razítko, co celníci a zemědělští inspektoři pustí dovnitř, pozemní přechody z Chile, Bolívie a Ecuadoru a co si nemůžete vzít domů.",
+ "answer": "Držitelé pasů Spojeného království, Irska, zemí EU, USA, Kanady, Austrálie a Nového Zélandu nepotřebují pro turistickou návštěvu vízum a pas musí být platný nejméně šest měsíců ode dne příjezdu. Peruánské ministerstvo zahraničí uvádí pro všechny 90 dní, počítaných podle pasu různě. Pobyt, který skutečně dostanete, určuje úředník a letiště už pasy nerazítkují, proto si po přistání stáhněte virtuální TAM z Migraciones a poznamenejte si poslední den. Každý den překročení pobytu stojí 0,1 % peruánské daňové jednotky, tedy S/5,50 podle hodnoty z roku 2026, placeno při odjezdu. Na pozemní hranici si před pokračováním nechte dát vstupní razítko. Hotovost nad US$10 000 přiznejte (nelze vézt více než US$30 000 dovnitř ani ven) a šunku a další vepřové výrobky nechte doma: Peru je zakazuje.",
+ "duration": "Před rezervací, při příjezdu a znovu před koncem přiděleného pobytu",
+ "base": "Mezinárodní letiště Jorge Chávez v Limě nebo oficiální pozemní hraniční přechod",
  "season": "Platí pro turistický vstup po celý rok.",
  "keywords": [
   "Vstup do Peru",
   "cestování po Peru",
-  "vstup do Peru"
+  "vstup Peru"
  ],
  "sections": [
   {
-   "title": "Přečtěte si poznámku u svého pasu",
+   "title": "Kdo může cestovat bez víza",
    "paragraphs": [
-    "Tabulka ministerstva zahraničí pro běžné cestovní pasy rozlišuje osvobození od víz pro turistiku, tranzit a pracovní cesty. Následující příklady vycházejí ze sloupce pro turisty. Máte-li jiný pas, vyhledejte jeho řádek a přečtěte si poznámku pro daný region.",
-    "| Běžné pasy při turistické cestě | Označení délky bezvízového pobytu v Peru |\n|---|---|\n| Austrálie, Brazílie, Kanada, Irsko, Japonsko, Nový Zéland, Spojené království, USA | 90 dní, jedna hvězdička |\n| Rakousko, Belgie, Česko, Dánsko, Finsko, Francie, Německo, Maďarsko, Itálie, Nizozemsko, Norsko, Polsko, Portugalsko, Rumunsko, Španělsko, Švédsko, Švýcarsko | 90 dní, tři hvězdičky |",
-    "Jedna hvězdička znamená, že během 365 dní od prvního vstupu lze 90 dní jednou prodloužit o stejně dlouhé období. Tři hvězdičky znamenají 90 dní v každém období 180 dní počítaném od prvního vstupu.",
-    "Pokud je v turistickém sloupci uvedeno „No“, požádejte o vízum na peruánském konzulátu v zemi, kde pobýváte. Na stránce ministerstva zahraničí věnované žádostem vyberte příslušný úřad a jeho seznam dokladů. Konzul rozhoduje o každé žádosti individuálně."
+    "Peruánské ministerstvo zahraničí zveřejňuje jednu tabulku vízových výjimek pro řadové pasy. Každý řádek uvádí počet dní a kód, který určuje, jak se počítají. Pro pasy, které má většina čtenářů tohoto průvodce, je odpověď pro turisty ano:",
+    "| Řadový pas | Turistický pobyt bez víza | Jak se dny počítají |\n|---|---|---|\n| Spojené království, Irsko, Spojené státy, Kanada, Austrálie, Nový Zéland, Japonsko | 90 dní (kód 90*) | Jednou prodloužitelný o stejnou dobu, do 365 dní od prvního vstupu |\n| Rakousko, Belgie, Česko, Dánsko, Finsko, Francie, Německo, Maďarsko, Itálie, Nizozemsko, Norsko, Polsko, Portugalsko, Rumunsko, Španělsko, Švédsko, Švýcarsko | 90 dní (kód 90***) | 90 dní během každých 180 dní od prvního vstupu |\n| Argentina, Bolívie, Brazílie, Chile, Kolumbie, Ecuador, Paraguay, Uruguay | 90 dní (kód 90*) | Jednou prodloužitelný o stejnou dobu, do 365 dní od prvního vstupu |\n| Mexiko | 183 dní (kód 183**) | Neprodloužitelný, do 365 dní od prvního vstupu |",
+    "Čínští a indičtí občané jsou výjimka, na kterou se lidé ptají nejčastěji. Turistické vízum nepotřebují, pokud mají vízum do Spojených států, Kanady, Spojeného království, Austrálie nebo některého státu Schengenu s platností alespoň šest měsíců, nebo trvalý pobyt v některém z těchto míst; pobyt je pak 180 dní, neprodloužitelný. Občané zemí Andského společenství a Mercosuru mohou vstoupit s národním občanským průkazem místo pasu.",
+    "Tam, kde sloupec pro turisty říká ne, jak je tomu mimo jiné u Vietnamu, Pákistánu a Srí Lanky, požádejte o turistické vízum na peruánském konzulátu v zemi, kde se nacházíte. Každý konzulát si stanoví vlastní seznam dokladů a úplná žádost vízum nezaručuje. Turistické vízum umožňuje pobyt až 183 dní během 12 měsíců po jeho vydání; délku pobytu při příjezdu stále určuje imigrační úředník."
    ]
   },
   {
-   "title": "Ověřte si skutečně povolenou dobu pobytu",
+   "title": "Jak dlouho můžete zůstat a jak to zjistit",
    "paragraphs": [
-    "U standardního pasu britského občana britské pokyny popisují obvyklý povolený pobyt jako nejvýše 90 dní během 180 dní od prvního vstupu. Podle těchto pokynů mohou imigrační úředníci povolit až 183 dní během 365 dní. Kanada držitelům běžných kanadských pasů uvádí, že turistická návštěva bez víza musí být kratší než 90 dní během období 365 dní. Pokyny ani jedné země nezaručují prodloužení zmiňované v peruánské tabulce.",
-    "Plánujete-li s britským pasem pobyt na 100 dní, proberte itinerář s úřadem Migraciones, než zaplatíte nevratnou zpáteční cestu. Po příjezdu zjistěte povolenou délku pobytu ve virtuální kartě Tarjeta Andina de Migración (TAM) úřadu Migraciones. Podle uvedeného data naplánujte odjezd. Za každý den překročení povolené doby se platí pokuta a britské pokyny upozorňují také na možnost zadržení."
+    "Váš pas musí být platný nejméně šest měsíců ode dne příjezdu; při kratší platnosti vám Migraciones, peruánský imigrační úřad, může odepřít vstup a poslat vás zpět letadlem. Tabulka udává horní hranici. Migraciones uděluje turistům až 183 dní a počet dní určuje úředník u přepážky. Britská a kanadská doporučení počítají přísněji, až 90 dní ze 180 pro Spojené království a méně než 90 ze 365 pro Kanadu, takže na dlouhé cestě počítejte své dny podle přísnějšího výkladu.",
+    "Peru přestalo razítkovat pasy na mezinárodních letech v květnu 2023. Úředník místo toho zaznamená váš vstup digitálně a Migraciones vydá bezplatnou virtuální Andskou migrační kartu (Tarjeta Andina de Migración, TAM). Vyhledejte číslo svého pasu na webu Migraciones, jen písmeny a číslicemi, a kartu si stáhněte: uvádí datum, čas a místo vašeho vstupu a počet přidělených dní. Mějte ji v telefonu spolu s pasem jako doklad o legálním vstupu.",
+    "Pokud potřebujete delší pobyt, požádejte Migraciones před koncem přiděleného pobytu. Kód 90* umožňuje jedno prodloužení o stejnou dobu do 365 dní od prvního vstupu; kód 90*** pro pasy EU, Norska a Švýcarska v tabulce prodloužení nemá. Překročení pobytu stojí pokutu 0,1 % UIT, peruánské daňové jednotky, za každý další den: S/5,50 denně podle hodnoty z roku 2026, tedy S/5 500, placeno při odjezdu. Kanada označuje překročení pobytu za trestný čin, Spojené království uvádí, že vás mohou zadržet, a Migraciones vám může nařídit odjezd nebo vás vyhostit."
    ]
   },
   {
-   "title": "Pozemní hranici opusťte se vstupním razítkem",
+   "title": "Přílet na Jorge Chávez: imigrace, zavazadla a cesta ven",
    "paragraphs": [
-    "Na pozemním přechodu zajděte na imigrační kontrolu pro razítko do pasu. Pokud kontrolu opustíte bez razítka, požádejte online o doplnění chybějícího záznamu. Britské pokyny uvádějí údaje z pasu, doklad o vstupu, například autobusovou jízdenku na vaše jméno, a výstupní razítko z předchozí země. Pokud je nemáte, musíte podle britských úřadů osobně v Limě požádat o příkaz k vycestování či vyhoštění, který vám může znemožnit návrat do Peru na několik let. Doklady si uschovejte až do odjezdu z Peru."
+    "Většina návštěvníků přilétá na Mezinárodní letiště Jorge Chávez v Callau, limském přístavním městě. U imigrace se zahraniční turisté řadí k obsazeným přepážkám: elektronické brány na straně příletů jsou pro Peruánce a cizí rezidenty s elektronickým pasem a kdo cestuje s dětmi, jde také k přepážce. Mějte v telefonu zpáteční nebo navazující letenku, první rezervaci ubytování a doklad o finančních prostředcích: úředníci o ně mohou požádat.",
+    "Po hale s výdejem zavazadel následuje celnice. Pokud vezete jen zboží osvobozené od cla (uvedené níže) a hotovost nejvýše US$10 000, odejdete, aniž byste cokoli vyplňovali. Jinak vyplňte digitální celní prohlášení o zavazadlech SUNAT (Declaración Jurada de Equipaje) v aplikaci Bienvenido al Perú před celní kontrolou a maso, sýr nebo jiné živočišné produkty odneste na zemědělský úřad SENASA v příletové hale.",
+    "Přestupujete v Limě mezi dvěma mezinárodními lety? Od 7. prosince 2025 platí přestupní poplatek, TUUA de transferencia, nejvýše USD 10,05 za cestujícího podle stanovení OSITRAN, regulátora letišť. V cenách letenek není zahrnut, proto jej zaplaťte na online platformě letiště Lima nebo na platebních místech v terminálu. Cesty pouze vnitrostátní jsou osvobozeny.",
+    "Odjeďte taxíkem z oficiálních přepážek v příletové hale, vozem z hotelu nebo autobusem Airport Express Lima do Miraflores (S/20 pro jednoho, S/15 za osobu při dvou a více cestujících); Spojené království varuje před falešnými taxikáři na letišti. [Průvodce dopravou](peru/transport-peru) popisuje jízdu do města."
    ]
   },
   {
-   "title": "V prohlášení rozlišujte hotovost a zboží",
+   "title": "Co celnice pouští bez cla",
    "paragraphs": [
-    "Při příjezdu přiznejte hotovost nebo příslušné převoditelné cenné papíry v hodnotě přesahující protihodnotu 10 000 USD. Více než protihodnotu 30 000 USD dovézt nelze. Při částce přesně 30 000 USD je prohlášení povinné. Rostlinné a živočišné produkty, například maso, uzeniny a vejce, přiznejte ještě před celní prohlídkou. Na čerstvé ovoce a rostliny potřebujete předchozí povolení SENASA. Dovoz zeminy je zakázán."
+    "Oblečení, toaletní potřeby, léky a knihy pro vlastní potřebu není třeba přiznávat a SUNAT propouští bez daně na cestujícího a cestu následující:",
+    "| Položka | Limit osvobozený od cla |\n|---|---|\n| Notebook | 1 (cestující starší 7 let) |\n| Mobilní telefony | 2 pro dospělé; 1 pro děti starší 7 let |\n| Fotoaparáty | 2 |\n| Tablet nebo elektronický organizér | 1 |\n| Externí pevné disky | 2 |\n| USB flash disky | 4 |\n| Alkoholické nápoje (jen dospělí) | 3 litry |\n| Cigarety (jen dospělí) | 20 krabiček |\n| Doutníky nebo volný tabák (jen dospělí) | 50 doutníků nebo 250 g |\n| Ostatní zboží a dárky, ne k prodeji | Celkem do US$500 |",
+    "Zboží nad tento seznam je nutné přiznat. Do US$1 000 platí paušálně 12 %; nad tuto částku platí běžné dovozní daně. Nepřiznané zboží se zabavuje a získáte je zpět jen zaplacením daně plus pokuty ve výši poloviny jeho celní hodnoty. Návštěvník bez trvalého pobytu smí přivézt sportovní vybavení pro dobrodružné cestování bez zálohy, kterou vyžadují jiné dočasné dovozy.",
+    "Hotovost a cenné papíry na doručitele, například cestovní šeky a šeky na doručitele, přiznejte, pokud dohromady přesahují US$10 000 nebo ekvivalent v jiných měnách. Do Peru ani z Peru nesmíte vézt více než US$30 000; vyšší částky musí projít bankou nebo jinou regulovanou finanční společností. Nepřiznaná hotovost se zadrží s pokutou 30 % částky a stejné limity platí při odjezdu."
    ]
   },
   {
-   "title": "Ověřte si také pravidla na další hranici",
+   "title": "Jídlo, rostliny a vše, co vyrostlo",
    "paragraphs": [
-    "Při výjezdu z Peru vám hrozí trestní stíhání, pokud bez povolení převážíte archeologické předměty nebo řemeslné výrobky z částí volně žijících zvířat, například z kondorových per. Vracíte-li se do Británie, nechte listy koky i kokový čaj v Peru. Jejich dovoz do Spojeného království je nezákonný. Celní pravidla jiných cílových zemí ověřte zvlášť. I zdravotní podmínky vstupu se liší podle dalšího cíle a podle toho, kudy jste cestovali."
+    "Peru chrání svá hospodářství přísnými pravidly pro jídlo v zavazadlech, které prosazuje SENASA, služba zemědělského zdraví. Smí se dovézt až 1 kg od každého druhu průmyslově sušených bylin, ovoce a zeleniny, mletého koření, obilovin a mouky. Čerstvé ovoce a květiny, přirozeně sušené plodiny, dřevo, rostliny a živý hmyz vyžadují předchozí povolení SENASA, které návštěvník jen zřídka má, a půda nesmí do země vůbec.",
+    "Každý živočišný produkt je nutné přiznat. Balené a označené smíte přivézt až 5 kg pasterizovaných mléčných výrobků nebo jeden sýr do 10 kg, až 10 kg uzenin, až 2 kg konzervovaných hotových jídel a až 1 kg medu. Žádný vepřový výrobek nesmí vstoupit, zákaz má zabránit vniknutí afrického moru prasat, takže šunka, salám a chorizo zůstávají doma. Jídlo z letadla dojezte na palubě: SENASA zabavuje letecké jídlo odnesené z letadla."
+   ]
+  },
+  {
+   "title": "Přechod pozemní hranice, přechod po přechodu",
+   "paragraphs": [
+    "Pozemní hranice stále razítkují pasy a každý přechod, dovnitř i ven, vede přes oficiální kontrolní stanoviště: výjezd, který nebyl zaregistrován, nemusí jít později zaznamenat. Každý přechod si poté ověřte ve vyhledávači TAM. Pokud váš vstup nebyl nikdy zaznamenán, požádejte online Migraciones o jeho uvedení do pořádku, s kopií jízdenky na autobus nebo jiným dokladem o cestě a s potvrzením o poplatku S/35 zaplaceném v Banco de la Nación (kód 07562); záznam přijde e-mailem po 10 pracovních dnech. Bez dokladu podle Spojeného království možná budete potřebovat výjezdní nebo vyhošťovací příkaz v Limě, který vám může zakázat vstup do Peru na řadu let.",
+    "Z Chile vede přechod z Arica do Tacny, 65 km a asi 1 h 30 po silnici po chilské Ruta 5. Chile vás odbavuje při výjezdu v komplexu Chacalluta a Peru při vjezdu v komplexu Santa Rosa na straně Tacny. Před nočním přechodem si ověřte jejich provozní dobu.",
+    "Z Bolívie jsou důležité dva přechody. Stanoviště Kasani v okrese Yunguyo spojuje Peru s Copacabanou na jezeře Titicaca; Yunguyo je 128 km od Puna, po silnici asi 2 h 30. Desaguadero, jižně od jezera, je hlavní přechod s Bolívií, s pěti imigračními přepážkami a dalšími dvěma na cestě.",
+    "Z Ecuadoru vede pobřežní silnice přes mezinárodní most z Huaquillas do Aguas Verdes, 27 km a asi 30 minut severně od Tumbes; Machala na ecuadorské straně je od Tumbes 97 km a asi 1 h 30. Peruánská kontrola je v binacionálním centru CEBAF Tumbes, otevřeném 24 hodin denně; Macará, Zapotillo a Lalamor jsou kontrolní stanoviště ve vnitrozemí. Přecházejte jen na oficiálním kontrolním stanovišti: na jiných úsecích této hranice mohou ještě být nášlapné miny a falešní taxikáři zde okradli turisty. Ecuador žádá od cestujících vstupujících z Peru po souši nebo po řece výpis z trestního rejstříku za posledních pět let s apostilou a španělským překladem; nezletilí cestující s rodinou jsou obvykle osvobozeni.",
+    "Na kolumbijské straně Spojené království odrazuje od všech cest kromě nezbytných do vzdálenosti 20 km jižně od řeky Putumayo, s výjimkou řeky Amazonky a okolí trojmezí. Protesty v Peru mohou bez upozornění zavřít silnice a pozastavit imigrační řízení na pozemních hranicích, proto si před navazujícím letem z Bolívie nebo Chile nechte rezervní den."
+   ]
+  },
+  {
+   "title": "V Peru se pas nosí s sebou",
+   "paragraphs": [
+    "Pas, nebo alespoň doklad totožnosti, noste u sebe neustále: policie o něj může požádat a pokud jej neukážete, může vás odvést na nejbližší policejní stanici. Vnitrostátní lety, včetně letadel nad liniemi v Nazce, jej kontrolují stejně jako mezinárodní, takže jej vezměte k každému odbavení a v autobusech jej mějte u sebe.",
+    "Číslo pasu vás provází i na Machu Picchu. Vstupenky se prodávají na jméno a číslo pasu návštěvníka, u brány se ukazuje originál pasu a opravit lze jen zjevnou překlepovou chybu v čísle pasu, a to jednou; datum a jméno změnit nelze. Inca Rail při nástupu žádá kromě jízdenky také pas nebo doklad totožnosti. [Průvodce Machu Picchu](peru/machu-picchu) vysvětluje okruhy a vstup na časové okno.",
+    "Pokud se pas ztratí nebo je odcizen, váš konzulát vydá nový nebo cestovní doklad pro nouzové případy; některé letecké společnosti a autobusoví dopravci nepřepraví cestujícího jen s policejním protokolem."
+   ]
+  },
+  {
+   "title": "Zdravotní pravidla na hranici",
+   "paragraphs": [
+    "Peru při příjezdu nevyžaduje osvědčení o očkování proti žluté zimnici, ale vaše trasa může očkování přesto vyžadovat. Americká centra pro kontrolu a prevenci nemocí (CDC) je doporučují cestujícím od devíti měsíců věku, kteří jedou pod 2 300 m n. m. v deseti regionech, mezi nimi Loreto, Madre de Dios, Cusco a Puno, a v částech dalších sedmi, ale ne pro cesty omezené na Limu, město Cusco, Inckou stezku a Machu Picchu. Prodloužení výpravy do džungle doporučení mění, proto navštivte cestovní kliniku s dostatečným předstihem před odletem; [průvodce zdravím a bezpečností](peru/health-and-safety-peru) se věnuje i výškové nemoci."
+   ]
+  },
+  {
+   "title": "Odjezd z Peru: brány a co musí zůstat",
+   "paragraphs": [
+    "Dospělí s elektronickým pasem, kteří vstoupili přes Jorge Chávez, mohou při odletu použít elektronické brány po předběžné registraci na webu nebo v aplikaci Migraciones MigraCheck, v posledních 48 hodinách před letem; formulář žádá číslo letu, další cíl a důvod cesty. Všichni ostatní jdou k obsazené přepážce. Děti s turistickým statusem obvykle cestovní povolení nepotřebují, ale ty, které žijí v Peru, potřebují notářsky ověřený souhlas rodiče, který s nimi necestuje.",
+    "Některé suvenýry nesmí ze země. Spojené království varuje, že vás mohou zastavit a stíhat za vezení řemeslných výrobků z peří kondora nebo jiných volně žijících ptáků, z želvoviny, zvířecích kůží, kostí nebo konzervovaného hmyzu a mořských živočichů; jejich prodej je nezákonný, ale objevují se na turistických trzích v Cuscu a Iquitos. Archeologické předměty nesmí z Peru bez povolení. Listy koky a čaj z koky se prodávají v Andách všude, ale dovoz do Spojeného království je nezákonný, takže čaj dopijte v Peru a u všeho dalšího, co koupíte, zjistěte pravidla své příští země."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Jaké doklady po mně mohou při příjezdu chtít?",
-   "a": "Podle Kanady mohou celníci od kanadských cestujících vyžadovat zpáteční nebo navazující jízdenku či letenku, potvrzení o ubytování a doklad o finančních prostředcích na pobyt."
+   "q": "Potřebuji do Peru vízum jako občan Británie, USA nebo EU?",
+   "a": "Ne. Držitelé pasů Spojeného království, Irska, USA, Kanady, Austrálie, Nového Zélandu a EU mohou jako turisté vstoupit bez víza s pasem platným nejméně šest měsíců od příjezdu. Tabulka ministerstva zahraničí uvádí 90 dní; skutečný pobyt určuje úředník a ukazuje jej váš virtuální TAM."
   },
   {
-   "q": "Zaručuje úplná žádost o turistické vízum schválení?",
-   "a": "Ne. Konzul může požadovat další dokumenty. Při zamítnutí víza se poplatek za žádost nevrací."
+   "q": "Dostane mi se na letišti v Limě razítko do pasu?",
+   "a": "Ne. Přílety a odlety letecky se zaznamenávají digitálně; virtuální TAM si stáhněte z Migraciones, abyste viděli datum vstupu a přidělené dny. Pozemní hranice pasy stále razítkují."
   },
   {
-   "q": "Co ukazuje záznam z letiště?",
-   "a": "Virtuální karta TAM uvádí povolenou dobu pobytu a dokládá řádný vstup do země. Stáhněte si kopii, dokud máte údaje o příjezdu po ruce."
+   "q": "Co se stane, když zůstanu déle, než mi bylo povoleno?",
+   "a": "Při odjezdu zaplatíte pokutu 0,1 % UIT za každý další den, tedy S/5,50 denně podle hodnoty z roku 2026. Kanada označuje překročení pobytu za trestný čin a Spojené království uvádí, že vás mohou zadržet, proto požádejte Migraciones o prodloužení dříve, než pobyt vyprší."
   },
   {
-   "q": "Kdo může potvrdit delší pobyt?",
-   "a": "Obraťte se na Migraciones před koncem povoleného pobytu. Dostupný postup závisí na občanství a podmínkách, za nichž vám byl vstup povolen."
+   "q": "Musím vyplnit celní formulář?",
+   "a": "Jen pokud vezete zboží nad limit osvobozený od cla, omezené položky, například potraviny, nebo více než US$10 000 v hotovosti. Pak před celnicí použijte digitální celní prohlášení SUNAT v aplikaci Bienvenido al Perú."
+  },
+  {
+   "q": "Mohu do Peru vézt jídlo?",
+   "a": "Něco ano. Je povoleno až 1 kg od každého druhu sušených bylin, koření, obilovin a sušeného ovoce a v rámci limitů, pokud je přiznáte, i balený sýr, uzeniny a med. Vepřové výrobky, čerstvé ovoce bez povolení SENASA a půda nejsou povoleny."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Migraciones · Vyhledání virtuální karty TAM",
-   "supports": "Oficiální vyhledávání povolené délky pobytu cestujícího a dokladu o řádném vstupu."
+   "label": "Migraciones · ověřte si svůj virtuální TAM",
+   "supports": "Oficiální vyhledávání virtuálního TAM: povolený pobyt a doklad o řádném vstupu."
   },
   {
-   "label": "Peruánské ministerstvo zahraničí · Běžné cestovní pasy",
-   "supports": "Bezvízový styk pro turisty v tabulce běžných pasů včetně pravidel počítání 90* a 90*** podle státní příslušnosti."
+   "label": "Peruánské ministerstvo zahraničí · řadové pasy",
+   "supports": "Turistické výjimky a kódy pobytu podle státní příslušnosti (90*, 90***, 183**, 180**), včetně podmíněné výjimky pro čínské a indické pasy a řádků, které vyžadují vízum."
   },
   {
-   "label": "Migraciones · Doklady pro vstup do Peru",
-   "supports": "Minimální zbývající platnost pasu a vízum, pokud je požadováno."
+   "label": "Migraciones · rady pro zahraniční turisty přijíždějící do Peru",
+   "supports": "Platnost pasu šest měsíců a odepření vstupu a zpětná přeprava bez ní; vstup na národní občanský průkaz pro občany Andského společenství a Mercosuru; turistické pobyty až 183 dní; pokuta za překročení pobytu 0,1 % UIT za den; ztracené pasy řeší konzulát."
   },
   {
-   "label": "Britské ministerstvo zahraničí FCDO · Podmínky vstupu do Peru",
-   "supports": "Platnost britských pasů, obvyklá doba povoleného pobytu, elektronický záznam na letišti, razítko na pozemní hranici, postihy za překročení délky pobytu a zboží, které nesmíte vyvážet z Peru."
+   "label": "UK FCDO · Podmínky vstupu do Peru",
+   "supports": "Platnost pasu šest měsíců; obvyklé povolení 90 dní ze 180 a nejvýše 183 ze 365; zadržení při překročení pobytu; digitální TAM na letištích; přestupní poplatek v Limě není v letenkách; vstupní razítko na souši; výjezdní nebo vyhošťovací příkaz v Limě a možný zákaz opětovného vstupu bez dokladu o vstupu; ztracené pasy a vnitrostátní cestování; děti s peruánským pobytem; limit pro notebook a telefon; zboží vyrobené z volně žijících zvířat a archeologické předměty."
   },
   {
-   "label": "SUNAT · Hotovost a převoditelné cenné papíry",
-   "supports": "Částky nad protihodnotu 10 000 USD je nutné přiznat, částky přesahující 30 000 USD nelze dovézt."
+   "label": "El Peruano · Migraciones o cizincích s nezákonným statusem (12. března 2026)",
+   "supports": "Vyhledávání TAM je dostupné 24 hodin denně; porušení migračních pravidel vede k pokutám, povinnému odjezdu nebo vyhoštění."
   },
   {
-   "label": "SENASA · Rostlinné produkty v zavazadlech",
-   "supports": "Přiznejte rostlinné a živočišné produkty. O přípustnosti dovozu rozhoduje inspektor. Zeminu dovézt nelze."
+   "label": "SUNAT · hotovost a obchodovatelné cenné papíry",
+   "supports": "Digitální celní prohlášení v aplikaci Bienvenido al Perú; 12 % ze zboží do US$1 000; omezené zboží; dočasný dovoz a vybavení pro adrenalinové sporty; hotovost nad US$10 000 se přiznává, nad US$30 000 není povolena."
   },
   {
-   "label": "Britské ministerstvo zahraničí FCDO · Bezpečnost",
-   "supports": "Pouliční krádeže, padělané bankovky, rizika spojená s taxi a bankomaty, sexuální napadení a narušení dopravy či služeb."
+   "label": "SENASA · rostlinné produkty v zavazadlech",
+   "supports": "Sušené rostlinné produkty do 1 kg; čerstvé plodiny, dřevo a rostliny vyžadují předchozí povolení; půda zakázána; živočišné produkty se přiznávají na úřadu SENASA; limity pro balené mléčné výrobky, uzeniny, konzervy a med; vepřové výrobky zakázány; letecké jídlo se zabavuje."
   },
   {
-   "label": "Ministerstvo zahraničí · Žádost o turistické vízum",
-   "supports": "Peruánské konzuláty podle místa, posuzování žádostí a rozdíl mezi maximální délkou pobytu na vízum a skutečně povoleným pobytem."
+   "label": "UK FCDO · bezpečnost",
+   "supports": "Noste doklad totožnosti; falešní taxikáři a zprostředkovatelé výletů na letišti a oficiální přepážky taxi; pas mějte u sebe při jízdě autobusem; protesty pozastavující imigrační řízení na pozemních hranicích; listy koky a čaj z koky je nezákonné dovážet do Spojeného království."
   },
   {
-   "label": "Kanadská vláda · Vstup do Peru a odjezd",
-   "supports": "Pokyny pro držitele kanadských pasů ohledně platnosti, bezvízové turistiky a zpáteční jízdenky, ubytování i finančních prostředků, jejichž doložení mohou celníci požadovat."
+   "label": "Ministerstvo zahraničí · žádost o turistické vízum",
+   "supports": "Turistická víza na peruánském konzulátu v zemi, kde se žadatel nachází; individuální posouzení a možné další doklady; až 183 dní během 12 měsíců od vydání; délku pobytu určuje imigrační úřad."
+  },
+  {
+   "label": "Vláda Kanady · Vstup do Peru a výjezd",
+   "supports": "Platnost šest měsíců; turistické návštěvy do méně než 90 dní za 365; může se žádat zpáteční letenka, ubytování a finanční prostředky; žádná razítka na letištích; vstupní razítko na souši; oficiální kontrolní stanoviště a provozní doba; překročení pobytu je trestný čin; pas při vnitrostátních letech včetně Nazcy; osoby s dvojím občanstvím; požadavek Ecuadoru na výpis z trestního rejstříku při vstupu po souši z Peru; osvědčení o žluté zimnici se nevyžaduje."
+  },
+  {
+   "label": "Migraciones · stáhněte si virtuální TAM",
+   "supports": "Razítkování pasů na mezinárodních letech skončilo (propojené oznámení z 26. května 2023); virtuální TAM ukazuje osobní údaje, datum, čas a místo vstupu a povolený pobyt a dokládá řádný vstup; zadávejte jen písmena a číslice."
+  },
+  {
+   "label": "Migraciones · předběžná registrace a elektronické brány v novém terminálu Jorge Chávez",
+   "supports": "Předběžná registrace MigraCheck do 48 hodin před letem; elektronické brány pro Peruánce a cizí rezidenty s elektronickým pasem; cestující s nezletilými a cizinci bez pobytu používají obsazené přepážky."
+  },
+  {
+   "label": "El Peruano · elektronické brány otevřeny zahraničním turistům při odletu (3. prosince 2025)",
+   "supports": "Dospělí zahraniční turisté, kteří vstoupili přes Jorge Chávez s elektronickým pasem, mohou při odletu použít elektronické brány po povinné předběžné registraci MigraCheck do 48 hodin, na webu nebo v aplikaci; formulář žádá číslo letu, cíl a důvod cesty."
+  },
+  {
+   "label": "El Peruano · přestupní poplatek v Limě u mezinárodních spojení (7. prosince 2025)",
+   "supports": "Přestupní TUUA se od 7. prosince účtuje jen cestujícím, kteří přestupují mezi mezinárodními lety, aniž by opustili terminál; žádný přestupní poplatek u itinerářů pouze vnitrostátních; platba online i v terminálu."
+  },
+  {
+   "label": "El Peruano · hodnota UIT pro rok 2026",
+   "supports": "UIT činí od 1. ledna 2026 S/5 500 (vládní nařízení 301-2025-EF)."
+  },
+  {
+   "label": "SUNAT · celní prohlášení o zavazadlech a hotovost",
+   "supports": "Kdy je celní prohlášení o zavazadlech potřeba; žádné prohlášení, pokud je zboží osvobozeno od daně; hotovost nad US$30 000 nesmí vstoupit ani vystoupit a musí projít regulovanými společnostmi; dočasné zadržení a pokuta 30 % u nepřiznané hotovosti."
+  },
+  {
+   "label": "SUNAT na gob.pe · zboží, které smíte dovézt bez daně",
+   "supports": "Osobní věci; jeden notebook, dva telefony (jeden pro věk 7 až 17 let), dva fotoaparáty, jeden tablet, dva externí disky, čtyři USB flash disky; 3 litry lihovin, 20 krabiček cigaret, 50 doutníků nebo 250 g tabáku pro dospělé; ostatní zboží a dárky do US$500; nepřiznané zboží se zabavuje s pokutou 50 % celní hodnoty."
+  },
+  {
+   "label": "UK FCDO · regionální rizika v Peru",
+   "supports": "Doporučení pro kolumbijskou hranici do vzdálenosti 20 km jižně od Putumaya s výjimkami pro řeku Amazonku a trojmezí; hranice s Ecuadorem: jen oficiální kontrolní stanoviště, nášlapné miny, falešní taxikáři okrádající turisty."
+  },
+  {
+   "label": "US CDC · Zdraví cestovatelů v Peru",
+   "supports": "Očkování proti žluté zimnici se pro vstup nevyžaduje; doporučeno pro oblasti pod 2 300 m n. m. v uvedených regionech; nedoporučeno pro Limu, město Cusco, Inckou stezku a Machu Picchu."
+  },
+  {
+   "label": "Ministerstvo kultury · pravidla návštěvy Machu Picchu (RM 334-2026-MC)",
+   "supports": "Vstupenky na jméno návštěvníka a číslo dokladu; originál pasu se ukazuje při nákupu i při vstupu; žádná změna data ani držitele; jedna oprava čísla pasu při zjevné chybě."
+  },
+  {
+   "label": "Inca Rail · Dotazy k vlakům na Machu Picchu",
+   "supports": "Při nástupu se ukazuje jízdenka a pas nebo doklad totožnosti."
+  },
+  {
+   "label": "Letiště Lima · Airport Express Lima",
+   "supports": "Čtyři zastávky v Miraflores; S/20 pro jednoho cestujícího, S/15 za osobu při dvou a více cestujících."
+  },
+  {
+   "label": "Letiště Lima · taxi",
+   "supports": "Přepážky taxislužeb v příletových halách vnitrostátních i mezinárodních letů."
+  },
+  {
+   "label": "Rozhodnutí OSITRAN · přestupní TUUA na Jorge Chávez (El Peruano, 23. listopadu 2025)",
+   "supports": "Nejvyšší přestupní TUUA pro spojení z mezinárodního letu na mezinárodní: USD 10,05 za cestujícího."
+  },
+  {
+   "label": "Migraciones · uvedení migračního záznamu do pořádku",
+   "supports": "Nezaznamenaný vstup nebo výstup se na žádost uvede do pořádku s dokladem, například jízdenkou; poplatek S/35 v Banco de la Nación, kód 07562; podání online; záznam zaslán e-mailem po 10 pracovních dnech."
+  },
+  {
+   "label": "Migraciones · zaregistrujte svůj vstup a výstup (8. září 2026)",
+   "supports": "Kontrola vstupu a výstupu na oprávněných stanovištích je povinná; odjezd bez ní může později znemožnit zaznamenání výstupu; pohyby si ověřte ve vyhledávači virtuálního TAM."
+  },
+  {
+   "label": "PROMPERÚ · Cestovní průvodce Tacnou",
+   "supports": "Arica–Tacna: 65 km, 1 h 30."
+  },
+  {
+   "label": "Jednotka pro hraniční přechody Chile · komplex Chacalluta",
+   "supports": "Komplex Chacalluta: nejbližší město Tacna (Peru), přístup po chilské Ruta 5."
+  },
+  {
+   "label": "Migraciones · provozní doba Santa Rosa a Chacalluta (15. března 2024)",
+   "supports": "Hraniční komplexy Santa Rosa (Tacna) a Chacalluta (Arica); jejich provozní doba je stanovena dohodou a v čase se měnila."
+  },
+  {
+   "label": "Migraciones · hraniční stanoviště Kasani znovu otevřeno (4. srpna 2024)",
+   "supports": "Stanoviště Kasani v okrese Yunguyo spojuje Peru s Copacabanou; Migraciones také kontroluje na CEBAF Desaguadero a na stanovištích Desaguadero, Tilali a Carancas."
+  },
+  {
+   "label": "PROMPERÚ · Cestovní průvodce Punem",
+   "supports": "Puno–Yunguyo: 128 km, 2 h 30."
+  },
+  {
+   "label": "El Peruano · Migraciones v Desaguaderu (30. března 2026)",
+   "supports": "Desaguadero je hlavní hraniční přechod s Bolívií; pět přepážek na stanovišti Desaguadero, další dvě se přidávají."
+  },
+  {
+   "label": "PROMPERÚ · Cestovní průvodce Tumbesem",
+   "supports": "Aguas Verdes 27 km (30 min) severně od Tumbes, spojené s Huaquillas (Ecuador) mezinárodním mostem; Machala–Tumbes 97,1 km, 1 h 30."
+  },
+  {
+   "label": "Migraciones · prohlášení 009-2026 o CEBAF Tumbes (16. září 2026)",
+   "supports": "Migrační kontrola v dvounárodním centru CEBAF Tumbes funguje 24 hodin denně."
+  },
+  {
+   "label": "UK FCDO · Podmínky vstupu do Ecuadoru",
+   "supports": "Kontrolní stanoviště Huaquillas, Macará, Zapotillo a Lalamor na hranici s Peru otevřená pro mezinárodní cestující."
   }
  ],
  "airport": {
   "name": "Mezinárodní letiště Jorge Chávez",
-  "onward": "Ještě před odchodem z terminálu si domluvte registrované taxi nebo odvoz přes své ubytování."
+  "onward": "Jeďte taxíkem z oficiálních přepážek v příletové hale, vozem z hotelu nebo autobusem Airport Express Lima do Miraflores."
  },
  "photos": {
   "entry-peru-1": {
-   "alt": "Uvítací cedule u silnice v peruánském Desaguaderu",
-   "caption": "Uvítací cedule na peruánské straně Desaguadera."
+   "alt": "Uvítací tabule u silnice v Desaguaderu v Peru",
+   "caption": "Uvítací tabule na peruánské straně Desaguadera."
   },
   "entry-peru-2": {
-   "alt": "Auta před novým terminálem mezinárodního letiště Jorge Chávez",
-   "caption": "Průčelí terminálu mezinárodního letiště Jorge Chávez."
+   "alt": "Auta před novým terminálem Mezinárodního letiště Jorge Chávez",
+   "caption": "Průčelí terminálu Mezinárodního letiště Jorge Chávez."
   },
   "entry-peru-3": {
-   "alt": "Odbavovací přepážky a zábrany k organizaci front na letišti v Cuscu",
-   "caption": "Odbavení na mezinárodním letišti Alejandro Velasco Astete v Cuscu."
+   "alt": "Odbavovací přepážky a zábrany pro řadu na letišti v Cuscu",
+   "caption": "Odbavení na Mezinárodním letišti Alejandro Velasco Astete v Cuscu."
   },
   "entry-peru-4": {
-   "alt": "Přístavní jeřáby a stohy kontejnerů v přístavu Callao",
+   "alt": "Přístavní jeřáby a kontejnery v přístavu Callao",
    "caption": "Kontejnerový přístav Callao na tichomořském pobřeží Peru."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

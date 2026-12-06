@@ -1,106 +1,261 @@
 {
  "lang": "fr",
  "source": "money-chile",
- "sourceModifiedAt": "2026-11-29",
- "name": "L’argent au Chili",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "L'argent au Chili",
  "province": "Chili",
- "title": "Pesos chiliens, cartes et espèces : payer pendant un voyage au Chili",
- "description": "Lisez un prix chilien, distinguez la référence en dollars du taux de la carte et gardez assez d’argent accessible pour le trajet suivant.",
- "searchIntent": "Lisez un prix chilien, distinguez la référence en dollars du taux de la carte et gardez assez d’argent accessible pour le trajet suivant.",
- "intro": "Organisez séparément votre transfert aéroport à Santiago et vos déplacements en ville. Emportez un second moyen de paiement pour le reste du voyage.",
- "answer": "Les prix ci-dessous sont en pesos chiliens (CLP). Le Banco Central de Chile a relevé CLP 1 037,91 pour un dollar américain le 27 novembre 2026. Une boutique ou un bureau de change peut afficher un taux différent.",
+ "title": "L'argent au Chili : pesos, cartes, distributeurs et ce que l'on paie en espèces",
+ "description": "Payer au Chili : le peso et son taux, où les cartes passent, distributeurs et change, exonération de TVA à l'hôtel, les prix, les pourboires et les arnaques à la carte.",
+ "searchIntent": "Comprendre les prix chiliens, payer par carte et en espèces aux bons endroits, éviter la fraude à la carte et ne pas payer la TVA sur les chambres d'hôtel.",
+ "intro": "Le Chili est l'un des pays les plus chers d'Amérique du Sud, et presque tout s'y paie par carte : le métro de Santiago accepte une carte bancaire sans contact au portique, et les hôtels, les vols, les excursions et les billets de parc peuvent tous se payer en ligne. Les espèces comptent encore pour les ascenseurs de Valparaíso, dans les petits établissements hors de Santiago et partout où le signal mobile disparaît. Ce guide explique comment lire un prix chilien, où retirer et changer de l'argent, comment éviter la TVA de 19 % sur votre chambre, et ce que coûte une journée.",
+ "answer": "La monnaie du Chili est le peso, écrit avec le signe **$**. Au taux de la Banque centrale du 1er décembre 2026, **USD 1 = 1 034,97 CLP**. Payez par carte presque partout, présentez une carte Visa ou Mastercard sans contact aux portiques du métro, et retirez des pesos à un distributeur situé dans une banque pendant les heures d'ouverture. Gardez un peu d'espèces pour les petites boutiques hors de Santiago et les endroits sans signal mobile, et payez votre hôtel en dollars américains en présentant votre carte de touriste pour ne pas payer la TVA. Sur l'itinéraire Santiago–Atacama, un voyage de gamme moyenne coûte environ **CLP 125 000** par personne et par jour, chambre comprise.",
  "duration": "Avant et pendant le voyage",
- "base": "Santiago et bases suivantes",
- "season": "Toute l’année",
+ "base": "Santiago et les bases suivantes",
+ "season": "Toute l'année",
  "keywords": [
-  "L’argent au Chili",
-  "Voyage au Chili",
-  "Santiago et bases suivantes"
+  "argent au Chili",
+  "peso chilien",
+  "distributeurs Chili",
+  "pourboire Chili",
+  "TVA touristes Chili"
  ],
  "sections": [
   {
-   "title": "Lisez d’abord le montant en pesos",
+   "title": "Le peso : billets, pièces et taux de change",
    "paragraphs": [
-    "Les annonces chiliennes utilisent le signe du peso pour le CLP. Vérifiez la devise avant de comparer deux offres, surtout si l’une est affichée en dollars américains. Les deux billets aller simple de Centropuerto à CLP 2 500 coûtent CLP 5 000 ensemble ; son aller-retour à CLP 4 300 fait économiser CLP 700 si vous utilisez le billet dans sa période de validité de 90 jours. Les hôtels enregistrés auprès du service des impôts du Chili peuvent traiter l’hébergement payé en devise étrangère par des touristes étrangers non résidents au Chili comme une exportation, sans TVA. Demandez à l’établissement, avant de réserver, s’il applique cette règle et quel document d’entrée il exige."
+    "Le peso chilien (CLP) existe en billets de 1 000, 2 000, 5 000, 10 000 et 20 000 et en pièces de 10, 50, 100 et 500. Les prix portent le signe dollar, qui au Chili désigne les pesos, avec un point entre les milliers : les ascenseurs de Valparaíso affichent leur tarif pour les touristes étrangers sous la forme $1.000, soit CLP 1 000. Quand une offre est indiquée en dollars américains, comme les tarifs d'hôtel et certaines excursions, cherchez la mention US ou USD avant de la comparer à un prix en pesos. Ce guide et les autres guides du Chili écrivent CLP 1 000.",
+    "Les conversions ci-dessous utilisent les taux de référence de la Banque centrale du Chili, les mêmes que dans notre [guide du coût du voyage](chile/chile-trip-cost) : USD 1 = 1 034,97 CLP, EUR 1 = 1 125,21 CLP et GBP 1 = 1 348,32 CLP. Ce sont des taux de référence : les bureaux de change et les boutiques appliquent leur propre taux, qui peut différer. Pour des calculs rapides :",
+    "| Pesos | Dollars américains | Euros | Livres sterling |\n| ---: | ---: | ---: | ---: |\n| CLP 1 000 | USD 0,97 | EUR 0,89 | GBP 0,74 |\n| CLP 10 000 | USD 9,66 | EUR 8,89 | GBP 7,42 |\n| CLP 50 000 | USD 48,31 | EUR 44,44 | GBP 37,08 |\n| CLP 100 000 | USD 96,62 | EUR 88,87 | GBP 74,17 |",
+    "Règle approximative : retirez trois zéros à un prix en pesos pour obtenir à peu près le prix en dollars américains, un peu moins en euros et environ les trois quarts en livres sterling."
    ]
   },
   {
-   "title": "Transformer un taux de référence en comparaison",
+   "title": "Cartes : où elles passent et où elles ne passent pas",
    "paragraphs": [
-    "Le chiffre du dollar observé par la banque centrale est une référence de marché valable pour une date précise. Pour un achat, comparez le calcul de change actuel de l’émetteur de votre carte, frais compris, au montant réel proposé par un guichet. Faites le calcul sur les pesos que vous recevrez, et non sur le taux écrit en gros caractères.",
-    "Pour donner un ordre de grandeur, CLP 50 000 divisés par 1 037,91 font environ USD 48,17 à ce taux de référence. Comparez les montants finaux en pesos après frais."
+    "Vous pouvez payer sans espèces presque partout au Chili, sauf dans les zones sans signal mobile, et les cartes de crédit ne rencontrent de limites que dans les petits établissements : certains petits restaurants et boutiques hors de Santiago peuvent ne pas les accepter.",
+    "À Santiago, les portiques du métro acceptent une carte Visa ou Mastercard sans contact, y compris une carte émise à l'étranger, et facturent le tarif de l'heure : CLP 735, 815 ou 895. Les bus rouges n'acceptent pas les cartes bancaires ; ils exigent une carte bip! ou un code QR de l'appli Red, et une carte bip! se recharge aux guichets du métro. Le [guide des transports](chile/transport-chile) présente les tarifs et le bus de l'aéroport, à CLP 2 500 l'aller simple.",
+    "La plupart de ce que vous réservez à l'avance se paie en ligne par carte : vols intérieurs, excursions et billet du parc de Rapa Nui. Dans les restaurants et les petites boutiques, gardez votre carte sous les yeux pendant que vous payez."
    ]
   },
   {
-   "title": "Séparer le tarif d’arrivée du crédit pour la ville",
+   "title": "Distributeurs et change",
    "paragraphs": [
-    "Centropuerto affiche CLP 2 500 en aller simple entre l’aéroport de Santiago et ses arrêts en ville. Red Movilidad utilise bip! ou un QR admissible dans le système intégré. Dans le métro, les adultes peuvent aussi présenter une carte Visa ou Mastercard sans contact, y compris émise à l’étranger."
+    "La plupart des distributeurs du Chili délivrent des espèces avec une carte de crédit ou de débit étrangère. Par sécurité, utilisez-en un pendant les heures d'ouverture, dans un lieu public ou à l'intérieur d'une banque ou d'un commerce : un appareil situé dans une agence bancaire ou un centre commercial, de jour, plutôt qu'un appareil dans une rue déserte la nuit.",
+    "Quittez le distributeur avec l'argent déjà rangé : les agresseurs ciblent les personnes qui portent de grosses sommes en sortant des distributeurs et des bureaux de change.",
+    "Les dollars américains se changent facilement dans les banques et les bureaux de change officiels de tout le pays, mais les achats en dollars ne sont possibles que dans certaines boutiques de Santiago. Changez dans une banque ou un bureau de change officiel, et comparez les pesos que vous recevrez après frais plutôt que le taux affiché au tableau. Si vous arrivez avec plus de USD 10 000 en espèces ou en valeurs, déclarez-les à la douane à l'arrivée, et faites de même à votre départ ; le [guide d'entrée](chile/entry-chile) présente le formulaire de douane."
    ]
   },
   {
-   "title": "Choisissez un distributeur à l’intérieur, pendant les heures d’ouverture",
+   "title": "Où il vous faut encore des espèces",
    "paragraphs": [
-    "Le ministère allemand des Affaires étrangères recommande d’utiliser les distributeurs pendant les heures d’ouverture. Le Canada recommande les appareils situés dans des lieux publics ou à l’intérieur d’une banque ou d’un commerce. Cachez le clavier et rangez les espèces avant de ressortir. Gardez votre carte de paiement de secours séparément."
+    "Valparaíso est l'endroit où avoir des pesos en main : Chile Travel conseille d'apporter des espèces pour les funiculaires, car beaucoup n'acceptent pas les cartes, et chaque trajet coûte CLP 1 000 aux touristes étrangers, un billet plutôt qu'une pièce. Le funiculaire de San Cristóbal à Santiago, en revanche, accepte les cartes de crédit et de débit à son guichet comme en ligne.",
+    "Le paiement par carte exige aussi un signal, et les endroits les plus sauvages du Chili en ont peu. À Torres del Paine, le seul signal mobile se trouve à Villa Monzino, le centre administratif du parc, et uniquement chez Movistar ; partout ailleurs dans le parc, un lecteur de cartes peut ne pas se connecter : emportez donc assez de pesos pour la journée. Le ferry de Chacao vers Chiloé accepte les espèces ou les cartes à Pargua.",
+    "Rapa Nui fonctionne à l'inverse : réservez à l'avance en ligne. Mahinatur, par exemple, accepte pour sa location de voitures Webpay, PayPal ou le virement bancaire, et le billet du parc national se vend en ligne.",
+    "Un paiement sur l'itinéraire de la région des Lacs exige de l'argent argentin : sur la traversée Cruce Andino vers Bariloche, l'entrée du parc Nahuel Huapi (ARS 35 000 pour les étrangers) et une taxe d'embarquement (ARS 7 600) ne se paient qu'à Puerto Pañuelo, en dehors du prix du billet ; le [guide de Puerto Varas](chile/puerto-varas-and-frutillar) présente la traversée."
+   ]
+  },
+  {
+   "title": "Payez votre hôtel en dollars et évitez la TVA de 19 %",
+   "paragraphs": [
+    "La TVA du Chili est de 19 %. Selon la règle de l'administration fiscale (SII), un hébergement payé en devise étrangère par des touristes étrangers sans domicile ni résidence au Chili compte comme une exportation : un hôtel enregistré pour cela ne facture donc aucune TVA sur la chambre. Payée ainsi, une chambre affichée TVA comprise coûte environ 16 % de moins.",
+    "Pour en bénéficier, payez en dollars américains et présentez votre Tarjeta Única Migratoria (TUM), la carte de touriste que la PDI vous remet à l'immigration ; un hôtel qui applique l'exonération demande à la voir comme preuve que vous êtes un touriste qui ne vit pas au Chili. Seuls les hôtels enregistrés auprès du SII l'appliquent ; le [guide où dormir](chile/where-to-stay-chile) nomme des hôtels par quartier.",
+    "Gardez la TUM avec votre passeport pendant tout le voyage : les hôtels la demandent, et vous devez la présenter à l'immigration à votre départ. Si vous la perdez, la PDI délivre gratuitement un duplicata en ligne, comme l'explique le [guide d'entrée](chile/entry-chile)."
+   ]
+  },
+  {
+   "title": "Ce que coûtent les choses au Chili",
+   "paragraphs": [
+    "Voici les prix publiés de ce que comprennent la plupart des premiers voyages, en pesos :",
+    "| Poste | Prix | Remarques |\n| --- | ---: | --- |\n| Bus de l'aéroport Centropuerto | CLP 2 500 | Aller simple ; CLP 4 300 l'aller-retour |\n| Trajet en métro à Santiago | CLP 735 à 895 | Selon l'heure |\n| FlixBus Santiago – Valparaíso | À partir de CLP 3 999 | Aller simple |\n| Ascenseur de Valparaíso (ascensor) | CLP 1 000 | Touristes étrangers ; résidents CLP 200 |\n| Museo Chileno de Arte Precolombino | CLP 12 000 | Touristes étrangers |\n| Belvédère Sky Costanera | CLP 25 000 | Adulte ; tarif du coucher de soleil CLP 30 000 |\n| SKY Santiago – Calama, aller-retour | CLP 83 980 | Tarif Basic, du 16 au 20 décembre 2026 |\n| Navette aéroport de Calama – San Pedro | CLP 17 900 | Aller simple ; CLP 34 000 l'aller-retour |\n| Entrée de la Valle de la Luna | CLP 10 800 | Perçue avec une excursion Sincro de CLP 40 000 |\n| Parc national de Rapa Nui | CLP 95 000 | Adulte étranger |\n| Forfait de carte SIM prépayée Entel | CLP 5 000 | 10 Go et 250 minutes |",
+    "Les repas au restaurant dépendent de la région : les plats et boissons populaires coûtent environ CLP 5 000 à 15 000 dans la vallée centrale, un plat principal CLP 12 000 à 20 000 dans le nord, des plats CLP 10 000 à 25 000 dans le sud et CLP 25 000 à 50 000 ou plus à Rapa Nui, où la logistique de l'île fait monter tous les prix.",
+    "Pour un voyage entier, notre [guide du coût du voyage](chile/chile-trip-cost) chiffre dix jours à Santiago et dans l'Atacama pour deux personnes partageant une chambre : environ CLP 89 000 par personne et par jour en petit budget, CLP 125 000 en gamme moyenne et CLP 297 000 en confort, chambre comprise, ou CLP 64 000, 84 000 et 98 000 sans la chambre. Les vols internationaux sont en plus ; le vol intérieur pour Calama est compris."
+   ]
+  },
+  {
+   "title": "Pourboire : les 10 % suggérés",
+   "paragraphs": [
+    "Au Chili, le pourboire est imprimé sur l'addition. Selon la loi 20.729 de 2014, tous les restaurants, bars, pubs, cafés et établissements semblables avec service à table doivent suggérer un pourboire d'au moins 10 % sur chaque addition, inscrit sous forme de montant exact sur un document distinct du reçu fiscal (la boleta). Le client le paie, sauf s'il dit qu'il ne le souhaite pas.",
+    "Cherchez donc le montant suggéré sur l'addition avant d'ajouter quoi que ce soit. Il est facultatif en droit : pour ne pas le laisser, dites-le au moment de payer."
+   ]
+  },
+  {
+   "title": "Arnaques, fraude à la carte et où les signaler",
+   "paragraphs": [
+    "La fraude à la carte, la fraude aux distributeurs et les arnaques téléphoniques sont courantes au Chili, tout comme les vols par diversion dans lesquels on renverse un liquide sur la victime. Ne répondez jamais à un SMS d'un numéro inconnu et n'ouvrez pas ses liens.",
+    "L'arnaque la plus coûteuse vise les voyageurs à l'aéroport de Santiago, où des chauffeurs sans licence ont facturé CLP 5 000 000 au lieu de CLP 50 000 sur des terminaux de paiement dont l'écran était illisible. Payez un taxi officiel à un comptoir à l'intérieur du terminal, comme l'explique le [guide des transports](chile/transport-chile), et partout ailleurs lisez le montant à l'écran, zéros compris, avant de présenter votre carte ou de saisir votre code PIN.",
+    "Signalez une carte volée ou un vol aux Carabineros, la police nationale, au 133 ou au commissariat le plus proche ; la PDI, au 134, s'occupe des fraudes."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Quelle est la monnaie du Chili ?",
-   "a": "Le peso chilien, abrégé CLP."
+   "q": "Puis-je payer en dollars américains au Chili ?",
+   "a": "En général non : les achats en dollars ne sont possibles que dans certaines boutiques de Santiago, même si les dollars se changent facilement dans les banques et les bureaux de change officiels. L'exception qui rapporte est votre hôtel : un hôtel enregistré ne facture pas la TVA de 19 % sur une chambre payée en devise étrangère par un touriste étranger qui présente la TUM."
   },
   {
-   "q": "À quoi me sert le taux observé du dollar ?",
-   "a": "Il sert de repère de comparaison. Votre banque ou votre bureau de change fixe les conditions de la transaction."
+   "q": "Les cartes sont-elles acceptées partout au Chili ?",
+   "a": "Presque. Vous pouvez payer sans espèces presque partout, sauf là où il n'y a pas de signal mobile, mais certains petits restaurants et boutiques hors de Santiago peuvent ne pas accepter les cartes de crédit. Le métro de Santiago accepte les cartes Visa et Mastercard sans contact, y compris étrangères."
   },
   {
-   "q": "Le bus de l’aéroport est-il compris dans un titre de métro ?",
-   "a": "Centropuerto publie son propre billet. Les déplacements urbains utilisent le système tarifaire de Red."
+   "q": "Que signifie $12.000 sur une étiquette de prix chilienne ?",
+   "a": "Douze mille pesos chiliens, CLP 12 000 : le signe dollar représente les pesos et le point sépare les milliers. Au taux du 1er décembre 2026, cela fait environ 11,59 USD."
   },
   {
-   "q": "Où retirer de l’argent ?",
-   "a": "Préférez un distributeur situé à l’intérieur d’une banque ou d’un commerce ouvert et cachez votre code PIN."
+   "q": "Les distributeurs du Chili acceptent-ils les cartes étrangères ?",
+   "a": "Oui : la plupart des distributeurs délivrent des pesos avec une carte de crédit ou de débit étrangère. Choisissez-en un dans une banque ou une boutique, pendant les heures d'ouverture."
+  },
+  {
+   "q": "Combien laisser en pourboire dans un restaurant chilien ?",
+   "a": "L'addition suggère au moins 10 %, puisque la loi oblige les restaurants, bars et cafés à le faire. Vous le payez, sauf si vous dites que vous ne le souhaitez pas."
+  },
+  {
+   "q": "De combien d'argent ai-je besoin par jour au Chili ?",
+   "a": "Sur notre itinéraire de dix jours à Santiago et dans l'Atacama, environ CLP 89 000 par personne et par jour en petit budget, CLP 125 000 en gamme moyenne et CLP 297 000 en confort, avec une chambre partagée et le vol intérieur. Le [guide du coût du voyage](chile/chile-trip-cost) les détaille."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Banco Central de Chile · Série de référence observée du marché peso–dollar",
-   "supports": "Série de référence observée du marché peso–dollar."
+   "label": "Banque centrale du Chili · Indicateurs quotidiens",
+   "supports": "Dollar observé 1 034,97 CLP et euro 1 125,21 CLP pour le 1er décembre 2026 (chiffres tels qu'utilisés dans le guide du coût du voyage)."
   },
   {
-   "label": "Chile Travel · Monnaie officielle et différence entre un taux de référence et une cotation au guichet",
-   "supports": "Monnaie officielle et différence entre un taux de référence et une cotation au guichet."
+   "label": "Banque centrale du Chili · Devises étrangères en pesos",
+   "supports": "Livre sterling à 1 348,32 CLP dans la liste quotidienne des devises étrangères."
   },
   {
-   "label": "Centropuerto · Arrêts du bus de l’aéroport",
-   "supports": "Arrêts du bus de l’aéroport, fréquence, estimations de durée par sens et prix des billets ouverts."
+   "label": "Chile Travel · Monnaie et coûts",
+   "supports": "Peso chilien (CLP) ; billets de 1 000, 2 000, 5 000, 10 000 et 20 000 ; pièces de 10, 50, 100 et 500 ; les bureaux de change et les boutiques peuvent appliquer un taux différent de la référence de la Banque centrale."
   },
   {
-   "label": "Red Movilidad · Prix du bus pour adulte et du métro/Tren Nos selon l’heure, et règles de correspondance tarifaire",
-   "supports": "Prix du bus pour adulte et du métro/Tren Nos selon l’heure, et règles de correspondance tarifaire."
+   "label": "Ascensores de Valparaíso · El Peral",
+   "supports": "Tarif $200, les touristes étrangers paient $1.000 le trajet."
   },
   {
-   "label": "Office fédéral allemand des Affaires étrangères · Sécurité des cartes et des distributeurs",
-   "supports": "Sécurité des cartes et des distributeurs, criminalité et risques signalés de mines."
+   "label": "Office fédéral allemand des Affaires étrangères · Conseils aux voyageurs pour le Chili et sécurité",
+   "supports": "Paiement sans espèces presque partout sauf dans les zones sans signal mobile ; cartes de crédit limitées seulement dans les petits établissements ; espèces à la plupart des distributeurs avec une carte de crédit ou de débit ; n'utiliser les distributeurs que pendant les heures d'ouverture ; n'emporter que les espèces nécessaires à la journée et pas de grosses sommes ; fraude à la carte, arnaques téléphoniques et ruses de diversion courantes ; niveau de prix relativement élevé ; espèces de plus de USD 10 000 déclarées à la douane."
   },
   {
-   "label": "Gouvernement du Canada · Niveau de risque national",
-   "supports": "Niveau de risque national, sécurité régionale, argent, transports et risques environnementaux."
+   "label": "Gouvernement du Canada · Conseils aux voyageurs pour le Chili",
+   "supports": "Certains petits restaurants et magasins hors de Santiago peuvent ne pas accepter les cartes de crédit ; dollars américains facilement changés dans les banques et les bureaux de change officiels, achats en dollars seulement dans certains magasins de Santiago ; fraude à la carte et aux distributeurs ; distributeurs dans des lieux publics ou à l'intérieur d'une banque ou d'un commerce ; vérifier le montant sur le lecteur de carte ; éviter les lecteurs de carte irréguliers ; arnaques téléphoniques fréquentes. La carte de touriste doit être conservée et présentée à l'immigration au départ. Ne jamais répondre aux SMS de numéros inconnus ni cliquer sur leurs liens."
   },
   {
-   "label": "Servicio de Impuestos Internos · Exonération de TVA pour l’hébergement des touristes étrangers",
-   "supports": "Conditions dans lesquelles les hôtels enregistrés traitent l’hébergement payé en devise étrangère par des touristes étrangers non résidents comme une exportation exonérée de TVA."
+   "label": "France Diplomatie · Conseils de sécurité pour le Chili",
+   "supports": "Laisser cartes, espèces, papiers d'identité et billets dans le coffre de l'hôtel ; ne jamais perdre sa carte bancaire de vue dans les restaurants et les petites boutiques ; vigilance particulière en sortant des bureaux de change et des distributeurs."
   },
   {
-   "label": "Red Movilidad · Cartes sans contact pour les tarifs ferroviaires adulte",
-   "supports": "Paiement par Visa ou Mastercard dans le métro de Santiago et sur Tren Nos, y compris avec des cartes émises à l’étranger."
+   "label": "FCDO britannique · Sûreté et sécurité",
+   "supports": "Les agresseurs ciblent les personnes qui portent de grosses sommes, par exemple en sortant des distributeurs ou des bureaux de change ; chauffeurs de taxi sans licence à l'aéroport facturant CLP 5 000 000 au lieu de CLP 50 000 sur des terminaux de paiement illisibles ; payer aux guichets officiels de taxi."
+  },
+  {
+   "label": "Red Movilidad · Tarifs",
+   "supports": "Tarifs du métro de CLP 735, 815 et 895 selon la tranche horaire ; bus avec une carte bip! ou un code QR de l'appli Red."
+  },
+  {
+   "label": "Red Movilidad · Cartes sans contact dans le métro",
+   "supports": "Paiement sans contact Visa et Mastercard aux portiques du Metro et de Tren Nos, y compris les cartes émises à l'étranger."
+  },
+  {
+   "label": "Red Movilidad · Carte bip!",
+   "supports": "Cartes bip! vendues et rechargées aux guichets du métro."
+  },
+  {
+   "label": "Centropuerto · Horaires et tarifs du bus de l'aéroport",
+   "supports": "CLP 2 500 l'aller simple et CLP 4 300 l'aller-retour."
+  },
+  {
+   "label": "Service national des douanes · Voyageurs",
+   "supports": "Déclaration des espèces ou valeurs de plus de USD 10 000 à l'entrée ou à la sortie du Chili."
+  },
+  {
+   "label": "CONAF · Parc national Torres del Paine",
+   "supports": "Signal de téléphone mobile uniquement à Villa Monzino (Movistar) ; téléphone fixe public à Villa Monzino."
+  },
+  {
+   "label": "Turisur · Tarifs et taxes de Puerto Pañuelo",
+   "supports": "Entrée du parc national Nahuel Huapi ARS 35 000 pour les étrangers ; taxe d'embarquement ARS 7 600 ; les deux ne se paient qu'à Puerto Pañuelo."
+  },
+  {
+   "label": "SII · TVA et services hôteliers pour les touristes étrangers",
+   "supports": "Les hôtels qui reçoivent des devises étrangères pour des services rendus à des touristes étrangers sans domicile ni résidence au Chili peuvent les traiter comme des exportations, exonérées de TVA."
+  },
+  {
+   "label": "Hostal Forestal (Santiago) · Comment un hôtel applique l'exonération de TVA",
+   "supports": "Les touristes étrangers qui paient en dollars sont exonérés de la TVA de 19 % ; uniquement pour les étrangers non résidents au Chili, sur présentation de la Tarjeta Única Migratoria (TUM)."
+  },
+  {
+   "label": "SERMIG · Séjour temporaire et TUM délivrée par la PDI",
+   "supports": "La Tarjeta Única Migratoria (TUM) est remise par la Policía de Investigaciones (PDI) à l'entrée et indique la durée de séjour autorisée."
+  },
+  {
+   "label": "PDI via ChileAtiende · Duplicata de la carte de touriste",
+   "supports": "Duplicata gratuit de la carte de touriste demandé en ligne."
+  },
+  {
+   "label": "FlixBus Chile · Santiago – Valparaíso",
+   "supports": "À partir de CLP 3 999 l'aller simple (5 décembre 2026)."
+  },
+  {
+   "label": "Museo Chileno de Arte Precolombino · Billets",
+   "supports": "Touristes étrangers CLP 12 000."
+  },
+  {
+   "label": "Sky Costanera · Tarifs",
+   "supports": "Adulte (13 ans et plus) CLP 25 000 ; tarif du coucher de soleil CLP 30 000."
+  },
+  {
+   "label": "SKY Airline · Santiago – Calama",
+   "supports": "Aller-retour au tarif Basic CLP 83 980 du 16 au 20 décembre 2026 (2 décembre 2026), le tarif qu'utilise notre guide du coût du voyage."
+  },
+  {
+   "label": "Transfer Pampa · Transferts Calama – San Pedro",
+   "supports": "CLP 17 900 l'aller simple et CLP 34 000 l'aller-retour par personne."
+  },
+  {
+   "label": "Sincro Atacama · Excursion à la Valle de la Luna",
+   "supports": "Excursion CLP 40 000 plus CLP 10 800 d'entrée perçus avec l'excursion."
+  },
+  {
+   "label": "Boutique de billets du parc national de Rapa Nui (tur.com) · Prix pour les étrangers",
+   "supports": "Billet adulte étranger CLP 95 000 dans les données de la page."
+  },
+  {
+   "label": "Entel Chile · Offres prépayées",
+   "supports": "10 Go et 250 minutes pour CLP 5 000."
+  },
+  {
+   "label": "Chile Travel · Cuisine typique par région",
+   "supports": "Prix estimés : plats principaux du nord CLP 12 000 à CLP 20 000 ; plats et boissons populaires de la vallée centrale CLP 5 000 à CLP 15 000 ; plats du sud CLP 10 000 à CLP 25 000 ; plats de Rapa Nui CLP 25 000 à CLP 50 000 et plus à cause de la logistique de l'île."
+  },
+  {
+   "label": "Dirección del Trabajo · Pourboires dans les restaurants",
+   "supports": "Loi 20.729 du 4 mars 2014 : les établissements servis par des serveurs (restaurants, pubs, bars, cafés, discothèques, fondas et assimilés) doivent suggérer un pourboire d'au moins 10 % sur chaque addition, sous forme de montant précis sur un document distinct du reçu fiscal ; le client le paie, sauf s'il déclare le contraire."
+  },
+  {
+   "label": "Chile Travel · Précautions de sécurité",
+   "supports": "133 pour les Carabineros de Chile en cas d'urgence dans un lieu public, ou le commissariat le plus proche ; 134 pour la PDI, pour les fraudes et autres délits spécifiques."
+  },
+  {
+   "label": "Chile Travel · Itinéraire des funiculaires de Valparaíso",
+   "supports": "Apporter des espèces pour payer les funiculaires, car beaucoup n'acceptent pas les cartes."
+  },
+  {
+   "label": "Funicular Santiago · Paiement",
+   "supports": "Billets en ligne par carte de crédit ou de débit, ou au guichet par carte de crédit, carte de débit ou espèces en pesos chiliens."
+  },
+  {
+   "label": "Naviera Cruz del Sur · Traversée Pargua–Chacao",
+   "supports": "Moyens de paiement : espèces et cartes."
+  },
+  {
+   "label": "Mahinatur · Location de voitures à Rapa Nui",
+   "supports": "Paiement par Webpay, PayPal ou virement électronique ; billet du parc nécessaire pour entrer dans le parc national."
   }
  ],
  "airport": {
   "name": "Aéroport international Arturo Merino Benítez",
-  "onward": "Centropuerto relie l’aéroport à Pajaritos et à República."
+  "onward": "Centropuerto relie l'aéroport à Pajaritos et à República."
  },
  "photos": {
   "money-chile-1": {
@@ -108,23 +263,23 @@
    "caption": "La façade à arcades du Mercado Central de Santiago."
   },
   "money-chile-2": {
-   "alt": "Quais de la station de métro Villa Frei à Santiago",
-   "caption": "Quais de la station de métro Villa Frei à Santiago."
+   "alt": "Les quais de la station de métro Villa Frei à Santiago",
+   "caption": "Les quais de la station de métro Villa Frei à Santiago."
   },
   "money-chile-3": {
-   "alt": "Une maison d’angle sur le Cerro Alegre à Valparaíso",
-   "caption": "Une maison d’angle sur le Cerro Alegre à Valparaíso."
+   "alt": "Une maison d'angle sur Cerro Alegre à Valparaíso",
+   "caption": "Une maison d'angle sur Cerro Alegre à Valparaíso."
   },
   "money-chile-4": {
-   "alt": "Bateaux au bord de l’eau à Angelmó, Puerto Montt",
-   "caption": "Bateaux au bord de l’eau à Angelmó, Puerto Montt."
+   "alt": "Des bateaux au bord de l'eau à Angelmó, Puerto Montt",
+   "caption": "Des bateaux au bord de l'eau à Angelmó, Puerto Montt."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
