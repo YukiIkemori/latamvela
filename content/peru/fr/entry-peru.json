@@ -1,119 +1,266 @@
 {
  "lang": "fr",
  "source": "entry-peru",
- "sourceModifiedAt": "2026-11-29",
+ "sourceModifiedAt": "2026-12-02",
  "name": "Entrer au Pérou",
  "province": "Lima",
- "title": "Entrer au Pérou : exemption de visa, validité du passeport et frontières",
- "description": "Lisez le tableau péruvien des passeports par nationalité, calculez la durée de séjour et sachez quelle preuve garder à l’arrivée en avion ou à la frontière terrestre.",
- "searchIntent": "Lisez le tableau péruvien des passeports par nationalité, calculez la durée de séjour et sachez quelle preuve garder à l’arrivée en avion ou à la frontière terrestre.",
- "intro": "Un vol pour Lima et un passage de frontière en bus ne laissent pas la même trace de votre arrivée. Dans les deux cas, elle compte au départ. Avant de réserver, consultez la colonne tourisme correspondant au passeport que vous utiliserez et la note associée au nombre de jours.",
- "answer": "Si vous entrez au Pérou avec un passeport étranger, il doit rester valable au moins six mois à compter de votre arrivée. L’obligation de visa touristique dépend de votre nationalité. Dans un aéroport international, vérifiez la durée de séjour accordée dans votre dossier numérique d’immigration. À une frontière terrestre, faites apposer le tampon d’entrée avant de quitter le poste de contrôle.",
- "duration": "Avant l’achat du billet, puis à l’arrivée et avant l’expiration du séjour autorisé",
- "base": "Arrivées internationales à Lima ou poste-frontière terrestre autorisé",
- "season": "Ces règles s’appliquent aux entrées touristiques toute l’année.",
+ "title": "Entrer au Pérou : visa, validité du passeport et frontières terrestres",
+ "description": "Qui entre au Pérou sans visa et pour combien de temps, la TAM virtuelle qui remplace le tampon, la douane de Lima, les frontières terrestres et les interdits.",
+ "searchIntent": "Lire le tableau des passeports du Pérou par nationalité, compter la durée de séjour autorisée et savoir quel justificatif conserver à l’arrivée par avion ou à un passage terrestre.",
+ "intro": "La plupart des visiteurs atterrissent à l’aéroport international Jorge Chávez, à Lima, sans visa et repartent sans un seul tampon dans le passeport. Deux points passent donc facilement inaperçus : le nombre de jours que l’agent d’immigration vous a réellement accordés, et ce qui doit figurer sur la déclaration en douane. Ce guide explique qui peut venir sans visa et pour combien de temps, l’arrivée à l’aéroport de Lima, la carte andine de migration virtuelle (TAM) qui remplace le tampon, ce que la douane et les inspecteurs agricoles laissent entrer, les passages terrestres depuis le Chili, la Bolivie et l’Équateur, et ce que vous ne pouvez pas rapporter chez vous.",
+ "answer": "Les titulaires d’un passeport britannique, irlandais, d’un pays de l’UE, américain, canadien, australien ou néo-zélandais n’ont pas besoin de visa pour un séjour touristique, et le passeport doit être valable au moins six mois à compter du jour de votre arrivée. Le ministère péruvien des Affaires étrangères indique 90 jours pour tous, comptés différemment selon le passeport. L’agent fixe la durée de séjour que vous obtenez réellement, et les aéroports ne tamponnent plus les passeports : téléchargez donc votre TAM virtuelle sur le site de Migraciones après l’atterrissage et notez le dernier jour. Chaque jour de dépassement coûte 0,1 % de l’unité fiscale du Pérou, soit S/5,50 à la valeur de 2026, à payer à la sortie. À une frontière terrestre, faites tamponner votre entrée avant de poursuivre. Déclarez les espèces au-delà de US$10 000 (vous ne pouvez pas en transporter plus de US$30 000 à l’entrée ou à la sortie) et laissez chez vous le jambon et les autres produits à base de porc : le Pérou les interdit.",
+ "duration": "Avant de réserver, à l’arrivée, et de nouveau avant la fin du séjour accordé",
+ "base": "Aéroport international Jorge Chávez à Lima, ou un poste-frontière terrestre officiel",
+ "season": "Valable toute l’année pour l’entrée touristique.",
  "keywords": [
   "Entrer au Pérou",
-  "Voyage au Pérou",
-  "formalités d’entrée Pérou"
+  "voyage au Pérou",
+  "entrée Pérou"
  ],
  "sections": [
   {
-   "title": "Lisez la note correspondant à votre passeport",
+   "title": "Qui peut venir sans visa",
    "paragraphs": [
-    "Le tableau du ministère des Affaires étrangères pour les passeports ordinaires distingue les exemptions de visa pour tourisme, transit et affaires. Les exemples ci-dessous concernent la colonne tourisme. Pour un autre passeport, repérez sa ligne et lisez la note correspondant à sa région.",
-    "| Passeports ordinaires pour un séjour touristique | Durée de séjour sans visa selon le Pérou |\n|---|---|\n| Australie, Brésil, Canada, Irlande, Japon, Nouvelle-Zélande, Royaume-Uni, États-Unis | 90 jours, une étoile |\n| Autriche, Belgique, Tchéquie, Danemark, Finlande, France, Allemagne, Hongrie, Italie, Pays-Bas, Norvège, Pologne, Portugal, Roumanie, Espagne, Suède, Suisse | 90 jours, trois étoiles |",
-    "Une étoile signifie que les 90 jours peuvent être prolongés une fois pour la même durée dans les 365 jours suivant la première entrée. Trois étoiles signifient 90 jours par période de 180 jours à compter de la première entrée.",
-    "Si la colonne tourisme indique « No », demandez un visa auprès d’un consulat péruvien dans le pays où vous séjournez. Sur la page de demande du ministère des Affaires étrangères, sélectionnez le consulat pour consulter sa liste de pièces. Le consul statue sur chaque demande individuellement."
+    "Le ministère péruvien des Affaires étrangères publie un seul tableau des exemptions de visa pour les passeports ordinaires. Chaque ligne indique un nombre de jours et un code qui détermine la manière de les compter. Pour les passeports que détiennent la plupart des lecteurs de ce guide, la réponse touristique est oui :",
+    "| Passeport ordinaire | Séjour touristique sans visa | Comment les jours se comptent |\n|---|---|---|\n| Royaume-Uni, Irlande, États-Unis, Canada, Australie, Nouvelle-Zélande, Japon | 90 jours (code 90*) | Prolongeable une fois pour la même durée, dans les 365 jours suivant la première entrée |\n| Allemagne, Autriche, Belgique, Danemark, Espagne, Finlande, France, Hongrie, Italie, Norvège, Pays-Bas, Pologne, Portugal, Roumanie, Suède, Suisse, Tchéquie | 90 jours (code 90***) | 90 jours par période de 180 jours à compter de la première entrée |\n| Argentine, Bolivie, Brésil, Chili, Colombie, Équateur, Paraguay, Uruguay | 90 jours (code 90*) | Prolongeable une fois pour la même durée, dans les 365 jours suivant la première entrée |\n| Mexique | 183 jours (code 183**) | Non prolongeable, dans les 365 jours suivant la première entrée |",
+    "Les ressortissants chinois et indiens sont l’exception sur laquelle on pose le plus de questions. Ils n’ont pas besoin de visa touristique s’ils détiennent un visa pour les États-Unis, le Canada, le Royaume-Uni, l’Australie ou un État Schengen avec au moins six mois de validité restants, ou un titre de séjour permanent dans l’un de ces pays ; le séjour est alors de 180 jours, non prolongeable. Les citoyens des pays de la Communauté andine et du Mercosur peuvent entrer avec leur carte nationale d’identité au lieu d’un passeport.",
+    "Là où la colonne touristique indique non, comme pour le Viêt Nam, le Pakistan et le Sri Lanka entre autres, demandez un visa touristique au consulat du Pérou du pays où vous vous trouvez. Chaque consulat fixe sa propre liste de documents, et un dossier complet ne garantit pas l’obtention d’un visa. Un visa touristique autorise jusqu’à 183 jours dans les 12 mois suivant sa délivrance ; l’agent d’immigration fixe malgré tout la durée du séjour à l’arrivée."
    ]
   },
   {
-   "title": "Vérifiez la durée de séjour effectivement accordée",
+   "title": "Combien de temps rester, et comment le vérifier",
    "paragraphs": [
-    "Pour les titulaires d’un passeport de citoyen britannique de plein droit, les autorités britanniques indiquent que la durée habituellement accordée est de 90 jours au maximum sur 180, à compter de la première entrée. Selon ces mêmes autorités, les agents d’immigration peuvent accorder jusqu’à 183 jours sur 365. Le Canada précise aux titulaires d’un passeport canadien ordinaire qu’une visite touristique sans visa doit durer strictement moins de 90 jours par période de 365 jours. Aucun de ces deux pays ne garantit la prolongation mentionnée dans le tableau péruvien.",
-    "Si vous voyagez avec un passeport britannique et prévoyez 100 jours au Pérou, consultez Migraciones au sujet de votre itinéraire avant d’acheter un billet retour non remboursable. À l’arrivée, vérifiez la durée accordée sur la Tarjeta Andina de Migración (TAM) virtuelle de Migraciones. Organisez votre départ en fonction de cette échéance. Chaque jour de dépassement entraîne une amende et les autorités britanniques signalent un risque de placement en détention."
+    "Votre passeport doit être valable au moins six mois à compter du jour de votre arrivée ; s’il l’est moins longtemps, Migraciones, l’autorité d’immigration du Pérou, peut vous refuser l’entrée et vous renvoyer par avion. Le tableau indique un plafond. Migraciones accorde aux touristes jusqu’à 183 jours, et c’est l’agent qui fixe le nombre au guichet. Les conseils britanniques et canadiens comptent de façon plus stricte, jusqu’à 90 jours sur 180 pour le Royaume-Uni et moins de 90 jours sur 365 pour le Canada : lors d’un long voyage, comptez vos jours selon la lecture la plus stricte.",
+    "Le Pérou a cessé de tamponner les passeports sur les vols internationaux en mai 2023. L’agent enregistre désormais votre entrée de façon numérique, et Migraciones délivre une carte andine de migration virtuelle gratuite (Tarjeta Andina de Migración, TAM). Recherchez votre numéro de passeport sur le site de Migraciones, en lettres et chiffres uniquement, et téléchargez la carte : elle indique la date, l’heure et le poste de votre entrée ainsi que le nombre de jours accordés. Gardez-la sur votre téléphone avec le passeport comme preuve d’entrée régulière.",
+    "Si vous avez besoin de plus de temps, adressez-vous à Migraciones avant la fin du séjour accordé. Le code 90* autorise une prolongation de même durée dans les 365 jours suivant la première entrée ; le code 90***, pour les passeports de l’UE, de la Norvège et de la Suisse, ne prévoit aucune prolongation dans le tableau. Le dépassement coûte une amende de 0,1 % de l’UIT, l’unité fiscale du Pérou, par jour supplémentaire : S/5,50 par jour à la valeur de 2026, soit S/5 500, à payer à la sortie. Le Canada qualifie le dépassement d’infraction pénale, le Royaume-Uni indique que vous pourriez être placé en détention, et Migraciones peut vous ordonner de quitter le pays ou vous expulser."
    ]
   },
   {
-   "title": "À la frontière terrestre, repartez avec le tampon",
+   "title": "À l’atterrissage à Jorge Chávez : immigration, bagages et sortie",
    "paragraphs": [
-    "À une frontière terrestre, rendez-vous au contrôle de l’immigration et faites tamponner votre passeport. Si vous avez quitté le poste-frontière sans tampon, demandez en ligne la régularisation de votre entrée. Les autorités britanniques indiquent qu’il faut fournir les données du passeport, une preuve d’entrée telle qu’un billet de bus à votre nom et un tampon de sortie du pays précédent. Sans ces éléments, elles précisent que vous devez demander en personne à Lima une décision de sortie ou d’expulsion, qui pourrait vous interdire de revenir au Pérou pendant plusieurs années. Conservez ces justificatifs jusqu’à votre départ du Pérou."
+    "La plupart des visiteurs arrivent à l’aéroport international Jorge Chávez, à Callao, la ville portuaire de Lima. À l’immigration, les touristes étrangers font la queue aux guichets tenus par des agents : les portiques électroniques du côté des arrivées sont réservés aux Péruviens et aux résidents étrangers munis d’un passeport électronique, et toute personne qui voyage avec des enfants se rend aussi à un guichet. Gardez sur votre téléphone un billet de retour ou de continuation, votre première réservation et un justificatif de moyens financiers : les agents peuvent les demander.",
+    "Après la salle des bagages vient la douane. Si vous n’avez que des marchandises en franchise (listées ci-dessous) et pas plus de US$10 000 en espèces, vous sortez sans rien remplir. Sinon, remplissez la déclaration numérique de bagages de la SUNAT (Declaración Jurada de Equipaje) dans l’application Bienvenido al Perú avant le contrôle douanier, et portez la viande, le fromage ou tout autre produit d’origine animale au bureau agricole du SENASA, dans le hall des arrivées.",
+    "Vous changez d’avion à Lima entre deux vols internationaux ? Depuis le 7 décembre 2025, une taxe de transfert, la TUUA de transferencia, s’applique, plafonnée à 10,05 USD par passager, fixée par l’OSITRAN, le régulateur des aéroports. Elle n’est pas comprise dans les billets d’avion : payez-la sur la plateforme en ligne de Lima Airport ou aux points de paiement du terminal. Les trajets exclusivement intérieurs en sont exemptés.",
+    "Quittez l’aéroport en taxi depuis les comptoirs officiels du hall des arrivées, avec un transfert organisé par votre hôtel ou avec le bus Airport Express Lima jusqu’à Miraflores (S/20 pour un voyageur seul, S/15 chacun à partir de deux) ; le Royaume-Uni met en garde contre les faux chauffeurs de taxi à l’aéroport. Notre [guide des transports](peru/transport-peru) décrit le trajet jusqu’en ville."
    ]
   },
   {
-   "title": "Distinguez l’argent des marchandises dans votre déclaration",
+   "title": "Ce que la douane laisse entrer en franchise",
    "paragraphs": [
-    "À l’arrivée, déclarez les espèces ou instruments négociables concernés si leur valeur dépasse l’équivalent de 10 000 USD. Il est interdit d’introduire plus de l’équivalent de 30 000 USD. À exactement 30 000 USD, la déclaration est obligatoire. Déclarez les produits végétaux et animaux, notamment la viande, les saucisses et les œufs, avant le contrôle douanier. Les fruits frais et les plantes nécessitent une autorisation préalable du SENASA. La terre est interdite."
+    "Les vêtements, articles de toilette, médicaments et livres pour votre usage personnel n’exigent aucune déclaration, et la SUNAT laisse entrer en franchise, par voyageur et par voyage, les articles suivants :",
+    "| Article | Franchise autorisée |\n|---|---|\n| Ordinateur portable | 1 (voyageurs de plus de 7 ans) |\n| Téléphones mobiles | 2 pour les adultes ; 1 pour les enfants de plus de 7 ans |\n| Appareils photo | 2 |\n| Tablette ou agenda électronique | 1 |\n| Disques durs externes | 2 |\n| Clés USB | 4 |\n| Boissons alcoolisées (adultes uniquement) | 3 litres |\n| Cigarettes (adultes uniquement) | 20 paquets |\n| Cigares ou tabac en vrac (adultes uniquement) | 50 cigares ou 250 g |\n| Autres marchandises et cadeaux, non destinés à la vente | Jusqu’à US$500 au total |",
+    "Les marchandises qui dépassent cette liste doivent être déclarées. Jusqu’à US$1 000, elles paient un forfait de 12 % ; au-delà, les taxes d’importation normales s’appliquent. Les marchandises non déclarées sont saisies, et vous ne les récupérez qu’en payant la taxe plus une amende égale à la moitié de leur valeur en douane. Un visiteur non résident peut apporter du matériel de sport pour un voyage d’aventure sans la caution exigée pour les autres importations temporaires.",
+    "Déclarez les espèces et les titres au porteur, tels que les chèques de voyage et les chèques au porteur, lorsqu’ils dépassent au total US$10 000 ou l’équivalent dans d’autres devises. Vous ne pouvez pas transporter plus de US$30 000 à l’entrée ou à la sortie du Pérou ; les sommes plus importantes doivent passer par une banque ou une autre société financière réglementée. Les espèces non déclarées sont retenues, avec une pénalité de 30 % du montant, et les mêmes limites s’appliquent à la sortie."
    ]
   },
   {
-   "title": "Vérifiez aussi les règles à la frontière suivante",
+   "title": "Aliments, plantes et tout ce qui a poussé",
    "paragraphs": [
-    "À la sortie du Pérou, transporter sans autorisation des objets artisanaux fabriqués à partir de parties d’animaux sauvages, comme des plumes de condor, ou des objets archéologiques vous expose à des poursuites. Si vous rentrez en Grande-Bretagne, laissez au Pérou les feuilles de coca et le thé de coca : leur importation au Royaume-Uni est illégale. Pour toute autre destination, consultez ses propres règles douanières. Les formalités sanitaires d’entrée varient aussi selon votre prochaine destination et les régions que vous avez traversées."
+    "Le Pérou protège ses exploitations par des règles strictes sur les aliments dans les bagages, appliquées par le SENASA, le service de santé agricole. Jusqu’à 1 kg de chacun de ces produits peut entrer : herbes séchées industriellement, fruits et légumes, épices moulues, céréales et farine. Les fruits et fleurs frais, les produits séchés naturellement, le bois, les plantes et les insectes vivants exigent une autorisation préalable du SENASA, qu’un visiteur obtient rarement, et la terre ne peut pas entrer du tout.",
+    "Tout produit d’origine animale doit être déclaré. Emballés et étiquetés, vous pouvez apporter jusqu’à 5 kg de produits laitiers pasteurisés ou un seul fromage d’au plus 10 kg, jusqu’à 10 kg de charcuteries, jusqu’à 2 kg de plats cuisinés en conserve et jusqu’à 1 kg de miel. Aucun produit à base de porc, de quelque sorte que ce soit, ne peut entrer, une interdiction destinée à tenir la peste porcine africaine à l’écart : le jambon, le salami et le chorizo restent donc chez vous. Terminez le repas servi en vol à bord : le SENASA confisque la nourriture des compagnies aériennes sortie de l’avion."
+   ]
+  },
+  {
+   "title": "Passer une frontière terrestre, poste par poste",
+   "paragraphs": [
+    "Les frontières terrestres tamponnent encore les passeports, et chaque passage, à l’entrée comme à la sortie, se fait par un poste de contrôle officiel : une sortie qui n’a pas été enregistrée peut ne plus pouvoir l’être par la suite. Vérifiez ensuite chaque passage dans la consultation de la TAM. Si votre entrée n’a jamais été enregistrée, déposez une demande en ligne auprès de Migraciones pour la régulariser, avec une copie de votre billet de bus ou un autre justificatif de voyage et le reçu des S/35 de frais payés à la Banco de la Nación (code 07562) ; l’attestation arrive par courriel après 10 jours ouvrés. Sans justificatif, le Royaume-Uni indique que vous pourriez avoir besoin d’un ordre de sortie ou d’expulsion à Lima, qui peut vous interdire le Pérou pendant des années.",
+    "Depuis le Chili, le passage se fait d’Arica à Tacna, à 65 km et environ 1 h 30 par la route, sur la Ruta 5 du Chili. Le Chili enregistre votre sortie au complexe de Chacalluta et le Pérou enregistre votre entrée au complexe de Santa Rosa, du côté de Tacna. Vérifiez leurs horaires avant un passage de nuit.",
+    "Depuis la Bolivie, deux passages comptent. Le poste de Kasani, dans le district de Yunguyo, relie le Pérou à Copacabana, sur le lac Titicaca ; Yunguyo est à 128 km de Puno, soit environ 2 h 30 par la route. Desaguadero, au sud du lac, est le principal passage avec la Bolivie, avec cinq guichets d’immigration et deux autres en préparation.",
+    "Depuis l’Équateur, la route côtière franchit le pont international de Huaquillas à Aguas Verdes, à 27 km et environ 30 minutes au nord de Tumbes ; Machala, du côté équatorien, est à 97 km et environ 1 h 30 de Tumbes. Le contrôle péruvien se trouve au centre binational CEBAF Tumbes, ouvert 24 heures sur 24 ; Macará, Zapotillo et Lalamor sont les postes de contrôle de l’intérieur. Ne passez que par un poste de contrôle officiel : d’autres tronçons de cette frontière peuvent encore contenir des mines terrestres, et de faux chauffeurs de taxi ont dévalisé des touristes ici. L’Équateur demande aux voyageurs qui entrent depuis le Pérou par voie terrestre ou fluviale un extrait de casier judiciaire apostillé couvrant les cinq dernières années, avec une traduction en espagnol ; les mineurs qui voyagent avec leur famille en sont généralement dispensés.",
+    "Du côté colombien, le Royaume-Uni déconseille tout voyage non essentiel dans les 20 km au sud du río Putumayo, sauf sur l’Amazone et autour de la triple frontière. Les manifestations au Pérou peuvent fermer des routes et suspendre l’immigration aux frontières terrestres sans préavis : prévoyez donc un jour de marge avant un vol de continuation au départ de la Bolivie ou du Chili."
+   ]
+  },
+  {
+   "title": "Au Pérou, le passeport vous suit partout",
+   "paragraphs": [
+    "Gardez votre passeport, ou au moins une pièce d’identité, sur vous en permanence : la police peut le demander et peut vous conduire au poste de police le plus proche si vous ne pouvez pas le présenter. Les vols intérieurs, y compris les avions légers au-dessus des lignes de Nazca, le contrôlent comme les vols internationaux : emportez-le donc à chaque enregistrement et gardez-le sur vous dans les bus.",
+    "Le numéro de passeport vous suit aussi jusqu’au Machu Picchu. Les billets d’entrée sont vendus au nom du visiteur et avec son numéro de passeport, le passeport original est présenté à l’entrée, et seule une erreur de frappe évidente dans le numéro de passeport peut être corrigée, une seule fois ; la date et le nom ne peuvent pas être modifiés. Inca Rail demande lui aussi le passeport ou la pièce d’identité en plus du billet à l’embarquement. Le [guide du Machu Picchu](peru/machu-picchu) explique les circuits et l’entrée à horaire fixe.",
+    "Si le passeport est perdu ou volé, votre consulat délivre un nouveau passeport ou un document de voyage d’urgence ; certaines compagnies aériennes et certaines compagnies de bus ne transportent pas un passager qui ne possède qu’un récépissé de déclaration de police."
+   ]
+  },
+  {
+   "title": "Règles sanitaires à la frontière",
+   "paragraphs": [
+    "Le Pérou ne demande aucun certificat de fièvre jaune à l’arrivée, mais votre itinéraire peut tout de même justifier le vaccin. Les Centers for Disease Control and Prevention (CDC) des États-Unis le recommandent aux voyageurs de neuf mois ou plus qui se rendent en dessous de 2 300 m d’altitude dans dix régions, dont Loreto, Madre de Dios, Cusco et Puno, et dans certaines parties de sept autres, mais pas pour les séjours limités à Lima, à la ville de Cusco, au chemin de l’Inca et au Machu Picchu. Une extension en jungle change cet avis : consultez donc un centre de médecine des voyages bien avant votre départ ; notre [guide santé et sécurité](peru/health-and-safety-peru) traite du mal des montagnes."
+   ]
+  },
+  {
+   "title": "Quitter le Pérou : les portiques et ce qui doit rester sur place",
+   "paragraphs": [
+    "Les adultes munis d’un passeport électronique qui sont entrés par Jorge Chávez peuvent utiliser les portiques électroniques de départ après s’être préenregistrés sur le site ou l’application MigraCheck de Migraciones, dans les 48 heures précédant le vol ; le formulaire demande votre numéro de vol, votre prochaine destination et le motif du voyage. Tous les autres passent par un guichet tenu par un agent. Les enfants au statut touristique n’ont normalement besoin d’aucune autorisation de voyage, mais ceux qui vivent au Pérou doivent présenter une autorisation notariée de chaque parent qui ne voyage pas avec eux.",
+    "Certains souvenirs ne peuvent pas quitter le pays. Le Royaume-Uni avertit que vous pouvez être arrêté et poursuivi pour avoir transporté des objets d’artisanat fabriqués avec des plumes de condor ou d’autres oiseaux sauvages, de la carapace de tortue, des peaux d’animaux, des os ou des insectes et animaux marins conservés ; leur vente est illégale, mais on en trouve sur les marchés touristiques de Cusco et d’Iquitos. Les objets archéologiques ne peuvent pas quitter le Pérou sans autorisation. Les feuilles de coca et le thé de coca se vendent partout dans les Andes, mais il est illégal de les introduire au Royaume-Uni : finissez donc le thé au Pérou, et vérifiez les règles de votre prochain pays pour tout autre achat."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Quels justificatifs peut-on me demander à l’arrivée ?",
-   "a": "Selon le Canada, les douaniers peuvent demander aux voyageurs canadiens un billet de retour ou de continuation, une preuve d’hébergement et des justificatifs de ressources pour le séjour."
+   "q": "Ai-je besoin d’un visa pour le Pérou avec un passeport britannique, américain ou de l’UE ?",
+   "a": "Non. Les titulaires d’un passeport britannique, irlandais, américain, canadien, australien, néo-zélandais ou d’un pays de l’UE peuvent venir en touristes sans visa, avec un passeport valable au moins six mois à compter de l’arrivée. Le tableau du ministère des Affaires étrangères indique 90 jours ; l’agent fixe la durée réelle du séjour, que votre TAM virtuelle indique."
   },
   {
-   "q": "Un dossier complet garantit-il l’obtention du visa touristique ?",
-   "a": "Non. Le consul peut demander des pièces complémentaires. En cas de refus, les frais de dossier ne sont pas remboursés."
+   "q": "Mon passeport sera-t-il tamponné à l’aéroport de Lima ?",
+   "a": "Non. Les arrivées et les départs par avion sont enregistrés numériquement ; téléchargez la TAM virtuelle sur le site de Migraciones pour voir votre date d’entrée et les jours accordés. Les frontières terrestres tamponnent encore les passeports."
   },
   {
-   "q": "Que contient le dossier enregistré à l’aéroport ?",
-   "a": "La TAM virtuelle indique la durée de séjour autorisée et atteste de votre entrée régulière. Téléchargez-en une copie lorsque vous avez encore les renseignements relatifs à votre arrivée sous la main."
+   "q": "Que se passe-t-il si je reste plus longtemps que prévu ?",
+   "a": "Vous payez à la sortie une amende de 0,1 % de l’UIT par jour supplémentaire, soit S/5,50 par jour à la valeur de 2026. Le Canada qualifie le dépassement d’infraction pénale et le Royaume-Uni indique que vous pourriez être placé en détention : demandez donc une prolongation à Migraciones avant la fin du séjour."
   },
   {
-   "q": "Qui peut confirmer une prolongation du séjour ?",
-   "a": "Renseignez-vous auprès de Migraciones avant la fin de votre séjour autorisé. La procédure applicable dépend de votre nationalité et des conditions de votre admission."
+   "q": "Dois-je remplir un formulaire de douane ?",
+   "a": "Seulement si vous transportez des marchandises au-delà de la franchise, des articles soumis à restrictions comme des aliments, ou plus de US$10 000 en espèces. Utilisez alors la déclaration numérique de bagages de la SUNAT dans l’application Bienvenido al Perú avant la douane."
+  },
+  {
+   "q": "Puis-je apporter de la nourriture au Pérou ?",
+   "a": "En partie. Jusqu’à 1 kg de chacun de ces produits est autorisé : herbes séchées, épices, céréales et fruits secs, ainsi que du fromage emballé, des charcuteries et du miel dans les limites fixées, s’ils sont déclarés. Les produits à base de porc, les fruits frais sans autorisation du SENASA et la terre sont interdits."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Migraciones · Consulter votre TAM virtuelle",
-   "supports": "Service officiel de consultation de la durée de séjour autorisée et du justificatif d’entrée régulière."
+   "label": "Migraciones · consulter votre TAM virtuelle",
+   "supports": "Consultation officielle de la TAM virtuelle : séjour autorisé et preuve d’entrée régulière."
   },
   {
-   "label": "Ministère péruvien des Affaires étrangères · Passeports ordinaires",
-   "supports": "Exemptions touristiques du tableau des passeports ordinaires, dont les règles de décompte 90* et 90*** selon la nationalité."
+   "label": "Ministère péruvien des Affaires étrangères · passeports ordinaires",
+   "supports": "Exemptions touristiques et codes de séjour par nationalité (90*, 90***, 183**, 180**), y compris l’exemption conditionnelle pour les passeports chinois et indiens et les lignes qui exigent un visa."
   },
   {
-   "label": "Migraciones · Documents nécessaires pour entrer au Pérou",
-   "supports": "Durée minimale de validité restante du passeport et visa le cas échéant."
+   "label": "Migraciones · conseils aux touristes étrangers qui arrivent au Pérou",
+   "supports": "Validité du passeport de six mois, refus d’entrée et réembarquement sans elle ; entrée avec la carte d’identité nationale pour les citoyens de la Communauté andine et du Mercosur ; séjours touristiques jusqu’à 183 jours ; amende de 0,1 % de l’UIT par jour de dépassement ; passeports perdus pris en charge par le consulat."
   },
   {
-   "label": "Ministère britannique des Affaires étrangères · Conditions d’entrée au Pérou",
-   "supports": "Validité du passeport britannique, durée habituelle du séjour, enregistrement numérique à l’aéroport, tampon à la frontière terrestre, sanctions pour dépassement de séjour et biens interdits à la sortie du Pérou."
+   "label": "FCDO du Royaume-Uni · Conditions d’entrée au Pérou",
+   "supports": "Validité du passeport de six mois ; octroi habituel de 90 jours sur 180 et maximum de 183 sur 365 ; détention en cas de dépassement ; TAM numérique dans les aéroports ; taxe de transfert de Lima non comprise dans les billets ; tampon d’entrée par voie terrestre ; ordre de sortie ou d’expulsion à Lima et possible interdiction de revenir sans preuve d’entrée ; passeports perdus et déplacements intérieurs ; enfants résidant au Pérou ; franchise pour ordinateur portable et téléphone ; objets fabriqués à partir d’animaux sauvages et objets archéologiques."
   },
   {
-   "label": "SUNAT · Espèces et instruments négociables",
-   "supports": "Les montants supérieurs à l’équivalent de 10 000 USD doivent être déclarés. Il est interdit d’introduire des sommes supérieures à 30 000 USD."
+   "label": "El Peruano · Migraciones sur les étrangers en situation irrégulière (12 mars 2026)",
+   "supports": "La consultation de la TAM est disponible 24 heures sur 24 ; les infractions aux règles migratoires entraînent des amendes, un départ obligatoire ou l’expulsion."
   },
   {
-   "label": "SENASA · Produits végétaux dans les bagages",
-   "supports": "Déclarez les produits végétaux et animaux. L’inspecteur décide de leur admissibilité. L’entrée de terre est interdite."
+   "label": "SUNAT · espèces et instruments négociables",
+   "supports": "Déclaration numérique de bagages dans l’application Bienvenido al Perú ; 12 % sur les marchandises jusqu’à US$1 000 ; marchandises soumises à restrictions ; importation temporaire et matériel de sports d’aventure ; espèces au-delà de US$10 000 à déclarer, au-delà de US$30 000 interdites."
   },
   {
-   "label": "Ministère britannique des Affaires étrangères · Sécurité",
-   "supports": "Vols dans la rue, faux billets, risques liés aux taxis et aux distributeurs, agressions sexuelles et perturbations."
+   "label": "SENASA · produits végétaux dans les bagages",
+   "supports": "Produits végétaux séchés jusqu’à 1 kg ; produits frais, bois et plantes soumis à autorisation préalable ; terre interdite ; produits d’origine animale à déclarer au bureau du SENASA ; limites pour les produits laitiers emballés, les charcuteries, les conserves et le miel ; produits à base de porc interdits ; nourriture des compagnies aériennes confisquée."
   },
   {
-   "label": "Ministère des Affaires étrangères · Demander un visa touristique",
-   "supports": "Consulats péruviens par lieu, examen des demandes et distinction entre la durée maximale du visa et le séjour effectivement accordé."
+   "label": "FCDO du Royaume-Uni · sûreté et sécurité",
+   "supports": "Porter une pièce d’identité ; faux chauffeurs de taxi et faux voyagistes à l’aéroport et comptoirs de taxis officiels ; passeport gardé sur soi dans les trajets en bus ; manifestations suspendant l’immigration aux frontières terrestres ; feuilles de coca et thé de coca illégaux à l’importation au Royaume-Uni."
   },
   {
-   "label": "Gouvernement du Canada · Entrée au Pérou et sortie du pays",
-   "supports": "Conseils aux titulaires d’un passeport canadien sur sa validité, l’exemption touristique et les justificatifs de billet retour, d’hébergement et de ressources que la douane peut demander."
+   "label": "Ministère des Affaires étrangères · demander un visa touristique",
+   "supports": "Visas touristiques au consulat du Pérou du pays où se trouve le demandeur ; examen individuel et documents supplémentaires possibles ; jusqu’à 183 jours dans les 12 mois suivant la délivrance ; séjour fixé par l’autorité d’immigration."
+  },
+  {
+   "label": "Gouvernement du Canada · Entrée et sortie du Pérou",
+   "supports": "Validité de six mois ; séjours touristiques de moins de 90 jours par période de 365 ; billet de retour, hébergement et moyens financiers pouvant être demandés ; pas de tampon dans les aéroports ; tampon d’entrée par voie terrestre ; postes de contrôle officiels et heures d’ouverture ; dépassement de séjour constituant une infraction pénale ; passeport sur les vols intérieurs, y compris à Nazca ; double nationalité ; exigence équatorienne d’un casier judiciaire pour l’entrée par voie terrestre depuis le Pérou ; certificat de fièvre jaune non exigé."
+  },
+  {
+   "label": "Migraciones · télécharger votre TAM virtuelle",
+   "supports": "Fin du tamponnage des passeports sur les vols internationaux (avis lié du 26 mai 2023) ; la TAM virtuelle indique les données personnelles, la date, l’heure et le poste d’entrée ainsi que le séjour autorisé, et prouve l’entrée régulière ; saisir uniquement des lettres et des chiffres."
+  },
+  {
+   "label": "Migraciones · préenregistrement et portiques électroniques au nouveau terminal de Jorge Chávez",
+   "supports": "Préenregistrement MigraCheck dans les 48 heures précédant le vol ; portiques électroniques pour les Péruviens et les résidents étrangers munis d’un passeport électronique ; les voyageurs accompagnés de mineurs et les étrangers non résidents passent par les guichets tenus par des agents."
+  },
+  {
+   "label": "El Peruano · portiques électroniques ouverts aux touristes étrangers au départ (3 décembre 2025)",
+   "supports": "Les touristes étrangers adultes entrés par Jorge Chávez avec un passeport électronique peuvent utiliser les portiques électroniques de départ après un préenregistrement MigraCheck obligatoire dans les 48 heures, sur le web ou l’application ; le formulaire demande le numéro de vol, la destination et le motif du voyage."
+  },
+  {
+   "label": "El Peruano · taxe de transfert de Lima pour les correspondances internationales (7 décembre 2025)",
+   "supports": "TUUA de transfert facturée à partir du 7 décembre uniquement aux passagers en correspondance entre vols internationaux sans quitter le terminal ; pas de taxe de transfert pour les itinéraires exclusivement intérieurs ; paiement en ligne et dans le terminal."
+  },
+  {
+   "label": "El Peruano · valeur de l’UIT pour 2026",
+   "supports": "L’UIT est de S/5 500 à partir du 1er janvier 2026 (décret suprême 301-2025-EF)."
+  },
+  {
+   "label": "SUNAT · déclaration de bagages et espèces",
+   "supports": "Quand la déclaration de bagages est nécessaire ; aucune déclaration lorsque les marchandises sont en franchise ; espèces au-delà de US$30 000 interdites à l’entrée et à la sortie, à faire passer par des sociétés réglementées ; rétention temporaire et pénalité de 30 % sur les espèces non déclarées."
+  },
+  {
+   "label": "SUNAT sur gob.pe · marchandises pouvant entrer en franchise",
+   "supports": "Effets personnels ; un ordinateur portable, deux téléphones (un pour les 7 à 17 ans), deux appareils photo, une tablette, deux disques externes, quatre clés USB ; 3 litres d’alcool, 20 paquets de cigarettes, 50 cigares ou 250 g de tabac pour les adultes ; autres marchandises et cadeaux jusqu’à US$500 ; marchandises non déclarées saisies avec une amende de 50 % de la valeur en douane."
+  },
+  {
+   "label": "FCDO du Royaume-Uni · risques régionaux au Pérou",
+   "supports": "Conseils pour la frontière colombienne dans les 20 km au sud du Putumayo, avec les exceptions de l’Amazone et de la triple frontière ; frontière avec l’Équateur : postes de contrôle officiels uniquement, mines terrestres, faux chauffeurs de taxi dévalisant des touristes."
+  },
+  {
+   "label": "CDC des États-Unis · Santé des voyageurs au Pérou",
+   "supports": "Vaccin contre la fièvre jaune non exigé à l’entrée ; recommandé pour les zones situées sous 2 300 m dans des régions nommées ; non recommandé pour Lima, la ville de Cusco, le chemin de l’Inca et le Machu Picchu."
+  },
+  {
+   "label": "Ministère de la Culture · Règles de visite du Machu Picchu (RM 334-2026-MC)",
+   "supports": "Billets au nom du visiteur et avec son numéro de document ; passeport original présenté pour acheter et pour entrer ; pas de changement de date ni de titulaire ; une correction du numéro de passeport en cas d’erreur évidente."
+  },
+  {
+   "label": "Inca Rail · Questions sur le train du Machu Picchu",
+   "supports": "Billet et passeport ou pièce d’identité présentés à l’embarquement."
+  },
+  {
+   "label": "Lima Airport · Airport Express Lima",
+   "supports": "Quatre arrêts à Miraflores ; S/20 pour un passager seul, S/15 chacun à partir de deux."
+  },
+  {
+   "label": "Lima Airport · taxis",
+   "supports": "Comptoirs de service de taxis dans les halls d’arrivée nationale et internationale."
+  },
+  {
+   "label": "Résolution de l’OSITRAN · TUUA de transfert à Jorge Chávez (El Peruano, 23 novembre 2025)",
+   "supports": "TUUA de transfert maximale pour les correspondances entre vols internationaux : 10,05 USD par passager."
+  },
+  {
+   "label": "Migraciones · régulariser votre dossier migratoire",
+   "supports": "Entrée ou sortie non enregistrée régularisée sur demande avec un justificatif tel qu’un billet de transport ; S/35 de frais à la Banco de la Nación, code 07562 ; dépôt en ligne ; attestation envoyée par courriel après 10 jours ouvrés."
+  },
+  {
+   "label": "Migraciones · enregistrer votre entrée et votre sortie (8 septembre 2026)",
+   "supports": "Le contrôle d’entrée et de sortie aux postes autorisés est obligatoire ; partir sans ce contrôle peut empêcher d’enregistrer la sortie par la suite ; vérifier les mouvements dans la consultation de la TAM virtuelle."
+  },
+  {
+   "label": "PROMPERÚ · Guide de voyage de Tacna",
+   "supports": "D’Arica à Tacna : 65 km, 1 h 30."
+  },
+  {
+   "label": "Unité des passages frontaliers du Chili · Complexe de Chacalluta",
+   "supports": "Complexe de Chacalluta : ville la plus proche Tacna (Pérou), accès par la Ruta 5 du Chili."
+  },
+  {
+   "label": "Migraciones · Horaires de Santa Rosa et de Chacalluta (15 mars 2024)",
+   "supports": "Complexes frontaliers de Santa Rosa (Tacna) et de Chacalluta (Arica) ; leurs horaires, fixés par accord, ont changé au fil du temps."
+  },
+  {
+   "label": "Migraciones · Poste-frontière de Kasani rouvert (4 août 2024)",
+   "supports": "Le poste de Kasani, dans le district de Yunguyo, relie le Pérou à Copacabana ; Migraciones assure aussi le contrôle au CEBAF de Desaguadero et aux postes de Desaguadero, de Tilali et de Carancas."
+  },
+  {
+   "label": "PROMPERÚ · Guide de voyage de Puno",
+   "supports": "De Puno à Yunguyo : 128 km, 2 h 30."
+  },
+  {
+   "label": "El Peruano · Migraciones à Desaguadero (30 mars 2026)",
+   "supports": "Desaguadero est le principal passage frontalier avec la Bolivie ; cinq guichets au poste de Desaguadero, deux de plus en cours d’ajout."
+  },
+  {
+   "label": "PROMPERÚ · Guide de voyage de Tumbes",
+   "supports": "Aguas Verdes à 27 km (30 min) au nord de Tumbes, reliée à Huaquillas (Équateur) par le pont international ; de Machala à Tumbes 97,1 km, 1 h 30."
+  },
+  {
+   "label": "Migraciones · communiqué 009-2026 sur le CEBAF Tumbes (16 septembre 2026)",
+   "supports": "Le contrôle migratoire au centre binational CEBAF Tumbes fonctionne 24 heures sur 24."
+  },
+  {
+   "label": "FCDO du Royaume-Uni · Conditions d’entrée en Équateur",
+   "supports": "Postes de contrôle de Huaquillas, de Macará, de Zapotillo et de Lalamor, à la frontière avec le Pérou, ouverts aux voyageurs internationaux."
   }
  ],
  "airport": {
   "name": "Aéroport international Jorge Chávez",
-  "onward": "Réservez un taxi agréé ou organisez votre prise en charge avec votre hébergement avant de quitter l’aérogare."
+  "onward": "Prenez un taxi aux comptoirs officiels du hall des arrivées, un transfert organisé par l’hôtel ou le bus Airport Express Lima jusqu’à Miraflores."
  },
  "photos": {
   "entry-peru-1": {
@@ -126,18 +273,16 @@
   },
   "entry-peru-3": {
    "alt": "Comptoirs d’enregistrement et barrières de file d’attente à l’aéroport de Cusco",
-   "caption": "Zone d’enregistrement de l’aéroport international Alejandro Velasco Astete à Cusco."
+   "caption": "Enregistrement à l’aéroport international Alejandro Velasco Astete de Cusco."
   },
   "entry-peru-4": {
    "alt": "Grues portuaires et piles de conteneurs au port de Callao",
-   "caption": "Le port à conteneurs de Callao sur la côte pacifique du Pérou."
+   "caption": "Le port à conteneurs de Callao, sur la côte pacifique du Pérou."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-06",
+  "translator": "Claude Sonnet 5.5 (fr)"
  }
 }
