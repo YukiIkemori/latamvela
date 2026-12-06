@@ -218,3 +218,12 @@ guides. Gates at handover: `claims.py check` 0 problems, `article_check` OK, `ed
 The editor scores are from the blind read before the writers' fix round; every finding was applied or answered in `review.notes`, and the fixed guides were re-checked but not re-scored. The 14 language overlays are stale until re-translated; the site serves the English text at those URLs, noindex (Yuki, 5 December 2026: no re-translation for now).
 
 **Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): seven-day totals CLP 360,000 / 570,000 / 1,300,000 a person (trip-cost, first-trip); SKY's dated Basic return of 16-20 December at CLP 83,980 in place of 'from' fares no longer on SKY's page (first-trip, san-pedro-de-atacama); FlixBus Santiago-Valparaíso CLP 3,999 (valparaiso, where-to-stay, first-trip, trip-cost); Bus-Sur's last Punta Arenas-Natales bus 21:00 from October to April, 19:00 from May to September (puerto-natales-and-torres-del-paine, where-to-stay); Puñihuil 25 km from Ancud (chiloe); Pargua kept at 60 km from Puerto Montt, sourced to Chile Travel (first-trip).
+
+## Italian (it) re-translation, 2026-12-06
+
+Re-translated from the expanded English (wave 1-3) in six chunks by Sonnet 5.5 workers, then checked by separate workers: full fidelity read of every guide (two groups per country), checker triage, and two residual samples (seeds 7391 and 4417, 14 rows per country). Samples: 2/154 and 5/154 rows with a real error, 0 booking-critical (pass). Overlays that pass `translation_check` are `published`; the rest stay `translated` (checker false positives on Italian number format, or English-side "fewer than 3 keywords").
+
+## Czech retranslation (2026-12-06, PR #82)
+
+Czech (cs) was retranslated from the current wave 1-3 English, read in full against the English by fresh workers (not the translators; about 500 fixes across the 11 countries), and marked reviewed and published. `translation_check chile cs` reports 0 errors. Residual sample (150 rows, seed 61, rows with a real error / booking-critical): 2/0 (puerto-varas-and-frutillar held). The other 13 languages are unchanged and still stale (English fallback, noindex). Handover: `docs/handover/cs-retranslation.md`.
+- Held guide: `chile/puerto-varas-and-frutillar` keeps the earlier published overlay; the new translation is on branch `claude/cs-held-overlays` (translation_check misreads the English "1,050 km" as 1 and 50). Publish it after the checker is fixed.
