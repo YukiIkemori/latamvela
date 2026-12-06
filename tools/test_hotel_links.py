@@ -47,6 +47,20 @@ class HotelLinks(unittest.TestCase):
         html = generate.link_hotel_names('<p><a href="/en/x/">Hotel C</a> then Hotel C.</p>', 'en', 'mexico', GUIDE, self.hotels, set())
         self.assertTrue(html.startswith('<p><a href="/en/x/">Hotel C</a> then <a class="hotel-link"'))
 
+    def test_itinerary_stop_keeps_its_nights(self):
+        guide = {'slug': 'x-7-days', 'hotelBases': [{'name': 'Hotel D', 'address': '4 Main St, Town', 'hotel': True, 'nights': 3}]}
+        html = generate.link_hotel_names('<p>Hotel D.</p>', 'en', 'mexico', guide, generate.named_hotels(guide), set())
+        self.assertIn('<a data-stay-nights="3" class="hotel-link"', html)
+        picked = generate.named_hotels(guide) + [({'name': 'Hotel D', 'address': '4 Main St, Town', 'band': 'mid'}, 101, None)]
+        html = generate.link_hotel_names('<p>Hotel D.</p>', 'en', 'mexico', guide, picked, set())
+        self.assertIn('data-stay-nights="3"', html)
+
+    def test_finnish_and_hungarian_case_endings(self):
+        for lang, word in (('fi', 'Casa Assa'), ('hu', 'Casa Aban')):
+            html = generate.link_hotel_names(f'<p>{word}.</p>', lang, 'mexico', GUIDE, self.hotels, set())
+            self.assertEqual([t for _, t in hrefs(html)], ['Casa A'], lang)
+            self.assertIn('</a>' + word[6:] + '.', html)
+
     def test_word_boundaries(self):
         html = generate.link_hotel_names('<p>Casa Abierta is not Casa A.</p>', 'en', 'mexico', GUIDE, self.hotels, set())
         self.assertEqual([t for _, t in hrefs(html)], ['Casa A'])
@@ -60,6 +74,13 @@ class StayPicks(unittest.TestCase):
             country, slug = key.split('/')
             dest = json.loads((ROOT / 'content' / country / 'en' / f'{slug}.json').read_text())
             self.assertEqual(dest.get('kind', 'destination'), 'destination', key)
+            if 'hotels' in v:   # hotels picked for the destination's own district: name, street address, source, check date
+                self.assertLess(v['base'], len(dest['hotelBases']), key)
+                self.assertRegex(v['checkedOn'], r'^\d{4}-\d{2}-\d{2}$', key)
+                for h in v['hotels']:
+                    self.assertTrue(h['name'] and h['address'] and h['source'].startswith('https://'), key)
+                    self.assertIn(h.get('band', 'budget'), generate.HOTEL_BANDS, key)
+                continue
             gc, gs = v['guide'].split('/') if '/' in v['guide'] else (country, v['guide'])
             self.assertTrue(gs.startswith('where-to-stay') or gs.endswith('-trip-cost'), key)
             stay = json.loads((ROOT / 'content' / gc / 'en' / f'{gs}.json').read_text())
