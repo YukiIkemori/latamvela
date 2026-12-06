@@ -19,7 +19,7 @@ _MONTHS = json.loads(Path(__file__).with_suffix('.json').read_text())['months']
 _YEAR = r'(?:1[0-9]{3}|2[0-9]{3})'
 _DAY = r'(?:0?[1-9]|[12][0-9]|3[01])'
 _NUM_MONTH = r'(?:0?[1-9]|1[012])'
-_ORDINAL = r'(?:st|nd|rd|th|er|ᵉʳ|º|ª|°|\.)?'
+_ORDINAL = r'(?:st|nd|rd|th|er|ᵉʳ|º|ª|°(?!\s?[CF]\b)|\.)?'
 _DAY_SUFFIX = r'(?:-(?:án|én|jén|je|ai|ei|i|ra|re|ig|tól|től|ától|étől|jétől|jéig|át|ét))?'
 _DAY_WORD = r'(?:\s+(?:päiv(?:ä|änä|ästä|ään|älle|ää|än)|dnia))?'
 _BETWEEN = r'\s*(?:de\s+)?'
@@ -361,6 +361,10 @@ def _date_spans(lang, text):
                     break
                 left_start = max(0, cursor - 50) + left.start()
                 if any(a < cursor and b > left_start for a, b, _, _ in chosen):
+                    break
+                # "Day 9, Thursday 17 December", "routes 1, 2, 3 and 6 until 28 February", "Table 226-26, 2 December":
+                # a number that is a day/route/table/line label is not a day of the following month.
+                if re.search(r'\b(?:days?|routes?|table|tabla|lines?|buses|bus)\s+(?:\d+(?:[-–]\d+)?\s*(?:,|and|und|et|y|e|és)\s*)*\Z|\b\d{3,}[-–]\Z|\b(?:moved|shifted|postponed|brought\s+forward)\s+to\s+(?:'+_WEEKDAY+r'\s+)?\Z', text[max(0, left_start - 40):left_start], re.I):
                     break
                 first = (year, month, int(left['d']))
                 if not _valid(*first):
