@@ -278,8 +278,11 @@ A guide is not finished until it answers the questions that change a booking.
   district's three as its Quick picks, and links the stay guide under them. When you rename, add or drop a stay-guide
   district, update its entries there (`tools/test_hotel_links.py` fails on a name that no longer exists).
   Itineraries need no entry: a stop hotel that the country's stay guide (or else its trip-cost guide) also picked
-  brings that district's other price bands into the itinerary's stay box. A destination with no entry has no named
-  hotel yet anywhere on the site; it gets one only through a stay or trip-cost district researched under the rules above.
+  brings that district's other price bands into the itinerary's stay box. A destination that no stay or trip-cost guide covers may carry
+  its own picks in `site/stay-picks.json` (`base` + `hotels`, each with street address, band and the booking-site page
+  that gave them, `checkedOn`); these show name, band and a Stay22 button only, with no note or price, so they need
+  no translation (first set 6 December 2026: Puebla, Barranquilla, Santa Cruz in Colchagua, Florianópolis,
+  Barreirinhas, the Transpantaneira and Puno; Teotihuacán uses the Mexico City district).
   *Happened:* a reader review of the Mexico stay guide (6 December 2026) found 24 named hotels whose only links sat
   in one box at the end of a 13-minute read.
 - **Itinerary stops** keep one named hotel each (section 14), and every itinerary must have them. A stop's

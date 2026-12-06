@@ -531,7 +531,11 @@ def stay_picks(lang, country, a):
     out = []
     if a.get('kind', 'destination') == 'destination':
         entry = STAY_PICKS.get(f'{country}/{a["slug"]}')
-        sg = entry and _stay_guide(lang, entry['guide'], country)
+        own = [b for b in a.get('hotelBases', []) if not b.get('officialBookingUrl')]
+        if entry and 'hotels' in entry and entry['base'] < len(own):   # hotels picked for this destination's own district
+            k = entry['base']
+            return [({**own[k], 'hotels': entry['hotels']}, 200 + k * 10, None, True)]   # no hotel notes; the district keeps its own
+        sg = entry and entry.get('guide') and _stay_guide(lang, entry['guide'], country)
         if sg:
             ds = {eb['name']: (b, i) for eb, b, i in _districts(sg[0], sg[1])}
             out = [(*ds[n], sg[0], sg[2]) for n in entry['bases'] if n in ds]
@@ -557,8 +561,10 @@ def link_hotel_names(html_in, lang, country, a, hotels, linked):
     mention of each named hotel in the body (paragraphs, tables, bullets) becomes a sponsored link to that property;
     later mentions stay text. Only text outside tags and links is touched; `linked` carries the done names across
     sections. Hotel names are not translated, so translated pages get the same links."""
-    todo = sorted({(h.get('hotelName') or h['name']): (h, i) for h, i, _ in hotels if (h.get('hotelName') or h['name']) not in linked}.items(),
-                  key=lambda kv: -len(kv[0]))
+    first = {}
+    for h, i, _ in hotels:   # the guide's own entry wins over the same hotel picked by another guide (an itinerary stop keeps its nights)
+        first.setdefault(h.get('hotelName') or h['name'], (h, i))
+    todo = sorted(((n, v) for n, v in first.items() if n not in linked), key=lambda kv: -len(kv[0]))
     if not todo:
         return html_in
     out, depth = [], 0
@@ -572,7 +578,10 @@ def link_hotel_names(html_in, lang, country, a, hotels, linked):
                     continue
                 m = re.search(r'(?<![\w&])' + re.escape(e(name)) + r'(?!\w)', part)
                 if m:
-                    links.append(ext(hotel_url(lang, country, a['slug'], h, idx, 'inline'), m.group(0), 'hotel-link', True, lang))
+                    link = ext(hotel_url(lang, country, a['slug'], h, idx, 'inline'), m.group(0), 'hotel-link', True, lang)
+                    if h.get('nights') and not h.get('checkin'):   # an itinerary stop: site.js adds its dates on click, as on its button
+                        link = link.replace('<a ', f'<a data-stay-nights="{int(h["nights"])}" ', 1)
+                    links.append(link)
                     part = f'{part[:m.start()]}\x00{len(links) - 1}\x00{part[m.end():]}'   # a marker, so the link text is not searched again
                     linked.add(name)
             part = re.sub(r'\x00(\d+)\x00', lambda mm: links[int(mm.group(1))], part)
@@ -1773,7 +1782,7 @@ def article_page(lang, data, a):
         bands = u['hotelBands']
         base = k * 10 if base is None else base
         rows = ''.join(
-            f'<li class="named-hotel"><p><span class="hotel-band">{e(bands[h["band"]])}</span> <strong>{e(h["name"])}</strong></p>'   # the street address only feeds the Stay22 search (review 11/5)
+            f'<li class="named-hotel"><p>' + (f'<span class="hotel-band">{e(bands[h["band"]])}</span> ' if h.get('band') else '') + f'<strong>{e(h["name"])}</strong></p>'   # the street address only feeds the Stay22 search (review 11/5)
             + (f'<p>{text(h["note"], lang)}</p>' if notes and h.get('note') else '') + (f'<p class="small">{text(h["rate"], lang)}</p>' if notes and h.get('rate') else '')
             + hotel_button(lang, country, a['slug'], h, base + j, f'{e(u["hotelButton"])}{colon(lang)} {e(h["name"])} ↗') + '</li>'
             for j, h in enumerate(b['hotels']))
@@ -1797,14 +1806,15 @@ def article_page(lang, data, a):
             pick_source = ''
             plain = [b for b in commercial if not b.get('hotels')]
             buttons = ''.join(hotel_button(lang, country, a['slug'], b, k, f'{e(u["hotelButton"])}{colon(lang)} {e(b["name"])} ↗') for k, b in enumerate(commercial) if not b.get('hotels'))
-            notes = ''.join(f'<li><strong>{e(b["name"])}</strong> — {text(b["note"], lang)}</li>' for b in plain if b.get('note'))
+            own_picked = {b['name'] for b, _, g, _ in (picked or []) if g is None}   # listed once, with its hotels, below
+            notes = ''.join(f'<li><strong>{e(b["name"])}</strong> — {text(b["note"], lang)}</li>' for b in plain if b.get('note') and b['name'] not in own_picked)
             notes += ''.join(district_hotels(b, k) for k, b in enumerate(commercial) if b.get('hotels'))
             if picked:   # named hotels another guide picked for this place, with a link to that guide
                 links = []
                 stops = {x.get('hotelName') or x['name'] for x in commercial if x.get('hotel')}   # an itinerary's own stop hotels keep their own button
                 for b, base_i, g, translated in picked:
                     notes += district_hotels({**b, 'hotels': [h for h in b['hotels'] if h['name'] not in stops]}, 0, base_i, translated)
-                    link = text(f'[{g["name"]}]({g["_country"]}/{g["slug"]})', lang) if translated else ''
+                    link = text(f'[{g["name"]}]({g["_country"]}/{g["slug"]})', lang) if translated and g else ''
                     if '<a ' in link and link not in links:
                         links.append(link)
                 pick_source = f'<p class="small stay-picks-source">{" · ".join(links)}</p>' if links else ''
