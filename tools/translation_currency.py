@@ -379,7 +379,7 @@ def _non_money(number, text, lang):
     if re.fullmatch(r'(?:19|20)\d\d', number.group()) and lang in ('no', 'da', 'sv') and re.search(r'\bi\s*\Z', before):
         return True
     if re.fullmatch(r'(?:19|20)\d\d', number.group()) and re.search(
-            r'\b(?:from|since|until|by|before|after|seit|depuis|desde|dal|od|in|en|im|em|nel|nella|w|roku|v|ve|på|år|în|im\s+Jahr|dans|ab|bis|od|do|desde|hasta|da)\s*\Z', before, re.I):
+            r'\b(?:from|since|until|by|before|after|seit|depuis|desde|dal|od|in|en|im|em|nel|nella|w|roku|v|ve|på|år|în|im\s+Jahr|dans|ab|bis|od|do|desde|hasta|da|of|vuonna|vuoden|vuoteen|vuodesta|vuosina)\s*\Z', before, re.I):
         return True
     # "Jimny 4x4 CLP 80,000": the second 4 of 4x4 is not a price.
     if re.search(r'\d\s*[x×]\s*\Z', before):
@@ -450,7 +450,7 @@ def _inventory(text, lang, english=False, allowed_words=None):
             # Gulf abbreviations are prices only beside an amount. QR also
             # appears in QR codes and as the Qatar Airways flight prefix.
             before, after = text[:token.start()], text[token.end():]
-            if token.group() == 'QR' and (re.match(r'[-\s]+(?:codes?|tickets?|passes?|cards?|payments?|billet\w*|bilet\w*|bilhete\w*|biglietto|billete|fahrkarte\w*|kaartje|biljett\w*|lippu\w*|jízdenk\w*|jegy\w*|kód\w*|kod\w*|código|codice)', after, re.I)
+            if token.group() == 'QR' and (re.match(r'[-\s]+(?:codes?|tickets?|passes?|cards?|payments?|billet\w*|bilet\w*|bilhete\w*|biglietto|billete|fahrkarte\w*|kaartje|biljett\w*|lippu\w*|jízdenk\w*|jegy\w*|kód\w*|kod\w*|koodi\w*|código|codice)', after, re.I)
                                           or re.search(r'\bflights?\s*\Z', before, re.I)):
                 continue
             if not (re.match(r'[\s*]*\d', after) or re.search(r'\d[\s*]*\Z', before)):

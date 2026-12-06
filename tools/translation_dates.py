@@ -328,7 +328,13 @@ def _date_spans(lang, text):
                     and _same_clause(text[a:b])
                     and any(re.match(re.escape(name) + r'(?![^\W\d_])', text[a:b], re.I)
                             for name in _MONTHS['fi'][value[1] - 1] if 'kuu' in name))
-                if _RANGE_GAP.fullmatch(gap) or from_suffix or fi_compound:
+                # Finnish "tammikuusta kesäkuuhun 2027" (elative + illative, no
+                # connector word): the year after the second month covers both.
+                fi_elative = (lang == 'fi' and end <= a and not gap.strip()
+                    and text[start:end].casefold().endswith(('sta', 'stä'))
+                    and any(re.match(re.escape(name) + r'(?![^\W\d_])', text[a:b], re.I)
+                            for name in _MONTHS['fi'][value[1] - 1] if name.endswith(('hun', 'huun'))))
+                if _RANGE_GAP.fullmatch(gap) or from_suffix or fi_compound or fi_elative:
                     related.append((bool(_LIST_GAP.fullmatch(gap)) or bool(fi_compound),
                                     len(gap), value[0]))
             if related:
