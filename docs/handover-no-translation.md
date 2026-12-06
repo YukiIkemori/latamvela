@@ -37,3 +37,12 @@ YukiIkemori/latamvela の main（全11カ国・219本の英語記事 `content/<�
 - 再チェックは前回の指摘が直ったかを見るチェックリスト方式。新しい指摘は出させない。
 - 区切りごとにコミット・push。コミットメッセージ末尾に Co-Authored-By と Claude-Session 行。
 - 登録は no の register: du-form（ブークモール）。
+
+## 更新 2026-12-06 06:15 UTC（コーディネーターの指示で一時停止）
+- 翻訳は全219本完了（panama・peru も済み）。ブランチ `claude/project-thread-le2jka`（`claude/latamvela-translate-no` の続き）に push 済み。
+- 忠実度チェック: 19グループ全て完了、修正適用済み。`translation_qa short` は bolivia の1件のみ（where-to-stay-bolivia の note、短いが原文も短い）。
+- 用語の一括修正済み: Sugarloaf→Sukkertoppen、frambrudd→frembrudd、byddag→bydag、vicekonge→visekonge、førcolumbian→førkolumbian。
+- ステータス: `--mark reviewed` / `--mark published` を全11カ国で実行。checker のERRORがある記事は昇格されず `translated` のまま（92本 published、127本 translated）。
+  原因は主に偽陽性: 英語 keywords が2個（3個未満）、英語式の数字・日付（1,050 / 2028-03-02 / 8300 / 30300）、sources[].supports の「identical to English」。英語・チェッカーは変えない方針なので、ユウキさんの判断待ち（keywords を英語側で増やすか、チェッカーを緩めるか）。
+- 残り: 上の判断後に残りを published へ、ビルド・validate・unittest、ドラフトPR作成→ready、マージ前にユウキさん確認。
+- 再開はコーディネーターの連絡があるまで待つ。
