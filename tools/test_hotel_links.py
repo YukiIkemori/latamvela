@@ -53,5 +53,21 @@ class HotelLinks(unittest.TestCase):
         self.assertIn('<p>Casa Abierta is not <a', html)
 
 
+class StayPicks(unittest.TestCase):
+    def test_every_entry_names_a_destination_and_districts_with_hotels(self):
+        import json
+        for key, v in generate.STAY_PICKS.items():
+            country, slug = key.split('/')
+            dest = json.loads((ROOT / 'content' / country / 'en' / f'{slug}.json').read_text())
+            self.assertEqual(dest.get('kind', 'destination'), 'destination', key)
+            gc, gs = v['guide'].split('/') if '/' in v['guide'] else (country, v['guide'])
+            self.assertTrue(gs.startswith('where-to-stay') or gs.endswith('-trip-cost'), key)
+            stay = json.loads((ROOT / 'content' / gc / 'en' / f'{gs}.json').read_text())
+            names = {b['name'] for b in stay['hotelBases'] if b.get('hotels') and not b.get('officialBookingUrl')}
+            self.assertTrue(1 <= len(v['bases']) <= 2, key)
+            for b in v['bases']:
+                self.assertIn(b, names, key)
+
+
 if __name__ == '__main__':
     unittest.main()
