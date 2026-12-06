@@ -1,237 +1,442 @@
 {
  "lang": "es",
  "source": "ecuador-trip-cost",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Costo de un viaje a Ecuador",
  "province": "Ecuador",
- "title": "Cuánto cuestan diez noches en Ecuador: Quito, Otavalo y Santa Cruz",
- "description": "Calcula el costo de 11 días para dos adultos: seis noches en Quito, una excursión a Otavalo y cuatro en Puerto Ayora, con la entrada a Galápagos y los vuelos a las islas.",
- "searchIntent": "Calcula el costo de 11 días para dos adultos: seis noches en Quito, una excursión a Otavalo y cuatro en Puerto Ayora, con la entrada a Galápagos y los vuelos a las islas.",
- "intro": "Cinco noches en Quito dejan tiempo para el casco antiguo y un día de mercado en Otavalo. Vuela a Baltra para pasar cuatro noches en Santa Cruz y duerme una vez más en Quito antes del vuelo internacional. Este viaje tiene diez noches de hotel. La [ruta de diez días](ecuador/ecuador-10-days), que es aparte, tiene nueve e incluye una segunda isla.",
- "answer": "En gama media, calcula unos USD 1.420 por persona o USD 2.830 para dos sin contar los vuelos, con un margen del 10 % incluido. Pide una cotización de ida y vuelta Quito–Baltra para los dos viajeros, con equipaje y su categoría de residencia. Suma esa cotización más un 10 % al presupuesto en tierra. El vuelo internacional va aparte.",
- "duration": "11 días (10 noches)",
- "base": "Quito 5 noches, Puerto Ayora 4, Quito 1",
- "season": "Ajusta el día de Otavalo a un martes o a un sábado. Vuelve a calcular el precio de todos los vuelos y de los dos hoteles juntos para tu mes.",
- "stayText": "Reserva por separado las cinco primeras noches y la última noche en el continente, con cuatro noches en Santa Cruz entre ambas.",
+ "title": "Cuánto cuestan diez días en Ecuador: Quito y dos islas de Galápagos para dos",
+ "description": "Quito, Santa Cruz y San Cristóbal en diez días con hoteles, vuelos y tasas: unos USD 1.390 por persona en económico, USD 2.120 en gama media o USD 3.460 en confort.",
+ "searchIntent": "Cuánto cuestan diez días en Ecuador: presupuesto todo incluido para Quito y Galápagos (Santa Cruz y San Cristóbal) en nivel económico, de gama media y de confort, con habitaciones de hotel, comidas, vuelos a las islas, tasas del parque, ferri, excursiones, SIM y el vuelo desde Londres.",
+ "intro": "El primer viaje clásico a Ecuador combina tres noches en Quito con seis en Galápagos: cuatro en Puerto Ayora, en Santa Cruz, y dos en Puerto Baquerizo Moreno, en San Cristóbal, con llegada a Baltra y salida desde San Cristóbal. Esta guía lo presupuesta en tres niveles para dos personas que comparten habitación, siguiendo las noches de nuestro [itinerario de diez días](ecuador/ecuador-10-days), con todas las comidas, los vuelos a las islas, las tasas del parque, el ferri y el día en barco incluidos en los totales, y después calcula la semana en el continente; solo el vuelo desde tu país se suma al final.",
+ "answer": "Diez días en Ecuador con nuestra ruta por Quito y Galápagos cuestan unos **USD 1.390 por persona en nivel económico**, **USD 2.120 en gama media** o **USD 3.460 en confort**, para dos personas que comparten habitación, sin contar el vuelo desde tu país. Eso cubre nueve noches de hotel, todas las comidas, los dos vuelos a las islas, el ferri, el día en barco a North Seymour y un margen del 10 %. Hay dos precios que se pagan en todos los niveles: **USD 200** por persona por la entrada al parque de Galápagos y **USD 240** por el día a North Seymour. Reserva primero los dos vuelos a las islas y después las cuatro noches en Puerto Ayora. Una semana en el continente, con Quito, Cotopaxi y Baños, cuesta unos USD 560, 850 o 1.280 por persona. Un billete de ida y vuelta desde Londres suma unas GBP 900-1.330 por persona.",
+ "duration": "10 días, 9 noches: 3 en Quito, 4 en Puerto Ayora (Santa Cruz) y 2 en Puerto Baquerizo Moreno (San Cristóbal).",
+ "base": "Quito, Puerto Ayora y Puerto Baquerizo Moreno, con el día en barco a North Seymour y las tierras altas de Santa Cruz.",
+ "season": "Precios calculados para noches ordinarias entre semana, fuera de Navidad, Carnaval y Semana Santa.",
+ "stayText": "Reserva estas habitaciones en {places} para tus propias fechas; los totales de arriba usan sus tarifas.",
  "keywords": [
-  "Costo de un viaje a Ecuador",
-  "Viajar a Ecuador",
-  "Quito 5 noches, Puerto Ayora 4, Quito 1"
+  "costo de un viaje a Ecuador",
+  "presupuesto para Ecuador",
+  "cuánto cuesta viajar a Ecuador",
+  "costo de un viaje a Galápagos",
+  "Ecuador 10 días costo",
+  "presupuesto diario para viajar a Ecuador"
  ],
  "sections": [
   {
-   "title": "Tres presupuestos para dos adultos",
+   "title": "Los totales",
    "paragraphs": [
-    "| Viaje | Gastos en tierra por persona | Gastos en tierra para dos | Para dos si los vuelos nacionales cuestan USD 540,94 en total |\n| --- | ---: | ---: | ---: |\n| Económico | USD 1.050 | USD 2.090 | USD 2.690 |\n| Gama media | USD 1.420 | USD 2.830 | USD 3.430 |\n| Confort | USD 1.890 | USD 3.780 | USD 4.380 |",
-    "Los precios están en dólares estadounidenses para dos adultos británicos no residentes que comparten una habitación. Llega a Quito a tiempo para cenar el primer día y sal después del desayuno el día once. Después de las cinco primeras noches, las cuatro noches en las islas son todas en Puerto Ayora. La última noche en Quito te da un día de conexión en el continente. Los totales están redondeados a los diez dólares más cercanos. Las dos columnas para dos incluyen un margen del 10 % sobre los costos que cubren. La última columna ilustra las tarifas mínimas publicadas; las dos primeras excluyen por completo el pasaje aéreo."
+    "Diez días para dos personas que comparten habitación cuestan aproximadamente esto, sin contar el vuelo desde tu país:",
+    "| Nivel | Por persona, aprox. | Para dos, aprox. | Habitaciones incluidas, para dos |\n| --- | ---: | ---: | ---: |\n| Económico | USD 1.390 (GBP 1.060) | USD 2.780 (GBP 2.130) | USD 440 |\n| Gama media | USD 2.120 (GBP 1.620) | USD 4.230 (GBP 3.240) | USD 1.480 |\n| Confort | USD 3.460 (GBP 2.650) | USD 6.910 (GBP 5.290) | USD 3.220 |",
+    "Cubren nueve noches de hotel, todas las comidas, los dos vuelos a las islas, las tasas del parque, todos los traslados y el ferri, las excursiones, una eSIM por persona y un margen del 10 % sobre todo menos habitaciones, vuelos y tasas. Eso equivale a unos USD 140, 210 o 350 por persona y día; sin las habitaciones, unos USD 1.170, 1.370 o 1.840 por persona. La libra se calcula al tipo cruzado del Banco Central Europeo, de unos USD 1,31 por libra."
    ]
   },
   {
-   "title": "Qué habitaciones cubre el precio",
+   "title": "El viaje que cubre este presupuesto",
    "paragraphs": [
-    "Las tres versiones usan la habitación doble con desayuno incluido de USD 65 del Hotel Seis de Diciembre en Quito. En Santa Cruz, la opción económica es Costa del Sol Guest House a USD 50 por habitación más USD 12 por dos desayunos. La gama media paga la doble de USD 159,99 del Hotel Mainao; el confort paga su habitación superior con cama king y balcón privado a USD 292,99. Las dos tarifas de Mainao incluyen impuestos y desayuno.",
-    "Para diez noches, eso da unos costos de habitación y desayuno de USD 638, USD 1.029,96 o USD 1.561,96 para dos. Seis de Diciembre y Costa del Sol no detallan los impuestos en esas páginas de tarifas. Pide la cuenta final de la habitación para tus fechas; cualquier cargo hotelero adicional queda fuera de estas cifras."
+    "Dos adultos siguen las noches de nuestra ruta [Ecuador en 10 días](ecuador/ecuador-10-days): tres en el casco antiguo de Quito, un vuelo a Baltra el día 4, cuatro en Puerto Ayora con North Seymour y las tierras altas, el ferri a San Cristóbal el día 8, dos en Puerto Baquerizo Moreno y el vuelo de regreso a Quito el día 10, sin el viaje en el TelefériQo del itinerario (USD 18 para dos). Los precios son de noches ordinarias entre semana de finales de noviembre de 2026, fuera de Navidad, Carnaval y Semana Santa. En qué se basa cada partida:"
+   ],
+   "bullets": [
+    "**Habitaciones:** los hoteles de nuestra [guía de alojamiento](ecuador/where-to-stay-ecuador), a su propia tarifa o al precio medio de KAYAK para una noche entre semana. El desayuno está incluido o contado, salvo en el Plaza Grande Hotel, en el Golden Bay Galápagos y, en la semana en el continente, en todos menos Los Mortiños, cerca de Cotopaxi: pregunta por el desayuno al reservar.",
+    "**Comidas:** dos almuerzos y tres cenas en Quito, tres almuerzos y cuatro cenas en Santa Cruz y tres almuerzos y dos cenas en San Cristóbal; los barcos a North Seymour y a Kicker Rock sirven almuerzo. Los precios de Quito salen de la carta de dos restaurantes; las comidas en las islas se sitúan hacia la mitad de los rangos de 2026 de un operador local: USD 6,50 por un almuerzo del día, USD 10 por pescado o ceviche en un local de la zona, USD 23 en un restaurante turístico, USD 3,25 por una cerveza local (USD 6 en un restaurante turístico).",
+    "**Vuelos a las islas:** la mitad de las tarifas típicas de ida y vuelta de KAYAK (USD 309-439 Quito-Baltra, USD 325-391 San Cristóbal-Quito), en el extremo bajo, medio o alto según el nivel.",
+    "**Tasas, traslados y excursiones:** tasas oficiales y tarifas propias de los operadores; sin tasa de visado, porque los titulares de pasaporte británico, entre otros, no lo necesitan ([guía de entrada](ecuador/entry-ecuador))."
    ]
   },
   {
-   "title": "Los cuatro traslados entre el aeropuerto y Quito",
+   "title": "Económico: unos USD 2.780 para dos",
    "paragraphs": [
-    "Calcula cuatro traslados: llegada internacional, salida a Baltra, regreso de Baltra y salida internacional. Ruta Shuttle anuncia el trayecto aeropuerto–ciudad desde USD 35 por vehículo para un máximo de tres personas. Los cuatro trayectos cuestan USD 140 para la pareja a ese precio mínimo. Suma seis viajes en Metro por persona a la tarifa estándar de USD 0,45 para los días en la ciudad.",
-    "Las páginas de rutas de LATAM en Ecuador mostraban tarifas solo de ida desde USD 122,79 de Quito a Baltra y desde USD 147,68 en sentido contrario. Serían USD 540,94 para dos sin contar el equipaje. Los precios anunciados no muestran si dos pasajeros no residentes pueden comprar esas tarifas en fechas coincidentes. El presupuesto en tierra deja fuera los vuelos."
+    "Hoteles sencillos y pensiones, sopas y almuerzos del día, el bus público desde Baltra y la lancha a tarifa del parque entre las islas."
+   ],
+   "bullets": [
+    "**Habitaciones, unos USD 440.** Hostal Viena Internacional, Flores 600, en Quito (unos USD 42 con desayuno), Costa del Sol Guest House en Puerto Ayora (USD 50, más USD 12 por el desayuno para dos) y Casa de Jeimy, en Colón y Avenida 12 de Febrero, Puerto Baquerizo Moreno (unos USD 35).",
+    "**Vuelos a las islas, unos USD 630.** Unos USD 317 por persona para la pareja.",
+    "**Entrada al parque y tarjeta de tránsito, USD 440.** USD 200 y USD 20 por persona.",
+    "**Comida, unos USD 370.** En Quito, unos USD 23 al día por persona en Hasta la Vuelta, Señor: una humita y un tamal de gallina con un jugo para el almuerzo, y locro quiteño, la sopa de papa y queso (USD 6,99), con empanadas de verde (USD 5,99) para la cena. En Puerto Ayora, unos USD 18 al día: un almuerzo del día en el Mercado Municipal junto al muelle de pescado (unos USD 6,50) y el pescado a la parrilla del día con agua en los quioscos de la calle Charles Binford, que ocupan la calle por la tarde (unos USD 11,50). En San Cristóbal, unos USD 25 al día: encebollado, la sopa de atún y yuca (unos USD 3,50), o un bolón de verde para el desayuno, un almuerzo del día y pescado a la parrilla con arroz y frijoles en El Sabor Costeño (unos USD 10).",
+    "**Desplazamientos, unos USD 240.** El auto del aeropuerto de Ruta Shuttle dos veces (USD 35 por auto); el bus Lobito (USD 5), la barcaza de Itabaca (USD 1) y el bus a Puerto Ayora (unos USD 5), cada uno por persona; la lancha a tarifa del parque a San Cristóbal (USD 30, más USD 0,80 de taxi acuático); y la excursión de tres horas por las tierras altas de Taxi Express (USD 84 por auto). El margen cubre el bus o el taxi al aeropuerto de San Cristóbal (USD 2-3).",
+    "**Visitas y excursiones, unos USD 490.** La iglesia de La Compañía (USD 6 por adulto extranjero) y el día a North Seymour de Feeling Galápagos (USD 240) para cada uno de los dos.",
+    "**SIM, unos USD 50.** Una eSIM de Airalo de 15 días por persona (USD 23).",
+    "**Margen, unos USD 110.**"
    ]
   },
   {
-   "title": "De Baltra a la habitación y de vuelta",
+   "title": "Gama media: unos USD 4.230 para dos",
    "paragraphs": [
-    "El operador del aeropuerto calcula USD 5 por el bus de Lobito, USD 1 por la barcaza del canal y USD 2,50 por el bus por carretera a Puerto Ayora. El económico y la gama media usan esa referencia de USD 8,50 de ida por adulto. El confort mantiene el bus y la barcaza y usa el vehículo de Taxi Express de USD 42 desde el canal para la pareja.",
-    "El regreso usa otro servicio. Ecuador Trails ofrece el traslado del hotel a Baltra desde USD 60 por persona y dice que su conductor se encarga de las tasas de transporte, incluido el ferri. Calcula USD 120 para dos en ese sentido. Tras la emergencia por inundación en Santa Cruz, el Reino Unido informó de cierres de carreteras y trastornos en los viajes al aeropuerto de Baltra. Antes de comprar cualquiera de los dos vuelos no reembolsables, pregunta a tu operador en las islas si las conexiones por carretera, barcaza y aeropuerto funcionarán en ambos sentidos. Si no pueden garantizarte el trayecto, aplaza la [estancia en Santa Cruz](ecuador/galapagos)."
+    "Un hotel boutique en La Ronda, comidas sentados a la mesa, el ferri con recogida en el hotel y una excursión por la bahía."
+   ],
+   "bullets": [
+    "**Habitaciones, unos USD 1.480.** La Casona de la Ronda, en la calle Morales (unos USD 132), el Hotel Mainao en Puerto Ayora (USD 159,99 con impuestos) y Casa Opuntia, junto a Playa de Oro (unos USD 224), todos con desayuno.",
+    "**Vuelos a las islas, unos USD 730.** Unos USD 366 por persona.",
+    "**Tasas del parque, USD 440.**",
+    "**Comida, unos USD 490.** En Quito, unos USD 27 al día por persona: llapingachos, las tortitas de papa rellenas de queso (USD 7,99), para el almuerzo y seco de pollo (USD 11,99) o fritada con una chicha por la tarde en Hasta la Vuelta, Señor, con una cena de hornado Cantuña, cerdo asado (USD 16,09), en La Capilla. En Puerto Ayora, unos USD 27 al día: ceviche con una cerveza local en un local de la zona para el almuerzo y la pesca del día con una cerveza en los quioscos de Charles Binford (unos USD 13 por persona). En San Cristóbal, unos USD 36 al día: un almuerzo del día, y la pesca del día con una cerveza en El Descanso Marinero (platos principales de unos USD 15-25).",
+    "**Desplazamientos, unos USD 290.** Como en el nivel económico, con la lancha de GPS Ferry (USD 55, con recogida en el hotel).",
+    "**Visitas y excursiones, unos USD 610.** La Compañía, el Museo de la Ciudad (USD 8), North Seymour y la excursión por la bahía de Feeling Galápagos (USD 50) a Playa de los Perros, el mirador de Tintoreras y la poza de snorkel de Las Grietas.",
+    "**SIM, unos USD 50.**",
+    "**Margen, unos USD 140.**"
    ]
   },
   {
-   "title": "Lo que añaden el museo, el mercado y las islas",
+   "title": "Confort: unos USD 6.910 para dos",
    "paragraphs": [
-    "La entrada al parque de Galápagos es de USD 200 por cada adulto de esta categoría de visitante, y la tarjeta de tránsito electrónica cuesta otros USD 20 por persona. En Quito, el Museo de la Ciudad cobra USD 8 a un visitante adulto de fuera de América Latina.",
-    "Las tres versiones incluyen la excursión a Otavalo de los martes o sábados de Day Tours Ecuador desde Quito, a USD 55 por persona. El almuerzo y el guía certificado están incluidos. Lleva USD 5 en efectivo por adulto para la entrada al reloj de sol de Quitsato.",
-    "El presupuesto económico deja los días en Santa Cruz para visitas al pueblo y a la costa. La gama media añade la excursión guiada por la bahía de Feeling Galapagos desde USD 50 por persona. Visita Las Grietas, donde una agencia de viajes de Galápagos registrada debe reservar un horario antes de que tu guía pueda llevarte. Pide el turno confirmado al reservar el tour. El confort añade esa excursión y el viaje de ida y vuelta a Los Gemelos de Taxi Express a USD 56 por vehículo para un máximo de cuatro. Esto último es transporte; un guía exigido aparte o un cobro del sitio serían un extra."
+    "El gran hotel de la plaza principal de Quito, una posada frente al agua en Puerto Ayora, comidas en restaurantes junto al mar, un taxi desde el canal de Itabaca y un día en barco a Kicker Rock. Las habitaciones suponen casi la mitad de la cuenta."
+   ],
+   "bullets": [
+    "**Habitaciones, unos USD 3.220.** Plaza Grande Hotel, en la Plaza de la Independencia (unos USD 329), el Angermeyer Waterfront Inn en Punta Estrada, al que se llega en taxi acuático (unos USD 364 con desayuno), y el Golden Bay Galápagos, en la calle Charles Darwin (unos USD 391).",
+    "**Vuelos a las islas, unos USD 830.** Unos USD 415 por persona.",
+    "**Tasas del parque, USD 440.**",
+    "**Comida, unos USD 810.** En Quito, unos USD 42 al día por persona: el ceviche de pescado de Jipijapa con maní (USD 13,99) o el hornado de La Capilla para el almuerzo, y seco de chivo, un guiso de cordero en salsa de uvilla (USD 16,99), o corvina en salsa de camarón con una cerveza artesanal y un postre en Hasta la Vuelta, Señor. En Puerto Ayora, unos USD 51 al día: el Ceviche Lab de pescado, pulpo y camarón (USD 17,99) con un jugo en 1835 Restaurant & Coffee para el almuerzo, y pescado a la parrilla con una cerveza en un restaurante del malecón de la Avenida Charles Darwin (unos USD 29). En San Cristóbal, un almuerzo de ceviche en The Pier, junto al muelle de Jesús de los Mares (unos USD 18,50), y pescado a la parrilla con una cerveza en el malecón (unos USD 29).",
+    "**Desplazamientos, unos USD 320.** Como en la gama media, con un taxi desde el canal de Itabaca (USD 30 por auto) y taxis acuáticos al Angermeyer (USD 0,80 por trayecto).",
+    "**Visitas y excursiones, unos USD 1.020.** Como en la gama media, más el día de snorkel de siete horas a Kicker Rock de Perfect Destiny, a USD 208 por persona, con almuerzo y equipo (traje de neopreno aparte).",
+    "**SIM, unos USD 50.**",
+    "**Margen, unos USD 220.**"
    ]
   },
   {
-   "title": "Diecinueve almuerzos y cenas, más el desayuno",
+   "title": "Un día en cada nivel",
    "paragraphs": [
-    "Por cada viajero hay nueve almuerzos y diez cenas. Cuatro almuerzos y cuatro cenas son en Santa Cruz. Uno de los cinco almuerzos en el continente ya está en el precio del tour a Otavalo. Los diez desayunos están en los cálculos de las habitaciones. Usa los precios siguientes para elegir otros platos con un gasto parecido.",
-    "En Hasta la Vuelta, Señor, en Quito, el par de comidas económico es una sopa de locro a USD 6,99 y llapingachos con huevo y chorizo a USD 7,99. La gama media usa un sándwich de pollo a USD 8,99 y un seco de pollo a USD 11,99. El confort usa fritada a USD 14,99 y seco de chivo a USD 16,99. Aplica el primer importe a cuatro almuerzos pagados en el continente y el segundo a seis cenas.",
-    "En 1835 Restaurant & Coffee, en Puerto Ayora, usa un sándwich de desayuno de USD 8,99 y una parmigiana de verduras de USD 12,99 para calcular un día más ligero. La gama media combina la hamburguesa Bahía Gardner de USD 15,99 con la puttanesca de USD 17,99. El confort combina un ceviche de USD 17,99 con un pescado brujo mediano a USD 31,99. Las estimaciones de comidas usan los respectivos menús como precios de referencia locales, sin garantía de que un plato se sirva a todas horas.",
-    "Para bebidas extra, cuenta seis cafés en Quito a USD 2,05 y cuatro cafés en las islas a USD 3,75 por persona. Suma USD 23 por una eSIM de Ecuador de 15 días y 5 GB para un teléfono compatible en el viaje económico, o una por viajero en los demás. Descarga mapas antes del vuelo a las islas; el precio de los datos es independiente de la cobertura en un sitio de visita concreto."
+    "El día 7 es el día de las tierras altas: por la mañana, un taxi a las tortugas de El Chato y al bosque de scalesias de Los Gemelos, y después la Estación Científica Charles Darwin, de entrada gratuita. Por persona, con la mitad del taxi (USD 42) y la mitad de la habitación, margen incluido:"
+   ],
+   "bullets": [
+    "**Económico, unos USD 100:** almuerzo en el mercado y cena en un quiosco (unos USD 18), Costa del Sol (USD 31).",
+    "**Gama media, unos USD 160:** almuerzo de ceviche y cena en un quiosco (unos USD 27), Hotel Mainao (USD 80).",
+    "**Confort, unos USD 290:** almuerzo en 1835 y cena en el malecón (unos USD 51), dos taxis acuáticos, el Angermeyer (unos USD 182)."
    ]
   },
   {
-   "title": "Cómo suman las cuentas",
+   "title": "Siete días en el continente",
    "paragraphs": [
-    "| Para dos, USD | Económico | Gama media | Confort |\n| --- | ---: | ---: | ---: |\n| Habitaciones y desayunos | 638,00 | 1.029,96 | 1.561,96 |\n| Almuerzos y cenas | 327,64 | 487,64 | 723,64 |\n| Transporte en tierra | 282,40 | 282,40 | 319,40 |\n| Visitas y tasas en las islas | 576,00 | 676,00 | 732,00 |\n| Bebidas y datos móviles | 77,60 | 100,60 | 100,60 |\n| Subtotal en tierra | 1.901,64 | 2.576,60 | 3.437,60 |\n| 10 % para snacks, propinas e imprevistos | 190,16 | 257,66 | 343,76 |",
-    "Los costos en tierra de la gama media suman USD 2.576,60 para dos sin contar el margen. Multiplica la suma de esos costos y de tus pasajes reales a las islas por 1,10 para obtener un nuevo total. Añade un seguro de viaje personal y cualquier impuesto hotelero adicional de tu reserva."
+    "Nuestra [ruta de siete días](ecuador/ecuador-7-days) deja fuera las islas: tres noches en Quito con un día en Otavalo, una en un lodge cerca de Cotopaxi y dos en Baños, con un auto reservado en cada trayecto. Para dos personas que comparten habitación, sin la cena en el lodge de Cotopaxi:",
+    "| Nivel | Por persona, aprox. | Para dos, aprox. | Habitaciones incluidas, para dos |\n| --- | ---: | ---: | ---: |\n| Económico | USD 560 (GBP 430) | USD 1.130 | USD 280 |\n| Gama media | USD 850 (GBP 650) | USD 1.690 | USD 740 |\n| Confort | USD 1.280 (GBP 980) | USD 2.550 | USD 1.450 |",
+    "Quito es como más arriba. Cerca de Cotopaxi: Chuquiragua Lodge (unos USD 102), Hacienda Los Mortiños (unos USD 152 con desayuno) o Hacienda El Porvenir (unos USD 175); en Baños, Hostal Timara (unos USD 24), La Floresta Hotel (unos USD 95) o Sangay Spa Hotel (unos USD 143), al precio medio de KAYAK para una noche entre semana. Los cuatro autos cuestan USD 35, 110, 140 y 110 por vehículo: del aeropuerto a Quito, de allí al lodge, a Baños y de vuelta al aeropuerto; si en lugar del traslado de USD 140 se toma el auto de día completo por el parque nacional que figura en el itinerario, a USD 170, la semana de gama media sube a unos USD 1.730 para dos.",
+    "Cada nivel suma el día a Otavalo de Day Tours Ecuador (USD 55 por persona con almuerzo, más USD 5 en efectivo en el reloj de sol de Quitsato), La Compañía, las Termas de la Virgen (USD 4), el Pailón del Diablo (USD 3), una eSIM y el margen del 10 %, que cubre el trayecto a Río Verde. Los almuerzos en Baños son platos de mercado de hornado o llapingachos (unos USD 3), o en Llanganates, en Río Verde, el día de la cascada (menú del día USD 17,50, trucha USD 18,50, jugo USD 4). Las cenas, y los demás almuerzos del nivel de confort, cuestan unos USD 8, 12 o 15, con los precios de los llapingachos, el seco de pollo o la fritada de Hasta la Vuelta, Señor, en Quito. La cena en el lodge va aparte y no está en estos totales."
    ]
   },
   {
-   "title": "Suma el vuelo desde tu país",
+   "title": "Vuelos y el total con el vuelo",
    "paragraphs": [
-    "Iberia mostraba un Londres–Quito de ida y vuelta desde GBP 1.015 del 23 de mayo al 14 de junio de 2027, un viaje más largo. Dos billetes a ese precio sumarían GBP 2.030 a tu gasto en Ecuador. Si los vuelos nacionales también coincidieran con las tarifas mínimas anunciadas, el ejemplo combinado de gama media sería de unos USD 3.430 más GBP 2.030 para dos. Calcula el precio del vuelo internacional de ida y vuelta para tus propias diez noches, cabina y equipaje."
+    "Reserva primero los vuelos a las islas, porque fijan las fechas de toda la ruta. Avianca y LATAM vuelan directo de Quito a Baltra en unas 2 horas y 15 minutos; haz la conexión por Quito, no por Guayaquil ([guía de Galápagos](ecuador/galapagos)). Paga la entrada al parque en dólares en efectivo en Baltra. Tras las inundaciones en Santa Cruz se declaró una emergencia el 31 de octubre de 2026, y el Reino Unido informó de cortes de carreteras y de trastornos en los viajes al aeropuerto de Baltra, así que comprueba que la carretera entre Itabaca y Puerto Ayora esté abierta antes de volar.",
+    "Desde Londres, KAYAK muestra conexiones con una escala por Bogotá, Madrid o Ámsterdam a GBP 902-1.333 ida y vuelta durante el último año, así que cuenta con unas **GBP 900-1.330 por persona**. Con los totales de diez días:",
+    "| Nivel | Por persona, GBP | Para dos, GBP |\n| --- | ---: | ---: |\n| Económico | 1.970-2.400 | 3.930-4.790 |\n| Gama media | 2.520-2.950 | 5.040-5.910 |\n| Confort | 3.550-3.980 | 7.100-7.960 |",
+    "El día 10, el vuelo desde San Cristóbal aterriza en el aeropuerto de Quito, de donde sale el vuelo de regreso a casa. Reserva los dos en un mismo billete si puedes; con billetes separados, añade una noche en Quito y vuela a casa al día siguiente."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "¿Se reparten las cuatro noches en las islas entre varias islas?",
-   "a": "No. Las cuatro son en Puerto Ayora, en Santa Cruz. Este presupuesto no incluye tarifas de lancha rápida entre islas."
+   "q": "¿Cuánto cuesta un viaje de diez días a Ecuador?",
+   "a": "Con nuestra ruta por Quito y Galápagos, unos USD 1.390 por persona en nivel económico, USD 2.120 en gama media o USD 3.460 en confort para dos personas que comparten habitación, con todas las noches, comidas, vuelos a las islas y tasas del parque. Un billete de ida y vuelta desde Londres suma unas GBP 900-1.330 por persona."
   },
   {
-   "q": "¿Qué parte del costo en las islas es obligatoria para esta pareja?",
-   "a": "La entrada al parque y las tarjetas de control de tránsito suman USD 440 para dos adultos británicos no residentes. Otras categorías de visitantes pagan tasas distintas del parque."
+   "q": "¿Cuánto debo presupuestar al día en Ecuador?",
+   "a": "Unos USD 140 por persona y día en nivel económico, USD 210 en gama media y USD 350 en confort, habitación incluida, como promedio de diez días entre los que hay seis en Galápagos. La semana en el continente sale a unos USD 80, 120 o 180 al día."
   },
   {
-   "q": "¿Puedo dividir a la mitad cada línea para un viaje en solitario?",
-   "a": "No. Un huésped solo pierde el reparto de la habitación, y el traslado en Quito se cobra por vehículo."
+   "q": "¿Qué parte del costo corresponde a Galápagos?",
+   "a": "La mayor parte. Por persona, la entrada al parque y la tarjeta de tránsito (USD 220), los dos vuelos a las islas (unos USD 317-415 según el nivel), el día a North Seymour (USD 240), la lancha entre las islas (USD 30-55, más los taxis acuáticos a USD 0,80) y el bus, la barcaza y el bus o taxi de Baltra suman unos USD 820-960 antes de las habitaciones en las islas; las comidas en las islas añaden unos USD 120-280 a lo largo de los seis días."
   },
   {
-   "q": "¿Por qué un traslado de regreso es más caro?",
-   "a": "El presupuesto de ida usa transporte público. El regreso es un servicio concreto, contratado de antemano, del hotel al aeropuerto."
+   "q": "¿Están incluidos los vuelos a Galápagos en los totales?",
+   "a": "Sí. Los vuelos de Quito a Baltra y de San Cristóbal de regreso a Quito se calculan con las tarifas típicas de KAYAK de cada ruta: unos USD 317, 366 o 415 por persona para la pareja, según el nivel. Solo el vuelo desde tu país va aparte."
+  },
+  {
+   "q": "¿Puedo dividir los totales a la mitad para un viaje en solitario?",
+   "a": "No. Quien viaja solo paga la habitación entera, el auto del aeropuerto (USD 35 por trayecto) y el taxi por las tierras altas (USD 84)."
   }
  ],
  "food": [],
  "hotelBases": [
   {
-   "name": "Hotel Seis de Diciembre",
-   "note": "Cinco noches antes de volar a Baltra."
+   "name": "Centro histórico de Quito",
+   "note": "Noches 1 a 3, antes del vuelo a Baltra.",
+   "hotels": [
+    {
+     "note": "Las tres noches en Quito del nivel económico, un hotel de tres estrellas a pocas calles de la iglesia de Santo Domingo.",
+     "rate": "Unos USD 42 la noche con desayuno, precio medio de KAYAK para una noche entre semana, 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las tres noches en Quito de la gama media, en la calle empedrada de La Ronda.",
+     "rate": "Unos USD 132 la noche con desayuno buffet, precio medio de KAYAK para una noche entre semana, 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las tres noches en Quito del nivel de confort, en la plaza principal.",
+     "rate": "Unos USD 329 la noche, precio medio de KAYAK para una noche entre semana, 2 de diciembre de 2026; pregunta si el desayuno está incluido"
+    }
+   ]
   },
   {
-   "name": "Hotel Mainao",
-   "note": "La doble de gama media y la king de confort están en este hotel."
+   "name": "Puerto Ayora",
+   "note": "Noches 4 a 7, para la estación científica, North Seymour y las tierras altas.",
+   "hotels": [
+    {
+     "note": "Las cuatro noches en las islas del nivel económico, en un hotel de una familia establecida en Santa Cruz desde 1940.",
+     "rate": "USD 50 la noche por la habitación matrimonial más USD 12 por el desayuno para dos, sitio web del hotel, 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las cuatro noches en las islas de la gama media, en una calle tranquila cerca de los principales restaurantes.",
+     "rate": "USD 159,99 la noche por una doble con desayuno e impuestos, sitio web del hotel, 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las cuatro noches en las islas del nivel de confort, a las que solo se llega en taxi acuático.",
+     "rate": "Unos USD 364 la noche con desayuno, precio medio de KAYAK para una noche entre semana, 2 de diciembre de 2026"
+    }
+   ]
   },
   {
-   "name": "Hotel Seis de Diciembre",
-   "note": "Una noche aparte antes de la salida internacional."
+   "name": "Puerto Baquerizo Moreno",
+   "note": "Noches 8 y 9, antes del vuelo de San Cristóbal a Quito.",
+   "hotels": [
+    {
+     "note": "Las dos noches en San Cristóbal del nivel económico, una pensión de tres estrellas en el pueblo; el desayuno no está incluido.",
+     "rate": "Unos USD 35 la noche, precio medio de KAYAK para una noche entre semana, 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las dos noches en San Cristóbal de la gama media, junto a Playa de Oro.",
+     "rate": "Unos USD 224 la noche con desayuno, precio medio de KAYAK para una noche entre semana, 2 de diciembre de 2026"
+    },
+    {
+     "note": "Las dos noches en San Cristóbal del nivel de confort, un hotel de cuatro estrellas en la calle Charles Darwin.",
+     "rate": "Unos USD 391 la noche, precio medio de KAYAK para una noche entre semana, 2 de diciembre de 2026; pregunta si el desayuno está incluido"
+    }
+   ]
   }
  ],
  "sources": [
   {
-   "label": "Registro Oficial · normas para visitantes de Galápagos, artículo 6",
-   "supports": "Una agencia de viajes de Galápagos registrada gestiona las reservas anticipadas para Las Grietas y el guía naturalista presenta la reserva antes de entrar."
+   "label": "KAYAK · vuelos de Quito a Baltra",
+   "supports": "Precios típicos de ida y vuelta de USD 309-439; vuelos directos con Avianca y LATAM; duración media de 2 h 14 min."
   },
   {
-   "label": "Hotel Seis de Diciembre · tarifas",
-   "supports": "Precio de la habitación doble, desayuno y dirección en Quito."
+   "label": "KAYAK · vuelos de San Cristóbal a Quito",
+   "supports": "Vuelos de ida y vuelta San Cristóbal-Quito, normalmente por USD 325-391."
+  },
+  {
+   "label": "KAYAK · vuelos de Londres a Quito",
+   "supports": "Los vuelos de ida y vuelta Londres-Quito van de GBP 902 a GBP 1.333 en los últimos 12 meses; con conexiones por Madrid, Ámsterdam y Bogotá, entre otras."
+  },
+  {
+   "label": "Banco Central Europeo · tipo de referencia del dólar estadounidense",
+   "supports": "USD 1,0907 por euro el 1 de diciembre de 2026."
+  },
+  {
+   "label": "Banco Central Europeo · tipo de referencia de la libra esterlina",
+   "supports": "GBP 0,83543 por euro el 1 de diciembre de 2026 (unos USD 1,31 por libra, a tipo cruzado)."
+  },
+  {
+   "label": "KAYAK · Hostal Viena Internacional",
+   "supports": "Precio medio de una noche entre semana USD 42; 3 estrellas; Flores 600, esquina con Chile; desayuno gratuito; la iglesia de Santo Domingo como referencia más cercana."
+  },
+  {
+   "label": "KAYAK · La Casona de la Ronda",
+   "supports": "Precio medio de una noche entre semana USD 132; dirección La Ronda, calle Morales OE1-160."
+  },
+  {
+   "label": "La Casona de la Ronda · habitaciones",
+   "supports": "Las tarifas de las habitaciones incluyen desayuno buffet."
+  },
+  {
+   "label": "KAYAK · Plaza Grande Hotel",
+   "supports": "Precio medio de una noche entre semana USD 329; dirección García Moreno N5-16 y Chile."
   },
   {
    "label": "Costa del Sol Guest House · habitaciones",
-   "supports": "Tarifa por noche de la doble y suplemento de desayuno para dos personas en Puerto Ayora."
+   "supports": "Habitación matrimonial USD 50 la noche sin desayuno, desayuno para dos USD 12; Islas Plaza, Puerto Ayora."
   },
   {
    "label": "Hotel Mainao · tarifas de habitaciones",
-   "supports": "Tarifas de la habitación doble y de la superior con impuestos y desayuno incluidos."
+   "supports": "Habitación doble o matrimonial USD 159,99 con impuestos y desayuno incluidos."
   },
   {
-   "label": "Hotel Mainao · habitación superior",
-   "supports": "Cama king, balcón privado y tarifa."
+   "label": "Hotel Mainao · dirección",
+   "supports": "Calle Matazarnos e Indefatigable, Puerto Ayora."
+  },
+  {
+   "label": "KAYAK · Angermeyer Waterfront Inn",
+   "supports": "Precio medio de una noche entre semana USD 364; situado en Punta Estrada, Puerto Ayora; desayuno gratuito preparado al momento."
+  },
+  {
+   "label": "KAYAK · Casa de Jeimy",
+   "supports": "Precio medio de una noche entre semana USD 35; 3 estrellas; Colón y Av. 12 de Febrero."
+  },
+  {
+   "label": "KAYAK · Golden Bay Galápagos",
+   "supports": "Precio medio de una noche entre semana USD 391; 4 estrellas; calle Charles Darwin, lote 3."
+  },
+  {
+   "label": "KAYAK · Casa Opuntia",
+   "supports": "Precio medio de una noche entre semana USD 224; situada en la Avenida Charles Darwin, Puerto Baquerizo Moreno."
+  },
+  {
+   "label": "Casa Opuntia · San Cristóbal",
+   "supports": "Hotel frente al mar junto a Playa de Oro; desayuno incluido."
+  },
+  {
+   "label": "Hasta la Vuelta, Señor · carta",
+   "supports": "Restaurante del centro histórico, abierto de lunes a sábado de 12:00 a 22:00 y los domingos de 12:00 a 21:00; precios con impuestos del locro quiteño, locro de quinua, empanadas, humita, tamal, llapingachos, seco de pollo, fritada, seco de chivo, ceviche de Jipijapa, corvina y postres. La sección de siete días calcula las cenas en Baños con los precios de sus llapingachos (USD 7,99), seco de pollo (11,99) y fritada (14,99)."
+  },
+  {
+   "label": "Hasta la Vuelta, Señor · carta 2026 (PDF)",
+   "supports": "Precios de las bebidas: agua USD 2,50, jugo natural 3,50, limonada con menta 3,80, chicha 2,99, Pilsener 3,99, cerveza artesanal 5,99."
+  },
+  {
+   "label": "La Capilla · restaurante",
+   "supports": "Restaurante frente a la iglesia de San Francisco; hornado Cantuña a USD 16,09."
+  },
+  {
+   "label": "1835 Restaurant & Coffee · carta de desayunos y almuerzos",
+   "supports": "Precios en Puerto Ayora: hamburguesa Bahía Gardner USD 15,99, Ceviche Lab 17,99."
+  },
+  {
+   "label": "1835 Restaurant & Coffee · carta de bebidas",
+   "supports": "Jugo del día USD 4,50, agua 3,50."
   },
   {
    "label": "Ruta Shuttle · traslado del aeropuerto de Quito",
-   "supports": "Precio mínimo por vehículo, capacidad de pasajeros, puntos de origen y destino en el aeropuerto y la ciudad."
+   "supports": "Traslado privado entre el aeropuerto y la ciudad desde USD 35 por vehículo, sedán o SUV para un máximo de tres pasajeros."
   },
   {
-   "label": "Visit Quito · cómo moverse",
-   "supports": "Tarifa estándar de adulto del Metro y opciones de boleto con QR."
+   "label": "Parque Nacional Galápagos · llegada a las islas",
+   "supports": "Entrada al parque USD 200 para adultos extranjeros; tarjeta de tránsito USD 20; bus Baltra-Itabaca USD 5, barcaza USD 1, bus a Puerto Ayora unos USD 5 o camioneta blanca taxi USD 30 para un máximo de cuatro personas; el aeropuerto de San Cristóbal está a 10 minutos del pueblo. Del aeropuerto de San Cristóbal al pueblo en bus o taxi, unos USD 2-3."
   },
   {
-   "label": "LATAM Ecuador · Quito a Baltra",
-   "supports": "Importe mínimo anunciado solo de ida de Quito a Baltra."
+   "label": "Parque Nacional Galápagos · tasa de entrada",
+   "supports": "Tasas de entrada de conservación según la categoría de visitante."
   },
   {
-   "label": "LATAM Ecuador · Baltra a Quito",
-   "supports": "Importe mínimo aparte, solo de ida, de Baltra a Quito."
+   "label": "Consejo de Gobierno del Régimen Especial de Galápagos · tarjeta de tránsito digital",
+   "supports": "Registro de la TCT en línea, pago de USD 20 con tarjeta de crédito y validación del QR en el aeropuerto de salida del continente."
   },
   {
-   "label": "Ecogal · de Baltra a Puerto Ayora",
-   "supports": "Tarifas estimadas de ida del bus, la barcaza y el tramo por carretera en la isla de Santa Cruz."
+   "label": "Parque Nacional Galápagos · barcos entre islas",
+   "supports": "Barcos de pasajeros entre las islas habitadas, de unas 2-3 horas, a USD 30 por persona y trayecto en las agencias cercanas al muelle."
   },
   {
-   "label": "Ecuador Trails · de Puerto Ayora a Baltra",
-   "supports": "Precio mínimo por pasajero del traslado de regreso al aeropuerto, ferri y tasas de transporte."
+   "label": "GPS Ferry Transfers · tarifas",
+   "supports": "Asiento Santa Cruz-San Cristóbal USD 55 por persona."
+  },
+  {
+   "label": "GPS Ferry Transfers · preguntas frecuentes de los pasajeros",
+   "supports": "Recogida en el hotel 60 minutos antes de zarpar incluida; taxi acuático hasta el barco en Santa Cruz USD 0,80, pagado en efectivo."
+  },
+  {
+   "label": "Ecogal · transporte del aeropuerto de Baltra",
+   "supports": "Bus Lobito del aeropuerto al canal de Itabaca, unos USD 5 y 10 minutos; barcaza USD 1 y 10 minutos."
   },
   {
    "label": "Taxi Express Galápagos · traslados en Santa Cruz",
-   "supports": "Precio por vehículo del traslado por la carretera de Itabaca y de la excursión a Los Gemelos."
+   "supports": "Trayecto hotel-reserva de El Chato-hotel con Los Gemelos y los túneles de lava, USD 84 para una a cuatro personas, unas 3 horas."
   },
   {
-   "label": "Consejo de Gobierno de Galápagos · tarjeta de tránsito digital",
-   "supports": "Tarjeta de control de tránsito de USD 20 y validación en el aeropuerto."
+   "label": "Feeling Galápagos · North Seymour",
+   "supports": "Excursión de un día desde USD 240 por persona: recogida a las 08:00, unas 7 horas, guía bilingüe, almuerzo, equipo de snorkel, North Seymour y Bachas."
   },
   {
-   "label": "Parque Nacional Galápagos · tasas para visitantes",
-   "supports": "Tasa general para visitantes adultos extranjeros y otras categorías."
+   "label": "Feeling Galápagos · excursión por la bahía",
+   "supports": "Excursión por la bahía USD 50, unas 3 horas y 30 minutos, guía bilingüe; salinas, Playa de los Perros, mirador de Tintoreras, Canal del Amor y Las Grietas."
+  },
+  {
+   "label": "Perfect Destiny Salvatravel · Kicker Rock de día completo",
+   "supports": "Excursión de snorkel de siete horas a Kicker Rock (León Dormido) desde San Cristóbal a USD 208, con almuerzo y equipo de snorkel incluidos, traje de neopreno no incluido."
+  },
+  {
+   "label": "Fundación Iglesia de la Compañía · información para visitantes",
+   "supports": "Adultos extranjeros USD 6 (adultos ecuatorianos USD 3)."
   },
   {
    "label": "Sistema de Museos de Quito · Museo de la Ciudad",
-   "supports": "Entrada para visitantes adultos de fuera de América Latina."
+   "supports": "Entrada USD 8 para visitantes extranjeros de fuera de América Latina."
   },
   {
-   "label": "Day Tours Ecuador · Otavalo",
-   "supports": "Días de salida, precio por persona, guía, transporte, almuerzo incluido y entrada aparte al reloj de sol."
+   "label": "Fundación Charles Darwin · visitar las islas",
+   "supports": "Entrada gratuita a la estación científica, abierta todos los días de 08:00 a 18:00; tortugas gigantes en El Chato y Rancho Manzanillo; bosque de scalesias en Los Gemelos."
   },
   {
-   "label": "Feeling Galapagos · Tour de Bahía",
-   "supports": "Precio mínimo del tour por la bahía por pasajero, guía e itinerario."
+   "label": "Airalo · eSIM de Ecuador",
+   "supports": "eSIM de Ecuador de 15 días y 5 GB a USD 23."
   },
   {
-   "label": "Hasta la Vuelta, Señor · menú de Quito",
-   "supports": "Precios de almuerzo y cena en Quito con impuestos incluidos."
-  },
-  {
-   "label": "Italo Café · menú de Quito",
-   "supports": "Precio de un americano en Quito."
-  },
-  {
-   "label": "1835 Restaurant & Coffee · almuerzo",
-   "supports": "Precios de sándwich, hamburguesa y ceviche en Puerto Ayora."
-  },
-  {
-   "label": "1835 Restaurant & Coffee · cena",
-   "supports": "Precios de la parmigiana de verduras, la puttanesca y el pescado brujo mediano."
-  },
-  {
-   "label": "1835 Restaurant & Coffee · bebidas",
-   "supports": "Precio del americano en Puerto Ayora."
-  },
-  {
-   "label": "Airalo · planes de datos de Ecuador",
-   "supports": "Paquete de datos de Ecuador de 15 días y 5 GB en dólares estadounidenses."
-  },
-  {
-   "label": "Iberia · Londres a Quito",
-   "supports": "Ejemplo fechado en libras esterlinas de ida y vuelta para un viaje más largo."
-  },
-  {
-   "label": "Banco Central Europeo · referencia del dólar",
-   "supports": "Dólares estadounidenses por euro al 27 de noviembre de 2026 para la comparación de divisas."
+   "label": "FCDO del Reino Unido · requisitos de entrada a Ecuador",
+   "supports": "Estancias sin visado de hasta 90 días en cualquier periodo de 12 meses; los visitantes de Galápagos necesitan justificante de alojamiento, un vuelo de regreso y un seguro médico."
   },
   {
    "label": "FCDO del Reino Unido · inundaciones en Santa Cruz",
-   "supports": "Emergencia por inundación en Santa Cruz, cierres de carreteras y trastornos en los viajes al aeropuerto de Baltra."
+   "supports": "Emergencia declarada el 31 de octubre tras las inundaciones en Santa Cruz; cortes de carreteras, cortes de electricidad y trastornos en los viajes al aeropuerto de Baltra."
+  },
+  {
+   "label": "Galápagos Land Tours · comida y precios en Galápagos",
+   "supports": "Rangos típicos de 2026 en las islas habitadas: almuerzo del día USD 5-8; desayuno local de bolón o huevos con café 3-6; ceviche 8-12 en un local de la zona; plato de pescado a la parrilla 8-12 en un local, 18-28 en un restaurante turístico; cerveza local 2,50-4 en un local, 5-7 en uno turístico; agua embotellada 1-2; encebollado unos 3,50; quioscos de la calle Charles Binford que cierran la calle por la tarde y almuerzo del Mercado Municipal en Puerto Ayora; El Sabor Costeño, El Descanso Marinero (platos principales 15-25) y The Pier en Puerto Baquerizo Moreno."
+  },
+  {
+   "label": "KAYAK · Chuquiragua Lodge & Spa",
+   "supports": "Precio medio de una noche entre semana USD 102; Calle Principal Vía al Pucará, cerca de Machachi."
+  },
+  {
+   "label": "KAYAK · Hacienda Los Mortiños",
+   "supports": "Precio medio de una noche entre semana USD 152; Santa Ana del Pedregal; desayuno completo gratuito."
+  },
+  {
+   "label": "KAYAK · Hacienda El Porvenir",
+   "supports": "Precio medio de una noche entre semana USD 175; a 4 km de la entrada norte del Parque Nacional Cotopaxi."
+  },
+  {
+   "label": "KAYAK · Hostal Timara",
+   "supports": "Precio medio de una noche entre semana USD 24; Pedro Vicente Maldonado y Luis A. Martínez, Baños."
+  },
+  {
+   "label": "KAYAK · La Floresta Hotel",
+   "supports": "Precio medio de una noche entre semana USD 95; Montalvo y Thomás Halflants, Baños."
+  },
+  {
+   "label": "KAYAK · Sangay Spa Hotel",
+   "supports": "Precio medio de una noche entre semana USD 143; Plaza Isidro Ayora 100, Baños."
+  },
+  {
+   "label": "Ruta Shuttle · de Quito a Cotopaxi",
+   "supports": "Auto privado desde un hotel de Quito o desde el aeropuerto hasta el Parque Nacional Cotopaxi o una hacienda cercana desde USD 110 por vehículo."
+  },
+  {
+   "label": "TelefériQo · preguntas frecuentes",
+   "supports": "Tarifa de adulto USD 9 sin cédula de identidad ecuatoriana (el viaje del itinerario de diez días, que queda fuera de estos totales)."
+  },
+  {
+   "label": "Discover Baños · traslados privados",
+   "supports": "Sedán desde la zona de alojamiento de Cotopaxi a Baños USD 140, unas 3 horas; de Baños al aeropuerto de Quito USD 110, unas 3 horas y media; otras ciudades o rutas (el día completo por el parque del itinerario de siete días), sedán USD 170."
+  },
+  {
+   "label": "Day Tours Ecuador · excursión de un día a Otavalo",
+   "supports": "USD 55 por persona, excursión en grupo de 12 horas desde Quito los martes y sábados; incluye el mercado de Otavalo, la laguna de cráter de Cuicocha y el almuerzo. La entrada al reloj de sol de Quitsato, USD 5, se paga en efectivo y no está incluida."
+  },
+  {
+   "label": "Discover Baños · aguas termales",
+   "supports": "Termas de la Virgen, los baños tradicionales del centro: adultos USD 4."
+  },
+  {
+   "label": "Cascada El Pailón · visita",
+   "supports": "Entrada en Río Verde, a unos 20 minutos por la carretera Baños-Puyo; adultos USD 3 de día."
+  },
+  {
+   "label": "Hotel Spa Miramelindo · Restaurante Llanganates",
+   "supports": "Restaurante de Río Verde, carta de 2026 con impuestos: menú del día USD 17,50, trucha a la plancha 18,50, jugo natural por vaso 4,00."
+  },
+  {
+   "label": "Quito Trips · qué hacer en Baños",
+   "supports": "Operador local, actualizado el 27 de octubre de 2026: en el mercado central, llapingachos o un plato de hornado por dos o tres dólares."
   }
  ],
  "airport": {
-  "name": "Aeropuerto Internacional Mariscal Sucre"
+  "name": "Aeropuerto Internacional Mariscal Sucre",
+  "onward": "El viaje presupuestado empieza en el aeropuerto de Quito y termina allí el día 10, tras el vuelo desde San Cristóbal. La [guía de transporte](ecuador/transport-ecuador) explica el trayecto desde el aeropuerto y las conexiones entre las islas."
  },
  "photos": {
   "ecuador-trip-cost-1": {
    "alt": "Una torre de iglesia y una amplia plaza pavimentada bajo un cielo azul",
-   "caption": "La Plaza de Santo Domingo en Quito."
+   "caption": "Plaza de Santo Domingo, en Quito."
   },
   "ecuador-trip-cost-2": {
-   "alt": "La zona de recogida frente a la terminal del aeropuerto de Quito",
+   "alt": "El bordillo frente a la terminal del aeropuerto de Quito",
    "caption": "El acceso al aeropuerto Mariscal Sucre."
   },
   "ecuador-trip-cost-3": {
-   "alt": "Un lobo marino en el suelo mojado del mercado de pescado de Puerto Ayora",
-   "caption": "El mercado de pescado en el malecón de Santa Cruz."
+   "alt": "Un lobo marino sobre el suelo mojado del mercado de pescado de Puerto Ayora",
+   "caption": "El mercado de pescado del malecón de Santa Cruz."
   },
   "ecuador-trip-cost-4": {
    "alt": "Una iguana terrestre junto a un cactus en Baltra",
@@ -240,9 +445,9 @@
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
