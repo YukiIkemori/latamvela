@@ -1,199 +1,412 @@
 {
  "lang": "fi",
  "source": "panama-trip-cost",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Panaman matkan hinta",
  "province": "Panama",
- "title": "Mitä kymmenen yötä Panamassa maksaa kahdelle",
- "description": "Vertaa kolmea budjettia kymmeneksi yöksi Panama Cityssä, Guna Yalassa ja Boquetessa: mökki kahdelle, kotimaan lento ja bussi takaisin pääkaupunkiin.",
- "searchIntent": "Laske kymmenen yön Panaman matkan hinta kahdelle aikuiselle, mukaan lukien Guna Yalan mökki, kahvialue, kanava ja yksi kotimaan lento.",
- "intro": "Kahteen saariyöhön sisältyvät vuoteet, veneet ja seitsemän ateriaa. Ylängöllä kahden hengen huone ja tilavierailu ostetaan erikseen. Tämä yksitoistapäiväinen matka antaa saarille ja kahvialueelle kummallekin omaa aikaa. Lisäksi se jättää pääkaupunkiin kaksi yötä Davidista tulevan pitkän bussimatkan jälkeen.",
- "answer": "Kymmenen yötä jaetussa huoneessa maksaa noin US$1 530 / US$1 720 / US$2 190 henkeä kohden säästö-, keski- ja mukavuustasolla. Keskitason matka maksaa kahdelta US$3 430, mukaan lukien saarimajoitus ja kotimaan lento, jonka hinnaksi arvioidaan US$150 hengeltä. Selvitä kummankin lentolipun hinta ennen kuin maksat Wailidubin majoituksen. Kansainväliset lennot eivät sisälly hintaan.",
- "duration": "11 päivää / 10 yötä, kaksi aikuista",
- "base": "Panama City (5 yötä), Isla Wailidub (2) ja Boquete (3)",
- "season": "Esimerkkinä 30. maaliskuuta–9. huhtikuuta 2027; yöpymispaikat, liput ja veneiden kulku edellyttävät päivätyn varauksen.",
+ "title": "Mitä kymmenen päivää Panamassa maksaa: Boquete ja Bocas del Toro kahdelle",
+ "description": "Kolme budjettia kymmenelle päivälle Panama Cityssä, Boquetessa ja Bocas del Torossa kahdelle: hotellit, ateriat, lennot, veneet, retket sekä Guna Yalan viikko.",
+ "searchIntent": "Paljonko kymmenen päivää Panamassa maksaa: kaiken kattava budjetti Panama Cityyn, Boquetelle ja Bocas del Torolle edullisella, keskihintaisella ja mukavuustasolla, hotelleineen, ruokineen, kotimaanlentoineen, kuljetuksineen, retkineen, eSIMeineen ja Lontoon lentoineen, sekä Guna Yalan viikko.",
+ "intro": "Klassinen ensimmäinen Panaman-matka, [ensimmäisen matkan oppaamme](panama/first-trip-panama) läntinen reitti, viettää kaksi yötä Panama Cityssä kanavaa varten, lentää Davidiin kolmeksi yöksi Boqueten kahvivuorille, ylittää tien ja vesireitin pakettiautolla ja vesitaksilla kolmeksi yöksi Bocas Towniin Isla Colónilla ja lentää takaisin pääkaupunkiin viimeiseksi yöksi. Tämä opas hinnoittelee reitin kolmella tasolla kahdelle huonetta jakavalle henkilölle, 2. joulukuuta 2026 myynnissä olleilla hinnoilla ja lentohinnoilla. Jokainen huone, ateria, lento, kuljetus, retki ja puistomaksu on mukana kokonaissummissa nimetyissä hotelleissa, ravintoloissa ja palveluntarjoajilla, ja Lontoon lento on omalla rivillään; viimeinen osio hinnoittelee edullisemman viikon Panama Cityssä ja Guna Yalassa.",
+ "answer": "Kymmenen päivää Panama Cityn, Boqueten ja Bocas Townin kautta maksaa noin **US$1 160 per henkilö edullisesti**, **US$1 650 keskihintaisesti** tai **US$2 620 mukavuustasolla**, kun kaksi henkilöä jakaa huoneen, 2. joulukuuta 2026 myynnissä olleilla hinnoilla ja lentohinnoilla, ilman kotoa lähtevää lentoa. Se kattaa yhdeksän hotelliyötä, kaikki ateriat, lennot Tocumenista Davidiin ja Bocasista Albrookiin, pakettiauton ja vesitaksin Boquetesta Bocasiin, lentokenttäkuljetukset, kanavan, kahvitilan, veneen Old Bankiin, kaksi venematkaa, eSIMit ja 10 prosentin varauksen. Kaksi hintaa kannattaa tietää: Mirafloresin sulkujen lippu on **US$17,22** ulkomailla asuvalle aikuiselle, ja jaettu pakettiauto Boquetesta Bocas Towniin maksaa **US$40,95** henkilöltä vesitaksi mukaan lukien. Varaa kaksi kotimaanlentoa ensin, sitten kuljetus ja huoneet. Lontoon meno-paluu lisää noin GBP700–900 henkilöltä.",
+ "duration": "10 päivää, 9 yötä: 2 Panama Cityssä, 3 Boquetessa, 3 Bocas Townissa ja vielä 1 Panama Cityssä",
+ "base": "Panama Cityn finanssialue, Bajo Boquete ja Bocas Town Isla Colónilla",
+ "season": "Hinnoiteltu arkiyön hotellihinnoilla ja 2. joulukuuta 2026 myynnissä olleilla lentohinnoilla; maaliskuu on keskimäärin kuivin kuukausi Bocasissa ja osuu Tyynenmeren puolen kuivalle kaudelle.",
+ "cta": "Valitse tasosi, ja varaa sitten lennot Tocumen–David ja Bocas–Albrook, Boquete–Bocas-kuljetus ja huoneet.",
+ "stayText": "Varaa nämä huoneet kohteissa {places} omille päivämäärillesi; yllä olevat kokonaissummat käyttävät niiden hintoja.",
  "keywords": [
   "Panaman matkan hinta",
-  "Guna Yalan mökin hinta",
-  "Boqueten matkabudjetti",
-  "kymmenen yötä Panamassa"
+  "Panaman matkabudjetti",
+  "paljonko Panama maksaa",
+  "Panama 10 päivää hinta",
+  "Boquete Bocas del Toro budjetti",
+  "Panaman matkabudjetti päivässä"
  ],
  "sections": [
   {
-   "title": "Kokonaishinta kahdelle samassa huoneessa",
+   "title": "Kokonaissummat",
    "paragraphs": [
-    "| Taso | Henkeä kohden, USD | Kahdelle, USD |\n| --- | ---: | ---: |\n| Säästö | 1 530 | 3 050 |\n| Keskitaso | 1 720 | 3 430 |\n| Mukavuus | 2 190 | 4 390 |",
-    "Laskelma koskee kahta ulkomaista, Panamassa asumatonta aikuista, jotka saapuvat Tocumeniin (PTY) 30. maaliskuuta ja lähtevät 9. huhtikuuta. Öinä 1–2 yövytään Albrook Innissä, öinä 3–4 Wailidubilla ja yönä 5 taas Albrook Innissä. Päivänä 6 lennetään Albrookista (PAC) Davidiin. Öinä 6–8 ollaan Boquetessa. Päivänä 9 palataan päiväbussilla, ja öinä 9–10 yövytään kaupungissa. Alla olevat hinnat on pyöristetty laskemisen jälkeen US$10:n tarkkuudella; pyöristetyt rivit voivat poiketa kokonaissummasta.",
-    "| Kahdelle, USD | Säästö | Keskitaso | Mukavuus |\n| --- | ---: | ---: | ---: |\n| Kahdeksan hotelliyötä majoitusveroineen | 580 | 770 | 1 570 |\n| Kaksi mökkiyötä, kuljetukset, ateriat, retket ja maksut | 790 | 790 | 790 |\n| Paketin ulkopuoliset ateriat ja juomat | 420 | 570 | 600 |\n| Yksi kotimaan lento kummallekin | 300 | 300 | 300 |\n| Autot, shuttle ja bussi | 490 | 490 | 540 |\n| Kanava ja kahvitila | 100 | 100 | 100 |\n| Kaksi datapakettia | 100 | 100 | 100 |\n| 10 % välipaloihin, juomarahoihin ja pieniin muutoksiin | 280 | 310 | 400 |\n| Yhteensä | 3 050 | 3 430 | 4 390 |"
+    "Kymmenen päivää läntisellä reitillä kahdelle huonetta jakavalle henkilölle maksaa suunnilleen tämän, ilman Panamaan lentämistä:",
+    "| Taso | Per henkilö, noin | Kahdelle, noin | Siihen sisältyvät huoneet, kahdelle |\n| --- | ---: | ---: | ---: |\n| Edullinen | US$1 160 (GBP 890) | US$2 330 (GBP 1 780) | US$430 |\n| Keskihintainen | US$1 650 (GBP 1 260) | US$3 300 (GBP 2 530) | US$1 020 |\n| Mukavuustaso | US$2 620 (GBP 2 010) | US$5 240 (GBP 4 010) | US$2 350 |",
+    "Kokonaissummat kattavat jokaisen huoneen, aterian, kotimaanlennon, kuljetuksen, lipun ja venematkan, jotka on esitetty alla, kaksi eSIMiä sekä 10 prosentin varauksen juomia, välipaloja ja tippejä varten, joka lisätään kaikkeen paitsi huoneisiin. Ilman huoneita matka maksaa noin US$950, US$1 140 tai US$1 450 henkilöltä; kymmenen päivän ajalta koko matka on noin US$120, US$160 tai US$260 henkilöltä päivässä.",
+    "Hinnat ovat Yhdysvaltain dollareina, jotka vastaavat Panaman balboaa (B/.); punta on muunnettu noin US$1,31:n kurssilla puntaa kohden Euroopan keskuspankin viitekurssien mukaan, ja [rahaoppaamme](panama/money-panama) kertoo korteista ja käteisestä. Alla olevat rivit on pyöristetty US$10:iin, joten ne voivat poiketa kokonaissummista US$10:lla.",
+    "Kotoa lähtevä lento on lisäkulu. Meno-paluulennoilla Lontoosta vaihdetaan konetta matkalla, usein Madridissa, Bogotássa tai Amsterdamissa, ja KAYAK antaa niiden tyypilliseksi hinnaksi GBP677–887. Varaa noin **GBP700–900 henkilöltä**, noin US$910–1 180; sen kanssa kymmenen päivän matka tulee maksamaan:",
+    "| Taso | Per henkilö, US$ | Kahdelle, US$ |\n| --- | ---: | ---: |\n| Edullinen | 2 080–2 340 | 4 160–4 680 |\n| Keskihintainen | 2 560–2 820 | 5 130–5 650 |\n| Mukavuustaso | 3 530–3 800 | 7 070–7 590 |"
    ]
   },
   {
-   "title": "Valitse huone ja osta sitten saarimajoitus",
+   "title": "Matka, jonka tämä budjetti kattaa",
    "paragraphs": [
-    "Albrook Inn ilmoittaa kahden hengen huoneen hinnaksi alkaen US$76 yöltä, double junior suiten alkaen US$105 ja double master suiten alkaen US$111. Kullakin tasolla ostetaan viisi kaupunkiyötä sitä vastaavassa huoneessa. Boquetessa Town Hostal ilmoittaa kahden hengen huoneen hinnaksi US$49 ja huoneen, jossa on parivuode ja yhden hengen vuode, hinnaksi US$59, molemmat kahden hengen käytössä. Mukavuustason hinnassa käytetään Boquete Garden Innin US$290 standardihintaa deluxe king -huoneelle, jossa on terassi ja aamiainen. Kysy sen internethintaa ja mahdollista lomakauden lisämaksua ennen kuin sitoudut. Huonelaskelmassa julkaistuihin hintoihin on lisätty 10 % majoitusvero; vähennä se, jos se sisältyy jo saamaasi tarjoukseen.",
-    "Isla Wailidubilla pari jakaa veden päälle rakennetun mökin, jossa on oma kylpyhuone. Guna Yala Explorer ilmoittaa hinnaksi US$235 aikuiselta ensimmäiseltä yöltä ja US$135 toiselta. Kahden hengen US$786 sisältää matkanjärjestäjän ilmoittamat kaksi käteisellä maksettavaa maksua, US$20 sisäänpääsystä ja US$3 satamasta aikuiselta. Pakettiin kuuluvat jaettu 4×4-nouto kaupungin keskustasta, menopaluuveneet Cartísta, kaksi retkeä ja seitsemän ateriaa. Kun olet maksanut 50 % mökin ennakkomaksun, ota mukaan käteisenä US$416, joka kattaa loppumaksun ja molempien henkilöiden kaksi maksua. Juomat maksetaan erikseen. Sovi noutopaikka ja retkien nykyiset kohteet ennen maksamista. Jos merimatka perutaan, kysy ennen korvaavien huoneiden varaamista, mikä osa maksusta voidaan siirtää uusille päiville."
+    "Malli on kaksi henkilöä, jotka jakavat kahden hengen huoneen yhdeksän yötä, kolme kussakin Panama Cityn finanssialueella, Bajo Boquetessa ja Bocas Townissa, maaliskuun matkalla, Bocasin keskimäärin kuivimpana kuukautena. Jokainen hinta luettiin 2. joulukuuta 2026. Huoneiden hinnat eivät ole maaliskuun tarjouksia vaan kunkin hotellin tyypillinen arkiyön hinta kahdelle seuraavien kahden viikon ajalta KAYAKissa tai Boquete Town Hostalin oma US$49. Panama perii majoituksesta 10 prosentin veron, ja KAYAK näyttää listatut tarjoukset arvioiduin veroin ja maksuin, joten varmista, että varaamasi hinta sisältää veron. Lennot ovat vuoden 2027 alun päivämäärien hintoja; ateriat on hinnoiteltu nimettyjen ravintoloiden ruokalistoilta tai, kun listaa ei ole julkaistu, Degustan tyypillisestä hinnasta henkilöä kohden alkuruoalle, pääruoalle ja virvoitusjuomalle, ja kuljetukset ja retket palveluntarjoajien omilla hinnoilla.",
+    "Päivänä 1 laskeudutaan Tocumeniin; päivä 2 on Mirafloresia ja Amador Causewayta varten. Päivänä 3 lennetään Tocumenista Davidiin ja ajetaan ylös Boquetelle; päivä 4 on kahvitilakierros ja päivä 5 vapaa päivä. Päivänä 6 otetaan aamun pakettiauto Almiranteen ja vesitaksi Bocas Towniin, ja iltapäivä vietetään Old Bankissa Isla Bastimentosilla; päivä 7 on Bocas Water Taxin jaettu venematka Playa Estrellalle ja Boca del Dragolle, ja päivä 8 sen matka Zapatillan saarille ja Cayo Coralille. Päivänä 9 lennetään Bocasista Albrookin lentokentälle ja päivänä 10 kotiin Tocumenista. [Kymmenen päivän matkaohjelmamme](panama/panama-10-days) seuraa samaa reittiä.",
+    "Jos haluat oman veneen päivälle 7, yrityksen yksityinen matka Playa Estrellalle ja Boca del Dragolle maksaa US$342 enintään neljälle."
    ]
   },
   {
-   "title": "Ateriat veneiden ja bussin välissä",
+   "title": "Edullinen: noin US$2 330 kahdelle",
    "paragraphs": [
-    "Laske kaupunkiin viisi aamiaista, kaksi lounasta ja viisi illallista henkeä kohden. Varhaisena noutoaamuna Panama Cityssä ota aamiainen mukaan. El Trapiche ilmoittaa Bijao-aamiaisen hinnaksi US$5,25, Vía Argentina -aamiaisen US$7,25, sancochon US$5,95, ropa viejan US$7,95, Fiesta Panameñan US$13,50 ja puolen naulan corvinafileen US$16. Säästötason ateriat ovat Bijao, keitto ja liharuoka. Keskitasolla Vía Argentinan rinnalla ovat liharuoka ja Fiesta; mukavuustasolla Fiesta ja kala. Jokaiseen ateriaan on laskettu juoma, tason mukaan vesi US$2, chicha US$2,35 tai kookosvesi US$3,75. Nämä ovat vertailukohtia lähistön aterioille.",
-    "Boquetessa hinta-arvioiden pohjana ovat The Gardenin US$6 kaurapuuro tai US$7,50 munakas, US$6,50 voileipä ja US$7,50 kasvisburgeri. Ranskanperunat tai sipulirenkaat ja jäätee lisäävät hintaa US$3. Laske kummallekin kolme aamiaista, neljä lounasta, joista yksi on bussiin mukaan otettava eväslounas, ja kolme illallista. Ylemmillä tasoilla lounaaseen ja illalliseen lisätään tuo US$3 lisuke ja tee; mukavuustason huoneeseen sisältyvät sen kolme aamiaista. Laskelmaan kuuluu myös US$1,50 espresso jokaiseen erikseen hinnoiteltuun ylänköateriaan sekä 7 % marginaali mantereen ruokalistojen verolle. Saarilla kuusi juomaa hengeltä hintaan US$2 tuo budjettiin US$24; tämä perustuu San Blas Adventoursin ilmoittamaan US$1,50–2,50 hintahaarukkaan pullovedelle tai virvoitusjuomalle."
+    "Tämä taso tarkoittaa [majoitusoppaamme](panama/where-to-stay-panama) edullisia hotelleja, vakioaamiaisia ja panamalaisia annoksia, edullisimpia lentohintoja ja Boquete Town Hostalin ilmaista lentokentältä noutoa."
+   ],
+   "bullets": [
+    "**Huoneet, noin US$430.** Kolme yötä Tower House Suite Hotelissa Calle 51 -kadulla Bella Vistassa (noin US$55 yöltä), kolme Boquete Town Hostalissa Avenida Principalilla (US$49 vakiokahden hengen huoneesta) ja kolme Hotel Caribbean Viewssa Calle Principalilla Bocas Townissa (noin US$38).",
+    "**Ruoka, noin US$610.** Panama Cityssä noin US$26 päivässä henkilöä kohden: El Trapichen Bijao-aamiainen, johon kuuluvat tortilla, hojaldra, carimañola ja mustat pavut sekä café con leche (noin US$8 sen painetulla ruokalistalla), lounaalla annos ja juoma (noin US$10) ja illallisella kanasancocho ja chicha (noin US$8). Boquetessa noin US$28: The Gardenin kaurapuuro (US$6) ja espresso (US$1,50), sen tonnikalaleipä ranskalaisten ja jääteen kera (US$9,50) sekä sancocho (US$7,90) ja tuoremehu (US$3,25) Raícesissa, Hacienda Los Molinosin ravintolassa; The Garden on viikonloppuisin kiinni. Bocas Townissa noin US$44: aamiainen Café del Marissa Calle 1a -kadulla (noin US$14), lounas Amarantossa, Hotel Bocas Townia vastapäätä (noin US$15), ja karibialainen merenelävä-illallinen Fonda el Fruta de Painissa, paikallisessa fondassa (noin US$15).",
+    "**Liikkuminen, noin US$740.** Copa Davidiin noin US$80 per henkilö ja Bocas–Albrook noin US$131 per henkilö (US$420 kahdelta); Tocumenin taksi kaupunkiin (US$30), kaksi kyytiä takaisin Tocumeniin (US$35 kumpikin) ja yksi Albrookin lentokentältä (US$20); neljä tuntia autoa ja kuljettajaa kanavaa varten (US$100); pakettiauto ja vesitaksi Bocasiin (US$40,95 per henkilö); ja Bocas Water Taxin lentokenttätaksi (US$6 per henkilö).",
+    "**Nähtävyydet ja retket, noin US$310.** Kummallekin teistä: Miraflores (US$17,22), Finca Dos Jefesin kahvikierros (US$35), jaettu vene Old Bankiin ja takaisin saapumispäivän iltapäivänä (US$9 kumpaankin suuntaan), Bocas Water Taxin jaettu matka Playa Estrellalle, Boca del Dragolle ja Isla Pájarosille (US$34) sekä sen jaettu Zapatillan ja Cayo Coralin matka (US$40) ja Bastimentosin meripuiston maksu (US$10).",
+    "**eSIMit, noin US$80.** Kaksi Airalon 10 päivän rajattoman datan Panaman eSIMiä hintaan US$39.",
+    "**Varaus, noin US$170.**"
    ]
   },
   {
-   "title": "Tocumenista mökille ja Davidista takaisin",
+   "title": "Keskihintainen: noin US$3 300 kahdelle",
    "paragraphs": [
-    "Alcar ilmoittaa sedanin suuntaa-antavaksi menopaluuhinnaksi PTY:n ja Albrookin välillä US$149,40. Laske budjettiin lisäksi kymmenen tuntia kaupunkiajoa kahdelle Encounter Panaman US$25 tuntihinnalla: neljä tuntia Mirafloresiin ajamiseen, sulkujen katsomiseen ja paluuseen, kaksi Amadoriin ja neljä kuljetuksiin. Ne kattavat kuljetukset keskustan noutopaikalle ja sieltä takaisin Guna-matkaa varten, ajon PAC:lle ja noudon Albrookin bussiterminaalista bussimatkan jälkeen. Varmista kuljettajan vähimmäisveloitus jokaisessa erillisessä varauksessa. Jos saarimatkan järjestäjä noutaa suoraan majatalosta, poista nuo kaksi kuljetusta laskelmasta.",
-    "Spanish at Locations arvioi pelkän Panama Cityn ja Davidin välisen lennon hinnaksi noin US$150 matkustajaa kohden. Valitse Air Panaman lähtö PAC:lta; Copan Davidin-lennot lähtevät sen sijaan Tocumenista. Pyydä lentoyhtiöltä hinta kummallekin aikuiselle ja matkatavaroille ennen mökin ostamista. Town Hostal mainostaa ilmaista noutoa Davidin lentoasemalta ennakkovarauksella. Mukavuustasolla koulun ilmoittama US$45 taksi Davidin lentoasemalta on paikallinen vertailukohta autolle Boqueteen.",
-    "Päivänä 9 Panama Shuttles ilmoittaa paikan hinnaksi US$25 Boqueten keskuspuistosta Davidiin sekä US$0,85 varausmaksun. Järjestä aamunouto ja sovi jättöpaikaksi Davidin bussiterminaali ennen kuin ostat bussiliput. Shuttle-yhtiö sopii noutoajan jokaisen ryhmän kanssa. Davidin ja Albrookin välisen päiväbussin hinnaksi voit arvioida US$20 hengeltä, mikä on jälleenmyyjä Spring Busin ilmoittaman US$15–25 hintahaarukan keskikohta; varmista hinta, kun ostat lipun."
+    "Tämä taso tarkoittaa majoitusoppaamme keskihintaluokan hotelleja, joista kahdessa aamiainen sisältyy hintaan, ravintolalounaita istuen ja merenelävä-illallisia, keskihintaista Bocasin lentoa ja taksia Davidin lentokentältä."
+   ],
+   "bullets": [
+    "**Huoneet, noin US$1 020.** Kolme yötä The Executive Hotelissa Calle 52 ja Calle Aquilino de la Guardia -katujen kulmassa (noin US$89), kolme El Oasis Hotel y Restaurantessa Avenida Buenos Airesilla Caldera-joen varrella (noin US$113, aamiainen sisältyy hintaan) ja kolme Hotel Bocas Townissa Calle 1a -kadulla (noin US$138, aamiainen sisältyy hintaan).",
+    "**Ruoka, noin US$860.** Panama Cityssä noin US$55 päivässä henkilöä kohden: El Trapichen Vía Argentinan aamiainen, johon kuuluvat munat, puolikas pihvi kreolikastikkeessa ja carimañola kahvin kera (noin US$10 sen painetulla ruokalistalla), lounas Mi Ranchitossa Amador Causewaylla (noin US$21) ja illallinen El Botessa Mercado de Mariscosissa (noin US$24). Boquetessa noin US$31: The Gardenin papuburgeri ranskalaisten ja jääteen kera (US$10,50) sekä Boqueten taimen (US$16,90) ja mehu (US$3,25) Raícesissa. Bocas Townissa noin US$55: lounas Amarantossa (noin US$15) ja illallinen El Último Refugiossa (noin US$40).",
+    "**Liikkuminen, noin US$820.** Kuten edullisella tasolla, Copa samalla US$80:lla ja Bocasin lento noin US$151 per henkilö (US$460 kahdelta), sekä taksi Davidin lentokentältä Boquetelle, noin 40 kilometriä tietä pitkin, noin US$45, mikä on hieman alle kaksi paikkaa Panama Shuttlesin jaetussa pakettiautossa kaupunkien välillä (US$25,95 per henkilö).",
+    "**Nähtävyydet ja retket, noin US$310.** Samat liput ja venematkat kummallekin teistä.",
+    "**eSIMit, noin US$80.**",
+    "**Varaus, noin US$210.**"
    ]
   },
   {
-   "title": "Kanava, kahvialue ja toimiva puhelin",
+   "title": "Mukavuustaso: noin US$5 240 kahdelle",
    "paragraphs": [
-    "Mirafloresin vierailukeskus perii B/.17,22 Panamassa asumattomalta aikuiselta. Finca Dos Jefesissä US$35 käteisenä henkeä kohden kattaa kahvikävelyn, maistelun ja kuljetuksen Bajo Boquetesta ja takaisin. Kummallakin matkustajalla on lisäksi Airalon 15 päivän Panaman datapaketti hintaan US$49. Tallenna saarinoudon tiedot ennen kuin lähdet kaupungista. Taulukon alimman rivin 10 % kattaa välipalat, juomarahat ja pienet muutokset; kysy erikseen vakuutuksesta, joka kattaa varauksesi."
+    "Tämä taso tarkoittaa majoitusoppaamme ylempiä hotelleja, pidempiä ravintola-aterioita, Bocasin lentohintojen yläpäätä ja Bristolin omaa lentokenttäautoa."
+   ],
+   "bullets": [
+    "**Huoneet, noin US$2 350.** Kolme yötä Bristol Panamassa Calle Aquilino de la Guardia -kadulla (noin US$251), kolme Hotel Panamontessa Avenida 11 de Abrililla (noin US$233) ja kolme Tropical Suitesissa Calle 1 -kadulla Panabocas-laiturin vieressä (noin US$298).",
+    "**Ruoka, noin US$1 360.** Panama Cityssä noin US$86 päivässä henkilöä kohden: aamiainen El Trapichessa (noin US$10), lounas El Botessa (noin US$24) ja illallinen Maitossa Calle 50 -kadulla Coco del Marissa (noin US$52). Boquetessa noin US$58: Raícesin amerikkalainen aamiainen (US$10,90), sen patacones-lätyt mustekalan kera (US$12) ja mehu lounaaksi sekä illallinen T'ACH:ssa, Panamonten ravintolassa (noin US$32). Bocas Townissa noin US$80: aamiainen Café del Marissa (noin US$14), lounas La Bugassa Calle 3a -kadulla (noin US$26) ja illallinen El Último Refugiossa (noin US$40).",
+    "**Liikkuminen, noin US$880.** Copa samalla US$80:lla ja Bocasin lento noin US$171 per henkilö (US$500 kahdelta); Bristolin oma kuljetus Tocumeniin ja sieltä pois (US$40 enintään kahdelle, kolme kertaa); taksi Davidin lentokentältä (noin US$45); sekä sama kanava-auto, kyyti Albrookin lentokentältä, kuljetus ja Bocasin taksi kuin muillakin tasoilla.",
+    "**Nähtävyydet ja retket, noin US$310.** Samat liput ja venematkat kummallekin teistä.",
+    "**eSIMit, noin US$80.**",
+    "**Varaus, noin US$260.**"
    ]
   },
   {
-   "title": "Lento Madridista mukaan laskelmaan",
+   "title": "Yksi päivä kullakin tasolla",
    "paragraphs": [
-    "Iberia mainosti Madridin ja Panama Cityn välistä menopaluulentoa alkaen €645 ajalle 30. maaliskuuta–6. huhtikuuta 2027. Tuo paluu on kolme päivää ennen kymmenen yön matkan loppua. Euroopan keskuspankin 27. marraskuuta julkaisemalla viitekurssilla US$1,0957 euroa kohden lento lisää noin US$710 henkeä kohden. Tällä hinnalla keskitason vertailuhinnaksi tulee noin US$2 420 hengeltä tai US$4 850 kahdelta. Korvaa se todellisella 9. huhtikuuta paluun hinnalla ennen varaamista."
+    "Päivä 8 on Bocasin venepäivä: jaettu matka Zapatillan saarille ja Cayo Coralille (US$40) puistomaksun (US$10) kera ja kolme ateriaa Bocas Townissa. Kustannukset ovat per henkilö ja sisältävät puolet kyseisen yön huoneesta."
+   ],
+   "bullets": [
+    "**Edullinen, noin US$120.** Vene ja puistomaksu (US$50) sekä päivän ruoka (noin US$44) tekevät noin US$94, noin US$103 10 prosentin varauksen kanssa, plus puolet Hotel Caribbean Viewn huoneesta (US$19).",
+    "**Keskihintainen, noin US$180.** Vene ja puistomaksu (US$50), lounas Amarantossa (noin US$15) ja illallinen El Último Refugiossa (noin US$40) tekevät noin US$105, noin US$116 varauksen kanssa, plus puolet Hotel Bocas Townin huoneesta (US$69).",
+    "**Mukavuustaso, noin US$290.** Vene ja puistomaksu (US$50), Café del Mar, La Buga ja El Último Refugio (noin US$80) tekevät noin US$130, noin US$143 varauksen kanssa, plus puolet Tropical Suitesin huoneesta (US$149)."
+   ]
+  },
+  {
+   "title": "Guna Yalan viikko",
+   "paragraphs": [
+    "[Seitsemän päivän matkaohjelmamme](panama/panama-7-days) lyhyempi ensimmäinen matka viettää kolme yötä Panama Cityssä, kaksi Guna Yalan saaren mökissä ja vielä yhden kaupungissa, ja maksaa noin **US$670, US$930 tai US$1 510 henkilöltä** kahdelle huonetta jakavalle. Se on hinnoiteltu samalla tavalla, yllä olevilla kaupunkihotelleilla ja aterioilla:",
+    "| Kahdelle, US$ | Edullinen | Keskihintainen | Mukavuustaso |\n| --- | ---: | ---: | ---: |\n| Kaupunkihuoneet, neljä yötä | 220 | 360 | 1 000 |\n| Saaripaketti, kaksi yötä | 420 | 580 | 790 |\n| Ruoka ja juomat | 280 | 470 | 720 |\n| Kuljetukset ja kanava-auto | 170 | 170 | 180 |\n| Miraflores ja Biomuseo | 70 | 70 | 70 |\n| eSIMit | 70 | 70 | 70 |\n| Varaus, 10 % (ei kaupunkihuoneisiin) | 100 | 140 | 180 |\n| **Yhteensä kahdelle** | **1 330** | **1 850** | **3 010** |\n| **Per henkilö** | **670** | **930** | **1 510** |",
+    "Saaripaketti on Cabañas Narasgandupin maamökki Naranjo Chicolla (US$424 kahdelta 4×4:n ja comarcan maksun kanssa, plus US$20 per henkilö lounaasta paluumatkalla), yksityinen huone Aguja-saarella Sea San Blasin kanssa (US$584 kahdelta, ja sisäänpääsy- ja satamamaksuina US$22 per henkilö) tai Guna Yala Explorerin vedenpäälliset mökit Wailidubilla (US$786 kahdelta, ja sisäänpääsy- ja satamamaksuina US$23 per henkilö). Saaren ateriat sisältyvät pakettiin; ruoka kattaa neljä kaupunkipäivää ja neljä juomaa päivässä saarella noin US$2 kappale. Kuljetukset ovat Tocumenin taksi tai hotellin auto, kyyti takaisin Tocumeniin ja kanava-auto; Biomuseo maksaa US$20, ja eSIMit ovat Airalon 7 päivän paketti (US$33,50). Ota mukaan pieniä seteleitä, sillä saarilla ei ole pankkiautomaatteja."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Onko tämä yhdeksän yön läntinen reitti?",
-   "a": "Tällä budjetilla saa kymmenen yötä, ja siihen kuuluu Guna Yala. Yhdeksän yön läntinen reitti yhdistää Boqueten ja Bocas del Toron, ja sen lento- ja venekulut ovat erilaiset."
+   "q": "Paljonko kymmenen päivää Panamassa maksaa?",
+   "a": "Reitillä Panama Cityn, Boqueten ja Bocas del Toron kautta, kahdelle huonetta jakavalle henkilölle, noin US$1 160 per henkilö edullisesti, US$1 650 keskihintaisesti tai US$2 620 mukavuustasolla, yhdeksällä hotelliyöllä, kaikilla aterioilla, kahdella kotimaanlennolla, Boquete–Bocas-kuljetuksella ja retkillä. Lontoon meno-paluu lisää noin GBP700–900 henkilöltä."
   },
   {
-   "q": "Voiko mantereen huoneet jättää pois kahden mökkiyön ajaksi?",
-   "a": "Kyllä. Tämän budjetin viisi Albrook Innin yötä jakautuvat kolmeen erilliseen majoitukseen. Kysy, voiko hotelli säilyttää isomman laukun sillä aikaa, kun olet saarella."
+   "q": "Paljonko kannattaa budjetoida päivässä Panamassa?",
+   "a": "Tällä reitillä noin US$120 henkilöltä päivässä edullisesti, US$160 keskihintaisesti ja US$260 mukavuustasolla huoneen kanssa, tai noin US$100, US$110 ja US$140 ilman sitä, keskiarvona kymmenen päivän ajalta."
   },
   {
-   "q": "Mihin hintoihin tarvitsen tarjouksen omille päivilleni?",
-   "a": "Aloita kahdesta lentolipusta, mökistä, kolmesta erillisestä majoituksesta Albrook Innissä ja kolmen yön majoituksesta Boquetessa. Varmista sitten paluubussin paikat ja jokaisen kuljettajan noutopaikka."
+   "q": "Onko Guna Yalan viikko edullisempi?",
+   "a": "On. Seitsemän päivää, joihin sisältyy kolme yötä Panama Cityssä, kaksi saaren mökissä ja yksi takaisin kaupungissa, maksaa noin US$670 henkilöltä edullisesti, US$930 keskihintaisesti tai US$1 510 mukavuustasolla, kahdelle huonetta jakavalle, koska saaripakettiin sisältyvät ateriat, veneet ja 4×4."
   },
   {
-   "q": "Onko bussilta suora yhteys kotiin lähtevälle lennolleni?",
-   "a": "Bussi päättyy Albrookin bussiterminaaliin. Tällä reitillä vietetään sen jälkeen kaksi yötä kaupungissa, ja Tocumeniin mennään erillisellä kuljetuksella."
+   "q": "Paljonko kotimaanlennot maksavat?",
+   "a": "Tämä opas käyttää noin US$80 yhteen suuntaan Copalle Tocumenista Davidiin ja noin US$131–171 Air Panamálle Bocas del Torosta Albrookin lentokentälle, KAYAKin vuoden 2027 alun päivämäärien hinnoista. Linja-auto Davidiin on edullisempi, mutta kestää seitsemän tai kahdeksan tuntia."
+  },
+  {
+   "q": "Tarvitsenko käteistä Panamassa?",
+   "a": "Kyllä, kahvikierrosta (US$35 käteisenä), Bocasin kuljetuksen loppusummasta (US$30 kuljettajalle), vesitaksiista ja Guna Yalan maksuista varten. Balboa on samassa arvossa Yhdysvaltain dollarin kanssa, ja setelit ovat Yhdysvaltain dollareita."
   }
  ],
  "food": [],
- "hotelBases": [],
+ "hotelBases": [
+  {
+   "name": "Panama City",
+   "note": "Yöt 1–2 ja yö 9, pankkialueella.",
+   "hotels": [
+    {
+     "note": "Edullisen tason kolme yötä Panama Cityssä.",
+     "rate": "Noin US$55 arkiyöltä kahdelle KAYAKissa (sunnuntaista torstaihin, kahden viikon keskiarvo), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskihintaisen tason kolme yötä Panama Cityssä.",
+     "rate": "Noin US$89 arkiyöltä kahdelle KAYAKissa (sunnuntaista torstaihin, kahden viikon keskiarvo), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Mukavuustason kolme yötä Panama Cityssä, hotellin oma lentokenttäkuljetus mukana.",
+     "rate": "Noin US$251 arkiyöltä kahdelle KAYAKissa (sunnuntaista torstaihin, kahden viikon keskiarvo), 2. joulukuuta 2026"
+    }
+   ]
+  },
+  {
+   "name": "Bajo Boquete",
+   "note": "Yöt 3–5, kahvitilaa ja ylänköjä varten.",
+   "hotels": [
+    {
+     "note": "Edullisen tason kolme yötä Boquetessa, ilmainen nouto Davidin lentokentältä.",
+     "rate": "US$49 yöltä kahdelle vakiokahden hengen huoneessa hostalin omalla hinnastolla, 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskihintaisen tason kolme yötä Boquetessa, Caldera-joen varrella, aamiainen sisältyy hintaan.",
+     "rate": "Noin US$113 arkiyöltä kahdelle KAYAKissa (sunnuntaista torstaihin, kahden viikon keskiarvo), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Mukavuustason kolme yötä Boquetessa.",
+     "rate": "Noin US$233 arkiyöltä kahdelle KAYAKissa (sunnuntaista torstaihin, kahden viikon keskiarvo), 2. joulukuuta 2026"
+    }
+   ]
+  },
+  {
+   "name": "Bocas Town, Isla Colón",
+   "note": "Yöt 6–8, venematkoja ja saaren lentokentältä takaisin lentämistä varten.",
+   "hotels": [
+    {
+     "note": "Edullisen tason kolme yötä Bocasissa.",
+     "rate": "Noin US$38 arkiyöltä kahdelle KAYAKissa (sunnuntaista torstaihin, kahden viikon keskiarvo), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Keskihintaisen tason kolme yötä Bocasissa, rannalla, aamiainen sisältyy hintaan.",
+     "rate": "Noin US$138 arkiyöltä kahdelle KAYAKissa (sunnuntaista torstaihin, kahden viikon keskiarvo), 2. joulukuuta 2026"
+    },
+    {
+     "note": "Mukavuustason kolme yötä Bocasissa.",
+     "rate": "Noin US$298 arkiyöltä kahdelle KAYAKissa (sunnuntaista torstaihin, kahden viikon keskiarvo), 2. joulukuuta 2026"
+    }
+   ]
+  }
+ ],
  "sources": [
   {
-   "label": "Albrook Inn, huoneet",
-   "supports": "Kahden hengen huoneen, double junior suiten ja double master suiten lähtöhinnat."
+   "label": "KAYAK, Tower House Suite Hotel",
+   "supports": "Osoite Calle 51 -kadulla, Bella Vista, keskimääräinen arkiyön hinta kahdelle sekä tarjoukset arvioiduin veroin ja maksuin."
+  },
+  {
+   "label": "KAYAK, The Executive Hotel",
+   "supports": "Keskimääräinen arkiyön hinta kahdelle."
+  },
+  {
+   "label": "KAYAK, Bristol Panama",
+   "supports": "Osoite Calle Aquilino de la Guardia -kadulla ja keskimääräinen arkiyön hinta kahdelle."
+  },
+  {
+   "label": "Bristol Panama, usein kysytyt kysymykset",
+   "supports": "Lentokenttäkuljetus hintaan US$40 enintään kahdelle henkilölle."
   },
   {
    "label": "Boquete Town Hostal, huoneet ja hinnat",
-   "supports": "Yksityisten kahden hengen huoneiden hinnat ja Davidin lentoaseman shuttle ennakkovarauksella."
+   "supports": "US$49 vakiokahden hengen huoneesta kahden hengen majoituksella, vieraskeittiö ja ilmainen Davidin lentokenttäkuljetus."
   },
   {
-   "label": "Boquete Garden Inn, standardihinnasto",
-   "supports": "Kahden hengen huonehinnat, erilliset lomakauden sarakkeet ja varausehdot."
+   "label": "KAYAK, El Oasis Hotel y Restaurante",
+   "supports": "Osoite Avenida Buenos Airesilla ja keskimääräinen arkiyön hinta kahdelle."
   },
   {
-   "label": "Boquete Garden Inn, huoneet",
-   "supports": "Aamiainen sisältyy hotellihuoneen hintaan."
+   "label": "El Oasis Hotel y Restaurante, tietoa meistä",
+   "supports": "Caldera-joen varrella, täysi aamiainen sisältyy huoneen hintaan."
   },
   {
-   "label": "Panaman verohallinto (Dirección General de Ingresos), ITBMS",
-   "supports": "Yleinen verokanta ja majoitusveron kanta."
+   "label": "KAYAK, Hotel Panamonte",
+   "supports": "Keskimääräinen arkiyön hinta kahdelle."
   },
   {
-   "label": "Guna Yala Explorer, Wailidub",
-   "supports": "Ensimmäinen ja lisäyöt, maksujen periminen, nouto, ateriat ja retket."
+   "label": "KAYAK, Hotel Caribbean View",
+   "supports": "Osoite Calle Principal, Casa 98, ja keskimääräinen arkiyön hinta kahdelle."
   },
   {
-   "label": "El Trapiche, painettu ruokalista",
-   "supports": "Kaupungin aterioiden ja juomien yksikköhinnat."
+   "label": "KAYAK, Hotel Bocas Town",
+   "supports": "Keskimääräinen arkiyön hinta kahdelle."
   },
   {
-   "label": "The Garden, Alto Boqueten aamiaislista",
-   "supports": "Kaurapuuron, munakkaan ja espresson hinnat."
+   "label": "Hotel Bocas Town",
+   "supports": "Rantahotelli Calle 1a -kadulla aamiaisen kera."
   },
   {
-   "label": "The Garden, Alto Boqueten lounas ja illallinen",
-   "supports": "Voileivän, kasvisburgerin sekä lisukkeen ja teen hinnat."
+   "label": "KAYAK, Tropical Suites Hotel",
+   "supports": "Keskimääräinen arkiyön hinta kahdelle."
   },
   {
-   "label": "San Blas Adventours, kulut saarilla",
-   "supports": "Julkaistu paikallinen hintahaarukka pullovedelle ja virvoitusjuomille."
+   "label": "Panaman verohallinnon pääosasto (Dirección General de Ingresos), ITBMS",
+   "supports": "10 prosentin vero majoituksesta."
   },
   {
-   "label": "Alcar, Tocumenin sedanhinnat",
-   "supports": "Suuntaa-antavat menopaluukuljetukset PTY:ltä Albrookiin."
+   "label": "El Trapiche, painettu ruokalista (linkitetty sen ruokalistasivulta)",
+   "supports": "Bijao- ja Vía Argentina -aamiaiset, sancocho, chicha, café con leche ja annosten hinnat, Panama Cityn ateria-arvioiden perusta."
   },
   {
-   "label": "Encounter Panama, shuttlet",
-   "supports": "Ajoneuvon tuntivuokra kaupungissa yhdelle tai kahdelle hengelle."
+   "label": "Degusta, Mi Ranchito pengertiellä",
+   "supports": "US$21 henkilöltä alkuruoasta, pääruoasta ja virvoitusjuomasta."
   },
   {
-   "label": "Spanish at Locations, Boqueten noutovaihtoehdot",
-   "supports": "Koulun arvio pelkästä lennosta Panama Citystä Davidiin ja taksin hinta Davidista Boqueteen."
+   "label": "Degusta, El Bote PTY (Mercado del Marisco)",
+   "supports": "US$24 henkilöltä alkuruoasta, pääruoasta ja virvoitusjuomasta Mercado de Mariscosissa."
   },
   {
-   "label": "Air Panama, lipputyypit",
-   "supports": "Käsi- ja ruumamatkatavaroiden käsittely lipputyypin mukaan. Ei anna hintaa kahdelle paikalle esimerkkipäivänä."
+   "label": "Degusta, Maito",
+   "supports": "US$52 henkilöltä alkuruoasta, pääruoasta ja virvoitusjuomasta; Calle 50 Este, Coco del Mar."
   },
   {
-   "label": "Panama Shuttles, Boquetesta Davidiin",
-   "supports": "Paikan hinta henkeä kohden, varausmaksu, kunkin ryhmän kanssa sovittava noutoaika ja sovittu jättöpaikka."
+   "label": "The Garden, aamiaisruokalista",
+   "supports": "Kaurapuuron ja espresson hinnat; auki maanantaista torstaihin kello 8.00–18.00 ja perjantaina kello 8.00–20.00 (viikonloppuisin kiinni)."
   },
   {
-   "label": "Spring Bus (jälleenmyyjän listaus), liput Davidista Panama Cityyn",
-   "supports": "Jälleenmyyjän tavallinen hintahaarukka ja päiväbussivaihtoehto, käytetty arviona; liikennöitsijän hintasivua ei ole saatavilla."
+   "label": "The Garden, lounas- ja illallisruokalista",
+   "supports": "Tonnikalaleivän ja kasvisburgerin hinnat, ranskalaiset tai sipulirenkaat jääteen kera hintaan US$3, arkipäivien lounas- ja illallisajat."
+  },
+  {
+   "label": "Hacienda Los Molinos, Restaurante Raícesin ruokalista",
+   "supports": "Amerikkalaisen aamiaisen, sancochon, Boqueten taimenen, patacones-lättyjen mustekalan kera ja mehun hinnat."
+  },
+  {
+   "label": "Degusta, T'ACH Panamontessa",
+   "supports": "US$32 henkilöltä alkuruoasta, pääruoasta ja virvoitusjuomasta."
+  },
+  {
+   "label": "Degusta, Café del Mar",
+   "supports": "US$14 henkilöltä alkuruoasta, pääruoasta ja virvoitusjuomasta; Calle 1era, Bocas del Toro; arvostelijat kuvaavat sitä aamiaispaikaksi."
+  },
+  {
+   "label": "Degusta, Amaranto",
+   "supports": "US$15 henkilöltä alkuruoasta, pääruoasta ja virvoitusjuomasta; Calle 1A, Hotel Bocas Townia vastapäätä, Isla Colón."
+  },
+  {
+   "label": "Degusta, Fonda el Fruta de Pan",
+   "supports": "US$15 henkilöltä alkuruoasta, pääruoasta ja virvoitusjuomasta; fonda Isla Colónilla, jossa karibialaista kreoliruokaa ja tuoreita merenelävää."
+  },
+  {
+   "label": "Degusta, La Buga",
+   "supports": "US$26 henkilöltä alkuruoasta, pääruoasta ja virvoitusjuomasta; Calle 3A, Bocas del Toro."
+  },
+  {
+   "label": "Degusta, El Último Refugio",
+   "supports": "US$40 henkilöltä alkuruoasta, pääruoasta ja virvoitusjuomasta."
+  },
+  {
+   "label": "KAYAK, lennot Panama Citystä Davidiin",
+   "supports": "Copan yhdensuuntaiset hinnat US$80 jokaiselle listatulle vuoden 2027 alun päivämäärälle (2. tammikuuta–25. huhtikuuta 2027, tiistai 2. maaliskuuta mukaan lukien), käytetty kaikilla kolmella tasolla; US$112 vain viime hetken joulukuun 2026 päivämäärille."
+  },
+  {
+   "label": "KAYAK, lennot Bocas del Torosta Panama Cityyn",
+   "supports": "Tyypillinen yhdensuuntainen hinta US$131–171, mallin lentoarvioiden perusta."
+  },
+  {
+   "label": "Tocumenin kansainvälinen lentokenttä, taksit",
+   "supports": "US$30 virallisilta paikoilta Panama Cityn keskustaan enintään kahdelle matkustajalle."
+  },
+  {
+   "label": "Encounter Panama, kuljetukset",
+   "supports": "US$35 Tocumenin ja Panama Cityn hotellin välillä, US$20 kaupungin ja Albrookin lentokentän välillä yhdelle tai kahdelle henkilölle, US$25 tunnilta."
+  },
+  {
+   "label": "Panama Shuttles, Boquete–Bocas del Toro",
+   "supports": "US$40,95 henkilöltä Almirantesta lähtevä vesitaksi mukaan lukien; lähdöt kello 7.00 (saapuminen noin kello 11.30) ja kello 13.00 (noin kello 16.30); kun yritys on vahvistanut varauksen, US$10,95 ennakkomaksu (US$10 hinnasta ja US$0,95 varausmaksu) PayPalilla, Wisella tai korttilinkillä, jota ei palauteta peruutuksessa tai jos noutoon ei saavu, ja US$30 käteisenä kuljettajalle."
+  },
+  {
+   "label": "Panama Shuttles, Boquete–David",
+   "supports": "Boquete–David-tie on 40 kilometriä; jaettu pakettiauto maksaa US$25,95 henkilöltä."
+  },
+  {
+   "label": "Bocas Water Taxi, hinnat",
+   "supports": "Lentokenttätaksi hotellille tai laiturille, kiinteä US$6 henkilöltä; jaettu Bocas Town–Old Bank US$9 henkilöltä; jaettu Zapatillan ja Cayo Coralin matka US$40, puiston sisäänpääsy US$10 erikseen; jaettu Playa Estrellan, Boca del Dragon ja Isla Pájarosin matka US$34 (varaussivulla ei ole ryhmän vähimmäiskokoa); yksityinen vene Playa Estrellalle ja Boca del Dragolle US$342 enintään neljälle."
   },
   {
    "label": "Panaman kanavaviranomainen, Miraflores",
-   "supports": "Pääsymaksu Panamassa asumattomalle aikuiselle."
+   "supports": "B/.17,22 ulkomailla asuvalle aikuiselle."
   },
   {
-   "label": "Finca Dos Jefes, kahvitilavierailut",
-   "supports": "US$35 käteisellä maksettava kierros, kuljetus Bajo Boquetesta."
+   "label": "Finca Dos Jefes, kahvikierros",
+   "supports": "US$35 käteisenä henkilöltä kuljetuksineen Bajo Boquetesta."
   },
   {
-   "label": "Airalo, Panaman datapaketit",
-   "supports": "15 päivän paketin hinta."
+   "label": "MiAmbiente, Isla Bastimentosin kansallispuisto",
+   "supports": "B/.10 ulkomaisilta meritse saapuvilta vierailijoilta."
   },
   {
-   "label": "Iberia, Madrid–Panama City",
-   "supports": "Julkaistut päivät ja hinta menopaluuvertailua varten."
+   "label": "Biomuseo, vierailu ja liput",
+   "supports": "B/.20 ulkomailla asuvalle aikuiselle."
   },
   {
-   "label": "Euroopan keskuspankki, USD-viitekurssisarja",
-   "supports": "Yhdysvaltain dollareita euroa kohden 27. marraskuuta 2026."
+   "label": "Airalo, Panaman eSIMit",
+   "supports": "Rajattoman datan paketit hintaan US$33,50 7 päivälle ja US$39 10 päivälle."
+  },
+  {
+   "label": "Cabañas Narasgandup, mökkipaketit",
+   "supports": "US$77 ja US$55 henkilöltä ensimmäiseltä yöltä ja seuraavilta öiltä, 4×4 hintaan US$60 meno-paluu, comarcan maksu US$20, lounas lähtöpäivänä US$20."
+  },
+  {
+   "label": "Sea San Blas, Aguja-saari",
+   "supports": "US$135 henkilöltä yöltä, kun yöpyy kaksi yötä tai enemmän, kuljetuksineen ja aterioineen."
+  },
+  {
+   "label": "Guna Yala Explorer, Isla Wailidub",
+   "supports": "US$235 ja US$135 henkilöltä, US$23 sisäänpääsy- ja satamamaksut käteisenä."
+  },
+  {
+   "label": "San Blas Adventours, mitä San Blas maksaa",
+   "supports": "Pullovesi tai virvoitusjuomat hintaan US$1,50–2,50 saarilla, eikä siellä ole pankkiautomaatteja."
+  },
+  {
+   "label": "KAYAK, lennot Lontoosta Panama Cityyn",
+   "supports": "Meno-paluuhinnat Lontoosta vaihdoilla, usein Madridissa, Bogotássa tai Amsterdamissa; tyypillinen meno-paluuhinta GBP677–887."
+  },
+  {
+   "label": "Euroopan keskuspankki, Yhdysvaltain dollarin ja Englannin punnan viitekurssit",
+   "supports": "US$1,0907 ja GBP0,83543 euroa kohden 1. joulukuuta 2026."
+  },
+  {
+   "label": "Espanjan ulkoministeriö, matkustaminen Panamaan",
+   "supports": "Balboa vastaa Yhdysvaltain dollaria, Yhdysvaltain dollarin setelit ovat liikkeessä."
+  },
+  {
+   "label": "WMO ja IMHPA, Bocas del Toron ilmasto",
+   "supports": "Maaliskuu on kuukausi, jolloin Bocas del Torossa on pienin keskimääräinen sademäärä."
+  },
+  {
+   "label": "IMHPA, Panaman sadejaksot",
+   "supports": "Kuiva kausi joulukuusta huhtikuuhun."
+  },
+  {
+   "label": "Visit Panamá, missä yöpyä Boquetessa",
+   "supports": "Lennot Tocumenista Davidiin kestävät 50 minuuttia; linja-autot Albrookista Davidiin 7–8 tuntia."
+  },
+  {
+   "label": "Visit Panamá, Bocas del Toro",
+   "supports": "45 minuutin lento Albrookin Marcos A. Gelabertin lentokentältä Bocas Towniin."
   }
  ],
  "airport": {
-  "name": "Tocumenin kansainvälinen lentoasema"
+  "name": "Tocumenin kansainvälinen lentokenttä"
  },
  "photos": {
   "panama-trip-cost-1": {
-   "alt": "Panama Cityn rantabulevardin tornitalot lahden toiselta puolen",
-   "caption": "Panama Cityn rantabulevardin tornitalot lahden toiselta puolen."
+   "alt": "Panama Cityn rantakadun tornit lahden toisella puolella",
+   "caption": "Panama Cityn rantakadun tornit lahden toisella puolella."
   },
   "panama-trip-cost-2": {
-   "alt": "Iglesia del Carmenin metroaseman katusisäänkäynti Panama Cityssä",
-   "caption": "Iglesia del Carmenin metroaseman katusisäänkäynti Panama Cityssä."
+   "alt": "Iglesia del Carmen -metroaseman katutason sisäänkäynti Panama Cityssä",
+   "caption": "Iglesia del Carmen -metroaseman katutason sisäänkäynti Panama Cityssä."
   },
   "panama-trip-cost-3": {
-   "alt": "Pieni avovene aivan rannan tuntumassa San Blasin saarilla",
-   "caption": "Pieni avovene aivan rannan tuntumassa San Blasin saarilla."
+   "alt": "Pieni avoin vene aivan rannan edustalla San Blasin saarilla",
+   "caption": "Pieni avoin vene aivan rannan edustalla San Blasin saarilla."
   },
   "panama-trip-cost-4": {
-   "alt": "Hallintorakennuksen kaarikäytävät Bocas Townissa Isla Colónilla",
-   "caption": "Hallintorakennuksen kaarikäytävät Bocas Townissa Isla Colónilla."
+   "alt": "Hallintorakennuksen arkadit Bocas Townissa Isla Colónilla",
+   "caption": "Hallintorakennuksen arkadit Bocas Townissa Isla Colónilla."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
