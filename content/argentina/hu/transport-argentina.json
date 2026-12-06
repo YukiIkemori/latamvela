@@ -1,143 +1,374 @@
 {
  "lang": "hu",
  "source": "transport-argentina",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Közlekedés Argentínában",
  "province": "Buenos Aires",
- "title": "Argentína busszal, vonattal és repülővel: mennyi idő kell a csatlakozáshoz?",
- "description": "Tervezze meg az ezeizai vagy aeroparquei csatlakozást, hasonlítsa össze a mendozai buszt a repüléssel, és hagyjon időt a chilei határátkelésre.",
- "searchIntent": "Útikalauz az argentínai közlekedéshez",
- "intro": "A jegyen szereplő városnév nem mindig jelöl pontos találkozási helyet. Buenos Airesben külön reptérközi transzfer köti össze a repülőtereket, a mendozai buszokon több ülőhelyosztály van, az Andokon átvezető út pedig a hágótól függ. Először egyeztesse az érkezési és indulási helyet, utána vesse össze az árakat.",
- "answer": "Rövid útitervben a Buenos Aires–Mendoza buszútra irányonként külön utazási napot hagyjon. A szolgáltató az odaútra mintegy 14 órát becsül. Buenos Airesben önmagában a Tienda León Ezeiza–Aeroparque közúti transzferének becsült ideje 1 óra 20 perc.",
- "duration": "A Buenos Airesből Mendozába tartó buszhoz hagyjon egy utazási napot",
- "base": "Buenos Aires, Mendoza és Észak-Patagónia",
- "season": "Mendozából Chilébe indulás előtt ellenőrizze a Cristo Redentor-hágót.",
+ "title": "Argentína busszal, vonattal és repülővel: ráhagyandó átszállások",
+ "description": "Közlekedés Argentínában: buenos aires-i repterek, érintés nélküli viteldíjak, belföldi járatok, buszok, kompok Uruguayba, átkelők Chilébe és Brazíliába.",
+ "searchIntent": "Közlekedés Argentínában – útikalauz",
+ "intro": "Argentína túl hosszú ahhoz, hogy egy rövid úton autóval keresztülszelje az ember: Mendoza 1050 km-re van Buenos Airestől, Salta 1510 km-re, Ushuaia 3228 km-re. A legtöbb látogató repül a régiók között, a buszokat pedig rövidebb szakaszokra tartogatja, például El Calafatéból El Chalténbe.",
+ "answer": "A régiók között repüljön, Buenos Aires központjában lévő Aeroparque repülőtérről: Mendozába nagyjából két óra az út, Iguazúba 1 óra 55 perc, Saltába 2 óra 15 perc, El Calafatéba 3 óra 20 perc, közvetlen járattal az Aerolíneas Argentinas és a JetSMART gépein. Először a repülőjegyeket foglalja le, utána a szobákat. A transzatlanti járatok Ezeizában szállnak le, 22 km-re a várostól: a Tienda León buszával a városi terminálig nagyjából egy óra az út, az online ár **16 500 ARS**, a két repülőtér közötti transzfer pedig 1 óra 20 perc, ezért nemzetközi és belföldi járat között töltsön egy éjszakát a városban. A fővárosban érintés nélküli Visa vagy Mastercard kártyával fizethet a buszokon és a metrókapuknál. Patagóniában a buszok nagyjából három óra alatt kötik össze El Calafatét és El Chaltént, egy útra **70 000 ARS**-ért.",
+ "duration": "A régiók között repüljön; nemzetközi és belföldi járat között hagyjon egy éjszakát Buenos Airesben",
+ "base": "Buenos Aires (Ezeiza és Aeroparque), járatokkal Mendozába, Iguazúba, Saltába, Barilochébe és Patagóniába",
+ "season": "A hó gyakran lezárja a Chilébe vezető andoki hágókat májustól szeptemberig; az El Chaltén és Bariloche közötti 40-es úti busz októbertől áprilisig jár.",
  "keywords": [
-  "Közlekedés Argentínában",
-  "argentínai utazás",
-  "Ezeiza Aeroparque átszállás"
+  "közlekedés Argentínában",
+  "utazás Argentínába"
  ],
  "sections": [
   {
-   "title": "Ezeiza vagy Aeroparque?",
+   "title": "Ezeiza vagy Aeroparque: érkezés és repülőtér-váltás",
    "paragraphs": [
-    "Ha a következő repülőtér kódja EZE helyett AEP, az utasnak és a poggyásznak is repülőteret kell váltania. A kiválasztott Tienda León reptérközi busz indulása előtt 15 perccel jelentkezni kell. Kanada Ezeiza érkezési területén kizárólag a hivatalos állomás hivatalosan megjelölt taxijait ajánlja. A városban a brit útmutató lehetőség szerint előzetes taxifoglalást, utcai leintésnél pedig csak az ajtókon logóval jelzett rádiótaxit javasol. Az útitervében ténylegesen szereplő irányra foglalja a transzfert.",
-    "Városi tartózkodáshoz a Tienda León az Ezeiza–Terminal Pellegrini útra egy órát és az online kedvezmények előtt személyenként és irányonként 20 000 ARS-t közöl. Az Aeroparque–Terminal Pellegrini út 30 perc és irányonként 9000 ARS. Számoljon a forgalommal és a szállodáig tartó utolsó szakasszal. A szolgáltató sorban 16 500 ARS és 7500 ARS online kedvezményes árakat is hirdet."
+    "Buenos Airesnek két repülőtere van, és hogy melyik, azt a jegyen szereplő kód mutatja meg. Ezeiza (EZE), a központtól 22 km-re, a transzatlanti járatokat fogadja. Az Aeroparque Jorge Newbery (AEP) az Avenida Rafael Obligadón fekszik, a Río de la Plata partján, a központtól 2 km-re, és a belföldi, valamint az Uruguayba tartó járatokat bonyolítja. Ha a tengerentúli érkezést mendozai vagy iguazúi járattal kapcsolja össze, az általában repülőtér-váltást jelent, és az köztes éjszaka a városban jobb, mint az aznapi átszállás, mert a járatkésések és a sztrájkok mindennaposak.",
+    "A repülőtéri buszokat a Tienda León üzemelteti a Pellegrini 971. szám alatti Terminal Pellegrinitől; az online ár alacsonyabb a listaárnál:",
+    "| Busz | Idő | Listaár | Online ár |\n| --- | --- | ---: | ---: |\n| Ezeiza – Terminal Pellegrini | kb. 1 óra | 20 000 ARS | 16 500 ARS |\n| Aeroparque – Terminal Pellegrini | kb. 30 perc | 9000 ARS | 7500 ARS |\n| Ezeiza – Aeroparque | kb. 1 óra 20 perc | 22 000 ARS | 17 000 ARS |",
+    "Az idők csak az útra vonatkoznak; Pellegrinitől egy rövid taxiút visz a szállására. Ezeizában az érkezési csarnokban hivatalos taxiállomás is van, az Uber és a Cabify pedig mindkét repülőtérről működik."
    ]
   },
   {
-   "title": "Városi buszok és a SUBE viteldíja",
+   "title": "Buenos Aires-ben: SUBE, érintés nélküli kártyák, a metró és a taxik",
    "paragraphs": [
-    "Buenos Aires városi, tartományi és országos buszvonalaira külön díjtáblázatok vonatkoznak. A városi táblázatban legfeljebb 3 km-es út regisztrált SUBE-kártyával 920,48 ARS, regisztrálatlanul ugyanez a sáv 1463,56 ARS. Több illetékességi területet érintő városnézéskor más díjjal is találkozhat."
+    "A metró (subte), a városi buszok (colectivók) és az elővárosi vonatok a SUBE nevű, újratölthető kártyával járnak; ez 1500 ARS-be kerül a Punto SUBE árusítóhelyeken (a legközelebbit a SUBE alkalmazás megtalálja), az ügyfélszolgálati központokban és online. Nélküle is boldogulhat. A nagyvárosi térség minden buszán, és a SUBE-t használó minden más busz is elfogad érintés nélküli Visa vagy Mastercard kártyát, külföldön kiállítottat is, vagy NFC-s telefont: mondja meg a sofőrnek az úticélját, majd érintse a kártyát az érvényesítőhöz. Az érintés nélküli kártya a regisztrált SUBE kedvezőbb viteldíját fizeti, regisztráció nélkül, és a nap utazásai egyetlen terhelésként jelennek meg. A metróban minden állomáson jelölt kapuk vannak az érintés nélküli kártyákhoz.",
+    "A viteldíj attól függ, ki üzemelteti a vonalat, buszon pedig attól is, milyen messzire utazik. A legrövidebb utak nagyvárosi díjszabása:",
+    "| Utazás | Regisztrált SUBE | Nem regisztrált SUBE |\n| --- | ---: | ---: |\n| Városi busz, legfeljebb 3 km | 996,60 ARS | 1584,59 ARS |\n| Tartományi busz, legfeljebb 3 km | 1348,71 ARS | 2697,42 ARS |\n| Országos busz, legfeljebb 3 km | 742,81 ARS | 1485,62 ARS |\n| Elővárosi vonat, 1. szakasz | 450 ARS | 900 ARS |\n| Metró, havi 1–20. utazás | 1966 ARS | 2536,14 ARS |",
+    "A metró hétköznap 5:30-kor, szombaton 6:00-kor, vasárnap és ünnepnapokon 8:00-kor nyit; az utolsó szerelvények a vonaltól és a naptól függően nagyjából 22:00 és 0:20 között indulnak, vasárnap és ünnepnapokon a legkorábban.",
+    "A fekete-sárga taxik az utcán leinthetők, és a városnak saját taxialkalmazása is van. A taxik taxaméterrel járnak: az alapdíj 2550 ARS, utána 200 méterenként 255 ARS, 2027. február 1-jétől pedig 3100 és 310 ARS, 22:00 és 6:00 között 20%-kal több. Ahol lehet, telefonon vagy alkalmazásból rendeljen taxit vagy autót, főleg sötétedés után; az utcán csak rádiótaxit vegyen igénybe, amelynek ajtaján ott a cég logója, és pontos aprópénzzel fizessen, mert egyes sofőrök a jó bankjegyet hamisra cserélik."
    ]
   },
   {
-   "title": "Át a síkságon Mendozába",
+   "title": "Belföldi járatok, és az első út a másik végponton",
    "paragraphs": [
-    "Az Andesmar Buenos Aires–Mendoza értékesítési oldalán a járatot üzemeltető cégtől függően Semi Cama, Salón Cama és Premium 180° ülések szerepelnek. Mielőtt fekvőhellyel számolna, nézze meg a konkrét járatot. A Buenos Aires-i buszok Retiróból indulnak, Kanada pedig a Retiro buszpályaudvar környékét a kisebb vagyon elleni bűncselekmények helyszínei között nevezi meg. Esti buszhoz alkalmazásban hívjon taxit a pályaudvarra, és tartsa magánál a táskáit. Éjszakai buszon is tartsa magánál értékeit: Kanada nem ajánlja az ezeket tartalmazó táskák felső csomagtartóba helyezését. Nappali utazással elkerülheti, hogy bizonytalan érkezésre foglaljon szállodai éjszakát.",
-    "Az [útiköltség-számítás](argentina/argentina-trip-cost) Aerolíneas Argentinas Economy Base példájában a januári Aeroparque–Mendoza járat menetrendi ideje két óra, a februári visszaúté egy óra negyven perc volt. Az ár tartalmazta az adókat és a légitársasági díjakat. A fedélzeti bőrönd és a feladott poggyász külön-külön feláras. A Wolcen Viajes a mendozai repülőtér és egy belvárosi szálloda között irányonként 34 900 ARS-tól kínál privát autót legfeljebb három utasnak."
+    "Az Aerolíneas Argentinas és a JetSMART közvetlen járatokkal köti össze Buenos Airest azokkal a régiókkal, amelyeket a legtöbb első utazás érint, és a belföldi járatok többsége az Aeroparque-ot használja. 2026. május 4. óta az Aerolíneas Argentinas Promo és Base viteldíja csak legfeljebb 3 kg-os személyes csomagot tartalmaz, a magasabb díjak mellé 8 kg-os kabinbőrönd is jár, ezért a viteldíjakat a szükséges csomagokkal együtt hasonlítsa össze.",
+    "Átlagos közvetlen menetidők Buenos Airesből, a KAYAK szokásos retúrárai a 2026. december 2-i leolvasásunk szerint, és az első út a másik végponton:",
+    "| Úti cél | Közvetlen járat | Szokásos retúr | A repülőtérről |\n| --- | --- | ---: | --- |\n| Mendoza (MDZ) | kb. 2 óra | 87–181 USD | magánautó egy központi szállodába legfeljebb három főnek 34 900 ARS-től |\n| Puerto Iguazú (IGR) | kb. 1 óra 55 perc | 94–183 USD | taxik, remisek és transzferirodák; a Río Uruguay buszai 20 percenként járnak a városi terminálról az esésekhez |\n| Salta (SLA) | kb. 2 óra 15 perc | 100–212 USD | a Balut buszai Saltából Jujuyba, Purmamarcába, Tilcarába és Humahuacába |\n| Bariloche (BRC) | kb. 2 óra 24 perc | 110–215 USD | a Mi Bus 72-es vonala a központba, 7144,09 ARS |\n| El Calafate (FTE) | kb. 3 óra 20 perc | 195–389 USD | a repülőtér 22 km-re van a várostól; a Chaltén Travel transzferje a szállodához személyenként 14 000 ARS |\n| Ushuaia (USH) | kb. 3 óra 40 perc | 184–346 USD | a repülőtér 5 km-re van a várostól, tömegközlekedés nélkül: menjen taxival vagy remísszel |",
+    "El Calafatét és Ushuaiát nagyjából 1 óra 20 perces közvetlen járat köti össze, szokásos retúrára 206–361 USD; a busz Ushuaiából 3:00-kor indul, és csak másnap ér El Calafatéba, Chilén és Río Gallegosön át. [Útiköltség-útmutatónk](argentina/argentina-trip-cost) egy időpontra szóló mendozai retúrjegyet árazott be az illetékekkel együtt."
    ]
   },
   {
-   "title": "Vasút és hegyi átkelők",
+   "title": "Távolsági buszok: Retiro, ülésosztályok és éjszakai utak",
    "paragraphs": [
-    "A Tren Patagónico a Viedma–San Carlos de Bariloche vasútvonalat tünteti fel. A tényleges indulás árát a Viedmába jutáséval együtt számolja ki. Mendozából nyugatra, Santiago felé indulás előtt a hivatalos Sistema Cristo Redentor állapotjelentést nézze meg. Ha a vásárlás napján nyitva a hágó, az az utazás napjára nem garancia."
+    "Argentína távolsági buszai légkondicionáltak és kényelmesek, Buenos Airesben pedig a Retiro buszpályaudvarról indulnak. Éjszakai buszon számít az ülésosztály: az Andesmar semi-cama ülései 140°-ig, az ejecutivo ülései 160°-ig dönthetők hátra, ezért vásárlás előtt nézze meg minden indulás osztályát.",
+    "Buenos Airestől Mendozáig 1050 km az út közúton, nagyjából 14 óra, a Vía Bariloche Retiróból induló buszai pedig becslések szerint 24 óra alatt teszik meg az 1580 km-t Barilochéig. Puerto Iguazú buszpályaudvarára az ország minden részéből érkeznek buszok. Északnyugaton a Balut Saltát San Salvador de Jujuyjal és a Quebrada de Humahuacával köti össze, egészen La Quiacáig; [Salta és Jujuy útmutatónk](argentina/salta-and-jujuy) tartalmazza a völgyön felfelé vezető útvonalat.",
+    "Az értékeit tartsa magánál, ne a csomagtartó polcokon. Retiróban óvatosság kell: a buszpályaudvar környékén gyakori az apróbb bűnözés, és Franciaország határozottan lebeszél a Retiro pályaudvar környékéről éjszaka, ezért menjen taxival vagy alkalmazásos autóval a terminál bejáratáig, és kerülje az olyan indulást, amely miatt késő este ott kell várakoznia. A zsebtolvajok a mendozai buszpályaudvaron is gyakoriak."
+   ]
+  },
+  {
+   "title": "Patagónia: a gleccserbuszok, a 40-es út és az út Ushuaiába",
+   "paragraphs": [
+    "El Calafate és El Chaltén 220 km-re van egymástól aszfaltozott úton, és három társaság közlekedtet közöttük buszt, egy útra 70 000 ARS-ért, nagyjából három óra alatt. El Calafatéból a Chaltén Travel 8:00-kor, 11:00-kor, 15:00-kor és 18:00-kor indul, és 20 perccel később megáll a repülőtérnél; a Cal-Tur 8:00-kor és 18:00-kor indul a repülőtéren át, a Taqsa pedig 8:00-kor, 10:00-kor, 12:30-kor, 16:30-kor és 18:00-kor. A Taqsa a pénztáránál készpénzes fizetésre kedvezményt ad. [El Chaltén útmutatónk](argentina/el-chalten) a túraútvonalakat tartalmazza.",
+    "A Taqsa El Calafatéból Río Gallegosba is közlekedik minden nap 3:00-kor, 11:30-kor és 15:00-kor (55 000 ARS), valamint a chilei Puerto Natalesbe, a Torres del Paine bázisára, minden nap 11:45-kor (75 000 ARS). Októbertől áprilisig buszok járnak északra a 40-es úton az 1392 km-re lévő Barilochéig; a Taqsa járata pénteken 13:00-kor indul El Chalténből, 320 000 ARS-ért.",
+    "Ushuaia Tűzföldön van, és az odavezető út kétszer is elhagyja Argentínát: Río Gallegostól nagyjából 60 km az Integración Austral határátkelőig, nagyjából 100 km Chilén át a Punta Delgada-i félórás kompig, nagyjából 120 km a San Sebastián határátkelőig, onnan pedig még 293 km Ushuaiáig. A Migraciones mindkét határátkelőt 8:00 és 22:00 között tartja nyitva, a romlandó élelmiszert pedig a határon nem engedik át. A Taqsa pénteki busza Río Gallegosből 8:00-kor indul (130 000 ARS); Ushuaiából a Taqsa és a Marga keddtől szombatig 3:00-kor indul El Calafatéba, Río Gallegoson át, 175 000 ARS-ért."
+   ]
+  },
+  {
+   "title": "Vonatok: egy távolsági vonal és a festői vasutak",
+   "paragraphs": [
+    "Argentína megmaradt kevés távolsági vasútvonala elavult, és csak olyan utazóknak való, akiknek bőven van idejük. Az egyetlen, amelyet egy látogató igénybe vehet, a heti egyszer közlekedő Tren Patagónico Viedma, az Atlanti-óceán partján, Buenos Airestől 960 km-re fekvő város, és Bariloche között: Viedmából pénteken 17:00-kor indul, és szombaton 12:10-kor ér Barilochébe, vasárnap 17:00-kor indul vissza, és hétfőn 12:20-kor ér Viedmába. Egy nem rezidens számára a Pullman ülés 138 820 ARS a januári–februári díjszabás szerint.",
+    "A többi vasút kirándulás. A Tren a las Nubes egy busz–vonat–busz nap Saltából: a busz felmegy San Antonio de los Cobresbe, 3775 m magasra, a vonat pedig továbbvisz a La Polvorilla viaduktig, több mint 4200 m-re a tengerszint felett, külföldi látogatóknak 267 000 ARS-ért 2027 januárjától márciusáig. A Tren del Fin del Mundo az Ushuaia börtönét kiszolgáló vasút utolsó szakaszát idézi fel: 7 km-t megy a Tierra del Fuego Nemzeti Parkba, amelynek belépőjegyére is szüksége van, a várostól 8 km-re lévő állomásáról, oda-vissza nagyjából 1 óra 45 perc, szeptembertől áprilisig 9:30-kor, 12:00-kor és 15:00-kor indul. Iguazúban az erdei vonat benne van a park jegyében; lásd [Puerto Iguazú útmutatónkat](argentina/puerto-iguazu)."
+   ]
+  },
+  {
+   "title": "Átkelés Uruguayba, Brazíliába és Chilébe",
+   "paragraphs": [
+    "**Uruguay komppal.** A Río de la Platán túl fekvő Colonia del Sacramento egynapos kirándulás a Barrio Históricóért, a macskaköves óvárosért, amely egy olyan városé, amelyért egykor Spanyolország és Portugália harcolt, és 1995 óta az UNESCO világörökség része. A Colonia Express az Avenida Elvira Rawson de Dellepiane 155. szám alól, Puerto Madero Surból indul Coloniába, 1 óra 15 perc alatt ér oda, naponta ötször–hétszer, általában 7:30-tól vagy 8:00-tól 20:00-ig, a 2026. decembertől 2027. májusig érvényes menetrendje szerint; az utolsó visszafelé induló hajó általában 20:15-kor hagyja el Coloniát. Az egynapos retúrjegyei 93 773 ARS-től indulnak, a fedélzeten egy snackkel, odafelé 12:30-kor, vissza 20:15-kor; Montevideo a hajó és egy csatlakozó busz együtt, összesen 3 óra 30 perc. A Buquebus a kikötőben lévő saját termináljáról indul Coloniába, és Montevideót, valamint Punta del Estét is árusít. A Migraciones mindkét terminálban végzi az argentin kiléptető ellenőrzést.",
+    "**Brazília Iguazúnál.** A Tancredo Neves híd köti össze Puerto Iguazút Foz do Iguaçuval, és a Migraciones az argentin oldalt 24 órában működteti; taxival, remísszel vagy autóval kelhet át. Nappal keljen át; az [egészségügyi és biztonsági útmutatónk](argentina/health-and-safety-argentina) tartalmazza a kormányzati tanácsokat az éjszakai átkelésről és Foz do Iguaçuról.",
+    "**Chile Mendozából.** A 7-es út felmegy a Cristo Redentor alagúthoz, több mint 3000 m magasra, és Chilében 60-as útként folytatódik; az átkelőn túl Santiago nagyjából három óra. Mindkét ország együtt ellenőrzi az utasokat Los Horconesnél, az argentin oldalon. Chile turisztikai hivatala szerint az átkelő nyáron 24 órában nyitva van, télen viszont csak 8:00-tól 20:00-ig, ugyanazokban az órákban, amelyeket a Migraciones az átkelőjére megad, ezért úgy tervezze, hogy nappal kel át; az Andesmar buszjegyeket árul Mendozából Santiagóba. A hó májustól szeptemberig gyakran lezárja ezt a hágót és a többi Chilébe vezetőt: az utazás reggelén olvassa el az állapotoldalt, és a Santiagóból induló járat előtt hagyjon egy tartalék napot.",
+    "**Chile északról és a tavak felől.** Az Andesmar buszjegyeket árul Saltából és Jujuyból San Pedro de Atacamába a Jama-hágón át, amelyet 8:00 és 18:00 között látnak el személyzettel. Bariloche-ból a Cruce Andino egész évben busszal és hajóval kel át Puerto Varasba a Nahuel Huapi, a Frías és a Todos los Santos tavakon, mindkét oldalon nemzeti parkokon át: egy útra nagyjából 12 óra, 355 USD a szolgáltató más állampolgárokra vonatkozó díja szerint, vagy egy éjszakával Peullában vagy Puerto Blestben, kétágyas szobában megosztva személyenként 439 USD-től. Argentínában bérelt autóval csak a kölcsönző engedélyével szabad Chilébe lépni; a [beutazási útmutató](argentina/entry-argentina) ezt és az egyes országok beutazási szabályait tartalmazza."
+   ]
+  },
+  {
+   "title": "Autóvezetés: papírok, éjszakai utak és a nagy távolságok",
+   "paragraphs": [
+    "A bérelt autó ott éri meg, ahol a buszok ritkulnak, például a Quebrada de Humahuacában. Vigyen magával nemzetközi vezetői engedélyt a jogosítványa mellé; a brit vezetőknek az 1949-es változat kell, amelyet az Egyesült Királyságban kell megvenni indulás előtt. Az autóban kell lennie elakadásjelző háromszögnek, poroltónak, láthatósági mellénynek és elsősegély-készletnek, a rendőrségi ellenőrzések gyakoriak, az üzemanyag pedig néha elfogyhat a távoli területeken. A Vialidad Nacional közzéteszi az útviszonyokat.",
+    "Nappal vezessen. A közúti balesetek jelentik az első veszélyt Argentínában, amelynek a világ egyik legmagasabb közúti halálozási aránya van, és Franciaország azt tanácsolja, hogy az ország egész területén ne vezessen éjszaka. Baleset után a helyszínen nem töltenek ki jegyzőkönyvet: a vezetők biztosítóik adatait cserélik ki. A bérelt autókból való lopás gyakori, különösen Bariloche-ban.",
+    "Ha délre hajt Patagóniába, SENASA-ellenőrzőpontokon halad át, amelyek elkobozzák a friss gyümölcsöt és az igazolás nélküli állati termékeket; a [beutazási útmutató](argentina/entry-argentina) felsorolja, mi tilos."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "A közölt közúti menetidő a minimális átszállási időt jelenti?",
-   "a": "Nem. A szolgáltató becslése csak a saját közúti szakaszát tartalmazza."
+   "q": "Melyik buenos aires-i repülőtér fogadja a belföldi járatokat?",
+   "a": "Az Aeroparque Jorge Newbery, a központtól 2 km-re; a transzatlanti járatok Ezeizában szállnak le, 22 km-re. A Tienda León busza a kettő között nagyjából 1 óra 20 perc alatt ér oda (17 000 ARS online)."
   },
   {
-   "q": "Mindegyik városkörnyéki busz ugyanannyiba kerül?",
-   "a": "A vonal illetékessége, a távolság és a kártya regisztrációja befolyásolja a díjat."
+   "q": "Fizethetek a buenos aires-i buszokon a saját bankkártyámmal?",
+   "a": "Igen. A nagyvárosi térség minden busza elfogad érintés nélküli Visa és Mastercard kártyát, külföldön kiállítottat is, a regisztrált SUBE viteldíján, a metróban pedig jelölt kapuk vannak hozzájuk. A SUBE kártya 1500 ARS."
   },
   {
-   "q": "Minden ülés vízszintesre dönthető?",
-   "a": "A megvásárolt járathoz válassza ki a konkrét osztályt."
+   "q": "Mennyi ideig tart a busz Buenos Airesből Mendozába?",
+   "a": "Nagyjából 14 óráig 1050 km-en, szemben a repülővel, amellyel nagyjából két óra, szokásos 87–181 USD retúrárral. Az ülésosztályt az Ön által megvásárolt járaton válassza ki."
   },
   {
-   "q": "Melyik tájékoztatás számít a Mendoza–Santiago busznál?",
-   "a": "Az utazás napján a hágójelentést és a busztársaság indulási tájékoztatóját vegye alapul."
+   "q": "Hogyan jutok el El Calafatéból El Chalténbe?",
+   "a": "Busszal, az El Calafate-i buszpályaudvarról a Chaltén Travellel, a Cal-Turral vagy a Taqsával: nagyjából három óra, egy útra 70 000 ARS. A Chaltén Travel és a Cal-Tur megáll a repülőtérnél."
+  },
+  {
+   "q": "Hogyan jutok el Buenos Airesből Uruguayba?",
+   "a": "Komppal: a Colonia Express 1 óra 15 perc alatt ér Colonia del Sacramentóba, egynapos retúrjegyei 93 773 ARS-től indulnak, és Montevideót is árul csatlakozó busszal, összesen 3 óra 30 perc; a Buquebus saját termináljáról indul. Az argentin kiléptető ellenőrzés a terminálban van."
+  },
+  {
+   "q": "Mehetek busszal Mendozából Santiago de Chilébe?",
+   "a": "Igen, az Andesmar buszjegyeket árul a Cristo Redentor-hágón át, ahol mindkét ország Los Horconesnél ellenőrzi az utasokat. A hó májustól szeptemberig gyakran lezárja a hágót."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Andesmar – Buenos Airesből Mendozába",
-   "supports": "Több társaság buszjegyeinek értékesítése, körülbelül 14 órás út és választható ülőhelykategóriák."
+   "label": "Tienda León – repülőtéri buszok",
+   "supports": "Online és listaárak, menetidők: Ezeiza–Terminal Pellegrini 16 500 / 20 000 ARS, 1 óra; Aeroparque–Pellegrini 7500 / 9000 ARS, 30 perc; Ezeiza–Aeroparque 17 000 / 22 000 ARS, 1 óra 20 perc; a Terminal Pellegrini a Pellegrini 971. szám alatt; 24 órában elérhető magán remís szolgáltatás; foglalási alkalmazás."
+  },
+  {
+   "label": "Argentína kormánya – Buenos Aires megközelítése",
+   "supports": "Az Aeroparque a központtól 2 km-re, az Avenida Rafael Obligadón, belföldi és az Uruguayba, illetve onnan induló járatokkal; Ezeiza a központtól 22 km-re; közúti távolságok Buenos Airestől Mendozáig 1050 km, Saltáig 1510 km, Ushuaiáig 3228 km és Viedmáig 960 km; Trenes Argentinos távolsági járatai és hat elővárosi vonal; kompok a szokásos úton Uruguayból."
+  },
+  {
+   "label": "Argentína – Buenos Aires nagyvárosi tömegközlekedési viteldíjai",
+   "supports": "Városi, tartományi és országos buszok viteldíja távolság és kártyaregisztráció szerint (város 0–3 km: regisztrált 996,60 ARS, nem regisztrált 1584,59 ARS; tartomány 1348,71 / 2697,42 ARS; országos 742,81 / 1485,62 ARS); vonat 1. szakasz 450 / 900 ARS; metró regisztrált ARS 1966, 1–20 utazásra; nem regisztrált ARS 2536,14."
+  },
+  {
+   "label": "Argentína – SUBE kártya beszerzése",
+   "supports": "SUBE kártyák a Punto SUBE árusítóhelyeken (a SUBE alkalmazással megtalálhatók), az ügyfélszolgálati központokban és online kaphatók; a kártya 1500 ARS."
+  },
+  {
+   "label": "Argentína – SUBE nyílt fizetés",
+   "supports": "Érintés nélküli Visa és Mastercard hitel-, betéti és előre fizetett kártyák, NFC-s telefonok és órák, valamint QR-kódok elfogadva az összes AMBA-busznál és az ország belsejében minden SUBE-t használó busznál; a külföldön kiállított kártyák elfogadva; előbb mondja meg a sofőrnek az úticélját; a viteldíj megegyezik a regisztrált felhasználóéval; előzetes regisztráció nélkül; a nap utazásai egyetlen terhelésbe összevonva."
+  },
+  {
+   "label": "Emova – metró fizetési módok",
+   "supports": "Hitel-, betéti és előre fizetett kártyákat, NFC-eszközöket és QR-kódot elfogadó érvényesítők minden állomáson, jelölt kapuknál; bármely bank Visa és Mastercard kártyája, az Argentínán kívül kiállítottak is; regisztráció nélkül."
+  },
+  {
+   "label": "Emova – metró nyitvatartás",
+   "supports": "Közlekedés hétfőtől péntekig 5:30-tól, szombaton 6:00-tól, vasárnap és ünnepnapokon 8:00-tól; az utolsó indulások vonalanként nagyjából 20:47-től 0:20-ig; pénteken és szombaton éjszakai közlekedés 1:30-ig nyolc állomásról, köztük a Carlos Pellegrinitől és a Leandro N. Alemtől."
+  },
+  {
+   "label": "Kanada kormánya – argentínai utazási tanácsok",
+   "supports": "Csak hivatalosan jelölt taxik az ezeizai érkezési csarnok hivatalos állomásáról; az utcán leintett fekete-sárga taxik; buenos aires-i taxialkalmazás; jegyezze fel a sofőr nevét a kitűzőről; pontos aprópénzzel fizessen a hamis bankjegyre cserélés miatt; alkalmazásos fuvarmegosztás elérhető; értékek ne a távolsági buszok csomagtartó polcain; apróbb bűnözés a Retiro buszpályaudvar körül; a hármashatár-térséget sötétedés előtt kelje át; vigyen magával nemzetközi vezetői engedélyt."
+  },
+  {
+   "label": "Buenos Aires városa – 373/2026. számú rendelet, I. melléklet (PDF)",
+   "supports": "2026. november 1-jétől: nappali díjszabás 2550 ARS alapdíj (10 fichas) és 255 ARS 200 méterenként vagy várakozási percenként; éjszakai díjszabás 22:00–6:00, 20%-kal a nappali fölött."
+  },
+  {
+   "label": "Buenos Aires városa – 373/2026. számú rendelet, II. melléklet (PDF)",
+   "supports": "2027. február 1-jétől: nappali díjszabás 3100 ARS alapdíj és 310 ARS 200 méterenként vagy várakozási percenként; éjszaka 3720 és 372 ARS."
+  },
+  {
+   "label": "Brit Külügyminisztérium – argentínai biztonság",
+   "supports": "A taxit foglalja előre, és leinteni csak rádiótaxit szabad, amelynek ajtaján logó van; az Argentínából induló járatok megbízhatatlanok lehetnek; óvatosság a Retiro buszpályaudvaron; 1949-es nemzetközi vezetői engedély és brit jogosítvány, az Egyesült Királyság elhagyása előtt megvásárolva; bérelt autókból való lopás, gyakran Bariloche-ban; óvatosság vezetéskor Misionesben a paraguayi és a brazil határ közelében a csempészet miatt."
+  },
+  {
+   "label": "Német Szövetségi Külügyi Hivatal – Argentína",
+   "supports": "Belföldi járatok és jó légkondicionált buszok; a megmaradt kevés vasútvonal csak olyan utazóknak való, akiknek bőven van idejük; a járatkésések és sztrájkok gyakoriak, az átszállásoknál számolni kell velük; a Cristo Redentor és a többi Chilébe vezető hágó gyakran le van zárva májustól szeptemberig a hó miatt; kátyúk, kóbor állatok és rosszul jelzett fekvőrendőrök; elakadásjelző háromszög, poroltó, mellény és elsősegély-készlet kötelező; üzemanyaghiány vidéki területeken; gyakori rendőrségi ellenőrzések; sötétedés után telefonon vagy alkalmazásból rendelt taxik; Uber vagy Cabify a repülőterekről, remís-állomások az ezeizai érkezési csarnokban és Tienda León buszok; nemzetközi vezetői engedély ajánlott."
+  },
+  {
+   "label": "France Diplomatie – argentínai biztonsági tanácsok",
+   "supports": "A Retiro és a Constitución pályaudvarok környékétől éjszaka határozottan eltanácsolnak; gyakori zsebtolvajlás a mendozai buszpályaudvaron; az úti erőszak a bizonytalanság első forrása, és az ország egész területén nem szabad éjszaka vezetni; helyszíni baleseti jegyzőkönyv nincs, a biztosítók adatait cserélik ki; nincs éjszakai átkelés az Iguazú környékéről Brazíliába vagy Paraguayba helyi taxival vagy remísszel."
+  },
+  {
+   "label": "La Nación – az Aerolíneas Argentinas Base viteldíjának poggyásza",
+   "supports": "2026. május 4-étől az Aerolíneas Argentinas minden belföldi viteldíja tartalmaz legfeljebb 3 kg-os személyes csomagot; a Promo és a Base viteldíjak nem tartalmaznak kabinbőröndöt, a magasabbak legfeljebb 8 kg-os kézipoggyászt."
+  },
+  {
+   "label": "KAYAK – járatok Buenos Airesből Mendozába",
+   "supports": "Közvetlen járatok az Aerolíneas Argentinas és a JetSMART gépein; átlagos időtartam 1 óra 59 perc; szokásos retúrutak 87–181 USD a 2026. december 2-i leolvasás szerint, amelyet az argentin útmutatók végig használnak."
+  },
+  {
+   "label": "KAYAK – járatok Buenos Airesből Puerto Iguazúba",
+   "supports": "Közvetlen járatok az Aerolíneas Argentinas és a JetSMART gépein; átlagos időtartam 1 óra 55 perc; szokásos retúrutak 94–183 USD a 2026. december 2-i leolvasás szerint, amelyet az argentin útmutatók végig használnak."
+  },
+  {
+   "label": "KAYAK – járatok Buenos Airesből Saltába",
+   "supports": "Közvetlen járatok az Aerolíneas Argentinas és a JetSMART gépein; átlagos időtartam 2 óra 15 perc; szokásos retúrutak 100–212 USD a 2026. december 2-i leolvasás szerint, amelyet az argentin útmutatók végig használnak."
+  },
+  {
+   "label": "KAYAK – járatok Buenos Airesből Bariloche-ba",
+   "supports": "Közvetlen járatok az Aerolíneas Argentinas és a JetSMART gépein; átlagos időtartam 2 óra 24 perc; szokásos retúrutak 110–215 USD a 2026. december 2-i leolvasás szerint, amelyet az argentin útmutatók végig használnak."
+  },
+  {
+   "label": "KAYAK – járatok Buenos Airesből El Calafatéba",
+   "supports": "Közvetlen járatok az Aerolíneas Argentinas és a JetSMART gépein; átlagos időtartam 3 óra 20 perc; szokásos retúrutak 195–389 USD a 2026. december 2-i leolvasás szerint, amelyet az argentin útmutatók végig használnak."
+  },
+  {
+   "label": "KAYAK – járatok Buenos Airesből Ushuaiába",
+   "supports": "Közvetlen járatok az Aerolíneas Argentinas és a JetSMART gépein; átlagos időtartam 3 óra 41 perc; szokásos retúrutak 184–346 USD a 2026. december 2-i leolvasás szerint, amelyet az argentin útmutatók végig használnak."
+  },
+  {
+   "label": "KAYAK – járatok El Calafatéból Ushuaiába",
+   "supports": "Közvetlen járatok; átlagos időtartam 1 óra 20 perc; szokásos retúrutak 206–361 USD a 2026. december 2-i leolvasás szerint, amelyet az argentin útmutatók végig használnak."
+  },
+  {
+   "label": "Wolcen Viajes – a mendozai repülőtér és a városi szállodák között",
+   "supports": "Magánautó a Francisco Gabrielli repülőtér és egy központi mendozai szálloda között járművenként 34 900 ARS-től, legfeljebb három utasnak."
+  },
+  {
+   "label": "Iguazú Nemzeti Park – nyitvatartás és megközelítés",
+   "supports": "Puerto Iguazú 18 km-re van a parktól; taxik, remisek, transzfer- és túrairodák, valamint tömegközlekedés a repülőtérről; a városi buszpályaudvar az ország minden részéről fogad járatokat."
+  },
+  {
+   "label": "Az argentin Iguazú park koncessziósa – látogatói kérdések",
+   "supports": "A Río Uruguay buszai a Puerto Iguazú-i buszpályaudvarról az esésekhez 20 percenként járnak."
+  },
+  {
+   "label": "Balut – útvonalak",
+   "supports": "Északi úti célok, köztük San Salvador de Jujuy, Humahuaca, La Quiaca, Tilcara, Purmamarca és Salta."
+  },
+  {
+   "label": "San Carlos de Bariloche községe – 2283-I-2026. számú határozat",
+   "supports": "2026. július 8-tól a városközpontból a nemzetközi repülőtérre közlekedő 72-es vonal ára 7144,09 ARS."
+  },
+  {
+   "label": "Chaltén Travel – szolgáltatások és viteldíjak",
+   "supports": "Repülőtér–szálloda és szálloda–repülőtér transzferek El Calafatéban, személyenként és irányonként 14 000 ARS."
+  },
+  {
+   "label": "Nemzeti Parkok – Los Glaciares megközelítése",
+   "supports": "220 km, végig aszfaltozott út El Calafate és El Chaltén között."
+  },
+  {
+   "label": "El Chaltén községe – menetrend szerinti buszok (PDF)",
+   "supports": "A Chaltén Travel, a Cal-Tur és a Taqsa menetrendje El Calafate, a repülőtér és El Chaltén között 70 000 ARS-ért; a Taqsa készpénzes kedvezménye a pénztárnál; Taqsa El Calafate–Río Gallegos 3:00, 11:30 és 15:00 (55 000 ARS), Río Gallegos–Ushuaia péntekenként 8:00 (130 000 ARS), El Calafate–Puerto Natales naponta 11:45 (75 000 ARS) és El Chaltén–Bariloche péntekenként 13:00 (320 000 ARS)."
+  },
+  {
+   "label": "El Chaltén települési turizmus – busszal",
+   "supports": "Bariloche-ból a 40-es úton, 1 392 km El Chalténig, októbertől áprilisig közlekedő járatokkal."
+  },
+  {
+   "label": "Ushuaia Turisztikai Titkárság – megközelítés",
+   "supports": "Río Gallegostól nagyjából 60 km az Integración Australig, nagyjából 100 km a Punta Delgada-i komphoz, félórás átkelés, nagyjából 120 km San Sebastiánig és 293 km Ushuaiáig; a repülőtér 5 km-re van a várostól."
+  },
+  {
+   "label": "Ushuaia Turisztikai Titkárság – közlekedési kapcsolatok",
+   "supports": "Taxaméteres taxik és telefonon foglalt, fix díjas remisek; a Taqsa és a Marga busza keddtől szombatig 3:00-kor indul Ushuaiából, Río Gallegosből 20:30-kor folytatja El Calafatéba, és másnap érkezik, 175 000 ARS."
+  },
+  {
+   "label": "Migraciones – nemzetközi átkelők és nyitvatartás",
+   "supports": "A Migraciones irodáinak nyitvatartása: Buenos Aires kikötője 24 óra; a Buquebus és a Colonia Express kikötői termináljai; az Iguazú–Tancredo Neves híd 24 óra; Cristo Redentor 8:00–20:00; Jama–San Pedro de Atacama 8:00–18:00; Integración Austral és San Sebastián 8:00–22:00."
+  },
+  {
+   "label": "Tren Patagónico – útvonalak és viteldíjak",
+   "supports": "Viedma–Bariloche péntekenként 17:00, érkezés 12:10; Bariloche–Viedma vasárnaponként 17:00, érkezés 12:20; a Pullman januári–februári viteldíja nem rezidenseknek 138 820 ARS."
+  },
+  {
+   "label": "Tren a las Nubes – viteldíjak",
+   "supports": "Busz–vonat–busz viteldíj külföldieknek 267 000 ARS 2027 januárjától márciusáig."
+  },
+  {
+   "label": "Tren del Fin del Mundo – gyakori kérdések",
+   "supports": "Főállomás Ushuaia központjától 8 km-re a 3-as úton; 7 km-es útvonal, oda-vissza nagyjából 1 óra 45 perc; indulások 9:30-kor, 12:00-kor és 15:00-kor szeptember 1-jétől április 30-ig; 7 km-es útvonal, oda-vissza nagyjából 1 óra 45 perc; főállomás Ushuaiától 8 km-re, 1 km-rel a nemzeti park bejárata előtt."
+  },
+  {
+   "label": "Andesmar – buszok",
+   "supports": "Semi-cama ülések 140°-ig, ejecutivo ülések 160°-ig dönthetők; nemzetközi buszok Mendoza–Santiago, Bariloche–Santiago, Salta–San Pedro de Atacama és Jujuy–San Pedro de Atacama között."
+  },
+  {
+   "label": "Andesmar – Buenos Aires–Mendoza",
+   "supports": "Több társaság buszainak értékesítése a Buenos Aires–Mendoza vonalon; nagyjából 14 órás út."
+  },
+  {
+   "label": "Vía Bariloche – buszok Barilochéba",
+   "supports": "Buszok a buenos aires-i Retiro terminálról Barilochéba; becsült útidő 24 óra nagyjából 1580 km-en."
+  },
+  {
+   "label": "Colonia Express – menetrendek és útvonalak",
+   "supports": "Menetrend 2026. december 1-jétől 2027. május 31-ig: Buenos Aires–Colonia 1 óra 15 perc, általában napi öt–hét járat 7:30-tól vagy 8:00-tól 20:00-ig (egyes napokon későbbi hajókkal); az utolsó Colonia–Buenos Aires járat általában 20:15; december 24-én és 31-én irányonként három járat; Montevideo hajóval és busszal együtt 3 óra 30 perc."
+  },
+  {
+   "label": "Colonia Express – terminálok",
+   "supports": "A buenos aires-i terminál az Av. Elvira Rawson de Dellepiane 155. szám alatt, Puerto Madero Sur."
+  },
+  {
+   "label": "Buquebus – Argentína",
+   "supports": "Kompjegyek Coloniába, Montevideóba és Punta del Estébe."
+  },
+  {
+   "label": "Argentína kormánya – Cristo Redentor határátkelő",
+   "supports": "A Cristo Redentor alagút több mint 3000 m magasan köti össze Mendozát Valparaísóval az RN 7-es és a chilei 60-as úton; integrált turistaellenőrzés a Los Horcones komplexumban; a határátkelő 24 órában működik."
   },
   {
    "label": "Argentína – Sistema Cristo Redentor",
-   "supports": "A Mendoza és Chile közötti nemzetközi közúti összeköttetés állapota és az útinformációk időbélyege."
+   "supports": "Állapotoldal a Mendoza–Chile átkelőhöz (Villa Las Cuevas–Los Andes)."
   },
   {
-   "label": "Argentína – Buenos Aires nagyvárosi térségének tömegközlekedési díjai",
-   "supports": "Rövid városi buszutak díjai a kártya regisztrációja szerint. Külön városi, tartományi és országos táblázatok."
+   "label": "Chile Travel – Los Libertadores határátkelő",
+   "supports": "Az átkelő nyáron 24 órában, télen 8:00–20:00 között nyitva; Santiago az átkelőtől nagyjából három óra."
   },
   {
-   "label": "Manuel Tienda León – Ezeiza–Aeroparque transzfer",
-   "supports": "A repülőterek közötti transzfer, 1 óra 20 perces becsült menetidő és indulás előtt 15 perccel kért megjelenés."
+   "label": "Cruce Andino",
+   "supports": "Átkelés egész évben, 365 napon át, a Todos los Santos, a Frías és a Nahuel Huapi tavakon, valamint a Vicente Pérez Rosales és a Nahuel Huapi nemzeti parkokon át; Bariloche-tól Puerto Varasig egy éjszakával Peullában vagy Puerto Blestben személyenként 439 USD-től kétágyas szobában; Puerto Varastól Bariloche-ig busszal és hajóval 12 óra alatt."
   },
   {
-   "label": "Kanada kormánya – Argentínai utazási tanácsok",
-   "supports": "Országosan szokásos elővigyázatosság, Buenos Aires nagyvárosi térségében és Rosarióban fokozott óvatosság. Kisebb vagyon elleni bűncselekmények és tárgyak elragadása, köztük a Retiro buszpályaudvar környékén, taxiappok, séta sötétedés után, ATM-ek és pénzváltók, ezeizai taxik, értékek távolsági buszokon, a hármashatár térségének átszelése sötétedés előtt, Argentínát elhagyó kiskorúak és a továbbutazás, illetve a fedezet igazolása."
+   "label": "Cruce Andino – aktuális díjszabás",
+   "supports": "Listaárak 2026. április 1-jétől 2028. március 31-ig: más állampolgárok 355 USD egy útra és 533 USD retúr a 12 éves és idősebb felnőtteknek (178 és 267 USD a 2–11 éves gyermekeknek); chilei és argentin rezidensek 277 USD; indulás a bariloche-i Mitre 150-től és a puerto varasi Del Salvador 72-től; május 1. és a chilei kötelező választási napokat kivéve naponta közlekedik."
   },
   {
-   "label": "Andesmar – Mendozából Buenos Airesbe",
-   "supports": "A visszaúti busz útvonala és a foglalás iránya."
+   "label": "ARCA – utazás Chilébe",
+   "supports": "Bérelt autók: mercosuri közlekedési engedély a vámhatóságnál nyilvántartott, a választott átkelőre feljogosított autókölcsönzőtől."
   },
   {
-   "label": "Tren Patagónico – Útvonalak",
-   "supports": "Hagyományos vasúti járat Viedma és San Carlos de Bariloche között."
+   "label": "SENASA – patagóniai korlát",
+   "supports": "Belső ellenőrzőpontok Patagóniába lépéskor; állati termékek igazolás nélkül korlátozottak; friss gyümölcs korlátozott; elkobzás."
   },
   {
-   "label": "Tienda León – Repülőtéri buszok",
-   "supports": "Az Ezeiza és az Aeroparque repülőtér és a Terminal Pellegrini közötti útvonalak, listaárak, online árak és becsült menetidők."
+   "label": "Cal-Tur – El Chaltén menetrend szerinti busz",
+   "supports": "Napi reggeli és délutáni indulások az El Calafate-i buszpályaudvarról; az út nagyjából 3 óra; egyes indulások megállnak a repülőtérnél."
   },
   {
-   "label": "Wolcen Viajes – A mendozai repülőtérről a város szállodáiba",
-   "supports": "Közvetlen privát transzfer a repülőtér és a belvárosi szállodák között, autónkénti induló ár és férőhelyek száma."
+   "label": "Bariloche Turizmus – tömegközlekedés",
+   "supports": "A Mi Bus üzemeltette városi buszok, SUBE-vel fizetve; a 72-es vonal belváros–buszpályaudvar–repülőtér."
   },
   {
-   "label": "Aerolíneas Argentinas – Aeroparque–Mendoza oda-vissza két főre",
-   "supports": "Economy Base repülőjegyek két felnőttnek 2027. január 30-ra és február 3-ra, a vásárlás előtti árbontással és poggyászfeltételekkel."
+   "label": "El Chaltén községe – repülővel",
+   "supports": "Az El Calafate-i repülőtér (FTE) 22 km-re van El Calafatétől."
   },
   {
-   "label": "Brit külügyminisztérium – Argentínai közbiztonság",
-   "supports": "Előre foglalt taxi és az utcán kizárólag rádiótaxi leintése."
+   "label": "Salta Turisztikai Minisztérium – Puna és Andok útitérkép (PDF)",
+   "supports": "San Antonio de los Cobres 3775 m magasan."
+  },
+  {
+   "label": "Colonia Express – egynapos utak Coloniába",
+   "supports": "Egynapos utak a retúr kompjeggyel 93 773 ARS-től (Vianda a bordo, 12:30 oda, 20:15 vissza, snack a fedélzeten) 141 750 ARS-ig."
+  },
+  {
+   "label": "Uruguay Natural (Turisztikai Minisztérium) – Colonia",
+   "supports": "Colonia del Sacramento Barrio Históricója, 1995 óta UNESCO világörökségi helyszín; a spanyol és a portugál korona vitájának története; macskaköves utcák."
+  },
+  {
+   "label": "Tren a las Nubes – kezdőlap",
+   "supports": "Az út a La Polvorilla viaduktnál több mint 4200 m-re emelkedik a tengerszint fölé."
+  },
+  {
+   "label": "Tren del Fin del Mundo – kezdőlap",
+   "supports": "Felidézi az ushuaiai történelmi fogolyvonat utolsó kilométereit a Tierra del Fuego Nemzeti Parkon át; a park belépője nincs benne a vonatjegy árában, és kötelező."
   }
  ],
  "airport": {
   "name": "Ministro Pistarini nemzetközi repülőtér",
-  "onward": "A jegyén szereplő érkezési repülőtér alapján tervezze meg a továbbutat Buenos Airesbe."
+  "onward": "A Buenos Airesbe tartó továbbutazást a jegyén szereplő érkezési repülőtér alapján szervezze meg."
  },
  "photos": {
   "transport-argentina-1": {
-   "alt": "A Subte lépcsője az Avenida 9 de Julio és az Avenida Corrientes találkozásánál, Buenos Airesben",
-   "caption": "A Subte lépcsője az Avenida 9 de Julio és az Avenida Corrientes találkozásánál, Buenos Airesben."
+   "alt": "Metrólépcső az Avenida 9 de Julio és az Avenida Corrientes sarkán, Buenos Aires",
+   "caption": "Metrólépcső az Avenida 9 de Julio és az Avenida Corrientes sarkán, Buenos Aires."
   },
   "transport-argentina-2": {
-   "alt": "A Federico Lacroze állomás vasúti bejárata Buenos Airesben",
-   "caption": "A Federico Lacroze állomás vasúti bejárata Buenos Airesben."
+   "alt": "A vasúti megközelítés Federico Lacrozénál, Buenos Airesben",
+   "caption": "A vasúti megközelítés Federico Lacrozénál, Buenos Airesben."
   },
   "transport-argentina-3": {
-   "alt": "Utasok és tájékoztató táblák az Aeroparque terminálján, Buenos Airesben",
-   "caption": "Utasok és tájékoztató táblák az Aeroparque terminálján, Buenos Airesben."
+   "alt": "Utasok és tájékoztató táblák az Aeroparque termináljában, Buenos Aires",
+   "caption": "Utasok és tájékoztató táblák az Aeroparque termináljában, Buenos Aires."
   },
   "transport-argentina-4": {
-   "alt": "Épületek és utak Puerto Madero vízpartja mellett Buenos Airesben",
-   "caption": "Épületek és utak Puerto Madero vízpartja mellett Buenos Airesben."
+   "alt": "Épületek és utak a Puerto Madero vízpart mellett Buenos Airesben",
+   "caption": "Épületek és utak a Puerto Madero vízpart mellett Buenos Airesben."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)"
  }
 }

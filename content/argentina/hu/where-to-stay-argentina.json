@@ -1,229 +1,595 @@
 {
  "lang": "hu",
  "source": "where-to-stay-argentina",
- "sourceModifiedAt": "2026-11-30",
- "name": "Hol szálljon meg Argentínában?",
- "province": "Buenos Aires, Mendoza és Río Negro",
- "title": "Szállás Argentínában: San Telmo, Mendoza belvárosa vagy a tavak?",
- "description": "Vesse össze: Buenos Aires-i városi szállás, mendozai borászati indulások, barilochei tavi napok. A szálloda címét az esti visszaúthoz és az első programhoz igazítsa.",
- "searchIntent": "Útikalauz az argentínai szállásválasztáshoz",
- "intro": "Másra jó egy ágy a szőlőben, egy mendozai étterem közelében vagy rövid fuvarnyira egy Buenos Aires-i színháztól. Induljon ki az első délelőttből. Ha a kóstolókhoz sofőr jön Önért, egy pontos felvételi címmel rendelkező városi szálloda jobban megfelelhet, mint a kilátásért választott távoli birtok.",
- "answer": "San Telmo olyan Buenos Aires-i tartózkodáshoz jó, amelynek középpontjában a piac és a régi utcák állnak. Mendoza belvárosa a városnézést és a borászatokat ötvöző utazóknak kényelmes. Barilochéban még szállodaválasztás előtt döntsön a városi éttermek és a tavi kirándulás fontosságáról: egy barilocheiként feltüntetett szoba a következő kirándulás indulási helyétől igen távol lehet.",
- "duration": "Az érkezési transzfer véglegesítése előtt válasszon szálláshelyet",
- "base": "San Telmo, Mendoza és Bariloche",
- "season": "Azonos utazási dátumokra hasonlítsa össze a szobákat",
+ "sourceModifiedAt": "2026-12-02",
+ "name": "Hol szálljunk meg Argentínában",
+ "province": "Buenos Aires, Mendoza, Río Negro, Misiones, Santa Cruz, Salta és Tierra del Fuego",
+ "title": "Hol szálljunk meg Argentínában: Buenos Aires, Mendoza, Bariloche és Iguazú",
+ "description": "Kilenc bázis egy első argentínai úthoz San Telmótól és Palermótól Mendozáig, Bariloche-ig, Iguazúig, El Calafatéig, El Chalténig, Saltáig és Ushuaiáig, szállodákkal.",
+ "searchIntent": "Hol szálljunk meg Argentínában – útikalauz",
+ "intro": "Argentína túl nagy ahhoz, hogy egyetlen bázisról járjuk be. Az első út általában Buenos Airesben ér földet, majd repülővel egy-két régióval bővül: Mendoza szőlőültetvényeivel, a Bariloche körüli tavakkal, az északi szubtrópusi Iguazú-vízesésekkel, az El Calafate melletti gleccserekkel és El Chaltén ösvényeivel, a Salta körüli gyarmati északnyugattal vagy a Beagle-csatorna menti Ushuaiával. Ez az útmutató megmondja, hol érdemes aludni az egyes bázisokon, hány éjszakára van szükség, és bázisonként három megnevezett szállodát ajánl az egyszerűtől a kényelmesig.",
+ "answer": "Először Buenos Airest foglalja le: három-négy éjszakát San Telmóban az óváros és a Mercado San Telmo miatt, vagy Palermóban a parkok, múzeumok és késői vacsorák kedvéért. Ehhez jöhet három-négy éjszaka Mendoza központjában a Plaza Independencia közelében egy borászati napra, három Bariloche központjában a tó miatt, két-két éjszaka Puerto Iguazúban és El Calafatében a vízesésért és a gleccserért, három El Chalténben az ösvények miatt, két éjszaka Salta központjában, majd kettő a Quebrada de Humahuacában, vagy három Ushuaia központjában a Beagle-csatorna kedvéért. Az alábbi szállodákban egy kétágyas szoba hétköznap éjszakánként **nagyjából 40–300 USD**, az Iguazú park általános napijegye pedig a külföldi látogatóknak **60 000 ARS**. Külföldön kibocsátott kártyával fizessen: az áfás nyilvántartásban szereplő szállodák ilyenkor elengedik a szobaárból a 21%-os áfát.",
+ "duration": "Bázisonként két-négy éjszaka",
+ "base": "Buenos Aires, Mendoza, Bariloche, Puerto Iguazú, El Calafate, El Chaltén, Salta és Ushuaia",
+ "season": "Először Buenos Airest és a második bázist foglalja le; ugyanarra az időpontra hasonlítsa össze a szobákat",
+ "stayText": "Bázisonként három szálloda, az olcsótól a felsőkategóriásig. Hasonlítsa össze a szobákat az Ön időpontjára itt: {places}.",
  "keywords": [
-  "Hol szálljon meg Argentínában?",
-  "argentínai utazás",
-  "szállás San Telmóban"
+  "Hol szálljunk meg Argentínában",
+  "Argentína utazás"
  ],
  "sections": [
   {
-   "title": "Szállás a Mercado San Telmo közelében",
+   "title": "Kilenc bázis, és hogyan fűzhető fel belőlük egy út",
    "paragraphs": [
-    "A Circus Hostel & Hotel a Chacabuco 1020 alatt saját fürdőszobás szobákat kínál. Az Athos az Avenida San Juan 1171 alatt éjjel-nappal személyzettel működő recepciót jelez. Késői érkezés megszervezése előtt válasszon szobakategóriát. Franciaország San Telmóban zsebtolvajokra figyelmeztet, éjszaka pedig nyomatékosan nem javasolja a Constitución és a Retiro pályaudvar környékének felkeresését."
+    "A nemzetközi járatok Ezeizában szállnak le, a belföldi járatok többsége pedig az Aeroparque-ról, a városi repülőtérről indul, ezért az első út első éjszakáit Buenos Airesben töltjük, és onnan repülünk tovább. A [tíznapos útvonal](argentina/argentina-10-days) négy éjszakát foglal a fővárosban, négyet Mendozában, az utolsó éjszakát pedig ismét Buenos Airesben a hazarepülés előtt; a [hétnapos útvonal](argentina/argentina-7-days) háromhárom éjszakát ad mindkettőnek, és Mendozában ér véget. Ha bor helyett vízesésekre vagy jégre vágyik, Mendozát cserélje Puerto Iguazúra vagy El Calafatére, vegye hozzá Bariloche-t a tavak kedvéért, vagy repüljön északra Saltába az Andok északnyugati vidékére, illetve délre Ushuaiába a Beagle-csatornához. Minden bázist külön szállásként foglaljon, a buenos airesi éjszakákat és a második bázist pedig foglalja le elsőként.",
+    "A kilenc bázis így hasonlítható össze, példaként egy-egy megnevezett szálloda átlagos hétköznapi éjszakai árával és a repülőtérről a szokásos bejutási móddal:",
+    "| Bázis | Éjszakák | Hol aludjunk | Szoba két főre, egy éjszakára | A repülőtérről | Legjobb ehhez |\n| --- | --- | --- | --- | --- | --- |\n| San Telmo, Buenos Aires | Három vagy négy | A Plaza Dorrego és a Mercado San Telmo körül | Hotel Patios de San Telmo, kb. 73 USD | Tienda León autóbusz Ezeizából a Terminal Pellegrinibe, kb. 1 óra, online 16 500 ARS, onnan taxi | A piac, a régi kávéházak és nappal La Boca |\n| Palermo, Buenos Aires | Három vagy négy | Palermo Soho és Palermo Hollywood | Hotel Clasico, kb. 135 USD | Ugyanaz az autóbusz Ezeizából, onnan taxi; a Palo Santo magánfuvart szervez | Parkok, a Japánkert, a MALBA és a késői vacsorák |\n| Mendoza | Három vagy négy | A belváros a Plaza Independencia körül | Huentala Hotel, kb. 119 USD | Magánautó egy központi szállodáig, legfeljebb három főre 34 900 ARS-tól | Egy borászati nap és az Andok-út |\n| Bariloche | Három | A városközpont a Centro Cívico közelében | Hotel Cristal, kb. 117 USD | A 72-es vonalú busz a központba, SUBE-kártyával 7144 ARS, a repülőtérről 07:15-től 22:20-ig | A Nahuel Huapi-tó, az Isla Victoria és a csokoládéboltok |\n| Puerto Iguazú | Kettő | A városközpont | Raíces Esturión, kb. 84 USD | Taxik, remisek és transzferirodák a repülőtéren; a viteldíjat kérdezze meg a szállodában | Korai indulás a vízeséshez, 18 km-re |\n| El Calafate | Kettő, hajóval vagy jégtúrával három | A városközpont | Hotel Kosten Aike, kb. 184 USD | Chaltén Travel transzferbusz a szállodáig, személyenként 14 000 ARS | A Perito Moreno stégjei, 80 km-re |\n| El Chaltén | Három | A falu, ahol az ösvények indulnak | Fitz Roy Hostería de Montaña, kb. 128 USD | Busz El Calafate autóbusz-pályaudvaráról, némelyik a repülőtéren is megáll: kb. 3 óra, 70 000 ARS | Egynapos túrák, például a Laguna Capri |\n| Salta | Kettő, majd kettő a Quebradában | A történelmi központ a katedrális és a Cabildo körül | Ayres de Salta, kb. 79 USD | Taxi vagy remís a Güemes repülőtérről, az 51-es országúton | A MAAM, a Tren a las Nubes és a peñák |\n| Ushuaia | Három, pingvinekkel négy | Az Avenida San Martín és a vízpart között | Hotel Cap Polonio, kb. 104 USD | Taxi, remise vagy transzfer, 5 km; nincs tömegközlekedési busz | A Tűzföld Nemzeti Park és a Beagle-csatorna |",
+    "Mielőtt utcát választ, olvassa el saját kormánya tanácsait és az [egészségügyi és biztonsági útmutatónkat](argentina/health-and-safety-argentina). Franciaország éjszaka határozottan eltanácsol a buenos airesi Constitución és Retiro pályaudvarok környékétől. Bárhol késői érkezés esetén ne gyalogoljon a pályaudvarról vagy a buszpályaudvarról, hanem taxival vagy előre foglalt fuvarral menjen a szálloda ajtajáig."
    ]
   },
   {
-   "title": "Palermo és a késői érkezés",
+   "title": "San Telmo: a piac, a Plaza Dorrego és a régi kávéházak",
    "paragraphs": [
-    "Egy másik Buenos Aires-i kiindulópontként a Palo Santo éjjel-nappal segít a transzferek megszervezésében. Franciaország Buenos Aires-i elővigyázatossági tanácsai Palermóra és Recoletára is kiterjednek. Késői érkezésnél az egyeztetett fuvar és a pontos cím többet számít a negyedek hírnevéről összeállított listánál."
+    "San Telmo Buenos Aires óvárosa, és azért érdemes itt megszállni, ami az ajtón kívül van: a Mercado San Telmo fedett piac, ahol az antikváriumi standok az ételpultokkal osztoznak a sorokon, a Plaza Dorrego kis tere, valamint olyan történelmi kávéházak, mint az El Federal a Carlos Calvo és a Perú sarkán, alacsony fapultjával és üvegfestményes boltívével. Azoknak való, akik az óvárost gyalog szeretnék bejárni, a Teatro Colón és La Boca pedig egy taxiútra van. A Tienda León autóbusza Ezeizából nagyjából egy óra alatt ér a Terminal Pellegrinire, az utolsó szakaszt pedig taxi teszi meg.",
+    "Olcsó, medencés szálláshoz a **Circus Hostel & Hotel** a Chacabuco 1020. alatt, három háztömbnyire a Plaza Dorrego-tól, kültéri fűtött medencével kínál szállást, és minden szobában saját fürdőszoba és légkondicionáló van, a hálótermekben is; saját foglalási oldalán egy privát kétágyas szoba éjszakánként 62 410 ARS, csak szoba, négy éjszakára 2027. január 30-tól, a 21%-os áfa előtt. A **Hotel Patios de San Telmo**, egy art deco négycsillagos szálloda ugyanabban az utcában feljebb, a Chacabuco 752. alatt, középkategóriás tartózkodásra való kültéri medencével, tetőteraszzal és jakuzzival, hétköznap éjszakánként nagyjából 73 USD-ért. Az **Anselmo Buenos Aires, Curio Collection by Hilton** az Anselmo Aieta 1069. alatt magával a Plaza Dorrego-val néz szembe, Café Anselmóval és fitneszteremmel, nagyjából 168 USD-ért. [Buenos Aires-útmutatónk](argentina/buenos-aires) a köztük lévő látnivalókat mutatja be."
    ]
   },
   {
-   "title": "Mendoza egy borászati naphoz",
+   "title": "Palermo: parkok, múzeumok és késői vacsorák",
    "paragraphs": [
-    "A Casa Reconquista Mendoza városában, a Reconquista 31 alatt tízszobás szállás medencével. Az Alamo Hostel & Suites, Necochea 740, saját belső fürdős szobákat és szobán kívüli fürdőszobával rendelkező privát szobákat is felsorol. Egy Uco-völgyi kóstolóhoz a szállodától függetlenül saját oda- és visszautat kell szervezni.",
-    "A Hostel Plaza kétfős, saját fürdős privát szobákat kínál emeletes ággyal vagy franciaággyal. A reggelit az ár tartalmazza. Felnőttek rendes bejelentkezési korhatára 18–45 év. A 18 éven aluliak szülővel vagy törvényes gyámmal privát szobában alhatnak. Kártyás fizetésnél a hostel 10% felárat számol fel."
+    "Palermo a parkok és a késői vacsorák Buenos Airese. A Parque 3 de Febrero otthont ad a Japánkertnek (Avenida Casares 3500., nyitva 10:00-tól 18:45-ig, 24 000 ARS a nem helyi lakos látogatóknak), a MALBA, a latin-amerikai művészet múzeuma az Avenida Figueroa Alcorta 3415. alatt csütörtöktől hétfőig 12:00-tól 20:00-ig, szerdán 11:00-tól 20:00-ig tart nyitva. Palermo Soho és Palermo Hollywood az éttermek és bárok utcái.",
+    "A **Cristoforo Colombo** a Fray Justo Santa María de Oro 2747. alatt az olcsó választás a parkos reggelekhez: négycsillagos szálloda az Avenida del Libertadortól 300 m-re, kültéri medencével, büféreggelivel és a Palermo-erdőre néző fitneszteremmel, hétköznap éjszakánként nagyjából 64 USD-ért. A **Hotel Clasico** a Costa Rica 5480. alatt, Palermo Hollywoodban gyalogosan elérhető távolságra van Palermo Sohótól és Las Cañitastól a vacsorákhoz, tetőteraszszal és fitneszteremmel, nagyjából 135 USD-ért. A **Palo Santo Hotel** a Bonpland 2275. alatt, a Ministro Carranza megállótól 10 perc sétára, kültéri medencével, jakuzzival és tetőteraszszal rendelkezik, az árban benne van a reggeli, és repülőtéri transzfert szervez, nagyjából 231 USD-ért."
    ]
   },
   {
-   "title": "Bariloche és a tóparti út",
+   "title": "Mendoza: a városi bázis a borvidékhez",
    "paragraphs": [
-    "A Hotel Tierra Gaucha és a Hostería Suiza városi lehetőség azoknak, akik külön szobát szeretnének. A Hostería Suiza ismerteti két külön ágyas elrendezését, ami együtt utazó barátoknak hasznos. Puerto Pañuelo a Llao Llao Hotellel szemben, Bariloche központjától körülbelül 25 km-re van. Hajóút vásárlása előtt vesse össze a szoba helyét a hajó indulási pontjával."
+    "Mendoza a városi bázis a borvidékhez és az Andokon átvezető úthoz. Központja a Plaza Independencia körül épült, a nagy Parque General San Martín pedig a szélén fekszik. A központi szálloda adja a legtöbb vacsoraválasztékot, könnyű felvételt egy maipúi vagy Uco-völgyi borászati napra, és rövid utat az autóbusz-pályaudvarra a Chile felé vezető úthoz. Buenos Airesből repülővel érkezzen, vagy autóbusszal, amelyre az Andesmar nagyjából 14 órát számol. Három éjszakát foglaljon a városra és egy borvidékre, négyet, ha a hegyi utat is hozzávenné; [Mendoza-útmutatónk](argentina/mendoza) megtervezi a napokat.",
+    "A **Hotel Laerte**, egy háromcsillagos, 20 szobás szálloda az Aguirre 19. alatt, a Plaza Independenciától nagyjából 600 m-re, olcsó szálláshoz való reggelivel az árban, hétköznap éjszakánként nagyjából 44 USD-ért. A **Huentala Hotel** a Primitivo de la Reta 1007. alatt kültéri medencét, wellnessrészleget és teljes reggelit ad hozzá, nagyjából 119 USD-ért. A **Park Hyatt Mendoza Hotel Casino & Spa**, egy ötcsillagos szálloda egy felújított 19. századi gyarmati homlokzat mögött a Chile 1124. alatt, a Plaza Independencia közelében, medencével, wellnessrészleggel és kaszinóval rendelkezik, nagyjából 206 USD-ért."
+   ]
+  },
+  {
+   "title": "Bariloche: a város a Nahuel Huapi-tónál",
+   "paragraphs": [
+    "San Carlos de Bariloche Észak-Patagónia tavi városa a Nahuel Huapi-tó partján. A központban a Centro Cívico körül vannak a csokoládéboltok, az éttermek és a túrák indulási helyei. A legtöbb látogató a városban száll meg, mert ott könnyebbek az esték, és az Isla Victoria hajóihoz a Mitre 150. alól transzfer indul. A tóparti lodge lassabb pihenéshez való, de a Puerto Pañuelo, a Llao Llao Hotellel szemközti móló nagyjából 25 km-re van a központtól, ezért foglalás előtt nézze meg, a tó melyik partján van a szoba. Három éjszaka elég a városra és egy hajózásra; a [Bariloche-útmutatóban](argentina/bariloche) a hajók szerepelnek.",
+    "A **Hotel Tirol** a Libertad 175. alatt, a Centro Cívico mellett az olcsó választás gyalogos tartózkodáshoz, 33 szobával és büféreggelivel az árban, hétköznap éjszakánként nagyjából 79 USD-ért. A **Hotel Cristal** a Mitre 355. alatt, ugyanabban az utcában, mint a hajótranszfer a Mitre 150. alatt, beltéri és kültéri medencével és szaunával rendelkezik, nagyjából 117 USD-ért. Az **NH Bariloche Edelweiss** az Avenida San Martín 202. alatt, a Centro Cívicótól és a tótól pár lépésre, a legfelső emeleten medencével rendelkezik, és kirándulások felvételi pontjának nevezi magát, nagyjából 159 USD-ért."
+   ]
+  },
+  {
+   "title": "Puerto Iguazú: két éjszaka a vízesésért",
+   "paragraphs": [
+    "Puerto Iguazú az argentin város a vízesésnél, ahol Argentína találkozik Brazíliával és Paraguayjal. A dolga a vízesés: az argentin parkbejárat a 12-es és a 101-es országúton 18 km-re van, a park 08:00-tól 18:00-ig tart nyitva, a Río Uruguay buszai pedig 20 percenként indulnak a város buszpályaudvaráról a vízeséshez. Két éjszaka egy teljes parknapot ad korai kezdéssel; a harmadikkal a brazil park is belefér, amely a saját jegyeit csak online árusítja (R$134 a 2026-os teljes áron, benne egy önkéntes R$3). Kanada eltanácsol minden nem létfontosságú utazást a brazil–paraguayi határtól számított 20 km-en belül, és ez a sáv magába foglalja Foz do Iguaçut és a brazil parkot, ezért a kanadai utazók maradjanak az argentin oldalon. A [Puerto Iguazú-útmutatóban](argentina/puerto-iguazu) a jegyek és a körsétányok szerepelnek. A központban aludjon, a buszpályaudvar elérhető közelében. A repülőtéren taxik, remisek és transzferirodák várnak; foglaláskor kérdezze meg a szállodától a transzfer árát.",
+    "A **Hotel Lilian**, egy egyszerű kétcsillagos, 24 szobás szálloda a Fray Luis Beltrán 183. alatt, kültéri medencével és az árban reggelivel, hétköznap éjszakánként nagyjából 37 USD-ért. A **Raíces Esturión Hotel** az Avenida Tres Fronteras 650. alatt, a központtól nagyjából 1,5 km-re, családoknak való, kültéri medencével, gyermekmedencével, étteremmel és az árban reggelivel, nagyjából 84 USD-ért. A **Hotel Saint George** az Avenida Córdoba 148. alatt, a központban, kültéri medencével, pezsgőfürdővel és az árban büféreggelivel rendelkezik, nagyjából 154 USD-ért. Az egyetlen szálloda a nemzeti parkon belül, a Gran Meliá Iguazú, hétköznap éjszakánként átlagosan nagyjából 923 USD."
+   ]
+  },
+  {
+   "title": "El Calafate és El Chaltén: a gleccser és az ösvények",
+   "paragraphs": [
+    "El Calafate a Los Glaciares Nemzeti Park déli részének kapuvárosa, a 40-es úttól 44 km-re, és inkább az alvás, az evés és a túrák foglalásának helye, mint önmagában látnivaló. Azért érdemes idejönni, mert itt van a Perito Moreno-gleccser, amelynek stégei a 11-es tartományi úton 80 km-re vannak; a napijegy 50 000 ARS, és rendszeres buszok közlekednek a város autóbusz-pályaudvaráról. Két éjszaka egy teljes gleccsernapot ad; a harmadikkal belefér egy hajóút a jégfalhoz vagy egy gleccsertúra. A Chaltén Travel transzferbusza a szállodáig személyenként és irányonként 14 000 ARS-ba kerül. [El Calafate-útmutatónkban](argentina/el-calafate) a stégek és a hajó szerepelnek.",
+    "A **Hotel Kapenke**, egy háromcsillagos szálloda a 9 de Julio 112. alatt, a regionális múzeumtól nagyjából 600 m-re és a Laguna Nimeztől 1 km-re, reggelivel az árban, hétköznap éjszakánként nagyjából 79 USD-ért. A **Hotel Kosten Aike** a Gobernador Moyano 1243. alatt, a központban, 80 szobával, wellnessrészleggel, szaunával és az árban reggelivel, nagyjából 184 USD-ért. A **Xelena Hotel & Suites**, egy ötcsillagos szálloda a René Favaloro úton, a központtól nagyjából 2 km-re, a Laguna Nimez közelében, beltéri medencével és wellnessrészleggel rendelkezik, és ingyenes transzfert üzemeltet a bevásárlóközpontba, nagyjából 283 USD-ért.",
+    "El Chaltén, El Calafate autóbusz-pályaudvarától 220 km-re északra és nagyjából három óra buszútra (egy irányra 70 000 ARS a Cal-Tur, a Chaltén Travel vagy a Taqsa járatain, némelyik a repülőtéren is megáll), a park északi részének túrafaluja: az ösvények a faluból indulnak, a Laguna Capri 4 km-re van, gyalog egy irányban nagyjából 1 óra 45 perc. Szolgáltatásai általában októbertől húsvétig tartanak nyitva. Három éjszaka két hosszú túrát ad, vagy egyet, egy tartalék nappal a szélre és a felhőre, amely gyakran eltakarja a Fitz Roy-t. A **Tranqueras de El Chaltén**, egy 13 szobás lodge a Lionel Terray 211. alatt, reggelit ad az árban, hétköznap éjszakánként nagyjából 113 USD-ért. A **Fitz Roy Hostería de Montaña** az Avenida San Martín 520. alatt 30 szobával és büféreggelivel rendelkezik, nagyjából 128 USD-ért. A **Los Cerros Boutique Hotel** a Las Loicas 01. alatt wellnessrészleggel, szaunával és jakuzzival egészül ki az ösvény utáni pihenéshez, nagyjából 299 USD-ért. [El Chaltén-útmutatónkban](argentina/el-chalten) az ösvények szerepelnek."
+   ]
+  },
+  {
+   "title": "Salta: a gyarmati központ, majd a Quebrada",
+   "paragraphs": [
+    "Salta, 1187 m magasan a Valle de Lermában, Argentína andoki északnyugatának kapuja. Közúton 1510 km-re van Buenos Airestől, ezért repüljön: a közvetlen járat nagyjából 2 óra 15 percig tart. A történelmi központban aludjon, a Cathedral Basilica és a gyarmati Cabildo körül, amelyben a Museo Histórico del Norte működik; a templomok, a MAAM, ahol a Llullaillaco inka gyermekeit őrzik, és a történelmi Mercado San Miguel így gyalog elérhetők, a Tren a las Nubes bejelentkezése pedig 06:15-kor van a vasútállomással szemben. Két éjszaka elég a városra és a vonatra. Utána haladjon följebb a Quebrada de Humahuacán, két éjszakára Tilcarába vagy Purmamarcába, és vegyen hozzá egyet-kettőt Cafayatében a borvölgy kedvéért; [Salta és Jujuy útmutatónk](argentina/salta-and-jujuy) megtervezi az útvonalat.",
+    "A **Hotel Plaza**, egy háromcsillagos, 49 szobás szálloda a Facundo de Zuviría 135. alatt, a központtól nagyjából 300 m-re, olcsó szálláshoz való reggelivel az árban, hétköznap éjszakánként nagyjából 47 USD-ért. Az **Ayres de Salta** a General Güemes 650. alatt, három háztömbnyire a Plaza 9 de Julio-tól, tetőmedencével, amelyről a városra és a Lerma-völgyre nyílik kilátás, és teraszos edzőteremmel rendelkezik, nagyjából 79 USD-ért. A **Hotel Alejandro I**, egy ötcsillagos, 167 szobás szálloda a Balcarce 252. alatt, a katedrális közelében, beltéri medencével, wellnessrészleggel és szaunával egészül ki, nagyjából 122 USD-ért."
+   ]
+  },
+  {
+   "title": "Ushuaia: a főutca és a Beagle-csatorna között",
+   "paragraphs": [
+    "Ushuaia, Tierra del Fuego fővárosa, a nemzeti park és a Beagle-csatorna hajóinak bázisa. A központban aludjon, az Avenida San Martín, az éttermek, irodák és boltok főutcája, valamint a vízparti sétány között, amely a régi telepesházak mellett vezet a kereskedelmi mólóig. Három éjszaka egy parknapot, egy csatornanapot és egy napot ad a börtönmúzeumra és a vízpartra; a negyedikkel belefér a pingvinek az Isla Martillón vagy a séta a Laguna Esmeraldához. A repülőtér 5 km-re van a várostól, és nincs tömegközlekedés, ezért taxit, remise-t vagy transzfert vegyen. [Ushuaia-útmutatónkban](argentina/ushuaia) a hajók és az ösvények szerepelnek.",
+    "A **Hotel Mustapic**, egy egyszerű egycsillagos, 20 szobás szálloda a Piedrabuena 230. alatt, önkiszolgáló reggelit ad az árban, hétköznap éjszakánként nagyjából 46 USD-ért. A **Hotel Cap Polonio** az Avenida San Martín 746. alatt, a főutcán, 30 szobával, étteremmel és büféreggelivel rendelkezik, nagyjából 104 USD-ért. A **Canal Beagle Hotel** az Avenida Maipú 547. alatt, a turisztikai iroda közelében, beltéri medencével, wellnessrészleggel és szaunával egészíti ki a büféreggelit, nagyjából 198 USD-ért."
+   ]
+  },
+  {
+   "title": "Adók, fizetés és a nyári főszezon",
+   "paragraphs": [
+    "Az argentin szobaárak gyakran a 21%-os áfa nélkül jelennek meg. A külföldi turisták nem fizetik meg a szobára, sem az árban foglalt reggelire, ha áfás nyilvántartásban szereplő szállodában szállnak meg, és külföldön kibocsátott hitel- vagy bankkártyával, illetve devizaátutalással fizetnek; a szálloda ehelyett külön számlát állít ki. Mutassa meg az útlevelét a bejelentkezéskor, és saját külföldi kártyájával fizessen. A [pénzügyi útmutató](argentina/money-argentina) elmagyarázza a kártyákat, a készpénzt és az árfolyamokat.",
+    "Az útmutatóban szereplő árak a KAYAK két hétre számított átlagos hétköznapi éjszakai árai, vagy ahol megnevezzük, a szálloda saját ajánlata, ezért az évszakkal és a hét napjával változnak. Patagóniában a déli nyár drágább: a KAYAK havi adatai szerint a január a legdrágább hónap az El Calafate-i Hotel Kapenkében, nagyjából 12%-kal az átlag fölött, és az El Chaltén-i Fitz Roy Hostería-ban, nagyjából 37%-kal fölötte, míg a bariloche-i Hotel Tirol júliusban a legdrágább. Ezeket a városokat foglalja le elsőként a decembertől februárig tartó útra."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "A San Telmo-i szálloda önmagában elég ok a késői gyalogos hazatérésre?",
-   "a": "Nem. Kanada nem javasolja az egyedüli sétát sötétedés után, különösen a belvárosban és a parkokban. A visszafuvart a szállodaválasztástól külön tervezze meg."
+   "q": "San Telmóban vagy Palermóban szálljak meg?",
+   "a": "San Telmóban, ha gyalog szeretné bejárni az óvárost, a piacot és a történelmi kávéházakat; Palermóban, ha parkokat, múzeumokat és későn is nyitva tartó éttermeket keres. Egy taxiútra vannak egymástól, ezért az első látogatáskor bármelyik jó."
   },
   {
-   "q": "Még a repülés előtt intézzem a transzfert?",
-   "a": "Így marad ideje ellenőrizni a találkozóhelyet és a szálloda késői érkezési útmutatását."
+   "q": "Hány éjszakát foglaljak az egyes bázisokon?",
+   "a": "Három-négyet Buenos Airesben, hármat-négyet Mendozában, hármat Bariloche-ban, kettőt-kettőt Puerto Iguazúban és El Calafatében (hármat El Calafatében hajóúttal vagy gleccsertúrával), hármat El Chalténben, kettőt Saltában és kettőt a Quebrada de Humahuacában, valamint hármat Ushuaiában. Nemzetközi repülés előtt vegyen hozzá egy utolsó éjszakát Buenos Airesben."
   },
   {
-   "q": "Jó-e Mendoza központjában szállást foglalni a borászatokhoz?",
-   "a": "Igen. Sofőrjével vagy a szervezővel erősítse meg a konkrét szállás felvételi helyét és a visszautat."
+   "q": "Mendozában jobb a városban vagy a szőlőültetvények között aludni?",
+   "a": "Az első látogatáskor a városban: több a vacsoraválaszték, könnyű a felvétel egy borászati napra, és rövid az út az autóbusz-pályaudvarra. A szőlőültetvényi szállás lassabb, autóval vagy előre foglalt transzferekkel tervezett útra való."
   },
   {
-   "q": "A tóparti szálloda biztosan közel van a hajó indulási helyéhez?",
-   "a": "Keresse ki a konkrét kikötőt. A tó jóval túlnyúlik a városközponton."
+   "q": "A városban vagy Llao Llaóban szálljak meg Bariloche-ban?",
+   "a": "A városban az éttermek, a boltok és a túrák indulása miatt; a Puerto Pañuelo és a Llao Llao környéke nagyjából 25 km-re van, ami csendes tóparti tartózkodásra való."
+  },
+  {
+   "q": "Fizetek áfát a szobákra Argentínában?",
+   "a": "Külföldi turistaként nem, ha külföldön kibocsátott kártyával vagy devizaátutalással fizet egy áfás nyilvántartásban szereplő szállodában: a szobára és az árban foglalt reggelire jutó 21%-os áfát a számlán visszatérítik."
+  },
+  {
+   "q": "Megnézhetem Iguazút vagy a Perito Morenót egynapos kirándulásként Buenos Airesből?",
+   "a": "Nem. Mindkettő messze van Buenos Airestől, a vízesés a legközelebbi várostól 18 km-re, a gleccser stégei pedig 80 km-re vannak. Foglaljon két éjszakát Puerto Iguazúban vagy El Calafatében."
   }
  ],
  "food": [],
  "hotelBases": [
   {
    "name": "San Telmo",
-   "note": "Vesse össze a privát hostelszobát a teljes szolgáltatású szállodával.",
+   "note": "Három vagy négy éjszaka a Plaza Dorrego és a Mercado San Telmo körül, az óváros gyalogos bejárásához.",
    "hotels": [
     {
-     "note": "Saját fürdőszobás lehetőségek.",
-     "rate": "2027. január 30.–február 3. között a Circus foglalási oldalán egy privát kétfős szoba ellátás nélkül éjszakánként 62 410 ARS volt, 21% áfa nélkül. Ellenőrizze a saját dátumaira érvényes árat."
+     "note": "Három háztömbnyire a Plaza Dorrego-tól, kültéri fűtött medencével és minden szobában saját fürdőszobával: olcsó bázis medencével.",
+     "rate": "62 410 ARS egy privát kétágyas szoba éjszakájáért, csak szoba, a 21%-os áfa külön feltüntetve, 2027. január 30. – február 3. között a szálloda saját foglalási oldalán, elolvasva 2026. november 29-én"
     },
     {
-     "note": "Éjjel-nappal személyzettel működő recepció.",
-     "rate": "Az Athos kétszemélyes szobát reggelivel és adóval éjszakánként 85 000 ARS-ért tüntet fel. A díjszabás nem nevez meg utazási dátumot."
+     "note": "Art deco négycsillagos szálloda ugyanabban az utcában, mint a Circus, kültéri medencével, tetőteraszszal és jakuzzival.",
+     "rate": "Nagyjából 73 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
     },
     {
-     "note": "Helyszíni étterem és szobaszerviz teszi lehetővé a szállodai étkezést.",
-     "rate": "Kérje a kétfős szoba árát a saját dátumaira."
+     "note": "A Plaza Dorrego-val szemben áll, Café Anselmóval és fitneszteremmel, a kapuban a térrel.",
+     "rate": "Nagyjából 168 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
     }
    ]
   },
   {
-   "name": "Mendoza belvárosa",
-   "note": "Vesse össze a városi szállást az egynapos kirándulások szempontjából.",
+   "name": "Palermo",
+   "note": "Három vagy négy éjszaka Palermo Sohóban vagy Palermo Hollywoodban, parkokhoz, múzeumokhoz és késői vacsorákhoz.",
    "hotels": [
     {
-     "note": "Privát szobák is elérhetők.",
-     "rate": "A feltüntetett szobaárak 2026 októberében lejártak."
+     "note": "300 m-re az Avenida del Libertadortól, medencével, büféreggelivel és a Palermo-erdőre néző edzőteremmel: parkos reggelekhez.",
+     "rate": "Nagyjából 64 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
     },
     {
-     "note": "A városközpontban, az Avenida San Martín közelében.",
-     "rate": "Kérje a kétfős szoba árát a saját dátumaira."
+     "note": "Palermo Sohótól és Las Cañitastól gyalogosan elérhető távolságra, tetőteraszszal: vacsorázáshoz.",
+     "rate": "Nagyjából 135 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
     },
     {
-     "note": "Tíz szoba és egy medence.",
-     "rate": "Kérjen árat a saját időpontjaira."
+     "note": "Tíz perc sétára a Ministro Carranza megállótól, medencével, jakuzzival, reggelivel és repülőtéri transzferekkel.",
+     "rate": "Nagyjából 231 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
     }
    ]
   },
   {
-   "name": "Bariloche belvárosa",
-   "note": "A vacsora és a városi programok legyenek a szoba közelében.",
+   "name": "Mendoza központja",
+   "note": "Három vagy négy éjszaka a Plaza Independencia közelében, egy borászati naphoz és az autóbusz-pályaudvarhoz.",
    "hotels": [
     {
-     "note": "18 év feletti vendégeknek. A franciaágyas szobákhoz saját fürdő tartozik, a kétágyas, emeletes ágyú szoba fürdője közös.",
-     "rate": "Kérje a kétfős szoba árát a saját dátumaira."
+     "note": "20 szoba a Plaza Independenciától nagyjából 600 m-re, reggelivel az árban: olcsó bázis egy borászati naphoz.",
+     "rate": "Nagyjából 44 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
     },
     {
-     "note": "Privát kétfős szobák a tó közelében és csomagmegőrző.",
-     "rate": "Kérje a kétfős szoba árát a saját dátumaira."
+     "note": "Kültéri medence, wellnessrészleg és teljes reggeli, a Plaza España közelében.",
+     "rate": "Nagyjából 119 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
     },
     {
-     "note": "A meleg reggeli benne van az árban, és helyszíni étterem is működik.",
-     "rate": "Kérje a kétfős szoba árát a saját dátumaira."
+     "note": "Ötcsillagos szálloda a Plaza Independencia közelében, medencével, wellnessrészleggel és kaszinóval.",
+     "rate": "Nagyjából 206 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    }
+   ]
+  },
+  {
+   "name": "Bariloche központja",
+   "note": "Három éjszaka a városközpontban, éttermekhez, csokoládéboltokhoz és a hajótranszferekhez.",
+   "hotels": [
+    {
+     "note": "A Centro Cívico mellett, büféreggelivel az árban: gyalogos tartózkodáshoz.",
+     "rate": "Nagyjából 79 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "A Mitre utcában, a hajótranszfer utcájában, beltéri és kültéri medencével és szaunával.",
+     "rate": "Nagyjából 117 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "Pár lépésre a Centro Cívicótól és a tótól, a legfelső emeleten medencével és kirándulások felvételi pontjával.",
+     "rate": "Nagyjából 159 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    }
+   ]
+  },
+  {
+   "name": "Puerto Iguazú",
+   "note": "Két éjszaka a városközpontban, a 20 percenként a vízeséshez induló busz miatt.",
+   "hotels": [
+    {
+     "note": "24 szoba a központban, kültéri medencével és az árban reggelivel: az olcsó bázis.",
+     "rate": "Nagyjából 37 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "Kültéri és gyermekmedence és reggeli, a központtól nagyjából 1,5 km-re: családoknak.",
+     "rate": "Nagyjából 84 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "A központban, kültéri medencével, pezsgőfürdővel és büféreggelivel.",
+     "rate": "Nagyjából 154 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    }
+   ]
+  },
+  {
+   "name": "El Calafate",
+   "note": "Két éjszaka a főutca közelében, egy teljes napra a Perito Moreno-gleccsernél; három, ha hajóút vagy gleccsertúra is belefér.",
+   "hotels": [
+    {
+     "note": "A regionális múzeumtól nagyjából 600 m-re, reggelivel az árban: olcsó bázis a gleccsernaphoz.",
+     "rate": "Nagyjából 79 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "A központban, wellnessrészleggel, szaunával és az árban reggelivel.",
+     "rate": "Nagyjából 184 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "Nagyjából 2 km-re a központtól a Laguna Nimez közelében, beltéri medencével, wellnessrészleggel és ingyenes bevásárlóközponti transzferrel.",
+     "rate": "Nagyjából 283 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    }
+   ]
+  },
+  {
+   "name": "El Chaltén",
+   "note": "Három éjszaka a faluban, ahol a Los Glaciares északi ösvényei indulnak, két túranapra, négy a rossz idő miatti tartalékkal; októbertől húsvétig tart nyitva.",
+   "hotels": [
+    {
+     "note": "13 szobás lodge az árban reggelivel.",
+     "rate": "Nagyjából 113 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "30 szoba a főúton, büféreggelivel.",
+     "rate": "Nagyjából 128 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "Wellnessrészleg, szauna és jakuzzi az ösvényeken töltött nap utánra.",
+     "rate": "Nagyjából 299 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    }
+   ]
+  },
+  {
+   "name": "Salta központja",
+   "note": "Két éjszaka a történelmi központban a katedrális és a Cabildo körül, majd kettő a Quebrada de Humahuacában.",
+   "hotels": [
+    {
+     "note": "Háromcsillagos, 49 szobás szálloda a központban, reggelivel az árban: egyszerű bázis a múzeumok gyalogos bejárásához.",
+     "rate": "Nagyjából 47 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "Három háztömbnyire a Plaza 9 de Julio-tól, tetőmedencével a város és a Lerma-völgy felett.",
+     "rate": "Nagyjából 79 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "Ötcsillagos szálloda a katedrális közelében, beltéri medencével, wellnessrészleggel és szaunával.",
+     "rate": "Nagyjából 122 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    }
+   ]
+  },
+  {
+   "name": "Ushuaia központja",
+   "note": "Három éjszaka az Avenida San Martín és a vízpart között, négy, ha a pingvinek vagy a Laguna Esmeralda is belefér.",
+   "hotels": [
+    {
+     "note": "Egyszerű, 20 szobás szálloda a központban önkiszolgáló reggelivel, a hajókra és a parkra épülő tartózkodáshoz.",
+     "rate": "Nagyjából 46 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "A főutcán, étteremmel és büféreggelivel, sétára a vízparttól.",
+     "rate": "Nagyjából 104 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
+    },
+    {
+     "note": "A turisztikai iroda közelében, beltéri medencével, wellnessrészleggel és szaunával egy hideg szabadtéri nap utánra.",
+     "rate": "Nagyjából 198 USD hétköznap éjszakánként a KAYAK-on (kéthetes átlag), 2026. december 2."
     }
    ]
   }
  ],
  "sources": [
   {
-   "label": "France Diplomatie – Argentínai biztonsági tanácsok",
-   "supports": "Bűnözés és óvintézkedések Buenos Airesben, Rosarióban és Mendozában, megnevezett negyedek, Caminito és a parkra vonatkozó éjszakai figyelmeztetés."
+   "label": "France Diplomatie – argentínai biztonsági tanácsok",
+   "supports": "Éberség Buenos Aires minden kerületében, különös figyelem Recoletában, Puerto Maderóban, Palermóban és Belgranóban; zsebtolvajok és jelentett erőszakos támadások San Telmóban; a Constitución és Retiro pályaudvarok éjszaka; zsebtolvajlás a mendozai buszpályaudvaron és megvilágítatlan ösvények a Parque General San Martínban éjszaka."
+  },
+  {
+   "label": "Nahuel Huapi Nemzeti Park – tavi kirándulások",
+   "supports": "A távolság Bariloche központjától a Puerto Pañuelóig és a Llao Llao környékéig."
+  },
+  {
+   "label": "Bariloche Turizmus – Puerto Pañuelo",
+   "supports": "A móló a Llao Llao Hotellel szemben van az Avenida Bustillón."
+  },
+  {
+   "label": "Hilton – az Anselmo Buenos Aires szálloda adatai",
+   "supports": "Utcai cím, étterem, szobaszerviz, és hogy a reggeli felár ellenében kapható-e."
+  },
+  {
+   "label": "Circus – közvetlen foglalás, 2027. január 30. – február 3.",
+   "supports": "A csak szobát tartalmazó privát kétágyas szoba a négyéjszakás tartózkodásra éjszakánként 62 410 ARS-ként jelent meg (elolvasva 2026. november 29-én); a foglalási oldal a 21%-os áfát külön tünteti fel (ismét megtekintve 2026. december 2-án)."
   },
   {
    "label": "Circus Hostel & Hotel – Buenos Aires",
-   "supports": "San Telmo-i cím a Chacabuco 1020 alatt és saját fürdőszobák, a hálótermekben is."
+   "supports": "San Telmo-i cím a Chacabuco 1020. alatt, három háztömbnyire a Plaza Dorrego-tól; minden szobában saját fürdőszoba és légkondicionáló, a hálótermekben is."
   },
   {
-   "label": "Athos Hotel – Buenos Aires",
-   "supports": "A szálloda San Telmo-i címe, Avenida San Juan 1171, valamint az éjjel-nappal működő recepció."
+   "label": "Palo Santo Hotel – vendégszolgáltatások",
+   "supports": "Zöld designú butikszálloda a Bonpland 2275. alatt, Palermo Hollywoodban; 24 órás recepció; privát repülőtéri transzferek."
   },
   {
-   "label": "Palo Santo Hotel – Vendégszolgáltatások",
-   "supports": "Éjjel-nappali segítség a transzferek szervezéséhez."
+   "label": "ARCA – az áfa visszatérítése szálláshelyre külföldi turistáknak",
+   "supports": "Az áfás nyilvántartásban szereplő szállodák és hasonló létesítmények a külföldi turistáknak T osztályú számlákkal visszatéríthetik a szállás áfáját."
   },
   {
-   "label": "Alamo Hostel & Suites – Szobák",
-   "supports": "Belvárosi cím a Necochea 740 alatt. Privát és közös szobatípusok, köztük szobán kívüli saját fürdőszoba."
+   "label": "AFIP – 3971/2016. számú általános határozat",
+   "supports": "2. cikk: a szállás és az árban foglalt reggeli áfáját az egész országban visszatérítik a külföldi turistáknak, ha külföldön kibocsátott nemzetközi hitel- vagy bankkártyával vagy devizaátutalással fizetnek."
   },
   {
-   "label": "Casa Reconquista – Mendoza",
-   "supports": "Tízszobás városi szálloda medencével, címmel, valamint a mendozai városi és borvidéki programok megközelítésével."
+   "label": "Buenos Aires városi turizmus – Mercado San Telmo",
+   "supports": "A fedett piac építészete, antikvitások és élelmiszeres vállalkozások."
   },
   {
-   "label": "Hotel Tierra Gaucha – Bariloche",
-   "supports": "Barilochei szálloda, recepció és elérhető szállástípusok."
+   "label": "Buenos Aires városi kormánya – Bares Notables",
+   "supports": "El Federal, 32–37. oldal: Carlos Calvo 599., a Perú sarkán, pult és üvegfestmény."
   },
   {
-   "label": "Hostel Inn Bariloche",
-   "supports": "Barilochei szállás és a szobák elérhető felszereltsége."
+   "label": "Tienda León – repülőtéri autóbuszok",
+   "supports": "Ezeiza–Terminal Pellegrini autóbusz: nagyjából egy óra, 20 000 ARS listaár és 16 500 ARS online."
   },
   {
-   "label": "Hostería Suiza – Szobák",
-   "supports": "Privát szállás és két külön ágyas szobaelrendezés Barilochéban."
+   "label": "Argentína kormánya – Buenos Airesbe érkezés",
+   "supports": "Az Aeroparque belföldi járatai és a különálló nemzetközi terminál Ezeizában."
   },
   {
-   "label": "Kanada kormánya – Argentínai utazási tanácsok",
-   "supports": "Országosan szokásos elővigyázatosság, Buenos Aires nagyvárosi térségében és Rosarióban fokozott óvatosság. Megnevezett városi és határ menti kockázatok, nők biztonsága, egyedüli séta sötétedés után, taxizás, egészség és túrázás."
+   "label": "Jardín Japonés – Buenos Aires",
+   "supports": "A palermói Parque 3 de Febrero területén; a bejárat az Avenida Casares 3500. alatt; nyitva 10:00-tól 18:45-ig; 24 000 ARS a nem helyi lakosoknak."
   },
   {
-   "label": "Nahuel Huapi Nemzeti Park – Tavi kirándulások",
-   "supports": "Puerto Pañuelo és a Llao Llao környékének távolsága Bariloche belvárosától."
+   "label": "MALBA – látogatás",
+   "supports": "A latin-amerikai művészet múzeuma az Avenida Figueroa Alcorta 3415. alatt; nyitva csütörtöktől hétfőig 12:00-tól 20:00-ig, szerdán 11:00-tól 20:00-ig."
   },
   {
-   "label": "Hilton – Anselmo Buenos Aires szállodai tájékoztató",
-   "supports": "Cím, étterem, szobaszerviz és felárért elérhető reggeli."
+   "label": "Andesmar – Buenos Aires–Mendoza",
+   "supports": "Nagyjából 14 órás autóbuszút."
   },
   {
-   "label": "Hilton – Hampton Bariloche szállodai tájékoztató",
-   "supports": "Cím, meleg reggeli és a szálloda étterme."
+   "label": "Bariloche Turizmus – helyi konyha",
+   "supports": "Csokoládéboltok és teaházak az Avenida Bustillo mentén."
   },
   {
-   "label": "Hostel Plaza Mendoza – Szobatípusok és árak",
-   "supports": "Kétfős privát szobák, köztük emeletes ágyas és franciaágyas szoba saját fürdővel."
+   "label": "Turisur – közzétett tavi kirándulási díjszabás",
+   "supports": "Az Isla Victoria hajói a Puerto Pañuelóból, időzített transzferrel a Mitre 150. alól."
   },
   {
-   "label": "Hostel Plaza Mendoza – Vendégkérdések",
-   "supports": "Reggeli minden vendégnek és a bejelentkezés életkori korlátai."
+   "label": "Parque Nacional Iguazú – nyitva tartás és megközelítés",
+   "supports": "Naponta 08:00-tól 18:00-ig nyitva; megközelítés a 12-es és a 101-es országúton; Puerto Iguazú 18 km-re van; taxik, remisek, transzferirodák és túraiodák a repülőtérről."
   },
   {
-   "label": "Hostel Plaza – Foglalási feltételek",
-   "supports": "Nyilvános szobakereső, fizetési feltételek és dátum szerinti elérhetőség."
+   "label": "Iguazú Argentína park koncessziósa – látogatói kérdések",
+   "supports": "A Río Uruguay buszai a Puerto Iguazú-i buszpályaudvarról 20 percenként."
   },
   {
-   "label": "Asociación de Hoteles de Turismo – Huentala tagi adatlap",
-   "supports": "Belvárosi mendozai cím és az Avenida San Martín közelsége."
+   "label": "Administración de Parques Nacionales – belépődíjak",
+   "supports": "Általános napidíjak: Iguazú 60 000 ARS és Los Glaciares 50 000 ARS a külföldi látogatóknak, 2026 júniusától hatályos."
   },
   {
-   "label": "Circus – Közvetlen foglalás, 2027. január 30.–február 3.",
-   "supports": "Privát kétfős szoba ellátás nélkül, négyéjszakás tartózkodásra ARS-ban feltüntetett áron. Az áfát a foglalási oldal külön sorolja fel."
+   "label": "Nemzeti parkok – Los Glaciares kapui és nyitva tartás",
+   "supports": "El Calafate a 40-es úttól 44 km-re az RP 11-en; a Perito Moreno stégjei 80 km-re El Calafatétől; El Chaltén 220 km-re El Calafatétől; a Comandante Armando Tola nemzetközi repülőtér El Calafatében."
   },
   {
-   "label": "Bariloche turisztikai hivatala – Puerto Pañuelo",
-   "supports": "A móló a Llao Llao Hotellel szemben, az Avenida Bustillón van."
+   "label": "Cal-Tur – a Perito Morenóhoz jutás",
+   "supports": "Buszindulás El Calafate autóbusz-pályaudvaráról."
+  },
+  {
+   "label": "KAYAK: Hotel Patios de San Telmo",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 73 USD; 4 csillag; Chacabuco 752., San Telmo. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Anselmo Buenos Aires, Curio Collection by Hilton",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 168 USD; 4 csillag; Anselmo Aieta 1069., San Telmo; a legolcsóbb hónap április, a legdrágább november. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Cristoforo Colombo",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 64 USD; 4 csillag; Fray Justo Santa María de Oro 2747., Palermo; a legközelebbi nevezetesség a La Exposición Rural. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Hotel Clasico",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 135 USD; 4 csillag; Costa Rica 5480., Palermo. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Palo Santo Hotel",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 231 USD; 4 csillag; Bonpland 2275., Palermo. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Hotel Laerte",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 44 USD; 3 csillag; Aguirre 19., városközpont; a legközelebbi nevezetesség a Plaza Chile. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Huentala Hotel",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 119 USD; 4 csillag; Primitivo de la Reta 1007., városközpont; a legközelebbi nevezetesség a Plaza España; a legolcsóbb hónap február, a legdrágább július. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Park Hyatt Mendoza Hotel Casino & Spa",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 206 USD; 5 csillag; Chile 1124., városközpont. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Hotel Tirol",
+   "supports": "Cím, 33 szoba, büféreggeli, átlagos hétköznapi éjszakai ár, és a július mint a legdrágább hónap."
+  },
+  {
+   "label": "KAYAK: Hotel Cristal",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 117 USD; 4 csillag; Mitre 355. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: NH Bariloche Edelweiss",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 159 USD; 4 csillag; San Martín 202.; a legközelebbi nevezetesség a Casino de Bariloche. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Hotel Lilian",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 37 USD; 2 csillag; Fray Luis Beltrán 183., 0,3 mérföldre a központtól. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Raíces Esturión Hotel",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 84 USD; 4 csillag; Avenida Tres Fronteras 650., 0,9 mérföldre a központtól. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Hotel Saint George",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 154 USD; 4 csillag; Avenida Córdoba 148., 0,2 mérföldre a központtól. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Gran Meliá Iguazú",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 923 USD; 5 csillag; az Iguazú Nemzeti Parkon belül. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Hotel Kapenke",
+   "supports": "Cím, három csillag, reggeli, közeli távolságok, átlagos hétköznapi éjszakai ár, és a január mint a legdrágább hónap (12%-kal az átlag felett)."
+  },
+  {
+   "label": "KAYAK: Hotel Kosten Aike",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 184 USD; 4 csillag; Gobernador Moyano 1243., 0,5 mérföldre a központtól. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Xelena Hotel & Suites",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 283 USD; 5 csillag; René Favaloro; a legközelebbi nevezetesség a Laguna Nimez. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "Wolcen Viajes – mendozai repülőtéri transzferek",
+   "supports": "Magánautó a Francisco Gabrielli repülőtér és egy mendozai központi szálloda között járművenként, legfeljebb három utasra, 34 900 ARS-tól."
+  },
+  {
+   "label": "Bariloche Turizmus – tömegközlekedés",
+   "supports": "A 72-es vonal a belvárosból a buszpályaudvaron át a repülőtérre jár, a repülőtérről 07:15-től 22:20-ig; SUBE-vel fizethető."
+  },
+  {
+   "label": "KAYAK: Circus Hotel & Hostel",
+   "supports": "A Circusnak kültéri fűtött medencéje van (az útmutatóban szereplő ár a szálloda saját ajánlata)."
+  },
+  {
+   "label": "San Carlos de Bariloche önkormányzata – 2283-I-2026. számú határozat",
+   "supports": "A 72-es vonal viteldíja a városközpont és a repülőtér között 7144,09 ARS SUBE-vel, 2026. július 8-tól."
+  },
+  {
+   "label": "Chaltén Travel – repülőtéri transzferek",
+   "supports": "Repülőtér–szálloda transzferbusz El Calafatében, személyenként és irányonként 14 000 ARS, 2026. január 1-jétől 2027. április 30-ig érvényes."
+  },
+  {
+   "label": "Cal-Tur – El Chaltén menetrend szerinti busz",
+   "supports": "Autóbusz El Calafate autóbusz-pályaudvaráról El Chalténbe."
+  },
+  {
+   "label": "El Chaltén önkormányzata – sétatérkép",
+   "supports": "A Laguna Capri 4 km-re van a falutól, egy irányban nagyjából 1 óra 45 perc."
+  },
+  {
+   "label": "El Chaltén városi turizmus – a tartózkodás megtervezése",
+   "supports": "A turisztikai szolgáltatások általában októbertől húsvétig működnek."
+  },
+  {
+   "label": "Los Glaciares Nemzeti Park – látogatás tervezése",
+   "supports": "Az északi rész ösvényei El Chalténből indulnak."
+  },
+  {
+   "label": "KAYAK: Tranqueras de El Chaltén",
+   "supports": "Cím, 13 szoba, reggeli és átlagos hétköznapi éjszakai ár."
+  },
+  {
+   "label": "KAYAK: Fitz Roy Hostería de Montaña",
+   "supports": "Cím, 30 szoba, büféreggeli, átlagos hétköznapi éjszakai ár, és a január mint a legdrágább hónap (37%-kal az átlag felett)."
+  },
+  {
+   "label": "KAYAK: Los Cerros Boutique Hotel",
+   "supports": "Cím, wellnessrészleg, szauna és jakuzzi, valamint az átlagos hétköznapi éjszakai ár."
+  },
+  {
+   "label": "Argentína kormánya – Saltába jutás",
+   "supports": "A közúti távolság Buenos Airestől Saltáig 1510 km; a Martín Miguel de Güemes nemzetközi repülőtér az 51-es országúton, az 5. km-nél."
+  },
+  {
+   "label": "Salta Turisztikai Minisztérium – Salta városa",
+   "supports": "Salta a Valle de Lermában 1187 m magasan; séták a történelmi központban; Mercado San Miguel; a MAAM a Llullaillaco inka gyermekeivel; a Museo Histórico del Norte a Cabildóban; a Catedral Basílica; peñák."
+  },
+  {
+   "label": "KAYAK – Buenos Aires–Salta járatok",
+   "supports": "Közvetlen járatok, átlagos időtartam 2 óra 15 perc."
+  },
+  {
+   "label": "Tren a las Nubes – útvonal",
+   "supports": "Bejelentkezés 06:15-kor a Plazoleta Antofagastán, a saltai vasútállomással szemben."
+  },
+  {
+   "label": "KAYAK: Hotel Plaza, Salta",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 47 USD; 3 csillag; Facundo de Zuviría 135., 0,2 mérföldre a központtól; 49 szoba; kontinentális reggeli az árban. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Ayres de Salta",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 79 USD; 4 csillag; General Güemes 650. a történelmi központban, három háztömbnyire a Plaza 9 de Julio-tól; tetőmedence kilátással a városra és a Lerma-völgyre; teraszos edzőterem. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Hotel Alejandro I, Affiliated by Meliá",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 122 USD; 5 csillag; Balcarce 252., a legközelebbi nevezetesség a saltai katedrális; 167 szoba; beltéri medence, wellnessrészleg és szauna. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "Ushuaia Turisztikai Titkárság – a város",
+   "supports": "Az Avenida San Martín az éttermek, irodák és boltok főutcája; a vízparti sétány a Bahía Encerradától a régi telepesházak mellett a kereskedelmi mólóig vezet."
+  },
+  {
+   "label": "Ushuaia Turisztikai Titkárság – megközelítés",
+   "supports": "A repülőtér 5 km-re van a várostól, tömegközlekedés nincs hozzá: taxi, remise vagy transzfer."
+  },
+  {
+   "label": "KAYAK: Hotel Mustapic",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 46 USD; 1 csillag; Piedrabuena 230.; 20 szoba; önkiszolgáló reggeli az árban. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Hotel Cap Polonio",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 104 USD; 3 csillag; Avenida San Martín 746.; 30 szoba; étterem; büféreggeli az árban. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "KAYAK: Canal Beagle Hotel",
+   "supports": "Csak az ár, elolvasva 2026. december 2-án: átlagos hétköznapi éjszakai ár 198 USD; 4 csillag; Avenida Maipú 547., a legközelebbi nevezetesség a turisztikai információs iroda; beltéri medence, wellnessrészleg és szauna; büféreggeli az árban. A címeket és a csillagokat a szálloda adatai szerint tüntettük fel."
+  },
+  {
+   "label": "Urbia+Cataratas – 2026-os jegyárak",
+   "supports": "A teljes árú jegy a brazil parkba 2026-ban R$134."
+  },
+  {
+   "label": "Kanada kormánya – Brazília utazási tanácsok",
+   "supports": "Kerülje a nem létfontosságú utazást a brazil–paraguayi határtól számított 20 km-en belül."
+  },
+  {
+   "label": "El Chaltén önkormányzata – menetrend szerinti buszok",
+   "supports": "A Chaltén Travel, a Cal-Tur és a Taqsa közlekedik El Calafate és El Chaltén között egy irányra 70 000 ARS-ért; a Chaltén Travel és a Cal-Tur buszai megállnak a repülőtéren."
+  },
+  {
+   "label": "Cal-Tur – El Chaltén menetrend szerinti busz",
+   "supports": "Naponta reggeli és délutáni indulás El Calafate autóbusz-pályaudvaráról; nagyjából 3 óra; néhány járat megáll a repülőtéren."
+  },
+  {
+   "label": "Nemzeti parkok – Los Glaciares tevékenységek",
+   "supports": "A Perito Moreno területére magán- vagy bérelt autóval, az autóbusz-pályaudvarról induló menetrend szerinti buszokkal, remisekkel vagy szervezett túrákkal lehet eljutni."
   }
  ],
  "airport": {
   "name": "Ministro Pistarini nemzetközi repülőtér",
-  "onward": "A jegyén szereplő érkezési repülőtér alapján tervezze meg a továbbutat Buenos Airesbe."
+  "onward": "A Buenos Airesbe való továbbutazást a jegyén szereplő érkezési repülőtérről szervezze."
  },
  "photos": {
   "where-to-stay-argentina-1": {
-   "alt": "A Café La Poesía egy utcasarkon San Telmóban, Buenos Airesben",
-   "caption": "A Café La Poesía egy utcasarkon San Telmóban, Buenos Airesben."
+   "alt": "Café La Poesía egy San Telmo-i saroktelken, Buenos Aires",
+   "caption": "Café La Poesía egy San Telmo-i saroktelken, Buenos Aires."
   },
   "where-to-stay-argentina-2": {
-   "alt": "A Junín utca a Buenos Aires-i Recoletában",
-   "caption": "A Junín utca a Buenos Aires-i Recoletában."
+   "alt": "A Junín utca Recoletában, Buenos Aires",
+   "caption": "A Junín utca Recoletában, Buenos Aires."
   },
   "where-to-stay-argentina-3": {
-   "alt": "Vas tetőtartók a Buenos Aires-i Mercado San Telmo belsejében",
-   "caption": "Vas tetőtartók a Buenos Aires-i Mercado San Telmo belsejében."
+   "alt": "Vas tetőtartók a Mercado San Telmo belsejében, Buenos Aires",
+   "caption": "Vas tetőtartók a Mercado San Telmo belsejében, Buenos Aires."
   },
   "where-to-stay-argentina-4": {
-   "alt": "Kivilágított városcímer a mendozai Plaza Independencián",
-   "caption": "Kivilágított városcímer a mendozai Plaza Independencián."
+   "alt": "Kivilágított városjelkép a Plaza Independencián, Mendozában",
+   "caption": "Kivilágított városjelkép a Plaza Independencián, Mendozában."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet)"
  }
 }
