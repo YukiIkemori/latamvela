@@ -1,166 +1,311 @@
 {
  "lang": "fi",
  "source": "transport-panama",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "Liikkuminen Panamassa",
  "province": "Panama",
- "title": "Liikkuminen Panamassa: kaksi kaupungin lentoasemaa, bussit ja saariveneet",
- "description": "Löydä oikea lähtöpaikka Panama Citystä Davidiin, Bocas del Toroon tai Cartíin ja sovita veneen lippu saareen, jolla yövyt.",
- "searchIntent": "Löydä oikea lähtöpaikka Panama Citystä Davidiin, Bocas del Toroon tai Cartíin ja sovita veneen lippu saareen, jolla yövyt.",
- "intro": "Nimi Albrook on metroasemalla, bussiterminaalilla ja lentoasemalla. Vain yhdessä niistä on lentoja lennonnumeroineen. Aloita lipussasi olevasta koodista ja etene siitä taaksepäin lähtötiskiltä hotellin ovelle.",
- "answer": "Varaa ensin lento tai bussi lipussa olevan lentoaseman koodin tai terminaalin nimen mukaan. Albrookin lentoasema on PAC; Tocumen on PTY. Davidin bussi lähtee Albrookin bussiterminaalista. Metromatka molemmilla linjoilla maksaa US$0,85. Boqueten shuttle ja vene Bocas Towniin maksavat US$45,85 henkeä kohden varausmaksu mukaan lukien.",
- "duration": "Laske mukaan matkapäivä lännen yöpymispaikkojen välillä",
- "base": "Tocumen ja Albrook Panama Cityssä; David ja Almirante lännessä",
- "season": "Merenkäynti voi muuttaa saarikuljetuksen viimeistä osuutta.",
+ "title": "Liikkuminen Panamassa: kaksi lentokenttää, linja-autoja ja saaristoveneitä",
+ "description": "Selvitä, mistä Panama Cityn lähtöpaikasta pääset Davidiin, Bocas del Toroon tai Cartíin, ja sovita venelippu saareen, jossa yövyt.",
+ "searchIntent": "Selvitä, mistä Panama Cityn lähtöpaikasta pääset Davidiin, Bocas del Toroon tai Cartíin, ja sovita venelippu saareen, jossa yövyt.",
+ "intro": "Panama on kapea, ja useimmat matkat seuraavat yhtä linjaa: Panamerikan valtatie kulkee pääkaupungista länteen Davidiin ja Costa Rican rajalle, ja Karibian saarille mennään lentokoneella, pakettiautolla ja veneellä. Nimi Albrook tarkoittaa metroasemaa, valtakunnallista linja-autoasemaa ja kotimaan lentokenttää, mutta vain lentokentälle sopii lentonumero.",
+ "answer": "Kymmenen päivän reitillä varaa ensin kaksi lentoa: Copa Tocumenista Davidiin (noin **80 US$** yhteen suuntaan) sekä Air Panamá tai Flytrip Bocas del Torosta takaisin Albrookin lentokentälle, joka on kaupungin toisella puolella Tocumeniin nähden. Niiden välillä Panama Shuttlesin pakettiauto ja vesitaksi Boquetesta Bocas Towniin maksavat **40,95 US$** henkilöltä. Expreso Bocas, Bocasin veneille Almirantelle menevä linja-auto, lähtee Albrookista vain kello 22.00, ja Kanada varoittaa yöllisistä tietöistä Panamerikan valtatiellä, joten lennä mieluummin kuin ajat yön yli. Guna Yalaan operaattorin jaettu 4×4-auto Cartíin ja vene kuuluvat saarimajoituksen hintaan: ota mukaan alkuperäinen passi ja sisäänpääsymaksu käteisenä. Tocumenista mene saapuvien hallin edessä olevalta paikalta virallisella taksilla tai, jos matkustat vähällä matkatavaralla, kuljetusbussilla metrolle.",
+ "duration": "Varaa yksi matkapäivä läntisten yöpymispaikkojen välille",
+ "base": "Tocumen ja Albrook Panama Cityssä; David, Almirante ja Cartí",
+ "season": "Merenkäynti voi pysäyttää saaristoveneet, ja mielenosoitukset voivat sulkea Panamerikan valtatien lyhyellä varoitusajalla.",
  "keywords": [
-  "Liikkuminen Panamassa",
-  "matka Panamaan",
-  "kulkuyhteydet Panamassa"
+  "liikkuminen Panamassa",
+  "Panaman matka",
+  "Panaman kulkuyhteydet"
  ],
  "sections": [
   {
-   "title": "Tocumenista kaupunkiin",
+   "title": "Kaksi reittiä, viisi osuutta: miten kukin taitetaan",
    "paragraphs": [
-    "Terminaalista 1 mene ovelle 2, josta lähtee lentoaseman shuttle metroon. Terminaalista 2 käytä ovea 18. Lentoaseman haaralinja liittyy linjaan 2 Corredor Surin asemalla. Vaihda siellä kohti San Miguelitoa, jossa linja 1 palvelee pankkialuetta ja jatkaa Albrookiin. Pelkällä linjalla 2 matka maksaa US$0,50, molemmilla linjoilla US$0,85; erillinen ladattava matkakortti maksaa US$2. Tocumen mainitsee myös Visa- ja Mastercard-maksun.",
-    "Onko sinulla painavat laukut tai matkustatko metron liikennöintiaikojen jälkeen? Varaa auto Tocumenista hotelliin. Jos seuraavassa lipussasi lukee PAC, kerro kuljettajalle Marcos A. Gelabertin lentoasema. Jos siinä lukee PTY, lähdet Tocumenista. Albrookin metroasemalta on yhteys bussiterminaaliin; kyyti tuohon terminaaliin ei korvaa kyytiä kotimaan lähtöselvitystiskille."
+    "Panaman ensimmäisillä matkoilla käytetään kolmenlaisia kulkuvälineitä: lyhyitä kotimaanlentoja pitkille etäisyyksille, jaettua pakettiautoa ja vesitaksia lännessä sekä 4×4-autoa ja pientä venettä Guna Yalaan. Taulukossa on [ensimmäisen matkan oppaassamme](panama/first-trip-panama) esitettyjen kahden reitin jokainen osuus matkustusjärjestyksessä, hinta yhdelle aikuiselle:",
+    "| Osuus | Kulkuväline | Aika | Hinta |\n| --- | --- | --- | --- |\n| Tocumen (PTY) – David (DAV) | Copa, suoralento | noin 50 minuuttia | noin 80 US$ |\n| Davidin lentokenttä – Bajo Boquete | Taksi, 40 km | noin 50 minuuttia | noin 45 US$ autolta |\n| Boquete – Bocas Town | Panama Shuttlesin pakettiauto, sitten vesitaksi Almirantelta | 3½–4½ tuntia | 40,95 US$ |\n| Bocas del Toro – Albrook (PAC) | Air Panamá tai Flytrip | aikataulun mukaan 1 tunti | noin 131–171 US$ |\n| Panama City – Guna Yalan saari | Operaattorin jaettu 4×4-auto Cartíin, sitten pieni vene | noin 2½ tuntia tietä pitkin, sitten vene | sisältyy saaripakettiin, lisäksi 22–23 US$ maksuina käteisellä |",
+    "Kaksi seikkaa muokkaa suunnitelmaa. Air Panamá ja Flytrip lentävät Albrookin Marcos A. Gelabertin lentokentältä (PAC), eivät Tocumenista, ja Expreso Bocas, Bocasin veneille Almirantelle menevä linja-auto, kulkee vain yöllä. Siksi kymmenen päivän reitti lähtee Copalla Tocumenista, lentää takaisin Albrookiin ja varaa viimeisen yön kaupungista; seitsemän päivän reitti ei tarvitse lentoa."
    ]
   },
   {
-   "title": "Davidiin bussilla tai lentäen",
+   "title": "Saapuminen Tocumeniin: taksipaikka, metron kuljetusbussi tai varattu auto",
    "paragraphs": [
-    "Terminales Panamá David myy bussilippujaan Gran Terminal Nacional de Transporten tiskeillä B-29 ja B-30. Tarkista bussin lähtö tiskiltä; toimiston aukioloajat koskevat lipunmyyntiä. Matka pääkaupungista Boqueteen maanteitse kestää matkailuviranomaisen ohjeiden mukaan noin seitsemästä kahdeksaan tuntia. Varaa aikaa vaihtoon Davidissa ja valitse päivälähtö aina kun voit: [turvallisuusoppaassa](panama/health-and-safety-panama) käsitellään maantiematkoja yöllä.",
-    "Lyhyemmän matkapäivän saat, kun lennät: Copa myy lentoja Tocumenista (PTY) Davidiin (DAV), ja Air Panamán aikataulussa sen lento Albrookista (PAC) Davidiin kestää 45 minuuttia. Davidista Boqueteen kannattaa varata maanteitse noin 50 minuuttia. Vertaa kaupunkikuljetusta ja ruumamatkatavaroiden sallittua määrää ennen kuin valitset lennon."
+    "Lentokentän osuuskunnan taksit odottavat virallisilla paikoilla heti saapuvien hallin ulkopuolella molemmissa terminaaleissa ympäri vuorokauden kiinteillä hinnoilla enintään kahdelle: 30 US$ Panama Cityn keskustaan (osuuskunnan luettelossa Panamá Centro), 35 US$ Albrookiin ja 38 US$ Amadoriin. Kuljettajilla on osuuskunnan paita ja kuvallinen henkilökortti, jossa on auton numero, jonka auton viralliset tarrat toistavat. Saksa pitää tätä taksipaikkaa tai verkossa varattua autoa paljon turvallisempana kuin tieltä pysäytettyä taksia.",
+    "Jos matkatavaraa on vähän, ota lentokentän kuljetusbussi metrolle: se lähtee terminaali 1:n ovelta 2 ja terminaali 2:n ovelta 18 linjan 2 lentokenttähaaralle, joka liittyy pääradalle Corredor Surilla. Vaihda San Miguelitossa linjalle 1, joka kulkee keskustan kautta Albrookiin. Pelkällä linjalla 2 lippu maksaa 0,50 US$ tai 0,85 US$ molemmilla linjoilla; ladattava kortti maksaa 2 US$ ja sitä myydään jokaisella asemalla, ja matkalaukut saavat olla enintään 100 × 75 × 65 cm. Junat kulkevat arkisin kello 5.00–23.00, lauantaisin kello 5.00–22.00 sekä sunnuntaisin ja pyhäpäivinä kello 7.00–22.00, joten myöhäinen lasku tarkoittaa taksia.",
+    "Jos haluat, että joku odottaa sinua saapumishallissa, Encounter Panama perii 35 US$ Tocumenin ja Panama Cityn hotellin välisestä matkasta yhdeltä tai kahdelta hengeltä."
    ]
   },
   {
-   "title": "Boquetesta saaren vuoteeseen",
+   "title": "Panama Cityssä: metro, bussit, taksit ja sovellukset",
    "paragraphs": [
-    "Parque Centralista Panama Shuttles veloittaa pakettiautosta ja veneestä Bocas Towniin US$45 henkeä kohden sekä US$0,85 varausmaksun. Maksa vahvistuksen jälkeen varauksesta US$10,85 henkeä kohden ja US$35 käteisellä kuljettajalle. Aamun lähtö on klo 07:00, ja arvioitu saapuminen klo 11:30; iltapäivän vuoro kulkee klo 13:00:sta noin klo 16:30:een. Vaihto maantieltä vesille tapahtuu Almirantessa. Ensimmäinen vene rantautuu Isla Colónille.",
-    "Menetkö suoraan Panama Citystä bussilla? Transporte Expreso Bocas myy tiskillä K-05 lippuja mantereen reitilleen, joka palvelee Almirantea. Varaa ylitys erikseen. Bocas Water Taxi ilmoittaa hinnaksi US$8 henkeä kohden Almirantesta Bocas Townin rantautumispaikalle Isla Colónilla, noin 25–30 minuuttia vesillä. Käytä Almiranten laiturilla vahvistuksessasi mainittua kohtaamispaikkaa. Jos huoneesi on Bastimentosilla, varaa aikaa vielä yhdelle ylitykselle: saman palveluntarjoajan jaettu kyyti kaupungista Old Bankiin maksaa US$8 tai Red Frogiin US$11. Sää ja merenkäynti ratkaisevat lähdöt."
+    "Metron linja 1 on matkailijan linja: se kulkee keskustan kautta Albrookiin, jossa asema yhdistyy valtakunnalliseen linja-autoasemaan, ja Vía Argentinan asema palvelee El Cangrejoa, noin 13 minuutin kävelymatkan päässä pankkialueelta. Matka pelkällä linjalla 1 maksaa 0,35 US$; kolmatta linjaa rakennetaan. [Panama Cityn oppaamme](panama/panama-city) suunnittelee kaupunkipäivät näiden pysäkkien ympärille.",
+    "Bussit täyttävät aukot. Metrobusin hinnat ovat 0,25–1,25 US$ per matka reitistä riippuen, enintään kaksi vaihtoa sisältyy hintaan, ja ne maksetaan ladattavalla kortilla, samalla kuin metrossa; sitä myydään myös molemmissa Tocumenin terminaaleissa. Bussit kulkevat kello 5.00–23.00. Albrookin metroasemalta Albrook–Amador-bussi kulkee 30 minuutin välein Amador Causewaylle ja Biomuseolle, ja bussi C810 kulkee Albrookin terminaalista Miraflores-sulkuihin; [Panaman kanavan oppaassamme](panama/panama-canal) käsitellään molemmat vierailut. Kanada huomauttaa, etteivät kaupunkibussit aina pysy säännöllisellä reitillä ja että niissä liikkuu taskuvarkaita, joten pidä laukkusi edessäsi.",
+    "Kaupungin taksit ovat keltaisia, eikä niissä ole mittaria: hinta riippuu ylitettävistä vyöhykkeistä, joten sovi se ennen lähtöä ja pidä mukana pieniä seteleitä. Kanada neuvoo ottamaan rekisteröityjä takseja kauppakeskusten, hotellien ja liikenneasemien taksipaikoilta, istumaan takapenkillä ja kieltäytymään jakamasta kyytiä; Ranska lisää, että tummennettuja ikkunoita ja taksia, jossa on jo matkustaja, kannattaa välttää. Kyytisovelluksia käytetään yleisesti kaikkialla maassa, ja Britannia suosittelee niitä tai hotellin järjestämää kuljetusta takseja parempina; tarkista ennen kyytiin nousua, että kuljettaja ja rekisterikilpi vastaavat sovellusta, kuten Kanada neuvoo.",
+    "Air Panamálle ja Flytripille mene Albrookin Marcos A. Gelabertin lentokentälle Avenida Canfieldille: metroasema palvelee linja-autoasemaa, ei lentokenttää, joten ota taksi, sovelluskyyti tai kuljetus ovelta ovelle. Encounter Panama perii 20 US$ kaupungin hotellin ja Albrookin lentokentän välisestä matkasta yhdeltä tai kahdelta hengeltä."
    ]
   },
   {
-   "title": "Turvaa kotiinpaluun lento",
+   "title": "Kotimaanlennot: David, Bocas del Toro ja matkatavarasäännöt",
    "paragraphs": [
-    "Flytrip ja Air Panamá julkaisevat tunnin mittaisia lentoja Isla Colónin ja pääkaupungin välillä. Flytrip käyttää Bocasin lennoilla Albrookin Marcos A. Gelabertin lentoaseman pääterminaalia. Sen aikataulussa klo 16:00 lähtö Panama Citystä Bocasiin lentää vain tiettyinä päivinä. Jos haluat lentää Tocumenista seuraavana aamuna, yövy pääkaupungissa edellisenä yönä. Kun lento päättyy PAC:lle, siirtyminen kaupungin poikki jää sinun hoidettavaksesi."
+    "Copa lentää suoraan Tocumenista (PTY) Davidiin (DAV) noin 80 US$:n hintaan yhteen suuntaan alkuvuoden 2027 päivämäärillä, joten kymmenen päivän reitin ensimmäinen osuus ei jätä kansainvälistä lentokenttää. Air Panamá lentää Davidiin Albrookista kello 7.15, 13.30 ja 16.15, aikataulun mukaan 45 minuutissa, ja takaisin kello 8.30, 14.45 ja 17.30.",
+    "Bocas del Toroon Air Panamá lentää päivittäin Albrookista kello 6.45, 9.45, 12.45 ja 16.00 ja takaisin kello 8.15, 11.15, 14.15 ja 17.30. Flytrip lisää enintään neljä lentoa päivässä Albrookin pääterminaalista, tiistaisin, torstaisin ja lauantaisin vähemmän. Kumpikin aikatauluttaa matkan yhden tunnin mittaiseksi, ja yhdensuuntaiset liput takaisin Albrookiin maksavat noin 131–171 US$.",
+    "Air Panamá myy kolmea hintaluokkaa, ja halvimpaan ei kuulu ruumaan menevää laukkua:",
+    "| Air Panamán hintaluokka | Ruumaan menevä matkatavara | Käsimatkatavara | Muutokset | Hyvitykset |\n| --- | --- | --- | --- | --- |\n| Basic | Maksusta | 1 kappale, enintään 6 kg | Uusi hinta ja sakko | Ei lainkaan |\n| Plus | 1 kappale, 18 kg | 1 kappale, enintään 6 kg | Ensimmäinen muutos ilmainen | Hyvityslasku, miinus sakko |\n| Premier | 2 kappaletta, 18 kg | 1 kappale, enintään 6 kg | Enintään 3 ilmaista | Palautettavissa, miinus varausmaksu |",
+    "Ylimääräinen enintään 18 kg:n kappale maksaa 35 US$ plus ITBMS, Panaman arvonlisävero, ja ylipaino 5 US$ kilolta 25 kg:aan asti; enintään 7 jalan ja 10 kg:n surffilauta maksaa 25 US$ plus ITBMS tilan salliessa. Flytrip pyytää matkustajia saapumaan tuntia ennen lähtöä, ja Air Panamá varoittaa, että sää tai äkillinen lentokentän sulkeminen voi muuttaa tai peruuttaa lennon, mikä on yksi syy lisää nukkua Panama Cityssä ennen kotiinlentoa."
    ]
   },
   {
-   "title": "Guna Yalaan Cartín tietä",
+   "title": "Linja-autot Albrookin Gran Terminalista",
    "paragraphs": [
-    "Varaa yhteisön valtuuttama nelivetokuljetus Panama Citystä Cartíin ja sitten pieni vene saarellesi. Varaa pelkälle maantiematkalle noin 2½ tuntia. Wailidubin matkanjärjestäjä ilmoittaa ulkomaisille matkailijoille US$20 comarcaan pääsystä sekä US$3 satamasta, käteisenä ja paketin ulkopuolella.",
-    "Anna matkanjärjestäjälle nouto-osoitteesi kaupungissa ja saaresi nimi. Kulje läntiseen Guna Yalaan Cartín reittiä ja tarkista [alueelliset matkustusohjeet](panama/health-and-safety-panama) ennen kuin hyväksyt sataman vaihdon. Jos ylitys keskeytetään, jää Panama Cityyn ja siirrä kanavakäynti aiemmaksi."
+    "Pitkän matkan linja-autot lähtevät Albrookin Gran Terminal Nacional de Transportesta, metroaseman vierestä. Jokainen yhtiö myy lippuja omalta luukultaan:",
+    "| Minne | Yhtiö | Luukku | Luukun aukioloaika |\n| --- | --- | --- | --- |\n| David | Terminales Panamá David | B-29, B-30 | 5.00–24.00 |\n| Paso Canoas, Costa Rican rajalla | Transporte Panamá Chiriquí Frontera | B-27, B-28 | 5.00–24.00 |\n| Changuinola | Transporte Panamá Chiriquí Frontera | B-31 | 6.00–19.00 |\n| Almirante, Bocas del Toroon | Transporte Expreso Bocas | K-05 | 10.00–23.00 |\n| Costa Rica, Nicaragua ja Meksiko | Tica Bus | B-32, B-32a | 8.00–18.00 |",
+    "Davidin linja-auto kestää seitsemän tai kahdeksan tuntia, ja Boqueteen on vielä noin tunti paikallisbussilla tai taksilla. Expreso Bocas lähtee kerran yössä kello 22.00 ja saapuu Almirantelle noin yhdeksän tuntia myöhemmin 38 US$:n hintaan, ennen vesitaksia. Kanada varoittaa, että huonosti valaistulla Panamerikan valtatiellä on usein yöllisiä tietöitä, joten päiväsaikaan sopiva valinta on lentää: Copalla Davidiin ja pakettiautolla vuorten yli tai Air Panamálla suoraan Bocasiin.",
+    "Tica Bus lähtee Costa Ricaan kello 7.00, sallii kaksi 15 kg:n laukkua ja rajaformaliteetit maksavat 5–7 US$; [maahantulo-oppaassa](panama/entry-panama) selitetään kaksi leimaa Paso Canoasissa. Tiet voivat sulkeutua ilman varoitusta: Britannia ja Saksa huomauttavat, että mielenosoitukset tukkivat Panamerikan valtatien, joskus päiviksi, ja katkaisevat yhteyden Paso Canoasiin ja lentokentille."
+   ]
+  },
+  {
+   "title": "Boquetesta Bocas del Toroon ja veneet saarten välillä",
+   "paragraphs": [
+    "Ylängön ja Karibian välillä useimmat matkailijat ottavat Panama Shuttlesin jaetun pakettiauton. Se lähtee Boqueten Parque Centralilta kello 7.00 ja 13.00, nousee mannerjakajan yli Fortunan suojelualueen pilvimetsän läpi Almirantessa olevalle laiturille ja saapuu Bocas Towniin noin kello 11.30 tai 16.30, vesitaksi mukaan lukien. Hinta on 40,95 US$ henkilöltä: kun yhtiö on hyväksynyt varauksen, 10,95 US$:n ennakkomaksu PayPalilla, Wisellä tai korttimaksulinkillä, joka menetetään, jos peruutat tai jäät noutamatta, ja 30 US$ käteisenä kuljettajalle. Takaisin tuleva pakettiauto noutaa Express Isla Colónilta Bocas Townissa kello 8.00 tai 14.00.",
+    "Saman yhtiön pakettiauto Boquetesta alas Davidiin maksaa 25,95 US$ henkilöltä, josta 15 US$ käteisenä kuljettajalle, ja se ajoitetaan lentosi mukaan; taksi Davidin lentokentältä ylös Boqueteen, 40 km ja noin 50 minuuttia, maksaa noin 45 US$. [Boquete-oppaamme](panama/boquete) käsittelee kaupunkia ja tiloja.",
+    "Saaristossa veneet ovat busseja. Bocas Water Taxin jaettu vene Almirantelta Bocas Towniin kestää 25–30 minuuttia ja maksaa 8 US$ henkilöltä. Bocas Townista jaettu paikka maksaa 9 US$ Old Bankiin Isla Bastimentosilla ja 11 US$ Red Frog Beachille, yksityinen vene enintään neljälle 34 US$ ja 58 US$, ja yhtiön taksi Bocasin lentokentältä 6 US$ henkilöltä. Jos sää tai meri peruu lähdön, valitset toisen päivän tai hyvityksen; jos peruutat itse alle 24 tuntia etukäteen, mitään ei palauteta. [Bocas del Toro -oppaamme](panama/bocas-del-toro) esittelee venepäivät.",
+    "Costa Ricasta Bocas Water Taxi myy matkan Sixaolan rajalta Bocas Towniin 22 US$:lla henkilöltä jaettuna, rajamaksut erikseen."
+   ]
+  },
+  {
+   "title": "Guna Yala: 4×4-auto Cartíin ja vene",
+   "paragraphs": [
+    "Guna Yalaan pääsee jaetulla 4×4-autolla ja pienellä veneellä, jotka myydään saarimajoituksen mukana. El Llanosta Cartíin johtava 40 km:n tie on avoin vain maaliikenneviranomaisen ja Guna General Congressin sertifioimille 4×4-autoille, joten varaa operaattorilta, jolla on lupa tulla Gunojen alueelle. Useimmat noutavat sinut Panama Cityn keskustan hotellilta kello 4.45–5.30 noin kahden ja puolen tunnin matkalle vuorten yli tiellä, joka on niin mutkainen, että Guna Yala Explorer ehdottaa matkapahoinvointitabletteja.",
+    "Kongressin tarkastuspiste Nusagandissa päästää liikenteen sisään kello 7.00 alkaen ja ulos kello 16.00 asti, minkä vuoksi paluuveneet lähtevät iltapäivän puolivälissä. Ennen kuin astut comarcaan, kansallinen rajapalvelu tarkistaa jokaisen ulkomaisen vierailijan alkuperäisen passin ja maahantulomerkinnän; kopioita ei hyväksytä. Sitten maksat sisäänpääsymaksun käteisenä, 20 US$ ulkomaiselta vierailijalta, sekä Cartín satamamaksun, 2–3 US$ operaattorista riippuen. Cartíssa pieni avoin vene vie sinut edelleen saarellesi, ja viimeisenä päivänä paluuvene lähtee noin kello 15.00–15.30. [Guna Yala -oppaamme](panama/guna-yala-san-blas) vertailee saaria ja niiden paketteja.",
+    "Kongressi pysäyttää veneet, kun meri ei ole turvallinen, joten pidä saaren jälkeinen yö Panama Cityssä äläkä lennä kotiin samana iltana."
+   ]
+  },
+  {
+   "title": "Ajaminen: ajokortit, tietullit, polttoaine ja liikennesäännöt",
+   "paragraphs": [
+    "Kumpikaan ensimmäisen matkan reiteistä ei tarvitse autoa, ja Bocasissa ja Guna Yalassa on lähes tuskin lainkaan teitä. Vuokra-auto auttaa Boqueten kahvikierroksen tiloilla, jotka ovat niin kaukana toisistaan, että tarvitaan auto tai taksi.",
+    "Britannia sallii brittivieraiden ajaa korttimuotoisella ajokortilla enintään kolme kuukautta, ei paperisella, ja mukana on oltava kopio passin sivusta, jossa on päivätty maahantulomerkintä; Kanada sallii kanadalaisen ajokortin enintään 90 päivää ja neuvoo ottamaan lisäksi kansainvälisen ajokortin, ja Saksa sallii saksalaisen ajokortin enintään 90 päivää. Kuljettajat ja etupenkin matkustajat käyttävät turvavyötä, enintään nelivuotiaat lapset matkustavat takana turvaistuimessa, ja mikä tahansa alkoholi kokeessa voi tuoda sakon, ajokortin ja auton menetyksen.",
+    "Panama Cityn ympärillä olevilta moottoriteiltä, Corredoreilta, peritään tietullit ENA:n ylläpitämän Panapass-tilin kautta, joten kysy vuokrausyhtiöltä, miten sen auto maksaa; pumppuhinnat on rajoitettu Secretaría Nacional de Energían toimesta, joka asettaa ne uudelleen 14 päivän välein. Tiet ovat usein huonosti valaistuja, niissä on kuoppia ja keskeneräisiä korjauksia; Kanada neuvoo pitämään ikkunat kiinni ja ovet lukittuina ja huomauttaa, että monilla kuljettajilla ei ole vakuutusta. Onnettomuuden jälkeen älä siirrä autoa, ennen kuin liikennepoliisi käskee, kuten Kanada neuvoo."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Voinko mennä metrolla suoraan Bocasin lennolle?",
-   "a": "Metromatka Albrookiin vie sinut bussiterminaalin alueelle. Järjestä viimeinen osuus PAC:lle lentoyhtiön ilmoittamien lentoasema- ja terminaalitietojen avulla."
+   "q": "Miten pääsen Panama Citystä Boqueteen?",
+   "a": "Lennä Copalla Tocumenista Davidiin, noin 80 US$ yhteen suuntaan, tai Air Panamálla Albrookista, ja ota sitten taksi 40 km ylös Boqueteen, noin 45 US$. Albrookin linja-auto Davidiin kestää seitsemän tai kahdeksan tuntia, ja siihen tulee noin tunti lisää."
   },
   {
-   "q": "Missä Boqueten shuttle vaihtuu veneeseen?",
-   "a": "Almirantessa. Panama Shuttlesin yhdistelmälippuun sisältyy ensimmäinen ylitys Bocas Towniin."
+   "q": "Kulkeeko Panama Citystä bussi Bocas del Toroon?",
+   "a": "Expreso Bocas lähtee Albrookin Gran Terminalista (luukku K-05) kello 22.00 ja saapuu Almirantelle noin yhdeksän tuntia myöhemmin 38 US$:n hintaan, minkä jälkeen vesitaksi maksaa 8 US$. Koska se kulkee yöllä, useimmat matkailijat lentävät sen sijaan Albrookin lentokentältä."
   },
   {
-   "q": "Mikä lento menee Tocumenista Davidiin?",
-   "a": "Copa ilmoittaa reitin Panama City (PTY)–David (DAV). Varaa aikaa Davidin ja Boqueten väliselle maamatkalle."
+   "q": "Mitä Panama Cityn lentokenttää kotimaanlennot käyttävät?",
+   "a": "Air Panamá ja Flytrip käyttävät Albrookin Marcos A. Gelabertin lentokenttää (PAC); Copan Davidin lennot lähtevät Tocumenista (PTY). Albrookin metroasema palvelee linja-autoasemaa, ei lentokenttää."
   },
   {
-   "q": "Sisältyykö Cartín ajomatkaan aika saarilla?",
-   "a": "Ei. Maantieaika päättyy satamaan, jossa matkustajat siirtyvät matkanjärjestäjänsä veneeseen."
+   "q": "Paljonko taksi maksaa Tocumenin lentokentältä kaupunkiin?",
+   "a": "Molempien terminaalien saapuvien edessä olevilta virallisilta paikoilta 30 US$ Panama Cityn keskustaan, 35 US$ Albrookiin ja 38 US$ Amadoriin, enintään kahdelle matkustajalle."
+  },
+  {
+   "q": "Voinko käyttää kyytisovelluksia Panamassa?",
+   "a": "Kyllä. Niitä käytetään yleisesti kaikkialla maassa, ja Britannia suosittelee niitä tai hotellin järjestämää kuljetusta takseja parempina. Kaupungin takseissa ei ole mittaria, joten jos otat taksin, sovi hinta ensin."
+  },
+  {
+   "q": "Paljonko matkatavaraa voin ottaa Air Panamálla?",
+   "a": "Jokaiseen hintaluokkaan kuuluu 6 kg:n käsimatkatavara. Plus-hintaluokka lisää yhden 18 kg:n ruumaan menevän laukun ja Premier kaksi; Basic-hintaluokassa jokaisesta ruumaan menevästä laukusta peritään maksu. Ylimääräinen kappale maksaa 35 US$ plus vero ja ylipaino 5 US$ kilolta 25 kg:aan asti."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Tocumenin kansainvälinen lentoasema, yhteys metroon",
-   "supports": "Shuttlen ovet kummassakin terminaalissa ja hyväksytyt maksukortit."
+   "label": "Tocumenin kansainvälinen lentokenttä, taksipalvelu",
+   "supports": "Osuuskunnan viralliset taksipaikat terminaalien 1 ja 2 saapuvien uloskäynnillä, miehitetty 24/7; kuljettajan univormu, kuvallinen henkilökortti auton numerolla ja viralliset ajoneuvotarrat; säännellyt hinnat enintään kahdelle matkustajalle: Panamá Centro 30 US$, Albrook 35 US$, Amador 38 US$."
   },
   {
-   "label": "Metro de Panamá, matkailijan opas ja linjakartta",
-   "supports": "Sivut 1–2: hinnat, matkakortti, linja 1, linja 2, Corredor Surin lentoasemahaara ja yhteys San Miguelitossa."
+   "label": "Tocumenin kansainvälinen lentokenttä, pääsy metrolle",
+   "supports": "Ulkoinen kuljetusbussi lähimmälle metroasemalle ovelta 2 (terminaali 1) ja ovelta 18 (terminaali 2)."
   },
   {
-   "label": "Gran Terminal Nacional de Transporte, metrolinja 1",
-   "supports": "Albrookin metroaseman yhteys bussiterminaaliin."
+   "label": "Tocumenin kansainvälinen lentokenttä, liikennevaihtoehdot",
+   "supports": "Taksi, metro, MetroBús, lentokentän sisällä toimivat autovuokraamot ja ilmainen kuljetusbussi terminaalien välillä."
+  },
+  {
+   "label": "Metro de Panamá, vierailijan opas ja verkkokartta",
+   "supports": "Hinnat linja 1 0,35 US$, linja 2 0,50 US$, molemmat 0,85 US$; matkakortti 2 US$; aukioloajat maanantaista perjantaihin 5.00–23.00, lauantaisin 5.00–22.00, sunnuntaisin ja pyhäpäivinä 7.00–22.00; matkatavarat enintään 100 × 75 × 65 cm; lentokenttähaara Corredor Surin ja San Miguelition kautta; Vía Argentinan asema ja kävelyajat."
+  },
+  {
+   "label": "Metro de Panamá, etusivu",
+   "supports": "Linja 3 on rakenteilla."
+  },
+  {
+   "label": "Gran Terminal Nacional de Transporte, metron linja 1",
+   "supports": "Albrookin metroaseman yhteys linja-autoasemalle."
   },
   {
    "label": "Gran Terminal Nacional de Transporte, David",
-   "supports": "Davidin liikennöitsijä ja lipputiskien numerot."
+   "supports": "Terminales Panamá David luukuilla B-29/B-30, avoinna 5.00–24.00."
   },
   {
    "label": "Gran Terminal Nacional de Transporte, Changuinola",
-   "supports": "Transporte Expreso Bocasin liikennöimä Almiranten reitti tiskillä K-05."
+   "supports": "Transporte Panamá Chiriquí Frontera Changuinolaan luukulla B-31 (6.00–19.00); Transporte Expreso Bocas Changuinolaan, Almirantelle ja Chiriquí Grandelle luukulla K-05 (10.00–23.00)."
   },
   {
-   "label": "Copa Airlines, Panama–David",
-   "supports": "Reitti PTY–DAV."
+   "label": "Gran Terminal Nacional de Transporte, Chiriquí Frontera",
+   "supports": "Transporte Panamá Chiriquí Frontera rajalle luukuilla B-27/B-28, 5.00–24.00."
   },
   {
-   "label": "Visit Panamá, Volcán Barún kansallispuisto",
-   "supports": "Davidin lentoasemat, maantiematka pääkaupungista Boqueteen ja Davidista Boqueteen."
+   "label": "Gran Terminal Nacional de Transporte, Väli-Amerikka ja Meksiko",
+   "supports": "Tica Bus luukuilla B-32/B-32a, lähtö 7.00, toimisto 8.00–18.00; rajaformaliteetit 5–7 US$ kansalaisuudesta ja rajasta riippuen; kaksi laukkua, kumpikin 15 kg."
+  },
+  {
+   "label": "Transporte Expreso Bocas",
+   "supports": "Lähtö Albrookin terminaalista, luukku K-05, kello 22.00; Panamá–Almirante 38 US$, noin 9 tuntia; Panamá–Changuinola 40 US$, noin 10 tuntia."
+  },
+  {
+   "label": "KAYAK, Panama City (PTY) – David -lennot",
+   "supports": "Copan suoralennot; yhdensuuntaiset hinnat noin 80 US$ alkuvuoden 2027 päivämäärillä."
   },
   {
    "label": "Air Panamá, lentoreitit",
-   "supports": "Davidin ja Bocasin lentojen aikataulun mukaiset kestot."
+   "supports": "Panama–David-lennot 670, 972 ja 970 kello 7.15, 13.30 ja 16.15 (45 min), paluut kello 8.30, 14.45 ja 17.30; Panama–Bocas del Toro päivittäin kello 6.45, 9.45, 12.45 ja 16.00 (1 tunti), paluut kello 8.15, 11.15, 14.15 ja 17.30; Changuinolan ja Chitrén reitit; sää tai lentokentän sulkeminen voi muuttaa tai peruuttaa lentoja; toimisto Marcos A. Gelabertin lentokentällä, Ave. Canfield, Albrook."
+  },
+  {
+   "label": "Air Panamá, hintaluokat",
+   "supports": "Basic-, Plus- ja Premier-hintaluokat: ruumaan menevä matkatavara (lisämaksusta / 1 kappale, 18 kg / 2 kappaletta, 18 kg), 6 kg:n käsimatkatavara, muutos- ja hyvityssäännöt; lisäkappale 35 US$ plus ITBMS; ylipaino 5 US$ kilolta 25 kg:aan asti."
+  },
+  {
+   "label": "Air Panamá, matkatavaraehdot",
+   "supports": "Surffilaudat enintään 7 jalkaa ja 10 kg: ensimmäinen lauta 25 US$ plus ITBMS, toinen 15 US$ plus ITBMS, enintään kaksi samassa suojuksessa, tilan salliessa."
   },
   {
    "label": "Flytrip, aikataulut ja reitit",
-   "supports": "Albrookin lentoaseman pääterminaali, Bocasin reitti, kestot ja kausittainen klo 16:00 lähtö."
+   "supports": "Bocasin lennot Marcos A. Gelabertin pääterminaalista; maanantain, keskiviikon, perjantain ja sunnuntain lähdöt kello 7.00, 11.00, 14.00 ja kausiluonteinen 16.00, paluut kello 8.30, 12.30, 15.30 ja 17.30; tiistaisin, torstaisin ja lauantaisin 11.00 ja 14.00, paluut 12.30 ja 15.30; yhden tunnin aikataulu; Pedasín ja Contadoran reitit; saavu vähintään 1 tunti ennen lähtöä."
+  },
+  {
+   "label": "Visit Panamá, Bocas del Toro",
+   "supports": "45 minuutin lento Albrookin Marcos A. Gelabertin lentokentältä Bocas Towniin."
+  },
+  {
+   "label": "KAYAK, Bocas del Toro – Panama City (PAC) -lennot",
+   "supports": "Tyypillinen yhdensuuntainen hinta 131–171 US$."
+  },
+  {
+   "label": "Visit Panamá, Boqueten majoitusvaihtoehdot",
+   "supports": "50 minuutin lennot Tocumenista tai Albrookista Davidiin; linja-autot Albrookista Davidiin 7–8 tuntia ja noin tunti lisää Boqueteen."
+  },
+  {
+   "label": "Spanish at Locations, Boquete, perille pääsy",
+   "supports": "Taksi Davidin lentokentältä majoitukseen Boqueteen 45 US$:lla."
   },
   {
    "label": "Panama Shuttles, Boquetesta Bocas del Toroon",
-   "supports": "Kohtaamispaikka Boquetessa, lähtö- ja arvioidut saapumisajat, vesitaksin sisältävä hinta, varausmaksu, ennakkomaksu ja käteisellä maksettava loppusumma."
+   "supports": "40,95 US$ henkilöltä; kello 7.00 (perillä noin 11.30) ja 13.00 (perillä noin 16.30) Central Parkilta; 215 km, noin 3,5–4,5 tuntia, taukopaikka, Fortunan metsäsuojelualue, vesitaksi Almirantelta sisältyy; 10,95 US$:n ennakkomaksu (10 US$ hinnasta + 0,95 US$ varausmaksu) verkkomaksulla tai korttimaksulinkillä, 30 US$ käteisenä kuljettajalle; ennakkomaksua ei palauteta peruutuksen tai saapumatta jäämisen yhteydessä, mutta se palautetaan, jos suljetut tiet estävät matkan."
   },
   {
-   "label": "Bocas del Toro Adventures, shuttlet",
-   "supports": "Yhteys Almirantesta Isla Colónille."
+   "label": "Panama Shuttles, Boquetesta Davidiin",
+   "supports": "25,95 US$ henkilöltä, 15 US$ käteisenä kuljettajalle; 40 km; ajoitetaan lentosi mukaan."
   },
   {
-   "label": "Bocas Water Taxi, jaettujen kyytien hinnat",
-   "supports": "Almiranten, Old Bankin ja Red Frogin jaettujen paikkojen hinnat ja ehdot."
+   "label": "Panama Shuttles, aikataulu ja hinnat",
+   "supports": "Bocas del Torosta Boqueteen 40,95 US$; noudot Express Isla Colónilta kello 8.00 ja 14.00."
   },
   {
-   "label": "Visit Panamá, Gunayala",
-   "supports": "Nelivetoa vaativa tie Cartíin, ajoaika ja pienet veneet."
+   "label": "Bocas Water Taxi, hinnat",
+   "supports": "Jaetut paikat Almirante–Bocas Town 8 US$ (25–30 min, täyttyessä seuraava vene), Bocas Town–Red Frog 11 US$, –Old Bank 9 US$; yksityinen Old Bank 34 US$, Red Frog 58 US$; lentokenttätaksi 6 US$ henkilöltä; Sixaola–Isla Colón 22 US$ jaettuna, 38 US$ puoliyksityisenä; Puerto Viejo–Bocas Town 38 US$, noin 4 h, rajamaksut erikseen; maksu Visalla ja Mastercardilla; lähdöt riippuvat säästä ja merestä."
   },
   {
-   "label": "Guna Yala Explorer, Wailidubin kuljetus",
-   "supports": "Ulkomaisten matkailijoiden pääsy- ja satamamaksut sekä käteismaksu paketin ulkopuolella."
+   "label": "Bocas Water Taxi, peruutusehdot",
+   "supports": "Hyvitys miinus korttimaksut aina 24 tuntia ennen; sen jälkeen ei lainkaan; sään, meren, operaattorin tai viranomaisten aiheuttamissa peruutuksissa toinen päivä tai täysi hyvitys."
   },
   {
-   "label": "Bocas Water Taxi, Almirantesta Bocas Towniin",
-   "supports": "Jaettu paikka, liikennöitsijän arvioima matka-aika ja tapa, jolla henkilökohtainen kohtaamispaikka vahvistetaan."
+   "label": "Biomuseo, vierailu",
+   "supports": "Albrook–Amador-bussi 30 minuutin välein Albrookin metroasemalta."
+  },
+  {
+   "label": "Visit Panamá, Panama Cityn museot",
+   "supports": "Miraflorekseen julkisella liikenteellä: mikä tahansa reitti Albrookin terminaaliin, sitten bussi C810."
+  },
+  {
+   "label": "Encounter Panama, kuljetuspalvelu",
+   "supports": "35 US$ Tocumenin ja Panama Cityn hotellin välillä ja 20 US$ kaupungin ja Albrookin lentokentän välillä, yhdelle tai kahdelle hengelle."
+  },
+  {
+   "label": "Guna General Congress, hyödyllistä tietoa",
+   "supports": "40 km:n Llano–Gardi-tie, avoin vain maaliikenneviranomaisen ja Guna General Congressin sertifioimille 4×4-ajoneuvoille."
+  },
+  {
+   "label": "Guna General Congress, tiedotteet",
+   "supports": "Nusagandin tarkastuspisteen tavanomaiset aukioloajat: sisäänpääsy kello 7.00 alkaen, poistuminen kello 16.00 asti."
+  },
+  {
+   "label": "Guna Yala Panama Travel, usein kysytyt kysymykset",
+   "supports": "Kansallinen rajapalvelu tarkistaa alkuperäisen passin ja maahantulomerkinnän ennen comarcaa; kopioita ei hyväksytä."
+  },
+  {
+   "label": "Guna Yala Explorer, Isla Wailidub",
+   "supports": "Nouto Panama Cityn keskustasta kello 4.45–5.30, noin 2,5 tuntia 4×4-autolla Cartíin, matkapahoinvointitabletteja ehdotetaan; paluuvene kello 15.00–15.30; sisäänpääsy 20 US$ ja satama 3 US$ käteisenä; myöhäisempi iltapäivävene joulukuusta 2026 huhtikuuhun 2027 4×4-autojen saatavuuden mukaan."
+  },
+  {
+   "label": "San Blas Adventours, mitä San Blas maksaa",
+   "supports": "Comarcan maksu 20 US$ ulkomaalaisille ja Cartín laiturimaksu 2 US$, käteisenä."
+  },
+  {
+   "label": "Britannian FCDO, Panaman turvallisuus",
+   "supports": "Mielenosoitukset tiesulkuineen vaikuttavat Paso Canoasiin ja lentokenttiin; korttimuotoinen ajokortti enintään 3 kuukautta kopion kanssa passin maahantulomerkinnästä; turvavyöt, turvaistuimet enintään 4-vuotiaille, rattijuopumusseuraamukset; heikko ajokäyttäytyminen, huonosti valaistut tiet, kuopat; odota ajoneuvossa onnettomuuden jälkeen; kyytisovelluksia tai hotellin järjestämää kuljetusta mieluummin kuin takseja."
+  },
+  {
+   "label": "Kanadan hallitus, Panaman matkustusneuvot",
+   "supports": "Yölliset rakennustyöt huonosti valaistulla Panamerikan valtatiellä; ikkunat kiinni, ovet lukittuina, tiesulut; kaupunkibussit ilman säännöllisiä reittejä ja varkaudet; rekisteröidyt taksit taksipaikoilta, istu takapenkillä, ei jaettuja kyytejä; kyytisovelluksia käytetään yleisesti kaikkialla maassa, tarkista kuljettajan henkilöllisyys ja rekisterikilpi; älä siirrä autoa onnettomuuden jälkeen ennen kuin virkamies sallii."
+  },
+  {
+   "label": "France Diplomatie, turvallisuus Panamassa",
+   "supports": "Vain keltaisia takseja, ei tummennettuja ikkunoita, kilpi ja ajolupanumero näkyvillä, ei koskaan taksia, jossa on toinen matkustaja."
+  },
+  {
+   "label": "Saksan ulkoministeriö, Panama",
+   "supports": "Rekisteröidyt tai verkossa varatut taksit Tocumenin saapumishallin taksipaikalla paljon turvallisempia kuin tieltä pysäytetyt taksit; tiesulut Panamericalla tunneiksi tai päiviksi; saksalainen ajokortti voimassa enintään 90 päivää."
+  },
+  {
+   "label": "Secretaría Nacional de Energía, polttoaineen hinnat 27. marraskuuta – 11. joulukuuta 2026",
+   "supports": "Polttoaineen enimmäiskuluttajahinnat huoltoasemilla, päivitetään 14 kalenteripäivän välein."
+  },
+  {
+   "label": "ENA, Panapass",
+   "supports": "Panapass-tilit ja lataukset tietulliväylille."
+  },
+  {
+   "label": "Tocumenin kansainvälinen lentokenttä, Metrobus",
+   "supports": "Metrobusin hinnat noin B/. 0,25–1,25 per matka reitistä riippuen; kaksi vaihtoa sisältyy; liikennöinti 5.00–23.00 joka päivä; matkakortteja myydään molemmissa terminaaleissa."
+  },
+  {
+   "label": "Metro de Panamá, kontaktiton maksaminen",
+   "supports": "Metro and Mi Bus -kortti on edelleen voimassa metrossa kontaktittomien pankkikorttien rinnalla."
   }
  ],
  "airport": {
-  "name": "Tocumenin kansainvälinen lentoasema"
+  "name": "Tocumenin kansainvälinen lentokenttä"
  },
  "photos": {
   "transport-panama-1": {
-   "alt": "Ilmakuva Amador Causewaysta Panamanlahden ja saarten välissä",
-   "caption": "Ilmakuva Amador Causewaysta Panamanlahden ja saarten välissä."
+   "alt": "Ilmakuva Amador Causewaysta, joka kulkee Panamanlahden ja saarten välissä",
+   "caption": "Ilmakuva Amador Causewaysta, joka kulkee Panamanlahden ja saarten välissä."
   },
   "transport-panama-2": {
-   "alt": "Odotushalli ja lipputiskit Albrookin bussiterminaalin sisällä",
-   "caption": "Odotushalli ja lipputiskit Albrookin bussiterminaalin sisällä."
+   "alt": "Albrookin linja-autoaseman aula ja lipunmyyntiluukut sisällä",
+   "caption": "Albrookin linja-autoaseman aula ja lipunmyyntiluukut sisällä."
   },
   "transport-panama-3": {
-   "alt": "Air Panaman lentokone asematasolla Albrookin lentoasemalla",
-   "caption": "Air Panaman lentokone asematasolla Albrookin lentoasemalla."
+   "alt": "Air Panamán lentokone Albrookin lentokentän asematasolla",
+   "caption": "Air Panamán lentokone Albrookin lentokentän asematasolla."
   },
   "transport-panama-4": {
-   "alt": "Kapea, tavaroilla lastattu vene Bocas del Torossa",
-   "caption": "Kapea, tavaroilla lastattu vene Bocas del Torossa."
+   "alt": "Tavaroilla lastattu kapea vene Bocas del Torossa",
+   "caption": "Tavaroilla lastattu kapea vene Bocas del Torossa."
   }
  },
  "review": {
-  "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "status": "translated",
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }

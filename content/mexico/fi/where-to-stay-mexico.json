@@ -5,7 +5,7 @@
  "name": "Missä yöpyä Meksikossa",
  "province": "Meksiko",
  "title": "Missä yöpyä Meksikossa: kahdeksan tukikohtaa Roma Nortesta Karibianmerelle",
- "description": "Missä nukkua Mexico Cityssä, Oaxacassa, Méridassa, Valladolidissa, Playa del Carmenissa, Cancúnissa, Tulumissa ja Bacalarissa: yöt pysäkkiä kohden ja 24 nimettyä hotellia päivättyine hintoineen.",
+ "description": "Missä nukkua Mexico Cityssä, Oaxacassa, Méridassa, Valladolidissa, Playa del Carmenissa, Cancúnissa, Tulumissa ja Bacalarissa: 24 hotellia ja yöt per pysäkki.",
  "searchIntent": "Missä nukkua Mexico Cityssä, Oaxacassa, Méridassa, Valladolidissa, Playa del Carmenissa, Cancúnissa, Tulumissa ja Bacalarissa: yöt pysäkkiä kohden ja 24 nimettyä hotellia päivättyine hintoineen.",
  "intro": "Ensimmäinen Meksikon-matka tarkoittaa yleensä kolmea yötä Mexico Cityssä ja sen jälkeen joko Oaxacaa eteläisillä ylängöillä tai Yucatánia Méridasta Valladolidin kautta Karibianmerelle. Kummassakin katu merkitsee enemmän kuin tähdet. Pääkaupungissa tukikohtana ovat Roma Norten ja Condesan lehtevät kadut, ja Zócalon palatsit ovat päiväretki; hotelli, jonka osoitteessa lukee ”Cancún”, voi sijaita laguunin rannalla, merenrannalla tai kaukana sisämaassa. Tässä ovat alue, yöt ja kolme nimettyä hotellia jokaiselle pysäkille yksinkertaisesta mukavaan.",
  "answer": "**Mexico Cityssä** nuku **Roma Nortessa tai Condesassa**, jos haluat lehtevät kadut ja ravintolat, ja käy **Centro Históricossa** päiväsaikaan; varaa kaupunkiin kolme yötä. Sen jälkeen anna **Oaxacalle** kolme yötä Zócalon ja Santo Domingon välillä tai seuraa Yucatánin reittiä: kaksi yötä **Méridan keskustassa**, yksi **Valladolidissa** ennen Chichén Itzáa ja kolme **Playa del Carmenissa**, josta lähtee Cozumelin lautta; kauempana etelässä sijaitseva **Bacalarin** laguuni ansaitsee kaksi. Kaksi hintaa kannattaa tietää: edullinen valintamme Roma Nortessa maksaa noin **USD 78** arki-yöltä kahdelle, ja edullinen valintamme Playassa **MXN 650** kahden hengen huoneesta marras–joulukuussa ja MXN 750 tammi–maaliskuussa. Varaa rannikko ensin näille kuukausille.",
@@ -13,7 +13,13 @@
  "base": "Kahdeksan tukikohtaa kahdeksassa kaupungissa",
  "season": "Tammi–maaliskuu ja heinä–elokuu ovat rannikon korkeakausi; joulu ja pääsiäinen maksavat enemmän.",
  "stayText": "Kolme hotellia jokaiseen tukikohtaan, edullisesta ylempään luokkaan. Vertaa huoneita omille päivillesi palvelussa {places}.",
- "keywords": [],
+ "keywords": [
+  "majoitus Meksiko",
+  "missä yöpyä Meksikossa",
+  "hotellit Mexico City",
+  "hotellit Tulum",
+  "Oaxaca majoitus"
+ ],
  "sections": [
   {
    "title": "Kahdeksan kaupunkia kahdella reitillä ja rannikolla",
@@ -293,7 +299,7 @@
   },
   {
    "label": "Hotel Palacio Maya · huoneet",
-   "supports": "Standard alkaen MXN 1 400, Superior alkaen MXN 1 900, 1–2 hengelle; Calle 62 #327 x 37 y 39, Centro."
+   "supports": "Standard alkaen MXN 1 400, Superior alkaen MXN 1 900, yhdestä kahteen henkilöä; Calle 62 #327 x 37 y 39, Centro."
   },
   {
    "label": "KAYAK: Rosas & Xocolate",
@@ -489,5 +495,10 @@
    "alt": "Valo paistaa vihreän, pitkin pohjakerrosta kulkevalla arkadilla varustetun rakennuksen ikkunoista.",
    "caption": "Palacio de Gobierno Méridan Plaza Grandella."
   }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-12-06",
+  "translator": "Claude (Sonnet 5.5)"
  }
 }
