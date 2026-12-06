@@ -250,3 +250,7 @@ Re-translated from the expanded English (wave 1-3) in six chunks by Sonnet 5.5 w
 ## Czech retranslation (2026-12-06, PR #82)
 
 Czech (cs) was retranslated from the current wave 1-3 English, read in full against the English by fresh workers (not the translators; about 500 fixes across the 11 countries), and marked reviewed and published. `translation_check ecuador cs` reports 0 errors. Residual sample (150 rows, seed 61, rows with a real error / booking-critical): 0/0. The other 13 languages are unchanged and still stale (English fallback, noindex). Handover: `docs/handover/cs-retranslation.md`.
+
+## Romanian wave 2 (2026-12-06)
+
+6 held ro overlays of the current English were read independently (numbers, qualifiers, weekdays and negations compared with the English; booking-critical paragraphs read in full), checked (0 ERROR, local number formats fixed), marked reviewed and published. Romanian overlays of this country are now all published.
