@@ -1,157 +1,328 @@
 {
  "lang": "sv",
  "source": "transport-chile",
- "sourceModifiedAt": "2026-11-29",
- "name": "Transporter i Chile",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Transport i Chile",
  "province": "Chile",
- "title": "Transporter i Chile: flygplatsen i Santiago, Calama och Patagonien",
- "description": "Välj hållplats för flygplatsbussen i Santiago, kolla priset på tunnelbanan och räkna med vägen efter flyget till Calama, Puerto Natales eller Punta Arenas.",
- "searchIntent": "Välj hållplats för flygplatsbussen i Santiago, ta reda på priset för en tunnelbaneförbindelse och räkna med vägen efter flyget till Calama, Puerto Natales eller Punta Arenas.",
- "intro": "Den närmaste flygplatsen på en karta kan tillhöra en annan stad än den som står i din hotellbekräftelse. Calama betjänar oasen San Pedro. Punta Arenas kan betjäna en resa som börjar i Puerto Natales. Räkna med kostnaden för vägen utöver flyget.",
- "answer": "Från flygplatsen i Santiago anger Centropuerto CLP 2 500 enkel resa eller CLP 4 300 tur och retur. Välj Pajaritos för en kortare sträcka från flygplatsen eller República för ett stopp längre in i staden. För att ta dig till San Pedro flyger du till Calama och räknar med en vägtransfer på 100 km. För att ta dig till Torres del Paine bör du anpassa parkens datum efter flygfältets öppetdagar.",
- "duration": "Från en stadstransfer till en hel resedag mellan städer",
- "base": "Santiago, Calama och Puerto Natales",
- "season": "Kontrollera kalendern för landningsbanan för en resa via Puerto Natales.",
+ "title": "Transport i Chile: flygplatsen i Santiago, bussar, inrikesflyg och bilkörning",
+ "description": "Ta dig runt i Chile: flygbussen och tunnelbanan i Santiago, bussar till Valparaíso, flyg till Calama, Puerto Montt och Punta Arenas med priser och bagage samt bilkörning.",
+ "searchIntent": "Ta dig runt i Chile: flygbussen och tunnelbanan i Santiago, bussar till Valparaíso, flyg till Calama, Puerto Montt och Punta Arenas med priser och bagage samt reglerna för bilkörning.",
+ "intro": "Chile är långt och smalt: på landväg ligger Santiago cirka 1 039 km från Puerto Montt och cirka 1 560 km från Calama. I huvudstaden och ut till kusten sköter tunnelbanan och bussarna jobbet billigt; till öknen, sjöarna, Patagonien och Rapa Nui flyger du och avslutar sedan med en delad skjuts, en buss eller en hyrbil.",
+ "answer": "Från flygplatsen i Santiago tar du flygbussen Centropuerto till en hållplats vid tunnelbanans linje 1 för **CLP 2 500** enkel resa, eller förbetalar en officiell taxi vid disketterna efter bagageutlämningen. Till Valparaíso åker du buss, cirka två timmar, och allt längre bort flyger du: till Calama för San Pedro de Atacama, sedan med Transfer Pampas delade minibuss för **CLP 17 900** enkel resa; till Puerto Montt för sjöarna och Chiloé; till Punta Arenas, eller Puerto Natales under dess öppna dagar, för Torres del Paine. Boka flygen först och därefter de transfers som hänger på deras tider.",
+ "duration": "Från en transfer inom staden till en hel resdag",
+ "base": "Santiago, Calama, Puerto Montt och Punta Arenas",
+ "season": "Hela året; flygfältet i Puerto Natales är bara öppet vissa fasta dagar från januari till mars 2027.",
  "keywords": [
-  "Transporter i Chile",
-  "Resor i Chile",
-  "Santiago, Calama och Puerto Natales"
+  "Transport i Chile",
+  "flygbuss Santiago flygplats",
+  "inrikesflyg Chile",
+  "Calama till San Pedro de Atacama",
+  "buss Punta Arenas till Puerto Natales"
  ],
  "sections": [
   {
-   "title": "Välj hållplats vid flygplatsen efter riktning",
+   "title": "Flyg de långa sträckorna, ta bussen på de korta",
    "paragraphs": [
-    "Från den internationella terminalen T2 uppskattar Centropuerto 16 minuter till Pajaritos och 48 minuter till República. Mot flygplatsen anger den cirka 26 minuter från Pajaritos eller 45 från República till T2. Avgången i staden sker numera från Echaurren 16 vid República; den hållplatsen ersätter Los Héroes."
+    "Avståndet avgör transportsättet. FlixBus snabbaste bussar tar 13 timmar 20 minuter från Santiago till Puerto Montt och 21 timmar 40 minuter till Calama; flygen tar cirka 1 timme 45 minuter respektive 2 timmar. Ta alltså buss till Valparaíso, flyg till öknen och södern, och en delad skjuts, en lokalbuss eller en hyrbil för sista biten.",
+    "De viktigaste sträckorna på en första resa, med den snabbaste tidtabellsenliga restiden och ett pris från operatörens egen sida:",
+    "| Sträcka | Hur | Tid | Pris |\n| --- | --- | --- | --- |\n| Flygplatsen i Santiago till staden | Centropuerto-bussen | 16 till 48 minuter | CLP 2 500 enkel resa |\n| Santiago till Valparaíso | Buss från Pajaritos eller Alameda | 1 timme 29 minuter till cirka 2 timmar | CLP 3 999 enkel resa (FlixBus) |\n| Santiago till Calama | Flyg med LATAM, SKY eller JetSMART | Cirka 2 timmar | CLP 83 980 tur och retur (SKY Basic, 16–20 december 2026) |\n| Flygplatsen i Calama till San Pedro de Atacama | Transfer Pampas delade minibuss | Cirka 1 timme 15 minuter | CLP 17 900 enkel resa |\n| Flygplatsen i Punta Arenas till Puerto Natales | Bus-Surs buss | 3 timmar 15 minuter | CLP 11 000 enkel resa |"
    ]
   },
   {
-   "title": "Byten med tunnelbanan i Santiago",
+   "title": "Ankomst till flygplatsen i Santiago: bussen, officiella taxibilar och delade minibussar",
    "paragraphs": [
-    "Biljettpriset för vuxna på tunnelbanan och Tren Nos är CLP 735 i den lägsta prisnivån, CLP 815 utanför rusningstid och CLP 895 i rusningstid. Det vanliga priset för vuxna på stadsbussen är CLP 795. Använd ett bip!-kort eller en godkänd QR-kod. Red tillåter upp till två byten inom två timmar från den första resan, i samma riktning, utan att upprepa en busslinje. Flygplatsbussen har ett separat pris."
+    "Flygplatsen Arturo Merino Benítez ligger 17 km från centrala Santiago. Internationella flyg använder terminal 2 (T2) och inrikesflyg terminal 1 (T1). Efter bagageutlämningen finns de auktoriserade transportdisketterna vid utgången från T2: bussarna, de delade minibussarna och taxibilarna som säljs där är reglerade och övervakade av flygplatsen.",
+    "Det billigaste sättet att ta sig in till stan är Centropuerto, den officiella flygbussen. Dagtid avgår den från båda terminalerna var 7:e till 8:e minut till Pajaritos, cirka 16 minuter från T2, och var 10:e minut till USACH vid Terminal Alameda (cirka 34 minuter), Estación Central (cirka 40) och Metro República (cirka 48). Varje hållplats ligger vid tunnelbanans linje 1, och bussarna går även genom natten, men då mer sällan. Den öppna biljetten gäller i 90 dagar: CLP 2 500 enkel resa eller CLP 4 300 tur och retur. Tillbaka till flygplatsen stiger du på vid Echaurren 16 intill Metro República, cirka 45 minuter till T2, eller vid Pajaritos. TurBus Aeropuerto kör den andra officiella bussen, från sin Terminal Alameda.",
+    "Ska du ta taxi, använd flygplatsens två officiella kategorier, Taxi Básico Oficial och Taxi Turismo Oficial: du betalar vid en lucka inne i terminalen före resan, ingenting mer debiteras i bilen, och du stiger på i ett område som är reserverat för ackrediterade fordon. Transvip, Cabify och WeTransport säljer de officiella minibussarna, delade eller privata. Personer klädda som auktoriserade förare, med officiellt utseende nyckelband och prislistor, arbetar i ankomsthallen, och olicensierade förare har tagit CLP 5 000 000 i stället för CLP 50 000 på kortläsare vars skärmar inte gick att läsa: sätt dig aldrig i en bil som du inte har betalat för inne i byggnaden."
    ]
   },
   {
-   "title": "Från Santiago till hamnstaden Valparaíso",
+   "title": "Ta sig runt i Santiago: tunnelbanan, bussarna och taxibilarna",
    "paragraphs": [
-    "FlixBus trafikerar hållplatsen Pajaritos i Santiago och Terminal Rodoviario i Valparaíso. Priserna på rutten Santiago–Valparaíso börjar på CLP 4 199. Den kortaste annonserade restiden är 1 timme och 29 minuter, och den kortaste sträckan är 113 km. Transantin anger ungefär två timmar som genomsnittlig restid. Använd hållplatsen på din biljett."
+    "Tunnelbanan är det snabbaste sättet att ta sig runt i huvudstaden. Den går från 06:00 till 23:00 på vardagar, från 06:30 på lördagar och från 07:30 på söndagar och helgdagar, och priset följer klockslaget: CLP 895 under rusningstid på vardagar (07:00 till 08:59 och 18:00 till 19:59), CLP 815 mitt på dagen (09:00 till 17:59 och 20:00 till 20:44) och hela dagen på helger, och CLP 735 tidigt och sent på vardagar (06:00 till 06:59 och 20:45 till 23:00). En röd buss kostar CLP 795 när som helst på dagen. En och samma biljett räcker för upp till två byten inom 120 minuter från första resan, i samma riktning och utan att samma busslinje används två gånger.",
+    "Vid tunnelbanans spärrar kan du hålla upp ett kontaktlöst Visa- eller Mastercard, även kort utfärdade utomlands, vilket är det enklaste sättet att betala vid en kort vistelse. Bussarna tar bip!-kortet eller en QR-kod från appen Red. Köp och ladda ett bip!-kort vid tunnelbanans biljettkontor, från CLP 1 000 upp till CLP 25 500 åt gången.",
+    "Ficktjuvar arbetar i tunnelbanan och på busstationerna, ofta två och två, där den ena skapar en distraktion. Efter mörkrets inbrott är en bokad bil bättre än en taxi som du stoppar på gatan: Kanada rekommenderar seriösa taxibolag eller samåkningsappar, och Cabifys app för Santiago har en kategori Cabify Taxi som debiteras enligt de grundtaxor som transportministeriet reglerar."
    ]
   },
   {
-   "title": "Från flygplatsen i Calama till San Pedro",
+   "title": "Bussar mellan städerna, till Mendoza och det enda tåget söderut",
    "paragraphs": [
-    "LATAM säljer Santiago–Calama och Calama–Santiago. Kontrollera de två flygsträckorna var för sig och anpassa din hämtning i Calama efter den faktiska ankomsten. Från flygplatsen El Loa leder väg 23 till San Pedro. På återresan bör du lämna oasen tillräckligt tidigt för resan på väg och formaliteterna på flygplatsen.",
-    "Transfer Pampa tar CLP 17 900 per person enkel resa eller CLP 34 000 tur och retur för sin delade transfer mellan flygplatsen i Calama och San Pedro. För flyg som landar från 21:15 till strax före 06:25 erbjuder operatören bara privata transfers, i mån av tillgång. Skicka flygdetaljerna med din förfrågan och vänta på att operatören bekräftar en plats."
+    "Santiagos busstationer ligger längs Alameda (Avenida Libertador Bernardo O'Higgins): Terminal Alameda, på nummer 3570, för större delen av landet, Terminal Santiago (tidigare Terminal Sur) för söder och kusten, San Borja (tidigare Terminal Norte) och Los Héroes för norr. Cruz del Sur, som har trafikerat sträckan mellan Santiago och Chiloé sedan 1958, kör dubbeldäckade bussar från sin egen plattform vid Los Héroes till Puerto Montt, Ancud och Castro, och säljer biljetter vid sina egna terminaler på ön. FlixBus stannar också vid Pajaritos, Avenida Los Pajaritos 3820, intill tunnelbanestationen och en Centropuerto-hållplats, det enkla sättet att börja resan till Valparaíso direkt från flygplatsen.",
+    "Bussar till Valparaíso avgår från Pajaritos och Alameda hela dagen. FlixBus kör från Pajaritos till Valparaísos Terminal Rodoviario från CLP 3 999, som bäst på 1 timme 29 minuter; räkna med nästan två timmar. Köp på operatörens webbplats eller i appen, eller vid disken på dess terminal. [Valparaíso-guiden](chile/valparaiso) beskriver bergbanorna och backarna i andra änden.",
+    "Nattbussar kostar en natt och större delen av en dag: FlixBus snabbaste linje Santiago–Puerto Varas tar 12 timmar 50 minuter, från CLP 26 299, och Santiago–Calama minst 21 timmar 40 minuter, från CLP 37 099. Passagerare blir bestulna medan de sover på långfärdsbussar, särskilt på sträckorna från Calama, så håll handbagaget borta från hyllan ovanför sätet, som Tyskland rekommenderar.",
+    "Bussar korsar också Anderna till Mendoza i Argentina, över passet Los Libertadores, 3 220 meter över havet på väg 60. Andesmar och Buses Ahumada kör sträckan; Andesmars semi-cama-säten kan fällas bakåt till 140° och dess ejecutivo-säten till 160°, och Buses Ahumada tillåter två väskor på 23 kg i bagageutrymmet och återbetalar en biljett upp till 4 timmar före avgång mot en avgift på 10 %. Snö kan stänga passet på vintern utan att något datum för återöppning är satt; [inresaguiden](chile/entry-chile) beskriver gränsen.",
+    "Chiles enda långfärdståg avgår från Estación Central, vid tunnelbanans linje 1, till Chillán, cirka 400 km söderut, på cirka 4 timmar 40 minuter, med uppehåll i Rancagua, Talca och Linares: användbart för de centrala dalarna, men inte för sträckorna i våra guider. Runt Valparaíso binder tåget Limache–Puerto samman hamnstaden med Viña del Mar. EFE, det statliga järnvägsbolaget, säljer biljetterna."
    ]
   },
   {
-   "title": "Portarna i söder",
+   "title": "Inrikesflyg: priser, bagage och Rapa Nui",
    "paragraphs": [
-    "Flygplatsen i Puerto Montt betjänar Puerto Varas och Frutillar på väg. SKY anger priser för Santiago–Puerto Natales för varje månad från november 2026 till och med juli 2027. Annars flyger du till Punta Arenas och tar väg 9 mot Natales. För Chiloé bör du skilja på att flyga till Castro och att landa i Puerto Montt och ta vägen och färjan.",
-    "Underhålls- och förbättringsarbeten begränsar flygen till Puerto Natales från 1 januari till 31 mars 2027. Flygfältet är öppet dagligen från 1 till 10 januari och därefter vissa dagar från fredag till söndag eller från lördag till söndag. Till exempel är det stängt från 29 till 31 mars. Flyg via Punta Arenas de dagar då det är stängt. Ett flygbolags bokningssida kan fortfarande visa flyg på ett datum då det är stängt, så anpassa varje flyg till Natales efter de publicerade öppna dagarna."
+    "LATAM, SKY och JetSMART flyger de största sträckorna från Santiago, alla tre till Calama. SKY publicerar en priskalender för varje sträcka och prissätter varje datumpar för sig: vår [guide till reskostnader](chile/chile-trip-cost) prissätter en Basic-biljett tur och retur till Calama, ut den 16 och hem den 20 december 2026, till CLP 83 980. Destinationsguiderna anger priserna till Puerto Montt, Castro och Punta Arenas.",
+    "Basic-biljetten inkluderar bara en liten personlig väska. På inrikesflyg kostar en kabinväska på upp till 25 x 35 x 55 cm från USD 16 om den läggs till vid bokningen, och den första incheckade väskan på 23 kg från USD 22 vid bokningen eller USD 39 på flygplatsen. Från december till februari bör du boka flygen före rum och transfers som hänger på deras tider.",
+    "Flygfältet i Puerto Natales, 15 minuter från staden och det närmaste Torres del Paine, har bara begränsad trafik från 1 januari till 31 mars 2027. Det fungerar normalt från 1 till 10 januari, därefter mest på helgerna, och är stängt för kommersiella flyg övriga dagar; [guiden till Torres del Paine](chile/puerto-natales-and-torres-del-paine) återger kalendern. En flygbolagssida kan fortfarande visa ett flyg ett stängt datum, så kontrollera båda sträckorna mot kalendern, eller flyg till Punta Arenas, som fungerar normalt hela året.",
+    "Rapa Nui nås bara med ett direktflyg från Santiago till Mataveri flygplats, 5 timmar 30 minuter bort. Fyll i öns inresaformulär (FUI) under de 48 timmarna före flyget och ha med dig en returbiljett inom 30 dagar och en registrerad rumsbokning; [inresaguiden](chile/entry-chile) listar handlingarna. På ön reser du med en tur eller en hyrbil: Mahinaturs Suzuki Jimny 4x4 kostar CLP 80 000 per 24 timmar, och ingen bilförsäkring finns på Rapa Nui, så du betalar själv för eventuella skador."
+   ]
+  },
+  {
+   "title": "San Pedro de Atacama: vägen från Calama och en bil i öknen",
+   "paragraphs": [
+    "San Pedro har ingen egen flygplats. Flyg till El Loa flygplats i Calama, 100 km bort på väg 23. Transfer Pampas delade minibussar möter ankommande efter bagageutlämningen, där du visar bokningen vid dess disk, och lämnar dig vid ditt boende på cirka 1 timme 15 minuter, för CLP 17 900 enkel resa eller CLP 34 000 tur och retur per person, med ett handbagage och en annan väska var. För ankomster från 21:15 till före 06:25 går den delade tjänsten inte, bara privat transport på begäran, så välj ett flyg som landar inom tidsfönstret. På hemvägen lämnar minibussen San Pedro 3 timmar 30 minuter före ett inrikesflyg och 5 timmar före ett internationellt.",
+    "Stölder på flygplatsen och busstationen i Calama har ökat kraftigt: håll väskorna i handen tills de är inne i minibussen.",
+    "Med en bil lägger du upp öknen efter din egen tidtabell: Valle de la Luna ligger 15 km från byn, och gejsrarna vid El Tatio 80 km bort på grusvägen B-245, cirka 1 timme 30 minuter. På KAYAK kostar små bilar på flygplatsen i Calama i genomsnitt cirka USD 31 om dagen och SUV:ar cirka USD 46. Akut höjdsjuka kan göra att en förare plötsligt tappar kontrollen, så tillbringa en eller två dagar i San Pedro innan du kör upp till gejsrarna. [San Pedro-guiden](chile/san-pedro-de-atacama) listar de parkbiljetter som du bör köpa i förväg."
+   ]
+  },
+  {
+   "title": "Sjöarna, Chiloé och Patagonien",
+   "paragraphs": [
+    "Flygplatsen El Tepual i Puerto Montt (PMC) är porten till sjödistriktet och Chiloé. Puerto Varas ligger 22 km bort, cirka 30 minuter med buss eller bil, och Frutillar 40 km; [sjöguiden](chile/puerto-varas-and-frutillar) beskriver båtarna och överfarten till Bariloche.",
+    "Till Chiloé flyger du direkt till Mocopulli flygplats vid Castro, cirka 2 timmar från Santiago, eller landar i Puerto Montt och fortsätter på väg till Pargua, varifrån färjorna korsar Chacaokanalen till ön dygnet runt, alla dagar på året; en bil kostar CLP 16 000 per överfart. En hyrbil gör träkyrkorna och nationalparken mycket enklare att nå; [Chiloé-guiden](chile/chiloe) beskriver öns bussar och turer. Bortom ön avgår Naviera Australs färjor från Puerto Montt, Castro och Quellón till Chaitén, där Carretera Austral börjar.",
+    "Till Torres del Paine har flygplatsen i Punta Arenas (PUQ), 20 km från staden, direktflyg från Santiago. Bus-Surs bussar till Puerto Natales stannar vid flygplatsen vid varje avgång: 3 timmar 15 minuter, från CLP 11 000. Från september till april avgår de från Punta Arenas från 07:00 till 21:00 (21:00-avgången från oktober), och från maj till augusti till 19:00; landar du efter den sista behöver du en natt i Punta Arenas, för vilken vår [guide till var man bor](chile/where-to-stay-chile) anger tre hotell.",
+    "Från Puerto Natales går Bus-Surs parkbussar från september till april: 07:00-bussen når Laguna Amarga, huvudporten, vid cirka 09:00 och katamaranbryggan vid Pudeto vid cirka 10:00, och den sista returen avgår från Laguna Amarga 20:15. En sträcka kostar CLP 18 000, eller CLP 30 000 till eller från Grey-sektorn."
+   ]
+  },
+  {
+   "title": "Köra bil i Chile: körkort, regler och riskerna på vägen",
+   "paragraphs": [
+    "En hyrbil passar öknen, sjöarna och Chiloé långt bättre än Santiago, där små bilar på flygplatsen kostar i genomsnitt cirka USD 25 om dagen på KAYAK. Ett brittiskt körkort med foto gäller i 3 månader och ett kanadensiskt körkort i upp till 90 dagar, även om Kanada också rekommenderar ett internationellt körkort. Föraren måste ha med sig passet och turistkortet eller inresestämpeln.",
+    "Chile har nolltolerans mot rattfylleri, som bestraffas med indraget körkort, böter och frihetsberövande, och högersväng vid rött ljus är förbjuden om inte en skylt tillåter det. Fortkörning och trötta förare orsakar allvarliga bil- och bussolyckor, särskilt på de långa vägarna i norr.",
+    "Hyrbilar är ett mål i Santiago och Valparaíso: tjuvar punkterar ett däck, ofta vid trafikljus, och rånar passagerarna som kliver ut för att titta, och bilar som står parkerade vid utsiktsplatser och bensinstationer bryts upp. Efter en punktering rekommenderar Frankrike att du stannar kvar i bilen, ringer biluthyrningsföretaget och tackar nej till hjälp från främlingar.",
+    "Nära gränserna mot Peru, Bolivia och Argentina bör du hålla dig till markerade vägar: de flesta minfält är inhägnade och skyltade, men en del skyltar är gamla. Övergångarna över Anderna till Argentina stänger i vinterväder, från juni till september, och en hyrbil behöver biluthyrningsföretagets skriftliga tillstånd för att korsa gränsen, vilket Kanada rekommenderar att man begär tre till fem dagar i förväg; vår [inresaguide](chile/entry-chile) listar övergångarna."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Stannar samma flygplatsbuss vid båda terminalerna i Santiago?",
-   "a": "Ja. Centropuerto trafikerar både inrikesterminalen (T1) och den internationella terminalen (T2). Tiderna ovan gäller T2."
+   "q": "Hur tar jag mig från flygplatsen i Santiago till stadens centrum?",
+   "a": "Ta flygbussen Centropuerto, CLP 2 500 enkel resa: cirka 16 minuter till Pajaritos eller 48 till Metro República, båda på linje 1. För en taxi betalar du vid en officiell lucka inne i terminalen."
   },
   {
-   "q": "Kan jag ta tunnelbanan i Santiago direkt från terminalen?",
-   "a": "På de här flygplatsresorna åker du först en separat buss och går sedan över till linje 1 vid en hållplats i staden."
+   "q": "Kan jag betala för tunnelbanan i Santiago med bankkort?",
+   "a": "Ja. Tunnelbanans spärrar tar kontaktlösa Visa- och Mastercard-kort, även kort utfärdade utomlands. Bussarna kräver ett bip!-kort eller en QR-kod från appen Red."
   },
   {
-   "q": "Är Calama basen för utflykterna i öknen?",
-   "a": "Boka en vägtransfer till San Pedro om din utflykt startar från oasen."
+   "q": "Ska jag ta bussen eller flyga till San Pedro de Atacama?",
+   "a": "Flyg. Santiago–Calama tar cirka 2 timmar, sedan Transfer Pampas minibuss cirka 1 timme 15 minuter; den snabbaste bussen tar 21 timmar 40 minuter."
   },
   {
-   "q": "Behöver jag bil för att nå Natales från Punta Arenas?",
-   "a": "Intercitybussar förbinder också städerna. Kontrollera att den faktiska tidtabellen passar din ankomst innan du bokar."
+   "q": "Hur tar jag mig till Torres del Paine från januari till mars 2027?",
+   "a": "Flyg till Puerto Natales bara under dess öppna dagar, 1 till 10 januari och därefter mest på helgerna. Annars flyger du till Punta Arenas och tar Bus-Sur från flygplatsen, 3 timmar 15 minuter, och sedan 07:00-parkbussen."
+  },
+  {
+   "q": "Finns det ett tåg från Santiago till södra Chile?",
+   "a": "Bara så långt som till Chillán, cirka 4 timmar 40 minuter från Estación Central. Till sjöarna, Chiloé och Patagonien flyger du."
+  },
+  {
+   "q": "Behöver jag ett internationellt körkort i Chile?",
+   "a": "Vid en kort vistelse godtas ditt körkort från hemlandet: 3 månader för ett brittiskt körkort med foto och 90 dagar för ett kanadensiskt. Kanada rekommenderar ändå att du har med ett internationellt körkort."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Centropuerto · Flygbussens hållplatser",
-   "supports": "Flygbussens hållplatser, turtäthet, uppskattade restider per riktning och priser för öppna biljetter."
+   "label": "FlixBus Chile · Santiago till Puerto Montt",
+   "supports": "Cirka 1 039 km, minst 13 timmar 20 minuter, från CLP 22 599; avgångar från Terminal San Borja och Terminal Sur."
   },
   {
-   "label": "Centropuerto · Los Héroes som avgångsplats ersätts av República",
-   "supports": "Los Héroes som avgångsplats ersätts av República."
+   "label": "FlixBus Chile · Santiago till Puerto Varas",
+   "supports": "Cirka 1 021 km, minst 12 timmar 50 minuter, från CLP 26 299, tidigaste avgång vanligen runt 18:20."
   },
   {
-   "label": "Red Movilidad · Priser för vuxna på buss och tidsberoende priser för Metro/Tren Nos samt villkor för byten",
-   "supports": "Priser för vuxna på buss och tidsberoende priser för Metro/Tren Nos samt villkor för byten."
+   "label": "FlixBus Chile · Santiago till Calama",
+   "supports": "Cirka 1 560 km, minst 21 timmar 40 minuter, från CLP 37 099."
   },
   {
-   "label": "LATAM Chile · Startpris Santiago–Calama i chilenska pesos",
-   "supports": "Startpris Santiago–Calama i chilenska pesos."
+   "label": "FlixBus Chile · Santiago till Valparaíso",
+   "supports": "Santiago (Pajaritos, Av. Los Pajaritos 3820, Maipú, vid tunnelbanestationen) till Terminal Rodoviario Valparaíso; minst 1 timme 29 minuter; från CLP 3 999 (5 december 2026); biljetter på webbplatsen, i appen eller vid auktoriserade försäljningsställen."
   },
   {
-   "label": "LATAM Chile · Startpris Calama–Santiago i chilenska pesos",
-   "supports": "Startpris Calama–Santiago i chilenska pesos."
+   "label": "Chile Travel · Valparaíso",
+   "supports": "Bussar från terminalerna Alameda och Pajaritos som tar nästan 2 timmar."
   },
   {
-   "label": "Chile Travel · Kullarna",
-   "supports": "Kullarna, stadsdelarna, Mercado Central och flygplatsen i Santiago."
+   "label": "Centropuerto · Flygbussens tidtabell och priser",
+   "supports": "Öppen biljett giltig i 90 dagar, CLP 2 500 enkel resa och CLP 4 300 tur och retur; hållplatser vid Pajaritos, USACH · Terminal Alameda, Estación Central och Metro República intill linje 1; dagtid var 7:e–8:e minut till Pajaritos (cirka 16 minuter från T2) och var 10:e minut till USACH (34), Estación Central (40) och República (48); República till T2 cirka 45 minuter, Pajaritos till T2 cirka 26; lägg till cirka 5 minuter från T1 (inrikesflyg); färre bussar på natten."
   },
   {
-   "label": "Chile Travel · Utsiktsplatser vid hamnen",
-   "supports": "Utsiktsplatser vid hamnen, bergbanorna, stadsdelarna på kullarna och vägen från Santiago."
+   "label": "Centropuerto · República ersätter Los Héroes",
+   "supports": "Avgångsstället i staden flyttat från Los Héroes till Metro República, Echaurren 16."
   },
   {
-   "label": "Chile Travel · San Pedro",
-   "supports": "San Pedro, saltslätterna, gejsrarna och vägförbindelsen från Calama."
+   "label": "Nuevo Pudahuel (flygplatsens operatör) · Officiella taxibilar",
+   "supports": "Taxi Básico Oficial och Taxi Turismo Oficial, reglerade, 24 timmar; betalning vid luckor inne på flygplatsen före resan, inga extra avgifter i fordonet; påstigning i ett avspärrat område för ackrediterade fordon."
   },
   {
-   "label": "Chile Travel · Strandpromenaden i Puerto Natales",
-   "supports": "Strandpromenaden i Puerto Natales, Mylodongrottan, säsongsflygplatsen och resan dit landvägen."
+   "label": "Nuevo Pudahuel (flygplatsens operatör) · Officiella bussar",
+   "supports": "De officiella bussarna Centropuerto och TurBus Aeropuerto, den senare till och från Terminal Alameda."
   },
   {
-   "label": "Chile Travel · Grey-glaciären",
-   "supports": "Grey-glaciären, lederna W och O och tillfarterna från Natales och Punta Arenas."
+   "label": "Nuevo Pudahuel (flygplatsens operatör) · Officiella minibussar",
+   "supports": "Officiella minibussoperatörer: Cabify (delade eller privata minibussar, luckor på flygplatsen), Transvip och WeTransport."
   },
   {
-   "label": "Chile Travel · Städerna vid Llanquihue",
-   "supports": "Städerna vid Llanquihue, Teatro del Lago och vägen från flygplatsen i Puerto Montt."
+   "label": "Chile Travel · Så tar du dig runt i Chile",
+   "supports": "Auktoriserade transportdiskar vid utgången från T2 efter bagageutlämningen; Santiagos terminaler Alameda (Av. Libertador Bernardo O'Higgins 3570), Los Héroes, San Borja (tidigare Terminal Norte) och Santiago (tidigare Terminal Sur) med sina destinationer; Estación Central på Av. Libertador Bernardo O'Higgins 3170 vid linje 1; tåget Chillán–Estación Central, cirka 400 km, cirka 4 timmar 40 minuter, med uppehåll i Rancagua, Talca och Linares; tåget Limache–Puerto; bip!-kort eller QR-kod i appen Red."
   },
   {
-   "label": "Chile Travel · Pålhusen på Chiloé",
-   "supports": "Pålhusen på Chiloé, kyrkorna, parkerna och vägen dit med färja eller flyg."
+   "label": "Chile Travel · Santiago",
+   "supports": "Flygplatsen 17 km från centrum."
   },
   {
-   "label": "Transfer Pampa · Priser per person för delad transfer Calama–San Pedro, enkel resa och tur och retur",
-   "supports": "Priser per person för delad transfer Calama–San Pedro, enkel resa och tur och retur."
+   "label": "UK FCDO · Säkerhet och trygghet",
+   "supports": "Bedragare i ankomsthallen med nyckelband, jackor och prislistor; olicensierade förare som tar CLP 5 000 000 i stället för 50 000 på oläsliga kortläsare; betala vid en av de två officiella luckorna efter tullen; boka taxi i förväg; taxibolag som kan bokas via samåkningsappar; förvara inte värdesaker i bussarnas bagageutrymmen; däckpunkteringar på hyrbilar och stölder vid utsiktsplatser och bensinstationer; brittiskt körkort med foto giltigt i 3 månader; pass och turistkort i fordonet; asfalterade huvudvägar; avgiftsbelagda vägar blir allt vanligare; minfält nära gränserna mot Peru, Bolivia och Argentina, en del ända fram till kanten av motorvägar; gränsstängningar på vintern från juni till september; ingen bilförsäkring på Rapa Nui."
   },
   {
-   "label": "CONAF · Förhandsbiljett till Valle de la Luna",
-   "supports": "Förhandsbiljett till Valle de la Luna, allmän taxa och sektorer i reservatet Los Flamencos."
+   "label": "Kanadas regering · Reseråd för Chile",
+   "supports": "Ficktjuvar i Santiagos tunnelbana och på busstationer som använder distraktion; seriösa taxibolag eller samåkningsappar; rån av sovande passagerare på intercitybussar, särskilt från Calama till Antofagasta, San Pedro de Atacama eller Santiago; stölder efter däckpunkteringar på hyrbilar i Valparaíso och Santiago; kanadensiskt körkort upp till 90 dagar, internationellt körkort rekommenderas; nolltolerans mot rattfylleri; ingen högersväng vid rött om det inte är skyltat; skriftligt tillstånd för hyrbil utomlands 3 till 5 dagar i förväg; ingen bilförsäkring på Påskön; risker på sekundära vägar och bergsvägar; gränsposterna mot Argentina stängda på vintern, juni till september."
   },
   {
-   "label": "FlixBus Chile · Operatörens minsta restid Santiago–Valparaíso",
-   "supports": "Operatörens minsta restid Santiago–Valparaíso, sträcka, startpris och terminaladresser."
+   "label": "Tysklands utrikesministerium · Rese- och säkerhetsråd för Chile",
+   "supports": "Ha aldrig handbagage på hyllan ovanför sätet på långfärdsbussar; kör vidare till en bensinstation efter en (påstådd) punktering; tåg från Santiago går bara söderut till Chillán; allvarliga bil- och bussolyckor, särskilt i norr; tyskt körkort erkänns i upp till 90 dagar, spansk översättning eller internationellt körkort rekommenderas. Allvarliga bil- och bussolyckor, särskilt i norr, orsakade av fortkörning och förartrötthet."
   },
   {
-   "label": "Buses Transantin · Publicerad genomsnittlig restid Santiago–Valparaíso",
-   "supports": "Publicerad genomsnittlig restid Santiago–Valparaíso."
+   "label": "France Diplomatie · Conseils aux voyageurs, Chili",
+   "supports": "Kraftig ökning av stölder på flygplatsen och busstationen i Calama, extrem vaksamhet där och på bussar; punkteringar på hyrbilar: stanna kvar i fordonet, ring biluthyrningsföretaget, tacka nej till hjälp från främlingar; akut höjdsjuka kan orsaka plötslig förlust av kontrollen över ett fordon."
   },
   {
-   "label": "Chile Travel · Landningsbanan i Puerto Natales från januari till mars 2027: öppna dagar och perioder med begränsningar",
-   "supports": "Landningsbanan i Puerto Natales från januari till mars 2027: öppna dagar och perioder med begränsningar."
+   "label": "Metro de Santiago · Öppettider och priser",
+   "supports": "Måndag till fredag 06:00–23:00, lördag 06:30–23:00, söndagar och helgdagar 07:30–23:00; priser CLP 895, 815 och 735 efter tidsintervall."
   },
   {
-   "label": "SKY Airline · Santiago till Puerto Natales",
-   "supports": "Flygpriskalender per månad, inklusive juni och juli 2027. Priserna bygger på nyligen gjorda sökningar och tillgängligheten beror på flygdatum."
+   "label": "Red Movilidad · Priser",
+   "supports": "Metro och Tren Nos CLP 735 (06:00–06:59, 20:45–23:00), CLP 815 (vardagar 09:00–17:59 och 20:00–20:44, helger och helgdagar), CLP 895 (07:00–08:59, 18:00–19:59); buss CLP 795; bip!-kort eller QR-kod från appen Red eller appen BancoEstado; upp till två byten inom 120 minuter i samma riktning utan att upprepa busslinjer."
   },
   {
-   "label": "LATAM · Santiago till Puerto Natales",
-   "supports": "Annonserade direktflyg Santiago–Puerto Natales, inklusive datum som infaller under den publicerade stängningen av flygfältet."
+   "label": "Red Movilidad · bip!-kortet",
+   "supports": "Laddas med belopp från CLP 1 000 till CLP 25 500; säljs och laddas vid biljettkontoren för Metro och Tren Nos, Centro bip! och Puntos bip!; påfyllning på distans valideras vid en totem."
+  },
+  {
+   "label": "Red Movilidad · Kontaktlösa kort i tunnelbanan",
+   "supports": "Kontaktlös betalning med Visa och Mastercard vid spärrarna för Metro och Tren Nos, även med kort utfärdade utomlands."
+  },
+  {
+   "label": "Chile Travel · Det historiska centrumet",
+   "supports": "Stationerna Plaza de Armas (linje 3 och 5) och Bellas Artes (linje 5)."
+  },
+  {
+   "label": "Chile Travel · Lastarria och Bellas Artes",
+   "supports": "Stationerna Universidad Católica (linje 1) och Bellas Artes (linje 5)."
+  },
+  {
+   "label": "Chile Travel · Sky Costanera",
+   "supports": "Stationen Tobalaba på linje 1 och 4."
+  },
+  {
+   "label": "Geysers del Tatio · Så tar du dig dit",
+   "supports": "Flyg Santiago–Calama cirka 2 timmar med LATAM, Sky Airline och JetSMART."
+  },
+  {
+   "label": "SKY Airline · Priser Santiago till Calama",
+   "supports": "Basic-biljett tur och retur CLP 83 980 för 16–20 december 2026 (avläsning den 2 december 2026, delad med guiden till reskostnader); varje datumpar prissätts för sig; Basic-biljett med enbart handväska."
+  },
+  {
+   "label": "SKY Airline · Produktprislista",
+   "supports": "Inrikesflyg: kabinväska upp till 25x35x55 cm från USD 16 (USD 32 i den andra kolumnen); första incheckade väska på 23 kg från USD 22 vid bokningen och USD 39."
+  },
+  {
+   "label": "Chile Travel · Flygfältet i Natales januari–mars 2027",
+   "supports": "Begränsad trafik 1 januari–31 mars 2027, normal trafik 1–10 januari, därefter mest fredag–söndag eller lördag–söndag; öppna och stängda dagar listade, stängt 29–31 mars; flygplatsen i Punta Arenas fungerar normalt hela året med dagliga flyg från Santiago."
+  },
+  {
+   "label": "Chile Travel · Puerto Natales",
+   "supports": "Flygfält 15 minuter från centrum med säsongsflyg från Santiago."
+  },
+  {
+   "label": "Chile Travel · Rapa Nui",
+   "supports": "Enda tillträde via Mataveri flygplats med direktflyg uteslutande från Santiago, 5 timmar 30 minuter, 3 700 km."
+  },
+  {
+   "label": "Chile Travel · Inresekrav och visum",
+   "supports": "FUI för Rapa Nui inom 48 timmar före flyget och en returbiljett inom 30 dagar."
+  },
+  {
+   "label": "Mahinatur · Biluthyrning på Rapa Nui",
+   "supports": "CLP 80 000 per 24 timmar för en Suzuki Jimny 4x4, levereras med full tank."
+  },
+  {
+   "label": "Chile Travel · San Pedro de Atacama",
+   "supports": "Flygplatsen i Calama 100 km på väg 23; flygplatsen i Antofagasta 315 km, 4 timmar."
+  },
+  {
+   "label": "Transfer Pampa · Transfers Calama–San Pedro",
+   "supports": "CLP 17 900 enkel resa och CLP 34 000 tur och retur per person; ett handbagage och en extra väska; möte efter bagageutlämningen med bokning som valideras vid disken; cirka 1 timme 15 minuter; ingen reguljär tjänst för ankomster från 21:15 till före 06:25, bara privat; returen lämnar San Pedro 3 timmar 30 minuter före ett inrikesflyg och 5 timmar före ett internationellt."
+  },
+  {
+   "label": "Chile Travel · Valle de la Luna",
+   "supports": "15 km från San Pedro på väg 23."
+  },
+  {
+   "label": "Chile Travel · Gejsrarna vid El Tatio",
+   "supports": "80 km och 1 timme 30 minuter på väg B-245, en grusväg."
+  },
+  {
+   "label": "KAYAK · Biluthyrning vid El Loa flygplats i Calama",
+   "supports": "Små bilar kostar vanligen cirka USD 31 om dagen; SUV:ar är den populäraste klassen på i genomsnitt USD 46 om dagen."
+  },
+  {
+   "label": "KAYAK · Biluthyrning vid flygplatsen i Santiago",
+   "supports": "Små bilar kostar vanligen cirka USD 25 om dagen."
+  },
+  {
+   "label": "Chile Travel · Puerto Varas och Frutillar",
+   "supports": "Flyg från Santiago till El Tepual 1 timme 45 minuter; Puerto Varas 22 km och 30 minuter, Frutillar 40 km och 50 minuter."
+  },
+  {
+   "label": "Chile Travel · Chiloé",
+   "supports": "Flyg från Santiago till Mocopulli i Castro, 2 timmar; alternativ via El Tepual och färjan i Pargua; med buss till Castro cirka 14 timmar inklusive överfarten."
+  },
+  {
+   "label": "Naviera Cruz del Sur · Överfarten Pargua–Chacao",
+   "supports": "Färjorna Pargua–Chacao går 24 timmar om dygnet, 365 dagar om året; bil, SUV eller kombi CLP 16 000."
+  },
+  {
+   "label": "Chile Travel · Punta Arenas",
+   "supports": "Flygplatsen Presidente Carlos Ibáñez del Campo med direktflyg från Santiago, 20 km från centrum."
+  },
+  {
+   "label": "Bus-Sur · Rutter och tidtabeller",
+   "supports": "Punta Arenas–Puerto Natales dagligen, 3 timmar 15 minuter, från CLP 11 000, anslutning till flygplatsen i Punta Arenas vid alla avgångar; högsäsong (september–april) avgångar 07:00 till 21:00 (21:00 från oktober), lågsäsong (maj–augusti) 07:00 till 19:00; Natales–Torres del Paine september–april, CLP 18 000 per sträcka, CLP 30 000 till eller från Grey, interna transfers CLP 5 000 eller 10 000 som säljs på kontor, inte online; returer från Laguna Amarga 11:00 (från november), 15:00 och 20:15, ankomst till Natales cirka 17:05 eller 21:30; Natales–El Calafate hela året, cirka 6 timmar, från CLP 40 000, ankomsttiden kan variera med gränsformaliteter."
+  },
+  {
+   "label": "Chile Travel · Torres del Paine",
+   "supports": "Grey-glaciären, lederna W och O samt tillfarter från Natales och Punta Arenas."
+  },
+  {
+   "label": "Inrikesministeriets enhet för gränsövergångar · Gränsövergången Los Libertadores",
+   "supports": "Gränskomplexet Los Libertadores: alla fordon, 3 220 m ö.h., Ruta 60 CH, närmaste stad Los Andes."
+  },
+  {
+   "label": "Cabify · Priser i Santiago",
+   "supports": "Kategorierna i Santiago omfattar Cabify Taxi; grundtaxorna är de som transport- och telekommunikationsministeriet reglerar."
+  },
+  {
+   "label": "Buses Cruz del Sur · Startsida",
+   "supports": "Avgångar från Santiago från den egna plattformen vid Terminal Los Héroes; rutter till Temuco, Valdivia, Osorno, Puerto Montt, Ancud och Castro; egna terminaler och biljettkontor i Ancud, Castro och Quellón; dubbeldäckade bussar. Förbinder Santiago och Chiloé sedan 1958."
+  },
+  {
+   "label": "Andesmar · Bussar",
+   "supports": "Mendoza–Santiago och andra rutter till Santiago de Chile; semi-cama-säten som kan fällas bakåt till 140° och ejecutivo-säten till 160°."
+  },
+  {
+   "label": "Buses Ahumada · Internationell trafik",
+   "supports": "Internationell trafik Santiago–Mendoza; giltigt pass krävs; upp till 2 väskor på 23 kg i bagageutrymmet och 1 handväska; återbetalning upp till 4 timmar före avgång mot en avgift på 10 %."
+  },
+  {
+   "label": "Inrikesministeriets enhet för gränsövergångar · Stängningen av Los Libertadores",
+   "supports": "Systemet Cristo Redentor stängt av ackumulerad snö vid Los Libertadores, utan satt datum för återöppning; Jama, Pino Hachado och Cardenal Antonio Samoré är öppna."
+  },
+  {
+   "label": "Naviera Austral · Rutter",
+   "supports": "Rutterna Puerto Montt–Chaitén, Castro–Chaitén och Quellón–Chaitén bland sju rutter och 18 hamnar i södra Chile."
   }
  ],
  "airport": {
   "name": "Internationella flygplatsen Arturo Merino Benítez",
-  "onward": "Centropuerto förbinder flygplatsen med Pajaritos och República."
+  "onward": "Centropuerto förbinder båda terminalerna med tunnelbanans linje 1 vid Pajaritos, USACH, Estación Central och República."
  },
  "photos": {
   "transport-chile-1": {
@@ -159,23 +330,23 @@
    "caption": "Ett persontåg nära stationen Puerto i Valparaíso."
   },
   "transport-chile-2": {
-   "alt": "Bussplattformarna vid Lo Ovalle i Santiago",
-   "caption": "Bussplattformarna vid Lo Ovalle i Santiago."
+   "alt": "Busskajerna vid Lo Ovalle i Santiago",
+   "caption": "Busskajerna vid Lo Ovalle i Santiago."
   },
   "transport-chile-3": {
    "alt": "Passagerarhallen på flygplatsen i Santiago",
    "caption": "Passagerarhallen på flygplatsen i Santiago."
   },
   "transport-chile-4": {
-   "alt": "Utsidan av järnvägsstationen Puerto i Valparaíso",
-   "caption": "Utsidan av järnvägsstationen Puerto i Valparaíso."
+   "alt": "Järnvägsstationen Puerto i Valparaíso utifrån",
+   "caption": "Järnvägsstationen Puerto i Valparaíso utifrån."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude (Sonnet 5.5)",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }
