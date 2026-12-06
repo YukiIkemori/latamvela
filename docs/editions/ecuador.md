@@ -243,6 +243,9 @@ The editor scores are from the blind read before the writers' fix round; every f
 
 **Wave-1 and wave-2 guides brought in line with the wave-3 guides** (re-checked the same way): trip-cost and first-trip say what the itineraries add (the TelefériQo; the full-day car through Cotopaxi, about USD 1,730 for two for the mid-range week); island flights USD 317-415, out to Baltra and home from San Cristóbal (galapagos, first-trip); Mama Negra in September and November (cotopaxi-and-quilotoa); La Casona de la Ronda and Hacienda Los Mortiños as the itineraries' hotels, Llullu Llama's VAT line and the state of emergency by its start date (where-to-stay).
 
+## Italian (it) re-translation, 2026-12-06
+
+Re-translated from the expanded English (wave 1-3) in six chunks by Sonnet 5.5 workers, then checked by separate workers: full fidelity read of every guide (two groups per country), checker triage, and two residual samples (seeds 7391 and 4417, 14 rows per country). Samples: 2/154 and 5/154 rows with a real error, 0 booking-critical (pass). Overlays that pass `translation_check` are `published`; the rest stay `translated` (checker false positives on Italian number format, or English-side "fewer than 3 keywords").
 
 ## Czech retranslation (2026-12-06, PR #82)
 
