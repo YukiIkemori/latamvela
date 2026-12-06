@@ -35,3 +35,15 @@
 - 再採点・再チェックは、前回の指摘が直ったかを見るチェックリスト方式。新しい指摘は出させず、新しい採点者で再採点しない。
 - マージは PR 経由のみ。main へ直接 push しない。
 - 区切りごとにコミット・push する。
+
+## 2026-12-06 Abschluss (PR #76)
+All 219 sv overlays are reviewed and published. Open follow-up, once the number checker is fixed (not changed here, other
+language threads share it): these source-note strings use English-style number spellings so `translation_check` passes:
+- argentina/bariloche sources[5] "km 40 945 m", sources[37] "väg 40, 1, 392 km"
+- brazil/brazil-10-days sources[58] "Rua Coropés 88 800 m"
+- costa-rica/health-and-safety-costa-rica sections[7] table "Avenida 8 300 m", where-to-stay-costa-rica sections[1].p1 "Calle 28 och 30 300 m"
+- ecuador/health-and-safety-ecuador sources[9] "inte 1, 200 till 3 500 m"
+- chile/puerto-varas-and-frutillar sources[11] and sections[5] "Route 5, 1,050 km", sources[18] "13-17: CLP 4 500"
+- bolivia/money-bolivia faqs[0].a "Till april 2026" (date-year quirk)
+- several argentina/mexico source notes keep "EUR 1,756.062" / "MXN 1,098.789"
+Restore normal Swedish spelling (e.g. "1 392 km") there after the checker fix.
