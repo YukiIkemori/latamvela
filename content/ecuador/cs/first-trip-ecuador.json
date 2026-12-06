@@ -1,144 +1,331 @@
 {
  "lang": "cs",
  "source": "first-trip-ecuador",
- "sourceModifiedAt": "2026-11-30",
+ "sourceModifiedAt": "2026-12-05",
  "name": "První cesta do Ekvádoru",
  "province": "Ekvádor",
- "title": "První cesta do Ekvádoru: z Quita do And nebo na Galapágy",
- "description": "Vyberte si týden na pevnině nebo deset dní se dvěma základnami na ostrovech a zpáteční cestu si zarezervujte dřív než pokoje.",
- "searchIntent": "Vyberte si týden na pevnině nebo deset dní se dvěma základnami na ostrovech a zpáteční cestu si zarezervujte dřív než pokoje.",
- "intro": "První rozhodnutí přichází až po Quitu. Týden na pevnině vám nabídne trh tkalců v Otavalu, otevřené travnaté pláně u Cotopaxi a vodopády v okolí Baños. Cesta na ostrovy vymění tyto přejezdy po silnici za lodě, šnorchlování a zpáteční let z jiného ostrova.",
- "answer": "Na týden si zarezervujte tři noci v Quitu, jednu u Cotopaxi a dvě v Baños. Jako první si zajistěte jízdu za denního světla zpět na letiště v Quitu. Na deset dní strávte tři noci v Quitu, čtyři v Puerto Ayora a dvě v Puerto Baquerizo Moreno. Než si vyberete pokoje na ostrovech, zjistěte ceny letů na Baltru a ze San Cristóbalu. Standardní poplatek za národní park pro dospělého zahraničního nerezidenta mimo kategorie CAN a Mercosur činí USD 200. Tranzitní karta stojí dalších USD 20.",
- "duration": "7 dní a 6 nocí, nebo 10 dní a 9 nocí",
- "base": "Quito s Cotopaxi a Baños, nebo Quito se Santa Cruz a San Cristóbalem",
- "season": "Na pevnině volte silniční přesuny za denního světla a na ostrovech si nechte rezervu kvůli stavu moře.",
+ "title": "První cesta do Ekvádoru: deset dní s Galapágami, nebo týden v Andách",
+ "description": "Kolik dní potřebuje první cesta do Ekvádoru, v jakém pořadí zařadit Quito, Galapágy a Andy, jak se mezi nimi přesouvat a co si zarezervovat před odletem.",
+ "searchIntent": "Kolik dní potřebuje první cesta do Ekvádoru, kterou trasu zvolit (Quito a Galapágy, nebo Andy), jak se dostat mezi jednotlivými zastávkami, co rezervovat jako první a kolik to stojí.",
+ "intro": "První cesta do Ekvádoru začíná v Quitu, koloniálním hlavním městě ve výšce asi 2 850 metrů, a odtud se dělí. Buď poletíte na Galapágy za divokou přírodou, k níž se dostanete lodí a pěšky, nebo pojedete na jih Andami kolem Cotopaxi k vodopádům u Baños. Deset dní vystačí na Quito a dva galapážské ostrovy; týden stačí na Quito, Otavalo, Cotopaxi a Baños. Tento průvodce uvádí obě varianty, pořadí zastávek, lety, řidiče a lodě mezi nimi, ostrovní formality, sezonu, peníze a to, co cestovní doporučení znamenají pro vaši trasu.",
+ "answer": "Na první cestu si vyhraďte **deset dní a devět nocí**: tři noci ve starém městě v Quitu, čtyři v Puerto Ayora na ostrově Santa Cruz a dvě v Puerto Baquerizo Moreno na ostrově San Cristóbal; 4. den poletíte z Quita na Baltru a 10. den ze San Cristóbalu zpět do Quita. Nejdřív si zarezervujte oba ostrovní lety, potom čtyři noci v Puerto Ayora. Většina zahraničních dospělých platí za vstup do galapážského parku **USD 200** v hotovosti a vůz Ruta Shuttle z letiště v Quitu do města stojí od **USD 35** pro nejvýše tři osoby. Celkem vyjde deset dní zhruba na USD 1 390, 2 120 nebo 3 460 na osobu (levná, střední a komfortní varianta) při sdíleném pokoji pro dva; zpáteční let z Londýna přidá asi GBP 900 až 1 330 na osobu. Bez ostrovů stačí týden: Quito 3 noci s výletem do Otavala, jedna noc u Cotopaxi a dvě v Baños.",
+ "duration": "10 dní / 9 nocí (Quito 3, Puerto Ayora 4, Puerto Baquerizo Moreno 2) nebo 7 dní / 6 nocí (Quito 3, Cotopaxi 1, Baños 2)",
+ "base": "Staré město v Quitu, potom Puerto Ayora na ostrově Santa Cruz a Puerto Baquerizo Moreno na ostrově San Cristóbal; nebo Quito, ubytování u Cotopaxi a Baños, přičemž Otavalo je jednodenní výlet z Quita",
+ "season": "V Quitu je nejsušší červenec a srpen; voda u Galapág je nejteplejší od prosince do května a moře nejklidnější od ledna do června; vysoká sezona na ostrovech trvá od června do srpna a od prosince do ledna",
  "keywords": [
   "první cesta do Ekvádoru",
-  "cestování po Ekvádoru",
-  "první cesta do Ekvádoru"
+  "itinerář Ekvádor poprvé",
+  "kolik dní v Ekvádoru",
+  "Quito a Galapágy za deset dní",
+  "Ekvádor týden v Andách",
+  "plánování cesty do Ekvádoru"
  ],
  "sections": [
   {
-   "title": "Začněte pěšky v Quitu",
+   "title": "Deset dní, nebo týden: co vám která délka přinese",
    "paragraphs": [
-    "Ubytujte se v dosahu náměstí Plaza San Francisco, odkud se snadno vydáte na první procházku mezi kostely a náměstími starého města. Stanice metra San Francisco vás doveze přímo do historického centra. Pokoj poblíž El Ejido vám nabídne jinou základnu pro čtvrť La Mariscal. Zvolte místo příjezdu, kde je přítomen personál, zvlášť pokud váš mezinárodní let přistává pozdě.",
-    "Letiště Mariscal Sucre leží v Tababele. Soukromá jízda do Quita se společností Ruta Shuttle začíná na USD 35 za vozidlo až pro tři cestující. První večer věnujte jídlu a odpočinku. Výšková nemoc může návštěvníky v Ekvádoru postihnout, proto do plánu na den příletu nezařazujte procházku ve vyšší nadmořské výšce."
+    "Obě trasy začínají i končí na letišti Mariscal Sucre (UIO) v Tababele, východně od Quita, a obě začínají třemi nocemi ve starém městě. Díky těm nocím si vaše tělo zvykne na výšku asi 2 850 metrů, než vystoupáte výš nebo odletíte na ostrovy. Poté se trasy rozdělí.",
+    "**Deset dní a devět nocí** je klasická první cesta, naše [desetidenní trasa](ecuador/ecuador-10-days): Quito 3, Puerto Ayora 4 a Puerto Baquerizo Moreno 2. 4. den letíte z Quita na Baltru, 8. den jedete lodí ze Santa Cruz na San Cristóbal a 10. den letíte ze San Cristóbalu rovnou zpět do Quita, takže stejnou vodu nepřejíždíte dvakrát. Čtyři noci na Santa Cruz pojmou výzkumnou stanici, vysočinu, procházku na pláž Tortuga Bay a lodní den na North Seymour, plochý ostrov vyzdvižený z mořského dna s největšími koloniemi fregatek a terejů modronohých na souostroví. Stezka k Tortuga Bay vede suchou krajinou, kde rostou slanobýl, palo santo a opuncie, a žijí tam drozdci a ještěrky lávové. San Cristóbal přidává Cerro Tijeretas a Kicker Rock, 148 metrů vysoký ostrůvek ze sopečného tufu rozpůlený průlivem, kde při sedmihodinovém šnorchlovacím dni (USD 208 na osobu) hledáte mořské želvy, rejnoky a žraloky galapážské. Právě pro tuto trasu uvádí ceny náš [průvodce náklady na cestu](ecuador/ecuador-trip-cost).",
+    "**Sedm dní a šest nocí** zůstanete na pevnině: Quito 3 noci s výletem na trh v Otavalu, jedna noc u Cotopaxi a dvě v Baños, a nakonec jízda zpět na letiště v Quitu. Je to naše [sedmidenní trasa](ecuador/ecuador-7-days); bez ostrovních letů a poplatků za park vyjde zhruba na USD 560, 850 nebo 1 280 na osobu (levná, střední a komfortní varianta), s cenou počítanou stejným způsobem s obyčejným transferem do Baños; celodenní vůz přes Národní park Cotopaxi, který je v itineráři, zvýší týden ve střední variantě asi na USD 860.",
+    "Ostrovy si nechte na cestu o deseti dnech nebo delší: oba lety, letištní formality a transfer z Baltry zaberou většinu dnů příjezdu a odjezdu. Máte-li dva týdny, udělejte nejdřív týden v Andách, nebo přidejte Cuencu.",
+    "Ostrovy můžete poznat z výletní lodi, nebo z hotelů. Regulované plavby s přírodovědným průvodcem dosáhnou na odlehlá místa; ubytování v Puerto Ayora a Puerto Baquerizo Moreno, jak to dělá naše trasa, vyjde levněji a nechá vám výběr každého jednodenního výletu. [Průvodce Galapágami](ecuador/galapagos) obě možnosti porovnává."
    ]
   },
   {
-   "title": "Týden na pevnině s časem na zastávky",
+   "title": "Místa v pořadí, v jakém je potkáte",
    "paragraphs": [
-    "Ze své základny v Quitu si udělejte do Otavala jednodenní výlet. Začněte na náměstí Plaza de los Ponchos, kde uvidíte textil, a pak se rozhodněte, zda přidáte vodopád Peguche. Na jižním úseku přespěte u Cotopaxi, abyste se mohli projít u Limpiopungo, pokud park vstup povoluje. Jezero Quilotoa je samostatná zastávka u Zumbahuy. Na delší cestě po silnici si své místo zaslouží, pokud mu můžete věnovat vlastní čas.",
-    "Baños je místo, kde po návštěvě parku zpomalíte. Jeden výlet věnujte vodopádu Pailón del Diablo a další úsek dne si nechte na termální lázně. Na [sedmidenní trase po Andách](ecuador/ecuador-7-days) začíná poslední dopoledne v Baños. Discover Baños uvádí svou soukromou jízdu osobním vozem na letiště UIO za USD 110 za vozidlo, s jízdou trvající asi 3½ hodiny. Zvolte dostatečně pozdní odjezd, aby jízda proběhla za denního světla a zbyl čas na odbavení i na zdržení na silnici. Pokud letíte brzy, přesuňte poslední noc blíže ke Quitu."
+    "Historické centrum [Quita](ecuador/quito) je místo, kde se spí a chodí pěšky; stanice metra San Francisco je několik bloků odtud. V kostele La Compañía vyřezali umělci quitské školy dřevo a pokryli je jemným 23karátovým plátkovým zlatem; zahraniční dospělí platí USD 6. Pokud pojedete lanovkou TelefériQo (USD 9 pro zahraničního dospělého) na Cruz Loma, do výšky asi 4 050 metrů, nechte si ji na druhý nebo třetí den, ne na první.",
+    "[Otavalo](ecuador/otavalo) severně od Quita je v týdnu na pevnině jednodenní výlet. Jeho Plaza de los Ponchos, založená jako řemeslný trh roku 1870, obchoduje s textiliemi každý den, ale nejrušnější je ve středu a v sobotu, kdy se tam sejde asi 3 000 obchodníků. Nablízku jsou vodopád Peguche a jezero Lago San Pablo. Nejsnazší cesta je 12hodinový skupinový den Day Tours Ecuador v úterý a v sobotu (USD 55 na osobu, s obědem a kráterovým jezerem Cuicocha, plus USD 5 v hotovosti u slunečních hodin Quitsato na rovníku); soukromý řidič ujede 110 km za asi 2½ hodiny jedním směrem.",
+    "[Cotopaxi](ecuador/cotopaxi-and-quilotoa) je s výškou 5 897 metrů jedna z nejvyšších aktivních sopek na světě. Klasická návštěva vede k laguně Limpiopungo na planině pod ní a pěšky k útulně José Rivas ve výšce 4 864 metrů. Návštěvní doba u Limpiopungo je od 08:00 do 15:00, takže noc poblíž parku vás tam dostane ráno. Kanada upozorňuje, že přístup do Národního parku Cotopaxi může být kdykoli bez upozornění omezen, takže v den návštěvy ráno ověřte, zda je park otevřený. Kráterové jezero Quilotoa v oblasti Zumbahua v kantonu Pujilí potřebuje vlastní den.",
+    "[Baños](ecuador/banos) nabízí sopečné termální lázně, houpačku na konci světa a vodopád Pailón del Diablo. Vstup k El Pailón je v Río Verde, asi 20 minut jízdy po silnici do Puyo, a dospělí platí ve dne USD 3.",
+    "[Cuenca](ecuador/cuenca) na jihu je město zapsané na Seznamu světového dědictví, jímž protékají čtyři řeky, a je proslulé slaměnými klobouky toquilla. Ingapirca, nejlépe zachovaný incký komplex v Ekvádoru, leží 90 km odtud ve výšce 3 160 metrů; otevřeno je od středy do neděle, od 08:30 do 16:30, návštěvníci ve věku 12 až 64 let platí USD 2 a rezervace online urychlí vstup. Žádná z našich dvou tras do Cuency nevede; přidejte ji, máte-li víc času, a poleťte z Quita (asi hodinu) na tři noci.",
+    "Na [Santa Cruz](ecuador/galapagos) je základnou Puerto Ayora. Výzkumná stanice Charlese Darwina je zdarma a otevřená denně od 08:00 do 18:00; obří želvy se potulují po farmách El Chato a Rancho Manzanillo ve vysočině, poblíž lesa Scalesia u Los Gemelos, a stezka vede k Tortuga Bay. Feeling Galápagos nabízí sedmihodinový den na North Seymour od USD 240 na osobu, s průvodcem, obědem a šnorchlovací výbavou.",
+    "Přístav ostrova San Cristóbal, Puerto Baquerizo Moreno, je klidnější a jeho letiště je od města vzdáleno jen asi deset minut. Dojděte pěšky na Cerro Tijeretas, nebo se vydejte lodí ke Kicker Rock (León Dormido)."
    ]
   },
   {
-   "title": "Odlet z pevniny a dvě ostrovní letiště",
+   "title": "Příjezd do Quita a první dny",
    "paragraphs": [
-    "[Desetidenní trasu po ostrovech](ecuador/ecuador-10-days) začněte letem na Baltru (GPS). Santa Cruz leží za průlivem Itabaca a Puerto Ayora vás od přístaviště dělí ještě další jízda po silnici. Po vyhlášení povodňové mimořádné situace na Santa Cruz 31. října 2026 hlásilo Spojené království uzavírky silnic a narušení cest na letiště Baltra. Tuto trasu si rezervujte jen tehdy, když vám letecká společnost, ubytování i dopravce navazující přepravy potvrdí, že jejich úseky fungují.",
-    "Puerto Ayora využijte pro místní návštěvy nebo jednodenní výlety s průvodcem, pak se přeplavte na San Cristóbal a přespěte v Puerto Baquerizo Moreno. Zpáteční let na pevninu si zarezervujte ze San Cristóbalu (SCY), abyste se kvůli letu nemuseli vracet přes moře. Pokud byste se samostatnými mezinárodními letenkami riskovali zmeškaný přestup, počítejte s mezizastávkou na pevnině. Na ostrovy leťte z Quita: v Guayaquilu si cestující z mezinárodního letu s přestupem na vnitrostátní let vyzvedne odbavená zavazadla a znovu se odbaví, čímž se ocitne mimo britskou výjimku pro tranzitní část letiště."
+    "Cesta z letiště do města trvá při mírném provozu 35 až 50 minut. Soukromý vůz Ruta Shuttle do hotelu v Quitu začíná na USD 35 za sedan nebo SUV pro nejvýše tři osoby; zarezervujte si ho, nebo požádejte hotel, aby nějaký poslal, ještě před přistáním. Z letiště jezdí autobusy na terminály Río Coca, Quitumbe a Carcelén, ale metro na letiště nedojíždí.",
+    "Jakmile jste ve starém městě, choďte pěšky. Metro stojí USD 0,45 za jízdu s papírovou jízdenkou s QR kódem z automatů ve stanicích a stanice San Francisco je od náměstí Plaza Grande vzdálená několik bloků. [Průvodce dopravou](ecuador/transport-ecuador) pokrývá autobusy, taxi a trolejbus.",
+    "První odpoledne si dopřejte pomalu: ve výšce 2 850 metrů choďte klidným tempem, noste s sebou vodu a na večer si vezměte bundu. Na ostrovní trase je 2. den procházka starým městem a 3. den ostrovní formality z následující části, s časem na muzeum. V týdenní trase po pevnině zařaďte výlet do Otavala na sobotu, kdy je trh největší."
    ]
   },
   {
-   "title": "Kolik si vyčlenit před koupí zájezdu",
+   "title": "Jak se mezi nimi přesouvat: lety, řidiči a lodě",
    "paragraphs": [
-    "Pro dva dospělé návštěvníky ze standardní kategorie zahraničních nerezidentů stojí poplatek za park a tranzitní karta dohromady USD 440. Lety, pozemní transfery, přeplavba mezi ostrovy a výlety se kupují zvlášť. Regulovaná plavba s přírodovědným průvodcem vám zpřístupní odlehlá místa, zatímco hotely na ostrovech vám nechají volnost vybírat si jednotlivé jednodenní výlety. Porovnávejte nejen cenu, ale i místa vylodění.",
-    "Na pevnině začíná jeden transfer Quito–Cotopaxi se společností Ruta Shuttle na USD 110 za vozidlo až pro tři osoby. Jde o jízdu do parku nebo do blízké haciendy. Navazující jízda osobním vozem z oblasti ubytování u Cotopaxi do Baños stojí u Discover Baños USD 140. Túru a případné čekání si domluvte zvlášť. [Průvodce náklady na cestu](ecuador/ecuador-trip-cost) uvádí delší příklad na deset nocí pro dva cestující sdílející pokoj."
+    "Avianca a LATAM létají přímo z Quita na Baltru asi 2 hodiny 15 minut. Typické zpáteční jízdné podle KAYAK je na této trase USD 309 až 439 a mezi San Cristóbalem a Quitem USD 325 až 391; let na Baltru a domů ze San Cristóbalu, tedy polovina z každého, vyjde asi na USD 317 až 415 na osobu. Letěte z Quita, ne z Guayaquilu (důvod vysvětluje část o doporučeních).",
+    "Z Baltry jede autobus Lobito asi deset minut ke kanálu Itabaca (USD 5), přívoz přes něj přeplaví asi za dalších deset minut (USD 1) a na Santa Cruz vás autobus (asi USD 5) nebo taxi (USD 30 až pro čtyři osoby) odveze za 30 až 45 minut do Puerto Ayora. Po záplavách byl na Santa Cruz 31. října 2026 vyhlášen stav nouze a Spojené království hlásilo uzavírky silnic a narušení dopravy na letiště Baltra; před odletem si u hotelu ověřte, že je silnice průjezdná.",
+    "Mezi ostrovy národní park uvádí lodě s plavbou asi 2 až 3 hodiny za USD 30 na osobu, které se kupují v agenturách poblíž mola. GPS Ferry prodává místa za USD 55 s vyzvednutím u hotelu 60 minut před vyplutím; na Santa Cruz stojí vodní taxi k lodi USD 0,80 v hotovosti. Moře je klidnější od ledna do června a rozbouřenější od července do prosince, proto si přeplavbu naplánujte dva dny před letem domů, jak to dělá naše trasa.",
+    "Na pevnině je vůz s řidičem nejjednodušší způsob, jak zastávky propojit. Vůz Ruta Shuttle z Quita k Cotopaxi začíná na USD 110 pro nejvýše tři osoby. Discover Baños účtuje USD 140 za vozidlo z oblasti ubytování u Cotopaxi do Baños (asi 3 hodiny) a USD 110 z Baños na letiště v Quitu (asi 3½ hodiny)."
+   ]
+  },
+  {
+   "title": "Galapážské formality v pořadí",
+   "paragraphs": [
+    "Ostrovy mají vlastní vstupní kroky navíc k těm ekvádorským. Udělejte je v tomto pořadí:"
+   ],
+   "bullets": [
+    "**Před odletem:** koupte si online u Správní rady Galapág tranzitní kontrolní kartu (TCT) za USD 20 platební kartou a stáhněte si její QR kód. Každý cestující starší 18 let také podává digitální celní prohlášení o zboží agentury pro biologickou bezpečnost (ABG), které se otevírá 72 hodin před letem.",
+    "**Mějte u sebe:** zpáteční letenku mezi pevninou a ostrovy, doklad o rezervaci hotelu a soukromé zdravotní pojištění, které galapážské právo od zahraničních turistů vyžaduje.",
+    "**Na letišti v Quitu, před odbavením u letecké společnosti:** přepážka rady potvrdí TCT a ABG zkontroluje vaše zavazadla.",
+    "**Při přistání na Baltře nebo San Cristóbalu:** zaplaťte vstup do parku v hotovosti v dolarech, USD 200 za zahraničního dospělého (USD 100 do 12 let; méně pro státní příslušníky zemí CAN a Mercosur), a ukažte QR kód ABG.",
+    "**Během pobytu:** turista smí na Galapágách strávit nejvýše 60 dní v roce, počítáno od prvního vstupu, a na každou cestu si kupuje novou TCT."
+   ]
+  },
+  {
+   "title": "Vyberte si sezonu",
+   "paragraphs": [
+    "Quito má dva suché měsíce. Podle dlouhodobých průměrů přinese červenec 21,5 mm srážek za sedm dní a srpen 27,7 mm, oproti 171,2 mm za 20 dní v dubnu. Červenec a srpen se nejlépe hodí pro týden v Andách a pro dny chození po Quitu.",
+    "Galapágy jsou dobré po celý rok. Teplá sezona od prosince do května přináší teplejší vodu, nejlepší pro šnorchlování, a moře je nejklidnější od ledna do června; chladná sezona od června do listopadu přináší bohatší mořský život a nejlepší potápění. Vysoká sezona trvá od června do srpna a od prosince do ledna, proto si na tyto měsíce rezervujte ostrovní lety a pokoje v Puerto Ayora nejdřív.",
+    "Při spojení obou: červenec a srpen dávají suché Quito a chladnější vodu s bohatším mořským životem; leden až květen dávají teplou vodu a deštivější hlavní město. Náš [průvodce nejlepší dobou](ecuador/best-time-ecuador) probírá měsíc po měsíci a náklady na cestu jsou počítány pro běžné pracovní noci mimo Vánoce, karneval a velikonoční týden."
+   ]
+  },
+  {
+   "title": "Vstup, peníze a denní rozpočet",
+   "paragraphs": [
+    "Ekvádor poskytuje turistům až 90 dní v roce, počítáno od prvního vstupu, s možností jednorázového prodloužení nejvýše o dalších 90, a vyžaduje cestovní pas platný šest měsíců. Zda potřebujete vízum, závisí na vaší státní příslušnosti: seznam najdete v [průvodci vstupem](ecuador/entry-ecuador).",
+    "Měnou je americký dolar. Podle zákona musí být cena při platbě kartou stejná jako při platbě v hotovosti a provizi z karty hradí obchodník, ne vy. Noste s sebou drobné bankovky na taxi a trhy. Na Santa Cruz a San Cristóbalu jsou banky, ale vstup do parku se platí jen v hotovosti, proto s ní přijeďte na Baltru. Podrobnosti najdete v [průvodci penězi](ecuador/money-ecuador).",
+    "Náš průvodce náklady na cestu uvádí ceny desetidenní ostrovní trasy pro dvě osoby sdílející pokoj. Vychází zhruba na USD 1 390 na osobu v levné variantě, USD 2 120 ve střední a USD 3 460 v komfortní, včetně všech hotelových nocí, jídel, obou ostrovních letů, poplatku za park, lodi mezi ostrovy a dne na North Seymour, ale bez jízdy lanovkou TelefériQo, kterou itinerář přidává (USD 9 na osobu). To je asi USD 140, 210 nebo 350 na osobu a den. Zpáteční let z Londýna přidá asi GBP 900 až 1 330 na osobu."
+   ]
+  },
+  {
+   "title": "Co cestovní doporučení znamenají pro trasu",
+   "paragraphs": [
+    "Vlády hodnotí Ekvádor různě a obě naše trasy se vyhýbají oblastem, před nimiž varují. Spojené království odrazuje od všech cest kromě nezbytných do sedmi provincií Pobřežního regionu, mezi nimi Guayas, provincie Guayaquilu, s výjimkou tranzitu v odletové zóně letiště v Guayaquilu. Galapážské spojení, při němž si tam musíte vyzvednout zavazadla a znovu se odbavit, je mimo tuto výjimku, proto na ostrovy létejte z Quita. V listopadu 2026 Ekvádor prodloužil výjimečný stav o dalších 30 dní v provincii Pichincha, včetně Quita, a v sedmi dalších provinciích: řiďte se pokyny na kontrolních stanovištích.",
+    "Kanada žádá o vysokou míru opatrnosti v Ekvádoru kvůli kriminalitě a o běžná bezpečnostní opatření na Galapágách. Radí vyhnout se místním a meziměstským veřejným autobusům, používat jen oficiální taxi s oranžovými značkami od renomovaných společností a používat bankomaty uvnitř banky nebo provozovny. Proto naše trasy využívají na dlouhých pozemních úsecích rezervované vozy.",
+    "Kanada také varuje, že vážné onemocnění na Galapágách může znamenat čekání až 48 hodin na evakuaci, protože na ostrovech není umístěna žádná letecká záchranná služba, takže si kupte pojištění, které ji kryje. V případě nouze volejte 911. [Průvodce zdravím a bezpečností](ecuador/health-and-safety-ecuador) porovnává doporučení Spojeného království, Kanady, USA, Francie a Německa."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Mohu do týdne zařadit Otavalo, aniž bych měnil hotel?",
-   "a": "Ano. Ponechte si pokoj v Quitu a do Otavala si udělejte jednodenní výlet před cestou na jih."
+   "q": "Stačí deset dní na Ekvádor a Galapágy?",
+   "a": "Ano, na Quito a dva ostrovy: tři noci v Quitu, čtyři v Puerto Ayora a dvě v Puerto Baquerizo Moreno, s příletem na Baltru a odletem ze San Cristóbalu. Přidáte-li týden v Andách, vyjde to asi na dva a půl týdne."
   },
   {
-   "q": "Na které letiště mám letět do Puerto Ayora?",
-   "a": "Leťte na Baltru. Do Puerto Ayora se dostanete letištním autobusem, krátkou přeplavbou přes kanál a jízdou po ostrově Santa Cruz."
+   "q": "Stačí týden na Ekvádor?",
+   "a": "Týden vyjde na pevninu: tři noci v Quitu s výletem do Otavala, jedna noc u Cotopaxi a dvě v Baños, za zhruba USD 560 až 1 280 na osobu. Galapágy si nechte na cestu o deseti dnech nebo delší."
   },
   {
-   "q": "Mohu se vracet z jiného ostrova?",
-   "a": "Ano. Jako poslední ostrov zvolte San Cristóbal a hledejte let domů z SCY přes pevninu."
+   "q": "Kolik stojí první cesta do Ekvádoru?",
+   "a": "Deset dní s Galapágami vyjde zhruba na USD 1 390 na osobu v levné variantě, USD 2 120 ve střední nebo USD 3 460 v komfortní při sdíleném pokoji pro dva, včetně ostrovních letů a poplatků za park. Zpáteční let z Londýna přidá asi GBP 900 až 1 330."
   },
   {
-   "q": "Které noci je třeba změnit kvůli brzkému odletu z Quita?",
-   "a": "Poslední noc v Baños přesuňte blíže k letišti, aby cesta po silnici proběhla předchozí den."
+   "q": "Potřebuji výletní loď, abych viděl Galapágy?",
+   "a": "Ne. Ubytování v Puerto Ayora a Puerto Baquerizo Moreno s jednodenními výlety, například na North Seymour (od USD 240), vyjde levněji. Plavby s přírodovědným průvodcem dosáhnou na odlehlejší místa."
+  },
+  {
+   "q": "Mám na Galapágy letět z Quita, nebo z Guayaquilu?",
+   "a": "Z Quita. Spojené království odrazuje od všech cest kromě nezbytných do provincie Guayas s výjimkou tranzitu v odletové zóně letiště v Guayaquilu a spojení, při němž si tam musíte vyzvednout zavazadla, je mimo tuto výjimku."
+  },
+  {
+   "q": "Kdy je nejlepší doba na první cestu?",
+   "a": "Červenec a srpen jsou v Quitu nejsušší měsíce. Na Galapágách je voda nejteplejší od prosince do května a moře nejklidnější od ledna do června. Vysoká sezona na ostrovech, od června do srpna a od prosince do ledna, vyžaduje nejdřívější rezervace."
   }
  ],
  "food": [],
  "hotelBases": [],
  "sources": [
   {
-   "label": "Quito Turismo, jak se dostat do Quita",
-   "supports": "Letiště v Tababele, odhad při mírném provozu, spojení městskými autobusy a cíle z terminálů včetně Otavala a Cuency."
+   "label": "Quito Turismo · Cesta do Quita",
+   "supports": "Letiště v Tababele, 35 až 50 minut do města při mírném provozu; Quito ve výšce asi 2 850 m; autobusy z letiště na Río Coca, Quitumbe a Carcelén; metro na letiště nedojíždí; Carcelén pro Otavalo, Quitumbe pro Cuencu."
   },
   {
-   "label": "Quito Turismo, pohyb po městě",
-   "supports": "Jízdné ve městě pro dospělé, papírové jízdenky s QR kódem, stanice San Francisco a El Ejido a spojení s letištěm."
+   "label": "Quito Turismo · Pohyb po Quitu",
+   "supports": "Jízdné v metru USD 0,45; fyzické jízdenky s QR kódem z automatů ve stanicích; metro ke stanici San Francisco pro historické centrum."
   },
   {
-   "label": "Britské ministerstvo zahraničí (FCDO), zdravotní doporučení pro Ekvádor",
-   "supports": "Riziko výškové nemoci v Ekvádoru."
+   "label": "Quito Turismo · Trasy po městě",
+   "supports": "Stanice metra San Francisco několik bloků od historického centra; 9 350 stop; berte to pomalu, noste vodu a bundu."
   },
   {
-   "label": "Ekvádorské ministerstvo cestovního ruchu, Andy",
-   "supports": "Textilní trh v Otavalu a vodopád Peguche, termální prameny v Baños a Pailón del Diablo."
+   "label": "Fundación Iglesia de la Compañía · Návštěvy",
+   "supports": "Zahraniční dospělí USD 6 (ekvádorští dospělí USD 3); otevřeno od pondělí do pátku od 09:30 do 18:00."
   },
   {
-   "label": "Ekvádorské ministerstvo cestovního ruchu, Pujilí",
-   "supports": "Jezero Quilotoa u Zumbahuy v provincii Cotopaxi."
+   "label": "Fundación Iglesia de la Compañía · Kostel",
+   "supports": "Vyřezávané dřevo pokryté jemným 23karátovým plátkovým zlatem umělci quitské školy."
   },
   {
-   "label": "Ekvádorské ministerstvo životního prostředí, chráněná území v Sierře",
-   "supports": "Přístup na Cotopaxi přes Caspi nebo přes Machachi a Pedregal, návštěvy Limpiopungo a pravidla rezervací pro horské aktivity."
+   "label": "TelefériQo · Často kladené otázky",
+   "supports": "Jízdné pro dospělého USD 9 bez ekvádorského občanského průkazu."
   },
   {
-   "label": "Vláda Kanady, cestovní doporučení pro Ekvádor",
-   "supports": "Možnost krátkodobě ohlášeného omezení přístupu do Národního parku Cotopaxi; varování pro jednotlivé oblasti a pro dopravu."
+   "label": "UK FCDO · Bezpečnost a ochrana v Ekvádoru",
+   "supports": "Cruz Loma ve výšce asi 4 050 m; číslo tísňového volání 911."
   },
   {
-   "label": "Ruta Shuttle, transfery v Quitu",
-   "supports": "Nejnižší ceny za jednu cestu za vozidlo, až pro tři osoby, v obou směrech mezi UIO, městem Quito a jmenovanými cíli; doby transferů."
+   "label": "UK FCDO · Zdraví v Ekvádoru",
+   "supports": "Výšková nemoc je v některých částech Ekvádoru riziko."
   },
   {
-   "label": "Ekvádorské ministerstvo cestovního ruchu, Galapágy",
-   "supports": "Kódy letišť na pevnině a na ostrovech, poznávání ostrovů s ubytováním na souši a regulované plavby s přírodovědnými průvodci."
+   "label": "Ekvádorské ministerstvo cestovního ruchu · Otavalo",
+   "supports": "Plaza de los Ponchos otevřená každý den, nejrušnější ve středu a v sobotu s asi 3 000 obchodníky; vznik roku 1870."
   },
   {
-   "label": "Ecogal, pozemní doprava z letiště Baltra",
-   "supports": "Ceny a doby jízdy autobusu Lobito a člunu přes Itabaca, odhady pro silniční transfer na Santa Cruz."
+   "label": "Ekvádorské ministerstvo cestovního ruchu · Andy",
+   "supports": "Plaza de los Ponchos, jezero Lago San Pablo a vodopád Peguche; termální lázně v Baños, Pailón del Diablo a houpačka na konci světa; Cuenca, jíž protékají čtyři řeky, světové dědictví, slaměné klobouky toquilla."
   },
   {
-   "label": "Národní park Galapágy, příjezd na ostrovy",
-   "supports": "Kontrola zavazadel před odbavením u letecké společnosti, ochranářské poplatky, přeprava přes Itabaca a přílet na San Cristóbal."
+   "label": "Ekvádorské ministerstvo cestovního ruchu · Avenida sopek",
+   "supports": "Cotopaxi s výškou 5 897 m, jedna z nejvyšších aktivních sopek; pěší túra k útulně José Rivas (4 864 m) a návštěva laguny Limpiopungo."
   },
   {
-   "label": "Národní park Galapágy, vstupní poplatky",
-   "supports": "Ochranářské poplatky podle věku, státní příslušnosti a bydliště, včetně samostatných sazeb pro CAN a Mercosur."
+   "label": "Ekvádorské ministerstvo cestovního ruchu · Pujilí",
+   "supports": "Jezero Quilotoa poblíž Zumbahuy, v kantonu Pujilí."
   },
   {
-   "label": "Řídicí rada Galapág, tranzitní karta",
-   "supports": "Digitální registrace TCT, platba kreditní kartou, poplatek USD 20 a ověření QR kódu na letišti odletu."
+   "label": "Cascada El Pailón · Návštěva",
+   "supports": "Vstup v Río Verde, asi 20 minut po silnici Baños–Puyo; dospělí USD 3 ve dne (do 18:00)."
   },
   {
-   "label": "Britské ministerstvo zahraničí (FCDO), varování pro Ekvádor",
-   "supports": "Povodně na Santa Cruz a hlášená omezení přístupu na letiště Baltra po vyhlášení mimořádné situace 31. října."
+   "label": "Instituto Nacional de Patrimonio Cultural · Ingapirca",
+   "supports": "Nejlépe zachovaný incký komplex v Ekvádoru, provincie Cañar, 3 160 m, 90 km od Cuency; otevřeno od 08:30 do 16:30; rezervace online urychlí vstup; věk 12 až 64 let USD 2. Prohlídky s průvodcem od středy do neděle."
   },
   {
-   "label": "Britské ministerstvo zahraničí (FCDO), rizika v jednotlivých oblastech Ekvádoru",
-   "supports": "Doporučení pro provincii Guayas a výjimka pro přestup, při němž zůstanete v tranzitní části letiště v Guayaquilu."
+   "label": "Nadace Charlese Darwina · Návštěva ostrovů",
+   "supports": "Výzkumná stanice zdarma, otevřená denně od 08:00 do 18:00; obří želvy v El Chato a Rancho Manzanillo; Los Gemelos; stezka k Tortuga Bay přes slanobýl, palo santo a opuncie s drozdci a ještěrkami lávovými; Las Tijeretas na San Cristóbalu."
   },
   {
-   "label": "Discover Baños, soukromé transfery",
-   "supports": "Ceny za vozidlo v obou směrech mezi Baños, oblastí ubytování u Cotopaxi a městem Quito nebo letištěm, s odhadovanou dobou jízdy."
+   "label": "Perfect Destiny Salvatravel · Kicker Rock na celý den",
+   "supports": "Sedmihodinový šnorchlovací den u Kicker Rock (León Dormido) ze San Cristóbalu za USD 208; mořské želvy, rejnoci a žraloci galapážští při šnorchlování."
   },
   {
-   "label": "TAGSA (provozovatel letiště v Guayaquilu) · často kladené otázky",
-   "supports": "Cestující přilétající mezinárodním letem a pokračující vnitrostátním letem (do Quita, Cuency, na Baltru nebo San Cristóbal) si vyzvedne odbavená zavazadla, projde celní kontrolou a znovu se odbaví o patro výš; kancelář TCT a kontrola zavazadel ABG předcházejí odbavení."
+   "label": "Nadace Charlese Darwina · Cestovní tipy",
+   "supports": "Návštěvy po celý rok; vysoká sezona červen až srpen a prosinec až leden; teplá sezona od prosince do května s klidným mořem a teplejší vodou; chladná sezona od června do listopadu pro mořský život a potápění; banky na Santa Cruz a San Cristóbalu."
+  },
+  {
+   "label": "Feeling Galápagos · North Seymour",
+   "supports": "Jednodenní výlet od USD 240 na osobu, asi 7 hodin, průvodce, oběd a šnorchlovací výbava; plochý ostrov vyzdvižený z mořského dna s největšími koloniemi fregatek a terejů modronohých na souostroví."
+  },
+  {
+   "label": "Ruta Shuttle · Transfery z Quita",
+   "supports": "Soukromý transfer Quito–Cotopaxi od USD 110 za vozidlo pro nejvýše tři osoby."
+  },
+  {
+   "label": "Ruta Shuttle · Transfer z letiště v Quitu",
+   "supports": "Soukromý transfer z letiště do města od USD 35 za vozidlo, sedan nebo SUV pro nejvýše tři cestující."
+  },
+  {
+   "label": "Discover Baños · Soukromé shuttly",
+   "supports": "Oblast ubytování u Cotopaxi–Baños USD 140 za vozidlo, asi 3 hodiny; Baños–letiště v Quitu USD 110, asi 3½ hodiny; jiná města nebo trasy (celý den parkem v sedmidenním itineráři) sedan USD 170."
+  },
+  {
+   "label": "KAYAK · Lety z Quita na Baltru",
+   "supports": "Typické ceny zpáteční letenky USD 309 až 439; přímé lety s Avianca a LATAM; průměrná doba letu 2 h 14 min."
+  },
+  {
+   "label": "KAYAK · Lety ze San Cristóbalu do Quita",
+   "supports": "Zpáteční lety San Cristóbal–Quito typicky USD 325 až 391."
+  },
+  {
+   "label": "Ecogal · Doprava z letiště Baltra",
+   "supports": "Autobus Lobito ke kanálu Itabaca asi USD 5 a 10 minut; přívoz USD 1 a 10 minut."
+  },
+  {
+   "label": "Národní park Galapágy · Příjezd na ostrovy",
+   "supports": "Tranzitní karta a kontrola zavazadel před odbavením na letišti na pevnině; vstup do parku se platí po příjezdu; autobus do Puerto Ayora asi USD 5 nebo taxi USD 30 až pro čtyři osoby, 30 až 45 minut; letiště San Cristóbal asi 10 minut od města."
+  },
+  {
+   "label": "Národní park Galapágy · Vstupné",
+   "supports": "Zahraniční turisté USD 200 (od 12 let) a USD 100 (do 12 let); nižší sazby pro CAN a Mercosur."
+  },
+  {
+   "label": "Ekvádorské ministerstvo cestovního ruchu · Galapágy",
+   "supports": "Poplatek za park se platí v hotovosti; regulované plavby s přírodovědnými průvodci dosáhnou na odlehlá místa; návštěvy s ubytováním na souši."
+  },
+  {
+   "label": "Národní park Galapágy · Lodě mezi ostrovy",
+   "supports": "Osobní lodě mezi obydlenými ostrovy asi 2 až 3 hodiny, USD 30 na osobu a trasu, v agenturách poblíž mola; klidnější moře od ledna do června, silnější vlnobití od července do prosince."
+  },
+  {
+   "label": "GPS Ferry Transfers · Ceny",
+   "supports": "Místo Santa Cruz–San Cristóbal USD 55 na osobu."
+  },
+  {
+   "label": "GPS Ferry Transfers · Časté dotazy cestujících",
+   "supports": "Vyzvednutí u hotelu 60 minut před vyplutím; vodní taxi na Santa Cruz USD 0,80 v hotovosti."
+  },
+  {
+   "label": "Správní rada Galapág · Digitální tranzitní karta",
+   "supports": "Registrace TCT online, platba kartou USD 20 a ověření QR kódu na odletovém letišti na pevnině."
+  },
+  {
+   "label": "Správní rada Galapág · Časté dotazy ke kontrole migrace",
+   "supports": "Zpáteční letenka mezi pevninou a ostrovy; až 60 dní v roce od prvního vstupu; TCT na každou cestu."
+  },
+  {
+   "label": "Galapážská agentura pro biologickou bezpečnost · Digitální celní prohlášení",
+   "supports": "Digitální prohlášení pro cestující starší 18 let, dostupné od 72 hodin před cestou; QR kód se ukazuje při příjezdu."
+  },
+  {
+   "label": "TAGSA (provozovatel letiště v Guayaquilu) · Často kladené otázky",
+   "supports": "Cestující z mezinárodního příletu, který pokračuje vnitrostátním letem na Baltru nebo San Cristóbal, si vyzvedne odbavená zavazadla a znovu se odbaví."
+  },
+  {
+   "label": "UK FCDO · Vstupní podmínky do Ekvádoru",
+   "supports": "Návštěvníci Galapág potřebují rezervaci hotelu; u letecké společnosti si ověřte, že v Guayaquilu zůstanete v odletové zóně."
+  },
+  {
+   "label": "Ley Orgánica de Régimen Especial de Galápagos",
+   "supports": "Článek 49: zahraniční turisté musí mít před vstupem na Galapágy soukromé zdravotní pojištění."
+  },
+  {
+   "label": "Ministerio de Gobierno · Podmínky vstupu do Ekvádoru",
+   "supports": "Cestovní pas platný šest měsíců."
+  },
+  {
+   "label": "Gob.ec · Prodloužení pobytu cizinců",
+   "supports": "Turisté mohou pobývat až 90 dní v roce od prvního vstupu, s možností jednorázového prodloužení nejvýše o 90 dní."
+  },
+  {
+   "label": "WMO World Weather Information Service · Quito",
+   "supports": "Měsíční normály pro Quito: červenec 21,5 mm a 7 dní s deštěm, srpen 27,7 mm, duben 171,2 mm a 20 dní s deštěm."
+  },
+  {
+   "label": "Superintendencia de Bancos · Platby kartou",
+   "supports": "Cena při platbě kartou rovná ceně v hotovosti podle spotřebitelského zákona; provizi z karty nese obchodník."
+  },
+  {
+   "label": "UK FCDO · Cestovní doporučení pro Ekvádor",
+   "supports": "Doporučení necestovat do sedmi provincií Pobřežního regionu včetně Guayasu s výjimkou nezbytných cest, kromě tranzitu v odletové zóně letiště v Guayaquilu."
+  },
+  {
+   "label": "Registro Oficial · Páté dodatkové vydání č. 408",
+   "supports": "Dekret 532 prodlužuje výjimečný stav o 30 dní v provinciích El Oro, Esmeraldas, Guayas, Los Ríos, Manabí, Pichincha, Santa Elena a Santo Domingo de los Tsáchilas."
+  },
+  {
+   "label": "UK FCDO · Varování pro Ekvádor",
+   "supports": "Stav nouze vyhlášený 31. října po záplavách na Santa Cruz; uzavírky silnic a narušení dopravy na letiště Baltra."
+  },
+  {
+   "label": "Vláda Kanady · Cestovní doporučení pro Ekvádor",
+   "supports": "Vysoká míra opatrnosti v Ekvádoru, běžná bezpečnostní opatření na Galapágách; vyhýbat se místním a meziměstským veřejným autobusům; oficiální taxi s oranžovými značkami, renomované společnosti; bankomaty uvnitř banky nebo provozovny; přístup do Národního parku Cotopaxi může být bez upozornění omezen; čekání na evakuaci až 48 hodin, na ostrovech není letecká záchranná služba."
+  },
+  {
+   "label": "Day Tours Ecuador · Výlet do Otavala na celý den",
+   "supports": "USD 55 na osobu, 12hodinový skupinový výlet z Quita v úterý a v sobotu; trh v Otavalu, kráterové jezero Cuicocha a oběd v ceně. Vstup ke slunečním hodinám Quitsato USD 5, platí se v hotovosti, není v ceně."
+  },
+  {
+   "label": "Dacar Tours · Trasa Quito–Otavalo",
+   "supports": "Quito–Otavalo 110 km; soukromý transfer jedním směrem asi 2 h 30 min, celý den asi 10 hodin."
+  },
+  {
+   "label": "Ministerstvo cestovního ruchu · San Cristóbal",
+   "supports": "León Dormido, 148 metrů vysoký ostrůvek ze sopečného tufu rozpůlený mořským průlivem, který se využívá pro šnorchlování a potápění."
+  },
+  {
+   "label": "Ministerstvo životního prostředí · chráněná území vysočiny (Cotopaxi)",
+   "supports": "Návštěvní doba Národního parku Cotopaxi: Limpiopungo 08:00 až 15:00, sopka Cotopaxi 08:00 až 17:00."
+  },
+  {
+   "label": "KAYAK · Lety z Quita do Cuency",
+   "supports": "LATAM a Avianca bez přestupu mezi Quitem a Cuencou, asi 1 hodina."
   }
  ],
  "airport": {
-  "name": "Mezinárodní letiště Mariscal Sucre v Quitu"
+  "name": "Mezinárodní letiště Mariscal Sucre"
  },
  "photos": {
   "first-trip-ecuador-1": {
@@ -150,19 +337,19 @@
    "caption": "Kostel Virgen de Agua Santa v Baños."
   },
   "first-trip-ecuador-3": {
-   "alt": "Lidé a dobytek na trhu pod širým nebem pod kopci",
+   "alt": "Lidé a dobytek na tržišti pod širým nebem pod kopci",
    "caption": "Dobytčí trh v Otavalu."
   },
   "first-trip-ecuador-4": {
-   "alt": "Letadlo na odbavovací ploše za dvěma vlajkami na letišti Baltra",
+   "alt": "Letadlo na ploše za dvěma vlajkami na letišti Baltra",
    "caption": "Letiště Baltra v červnu 2008."
   }
  },
  "review": {
   "status": "published",
-  "translatedAt": "2026-11-30",
-  "translator": "Claude",
-  "reviewedAt": "2026-11-30",
-  "publishedAt": "2026-11-30"
+  "translatedAt": "2026-12-05",
+  "translator": "Claude Sonnet 5.5",
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-06"
  }
 }

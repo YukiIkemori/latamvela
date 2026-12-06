@@ -12,3 +12,27 @@ Remaining, in order:
 2. Run `translation_numbers.py` and `translation_qa.py short|register` per country.
 3. Independent fidelity precheck (skill latamvela-precheck-translation) and review (latamvela-review-translation).
 4. Mark reviewed then published; build + validate; draft PR, mark ready when green; merge only after Yuki confirms.
+
+---
+# Update 2026-12-06: finished, PR #83
+
+German retranslation done and published in 11 countries (210 guides). 9 overlays held back (checker misreads), new text in
+branch `claude/de-held-overlays`; `main`'s published version stays.
+
+## Acceptance sample (seed 7742, 150 long strings per country, drawn after the full fidelity review, read by agents that did not translate)
+
+| Country | Real errors / 150 | Booking-critical | Result |
+|---|---|---|---|
+| peru | 0 | 0 | PASS |
+| chile | 3 | 0 | PASS |
+| argentina | 2 | 0 | PASS |
+| brazil | 3 | 1 (operator "1001") | PASS |
+| colombia | 2 | 0 | PASS |
+| mexico | 2 | 1 (opening days dropped) | PASS |
+| costa-rica | 0 | 0 | PASS |
+| ecuador | 2 | 0 | PASS |
+| bolivia | 1 | 1 (night of Oruro stay) | PASS |
+| guatemala | 1 | 0 | PASS |
+| panama | 0 | 0 | PASS |
+
+Rule: at most 5 errors and at most 1 booking-critical per 150. All errors were fixed and the same wording grepped elsewhere.
