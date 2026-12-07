@@ -128,6 +128,13 @@ and marked reviewed and published. `translation_check` 0 errors for all 11 count
 (English-style number spellings such as "1, 392 km" or "Avenida 8 300 m" in a few source notes) are listed in the PR.
 Frozen copies in `content/_frozen/` are still used by the other 13 languages and stay.
 
+## 2026-12-07 Entry rules for the reader's own passport
+`site/entry-table.json` rows now carry `yours`: one line per language (11 countries x 14 languages) under each entry
+guide's answer, saying what the reader's own passports get (visa, length of stay), with sources and `checkedOn`. Facts come
+only from each row's official list; Brazil cites decree 12.864/2026 (EU and Swiss) and Brazil's MFA list (Norway);
+Guatemala's German and French lines cite their foreign ministries, the others point to Guatemala's list. Checked line by
+line by a separate agent. `readers.json` ministry `pages` now list the country-list URL for unverified countries.
+
 ## 2026-12-07 Frozen copies removed, gap fixes against AsiaVela
 All 14 languages now carry overlays of the current English for all 219 guides, so no translated page uses
 `content/_frozen/` any more: the 97 frozen guides and their route maps were deleted (Yuki, 7 December). The
