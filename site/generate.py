@@ -1943,6 +1943,8 @@ def article_page(lang, data, a):
         if a.get('pick') and k == min(a['pick']['section'], n - 1):
             parts.append(pick_box())
         parts.extend(figure(country, p, lang=lang) for p in slots.get(k, []))
+        if k == STAY_BOXES.get('solo', {}).get(country, {}).get('after', -1) and (box := solo_stays_box(lang, country, a)):   # women's solo travel guides
+            parts.append(box)
         if k == 0 and (box := first_nights_box(lang, country, a)):   # entry, first-trip, best-time, money and payment guides (stay-boxes.json)
             parts.append(box)
         if k == min(a.get('staySection', 0), n - 1) and a.get('hotelBases'):   # after the section about where to sleep; practical guides (entry, SIM, money...) carry no hotel box
@@ -2358,6 +2360,15 @@ def check_stay_boxes():
     for c, ref in STAY_BOXES['arrival'].items():
         if c in COUNTRIES and not guide_ok(ref):
             errors.append(f'arrival {c}: {ref} has no live hotel base')
+    for c, cfg in STAY_BOXES.get('solo', {}).items():
+        if c not in COUNTRIES:
+            continue
+        gs = cfg['guide'].split('/', 1)[1]
+        bases = [b for b in COUNTRIES[c]['bySlug'].get(gs, {}).get('hotelBases', []) if not b.get('officialBookingUrl')]
+        for pick in cfg['picks']:
+            b, _, h = pick.partition('.')
+            if int(b) >= len(bases) or (h and int(h) >= len(bases[int(b)].get('hotels', []))):
+                errors.append(f'solo {c}: no pick {pick} in {cfg["guide"]}')
     if errors:
         raise SystemExit('stay-boxes.json: ' + '; '.join(errors))
 
@@ -2412,6 +2423,44 @@ def first_nights_box(lang, country, a):
                           f'{e(u["hotelButton"])}{colon(lang)} {e(b["name"])} ↗', 'button', True, lang) for k, b in enumerate(bases[:2]))
     return (f'<aside class="booking-box" id="first-nights" data-pagefind-ignore><p class="kicker">{e(u["advertising"])} · Stay22</p><h2>{e(u["firstNightsTitle"])}</h2>'
             f'<p>{e(u["firstNightsText"].replace("{place}", place))} <a href="/{lang}/{ref}/">{e(place)} →</a></p>'
+            f'<div class="booking-actions">{buttons}</div></aside>')
+
+
+SOLO_RE = re.compile(r'^solo-female-travel-')
+
+
+def solo_picks(lang, country):
+    """(guide ref, place name, [(label, base dict)]) for the solo box of `country` in `lang`; None when not live."""
+    cfg = STAY_BOXES.get('solo', {}).get(country)
+    if not cfg:
+        return None
+    found = stay_bases(lang, cfg['guide'])
+    if not found:
+        return None
+    cd, gs = COUNTRIES[country], cfg['guide'].split('/', 1)[1]
+    bases = [b for b in cd['byLang'][lang][gs].get('hotelBases', []) if not b.get('officialBookingUrl')]
+    picks = []
+    for pick in cfg['picks']:
+        b, _, h = pick.partition('.')
+        base = bases[int(b)]
+        if h:
+            hotel = base['hotels'][int(h)]
+            picks.append((f'{hotel["name"]} · {base["name"]}', hotel))
+        else:
+            picks.append((base['name'], base))
+    return cfg['guide'], found[0], picks
+
+
+def solo_stays_box(lang, country, a):
+    """'Hotels for travelling alone' after the rooms section of a women's solo travel guide (Yuki, 29 November 2026):
+    the picks of stay-boxes.json 'solo' from the country's where-to-stay guide, each a Stay22 button."""
+    if not SOLO_RE.match(a['slug']) or not (found := solo_picks(lang, country)):
+        return ''
+    ref, place, picks = found
+    u = UI[lang]
+    buttons = ''.join(hotel_button(lang, country, a['slug'], b, k, f'{e(label)} ↗', placement='solo') for k, (label, b) in enumerate(picks))
+    return (f'<aside class="booking-box" id="solo-stays" data-pagefind-ignore><p class="kicker">{e(u["advertising"])} · Stay22</p><h2>{e(u["soloStaysTitle"])}</h2>'
+            f'<p>{e(u["soloStaysText"])} <a href="/{lang}/{ref}/">{e(place)} →</a></p>'
             f'<div class="booking-actions">{buttons}</div></aside>')
 
 

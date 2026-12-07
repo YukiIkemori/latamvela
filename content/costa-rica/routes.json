@@ -1,0 +1,35 @@
+{
+  "san-jose": [
+    "la-fortuna-and-arenal",
+    "monteverde",
+    "manuel-antonio",
+    "tortuguero",
+    "puerto-viejo-and-cahuita"
+  ],
+  "la-fortuna-and-arenal": [
+    "monteverde",
+    "san-jose"
+  ],
+  "monteverde": [
+    "la-fortuna-and-arenal",
+    "manuel-antonio"
+  ],
+  "manuel-antonio": [
+    "corcovado-and-drake-bay",
+    "monteverde",
+    "san-jose"
+  ],
+  "corcovado-and-drake-bay": [
+    "manuel-antonio",
+    "san-jose"
+  ],
+  "tortuguero": [
+    "puerto-viejo-and-cahuita",
+    "san-jose"
+  ],
+  "puerto-viejo-and-cahuita": [
+    "tortuguero",
+    "panama/bocas-del-toro",
+    "san-jose"
+  ]
+}

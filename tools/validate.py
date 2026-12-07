@@ -269,6 +269,12 @@ def check_articles():
                 err(f'{s}: {problem}')
             lon, lat = (a.get('coordinates') or [(x0 + x1) / 2, (y0 + y1) / 2])
             if not (x0 <= lon <= x1 and y0 <= lat <= y1): err(f'{s}: coordinates outside {suffix}')
+            # The theme hubs (site/themes.json) select destinations by stayProfile: an unknown value drops the guide
+            # from every hub, as 'area' did for 22 guides until 7 December 2026. 'beach' needs its own stayText.
+            if a.get('kind') == 'destination' and a.get('stayProfile', 'city') not in ('city', 'route', 'island', 'nature', 'heritage', 'beach'):
+                err(f'{s}: unknown stayProfile {a.get("stayProfile")!r}')
+            if a.get('stayProfile') == 'beach' and not a.get('stayText'):
+                err(f'{s}: stayProfile beach needs stayText (ui.json has no beach profile copy)')
             if a.get('offers') or a.get('tripNeeds') and any(t.get('need') != 'stay' for t in a['tripNeeds']):   # Stay22 only since 1 December 2026
                 err(f'{s}: Viator offers or non-Stay22 trip needs (affiliates are Stay22 only)')
             photos = a.get('photos', [])
