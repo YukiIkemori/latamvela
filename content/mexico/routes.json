@@ -1,0 +1,46 @@
+{
+  "mexico-city": [
+    "teotihuacan",
+    "puebla",
+    "oaxaca",
+    "merida"
+  ],
+  "teotihuacan": [
+    "mexico-city"
+  ],
+  "puebla": [
+    "mexico-city",
+    "oaxaca"
+  ],
+  "oaxaca": [
+    "mexico-city",
+    "puebla"
+  ],
+  "merida": [
+    "chichen-itza-and-valladolid",
+    "cancun"
+  ],
+  "chichen-itza-and-valladolid": [
+    "merida",
+    "cancun",
+    "tulum"
+  ],
+  "cancun": [
+    "playa-del-carmen",
+    "chichen-itza-and-valladolid",
+    "tulum"
+  ],
+  "playa-del-carmen": [
+    "tulum",
+    "cancun"
+  ],
+  "tulum": [
+    "bacalar",
+    "playa-del-carmen",
+    "chichen-itza-and-valladolid"
+  ],
+  "bacalar": [
+    "tulum",
+    "guatemala/flores-and-tikal"
+  ]
+}

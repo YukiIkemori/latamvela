@@ -1,0 +1,38 @@
+{
+  "bogota": [
+    "medellin",
+    "salento-and-cocora",
+    "cartagena"
+  ],
+  "medellin": [
+    "salento-and-cocora",
+    "cartagena",
+    "bogota"
+  ],
+  "salento-and-cocora": [
+    "medellin",
+    "bogota"
+  ],
+  "cartagena": [
+    "santa-marta",
+    "barranquilla",
+    "san-andres"
+  ],
+  "santa-marta": [
+    "tayrona",
+    "barranquilla",
+    "cartagena"
+  ],
+  "tayrona": [
+    "santa-marta",
+    "cartagena"
+  ],
+  "barranquilla": [
+    "cartagena",
+    "santa-marta"
+  ],
+  "san-andres": [
+    "cartagena",
+    "bogota"
+  ]
+}

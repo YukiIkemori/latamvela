@@ -1,5 +1,5 @@
 {
-  "_note": "Reader layer per site language (review item 6, 2 November 2026): passports, EU/EEA/Schengen status, main departure airport, home currency and the own foreign ministry's travel advice per destination. Unverified per-country pages link the ministry's country list. Totals are converted by the generator at one ECB reference rate. LatamVela (2026-11-29): the per-country ministry pages were emptied with MenaVela's countries; add each LatamVela country's page per ministry when its edition is written (an unverified one links the country list).",
+  "_note": "Reader layer per site language (review item 6, 2 November 2026): passports, EU/EEA/Schengen status, main departure airport, home currency and the own foreign ministry's travel advice per destination. Unverified per-country pages link the ministry's country list. Totals are converted by the generator at one ECB reference rate. LatamVela (2026-12-07): country pages opened for nl (11), sv (11), da (5; Denmark publishes no advice for the other six) and cs (6, from the ministry's own index); every other country and ministry is listed as unverified and links the ministry's country list (hu blocks automated reads, it is a script-only app, es/pt/pl/no/fi/ro not yet opened). de and fr come from official-sources.json.",
   "ecb": {
     "date": "2026-11-02",
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
@@ -126,8 +126,20 @@
         "name": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
         "list": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
         "pages": {},
-        "unverified": [],
-        "checkedOn": "2026-11-02"
+        "unverified": [
+          "peru",
+          "chile",
+          "argentina",
+          "brazil",
+          "colombia",
+          "mexico",
+          "costa-rica",
+          "ecuador",
+          "bolivia",
+          "guatemala",
+          "panama"
+        ],
+        "checkedOn": "2026-12-07"
       }
     },
     "it": {
@@ -148,8 +160,20 @@
         "name": "Ministero degli Affari Esteri e della Cooperazione Internazionale – Unità di Crisi (Viaggiare Sicuri)",
         "list": "https://www.viaggiaresicuri.it/find-country",
         "pages": {},
-        "unverified": [],
-        "checkedOn": "2026-11-02"
+        "unverified": [
+          "peru",
+          "chile",
+          "argentina",
+          "brazil",
+          "colombia",
+          "mexico",
+          "costa-rica",
+          "ecuador",
+          "bolivia",
+          "guatemala",
+          "panama"
+        ],
+        "checkedOn": "2026-12-07"
       }
     },
     "nl": {
@@ -175,9 +199,21 @@
       "ministry": {
         "name": "Ministerie van Buitenlandse Zaken",
         "list": "https://www.nederlandwereldwijd.nl/reisadvies",
-        "pages": {},
+        "pages": {
+          "peru": "https://www.nederlandwereldwijd.nl/reisadvies/peru",
+          "chile": "https://www.nederlandwereldwijd.nl/reisadvies/chili",
+          "argentina": "https://www.nederlandwereldwijd.nl/reisadvies/argentinie",
+          "brazil": "https://www.nederlandwereldwijd.nl/reisadvies/brazilie",
+          "colombia": "https://www.nederlandwereldwijd.nl/reisadvies/colombia",
+          "mexico": "https://www.nederlandwereldwijd.nl/reisadvies/mexico",
+          "costa-rica": "https://www.nederlandwereldwijd.nl/reisadvies/costa-rica",
+          "ecuador": "https://www.nederlandwereldwijd.nl/reisadvies/ecuador",
+          "bolivia": "https://www.nederlandwereldwijd.nl/reisadvies/bolivia",
+          "guatemala": "https://www.nederlandwereldwijd.nl/reisadvies/guatemala",
+          "panama": "https://www.nederlandwereldwijd.nl/reisadvies/panama"
+        },
         "unverified": [],
-        "checkedOn": "2026-11-02"
+        "checkedOn": "2026-12-07"
       }
     },
     "pl": {
@@ -198,8 +234,20 @@
         "name": "Ministerstwo Spraw Zagranicznych",
         "list": "https://odyseusz.gov.pl/",
         "pages": {},
-        "unverified": [],
-        "checkedOn": "2026-11-02"
+        "unverified": [
+          "peru",
+          "chile",
+          "argentina",
+          "brazil",
+          "colombia",
+          "mexico",
+          "costa-rica",
+          "ecuador",
+          "bolivia",
+          "guatemala",
+          "panama"
+        ],
+        "checkedOn": "2026-12-07"
       }
     },
     "pt": {
@@ -220,8 +268,20 @@
         "name": "Ministério dos Negócios Estrangeiros",
         "list": "https://portaldascomunidades.mne.gov.pt/pt/vai-viajar/conselhos-aos-viajantes",
         "pages": {},
-        "unverified": [],
-        "checkedOn": "2026-11-02"
+        "unverified": [
+          "peru",
+          "chile",
+          "argentina",
+          "brazil",
+          "colombia",
+          "mexico",
+          "costa-rica",
+          "ecuador",
+          "bolivia",
+          "guatemala",
+          "panama"
+        ],
+        "checkedOn": "2026-12-07"
       }
     },
     "sv": {
@@ -241,9 +301,21 @@
       "ministry": {
         "name": "Utrikesdepartementet",
         "list": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/",
-        "pages": {},
+        "pages": {
+          "peru": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/peru/reseinformation/",
+          "chile": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/chile/reseinformation/",
+          "argentina": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/argentina/reseinformation/",
+          "brazil": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/brasilien/reseinformation/",
+          "colombia": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/colombia/reseinformation/",
+          "mexico": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/mexiko/reseinformation/",
+          "costa-rica": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/costa-rica/reseinformation/",
+          "ecuador": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/ecuador/reseinformation/",
+          "bolivia": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/bolivia/reseinformation/",
+          "guatemala": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/guatemala/reseinformation/",
+          "panama": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/panama/reseinformation/"
+        },
         "unverified": [],
-        "checkedOn": "2026-11-02"
+        "checkedOn": "2026-12-07"
       }
     },
     "da": {
@@ -263,9 +335,22 @@
       "ministry": {
         "name": "Udenrigsministeriet",
         "list": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/",
-        "pages": {},
-        "unverified": [],
-        "checkedOn": "2026-11-02"
+        "pages": {
+          "peru": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/peru/",
+          "chile": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/chile/",
+          "brazil": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/brasilien/",
+          "colombia": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/colombia/",
+          "mexico": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/mexico/"
+        },
+        "unverified": [
+          "argentina",
+          "costa-rica",
+          "ecuador",
+          "bolivia",
+          "guatemala",
+          "panama"
+        ],
+        "checkedOn": "2026-12-07"
       }
     },
     "no": {
@@ -286,8 +371,20 @@
         "name": "Utenriksdepartementet",
         "list": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/id2413163/",
         "pages": {},
-        "unverified": [],
-        "checkedOn": "2026-11-02"
+        "unverified": [
+          "peru",
+          "chile",
+          "argentina",
+          "brazil",
+          "colombia",
+          "mexico",
+          "costa-rica",
+          "ecuador",
+          "bolivia",
+          "guatemala",
+          "panama"
+        ],
+        "checkedOn": "2026-12-07"
       }
     },
     "fi": {
@@ -308,8 +405,20 @@
         "name": "Ulkoministeriö",
         "list": "https://um.fi/matkustustiedotteet-a-o",
         "pages": {},
-        "unverified": [],
-        "checkedOn": "2026-11-02"
+        "unverified": [
+          "peru",
+          "chile",
+          "argentina",
+          "brazil",
+          "colombia",
+          "mexico",
+          "costa-rica",
+          "ecuador",
+          "bolivia",
+          "guatemala",
+          "panama"
+        ],
+        "checkedOn": "2026-12-07"
       }
     },
     "cs": {
@@ -328,10 +437,23 @@
       "currency": "CZK",
       "ministry": {
         "name": "Ministerstvo zahraničních věcí České republiky",
-        "list": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/asie/index.html",
-        "pages": {},
-        "unverified": [],
-        "checkedOn": "2026-11-02"
+        "list": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/index.html",
+        "pages": {
+          "peru": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/jizni_amerika/peru/cestovani/index.html",
+          "chile": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/jizni_amerika/chile/cestovani/index.html",
+          "mexico": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/severni_amerika/mexiko/cestovani/index.html",
+          "costa-rica": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/stredni_amerika/kostarika/cestovani/index.html",
+          "guatemala": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/stredni_amerika/guatemala/cestovani/index.html",
+          "panama": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/stredni_amerika/panama/cestovani/index.html"
+        },
+        "unverified": [
+          "argentina",
+          "brazil",
+          "colombia",
+          "ecuador",
+          "bolivia"
+        ],
+        "checkedOn": "2026-12-07"
       }
     },
     "hu": {
@@ -352,8 +474,20 @@
         "name": "Külügyminisztérium",
         "list": "https://konzinfo.mfa.gov.hu/utazasi-tanacsok-orszagonkent",
         "pages": {},
-        "unverified": [],
-        "checkedOn": "2026-11-02"
+        "unverified": [
+          "peru",
+          "chile",
+          "argentina",
+          "brazil",
+          "colombia",
+          "mexico",
+          "costa-rica",
+          "ecuador",
+          "bolivia",
+          "guatemala",
+          "panama"
+        ],
+        "checkedOn": "2026-12-07"
       }
     },
     "ro": {
@@ -374,8 +508,20 @@
         "name": "Ministerul Afacerilor Externe",
         "list": "https://www.mae.ro/travel-conditions/",
         "pages": {},
-        "unverified": [],
-        "checkedOn": "2026-11-02"
+        "unverified": [
+          "peru",
+          "chile",
+          "argentina",
+          "brazil",
+          "colombia",
+          "mexico",
+          "costa-rica",
+          "ecuador",
+          "bolivia",
+          "guatemala",
+          "panama"
+        ],
+        "checkedOn": "2026-12-07"
       }
     }
   },

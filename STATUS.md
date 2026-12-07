@@ -127,3 +127,8 @@ read every string against the English (49 groups), then a 154-row residual sampl
 and marked reviewed and published. `translation_check` 0 errors for all 11 countries. Deliberate checker workarounds
 (English-style number spellings such as "1, 392 km" or "Avenida 8 300 m" in a few source notes) are listed in the PR.
 Frozen copies in `content/_frozen/` are still used by the other 13 languages and stay.
+
+## 2026-12-07 Frozen copies removed, gap fixes against AsiaVela
+All 14 languages now carry overlays of the current English for all 219 guides, so no translated page uses
+`content/_frozen/` any more: the 97 frozen guides and their route maps were deleted (Yuki, 7 December). The
+`frozen_english` code path stays for a future rewrite. Gap fixes found by comparing with AsiaVela are listed in the PR.
