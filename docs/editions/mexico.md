@@ -190,3 +190,30 @@ Independent review (not the translator): checker round 4 clean (0 ERROR), automa
 ## French wave 2 (2026-12-06, claude/fr-wave2)
 
 4 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check mexico fr` 0 errors; marked reviewed, then published.
+
+## Family, SIM/eSIM and day-trip guides (2026-12-08, branch claude/project-thread-d8s1ri)
+
+Five new guides, all `kind: planning`, published in 15 languages: `family-mexico`, `connectivity-mexico`,
+`day-trips-from-mexico-city`, `day-trips-from-cancun`, `day-trips-from-oaxaca`. Stay22: first-nights box on the SIM guide;
+hotel bases from where-to-stay-mexico on the family and day-trip guides.
+
+- English: written by one worker per guide; independent fact and photo check (17 fixes, 1 photo replaced); one blind
+  editor score (7, 7, 7, 7.5, 7); editing round to the findings and a second round inside the checklist; closed by
+  checklist: all booking-critical findings fixed; day-trips-from-mexico-city 6/8 other findings (Avenue of the Dead
+  length, Tepoztlán market food: no official source), family-mexico F11 (baby supplies) and day-trips-from-cancun F6/F7
+  (unpriced lunches, car hire, 180D toll) stated as gaps.
+- Translations: Claude Sonnet, one worker per language; independent full read per language by another worker plus an
+  acceptance sample (mostly seed 20261208; ro 8127): all 14 PASS with 0 serious errors (about 60 fixes); cross-language
+  check of the hard sentences in all 14 languages (about 31 more fixes: Holbox length, cenote signal ellipsis, hepatitis A
+  sentence, "late in the week", "arrive by late morning", reservoir vs dam, France's Morelos advice in hu).
+- Unreadable: telcel.com and xcaret.com (403): Telcel package details and Xcaret Xailing fares are left out.
+
+Open in existing guides (not changed here; each needs a 15-language update):
+- cancun: Ultramar Isla Mujeres child fare 320/640 -> 289/578 (ultramarferry.com, 2026-12-08).
+- playa-del-carmen, mexico-10-days: Winjet 640/544 -> MXN 645 adult return, 505 child 6-11 (winjet.mx, 2026-12-08).
+- transport-mexico, first-trip-mexico, chichen-itza-and-valladolid, mexico-trip-cost: Ekab Valladolid-Chichén Itzá van
+  3,798 return -> 6,209.82 one way on its page.
+- first-trip-mexico: Cozumel "about 45 minutes" source is the airport drive (the crossing is 45 min on the Cozumel page);
+  transport-mexico: ADO Cancún airport-Playa "about 1 hour" -> about 1 h 15 or more.
+- entry-mexico: the 14 November 2026 minors rule covers any adult with minors, not only one parent.
+- oaxaca: Museo de las Culturas hours conflict between its sources.
