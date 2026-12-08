@@ -26,7 +26,7 @@
    "asOf": "2026-12-08",
    "paragraphs": [
     "**Claro** is the largest network, with 58.2% of Ecuador's active mobile lines in mid-2026, ahead of **Movistar** and the state-owned **CNT**. For a visitor, a Claro line is the simplest choice: Claro publishes its prepaid packages with prices and a passport route for foreigners, in Spanish and English, that you can finish at a counter or from your phone. Movistar and CNT sell prepaid lines and packages too, at their own shops.",
-    "A **data-only travel eSIM**, bought before departure from an international reseller such as Airalo, covers maps and messaging from the moment you land, but gives you no Ecuadorian number; Airalo's Ecuador plans run from 1 GB for 3 days at USD 5 to 20 GB for 30 days at USD 49, with 5 GB for 15 days at USD 23. **Roaming** on your home SIM keeps your number and needs no paperwork, but usually costs more than either; check your operator's Ecuador rate before you fly. If your phone takes two SIMs, keep your home SIM in one slot for bank messages and the Ecuadorian line in the other.",
+    "A **data-only travel eSIM**, bought before departure from an international reseller such as Airalo, covers maps and messaging from the moment you land, but gives you no Ecuadorian number; Airalo's fixed-data Ecuador plans run from 1 GB for 3 days at USD 5 to 20 GB for 30 days at USD 49, with 5 GB for 15 days at USD 23. **Roaming** on your home SIM keeps your number and needs no paperwork, but usually costs more than either; check your operator's Ecuador rate before you fly. If your phone takes two SIMs, keep your home SIM in one slot for bank messages and the Ecuadorian line in the other.",
     "Whichever you choose, you will use it most for **WhatsApp**, which drivers, guides and lodges use to confirm pick-ups and times, and for **ride-hailing**: Uber, DiDi and inDrive all work in Quito, and our [transport guide](ecuador/transport-ecuador) explains how to use them safely."
    ]
   },
@@ -134,7 +134,7 @@
   },
   {
    "q": "Does Claro prepaid balance expire?",
-   "a": "The recharge balance does not expire under Ecuador's rules. The packages you buy with it last a set number of days, from 3 to 30."
+   "a": "The recharge balance does not expire under Ecuador's rules. The packages you buy with it last a set time, from four hours to 30 days."
   }
  ],
  "airport": {
@@ -154,7 +154,7 @@
  "publishedAt": "2026-12-08",
  "modifiedAt": "2026-12-08",
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer, 2026-12-08 (family/day-trip/SIM batch). Pages read with tools/readpage.py on 2026-12-08: Claro Ecuador Claro Chip, Claro Chip activation with passport, eSIM Prepago, Mi Claro eSIM form, prepaid cards, prepaid rates/recharges, coverage; ARCOTEL monthly statistical report June 2026 (PDF, pdftotext); Government of Canada Ecuador travel advice; Apple eSIM support page.",
    "Unreachable: movistar.com.ec (proxy CONNECT 502; WebFetch DNS failure) and cnt.com.ec / cnt.gob.ec (connection reset; WebFetch 503). No Movistar or CNT plan, price or registration rule is given; the guide names them as the other two networks only. 'Movistar' for Otecel S.A. and 'state-owned CNT' for CNT EP rest on general knowledge, not on the ARCOTEL PDF, which uses the company names Conecel/Otecel/CNT; Conecel = Claro is supported by Claro's own eSIM form (CONECEL).",
@@ -165,8 +165,12 @@
    "Claro's passport page carries an expired promotion (2 GB for 7 days, valid until 15 January 2026) and the Claro Chip page a 24-hour 'up to 2 GB' offer; neither is used. The email activation address is Claro's own published operator address, not a private contact.",
    "Finish gate: article_check reports 'published without review.factCheckedOn' because factCheckedOn is left for the fact-check, as the brief asks. edition_lint warns on 'WhatsApp' in sources[0].supports (possible missing space): it is the product's own name.",
    "Editor round 1, 2026-12-08 (contract .work/review/ecuador/editor-connectivity-ecuador.md): (1) Claro prepaid packages read from claro.com.ec/.../prepago/paquetes/ as rendered by a headless Chrome (the page builds its list with its own script; no block involved; all three pages of the list read): table of five packages (3, 7, 10, 15, 30 days) with price incl. tax, data, minutes; seven-day Paquete 9 Gigas USD 3.50 is the second key price in the answer box; new source. Movistar (proxy CONNECT 502) and CNT (connection reset) still unreachable, so no Movistar package: one plain sentence says they sell prepaid at their own shops. (2) Airalo rechecked on airalo.com/ecuador-esim (rendered, USD, fixed data): 15-day 5 GB USD 23 confirmed, so ecuador-trip-cost/7-days/10-days stay correct; the page also lists Otecel as the network (not used). Note: the trip-cost source URL slug reads 'bacanet-30days-5gb' though the plan is 15 days; this guide cites the Ecuador store page. Travel eSIM named 'a 15-day Airalo eSIM' as trip-cost does; cost section rewritten as a 10-day table (Claro Chip + seven-day package USD 7.50 each, USD 15 for two; Airalo USD 23 each, USD 46 for two) with the pick: Claro line with a morning in town, eSIM for an evening arrival plus early Galápagos flight (what trip-cost budgets, about USD 50). (3) Where to buy: Claro's store list (claro.com.ec/personas/tiendas-claro/, 75 centres, rendered) gives CAC Quicentro Norte and CAC El Jardín (La Carolina), CAC Mall del Sol (Guayaquil), CAC Galápagos (Puerto Ayora, weekdays only) with hours; it lists none in the historic centre, in Puerto Baquerizo Moreno or at an airport (said plainly). The locator linked from Claro's passport page (r.miclaro.com.ec/clarocerca/) answers 404, so the activation bullet now points to the store list instead of the locator and its 999999999 tip (the tip stays in the passport-page source supports, as Claro states it). Evening-arrival sentence added as a bullet. (4) Signal: Ecoventura's own cruise FAQ (signal most days, out of range at Tower/Genovesa, Fernandina, western Isabela; photos wait for the port towns; guides use WhatsApp; Wi-Fi per yacht) is cited; two Ecoventura pages disagree on whether Origin's Wi-Fi is charged, so the guide only says Wi-Fi depends on the yacht. Amazon lodges and Cotopaxi/Quilotoa remain plain advice (no official coverage statement; Claro's map is interactive). (5) ARCOTEL: no Claro or ARCOTEL page says how the 'homologated handset' condition applies to a visitor's foreign phone (arcotel.gob.ec homologation page has only a list link; tucelularlegal.info renders 'Loading...'), so the phrase is dropped from the body, the FAQ and the Claro Chip source; 'unlocked' and the bands remain. (6) Voice: airport FAQ is now one plain sentence plus where to buy; the scratch-card 'offer prevails' line is gone (and from the source supports); market share is one clause (Claro 58.2%), Movistar/CNT shares and the mobile-internet split removed from text and source. (7) Uses: WhatsApp with drivers, guides and lodges, and Uber, DiDi and inDrive in Quito (Quito Turismo page, same wording as transport-ecuador; Cabify not named because no official page here lists it). Line life: Claro states no inactivity period for a prepaid line; one plain sentence says not to count on keeping the number a year later. Also: sections reordered (packages table second, a where-to-buy section, 'Packages and top-ups' became 'Topping up and keeping the line'); a Galápagos cruise signal FAQ added; description and cta updated. Finish gate: article_check only the expected factCheckedOn error; edition_lint 0 errors, warnings only on the product names WhatsApp and DiDi in supports.",
-   "Not set: review.factCheckedOn (left for the fact-check)."
-  ]
+   "Not set: review.factCheckedOn (left for the fact-check).",
+   "2026-12-08 English review (Claude, independent agents): blind score once (family 7.5, SIM 6.5, Quito 7.5, Cuenca 7.5), one editing pass to that list, independent fact-check of every guide (and of the round-1 additions), contract closed by checklist (no re-score); photo check done. Remaining gaps are stated in the text (unpublished taxi tariffs, Movistar/CNT sites unreachable, no official Mindo terminal)."
+  ],
+  "factCheckedOn": "2026-12-08",
+  "photosApprovedOn": "2026-12-08",
+  "offersCheckedOn": "2026-12-08"
  },
  "sources": [
   {
