@@ -666,7 +666,7 @@
  "publishedAt": "2026-12-08",
  "modifiedAt": "2026-12-08",
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Written 2026-12-08 (writer, family-mexico). Official pages read with tools/readpage.py, curl + pdftotext or WebFetch on 2026-12-08 unless a source carries an earlier checkedOn: those (INM FMMd FAQ, INEGI UMA, Uno TV taxi fares, El Atrio del Mayab menu images, eSIM Prepago, KAYAK Fives Downtown and Coral Beach, Chilango trajinera fare, INAH Chichén Itzá profile, Va-y-Ven R907, Cozumel sanitation page, SEMAR sargassum, WMO Mérida, ADO Zací page) are carried from the checks of transport-mexico, mexico-trip-cost, where-to-stay-mexico and chichen-itza-and-valladolid; WMO Mérida (31.3/36.1°C) and the ADO Zací page were reopened on 2026-12-08 and agree.",
    "Minors: the hotel rule rests on Ley General de Turismo art. 58 X Bis/X Ter (DOF 13-11-2026, in force 14-11-2026), read in the Chamber of Deputies consolidated text. The law says 'documentos oficiales' and names no document; the birth certificate, notarised consent and Spanish translations come from Germany (Auswärtiges Amt) and the UK FCDO. SRE consulate pages on the SAM form returned a Radware bot wall (not bypassed); the SAM rule rests on Canada's travel advice.",
@@ -677,8 +677,12 @@
    "Not priced: Papalote Museo del Niño (ticket site has no readable prices), Chapultepec Zoo (no official hours/price page readable; general entry not stated), Xcaret (price guide not readable; only the under-5 rule and hours), the Fives Downtown two-bedroom residence and Coral Beach family rates. Cozumel ferry crossing time not given: no Ultramar page states it (first-trip-mexico cites the Mexican Caribbean board for 45 minutes, but that page's 45 minutes is the airport drive).",
    "Source count 62, above the ~40 guideline: hotel, menu and fare pages for a family budget across three towns.",
    "URL check (edition_lint --urls, 2026-12-08): coralbeachcancunresort.com (family, kidz-club) and xcaret.com return 403 to the automated checker (bot protection); both were read on 2026-12-08 with readpage.py (Coral Beach) and WebFetch (Xcaret). nixtachilaquiles.com and elatriodelmayab.com also answer 403 to the checker in other guides; Nixta was read with readpage.py on 2026-12-08, El Atrio's menu images are carried from 2026-12-02.",
-   "Photos approved 2026-12-08: family-mexico-1 to -5 (Wikimedia Commons), each -800.webp opened and checked; Trajineras en Xochimilco, CDMX was already used elsewhere, so a single moored trajinera was chosen."
-  ]
+   "Photos approved 2026-12-08: family-mexico-1 to -5 (Wikimedia Commons), each -800.webp opened and checked; Trajineras en Xochimilco, CDMX was already used elsewhere, so a single moored trajinera was chosen.",
+   "Reviewer, 2026-12-08: independent fact and photo check (Claude, not the writer), one blind editor score, one editing round to its findings, closed by checklist (.work/review/mexico/checklist.md); Stay22 only, no offers. Pages still unreadable: telcel.com and xcaret.com (403), so Telcel package details and Xcaret Xailing fares are left out."
+  ],
+  "factCheckedOn": "2026-12-08",
+  "photosApprovedOn": "2026-12-08",
+  "offersCheckedOn": "2026-12-08"
  },
  "photos": [
   "family-mexico-1",
