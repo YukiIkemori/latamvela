@@ -249,3 +249,28 @@ Czech post-publish sample (2026-12-06, seed 88213, 150 rows from all 11 countrie
 ## French wave 2 (2026-12-06, claude/fr-wave2)
 
 2 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check chile fr` 0 errors; marked reviewed, then published.
+
+## Family, SIM/eSIM and day-trip guides (2026-12-08, branch claude/project-thread-bjjyft)
+
+Four new guides, published in 15 languages: `family-chile`, `connectivity-chile`, `day-trips-from-santiago`,
+`day-trips-from-puerto-varas` (all `kind: planning`).
+- Stay22: family and day-trip guides keep `hotelBases` with the same named hotels as `where-to-stay-chile`
+  (shared 11-country rule of 2026-12-08: edition_lint and `answer_booking_allowed` accept `family-` and `day-trips-`);
+  the SIM guide gets the generated first-nights box (`connectivity-` added to `FIRST_NIGHTS_RE`).
+- English: written by one agent per guide; independent fact-check by other agents (17 fixes); one blind editor
+  score as the contract (SIM 8, family 7, Santiago 7, Puerto Varas 6); one fix round; closed by checklist.
+  Every booking-critical item is fixed or stated in one sentence as unpublished. Open (no official figure online):
+  Transvip fares, child fares on LATAM/SKY/JetSMART/FlixBus, Entel's passport activation step (ayuda.entel.cl behind
+  Cloudflare), chip prices, bus fares to Isla Negra/Pomaire/Frutillar/Puerto Montt/Chiloé, El Yeso ticket and closure
+  months, Osorno volcano chairlift and transfer prices (volcanosorno.com unreachable), Puñihuil boat fare.
+- Translations: Claude Sonnet, one translator per language; a different agent read every string of each language
+  and drew a 150-row sample (seeds 81201-81214, de..ro in site order): 0 serious errors left in every language (pass);
+  cs/hu/ro also read once more for naturalness. Cross-language pass on 14 risky sentences (86 strings fixed; main
+  patterns: "in as little as" read as "only", midday read as dinner in da/no, "community boats", "drive yourself back"
+  read as "alone", cs "dvoulůžkový" for a double room). English clarified afterwards: ski-road hours and the
+  Concha y Toro ticket rule (both retranslated in 14 languages).
+- Found in older guides, not changed here: `puerto-varas-and-frutillar` gives the Vicente Pérez Rosales summer last
+  entry as 17:30 (Pases Parques now says 17:00); `chilean-wine-valleys` says Concha y Toro dates move "free with 24 hours'
+  notice" (the current FAQ has no 24-hour rule); `first-trip-chile` could link the SIM guide for the 30-day IMEI rule;
+  `san-pedro-de-atacama` does not say El Tatio refuses pregnant visitors; `where-to-stay-chile` Hostal Forestal
+  "from CLP 50,000" vs its rate CLP 25,000 per person.
