@@ -268,3 +268,24 @@ Independent review (not the translator): checker round 4 clean (0 ERROR), automa
 ## French wave 2 (2026-12-06, claude/fr-wave2)
 
 2 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check ecuador fr` 0 errors; marked reviewed, then published.
+
+## Family, SIM/eSIM and day-trip guides (2026-12-08, branch claude/project-thread-5et4uy)
+
+Four new practical guides, published in all 15 languages: `family-ecuador`, `connectivity-ecuador`,
+`day-trips-from-quito`, `day-trips-from-cuenca`. Stay22: family and day-trip guides carry `hotelBases` with the
+same named hotels as `where-to-stay-ecuador` (shared rule for the 11 countries: `edition_lint` and
+`answer_booking_allowed` accept `family-` and `day-trips-` slugs); the SIM guide gets the generated
+"rooms for your first nights" box (`FIRST_NIGHTS_RE` now includes `connectivity-`).
+
+- English: written by four independent writers, blind-scored once (family 7.5, SIM 6.5, Quito 7.5, Cuenca 7.5),
+  one editing pass to that list, independent fact-check of every guide and of the round-1 additions, closed by
+  checklist (no re-score). Open gaps stated in the text: Movistar/CNT sites unreachable (Claro only), no official
+  Mindo coach terminal, no published taxi tariffs (Quito; Cuenca minimum only), no official El Chorro de Girón
+  height. English issue for later: the Baltra Lobito bus child age is "under 11" on the park page and "under 12"
+  on Lobito's own page (guides follow the park).
+- Translations: Claude Sonnet, one worker per language; independent full fidelity read of all ~736 strings per
+  language (about 160 fixes in total, hu 29, no 25, da 21, fi 19); cross-language check of 13 risky sentences
+  (72-hour declaration window, one-way Papallacta car, Ruta Shuttle free cancellation, Quilotoa "one to three
+  nights", TelefériQo standard fares, directionless airport transfer, Galápagos cruise signal); residual sample
+  seed 8812, 150 long rows per language: serious errors sv 1, it 1, da 1, nl 1, pl 1, all others 0 (all PASS,
+  Yuki's rule 0-1). Overlays marked reviewed, then published.
