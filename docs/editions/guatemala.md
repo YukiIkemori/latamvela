@@ -257,3 +257,25 @@ The fi overlays held at `translated` (retranslated from the current English) wer
 ## Spanish (es) wave-2 overlays published, 2026-12-06 (branch claude/es-wave2)
 
 Independent review (not the translator): checker round 4 clean (0 ERROR), automated number/weekday/negation/qualifier parity over every string, plus a 170-row fidelity read across the 27 held overlays (1 minor fix: Bariloche Turisur age boundary "13 or over"; 0 booking-critical). Marked reviewed then published via `--mark`: antigua-guatemala, first-trip-guatemala, where-to-stay-guatemala.
+
+## Family, day-trip and SIM/eSIM guides · 8 December 2026 (stage `published`)
+
+Four new guides, published in all 15 languages in one PR: `family-guatemala`, `day-trips-from-antigua`,
+`day-trips-from-lake-atitlan`, `connectivity-guatemala` (Yuki's handover of 7 December, LatamVela item 4).
+Flores day trips stay in `flores-and-tikal` (Tikal and Yaxhá are its subject).
+
+- **Stay22:** family and day-trip guides carry `hotelBases` copied from `where-to-stay-guatemala` (same named
+  hotels: Antigua, Panajachel, San Pedro La Laguna, Chichicastenango, Flores island); the SIM guide gets the
+  generated first-nights box (`connectivity-` added to `FIRST_NIGHTS_RE`, shared rule for all eleven countries).
+- **English:** one writer per guide; one blind score each (family 7, Antigua 8, lake 7.5, SIM 7). The score lists
+  were the contract: an independent reviewer fact-checked every guide (about 300 claims, 5 wrong or unsupported
+  facts fixed, exchange rate unified to Banguat GTQ 7.64909 of 1 December) and fixed the lists in two rounds; a
+  fresh checker closed them by checklist (every booking-critical item fixed or stated as a plain gap). No re-score.
+- **Open (no official page readable):** Tigo prepaid packs (tigo.com.gt behind Cloudflare), which foreign cards
+  Claro's international top-up takes, a newer official Iximché fee than the 2022 list / 2023 AGN note, Sololá
+  market days (hotel directory only), Panajachel–Xela journey time, Fuentes Georginas fee.
+- **Translations (Claude Sonnet, one worker per language):** full fidelity read by a second worker per language,
+  then an acceptance sample by a third (150 long strings + 30 short items, seeds 92201–92214): 13 languages passed
+  first time (0–1 serious); Norwegian failed (5: "often crash" as breakdowns, "over 7 days" validity, the Fuego
+  ridge clause), was read again in full and passed on seed 92218. Cross-language fixes: "book by the day before"
+  (= at the latest), plan validity "over N days", the San Juan Bautista operator's boats, the Fuego-ridge clause.
