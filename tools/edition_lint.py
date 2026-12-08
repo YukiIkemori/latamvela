@@ -191,8 +191,7 @@ def main():
         for where, ts in per_section.items():
             for t in sorted({t for t in ts if ts.count(t) > 1}):
                 report('WARN', slug, f'{where}: {t} is linked {ts.count(t)} times in one section: link it once')
-        # 5a. practical guides carry no hotel or food box (english-edition-rules.md section 9); family and day-trip guides
-        # keep a hotel box of named hotels from the stay or trip-cost guides (Yuki, 8 December 2026: Stay22 in every new guide);
+        # 5a. practical guides carry no hotel or food box (english-edition-rules.md section 9);
         # an error from Sri Lanka, Nepal and India on, a warning on the older editions until they are cleaned
         if a.get('kind') == 'planning':
             level = 'WARN' if country in PRACTICAL_BOX_LEGACY else 'ERROR'
