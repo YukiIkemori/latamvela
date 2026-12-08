@@ -228,3 +228,28 @@ Independent review (not the translator): checker round 4 clean (0 ERROR), automa
 ## French wave 2 (2026-12-06, claude/fr-wave2)
 
 3 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check costa-rica fr` 0 errors; marked reviewed, then published.
+
+## New guides: family, SIM/eSIM and day trips (2026-12-08, published in 15 languages)
+
+Four new `planning` guides (Yuki, 8 December 2026, handover item 4): `family-costa-rica`, `connectivity-costa-rica`,
+`day-trips-from-san-jose`, `day-trips-from-la-fortuna`. Stay22: family and day-trip guides carry `hotelBases` copied
+from `where-to-stay-costa-rica` (same real hotels); the SIM guide gets the generated first-nights box (shared rule for
+all eleven countries: `FIRST_NIGHTS_RE` + `connectivity`, lint and `answer_booking_allowed` allow `family-`/`day-trips-`).
+
+- English: written by four writers; independent fact-check (32 fixes, Decree 38239-MOPT for car seats); one blind score
+  (7.0-7.5); two editing rounds to that list; closed by checklist. Open after two rounds: Braulio Carrillo aerial tram
+  not covered (operator 403); Poás and Carara non-resident fees and Poás bus times from Alajuela not published;
+  Caño Negro drive time and boat hire not published; Kölbi prices (kolbi.cr TLS); Tenorio staircase status (sinac.go.cr
+  TLS); physical SIM card price not published.
+- Clashes with older guides, not changed (their translations are published): `la-fortuna-and-arenal` gives the
+  Río Celeste waterfall as about 18 m (ICT Northern Plains guide p.27: about 30 m); Saily prices US$18/26/36 in
+  trip-cost and the 7/10-day itineraries (Saily shows US$18.99/26.99/36.99 on 8 December); `san-jose` Poás hours
+  (ICT pages say 15:30 and 16:00) and Jacó bus terminal (now Terminal Atlántico Norte); the itineraries could link
+  Río Celeste to `day-trips-from-la-fortuna`.
+- Translations: Claude Sonnet, one worker per language; full fidelity read by a different Sonnet worker per language
+  (about 25 meaning fixes, none booking-critical); cross-language check of the error sentences (quad bikes "ride",
+  "know how to swim", age boundaries, "weekdays" = Monday-Friday in it/pl/no/fi/sv/de/es, "tropical gar", "lodge");
+  acceptance sample 150 rows per language, seed 80812: 0 real errors in 13 languages; it failed on one systematic
+  error ("giorni feriali"), fixed, resampled with seed 41093: 0 real errors. All overlays marked reviewed, then published.
+- Seen outside scope: pl "dni robocze" in other Costa Rica overlays (entry, first-trip, food, money, transport,
+  san-jose); cs "lanovky" for ziplines in monteverde.
