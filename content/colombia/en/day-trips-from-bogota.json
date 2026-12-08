@@ -411,7 +411,7 @@
  "publishedAt": "2026-12-08",
  "modifiedAt": "2026-12-08",
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Draft 2026-12-08 (writer; Colombia family/SIM/day-trips batch). No factCheckedOn by design, so article_check prints its one expected error ('published without review.factCheckedOn') until the reviewer sets it. Blind-score loop not run, per the writer brief; reread against rules sections 14 and 15 instead.",
    "Guatavita fees and hours: the CAR's own parks site (parques.car.gov.co) was unreachable from this environment (proxy 502 / DNS), aulasambientales.car.gov.co failed TLS verification, and www.car.gov.co is a script-rendered app with no readable text. The 2026 fees (foreign adult COP 31,000, foreign 62+ COP 15,000), hours and the closure on the first working day come from Colparques, a park directory that labels them 2026 reference values; Noticias Caracol's undated article gives COP 27,000 (older). The Colparques page also says entries 08:30–16:00 in one line and 09:00–16:00 in another; the text uses 09:00–16:00. The cash-only rule (El Dorado Radio, now 404) is left out. Reviewer: confirm on parques.car.gov.co.",
@@ -424,8 +424,12 @@
    "Hotel box: Usaquén and La Candelaria copied from where-to-stay-colombia (name, address, band, rate wording and date unchanged; notes rewritten for this guide). Usaquén first because the train and the northern buses leave from that side; staySection 0.",
    "Sources reused from the bogota guide were reread on 2026-12-08 (cathedral tariffs, Turistren, TransMilenio fare, TuLlave, Noticias Caracol fares, France, ProColombia Bogotá, Gold Museum, M86 route).",
    "edition_lint warnings 'may be missing spaces' on sources 6, 7, 11, 15 and 16 are the official names TransMilenio and WhatsApp, kept as written.",
-   "Editor round 1 (2026-12-08, blind-score findings F1-F8): Zipaquirá and Suesca buses now from Transportes Alianza's own routes, fares and Directo pages (Suesca leaves the Terminal del Norte, not the Portal del Norte: TransMilenio has let only Chía, Cajicá and Zipaquirá routes into the Portal since July 2019); Alianza's Zipaquirá fare is COP 11,500 against Noticias Caracol's COP 10,500, so the text gives the range. Guatavita walk frequency, cash only, no food and no car park from Bogotá city hall's 1 January 2026 page built on CAR information. Still open: the last Guatavita walk start, and the Guatavita town-to-lake minibus times, taxi fare and distance from town (no official page; Colparques gives only the 8 km lake road from its turn-off). Chicaque: the park's Mondoñedo route avoids Soacha; the park gives no driving time for it. Lunch dishes from ProColombia (Bogotá, Villa de Leyva); Zipaquirá restaurants from the cathedral's partner list."
-  ]
+   "Editor round 1 (2026-12-08, blind-score findings F1-F8): Zipaquirá and Suesca buses now from Transportes Alianza's own routes, fares and Directo pages (Suesca leaves the Terminal del Norte, not the Portal del Norte: TransMilenio has let only Chía, Cajicá and Zipaquirá routes into the Portal since July 2019); Alianza's Zipaquirá fare is COP 11,500 against Noticias Caracol's COP 10,500, so the text gives the range. Guatavita walk frequency, cash only, no food and no car park from Bogotá city hall's 1 January 2026 page built on CAR information. Still open: the last Guatavita walk start, and the Guatavita town-to-lake minibus times, taxi fare and distance from town (no official page; Colparques gives only the 8 km lake road from its turn-off). Chicaque: the park's Mondoñedo route avoids Soacha; the park gives no driving time for it. Lunch dishes from ProColombia (Bogotá, Villa de Leyva); Zipaquirá restaurants from the cathedral's partner list.",
+   "Independent review 2026-12-08: fact check against official pages (fix logs in the edition log), photo check, one blind score whose findings were fixed in one editing round plus one sentence in round 2, closed by checklist (docs/editions/colombia.md). Open gaps are stated in the text where no official page exists or the page was blocked."
+  ],
+  "factCheckedOn": "2026-12-08",
+  "photosApprovedOn": "2026-12-08",
+  "offersCheckedOn": "2026-12-08"
  },
  "photos": [
   "day-trips-from-bogota-1",

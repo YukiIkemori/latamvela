@@ -491,7 +491,7 @@
  "publishedAt": "2026-12-08",
  "modifiedAt": "2026-12-08",
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Draft 2026-12-08 (Colombia family/SIM/day-trip batch). No factCheckedOn by design; article_check reports 'published without review.factCheckedOn' until the reviewer sets it. No blind-score loop run (the reviewer scores once).",
    "Pier fee COP 18,000 from Corpoturismo's own circular of 23 December 2025 (PDF image, read visually) and its FAQ PDF (gates 07:00, ticket desks, flag colours). Flamante's pages independently state 'No incluye tasa portuaria (18.000 COP)'. The official name is 'tarifa de uso de muelle'; cartagena.json and colombia-10-days.json call it 'the port's departure tax' without an amount.",
@@ -504,8 +504,12 @@
    "Mompox road time: ProColombia's page gives both 'five hours' and 'about six hours'; the guide writes five to six hours.",
    "Palenque safety: France's advice says most Bolívar tourist sites from Palenque to Mompox are reached by road from Cartagena; France and the UK advise against southern Bolívar, which does not include Mahates. Consistent with health-and-safety-colombia.",
    "Photos: 5 approved (Rosario Islands aerial, public domain, Government of Colombia; Playa Blanca aerial; Totumo; Palenque statue; San Fernando fort). The Palenque statue's identity as the Benkos Biohó monument is not stated on Commons; the caption does not name it.",
-   "Round 1 (2026-12-08): no official taxi fare to Playa Blanca could be read (the city's 2026 taxi tariff decree page is behind Cloudflare); no public bus option documented. Oceanario, Playa Blanca boat and private-car prices rest on one operator's undated pages (Cartagena de Indias Travel). Insurance price now from Positiva's own product page (COP 8,800), superseding the earlier news-only note; park + pier ticket (COP 31,500) from Corpoturismo's online shop catalogue."
-  ]
+   "Round 1 (2026-12-08): no official taxi fare to Playa Blanca could be read (the city's 2026 taxi tariff decree page is behind Cloudflare); no public bus option documented. Oceanario, Playa Blanca boat and private-car prices rest on one operator's undated pages (Cartagena de Indias Travel). Insurance price now from Positiva's own product page (COP 8,800), superseding the earlier news-only note; park + pier ticket (COP 31,500) from Corpoturismo's online shop catalogue.",
+   "Independent review 2026-12-08: fact check against official pages (fix logs in the edition log), photo check, one blind score whose findings were fixed in one editing round plus one sentence in round 2, closed by checklist (docs/editions/colombia.md). Open gaps are stated in the text where no official page exists or the page was blocked."
+  ],
+  "factCheckedOn": "2026-12-08",
+  "photosApprovedOn": "2026-12-08",
+  "offersCheckedOn": "2026-12-08"
  },
  "photos": [
   "day-trips-from-cartagena-1",

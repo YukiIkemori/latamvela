@@ -128,7 +128,7 @@
  "publishedAt": "2026-12-08",
  "modifiedAt": "2026-12-08",
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer, 2026-12-08 (new guide). Read with tools/readpage.py or pdftotext on 2026-12-08: Claro December 2026 prepaid terms (general packages; Todo Incluido sin adicionales), Claro prepaid page and its FAQ JSON in the page HTML, Claro eSIM (sim-virtual) page, Claro coverage page, Claro December CAV hours communiqué, Tigo online prepaid eSIM page (compras.tigo.com.co), Tigo November 2026 prepaid PDF and general prepaid conditions PDF (tigocloud), movistar.com.co home page, CRC Data Flash Q1 2026, CRC Resolución 5050 compiled text (normograma.crcom.gov.co), MinTIC IMEI FAQ, Auswärtiges Amt Kolumbien (Stand 8 Dec 2026), travel.gc.ca Colombia.",
    "Blocked: www.tigo.com.co answers a Cloudflare block page (no December prepaid list, no store locator, no coverage map read); Tigo's physical-SIM packages are therefore given in the past tense from the November 2026 PDF valid to 30 November, plus a pointer to tigo.com.co. prepago.movistar.co has an expired TLS certificate (not bypassed). eldorado.aero is behind a Radware bot wall, so no claim about shops or Wi-Fi at the airport; the 'no airport CAV' sentence rests on Claro's December CAV list only (Tigo's store list could not be read). wom.co did not connect (proxy 502) and supersociedades.gov.co reset the connection: WOM is named only as a network operator from the CRC Data Flash; its restructuring is not mentioned.",
@@ -138,8 +138,12 @@
    "Cross-guide: first-trip-colombia and colombia-trip-cost quote Tigo's ten-day 3.5 GB package at COP 15,000 'under its November 2026 terms'; those terms ended 30 November. Claro's December 10-day Todo Incluido is 3.5 GB for COP 14,000 (portal-only). Coordinator may align those guides with this one. Movistar is now Tigo (movistar.com.co); no other Colombia guide names Movistar.",
    "edition_lint: 0 errors; remaining warnings are 'WhatsApp' in supports lines (product name). --urls: no failures for this guide's sources. article_check: only 'published without review.factCheckedOn', left for the fact-check.",
    "Photos: connectivity-colombia-1 Claro CAV Restrepo, Bogotá (hero, bright street view); -2 Claro CAV Plaza Imperial, Bogotá (interior); -3 Tigo store, C.C. Mercurio, Soacha (older photo with a promo poster); -4 Tayrona bay; -5 Cocora Valley in mist. Commons categories not re-read (API 429); locations rest on file titles and descriptions.",
-   "Editor round 1, 2026-12-08: blind-score findings F1-F8 addressed (see .work/round1-connectivity-colombia.md). Read now: Claro Portal de pagos page (payment methods), Claro Todo Incluido sin adicionales PDF (portal-only channel), Claro Bienvenida/kit PDF and general terms (no single-SIM price), Tigo eSIM page HTML and JS bundle (no payment or before-arrival statement), Tigo November PDF (simcard sale). Tigo November physical-SIM prices removed (expired). tigo.com.co still Cloudflare: no Tigo store list, December prices or coverage map."
-  ]
+   "Editor round 1, 2026-12-08: blind-score findings F1-F8 addressed (see .work/round1-connectivity-colombia.md). Read now: Claro Portal de pagos page (payment methods), Claro Todo Incluido sin adicionales PDF (portal-only channel), Claro Bienvenida/kit PDF and general terms (no single-SIM price), Tigo eSIM page HTML and JS bundle (no payment or before-arrival statement), Tigo November PDF (simcard sale). Tigo November physical-SIM prices removed (expired). tigo.com.co still Cloudflare: no Tigo store list, December prices or coverage map.",
+   "Independent review 2026-12-08: fact check against official pages (fix logs in the edition log), photo check, one blind score whose findings were fixed in one editing round plus one sentence in round 2, closed by checklist (docs/editions/colombia.md). Open gaps are stated in the text where no official page exists or the page was blocked."
+  ],
+  "factCheckedOn": "2026-12-08",
+  "photosApprovedOn": "2026-12-08",
+  "offersCheckedOn": "2026-12-08"
  },
  "sources": [
   {
