@@ -150,7 +150,7 @@
  "publishedAt": "2026-12-08",
  "modifiedAt": "2026-12-08",
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "notes": [
    "Writer, 2026-12-08 (new guide). Pages read with tools/readpage.py on 2026-12-08: Claro prepago, eSIM and store list; Liberty Prepago Ultra, Packs, eSIM, SUTEL registration and About us; SUTEL press release on prepaid registration, 2025 mobile-quality infographic and report (PDF, pdftotext), Zii list and Programme 4; Guanacaste Airport shops and Wi-Fi; ICT tips; BCCR SINPE Móvil; Saily; Apple; Picolina Tours.",
    "Claro's pack prices are rendered by the prepaid page's own plan widget, which loads them from Claro's public endpoint api-prod-cr.prod.clarodigital.net (CR_MS_FE_PLANES_DESTACADOS, family SMO, type PAQ); the values were read from that response (the same request the page makes), not from static HTML. The source line cites the page.",
