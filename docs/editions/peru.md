@@ -274,3 +274,5 @@ Open items (other guides, not edited here):
   to about 26 December 2026) lapses or is extended.
 - `machu-picchu`: CONSETTUR bus hours 05:30-15:30 vs PeruRail's planning page (every 20 minutes 05:00-22:00); 2027 tickets on sale from
   15 December 2026 up to 365 days ahead (not yet in `machu-picchu` / `first-trip-peru`).
+- Codex review on PR #126 (fixed before merge): `day-trips-from-cusco` no longer offers Palccoyo (4,900 m) to readers still feeling the altitude,
+  and the ticket advice counts circuits (Sacred Valley + Maras/Moray within two days = one Circuit III, S/70). Five strings updated in 14 languages.
