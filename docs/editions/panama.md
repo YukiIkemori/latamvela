@@ -1,5 +1,33 @@
 # Panama edition log
 
+## Family, day-trip and SIM/eSIM guides — 8 December 2026 (stage `english-reviewed`, PAUSED by Yuki)
+
+**Paused on 2026-12-08 at Yuki's request (all threads stopped). Nothing merged; no PR opened yet.**
+Branch `claude/project-thread-276w0k` (from `main` at `5230b58`).
+
+Three new English guides (kind `planning`): `family-panama`, `day-trips-from-panama-city`, `connectivity-panama`.
+Written by one worker each, then independently reviewed by a different worker each (fact check, photo check, one
+blind score with `briefs/editor.md`, edits to that list, closed by checklist; no re-score).
+Review fields set (`factCheckedOn` etc. 2026-12-08) but `review.status` and registry status are still `drafted`
+on purpose: Panama is public, so English is flipped to `published` only together with the 14 overlays.
+
+Shared code change on this branch (same lines proposed to all 11 country threads so merges do not conflict):
+`FIRST_NIGHTS_RE` gains `connectivity`; `answer_booking_allowed` and edition_lint 5a allow hotel boxes on
+`family-` and `day-trips-` guides (hotels copied from `where-to-stay-panama`).
+
+| Guide | Blind score | Contract | Open items |
+| --- | --- | --- | --- |
+| family-panama | 7.5 | 5/5 critical, 7/8 other | no Pacific beach/Taboga/Gamboa family option; Punta Culebra out (stri.si.edu blocked); no child rates for Guna Yala/Bocas boats; Miraflores photo licence re-check |
+| day-trips-from-panama-city | 7.5 | 6/6 critical, 5/8 other | no Soberanía fee or El Valle/Portobelo bus fares published; lunch outside totals; one tour operator only; Canal Railway and Pacific beach day missing; UNESCO 403 |
+| connectivity-panama | 7.0 (scored by the reviewer itself, no fresh worker available) | 4/4 critical, 4/6 other | Tigo prices from La Estrella de Panamá 28 Apr 2026 (tigo.com.pa 403); SIM card price unpublished; no coverage maps for Bocas/Boquete |
+
+**Next steps to resume:** (1) build+validate, commit; (2) translate the three guides into the 14 languages
+(skill `latamvela-translate`, one Sonnet worker per language), then `translation_numbers.py` (only these
+slugs' lines) and `translation_check.py`; (3) independent check per `10-translation-check-prompt.md`
+(about 150 sampled sentences per language, known traps: one-way/return, "within 24 h" vs "24 h before",
+pl lodża, sv middagstid, "the night of"); (4) set English and all overlays to `published`, registry
+`published`; (5) merge `main` in, open the PR (draft, then ready), CI, merge, check the live pages.
+
 ## Translation review — 30 November 2026 (stage `translation-reviewed`)
 
 **Status: all 14 languages reviewed** (de fr it es sv nl da no fi pl pt cs hu ro), 18 overlays each, every overlay `review.status: reviewed` (252). `liveLanguages` stays `["en"]`: translated pages are built noindex until Yuki adds the languages. Branch `claude/project-thread-h3c7h5` (the #57 translation commits plus the review fixes).
