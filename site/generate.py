@@ -1575,7 +1575,7 @@ def official_box(lang, country, a):
 def answer_booking_allowed(a):
     """Rules section 9: one disclosed booking button after the answer box, in destination, stay, itinerary and trip-cost guides."""
     slug = a['slug']
-    return a.get('kind') != 'planning' or slug.startswith('where-to-stay') or slug.endswith('-trip-cost')
+    return a.get('kind') != 'planning' or slug.startswith(('where-to-stay', 'family-', 'day-trips-')) or slug.endswith('-trip-cost')
 
 
 def first_base(a):
@@ -2320,7 +2320,7 @@ def event_jsonld(lang, r, url):
 # ---------------------------------------------------------------- generated stay boxes (site/stay-boxes.json)
 
 CAL_ROWS = {r['id']: r for r in CAL['rows']}
-FIRST_NIGHTS_RE = re.compile(r'^((entry|first-trip|best-time|money|payments|solo-female-travel)-|.*-payments$)')   # money and payment guides too (Yuki, 8 November 2026: monetisation sweep); solo female travel guides too (Yuki, 29 November 2026)
+FIRST_NIGHTS_RE = re.compile(r'^((entry|first-trip|best-time|money|payments|solo-female-travel|connectivity)-|.*-payments$)')   # money and payment guides too (Yuki, 8 November 2026: monetisation sweep); solo female travel guides too (Yuki, 29 November 2026)
 
 
 def stay_held(country, slug):
