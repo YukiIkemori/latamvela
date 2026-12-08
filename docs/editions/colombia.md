@@ -313,3 +313,13 @@ Five new planning guides, English plus 14 languages, published together: `family
   `first-trip-colombia`, `colombia-7-days`, `colombia-trip-cost` (Tigo 3.5 GB COP 15,000 terms ended 30 November 2026),
   `bogota`/`transport-colombia` (Guatavita buses leave from the Terminal del Norte), `health-and-safety-colombia`
   (Canada's Antioquia line; Germany advice date; MinSalud lists San Andrés as high risk for yellow fever).
+
+### Paused 8 December 2026 (Yuki asked all threads to stop) · how to resume
+
+- Branch `claude/project-thread-rqt4to`, draft PR #124 (not marked ready, not merged). main was merged in at 910a2b2.
+- Done: English written, reviewed and closed by checklist; 14 languages translated, checked (all pass) and marked
+  `published`; registry entries `published`. Local build passed after the main merge; `validate.py` passed before the
+  main merge (3831 pages) but its run after the merge was stopped unfinished.
+- Next: merge the latest main again, run `cd site && python3 generate.py --origin https://latamvela.com && python3
+  ../tools/validate.py --origin https://latamvela.com` and the unit tests, push, mark PR #124 ready (starts the one CI run),
+  merge when green, then check the five guides live in en and a few other languages (Stay22 boxes present).
