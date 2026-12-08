@@ -287,3 +287,39 @@ Czech (cs) was retranslated from the current wave 1-3 English, read in full agai
 ## Hungarian (hu) held overlays, 2026-12-06
 
 1 Hungarian overlays of the current English (colombia-trip-cost) were read by an independent reviewer (not the translator): all `translation_check` ERROR-free, warnings triaged against the English, plus a 80-row fidelity sample over the held guides (0 real errors). Marked reviewed and published (one Bacalar Sailing Colibrí price phrase reworded).
+
+## Family, SIM/eSIM and day-trip guides · 8 December 2026
+
+Five new planning guides, English plus 14 languages, published together: `family-colombia`, `connectivity-colombia`,
+`day-trips-from-bogota`, `day-trips-from-medellin`, `day-trips-from-cartagena` (branch `claude/project-thread-rqt4to`).
+
+- **Stay22:** family and day-trip guides carry `hotelBases` copied from `where-to-stay-colombia` (Usaquén, El Poblado,
+  Getsemaní; La Candelaria + Usaquén; El Poblado + Laureles; Walled city + Getsemaní). The SIM guide gets the generated
+  first-nights box (`connectivity` added to `FIRST_NIGHTS_RE`; shared rule for all eleven countries, 8 December 2026).
+- **English:** written by five separate writers; independent fact check (34 fixes: Villa de Leyva return coaches, Chicaque
+  13:00 entry limit, yellow-fever rule per Resolution 691/2025, Maloka 9-11 December closures, Claro roaming, pier fee
+  COP 18,000); one blind score (family 7.5, SIM 7, Bogotá 8, Medellín 7.5, Cartagena 7.5; 39 findings) as the contract;
+  one editing round plus one sentence; closed by checklist (all five pass).
+- **Open gaps stated in the text:** Parque Explora prices (Cloudflare), Tigo December prices and store list
+  (tigo.com.co behind Cloudflare), Guatavita fee/hours only from Colparques (CAR site unreachable), Guatapé boat price,
+  last buses back from Santa Fe de Antioquia and Jericó, Playa Blanca taxi fare.
+- **Translations:** Claude Sonnet, one translator per language; independent full fidelity read per language and an
+  acceptance sample of 150 rows (110 long + 40 short): every language 0 serious errors (seeds: de 7123, fr 7413,
+  it 7311, es 7042, sv 7342, nl 7042, da 7417, no 7042, fi 7042, pl 7311, pt 7137, cs 7451, hu 7421, ro 7451).
+  Cross-language pass over the watch-list: 67 fixes (deadlines "by 15:00/16:00" as at the latest, "Canada's entry
+  charge" as the charge for Canadians, hu round trip for "each way", fi Cívica card cost).
+- **Other guides to fix later (not changed here, translations would go stale):** `medellin` (Sotrasanvicente to Guatapé
+  now COP 25,000), `cartagena`, `colombia-10-days`, `transport-colombia` (La Bodeguita charge is the COP 18,000 pier fee),
+  `first-trip-colombia`, `colombia-7-days`, `colombia-trip-cost` (Tigo 3.5 GB COP 15,000 terms ended 30 November 2026),
+  `bogota`/`transport-colombia` (Guatavita buses leave from the Terminal del Norte), `health-and-safety-colombia`
+  (Canada's Antioquia line; Germany advice date; MinSalud lists San Andrés as high risk for yellow fever).
+
+### Paused 8 December 2026 (Yuki asked all threads to stop) · how to resume
+
+- Branch `claude/project-thread-rqt4to`, draft PR #124 (not marked ready, not merged). main was merged in at 910a2b2.
+- Done: English written, reviewed and closed by checklist; 14 languages translated, checked (all pass) and marked
+  `published`; registry entries `published`. Local build passed after the main merge; `validate.py` passed before the
+  main merge (3831 pages) but its run after the merge was stopped unfinished.
+- Next: merge the latest main again, run `cd site && python3 generate.py --origin https://latamvela.com && python3
+  ../tools/validate.py --origin https://latamvela.com` and the unit tests, push, mark PR #124 ready (starts the one CI run),
+  merge when green, then check the five guides live in en and a few other languages (Stay22 boxes present).
