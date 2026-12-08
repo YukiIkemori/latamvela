@@ -191,11 +191,12 @@ def main():
         for where, ts in per_section.items():
             for t in sorted({t for t in ts if ts.count(t) > 1}):
                 report('WARN', slug, f'{where}: {t} is linked {ts.count(t)} times in one section: link it once')
-        # 5a. practical guides carry no hotel or food box (english-edition-rules.md section 9);
+        # 5a. practical guides carry no hotel or food box (english-edition-rules.md section 9); family and day-trip guides
+        # keep a hotel box of named hotels from the stay or trip-cost guides (Yuki, 8 December 2026: Stay22 in every new guide);
         # an error from Sri Lanka, Nepal and India on, a warning on the older editions until they are cleaned
         if a.get('kind') == 'planning':
             level = 'WARN' if country in PRACTICAL_BOX_LEGACY else 'ERROR'
-            if a.get('hotelBases') and 'stay' not in slug and 'ryokan' not in slug and not slug.endswith('trip-cost'):
+            if a.get('hotelBases') and 'stay' not in slug and 'ryokan' not in slug and not slug.endswith('trip-cost') and not slug.startswith(('family-', 'day-trips-')):
                 report(level, slug, 'practical guide has hotelBases: remove them (only stay and trip-cost guides keep a hotel box)')
             if a.get('food') and not re.search(r'food|hawker', slug):
                 report(level, slug, 'practical guide has a food box: remove it (only food guides keep one)')
