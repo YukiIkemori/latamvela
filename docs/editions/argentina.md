@@ -1,5 +1,42 @@
 # Argentina edition log
 
+## 11 December 2026 · Family, SIM/eSIM and day trips · English checklist closed
+
+Resume on `codex/argentina-en-checklist-20261211`. English content commit
+`d0e39bdbb3c3f68579e97bacedf4f589229bae71` descends from the [8 December handoff](../handoff/argentina-family-daytrips-sim/README.md)
+at `73ed8e4f`. The latest main checked was `64ebef86`. No merge or PR.
+Use this entry in place of the old memo's immediate publication steps. **Do not deploy this branch.**
+All five registry rows remain `drafted`, but the inherited `review.status` is `published` and the generator
+uses that field. A local build therefore includes all five indexable English pages. No new overlays exist.
+Keep the family guide's link to the Buenos Aires day trips out until the target is published with all languages.
+
+The 8 December contracts were checked after the second and final edit round. A separate reader confirmed
+all five passes without rescoring. Booking gaps follow the [English workflow](../english-workflow.md) and
+the four Buenos Aires exceptions agreed on 9 December. No further editing round is due.
+
+| English guide | Result and remaining limits |
+| --- | --- |
+| `family-argentina` | Pass. #7 adds JetSMART, Vía Bariloche and subte access. Aerolíneas Argentinas child fares and seating are still unconfirmed. #10–11 use Palermo dinners and a recalculated ARS 6,320,000 for four, excluding international flights and the Iguazú airport taxi. |
+| `connectivity-argentina` | Pass. #2 names all three shops in Abasto Shopping. Hours are the mall's, with Movistar counter hours and services to check separately. #8 compares the data, duration and phone number with a local pack. Roaming depends on the home plan. |
+| `day-trips-from-buenos-aires` | Pass. #1–4 state the gaps for the Areco coach, lunch and taxi, El Ombú and Buquebus. No assumed prices. The Areco operator and times, Buquebus terminal address and sailing details, public launch fares and bus 57 fare and timing remain unconfirmed. #8 retains the agreed hotel box. #15 concerns the existing entry guide and stays open there. |
+| `day-trips-from-mendoza` | Pass. #4 keeps a city base for Uco. #6 adds bike hire and buses, #14 a second shared tour. #9 prices the car and mileage with a fuel quantity. Las Cuevas lunch, pump price and peso conversion remain open. Chains cost extra in winter. #8 and family #14 direct parents to check age 12 at booking because the park and decree differ. The under-16 trail limit remains unconfirmed. |
+| `day-trips-from-salta` | Pass. #4 adds local meal, fuel and admission examples. Lunch in Cachi, Humahuaca and San Antonio de los Cobres and Cachi museum admission are extra. #5 separates road times from coach services. Exact fares and schedules including Balut need the counter. #7 adds San Lorenzo. #8 gives Quilmes admission and access, with distance from Cafayate still open. |
+
+All other existing articles and the issues listed for them in the original handoff remain outside this change.
+The next stage is a separate translation task. Wait for Yuki to start it.
+
+Checks on the final English files (11 December). All five `article_check` runs passed. Argentina
+`edition_lint` had 0 errors and 13 spacing warnings, including seven on WhatsApp and BA WiFi in the
+connectivity guide. None of the five has expired or stale entries in the freshness scan. All 36 inline
+and 32 related links point to guides published on main. Unit tests passed with one skip out of 373.
+In Chromium at 390 and 1366 px, all five opened from the English Argentina hub on both local builds.
+The 26 photos loaded, source and credit panels opened, Stay22 links had sponsored and noopener, and
+there was no horizontal page overflow. No live bookings or full external URL sweep.
+
+`generate.py` and `validate.py` with `--origin https://latamvela.com` passed for the branch (3,831 pages,
+3,711 indexable) and a temporary, conflict-free preview with main (4,281 pages, 4,161 indexable).
+The full validators reported 5,595 and 6,467 translation warnings respectively on existing content.
+
 ## Translation draft · 30 November 2026
 
 Branch `codex/argentina-translation`. Source English commit `558569a588224a3f97e31439f3b52da8f8e6b636`. Compared all 21 English articles with main at `0ffee3b68a000feaa6ae2c7c52dff9f5ad489498`. Each language contains 21 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
