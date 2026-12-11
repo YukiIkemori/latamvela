@@ -251,3 +251,28 @@ The fi overlays held at `translated` (retranslated from the current English) wer
 ## French wave 2 (2026-12-06, claude/fr-wave2)
 
 1 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check peru fr` 0 errors; marked reviewed, then published.
+
+## Family, SIM/eSIM and day-trip guides (2026-12-08, branch claude/project-thread-n0ul3z)
+
+Four new practical guides, live in 15 languages: `family-peru`, `connectivity-peru`, `day-trips-from-cusco`, `day-trips-from-lima`.
+
+- English: one writer per guide -> independent fact and photo check (every cited page re-read on 2026-12-08) -> one blind score
+  (family 7, SIM 6, Cusco 7, Lima 7; 12 findings each as the contract) -> one editing pass, closed by checklist (no re-score).
+  Partial items (no official source) are recorded in each guide's `review.notes`.
+- Stay22: family and day-trip guides keep `hotelBases` of the hotels already picked in `where-to-stay-lima` and `peru-trip-cost`
+  (family: Miraflores, Ollantaytambo, Machu Picchu Pueblo, Cusco; Cusco trips: Cusco, Ollantaytambo; Lima trips: Miraflores, Barranco, plus
+  plain Paracas and Huacachina bases). The SIM guide gets the generated first-nights box. Shared code (all countries, same text):
+  `FIRST_NIGHTS_RE` + `connectivity`, `answer_booking_allowed` and edition_lint 5a allow `family-` and `day-trips-`.
+- Translation: Sonnet, one worker per language -> full fidelity read by a different worker per language -> cross-language check of 8 hard
+  sentences (32 strings fixed) -> acceptance sample, seed 81208, 150 long strings per language from the four guides. Rows with a real error /
+  serious: de 3/0, fr 0/0, it 1/0, es 0/0, sv 0/0, nl 3/0, da 1/0, no 1/0, fi 5/0, pl 4/0, pt 1/0, cs 3/0, hu 0/0, ro 2/0: all pass.
+
+Open items (other guides, not edited here):
+- `peru-trip-cost` and `peru-10-days` budget two Claro prepaid chips (S/70). Since 22 November 2025 a foreigner opens a line only in person with
+  a fingerprint check against Migraciones (OSIPTEL Res. 000024-2026-CD, tied to the Lima/Callao emergency; Claro sells to CE/CPP holders only).
+  `connectivity-peru` recommends a travel eSIM or roaming; the two budgets should follow it. Re-check the rule when the emergency (DS 142-2026-PCM,
+  to about 26 December 2026) lapses or is extended.
+- `machu-picchu`: CONSETTUR bus hours 05:30-15:30 vs PeruRail's planning page (every 20 minutes 05:00-22:00); 2027 tickets on sale from
+  15 December 2026 up to 365 days ahead (not yet in `machu-picchu` / `first-trip-peru`).
+- Codex review on PR #126 (fixed before merge): `day-trips-from-cusco` no longer offers Palccoyo (4,900 m) to readers still feeling the altitude,
+  and the ticket advice counts circuits (Sacred Valley + Maras/Moray within two days = one Circuit III, S/70). Five strings updated in 14 languages.
