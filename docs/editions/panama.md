@@ -1,5 +1,55 @@
 # Panama edition log
 
+## Family, day trips and SIM/eSIM · 11 December 2026 · translation-reviewed, unpublished
+
+Branch `codex/panama-translation`, content through `2beda0b8`. Both handover commits are retained.
+The reviewed English at `fab39f4c` was combined with main `64ebef86` in `2aed48d0`.
+English and registry remain `drafted`. All 42 new overlays are `reviewed`. No release or ready-for-review action is authorized.
+The December 8 resume instructions below are historical. Keep this PR in draft pending Yuki's publication decision.
+
+Direct GPT-6.3 Astra translations at medium effort covered 467 stable IDs per language.
+A separate reader compared every row with English. A fresh judge then read all 118 eligible
+non-source strings of 120+ characters, plus 32 random strings of 60–119 characters and
+30 separate short strings. Each sample used the same three guides. A new seed reshuffles
+the 118 long rows and redraws the smaller groups. The main limit was 5 errors including at most
+1 critical error in 150 rows. Failures received a second full review and a fresh judge.
+Counts below are error rows / critical rows. Short counts refer to the final draw.
+The [sample records and cross-check](../precheck/panama/family-day-trips-connectivity/phase7-crosscheck.md)
+keep the first results, separate cross-check findings and fixes.
+
+| Language | Full read | Seed 61211 | Second full read | Seed 61212 | Short |
+| --- | --- | --- | --- | --- | --- |
+| de | 12/5 | 2/1 | — | — | 0/0 |
+| fr | 13/2 | 2/2 | 6/3 | 3/0 | 0/0 |
+| it | 9/2 | 2/2 | 4/1 | 0/0 | 0/0 |
+| es | 7/0 | 5/2 | 4/3 | 2/0 | 0/0 |
+| sv | 6/0 | 0/0 | — | — | 0/0 |
+| nl | 14/9 | 2/1 | — | — | 0/0 |
+| da | 8/5 | 3/2 | 2/0 | 1/0 | 0/0 |
+| no | 19/13 | 3/1 | — | — | 1/1 |
+| fi | 10/2 | 2/0 | — | — | 0/0 |
+| pl | 14/6 | 2/0 | — | — | 0/0 |
+| pt | 11/5 | 1/1 | — | — | 1/1 |
+| cs | 11/8 | 5/4 | 4/3 | 4/1 | 0/0 |
+| hu | 18/5 | 2/1 | — | — | 0/0 |
+| ro | 14/5 | 1/0 | — | — | 2/1 |
+
+The numbers pass proposed five changes, all in the existing Norwegian 7-day guide. None were applied.
+For the three new guides the QA scans found no compressed rows or duplicated long text. Reviewers
+checked the register and language candidates against English. They included possessives, proper
+names in Spanish and mobile tariffs. The table records the judges' findings separately from
+later clarifications, including the wording of the rule on airline connections for unaccompanied minors.
+
+`translation_check.py panama` returned zero errors across 294 overlays. For the 42 new ones,
+reviewers checked 41 warnings, 65 register candidates and 4 language candidates. There were no
+remaining number patches for these guides. The full build and validation after combining the
+branches passed. The final build and validation with `--changed` against `2aed48d0` passed for
+4,276 pages (4,156 indexable) with 10 unrelated warnings. The drafts were absent from the site.
+An offline Chromium check rendered the 45 draft pages through the site's article renderer
+at 390 and 1366 pixels. All 90 checks passed for language, title, short answer, hero image
+and horizontal overflow. No live URLs or third-party booking flows were tested.
+
+
 ## Family, day-trip and SIM/eSIM guides — 8 December 2026 (stage `english-reviewed`, PAUSED by Yuki)
 
 **Paused on 2026-12-08 at Yuki's request (all threads stopped). Nothing merged; no PR opened yet.**
