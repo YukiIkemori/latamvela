@@ -1,5 +1,34 @@
 # Bolivia English edition
 
+## Family, connectivity and day trips in 14 languages, 12 December 2026
+
+**All 14 passed independent translation checks.** The four English drafts are pinned to [33a26ca7](https://github.com/YukiIkemori/latamvela/commit/33a26ca7e57f9eb8b641df6a1ff2ab589404ee7f). The final [translation commit](https://github.com/YukiIkemori/latamvela/commit/13118341b76169712dfad4dfa4c71d3867e8cafd) is `13118341b76169712dfad4dfa4c71d3867e8cafd` on `codex/bolivia-family-sim-daytrips-en-20261211`. Yuki requested translation from this accepted branch before merge. English, the registry and publication settings remain unchanged. The 56 overlays stay `translated`. Keep the PR in draft.
+
+The four guides are `family-bolivia`, `connectivity-bolivia`, `day-trips-from-la-paz` and `day-trips-from-sucre`. Each language had separate translators, full readers (651 pairs), long readers (273 pairs) and sample judges. The first two columns count fixes and the booking-critical subset. The samples count errors and the booking-critical subset before corrections. Each long sample used 150 of 187 non-source strings. Each short sample used 30 non-source strings and the long seed plus 100. All passed on the first draw with at most five long errors and one booking-critical error. The judges found 30 long errors including six booking-critical ones and one non-critical short error. All were fixed. The [sample records and cross-check](../precheck/bolivia/family-sim-daytrips/phase7-crosscheck.md) cover this batch only. Later clarifications did not change scores.
+
+| Language | Full | Long | Seed | Long sample | Short sample | ERROR / WARNING | Result |
+|---|---:|---:|---:|---:|---:|---:|---|
+| de | 18 / 4 | 3 / 1 | 26121200 | 3 / 1 | 0 / 0 | 0 / 2 | Pass |
+| fr | 8 / 3 | 6 / 2 | 26121201 | 5 / 1 | 0 / 0 | 0 / 3 | Pass |
+| it | 13 / 3 | 5 / 3 | 26121202 | 4 / 0 | 0 / 0 | 0 / 1 | Pass |
+| es | 10 / 4 | 4 / 2 | 26121203 | 5 / 1 | 0 / 0 | 0 / 1 | Pass |
+| sv | 19 / 5 | 3 / 0 | 26121204 | 0 / 0 | 0 / 0 | 0 / 5 | Pass |
+| nl | 19 / 3 | 7 / 2 | 26121205 | 0 / 0 | 0 / 0 | 0 / 0 | Pass |
+| da | 7 / 4 | 3 / 0 | 26121206 | 0 / 0 | 0 / 0 | 0 / 2 | Pass |
+| no | 23 / 5 | 3 / 2 | 26121207 | 2 / 1 | 0 / 0 | 0 / 3 | Pass |
+| fi | 18 / 4 | 8 / 0 | 26121208 | 1 / 1 | 0 / 0 | 0 / 6 | Pass |
+| pl | 13 / 1 | 2 / 1 | 26121209 | 3 / 1 | 0 / 0 | 0 / 0 | Pass |
+| pt | 14 / 3 | 9 / 6 | 26121210 | 2 / 0 | 1 / 0 | 0 / 0 | Pass |
+| cs | 9 / 3 | 2 / 0 | 26121211 | 2 / 0 | 0 / 0 | 0 / 15 | Pass |
+| hu | 13 / 4 | 7 / 2 | 26121212 | 0 / 0 | 0 / 0 | 0 / 0 | Pass |
+| ro | 12 / 4 | 3 / 0 | 26121213 | 3 / 0 | 0 / 0 | 0 / 0 | Pass |
+
+The batch had 0 translation errors and 38 warnings. The readers confirmed negation, exclusions, age and century notation and French 24-hour notation. Short and duplicate scans found no issues in these files. The 117 register candidates and 15 language candidates were false positives, including service names and tables. No numerical proposals remain for these 56 files. Corrections included the meaning of day trips in titles, the association of lunch with the tour operator, pickup versus departure, and Sucre buses stopping before the terminus. The country-wide check had 0 errors and 388 warnings. All eight duplicate candidates were outside this batch. Edition lint returned 0 errors and 11 warnings, including five WhatsApp brand warnings in connectivity.
+
+The build and validation used https://latamvela.com. All 6,011 generated files matched the pre-work hashes. Validation covered 3,826 pages, 3,706 indexable, with 5,595 site-wide warnings and 3,066 unchanged published overlays reused from cache. The draft overlays were checked separately. Chromium followed the local in-memory preview from each translated home page through Bolivia to the four articles at 390 and 1,366 px. The 112 visits checked titles, images, horizontal overflow, contents anchors, local links, the first-nights box and Stay22. The itinerary card appeared when the target was available in the preview. It stayed absent in public output in all 15 languages.
+
+No live booking or public preview was attempted. No new confirmation of La Maison or El Museo prices, domestic flight schedules or fares was added. Preserve those limitations and recheck transport notices before any release. Keep all 15 languages together. Publication requires separate instructions.
+
 ## Family, SIM/eSIM and day-trip guides — English accepted, 12 December 2026
 
 **All four pass.** Use English [33a26ca7](https://github.com/YukiIkemori/latamvela/commit/33a26ca7e57f9eb8b641df6a1ff2ab589404ee7f) (`33a26ca7e57f9eb8b641df6a1ff2ab589404ee7f`) on `codex/bolivia-family-sim-daytrips-en-20261211`. This supersedes the hold below. The four guides and their registry entries remain `drafted`. Wait for a separate translation stage and keep all 15 editions together for release.
