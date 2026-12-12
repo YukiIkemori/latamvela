@@ -456,3 +456,8 @@ Independent review (not the translator): checker round 4 clean (0 ERROR), automa
 ## French wave 2 (2026-12-06, claude/fr-wave2)
 
 3 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check argentina fr` 0 errors; marked reviewed, then published.
+
+## Family, connectivity and day-trip guides published, 2026-12-12 (Claude, integration branch claude/project-thread-l0h8xq)
+
+Accepted independently of the writers (Yuki, 12 December 2026: publish every existing guide). Booking-critical claims were re-read on their official or operator pages (entry and minors' rules, admission and child bands, fares, airport taxis, SIM/eSIM plans); unconfirmable items stay written as "not published, ask the operator". `translation_check` 0 ERROR in all 14 languages. English, registry and all 14 overlays set to published in one go (15 languages at once).
+No fixes needed. Not re-read: Mendoza Decree 2596/2026 PDF (403; the Horcones under-12 rate stays hedged).

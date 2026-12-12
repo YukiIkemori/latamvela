@@ -300,3 +300,8 @@ Independent review (not the translator): checker round 4 clean (0 ERROR), automa
 ## French wave 2 (2026-12-06, claude/fr-wave2)
 
 2 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check brazil fr` 0 errors; marked reviewed, then published.
+
+## Family, connectivity and day-trip guides published, 2026-12-12 (Claude, integration branch claude/project-thread-l0h8xq)
+
+Accepted independently of the writers (Yuki, 12 December 2026: publish every existing guide). Booking-critical claims were re-read on their official or operator pages (entry and minors' rules, admission and child bands, fares, airport taxis, SIM/eSIM plans); unconfirmable items stay written as "not published, ask the operator". `translation_check` 0 ERROR in all 14 languages. English, registry and all 14 overlays set to published in one go (15 languages at once).
+Fix: Catavento half price is for people 60 or over (was "over-60s"), in English and 14 languages. The December 2026 Galeão tariff-2 exception (to 21:00 on 31 December 2026) in family-brazil must be removed or updated in January 2027. Not re-read: Museu do Café page (loads nothing readable).
