@@ -26,3 +26,4 @@ Branch: `claude/project-thread-fu5vl9` (no PR yet). Not merged.
 - pantanal.json: Pantanal Discovery 2027 shared dorm now R$3,500 (was R$3,400) — not edited.
 - transport-brazil: Salvador's new intercity bus station (AGERBA Resolution 09/2026, from 20 Jan 2026) not mentioned.
 - Several gaps stated in each guide's review.notes (Expresso Turístico fares, bus 424, Embu hours, castle ticket, etc.).
+- docs/freshness/2026-12-08.* is a generated report (tools/freshness.py, run by the build); drop it from the branch before the PR.
