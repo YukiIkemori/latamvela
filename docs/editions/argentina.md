@@ -1,5 +1,45 @@
 # Argentina edition log
 
+## 12 December 2026 · Translation precheck · Five new Argentina guides
+
+Stage `translation-prechecked` on `codex/argentina-en-checklist-20261211`. This entry covers only
+`family-argentina`, `connectivity-argentina` and day trips from Buenos Aires, Mendoza and Salta.
+The English baseline is `66cff651`. **Do not deploy.** All 70 new overlays remain `translated`.
+The five registry entries remain `drafted`. The inherited English `review.status` is `published`,
+so the generator includes the five English pages in indexable output. The English checklist below
+still applies, including the four unavailable Buenos Aires prices.
+
+For each language, a reader other than the translator checked all 924 strings against English.
+A second reader checked all 366 long strings, including sources, and booking conditions across guides.
+A fresh judge sampled 150 of the 245 long non-source strings and 30 short strings using the seed shown.
+The sample counts are findings before fixes. Each first draw passed the limits of five errors and one
+booking-critical error in 150. Paired counts show total findings / booking-critical findings.
+Extra fixes came from pattern checks outside the samples.
+
+| Language | Strings | Full | Second pass | Seed | Long sample | Short / 30 | Extra fixes | Errors | Warnings |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 924 | 20/4 | 3/1 | 61120 | 3/0 | 0 | 0/0 | 0 | 21 |
+| fr | 924 | 16/6 | 6/0 | 61121 | 1/0 | 0 | 2/0 | 0 | 17 |
+| it | 924 | 22/8 | 2/0 | 61122 | 2/1 | 0 | 0/0 | 0 | 17 |
+| es | 924 | 15/6 | 8/6 | 61123 | 1/0 | 0 | 0/0 | 0 | 11 |
+| sv | 924 | 17/11 | 4/0 | 61124 | 3/0 | 0 | 0/0 | 0 | 12 |
+| nl | 924 | 29/4 | 7/0 | 61125 | 0/0 | 0 | 2/2 | 0 | 2 |
+| da | 924 | 41/5 | 1/0 | 61126 | 0/0 | 1 | 0/0 | 0 | 5 |
+| no | 924 | 30/3 | 6/4 | 61127 | 1/0 | 0 | 1/1 | 0 | 6 |
+| fi | 924 | 34/3 | 5/2 | 61128 | 2/0 | 0 | 0/0 | 0 | 10 |
+| pl | 924 | 36/7 | 10/2 | 61129 | 4/0 | 0 | 0/0 | 0 | 17 |
+| pt | 924 | 22/6 | 3/0 | 61130 | 0/0 | 0 | 0/0 | 0 | 6 |
+| cs | 924 | 34/1 | 2/1 | 61131 | 4/0 | 0 | 0/0 | 0 | 27 |
+| ro | 924 | 28/6 | 2/1 | 61133 | 1/0 | 1 | 0/0 | 0 | 0 |
+| hu | 924 | 47/4 | 8/1 | 61132 | 1/0 | 1 | 2/0 | 0 | 12 |
+
+Only these guides received number-format changes. Law and standard numbers and the Gol 1.6 model name
+retain their identifiers. Readers checked the remaining warnings for negation, exclusivity and numbers,
+including VAT abbreviations read as Roman numerals. Shortening checks found no missing text. Register,
+language and duplicate flags came from inflections, place names and shared captions or names.
+Cross-language checks covered transfers, breakfast VAT, admission rules, required documents, departure
+times, return fares, prices per person and family totals. No known translation error remains open.
+
 ## 11 December 2026 · Family, SIM/eSIM and day trips · English checklist closed
 
 Resume on `codex/argentina-en-checklist-20261211`. English content commit
