@@ -1,0 +1,53 @@
+# Bolivia family, connectivity and day trips
+
+The readers checked the following booking and travel conditions across 14 languages. The list groups the body and source notes for the same issues. Corrections outside the sample do not change its score.
+
+- Family travel covers the exact room occupancy, children's age limits, when parental consent is recommended, when the judge's authorisation is required, the vaccination certificate, hotel pickup and the two directions of the Uyuni transfer.
+- Connectivity covers the shop addresses, the kilometre marker and the original valid identity card for Viva replacement.
+- La Paz covers collection versus departure, five hours with Haqqi, organised excursions, which fares apply on transfers, the hotel room category and a recommended overnight stay.
+- Sucre covers a separate day for each trip, the noon walk, bus departure times and shortened routes, arranging QR payment, meeting the driver and who operates the lunch-inclusive tour.
+
+- `day-trips-from-sucre#answer`
+- `family-bolivia#sections[5].paragraphs[0]`
+- `family-bolivia#sections[8].paragraphs[2]`
+- `day-trips-from-la-paz#sources[30].supports`
+- `day-trips-from-la-paz#hotelBases[0].hotels[0].rate`
+- `family-bolivia#sections[4].paragraphs[0]`
+- `family-bolivia#sections[6].paragraphs[2]`
+- `day-trips-from-sucre#sections[0].paragraphs[0]`
+- `family-bolivia#sources[6].supports`
+- `family-bolivia#sources[8].supports`
+- `day-trips-from-la-paz#sections[1].paragraphs[2]`
+- `day-trips-from-sucre#sections[7].paragraphs[2]`
+- `connectivity-bolivia#sections[3].paragraphs[3]`
+- `day-trips-from-sucre#sections[0].paragraphs[1]`
+- `day-trips-from-sucre#sections[3].paragraphs[3]`
+- `day-trips-from-sucre#sections[5].paragraphs[1]`
+- `day-trips-from-sucre#sections[7].paragraphs[0]`
+- `day-trips-from-la-paz#sources[20].supports`
+- `day-trips-from-la-paz#sources[22].supports`
+- `day-trips-from-sucre#sections[5].paragraphs[0]`
+- `day-trips-from-sucre#faqs[2].a`
+- `day-trips-from-la-paz#duration`
+- `day-trips-from-la-paz#sources[8].supports`
+- `family-bolivia#sources[32].supports`
+- `connectivity-bolivia#sources[15].supports`
+- `day-trips-from-la-paz#sections[6].paragraphs[1]`
+- `day-trips-from-la-paz#hotelBases[0].hotels[0].note`
+- `family-bolivia#sections[8].paragraphs[0]`
+- `family-bolivia#faqs[4].a`
+- `day-trips-from-la-paz#sections[1].paragraphs[3]`
+- `family-bolivia#sources[18].supports`
+- `day-trips-from-la-paz#sections[4].paragraphs[0]`
+- `day-trips-from-la-paz#sources[29].supports`
+- `day-trips-from-sucre#sections[8].paragraphs[0]`
+- `family-bolivia#sources[35].supports`
+- `connectivity-bolivia#sections[4].paragraphs[3]`
+- `connectivity-bolivia#sources[18].supports`
+- `day-trips-from-la-paz#sections[3].paragraphs[2]`
+- `day-trips-from-la-paz#sections[9].paragraphs[0]`
+- `family-bolivia#sources[5].supports`
+- `day-trips-from-sucre#sections[6].paragraphs[1]`
+- `day-trips-from-la-paz#sources[11].supports`
+- `family-bolivia#sources[3].supports`
+- `family-bolivia#sources[9].supports`
