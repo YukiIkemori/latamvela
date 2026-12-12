@@ -1,5 +1,34 @@
 # Brazil edition log
 
+## Family, SIM/eSIM and day-trip guides · translation-reviewed · 12 December 2026
+
+English source `4f62478f372d4be3f5b8b83cd192b4383fc91f0c`, reviewed overlays `e07f34af310ec5f6e5ac21ae83a3f0e3919250b4`. All 70 translations are `reviewed`. English and registry entries remain `drafted`. No release. The existing 22 guides in each language are unchanged.
+
+Independent readers compared all 873 strings per language with English, then a fresh reader checked all 368 long strings including sources. A separate judge checked 150 long strings without sources plus 30 short strings per language. The three sample columns count errors before corrections, with booking errors included in the long count. Each first sample passed (at most five long errors, at most one booking error). Corrections and [cross-language checks](brazil-family-sim-daytrips/phase7-crosscheck.md) did not change the scores. The requested medium effort applied to the judges too. No external translation service.
+
+| Language | Seed | Long | Booking | Short | Errors | Warnings (5) | Warnings (27) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| de | 26121200 | 0 | 0 | 0 | 0 | 7 | 61 |
+| fr | 26121201 | 0 | 0 | 2 | 0 | 4 | 69 |
+| it | 26121202 | 3 | 0 | 1 | 0 | 4 | 61 |
+| es | 26121203 | 1 | 0 | 0 | 0 | 4 | 37 |
+| sv | 26121204 | 2 | 0 | 0 | 0 | 14 | 45 |
+| nl | 26121205 | 2 | 1 | 1 | 0 | 0 | 22 |
+| da | 26121206 | 1 | 0 | 1 | 0 | 0 | 18 |
+| no | 26121207 | 2 | 0 | 0 | 0 | 14 | 38 |
+| fi | 26121208 | 2 | 1 | 0 | 0 | 9 | 67 |
+| pl | 26121209 | 2 | 0 | 0 | 0 | 8 | 62 |
+| pt | 26121210 | 1 | 0 | 0 | 0 | 5 | 51 |
+| cs | 26121211 | 4 | 1 | 0 | 0 | 23 | 114 |
+| hu | 26121212 | 3 | 0 | 1 | 0 | 0 | 26 |
+| ro | 26121213 | 3 | 1 | 0 | 0 | 10 | 66 |
+
+The 70 overlays have 0 translation errors and 102 warnings. Readers checked number formatting, centuries, names and negation or limitation cues. The number tool's suggestions for clause numbers and Brazilian legal identifiers were excluded. No short or cross-language duplicate candidates remain in scope. Register matches were ordinary Hungarian suffixes, Danish prepositions, Spanish subjunctives or app names and Italian references to Lei Áurea. Two Portuguese source notes triggered language detection in error. The independent samples found and corrected 26 long errors including four booking issues and six short errors.
+
+Build and validation for `https://latamvela.com` passed with 4,276 pages, 4,156 indexable and 249 published articles per language. Validation reused the input cache for unchanged published translations and reported 6,467 existing translation warnings. A separate private Chromium preview followed each language home page through the Brazil hub to the five guides at 390 px. All 70 passed checks for headings, image decoding, tables, page width and Stay22 link attributes and campaigns. No live booking or payment was attempted.
+
+The translation commits did not change English, the registry, photos, existing guides or shared code. The branch had no conflicts with main at `64ebef86`. Keep the PR in draft. Before a separately authorised release, recheck the TUPA age boundary, time-sensitive December 2026 taxi exception and gaps in the English log below.
+
 ## Family, SIM/eSIM and day-trip guides · English acceptance · 12 December 2026
 
 Branch `codex/brazil-family-sim-daytrips-en-review`. English source `4f62478f372d4be3f5b8b83cd192b4383fc91f0c`. All five articles and registry entries remain `drafted`. No translation, publication, PR, CI or merge. Use this English commit for the next separately authorised translation stage. Keep all 15 languages together for release.
