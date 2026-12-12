@@ -279,3 +279,95 @@ Flores day trips stay in `flores-and-tikal` (Tikal and Yaxhá are its subject).
   first time (0–1 serious); Norwegian failed (5: "often crash" as breakdowns, "over 7 days" validity, the Fuego
   ridge clause), was read again in full and passed on seed 92218. Cross-language fixes: "book by the day before"
   (= at the latest), plan validity "over N days", the San Juan Bautista operator's boats, the Fuego-ridge clause.
+
+## Seven-day highland budget · 12 December 2026 · draft for main
+
+Branch `fix/guatemala-facts-dec12`, based on `64ebef86`. The change covers only the existing
+`guatemala-7-days` guide, its 14 overlays and Guatemala's budget records. The seven-day totals in
+`guatemala-trip-cost` and `first-trip-guatemala` agree with the reconstruction and stay unchanged.
+No publication settings or route changes.
+
+### Reconstructed model
+
+Two foreign adults share a room from Tuesday to Monday. Antigua has three weeknights. Panajachel has
+Friday and Saturday at weekend rates and Sunday at the weeknight rate. The model ends with breakfast
+on day 7 and the ride to the airport for an evening flight. International flights and the market lunch
+are extra. There is no substitution of a Panajachel menu price for lunch in Chichicastenango.
+
+The earlier working ledger is missing. These are reproducible examples using the named menus and the
+guide's dated rates. The exact mix of dishes and drinks in the earlier calculation cannot be recovered.
+Let **r = 7.64909 GTQ per USD**. All amounts below are GTQ for two, before rounding.
+
+| Item | Budget | Mid-range | Comfort |
+|---|---:|---:|---:|
+| Rooms | 2302.37609 | 4573.74146 | 11335.95138 |
+| Meals and drinks | 2346 | 3640 | 5596 |
+| Road transport | 1575.71254 | 1575.71254 | 1721.04525 |
+| Sights, tours and boats | 942.45450 | 2151.01072 | 2151.01072 |
+| Two data plans | 229.47270 | 229.47270 | 229.47270 |
+| 10% on everything except rooms | 509.363974 | 759.619596 | 969.752867 |
+| Total | 7905.379804 | 12929.557016 | 22003.232917 |
+| Per person | 3952.689902 | 6464.778508 | 11001.6164585 |
+| Rounded total for two | 7910 | 12930 | 22000 |
+| Rounded per person | 3950 | 6460 | 11000 |
+
+Calculate each subtotal, the party total and the per-person share from unrounded values. Round only for
+display to the nearest GTQ 10 or GBP 10. For example, half of the mid-range estimate is 6464.778508.
+Doubling the rounded 6460 gives 12920, while the estimate for two rounds to 12930. The same issue affects
+the budget total. At the published 1 December 2026 cross rate (r × 1.0907 / 0.83543 GTQ per GBP), the three
+estimates are GBP 790 / 1290 / 2200 for two, GBP 400 / 650 / 1100 each.
+
+### Rates and sources
+
+The following operating and menu pages were read on 12 December 2026. Undated prices apply to this
+example as displayed, with no guarantee for future dates. Original rate dates remain on the source records.
+
+- Rooms use (3 × 42 + 2 × 57 + 61) × r, 3 × 520 + (2 × 151 + 92) × r,
+  and (3 × 306 + 2 × 202 + 160) × r. [Las Marías](https://hotellasmariasantigua.com/es/precios-y-tarifas/)
+  lists GTQ 520 per standard double with taxes and breakfast. The remaining hotel inputs are the
+  2 and 5 December KAYAK averages in `guatemala-trip-cost` (Don Valentino, Casa Santo Domingo, Utz Jay,
+  Regis and Porta), retained as dated examples. The [Banco de Guatemala](https://www.banguat.gob.gt/tipo_cambio)
+  page displayed a later rate. The 1 December historical query and ECB CSVs could not be replayed.
+  The ledger retains the original 1 December rates read on 2 December.
+- [Guatemala Transportation](https://www.guatemalatransportation.com/shuttle-schedule/) and
+  [ATITRANS](https://www.atitrans.net/shuttle/panajachel/to-guatemala-city-pgc/) give USD 18 airport–Antigua,
+  20 Antigua–Panajachel, 30 return to the market and from 35 to the airport, per person. Comfort replaces
+  only the first 2 × 18 with [GuateTur](https://guatetur.com/traslados/) from USD 55 per car for 1–4.
+- Each adult pays GTQ 40 at [Las Capuchinas](https://museosdeguatemala.org/museo/museo-de-capuchinas/)
+  at the ordinary foreign visitor rate, GTQ 90 at [the reserve](https://www.atitlanreserva.com/en/atracciones),
+  GTQ 25 twice for [boat passages](https://www.sanjuanlalaguna.com.gt/en/articles/recommendations-and-information-for-transportation-to-san-juan-via-the-lake)
+  (4 April 2025 notice) and GTQ 100 park admission at Pacaya. Budget adds
+  [Pacaya Tours](https://pacayatours.com/product/pacaya-group-tour-from-antigua-guatemala/) from USD 25.
+  Mid-range and comfort add [OX](https://oxexpeditions.com/tour-category/pacaya-volcano/) USD 59
+  ([USD 29 deposit](https://oxexpeditions.com/tours/pacaya-volcano-hike-day-trip/)) and
+  [De La Gente](https://www.dlgcoffee.org/coffee-tour) USD 45 each for two adults. Each person gets a
+  [Nomad](https://www.nomadesim.com/guatemala-eSIM) 3 GB plan valid for 30 days at USD 15.
+- Meals per person in GTQ use [Del Arco](https://www.restaurantedelarcoantigua.com/ordenaenlinea),
+  [ITZAM](https://www.itzam.com.gt/es/fullmenu) and [Atitlán Rest y Café](https://www.atitlanrestaurantes.com/carta/restaurante/).
+  Count three lunches and dinners in Antigua and three breakfasts there (included at Las Marías),
+  then three breakfasts, two lunches and three dinners at the lake. These are price examples for the meals,
+  using the same dishes as the cost guide.
+  - Budget 1173 = 3 × (39 oats + 12 coffee + 45 enchiladas + 12 water + 69 estofado + 19 lemonade)
+    + 3 × (50 eggs + 80 chicken sandwich + 15 water) + 2 × (60 soup + 15 water).
+  - Mid-range 1820 = 3 × (75 pepián + 135 churrasquito + 35 herbal drink) + 2 × 19 lemonade + 12 coffee
+    + 3 × (70 eggs with sausage + 125 mojarra + 30 orangeade + 30 lemonade) + 2 × (100 burger + 35 mint lemonade).
+  - Comfort 2798 = 3 × (85 huevos montados + 12 coffee + 75 jocón + 29 Gallo + 165 pork tamal + 90 cocktail)
+    + 3 × (105 special breakfast + 170 tenderloin + 40 orangeade + 35 mint lemonade)
+    + 2 × (140 fish ceviche + 30 lemonade) + 40 fruit drink.
+
+### Checks
+
+Seven stable IDs per language (three budget paragraphs including the table and two source label/description
+pairs). An independent reader compared all 98 translations, found no booking-critical errors and
+recalculated all 360 numeric table cells across 15 languages. This was a complete review of the changed
+strings. The existing publication status and original publication history remain intact.
+
+- `translation_numbers.py` suggested no edits in the guide. `translation_check.py guatemala` had zero errors
+  over 322 overlays. Reviewed the changed strings for international airfare, the park fee, round trips,
+  per-car and per-person pricing, and independent rounding. No short, language or duplicate findings
+  on changed strings. Danish and Hungarian register matches were false positives.
+- Article check OK. Edition lint had no errors and five existing SuperPack spelling warnings in the
+  connectivity guide. The claims check passed with its existing high share of editorial statements.
+- Production-origin generation and PR-mode validation passed for 4,276 pages, 4,156 indexable.
+  All 15 local country hubs led to the itinerary and the cost guide in headless Chromium. The table
+  matched the cost guide and the page fit 390 px and 1280 px widths. No live deployment.

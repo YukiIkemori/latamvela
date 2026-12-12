@@ -14203,54 +14203,65 @@
    "note": "\"Mojarra Q125 Frita o a la plancha\"; served at Embarcadero, Playa Pública and San Juan La Laguna."
   },
   {
-   "id": "guatemala-7-days:acabfb57fafe",
+   "id": "guatemala-7-days:3f0dc34a46a0",
    "slug": "guatemala-7-days",
    "path": "sections[10].paragraphs[0]",
-   "sentence": "**About GTQ 12,930 for two, GTQ 6,460 each** (about GBP 1,290 for two), at mid-range level before the international flight.",
+   "sentence": "**About GTQ 12,930 for two, GTQ 6,460 each** (about GBP 1,290 for two) covers the mid-range trip without international flights.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.GBP.EUR.SP00.A?startPeriod=2026-12-01&endPeriod=2026-12-01&format=csvdata",
    "evidence": "2026-12-01,0.83543",
-   "note": "2026-12 alignment (checker, 2026-12-05): Chichicastenango market lunch (GTQ 75 a person, priced from a Panajachel café) taken out of every level; delta -150 food and -15 buffer for two at USD 1 = GTQ 7.64909, GBP 1 = GTQ 9.99. 12,929.5 / 2 = 6,465 -> 6,460; GBP 12,929.5 / 9.99 = 1,294 -> 1,290."
+   "note": "2026-12-12 · Rebuilt seven-day example from local menu prices, using the 1 December rate of 7.64909 GTQ/USD. Two adults, six nights, market lunch extra. Budget/mid-range/comfort before rounding in GTQ for two = 7905.379804 / 12929.557016 / 22003.232917, per person = 3952.689902 / 6464.778508 / 11001.6164585. Independent nearest-ten rounding gives 7910 / 12930 / 22000 and 3950 / 6460 / 11000. See docs/editions/guatemala.md for inputs and arithmetic. GBP calculated using the 1 December ECB exchange rates."
   },
   {
-   "id": "guatemala-7-days:0996a85f2b72",
+   "id": "guatemala-7-days:100bc8a56b6b",
    "slug": "guatemala-7-days",
    "path": "sections[10].paragraphs[0]",
-   "sentence": "This is the seven-day price in our trip-cost guide, which prices this route with the same hotels, meals and sights; it also gives a budget level, about GTQ 3,950 each, and a comfort level, about GTQ 11,000.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://banguat.gob.gt/cambio/historico.asp?ktipo=3&kdia=01&kmes=12&kanio=2026&submit1=Consultar",
-   "evidence": "Fecha: 01/12/2026 7.64909",
-   "note": "2026-12 alignment (checker, 2026-12-05): Chichicastenango market lunch (GTQ 75 a person, priced from a Panajachel café) taken out of every level; delta -150 food and -15 buffer for two at USD 1 = GTQ 7.64909, GBP 1 = GTQ 9.99. Seven days: budget 8,070 - 165 = about 7,906 (3,953 each); mid 4,573.7 + 3,640 + 1,575.7 + 2,151 + 229.5 + 759.6 = 12,929.5 (6,465 each); comfort 22,170 - 165 = about 22,004 (11,002 each). "
-  },
-  {
-   "id": "guatemala-7-days:96a3ded670e4",
-   "slug": "guatemala-7-days",
-   "path": "sections[10].paragraphs[0]",
-   "sentence": "The total covers all six nights, every meal from the first day to the last breakfast except lunch at the market, the four shuttles, Pacaya, the coffee tour, Las Capuchinas, Reserva Natural Atitlán, the boats, the market ride, a data eSIM each and a 10% buffer.",
+   "sentence": "It includes six nights, meals from lunch on arrival through the last breakfast except lunch at the market, four shuttles including the round trip to the market, Pacaya, the coffee tour, Las Capuchinas, Reserva Natural Atitlán, two boat rides and a data eSIM each.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Definition of the guide’s own budget model (what the total includes); the market lunch is now outside it (2026-12 alignment, checker, 2026-12-05)."
+   "note": "The itinerary model includes the market shuttle once and leaves out the market lunch."
   },
   {
-   "id": "guatemala-7-days:18599d3bb50c",
+   "id": "guatemala-7-days:414aa1007edf",
+   "slug": "guatemala-7-days",
+   "path": "sections[10].paragraphs[0]",
+   "sentence": "Items and totals are rounded separately to the nearest GTQ 10, so the figures may not add up exactly.",
+   "kind": "date",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Rounding convention for this table."
+  },
+  {
+   "id": "guatemala-7-days:bb27e7c04483",
    "slug": "guatemala-7-days",
    "path": "sections[10].paragraphs[1]",
-   "sentence": "For two, each rounded to GTQ 10: rooms GTQ 4,570; food GTQ 3,640; getting around GTQ 1,580; sights and tours GTQ 2,150; data GTQ 230; buffer GTQ 760.",
+   "sentence": "| Costs for two in GTQ | Budget | Mid-range | Comfort |\n| --- | ---: | ---: | ---: |\n| Rooms | 2,300 | 4,570 | 11,340 |\n| Food and drinks | 2,350 | 3,640 | 5,600 |\n| Road transport | 1,580 | 1,580 | 1,720 |\n| Sights, tours and boats | 940 | 2,150 | 2,150 |\n| Data | 230 | 230 | 230 |\n| 10% buffer | 510 | 760 | 970 |\n| Total for two | 7,910 | 12,930 | 22,000 |\n| Per person | 3,950 | 6,460 | 11,000 |",
    "kind": "number",
    "verdict": "ok",
    "source": "https://banguat.gob.gt/cambio/historico.asp?ktipo=3&kdia=01&kmes=12&kanio=2026&submit1=Consultar",
    "evidence": "Fecha: 01/12/2026 7.64909",
-   "note": "2026-12 alignment (checker, 2026-12-05): Chichicastenango market lunch (GTQ 75 a person, priced from a Panajachel café) taken out of every level; delta -150 food and -15 buffer for two at USD 1 = GTQ 7.64909, GBP 1 = GTQ 9.99. Seven-day mid for two: food 3,790 - 150 = 3,640; buffer 10% of (3,640 + 1,575.7 + 2,151 + 229.5) = 759.6 -> 760; other lines unchanged."
+   "note": "2026-12-12 · Rebuilt seven-day example from local menu prices, using the 1 December rate of 7.64909 GTQ/USD. Two adults, six nights, market lunch extra. Budget/mid-range/comfort before rounding in GTQ for two = 7905.379804 / 12929.557016 / 22003.232917, per person = 3952.689902 / 6464.778508 / 11001.6164585. Independent nearest-ten rounding gives 7910 / 12930 / 22000 and 3950 / 6460 / 11000. See docs/editions/guatemala.md for inputs and arithmetic. GTQ for two before rounding. Rooms 2302.37609 / 4573.74146 / 11335.95138, meals 2346 / 3640 / 5596, roads 1575.71254 / 1575.71254 / 1721.04525, sights with boats 942.45450 / 2151.01072 / 2151.01072, data 229.47270 each tier, 10% on non-room spending 509.363974 / 759.619596 / 969.752867."
   },
   {
-   "id": "guatemala-7-days:daf6ee60bcd8",
+   "id": "guatemala-7-days:d91897d47fdb",
    "slug": "guatemala-7-days",
    "path": "sections[10].paragraphs[2]",
-   "sentence": "The rooms are the two hotels above, at weeknight rates except nights 4 and 5, a Friday and a Saturday on this Tuesday start, at Regis’s weekend average of about USD 151.",
+   "sentence": "The mid-range estimate uses weeknight rates at the two hotels above except on nights 4 and 5.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "The model uses weekday rates on Tuesday to Thursday and Sunday."
+  },
+  {
+   "id": "guatemala-7-days:46134eba1517",
+   "slug": "guatemala-7-days",
+   "path": "sections[10].paragraphs[2]",
+   "sentence": "With a Tuesday start, these fall on Friday and Saturday, when the Regis averages about USD 151 a night.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.kayak.com/Panajachel-Hotels-Regis-Hotel-Spa.244617.ksp",
@@ -14258,15 +14269,15 @@
    "note": "Tuesday start: night 4 Friday, night 5 Saturday"
   },
   {
-   "id": "guatemala-7-days:00aa62cb87f5",
+   "id": "guatemala-7-days:8c63b10588b6",
    "slug": "guatemala-7-days",
    "path": "sections[10].paragraphs[2]",
-   "sentence": "Food is about GTQ 260 a day each in Antigua and GTQ 360 at the lake, at the restaurants named above; Las Marías includes breakfast.",
+   "sentence": "The restaurants above cost about GTQ 260 per person a day in Antigua and GTQ 360 at the lake.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://hotellasmariasantigua.com/es/precios-y-tarifas/",
-   "evidence": "Las tarifas incluyen todos los impuestos y desayuno completo y continental.",
-   "note": "daily food figures from trip-cost menus (Restaurante del Arco, ITZAM, Atitlán Rest y Café) at the 5 December reading"
+   "source": "https://www.itzam.com.gt/es/fullmenu",
+   "evidence": "«Churrasquito» Q135",
+   "note": "2026-12-12 · Mid-range meals per person in Antigua (3 × (75 + 135 + 35) + 2 × 19 + 12) / 3 ≈ 260. A full lake day costs 70 + 125 + 30 + 30 + 100 + 35 = 390 with drinks. Existing ~360 per day is the average for the three lake days excluding the market lunch (1085 / 3). See docs/editions/guatemala.md."
   },
   {
    "id": "guatemala-7-days:dcc7e93838eb",
@@ -17824,5 +17835,5 @@
    "note": "2026-12 alignment (re-check 5 Dec): tourist assistance 1500 / INGUAT +502 2290-2800 (INGUAT asistur page, Canada); 2290 2810 dropped"
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-12"
 }
