@@ -1,5 +1,61 @@
 # Brazil edition log
 
+## Family, SIM/eSIM and day-trip guides · translation-reviewed · 12 December 2026
+
+English source `4f62478f372d4be3f5b8b83cd192b4383fc91f0c`, reviewed overlays `e07f34af310ec5f6e5ac21ae83a3f0e3919250b4`. All 70 translations are `reviewed`. English and registry entries remain `drafted`. No release. The existing 22 guides in each language are unchanged.
+
+Independent readers compared all 873 strings per language with English, then a fresh reader checked all 368 long strings including sources. A separate judge checked 150 long strings without sources plus 30 short strings per language. The three sample columns count errors before corrections, with booking errors included in the long count. Each first sample passed (at most five long errors, at most one booking error). Corrections and [cross-language checks](brazil-family-sim-daytrips/phase7-crosscheck.md) did not change the scores. The requested medium effort applied to the judges too. No external translation service.
+
+| Language | Seed | Long | Booking | Short | Errors | Warnings (5) | Warnings (27) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| de | 26121200 | 0 | 0 | 0 | 0 | 7 | 61 |
+| fr | 26121201 | 0 | 0 | 2 | 0 | 4 | 69 |
+| it | 26121202 | 3 | 0 | 1 | 0 | 4 | 61 |
+| es | 26121203 | 1 | 0 | 0 | 0 | 4 | 37 |
+| sv | 26121204 | 2 | 0 | 0 | 0 | 14 | 45 |
+| nl | 26121205 | 2 | 1 | 1 | 0 | 0 | 22 |
+| da | 26121206 | 1 | 0 | 1 | 0 | 0 | 18 |
+| no | 26121207 | 2 | 0 | 0 | 0 | 14 | 38 |
+| fi | 26121208 | 2 | 1 | 0 | 0 | 9 | 67 |
+| pl | 26121209 | 2 | 0 | 0 | 0 | 8 | 62 |
+| pt | 26121210 | 1 | 0 | 0 | 0 | 5 | 51 |
+| cs | 26121211 | 4 | 1 | 0 | 0 | 23 | 114 |
+| hu | 26121212 | 3 | 0 | 1 | 0 | 0 | 26 |
+| ro | 26121213 | 3 | 1 | 0 | 0 | 10 | 66 |
+
+The 70 overlays have 0 translation errors and 102 warnings. Readers checked number formatting, centuries, names and negation or limitation cues. The number tool's suggestions for clause numbers and Brazilian legal identifiers were excluded. No short or cross-language duplicate candidates remain in scope. Register matches were ordinary Hungarian suffixes, Danish prepositions, Spanish subjunctives or app names and Italian references to Lei Áurea. Two Portuguese source notes triggered language detection in error. The independent samples found and corrected 26 long errors including four booking issues and six short errors.
+
+Build and validation for `https://latamvela.com` passed with 4,276 pages, 4,156 indexable and 249 published articles per language. Validation reused the input cache for unchanged published translations and reported 6,467 existing translation warnings. A separate private Chromium preview followed each language home page through the Brazil hub to the five guides at 390 px. All 70 passed checks for headings, image decoding, tables, page width and Stay22 link attributes and campaigns. No live booking or payment was attempted.
+
+The translation commits did not change English, the registry, photos, existing guides or shared code. The branch had no conflicts with main at `64ebef86`. Keep the PR in draft. Before a separately authorised release, recheck the TUPA age boundary, time-sensitive December 2026 taxi exception and gaps in the English log below.
+
+## Family, SIM/eSIM and day-trip guides · English acceptance · 12 December 2026
+
+Branch `codex/brazil-family-sim-daytrips-en-review`. English source `4f62478f372d4be3f5b8b83cd192b4383fc91f0c`. All five articles and registry entries remain `drafted`. No translation, publication, PR, CI or merge. Use this English commit for the next separately authorised translation stage. Keep all 15 languages together for release.
+
+The branch starts at main `64ebef86`. The Brazil registry, original drafts, photos, independent checks and handoff were carried over with source commit references from `cb61190f`, `d0a5ee37` and `5d48139f` on `claude/project-thread-fu5vl9` (tip `df17d565`). The Stay22 rules from `f1484aaa` were already on main. The final RESUME note was retained and the generated 8 December freshness reports were omitted. The original handoff branch is unchanged.
+
+### Independent checklist
+
+Five editors worked separately on the [original findings and fact reports](../handoff/brazil-family-sim-daytrips/). A sixth reviewer checked only those findings. No new scores. A gap means that the guide names an unconfirmed detail and gives the reader a practical next step. The named hotels are intentional under Yuki’s Stay22 rule.
+
+- **family-brazil** — Pass. F1 gives GIG counters, tariff bands, the temporary December exception and vehicle limits. The linked airport fare PDF could not be read, so the fixed fares use the reproduced municipal resolution. Ask the operator about SUV pricing and pushchair space. F2 distinguishes both parks and the Argentine student conditions. F3 retains hotels and removes restaurant names. F4–F8 cover room occupancy, Praia Vermelha, whale locations, the Centro warning, national repellent guidance and a daytime coach.
+- **connectivity-brazil** — Pass. F1–F2 disclose two gaps, the start of an early Claro purchase and passport-only activation at Aerochip. Buy and activate on arrival, or use a Claro shop for a physical SIM. F3 adds Vivo and TIM pricing from their now-readable pages. F4–F5 preserve the previous two-person correction and removal of market shares. The physical SIM price remains unconfirmed. F6–F7 state the regional coverage limits and both roaming exclusions.
+- **day-trips-from-rio-de-janeiro** — Pass. F1 uses Cometa’s journey range for the same route. Única’s duration is unconfirmed. F2 adds two sights. F3 is partial, with a meal and rides included but no confirmed distance or exact station-to-park fare. F4–F7 add two walks, correct the Niterói half-day arithmetic, advise cash and remove another operator’s boarding charge. Check terminal fees and the last Teresópolis bus for the actual date. F8 is the hotel exception.
+- **day-trips-from-salvador** — Pass. F1–F2 add the Recôncavo private trip and two named schooner options with booking details. F3 is partial. The Praia do Forte model includes food and excludes castle admission and a possible detour charge. Cachoeira lunch and itinerary changes are unpriced. F4–F6 add the Mar Grande walk, distinguish the airport bus from the Águas Claras coach and explain return arrangements. Águas Claras fares and running times remain uncertain. F7 is the hotel exception. F8 removes the unequal comparison because the Ilha Bela terminal charge is unclear.
+- **day-trips-from-sao-paulo** — Pass after a second pass on F4. F1–F2 give the tourist train booking channel and return, bus 424 on weekends and holidays, and the weekday alternative. Later sales dates, train fares and Line 10 journey time remain unconfirmed. F3 excludes the closed aquarium. F4 now includes both museums and two lunches using an August 2026 village buffet estimate, about R$180 in total. F5 prices the Embu bus. F6 names the operator and terminal but lacks confirmed fares, running times and frequency for Campos do Jordão and São Sebastião. F7 distinguishes the 2026 Holambra coach example from the 2027 show tickets. F8 is the hotel exception.
+
+All nine critical findings were fixed or explicitly qualified. The independent reviewer counted 6/6 other findings fixed for family, 5/5 for connectivity, 5/6 for Rio, 4/5 for Salvador and 4/5 for São Paulo, excluding hotel-only findings. The three partial items are Rio F3, Salvador F3 and São Paulo F6. Only São Paulo needed two passes.
+
+### Checks and limits
+
+- All five article checks passed. Brazil edition lint across 27 articles found 0 errors and 8 warnings. Four concern product spellings in these drafts (WhatsApp twice, YouTube and LiraBus). The other four concern existing published articles (one Rio personal recollection and three WhatsApp spellings). No edits to those articles.
+- The 26 images were visually reviewed and have distinct source hashes. Commons author and licence spot checks covered at least three per guide. Some individual file pages were inaccessible, so other photos in the same guide were sampled. The GRU photo now credits Arne Müseler’s website. The existing named hotel records match the stay guide. Connectivity keeps the generated first-nights box.
+- Chromium ran from the English home page through the Brazil hub to all five drafts at 390 and 1366 px. Only the isolated browser session received the extra cards and pages, generated with the normal renderer. Horizontal tables scrolled to the last column. No page overflow, broken local article links or failed article images. Stay22 links retained `aid=mononippon`, article-specific campaigns and sponsored/noopener. The regular build omits the drafts from the Brazil listing, output directories and sitemap. Live draft pages, external booking flows and an exhaustive source URL scan were not tested.
+- Local build and full validation used `--origin https://latamvela.com`. The initial full check covered the existing published site. The final build reused validation results only for unchanged inputs. 4,276 pages, 4,156 indexable, 249 published guides, 0 errors and 6,467 translation warnings on existing content and site copy. No overlays for these five drafts were involved.
+
+For later maintenance only, check the existing Rio and transport guides against the temporary December 2026 taxi exception. Earlier handoff flags for the Pantanal Discovery 2027 dorm price and Salvador’s intercity terminal remain outside this batch. No edits were made to published guides.
+
 ## Translation draft · 30 November 2026
 
 Branch `codex/brazil-translation`. Source English commit `1a2a01172c3e3a968160a2178101e9a532ea037c`. Compared all 22 English articles with main at `1574c009ddc253a16e8b6fd50ebd6ddf18f4e98f`. Each language contains 22 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
