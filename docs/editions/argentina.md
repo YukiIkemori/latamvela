@@ -1,5 +1,82 @@
 # Argentina edition log
 
+## 12 December 2026 · Translation precheck · Five new Argentina guides
+
+Stage `translation-prechecked` on `codex/argentina-en-checklist-20261211`. This entry covers only
+`family-argentina`, `connectivity-argentina` and day trips from Buenos Aires, Mendoza and Salta.
+The English baseline is `66cff651`. **Do not deploy.** All 70 new overlays remain `translated`.
+The five registry entries remain `drafted`. The inherited English `review.status` is `published`,
+so the generator includes the five English pages in indexable output. The English checklist below
+still applies, including the four unavailable Buenos Aires prices.
+
+For each language, a reader other than the translator checked all 924 strings against English.
+A second reader checked all 366 long strings, including sources, and booking conditions across guides.
+A fresh judge sampled 150 of the 245 long non-source strings and 30 short strings using the seed shown.
+The sample counts are findings before fixes. Each first draw passed the limits of five errors and one
+booking-critical error in 150. Paired counts show total findings / booking-critical findings.
+Extra fixes came from pattern checks outside the samples.
+
+| Language | Strings | Full | Second pass | Seed | Long sample | Short / 30 | Extra fixes | Errors | Warnings |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 924 | 20/4 | 3/1 | 61120 | 3/0 | 0 | 0/0 | 0 | 21 |
+| fr | 924 | 16/6 | 6/0 | 61121 | 1/0 | 0 | 2/0 | 0 | 17 |
+| it | 924 | 22/8 | 2/0 | 61122 | 2/1 | 0 | 0/0 | 0 | 17 |
+| es | 924 | 15/6 | 8/6 | 61123 | 1/0 | 0 | 0/0 | 0 | 11 |
+| sv | 924 | 17/11 | 4/0 | 61124 | 3/0 | 0 | 0/0 | 0 | 12 |
+| nl | 924 | 29/4 | 7/0 | 61125 | 0/0 | 0 | 2/2 | 0 | 2 |
+| da | 924 | 41/5 | 1/0 | 61126 | 0/0 | 1 | 0/0 | 0 | 5 |
+| no | 924 | 30/3 | 6/4 | 61127 | 1/0 | 0 | 1/1 | 0 | 6 |
+| fi | 924 | 34/3 | 5/2 | 61128 | 2/0 | 0 | 0/0 | 0 | 10 |
+| pl | 924 | 36/7 | 10/2 | 61129 | 4/0 | 0 | 0/0 | 0 | 17 |
+| pt | 924 | 22/6 | 3/0 | 61130 | 0/0 | 0 | 0/0 | 0 | 6 |
+| cs | 924 | 34/1 | 2/1 | 61131 | 4/0 | 0 | 0/0 | 0 | 27 |
+| ro | 924 | 28/6 | 2/1 | 61133 | 1/0 | 1 | 0/0 | 0 | 0 |
+| hu | 924 | 47/4 | 8/1 | 61132 | 1/0 | 1 | 2/0 | 0 | 12 |
+
+Only these guides received number-format changes. Law and standard numbers and the Gol 1.6 model name
+retain their identifiers. Readers checked the remaining warnings for negation, exclusivity and numbers,
+including VAT abbreviations read as Roman numerals. Shortening checks found no missing text. Register,
+language and duplicate flags came from inflections, place names and shared captions or names.
+Cross-language checks covered transfers, breakfast VAT, admission rules, required documents, departure
+times, return fares, prices per person and family totals. No known translation error remains open.
+
+## 11 December 2026 · Family, SIM/eSIM and day trips · English checklist closed
+
+Resume on `codex/argentina-en-checklist-20261211`. English content commit
+`d0e39bdbb3c3f68579e97bacedf4f589229bae71` descends from the [8 December handoff](../handoff/argentina-family-daytrips-sim/README.md)
+at `73ed8e4f`. The latest main checked was `64ebef86`. No merge or PR.
+Use this entry in place of the old memo's immediate publication steps. **Do not deploy this branch.**
+All five registry rows remain `drafted`, but the inherited `review.status` is `published` and the generator
+uses that field. A local build therefore includes all five indexable English pages. No new overlays exist.
+Keep the family guide's link to the Buenos Aires day trips out until the target is published with all languages.
+
+The 8 December contracts were checked after the second and final edit round. A separate reader confirmed
+all five passes without rescoring. Booking gaps follow the [English workflow](../english-workflow.md) and
+the four Buenos Aires exceptions agreed on 9 December. No further editing round is due.
+
+| English guide | Result and remaining limits |
+| --- | --- |
+| `family-argentina` | Pass. #7 adds JetSMART, Vía Bariloche and subte access. Aerolíneas Argentinas child fares and seating are still unconfirmed. #10–11 use Palermo dinners and a recalculated ARS 6,320,000 for four, excluding international flights and the Iguazú airport taxi. |
+| `connectivity-argentina` | Pass. #2 names all three shops in Abasto Shopping. Hours are the mall's, with Movistar counter hours and services to check separately. #8 compares the data, duration and phone number with a local pack. Roaming depends on the home plan. |
+| `day-trips-from-buenos-aires` | Pass. #1–4 state the gaps for the Areco coach, lunch and taxi, El Ombú and Buquebus. No assumed prices. The Areco operator and times, Buquebus terminal address and sailing details, public launch fares and bus 57 fare and timing remain unconfirmed. #8 retains the agreed hotel box. #15 concerns the existing entry guide and stays open there. |
+| `day-trips-from-mendoza` | Pass. #4 keeps a city base for Uco. #6 adds bike hire and buses, #14 a second shared tour. #9 prices the car and mileage with a fuel quantity. Las Cuevas lunch, pump price and peso conversion remain open. Chains cost extra in winter. #8 and family #14 direct parents to check age 12 at booking because the park and decree differ. The under-16 trail limit remains unconfirmed. |
+| `day-trips-from-salta` | Pass. #4 adds local meal, fuel and admission examples. Lunch in Cachi, Humahuaca and San Antonio de los Cobres and Cachi museum admission are extra. #5 separates road times from coach services. Exact fares and schedules including Balut need the counter. #7 adds San Lorenzo. #8 gives Quilmes admission and access, with distance from Cafayate still open. |
+
+All other existing articles and the issues listed for them in the original handoff remain outside this change.
+The next stage is a separate translation task. Wait for Yuki to start it.
+
+Checks on the final English files (11 December). All five `article_check` runs passed. Argentina
+`edition_lint` had 0 errors and 13 spacing warnings, including seven on WhatsApp and BA WiFi in the
+connectivity guide. None of the five has expired or stale entries in the freshness scan. All 36 inline
+and 32 related links point to guides published on main. Unit tests passed with one skip out of 373.
+In Chromium at 390 and 1366 px, all five opened from the English Argentina hub on both local builds.
+The 26 photos loaded, source and credit panels opened, Stay22 links had sponsored and noopener, and
+there was no horizontal page overflow. No live bookings or full external URL sweep.
+
+`generate.py` and `validate.py` with `--origin https://latamvela.com` passed for the branch (3,831 pages,
+3,711 indexable) and a temporary, conflict-free preview with main (4,281 pages, 4,161 indexable).
+The full validators reported 5,595 and 6,467 translation warnings respectively on existing content.
+
 ## Translation draft · 30 November 2026
 
 Branch `codex/argentina-translation`. Source English commit `558569a588224a3f97e31439f3b52da8f8e6b636`. Compared all 21 English articles with main at `0ffee3b68a000feaa6ae2c7c52dff9f5ad489498`. Each language contains 21 translated article overlays and a country hub. The drafts use the stable-ID source packets. The normal site build retains its English-only publication controls. Local reader previews exercised the production overlay merge and renderer for every article and hub. The English data supplies any costSummary.
@@ -379,3 +456,8 @@ Independent review (not the translator): checker round 4 clean (0 ERROR), automa
 ## French wave 2 (2026-12-06, claude/fr-wave2)
 
 3 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check argentina fr` 0 errors; marked reviewed, then published.
+
+## Family, connectivity and day-trip guides published, 2026-12-12 (Claude, integration branch claude/project-thread-l0h8xq)
+
+Accepted independently of the writers (Yuki, 12 December 2026: publish every existing guide). Booking-critical claims were re-read on their official or operator pages (entry and minors' rules, admission and child bands, fares, airport taxis, SIM/eSIM plans); unconfirmable items stay written as "not published, ask the operator". `translation_check` 0 ERROR in all 14 languages. English, registry and all 14 overlays set to published in one go (15 languages at once).
+No fixes needed. Not re-read: Mendoza Decree 2596/2026 PDF (403; the Horcones under-12 rate stays hedged).

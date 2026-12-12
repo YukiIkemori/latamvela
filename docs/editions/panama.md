@@ -1,5 +1,83 @@
 # Panama edition log
 
+## Family, day trips and SIM/eSIM · 11 December 2026 · translation-reviewed, unpublished
+
+Branch `codex/panama-translation`, content through `2beda0b8`. Both handover commits are retained.
+The reviewed English at `fab39f4c` was combined with main `64ebef86` in `2aed48d0`.
+English and registry remain `drafted`. All 42 new overlays are `reviewed`. No release or ready-for-review action is authorized.
+The December 8 resume instructions below are historical. Keep this PR in draft pending Yuki's publication decision.
+
+Direct GPT-6.3 Astra translations at medium effort covered 467 stable IDs per language.
+A separate reader compared every row with English. A fresh judge then read all 118 eligible
+non-source strings of 120+ characters, plus 32 random strings of 60–119 characters and
+30 separate short strings. Each sample used the same three guides. A new seed reshuffles
+the 118 long rows and redraws the smaller groups. The main limit was 5 errors including at most
+1 critical error in 150 rows. Failures received a second full review and a fresh judge.
+Counts below are error rows / critical rows. Short counts refer to the final draw.
+The [sample records and cross-check](../precheck/panama/family-day-trips-connectivity/phase7-crosscheck.md)
+keep the first results, separate cross-check findings and fixes.
+
+| Language | Full read | Seed 61211 | Second full read | Seed 61212 | Short |
+| --- | --- | --- | --- | --- | --- |
+| de | 12/5 | 2/1 | — | — | 0/0 |
+| fr | 13/2 | 2/2 | 6/3 | 3/0 | 0/0 |
+| it | 9/2 | 2/2 | 4/1 | 0/0 | 0/0 |
+| es | 7/0 | 5/2 | 4/3 | 2/0 | 0/0 |
+| sv | 6/0 | 0/0 | — | — | 0/0 |
+| nl | 14/9 | 2/1 | — | — | 0/0 |
+| da | 8/5 | 3/2 | 2/0 | 1/0 | 0/0 |
+| no | 19/13 | 3/1 | — | — | 1/1 |
+| fi | 10/2 | 2/0 | — | — | 0/0 |
+| pl | 14/6 | 2/0 | — | — | 0/0 |
+| pt | 11/5 | 1/1 | — | — | 1/1 |
+| cs | 11/8 | 5/4 | 4/3 | 4/1 | 0/0 |
+| hu | 18/5 | 2/1 | — | — | 0/0 |
+| ro | 14/5 | 1/0 | — | — | 2/1 |
+
+The numbers pass proposed five changes, all in the existing Norwegian 7-day guide. None were applied.
+For the three new guides the QA scans found no compressed rows or duplicated long text. Reviewers
+checked the register and language candidates against English. They included possessives, proper
+names in Spanish and mobile tariffs. The table records the judges' findings separately from
+later clarifications, including the wording of the rule on airline connections for unaccompanied minors.
+
+`translation_check.py panama` returned zero errors across 294 overlays. For the 42 new ones,
+reviewers checked 41 warnings, 65 register candidates and 4 language candidates. There were no
+remaining number patches for these guides. The full build and validation after combining the
+branches passed. The final build and validation with `--changed` against `2aed48d0` passed for
+4,276 pages (4,156 indexable) with 10 unrelated warnings. The drafts were absent from the site.
+An offline Chromium check rendered the 45 draft pages through the site's article renderer
+at 390 and 1366 pixels. All 90 checks passed for language, title, short answer, hero image
+and horizontal overflow. No live URLs or third-party booking flows were tested.
+
+
+## Family, day-trip and SIM/eSIM guides — 8 December 2026 (stage `english-reviewed`, PAUSED by Yuki)
+
+**Paused on 2026-12-08 at Yuki's request (all threads stopped). Nothing merged; no PR opened yet.**
+Branch `claude/project-thread-276w0k` (from `main` at `5230b58`).
+
+Three new English guides (kind `planning`): `family-panama`, `day-trips-from-panama-city`, `connectivity-panama`.
+Written by one worker each, then independently reviewed by a different worker each (fact check, photo check, one
+blind score with `briefs/editor.md`, edits to that list, closed by checklist; no re-score).
+Review fields set (`factCheckedOn` etc. 2026-12-08) but `review.status` and registry status are still `drafted`
+on purpose: Panama is public, so English is flipped to `published` only together with the 14 overlays.
+
+Shared code change on this branch (same lines proposed to all 11 country threads so merges do not conflict):
+`FIRST_NIGHTS_RE` gains `connectivity`; `answer_booking_allowed` and edition_lint 5a allow hotel boxes on
+`family-` and `day-trips-` guides (hotels copied from `where-to-stay-panama`).
+
+| Guide | Blind score | Contract | Open items |
+| --- | --- | --- | --- |
+| family-panama | 7.5 | 5/5 critical, 7/8 other | no Pacific beach/Taboga/Gamboa family option; Punta Culebra out (stri.si.edu blocked); no child rates for Guna Yala/Bocas boats; Miraflores photo licence re-check |
+| day-trips-from-panama-city | 7.5 | 6/6 critical, 5/8 other | no Soberanía fee or El Valle/Portobelo bus fares published; lunch outside totals; one tour operator only; Canal Railway and Pacific beach day missing; UNESCO 403 |
+| connectivity-panama | 7.0 (scored by the reviewer itself, no fresh worker available) | 4/4 critical, 4/6 other | Tigo prices from La Estrella de Panamá 28 Apr 2026 (tigo.com.pa 403); SIM card price unpublished; no coverage maps for Bocas/Boquete |
+
+**Next steps to resume:** (1) build+validate, commit; (2) translate the three guides into the 14 languages
+(skill `latamvela-translate`, one Sonnet worker per language), then `translation_numbers.py` (only these
+slugs' lines) and `translation_check.py`; (3) independent check per `10-translation-check-prompt.md`
+(about 150 sampled sentences per language, known traps: one-way/return, "within 24 h" vs "24 h before",
+pl lodża, sv middagstid, "the night of"); (4) set English and all overlays to `published`, registry
+`published`; (5) merge `main` in, open the PR (draft, then ready), CI, merge, check the live pages.
+
 ## Translation review — 30 November 2026 (stage `translation-reviewed`)
 
 **Status: all 14 languages reviewed** (de fr it es sv nl da no fi pl pt cs hu ro), 18 overlays each, every overlay `review.status: reviewed` (252). `liveLanguages` stays `["en"]`: translated pages are built noindex until Yuki adds the languages. Branch `claude/project-thread-h3c7h5` (the #57 translation commits plus the review fixes).
@@ -179,3 +257,8 @@ Independent review (not the translator): checker round 4 clean (0 ERROR), automa
 ## French wave 2 (2026-12-06, claude/fr-wave2)
 
 2 held fr overlays read sentence by sentence against the current English by an independent reviewer (not the translator): small fixes (keywords, a gender, a currency format, one mistranslation), no invented or dropped facts or numbers, none booking-critical. `translation_check panama fr` 0 errors; marked reviewed, then published.
+
+## Family, connectivity and day-trip guides published, 2026-12-12 (Claude, integration branch claude/project-thread-l0h8xq)
+
+Accepted independently of the writers (Yuki, 12 December 2026: publish every existing guide). Booking-critical claims were re-read on their official or operator pages (entry and minors' rules, admission and child bands, fares, airport taxis, SIM/eSIM plans); unconfirmable items stay written as "not published, ask the operator". `translation_check` 0 ERROR in all 14 languages. English, registry and all 14 overlays set to published in one go (15 languages at once).
+No fixes needed. Not re-read: +Móvil price list (JavaScript page) and tigo.com.pa (403); left as read on 8 December.
