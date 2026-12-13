@@ -289,3 +289,37 @@ same named hotels as `where-to-stay-ecuador` (shared rule for the 11 countries: 
   nights", TelefériQo standard fares, directionless airport transfer, Galápagos cruise signal); residual sample
   seed 8812, 150 long rows per language: serious errors sv 1, it 1, da 1, nl 1, pl 1, all others 0 (all PASS,
   Yuki's rule 0-1). Overlays marked reviewed, then published.
+
+## 12 December 2026 — published guide corrections (codex/ecuador-dec12-facts)
+
+Base `64ebef86`. Seven existing guides. Checks below use 12 December 2026 UTC. Only the changed facts
+were reviewed. All other source dates and the publication status of each overlay remain as before.
+
+- **Safety.** [Registro Oficial, fifth supplement 408](https://www.registroficial.gob.ec/quinto-suplemento-no-408/)
+  published Decree 532 on 12 November. It extended the state of emergency for 30 additional days in eight
+  provinces, including Pichincha. [The Constitutional Court](https://www.corteconstitucional.gob.ec/dictamen-6-26-ee-26/)
+  limits the original Decree 498 to the eight provinces. The [UK](https://www.gov.uk/foreign-travel-advice/ecuador)
+  dates the extension from 11 November. [Germany’s advice](https://www.auswaertiges-amt.de/de/service/laender/ecuador-node/ecuadorsicherheit/223232)
+  still lists those provinces on 11 December, with the text unchanged since 1 December.
+  I could not establish a precise expiry or a subsequent measure from the Ecuadorian texts available,
+  including [issues 426 and 427](https://www.registroficial.gob.ec/245427-2/) and the accessible
+  [supplements](https://www.registroficial.gob.ec/255776-2/). The PDF of the fifth supplement to 427
+  did not open. The safety guide no longer gives 10 December as the end. Quito, both itineraries and
+  where-to-stay now direct readers to local notices and checkpoint instructions. Recheck new decrees
+  before giving a current end date or describing restrictions as lifted.
+- **Baltra.** The [national park](https://galapagos.gob.ec/informacion-de-interes-para-la-llegada-a-las-islas/)
+  lists USD 5 per adult and USD 2.50 for children under 11 for the bus from Baltra airport to the Itabaca
+  Channel (about ten minutes). The barge costs USD 1 separately. [Lobito](https://lobitogalapagos.com/)
+  previously listed under 12 on 8 December. Its homepage now showed a challenge and the [ticket terms](https://tickets.lobitogalapagos.com/terms)
+  required JavaScript. No new operator verification date was assigned. Both the family and transport guides
+  ask readers to check the fare for age 11 with Lobito. The unconfirmed departure frequency was removed.
+  The children in the family example are 6 and 9, so USD 15 for four bus tickets and USD 49 with the
+  barge and pickup remain correct.
+- **Translation review.** Direct changes by stable ID from the existing published overlays, no translation
+  service. An independent reader compared all 12 changed IDs in each of 14 languages (168 comparisons).
+  Clarified the Czech pickup capacity, fixed a Portuguese resident-fare phrase and explicitly attributed
+  the German advisory in every language. A second check compared the changed IDs and the untouched overlay
+  fields with the base. No status changes, no new guides. Register scan matches on these IDs were Danish
+  sentence-initial `I` and Hungarian currency, names and suffixes. No short, duplicate or wrong-language
+  candidates on the changes. All seven English article checks passed. See the draft PR for final build,
+  translation and generated-route results.
