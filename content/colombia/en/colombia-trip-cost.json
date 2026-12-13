@@ -31,13 +31,13 @@
   },
   {
    "title": "The trip this budget covers",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-12",
    "paragraphs": [
     "Two adults follow the ten-day route from Wednesday 9 to Friday 18 December 2026: three nights in La Candelaria in Bogotá, with the Gold Museum on Thursday and Monserrate on Friday; a flight on Saturday 12 December to José María Córdova airport (MDE) and three nights in El Poblado, with the cable car up to Parque Arví on Sunday and Plaza Botero and the Museo de Antioquia on Monday, the days our [Medellín guide](colombia/medellin) gives them (the Arví cable does not run on Tuesdays); then a flight on Tuesday 15 December to Cartagena (CTG), three nights by the walls, San Felipe on Thursday and the flight home on Friday.",
     "Those dates fall early in the dry December-to-February season that our [first-trip guide](colombia/first-trip-colombia) recommends, before the Christmas-to-mid-January peak. The flights are Wingo's fares for those days, the same at every level. The rooms are KAYAK's averages over the two weeks to 2 December: the Sunday-to-Thursday average for seven nights, and the Friday-and-Saturday average for the Friday in Bogotá and the Saturday in Medellín. These are typical rates, at the hotels of our [where-to-stay guide](colombia/where-to-stay-colombia), one set per level.",
     "Other dates change the bill. February is cheaper to fly: Wingo's lowest fares were COP 59,900 from Bogotá to Medellín and about COP 101,000 on to Cartagena, about COP 200,000 a person less than these dates. Christmas to mid-January costs more: Medellín–Cartagena reached COP 717,733 on 28 and 31 December, and Hotel 3 Banderas's own rate for a standard double is COP 390,000 in low season and COP 530,000 in high season.",
     "Hotels in the national tourism register charge foreign visitors who live abroad no 19% VAT on rooms, so the rates carry none. A suggested restaurant tip of up to 10% is voluntary by law; the buffer covers it.",
-    "Five costs are the same at every level: the Gold Museum (COP 21,000 for foreign visitors, closed on Mondays), the return ride up Monserrate (COP 35,000 from Monday to Saturday), the Museo de Antioquia (COP 46,000 for international visitors), the Arví cable car (COP 26,700 a ride for foreign visitors, both ways counted) and the full San Felipe ticket (COP 38,000). Tigo's ten-day prepaid package with 3.5 GB of data cost COP 15,000 under its November 2026 terms. No visa fee is counted; Canadians pay COP 270,000 on arrival, and our [entry guide](colombia/entry-colombia) has the rules.",
+    "Five costs are the same at every level: the Gold Museum (COP 21,000 for foreign visitors, closed on Mondays), the return ride up Monserrate (COP 35,000 from Monday to Saturday), the Museo de Antioquia (COP 46,000 for international visitors), the Arví cable car (COP 26,700 a ride for foreign visitors, both ways counted) and the full San Felipe ticket (COP 38,000). The budget uses Tigo’s prepaid offer valid through 31 December 2026. For COP 15,000 per line, you get 3.5 GB for up to 10 days from the purchase confirmation text. Check the validity period before paying. No visa fee is counted; Canadians pay COP 270,000 on arrival, and our [entry guide](colombia/entry-colombia) has the rules.",
     "The shorter first trip, seven days with three nights each in Bogotá and Medellín and the flight home from Medellín on Tuesday 15 December, costs about COP 1,780,000 per person on a budget, COP 2,810,000 mid-range or COP 3,510,000 in comfort on the same hotels, meals and fares, with the Gold Museum, Monserrate, the Museo de Antioquia and the Arví cable car; our [seven-day itinerary](colombia/colombia-7-days) adds three more museums and taxis, about COP 1,860,000, 2,870,000 or 3,580,000 by its own count."
    ]
   },
@@ -127,7 +127,7 @@
   "transport-colombia"
  ],
  "publishedAt": "2026-11-29",
- "modifiedAt": "2026-12-05",
+ "modifiedAt": "2026-12-12",
  "sources": [
   {
    "label": "Superintendencia Financiera, TRM series",
@@ -370,10 +370,10 @@
    "checkedOn": "2026-12-02"
   },
   {
-   "label": "Tigo Colombia, November 2026 prepaid terms",
-   "url": "https://discovery-content-co.tigocloud.net/uploads/PLAN_PREPAGO_01_30_Noviembre_2026_a36d5699d4.pdf",
-   "supports": "3.5 GB and ten days of service for COP 15,000.",
-   "checkedOn": "2026-12-02"
+   "label": "Tigo Colombia, Paquetigos prepaid terms, 1–31 December 2026",
+   "url": "https://discovery-content-co.tigocloud.net/uploads/PAQUETES_SUSCRIPCIONES_Y_FAVORITOS_PREPAGO_01_31_Diciembre_2026_606f71efed.pdf",
+   "supports": "An active prepaid line with enough credit is required. COP 15,000 buys 3.5 GB for 10 days from the purchase confirmation text or until the data runs out, whichever comes first.",
+   "checkedOn": "2026-12-12"
   },
   {
    "label": "Migración Colombia, current tariffs",
@@ -425,9 +425,10 @@
    "2026-12 editor-round re-check (checker, 2026-12-02): 58 new or changed claims (ok 50, general 8); every total, table line, per-day figure, seven-day figure, pound conversion and day-9 cost re-computed with trip_cost_calc.py (for two 5,160,861 / 8,579,978 / 12,133,282; midPerPerson 4,290,000 matches the answer); KAYAK weekday and weekend averages, Wingo date fares, menu prices and the Bogotá (Decree 042) and Medellín meter tariffs read on their pages; the two taxi allowances are stated as estimates with their basis; fix: Wingo fare sentence no longer narrates the day the fares were seen; open: London fare rests on KAYAK's typical return.",
    "2026-12 wave-1 fix pass (writer, 2026-12-02): changed: Medellín sights aligned with the medellin guide's plan (Arví cable car on Sunday 13 December, Plaza Botero and the Museo de Antioquia on Monday 14 December) in place of MAMM; sights now five admissions (Gold Museum 21,000 + Monserrate 35,000 + Museo de Antioquia 46,000 + Arví line L return 53,400 + San Felipe 38,000 = COP 193,400 a person, 386,800 for two); every total recomputed with .work/expansion/colombia/trip_cost_calc_w1fix.py (for two 5,313,541 / 8,732,658 / 12,285,962; per person 2,656,771 / 4,366,329 / 6,142,981; per day 265,677 / 436,633 / 614,298, without room 173,525 / 252,329 / 303,809; buffer 315,500 / 458,780 / 552,380; seven days per person 1,779,830 / 2,807,198 / 3,512,377; with the London flight £1,334–1,734 / 1,709–2,109 / 2,099–2,499 per person); answer, totals table, subtotal table, level headings, trip and fixed-cost paragraphs, flight table, description and FAQs 0 and 2 updated; Museo de Antioquia tariff read from its 2026 banner image. Not done (why): day-9 Cartagena costs unchanged (no Cartagena change); the budget level's M86 ride ends at the Museo Nacional stop, as the bogota guide says, and the walk or taxi on to La Candelaria is not priced separately (open for the checker: not a destination-guide figure).",
    "2026-12 re-check after editor fix (checker, 2026-12-02): 19 new claims (ok 17, fixed 0, softened 0, removed 0, unverifiable 0, general 2); fixes: costSummary midPerPerson 4,290,000 -> 4,370,000 to match the text. Arithmetic re-run with trip_cost_calc_w1fix.py: for two 5,313,541 / 8,732,658 / 12,285,962, sights 386,800 for two (193,400 each); the mid-range rounded rows sum 20,000 above the total, covered by the 'lines are rounded' note.",
-   "2026-12 alignment (checker, 2026-12-05): its own five-sight model kept (ten days 2,660,000 / 4,370,000 / 6,140,000 per person; seven days 1,780,000 / 2,810,000 / 3,510,000); one clause each in the answer, section 0, the seven-day line and FAQ 1 now gives the itineraries' own counts (ten days 2,780,000 / 4,480,000 / 6,250,000; seven days 1,860,000 / 2,870,000 / 3,580,000), which add the other paid museums and Bogotá taxis; fares stay the 2 December readings. 4 new claims ok."
+   "2026-12 alignment (checker, 2026-12-05): its own five-sight model kept (ten days 2,660,000 / 4,370,000 / 6,140,000 per person; seven days 1,780,000 / 2,810,000 / 3,510,000); one clause each in the answer, section 0, the seven-day line and FAQ 1 now gives the itineraries' own counts (ten days 2,780,000 / 4,480,000 / 6,250,000; seven days 1,860,000 / 2,870,000 / 3,580,000), which add the other paid museums and Bogotá taxis; fares stay the 2 December readings. 4 new claims ok.",
+   "2026-12-12: Tigo’s 1 December Paquetigos terms (pp. 1–2) and Plan Prepago (p. 3) both give 10 days for 3.5 GB at COP 15,000 per line through 31 December 2026. The undated comparison page (https://www.tigo.com.co/comparador/prepago) lists 7 days. The budget uses the dated terms, two packages for COP 30,000. Check the offer at purchase."
   ],
-  "factCheckedOn": "2026-12-05",
+  "factCheckedOn": "2026-12-12",
   "photosApprovedOn": "2026-11-30",
   "offersCheckedOn": "2026-11-30"
  },
