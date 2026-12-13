@@ -253,3 +253,34 @@ all eleven countries: `FIRST_NIGHTS_RE` + `connectivity`, lint and `answer_booki
   error ("giorni feriali"), fixed, resampled with seed 41093: 0 real errors. All overlays marked reviewed, then published.
 - Seen outside scope: pl "dni robocze" in other Costa Rica overlays (entry, first-trip, food, money, transport,
   san-jose); cs "lanovky" for ziplines in monteverde.
+
+## 2026-12-12 · Published-guide corrections, draft only
+
+Branch `fix/costa-rica-facts-dec12`, based on `64ebef86`. Four existing guides in English and 14 overlays each.
+No change to publication or review status. Sources below were consulted on 12 December 2026. These are
+listed terms on that date, with no separate effective date stated or guarantee of inventory.
+
+- `la-fortuna-and-arenal`: [ICT Northern Plains p. 27](https://www.ict.go.cr/flipbook/guias/flip-en/GUIA_LLANURAS_DEL_NORTE/files/basic-html/page27.html)
+  gives the Río Celeste waterfall as about 30 m. [Page 28](https://www.ict.go.cr/flipbook/guias/flip-en/GUIA_LLANURAS_DEL_NORTE/files/basic-html/page28.html)
+  distinguishes admission (08:00–14:00 daily) from departure (16:00). The old paragraph and its source
+  card relied on [Volcano Travel](https://volcanotravelcostarica.com/rio-celeste-hike-tenorio-national-park/)
+  for the 60 ft estimate and gave the same price for adults and children. The operator's actual tour
+  rates are US$120 per adult and US$84 per child aged 8–11, including transport, guide, admission and lunch.
+  The seven- and ten-day itineraries retain the Arenal guide link and link Río Celeste to the day trips guide.
+- `san-jose`: [ICT park page](https://www.visitcostarica.com/where-to-go/protected-areas/poas-volcano-national-park)
+  and [volcanoes page](https://www.visitcostarica.com/things-to-do/volcanoes) agree on 08:00 but give
+  15:30 and 16:00 respectively for closing. Follow the morning booking through [SINAC](https://serviciosenlinea.sinac.go.cr/).
+  No last entry inferred. The SINAC park page's 14:00 cutoff was visible only in search results.
+  [Transportes Jacó](https://www.transportesjacoruta655.com/rutas-y-horarios/) confirms Terminal Atlántico Norte in San José.
+  The existing Terminal 7-10 reference concerns La Fortuna and remains in place.
+- No edits for [Saily](https://saily.com/esim-costa-rica/). The cost guide already has US$18.99/26.99/36.99
+  per 30-day 3/5/10 GB plan, and both itineraries use the 5 GB price, in all 15 languages. Rounded totals stand.
+  The [ACTO brochure](https://www.acto.go.cr/wp-content/uploads/2023/01/BrochPNTEng.pdf) could not be opened.
+  Indexed extracts from ACTO and SINAC agree with the existing Tortuguero nesting and hatching months.
+  Full-text recheck remains open. No new check date or change to `best-time-costa-rica`.
+- Stable IDs only, 11 per language. A separate reviewer compared all 154 translations and found no
+  booking-critical errors. Standardised the Hungarian Río Celestét link. No external translation service.
+  Translation checker zero errors, no number proposals for these guides, no short, wrong-language or
+  duplicate flags on changed strings. Five Hungarian register matches are false positives.
+  Article checks pass. Edition lint has three unrelated brand-name warnings. Local Chromium exercised
+  all 60 generated pages and followed both new links in each language. No live changes.

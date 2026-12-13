@@ -3764,15 +3764,37 @@
    "note": "'one of the largest in the world'; 2,708 m on the ICT Poás park page ('rises to 2,708 metres above sea level')."
   },
   {
-   "id": "san-jose:3b8d8b9502c5",
+   "id": "san-jose:a7093d6bdfdf",
    "slug": "san-jose",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "It opens daily from 08:00 to 16:00, but it is an active volcano and visits are tightly managed: the number of people at the crater is capped, each visitor has 20 minutes at the viewpoint, and helmets are compulsory on the main trail.",
+   "sentence": "The park opens daily at 08:00.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.visitcostarica.com/where-to-go/protected-areas/poas-volcano-national-park",
+   "evidence": "Every day from 8 a.m. to 3:30 p.m.",
+   "note": "12 December 2026. Opening only. Closing conflicts with ICT volcano overview. Last admission unverified."
+  },
+  {
+   "id": "san-jose:5a1b4e3ed340",
+   "slug": "san-jose",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "Book a morning slot through SINAC and arrive at the time on your ticket.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.visitcostarica.com/where-to-go/protected-areas/poas-volcano-national-park",
+   "evidence": "Make your reservations",
+   "note": "12 December 2026. ICT links to SINAC. Morning is advice."
+  },
+  {
+   "id": "san-jose:da8107fe098c",
+   "slug": "san-jose",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "Poás is an active volcano and visits are tightly managed: the number of people at the crater is capped, each visitor has 20 minutes at the viewpoint, and helmets are compulsory on the main trail.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.visitcostarica.com/things-to-do/volcanoes",
-   "evidence": "There is a limit to how many visitors can be at the crater at any given time and a strict 20-minute time maximum.",
-   "note": "'open daily from 8 a.m. to 4 p.m.'; 'All visitors must wear safety helmets on the main trail to the crater overlook'."
+   "evidence": "a strict 20-minute time maximum",
+   "note": "12 December 2026. Poás section also requires helmets on the main trail."
   },
   {
    "id": "san-jose:fdf98bd86910",
@@ -3962,15 +3984,26 @@
    "note": ""
   },
   {
-   "id": "san-jose:a42f6c4a96ab",
+   "id": "san-jose:fabd35e3617f",
    "slug": "san-jose",
    "path": "faqs[5].a",
-   "sentence": "Yes: Irazú, about 2 hours east by Buses Metrópoli's 08:00 bus, opens daily from 08:00 to 15:30 for US$15 per non-resident adult, and Poás, above Alajuela, daily from 08:00 to 16:00 with 20 minutes at the crater.",
+   "sentence": "Yes: Irazú, about 2 hours east by Buses Metrópoli's 08:00 bus, opens daily from 08:00 to 15:30 for US$15 per non-resident adult.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.visitcostarica.com/things-to-do/volcanoes",
-   "evidence": "The park is open daily from 8 a.m. to 3:30 p.m. Entrance fee: local adult ₡1000; local child ₡500; nonresident adult US$15",
-   "note": "Poás 8–16, 20-minute maximum; Irazú bus 08:00 (ICT park page), about 2 h (ICT bus directory)."
+   "evidence": "nonresident adult US$15",
+   "note": "12 December 2026. Irazú. Bus and trip time carried forward from a42f6c4a96ab."
+  },
+  {
+   "id": "san-jose:a2c4ec9c6163",
+   "slug": "san-jose",
+   "path": "faqs[5].a",
+   "sentence": "At Poás above Alajuela you can spend up to 20 minutes at the crater.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.visitcostarica.com/things-to-do/volcanoes",
+   "evidence": "a strict 20-minute time maximum",
+   "note": "12 December 2026. Poás viewpoint."
   },
   {
    "id": "san-jose:95eb8857fac8",
@@ -13422,37 +13455,48 @@
    "note": ""
   },
   {
-   "id": "la-fortuna-and-arenal:d5bf08b6cf05",
+   "id": "la-fortuna-and-arenal:3b04d2da433f",
    "slug": "la-fortuna-and-arenal",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "With a fourth night, take a day trip to Río Celeste in Tenorio Volcano National Park, where two streams meet and the river turns sky blue below a waterfall of about 18 m; the trail continues through forest to a blue lagoon.",
+   "sentence": "Downstream, the river drops about 30 m over a waterfall.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://volcanotravelcostarica.com/rio-celeste-hike-tenorio-national-park/",
-   "evidence": "you can witness the stunning 60-foot waterfall as it empties into a pool of sky blue water",
-   "note": "Two rivers mix; ICT volcanoes page: 'The trail continues through dense forest to Laguna Azul.' 60 ft = 18 m."
+   "source": "https://www.ict.go.cr/flipbook/guias/flip-en/GUIA_LLANURAS_DEL_NORTE/files/basic-html/page27.html",
+   "evidence": "approximately 30 meters in height",
+   "note": "12 December 2026. ICT Northern Plains p.27."
   },
   {
-   "id": "la-fortuna-and-arenal:7c58eddcd312",
+   "id": "la-fortuna-and-arenal:5ad724306aaa",
    "slug": "la-fortuna-and-arenal",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "The park opens daily from 08:00 to 14:00, non-residents pay US$12 and must book ahead, and swimming is not allowed inside it.",
+   "sentence": "The park admits visitors daily from 08:00 to 14:00.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.ict.go.cr/flipbook/guias/flip-en/GUIA_LLANURAS_DEL_NORTE/files/basic-html/page28.html",
+   "evidence": "Admission to the park, daily from 8:00 a.m. to 2:00 p.m.",
+   "note": "12 December 2026. ICT Northern Plains p.28. Exit by 16:00."
+  },
+  {
+   "id": "la-fortuna-and-arenal:9d606e2b6b7d",
+   "slug": "la-fortuna-and-arenal",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Non-residents pay US$12 and must book ahead, and swimming is not allowed inside it.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.visitcostarica.com/things-to-do/volcanoes",
-   "evidence": "The park is open daily from 8 a.m. to 2 p.m. Entrance fee: Locals ₡800; nonresidents US$12. Reservations are required in advance.",
-   "note": "'Swimming is prohibited in the park'."
+   "evidence": "nonresidents US$12. Reservations are required in advance.",
+   "note": "12 December 2026. Tenorio section also covers swimming."
   },
   {
-   "id": "la-fortuna-and-arenal:41f4a132dadb",
+   "id": "la-fortuna-and-arenal:f7b32b39ca19",
    "slug": "la-fortuna-and-arenal",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "Volcano Travel's guided day trip leaves La Fortuna at 07:00 and takes about 8 hours for US$120, with park entry, lunch and transport.",
+   "sentence": "Volcano Travel's guided day trip leaves La Fortuna at 07:00 and takes about 8 hours for US$120 per adult or US$84 per child aged 8–11, with park entry, lunch and transport.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://volcanotravelcostarica.com/rio-celeste-hike-tenorio-national-park/",
-   "evidence": "Naturalist guide, park tickets, lunch, fruit, bottled water and transportation.",
-   "note": "7:00 am; Duration: 8 hours (approx.); $120."
+   "evidence": "CHILD $84 Applies from 8 to 11 years old",
+   "note": "12 December 2026. Adult US$120. Tour details on the same page."
   },
   {
    "id": "la-fortuna-and-arenal:d7a75e285f1a",
@@ -19032,7 +19076,62 @@
    "source": "https://datos.aresep.go.cr/ws.datosabiertos/Services/IT/PliegoTarifario.svc/ObtenerPliegoTarifarioAutobus/0",
    "evidence": "iento\":\"T2735\",\"nombreFraccionamiento\":\"SAN JOSE-PLAYAS DE MANUEL ANTONIO\",\"indMedicionARESEP\":null,\"provincia\":null,\"promedioKmViaje\":\"181.55\",\"tarifaRegular\":\"6160.00\",\"tarifaAdultoMayor\":\"4620.00\",\"reso",
    "note": "2026-12 alignment: Tracopa fares now name the route (ARESEP T2735 Manuel Antonio by Route 27 ₡6,160; T2716 Quepos by way of Puriscal ₡4,750; T2734 coastal highway ₡5,740)."
+  },
+  {
+   "id": "san-jose:3b8d8b9502c5",
+   "slug": "san-jose",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "It opens daily from 08:00 to 16:00, but it is an active volcano and visits are tightly managed: the number of people at the crater is capped, each visitor has 20 minutes at the viewpoint, and helmets are compulsory on the main trail.",
+   "kind": "time",
+   "verdict": "fixed",
+   "source": "https://www.visitcostarica.com/things-to-do/volcanoes",
+   "evidence": "There is a limit to how many visitors can be at the crater at any given time and a strict 20-minute time maximum.",
+   "note": "'open daily from 8 a.m. to 4 p.m.'; 'All visitors must wear safety helmets on the main trail to the crater overlook'. Superseded in the 12 December 2026 targeted update, see the country log."
+  },
+  {
+   "id": "san-jose:a42f6c4a96ab",
+   "slug": "san-jose",
+   "path": "faqs[5].a",
+   "sentence": "Yes: Irazú, about 2 hours east by Buses Metrópoli's 08:00 bus, opens daily from 08:00 to 15:30 for US$15 per non-resident adult, and Poás, above Alajuela, daily from 08:00 to 16:00 with 20 minutes at the crater.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.visitcostarica.com/things-to-do/volcanoes",
+   "evidence": "The park is open daily from 8 a.m. to 3:30 p.m. Entrance fee: local adult ₡1000; local child ₡500; nonresident adult US$15",
+   "note": "Poás 8–16, 20-minute maximum; Irazú bus 08:00 (ICT park page), about 2 h (ICT bus directory). Superseded in the 12 December 2026 targeted update, see the country log."
+  },
+  {
+   "id": "la-fortuna-and-arenal:d5bf08b6cf05",
+   "slug": "la-fortuna-and-arenal",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "With a fourth night, take a day trip to Río Celeste in Tenorio Volcano National Park, where two streams meet and the river turns sky blue below a waterfall of about 18 m; the trail continues through forest to a blue lagoon.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://volcanotravelcostarica.com/rio-celeste-hike-tenorio-national-park/",
+   "evidence": "you can witness the stunning 60-foot waterfall as it empties into a pool of sky blue water",
+   "note": "Two rivers mix; ICT volcanoes page: 'The trail continues through dense forest to Laguna Azul.' 60 ft = 18 m. Superseded in the 12 December 2026 targeted update, see the country log."
+  },
+  {
+   "id": "la-fortuna-and-arenal:7c58eddcd312",
+   "slug": "la-fortuna-and-arenal",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "The park opens daily from 08:00 to 14:00, non-residents pay US$12 and must book ahead, and swimming is not allowed inside it.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.visitcostarica.com/things-to-do/volcanoes",
+   "evidence": "The park is open daily from 8 a.m. to 2 p.m. Entrance fee: Locals ₡800; nonresidents US$12. Reservations are required in advance.",
+   "note": "'Swimming is prohibited in the park'. Superseded in the 12 December 2026 targeted update, see the country log."
+  },
+  {
+   "id": "la-fortuna-and-arenal:41f4a132dadb",
+   "slug": "la-fortuna-and-arenal",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Volcano Travel's guided day trip leaves La Fortuna at 07:00 and takes about 8 hours for US$120, with park entry, lunch and transport.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://volcanotravelcostarica.com/rio-celeste-hike-tenorio-national-park/",
+   "evidence": "Naturalist guide, park tickets, lunch, fruit, bottled water and transportation.",
+   "note": "7:00 am; Duration: 8 hours (approx.); $120. Superseded in the 12 December 2026 targeted update, see the country log."
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-12"
 }
