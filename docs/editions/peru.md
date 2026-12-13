@@ -276,3 +276,37 @@ Open items (other guides, not edited here):
   15 December 2026 up to 365 days ahead (not yet in `machu-picchu` / `first-trip-peru`).
 - Codex review on PR #126 (fixed before merge): `day-trips-from-cusco` no longer offers Palccoyo (4,900 m) to readers still feeling the altitude,
   and the ticket advice counts circuits (Sacred Valley + Maras/Moray within two days = one Circuit III, S/70). Five strings updated in 14 languages.
+
+## Published guide corrections (2026-12-12, codex/peru-prices-20261212)
+
+Based on main `64ebef86`. Seven existing guides, 49 English text slots and the same 49 per overlay (686 translations).
+Published status, URLs and the founder’s October 2009 account stay as they were. All sources below read on 12 December 2026.
+
+- **Local lines.** [Congress](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-senado-vera-este-sabado-el-dictamen-que-propone-la-ley-de-la-pequena-mineria-y-mineria-artesanal/)
+  gives 26 December 2026 for Lima Metropolitana and Callao under DS 142-2026-PCM. A further extension was requested.
+  [OSIPTEL art. 8 and final provision](https://www.osiptel.gob.pe/media/gtypnqrl/resol024-2026-cd.pdf) name DS 027 and its extensions.
+  The August declaration was new. [OSIPTEL FAQ 12](https://www.osiptel.gob.pe/portal-del-usuario/preguntas-frecuentes/medidas-temporales-para-seguridad-en-servicio-movil/)
+  still specifies in-person biometrics against Migraciones or verification of a Foreign Ministry card.
+  [Claro](https://www.claro.com.pe/institucional/centro-de-prensa/venta-lineas-moviles-a-extranjeros/) describes fingerprint checks at service centres.
+  Recheck the legal basis and any new decree on expiry. Passport-only activation remains unconfirmed.
+- **Two ten-day budgets.** The planning allowance for two is still about S/70. Use a travel eSIM or price home roaming.
+  [Saily Peru](https://saily.com/esim-peru/) lists USD 4.99 for 1 GB over 7 days. Two consecutive plans per phone on two phones cost USD 19.96,
+  or S/69.41 at the guide’s S/3.4776. [Saily explains consecutive plans](https://support.saily.com/hc/en-us/articles/32149116610844-Which-Saily-data-plan-activates-first-on-the-same-eSIM).
+  Heavy users may need more data.
+- **Machu Picchu.** [Cusco Culture Directorate, 9 December](https://www.culturacusco.gob.pe/noticia/imagen/desde-el-15-de-diciembre-se-inicia-la-venta-de-boletos-de-ingreso-a-machupicchu-y-camino-inka-para-el-2027-segun-cronograma/)
+  read via its official news listing (individual article inaccessible). [Article 15.8 and transition](https://busquedas.elperuano.pe/dispositivo/EX/2581609-1)
+  and [Andina’s full schedule](https://andina.pe/agencia/noticia-planeas-visitar-machu-picchu-2027-conoce-cuando-empieza-venta-boletos-1103129.aspx)
+  support a planned phased release starting 15 December 2026, then a rolling window of up to 365 days from 1 January 2027.
+  Recheck actual TuBoleto availability on release. [PeruRail](https://www.perurail.com/es/como-armar-tu-viaje-a-machu-picchu-por-tu-cuenta/)
+  gives both 05:00–22:00 every 20 minutes and 05:30–15:30 up / 06:30–18:00 down every 5–15 minutes.
+  CONSETTUR and its booking site were inaccessible. Removed current hours and frequencies and any promise of arrival by 06:00.
+  [PROMPERÚ](https://www.peru.travel/es/noticias/como-comprar-boletos-para-visitar-el-santuario-historico-de-machupicchu)
+  advises arriving at the bus stop one hour ahead, or setting off on foot two hours ahead.
+- **SKY Basic.** Recent calendar minima per passenger, round trip with one small personal bag.
+  [Lima–Arequipa](https://www.skyairline.com/flights/es-pe/vuelos-desde-lima-a-arequipa) USD 96 in January–April 2027 (USD 129 in May).
+  The live Spanish calendar supersedes the older English USD 92 snapshot. Arequipa’s subtotal is S/334 + 50 + 278 + 70 + 15 = S/747, about S/750.
+  [Lima–Cusco](https://www.skyairline.com/flights/en-pe/flights-from-lima-to-cusco) USD 116 in January–May 2027.
+  These prices vary. The trip models retain the explicitly dated 2 December KAYAK ranges, USD 104–156 and USD 89–128 respectively.
+  On 12 December the [Arequipa](https://www.kayak.com/flight-routes/Lima-LIM/Arequipa-AQP) and
+  [Cusco](https://www.kayak.com/flight-routes/Lima-LIM/Cusco-CUZ) pages showed USD 102–153 and USD 90–129 respectively.
+  Neither a model nor a monthly minimum proves seat availability for specific dates.
