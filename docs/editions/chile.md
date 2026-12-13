@@ -274,3 +274,19 @@ Four new guides, published in 15 languages: `family-chile`, `connectivity-chile`
   notice" (the current FAQ has no 24-hour rule); `first-trip-chile` could link the SIM guide for the 30-day IMEI rule;
   `san-pedro-de-atacama` does not say El Tatio refuses pregnant visitors; `where-to-stay-chile` Hostal Forestal
   "from CLP 50,000" vs its rate CLP 25,000 per person.
+
+## 2026-12-12 — five existing Chile guides, [draft PR #133](https://github.com/YukiIkemori/latamvela/pull/133)
+
+Branch `fix/chile-facts-dec12` from `origin/main` `64ebef86`, content commit `77cbc581`. This supersedes the five December 8 follow-ups above. All sources below were read on 12 December 2026.
+
+- `puerto-varas-and-frutillar` — [Pases Parques](https://www.pasesparques.cl/es/puerto-varas-270/parque-nacional-vicente-perez-rosales-3600) lists 17:00 last admission and 18:00 closing in summer. March appears in both schedules, with no changeover date. The ticket prices keep their earlier check date as the public timetable did not show the amounts.
+- `chilean-wine-valleys` — [Concha y Toro FAQ](https://enoturismo.conchaytoro.com/en/faq/) (updated 20 October 2026) expressly allows free changes of date or time with at least 24 hours’ notice if space permits. A customer cancellation does not qualify for a refund.
+- `san-pedro-de-atacama` — the [El Tatio rules](https://eltatio.net/) exclude pregnant visitors and children aged 0–7. All 15 versions already included pregnancy. Clarified the full age range and the separate advice against visits for people over 70.
+- `where-to-stay-chile` — [Hostal Forestal](https://www.hostalforestal.com/habitaciones/) quotes doubles with shared bathrooms from CLP 25,000 per person per night, hence CLP 50,000 for two. No live inventory check.
+- `first-trip-chile` — linked the SIM guide for the 30-day registration window from activation with a Chilean SIM in a phone bought abroad. [SUBTEL](https://www.subtel.gob.cl/subtel-llama-a-registrar-los-dispositivos-moviles-comprados-en-el-extranjero-y-activados-desde-hoy-segun-la-normativa-multibanda-sae/) describes the rule from 11 February 2019. The Multibanda foreign-visitor page was unavailable.
+
+English and 14 overlays per guide. Existing publication settings and review history preserved. Independent review covered all 168 translated changes (12 IDs per language). No booking-critical errors found. Clarified the foreign-visitor ticket labels in sv and no. No external translation service. No full-edition sampling for this targeted refresh.
+
+All five article checks passed. Edition lint returned 0 errors and 8 existing warnings. Translation checks returned 0 errors for all 350 overlays. The 11 new warning lines concern valid wording of prohibitions, advice and non-refundability. No number-format proposals, short strings, duplicate translations or language mismatches on the changed IDs. Both hu register flags are false positives. Generated 4,276 pages (4,156 indexable). Chromium at 390 px loaded the 75 pages and followed the in-paragraph SIM link in each language.
+
+PR-mode validation with `--origin https://latamvela.com --changed` passed for the 5 changed guides and the whole generated site (249 published articles in all 15 languages, 148 translation warnings). The additional run without `--changed` was stopped before completion. No production deployment or external booking test.

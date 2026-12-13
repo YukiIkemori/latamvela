@@ -189,15 +189,26 @@
    "note": "Up to 2 tickets per transaction; languages per slot; VAT included, same page."
   },
   {
-   "id": "chilean-wine-valleys:6effcf084319",
+   "id": "chilean-wine-valleys:2301f3f84d2e",
    "slug": "chilean-wine-valleys",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "Bookings are not refundable, but you can move the date free with 24 hours’ notice.",
+   "sentence": "If you cancel, you won’t get a refund.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://enoturismo.conchaytoro.com/en/faq/",
+   "evidence": "bookings can't be canceled for a refund unless we're responsible",
+   "note": "12 December 2026. Customer cancellation only."
+  },
+  {
+   "id": "chilean-wine-valleys:bc89fe49f282",
+   "slug": "chilean-wine-valleys",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "You can change the date or time free of charge at least 24 hours in advance if a slot is available.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://enoturismo.conchaytoro.com/en/faq/",
-   "evidence": "you can change the date or time free of charge with at least 24 hours' notice",
-   "note": ""
+   "evidence": "at least 24 hours' notice, subject to availability",
+   "note": "12 December 2026. Date or time change free of charge."
   },
   {
    "id": "chilean-wine-valleys:2af599ee252b",
@@ -1014,15 +1025,37 @@
    "note": ""
   },
   {
-   "id": "puerto-varas-and-frutillar:9d43ad6a68aa",
+   "id": "puerto-varas-and-frutillar:77ce3b21cbc1",
    "slug": "puerto-varas-and-frutillar",
    "path": "sections[3].paragraphs[3]",
-   "sentence": "From December to March the park opens every day from 09:00 to 18:00, last entry 17:30; from March to November from 09:00 to 17:00.",
+   "sentence": "From December to March the park opens every day from 09:00 to 18:00, last entry 17:00; from March to November from 09:00 to 17:00.",
    "kind": "time",
    "verdict": "ok",
-   "source": "https://pasesparques.cl/en/parks/v-perez-rosales",
-   "evidence": "Estival diciembre a marzo lunes a domingo 09:00 a 18:00 17:30",
-   "note": ""
+   "source": "https://www.pasesparques.cl/es/puerto-varas-270/parque-nacional-vicente-perez-rosales-3600",
+   "evidence": "09:00 a 18:00  | 17:00",
+   "note": "12 December 2026. Summer hours and last entry. Winter 09:00 to 17:00."
+  },
+  {
+   "id": "puerto-varas-and-frutillar:f4b09e5155cb",
+   "slug": "puerto-varas-and-frutillar",
+   "path": "sections[3].paragraphs[3]",
+   "sentence": "Pases Parques lists March in both seasons and does not give the day the hours change.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.pasesparques.cl/es/puerto-varas-270/parque-nacional-vicente-perez-rosales-3600",
+   "evidence": "Invernal  | marzo a noviembre",
+   "note": "12 December 2026. Both seasons list March. No specific transition date."
+  },
+  {
+   "id": "puerto-varas-and-frutillar:8528e56005cb",
+   "slug": "puerto-varas-and-frutillar",
+   "path": "sections[3].paragraphs[3]",
+   "sentence": "Hours can change with the weather.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.pasesparques.cl/es/puerto-varas-270/parque-nacional-vicente-perez-rosales-3600",
+   "evidence": "Los horarios o días pueden variar según condiciones climáticas",
+   "note": "12 December 2026. Weather or safety changes."
   },
   {
    "id": "puerto-varas-and-frutillar:52357f33af6c",
@@ -7977,15 +8010,26 @@
    "note": ""
   },
   {
-   "id": "san-pedro-de-atacama:831b6a2e68b6",
+   "id": "san-pedro-de-atacama:66f20dd91c9e",
    "slug": "san-pedro-de-atacama",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "Children up to 7 and pregnant women are not admitted, and the visit is not recommended over the age of 70.",
+   "sentence": "Children aged 0 to 7 and pregnant women are not admitted.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://eltatio.net/",
-   "evidence": "Restricciones: no permitido para embarazadas, no recomendado para mayores de 70 años.",
-   "note": ""
+   "evidence": "no está permitido el ingreso de menores desde 0 hasta 7 años",
+   "note": "12 December 2026. No exceptions. Same page prohibits pregnant visitors."
+  },
+  {
+   "id": "san-pedro-de-atacama:d3a584e16762",
+   "slug": "san-pedro-de-atacama",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "A visit is not recommended for anyone over 70.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://eltatio.net/",
+   "evidence": "no permitido para embarazadas, no recomendado para mayores de 70 años",
+   "note": "12 December 2026. Over 70 is a recommendation."
   },
   {
    "id": "san-pedro-de-atacama:ccd7911ec8e8",
@@ -13257,6 +13301,17 @@
    "note": ""
   },
   {
+   "id": "first-trip-chile:e9b66ecd3a61",
+   "slug": "first-trip-chile",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "Our SIM guide explains the 30-day IMEI registration rule for phones bought abroad and used with a Chilean SIM.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.subtel.gob.cl/subtel-llama-a-registrar-los-dispositivos-moviles-comprados-en-el-extranjero-y-activados-desde-hoy-segun-la-normativa-multibanda-sae/",
+   "evidence": "la inscripción, la que deberán concretar en un máximo de 30 días",
+   "note": "12 December 2026. Overseas devices activated with a local SIM. SUBTEL notice of 11 February 2019."
+  },
+  {
    "id": "first-trip-chile:73f8616b6db6",
    "slug": "first-trip-chile",
    "path": "sections[6].paragraphs[1]",
@@ -16480,15 +16535,15 @@
    "note": "W/Macizo overnight bookings compulsory per municipality page"
   },
   {
-   "id": "where-to-stay-chile:ecd7a25f5bb1",
+   "id": "where-to-stay-chile:21b0b0181aae",
    "slug": "where-to-stay-chile",
    "path": "answer",
-   "sentence": "A budget double in Santiago starts at **CLP 50,000** a night with a shared bathroom, and the shared transfer from Calama airport to San Pedro costs **CLP 17,900** a person one way.",
+   "sentence": "A budget double in Santiago starts at **CLP 50,000** for two (CLP 25,000 per person) a night with a shared bathroom, and the shared transfer from Calama airport to San Pedro costs **CLP 17,900** a person one way.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://transferpampa.cl/",
-   "evidence": "Solo ida $17.900 p/p",
-   "note": "Forestal matrimonial shared bathroom 25,000 per person x 2"
+   "source": "https://www.hostalforestal.com/habitaciones/",
+   "evidence": "Los precios son por persona.",
+   "note": "12 December 2026. Shared bathroom double starts at CLP 25,000 each, 50,000 for two. Transfer unchanged, see ecd7a25f5bb1."
   },
   {
    "id": "where-to-stay-chile:61dd55c59886",
@@ -16524,15 +16579,15 @@
    "note": "mountain nights compulsory per municipality page"
   },
   {
-   "id": "where-to-stay-chile:5a0569be6847",
+   "id": "where-to-stay-chile:bbca8cf70d55",
    "slug": "where-to-stay-chile",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "| Base | Nights | Where to sleep | From the airport | Budget pick for two, a weeknight | Best for |\n| --- | --- | --- | --- | --- | --- |\n| Santiago | Three to five | Lastarria and Bellas Artes | Centropuerto bus to República, CLP 2,500, about 48 minutes, then Metro Line 1 | Hostal Forestal, from CLP 50,000 (USD 48) with a shared bathroom | Museums, the hills and a first night after the flight |\n| Santiago | Three to five | Providencia | Centropuerto bus to Pajaritos, CLP 2,500, about 16 minutes, then Metro Line 1 east across the centre, CLP 735 to 895 | ibis Santiago Providencia, about CLP 83,000 (USD 80) | Quiet evenings, larger hotels, Metro Line 1 |\n| Valparaíso | Two | Cerro Alegre and Cerro Concepción | Centropuerto bus to Pajaritos, CLP 2,500, about 16 minutes, then a FlixBus from CLP 3,999, at least 1 hour 29 minutes | Hotel Ecomusic, CLP 57,000 (USD 55) | The lifts, the promenades and the port |\n| San Pedro de Atacama | Four | Inside the village | From Calama, Transfer Pampa's shared van, CLP 17,900, about 1 hour 15 minutes | Hostal Terracota, CLP 60,000 (USD 58) | Valle de la Luna, the lagoons and El Tatio |\n| Puerto Natales | Three or four for park days by bus, or one either side of four mountain nights on the W | The town centre and the waterfront | Natales airfield 15 minutes away; from Punta Arenas airport, Bus-Sur from CLP 11,000, 3 hours 15 minutes | Yagan House, about CLP 88,000 (USD 85) | Torres del Paine days by bus, or the nights either side of a trek |\n| Punta Arenas | One, if you land after the last bus to Natales | The centre, near Avenida Colón | 20 km to the centre by bus, taxi or transfer | Hotel Los Navegantes, about CLP 96,000 (USD 93) | A late arrival before the bus north |\n| Puerto Varas | Two | The lakeside town | From El Tepual, 22 km, about 30 minutes by bus or car | Hotel Germania, about CLP 89,000 (USD 86) | Lake Llanquihue, Frutillar and the road to Chiloé |\n| Castro, Chiloé | Three | Near the Plaza de Armas or in a Gamboa palafito | Mocopulli airport 20 km away, about 30 minutes by bus, taxi or transfer | Hotel de Castro, about CLP 71,000 (USD 69) | The palafitos, the wooden churches and the penguins |\n| Hanga Roa, Rapa Nui | Four or five | A SERNATUR-registered room in town | Mataveri airport; all three picks offer a shuttle | Hotel Atavai, about CLP 79,000 (USD 76) | The moai, Rano Raraku and Orongo |",
+   "sentence": "| Base | Nights | Where to sleep | From the airport | Budget pick for two, a weeknight | Best for |\n| --- | --- | --- | --- | --- | --- |\n| Santiago | Three to five | Lastarria and Bellas Artes | Centropuerto bus to República, CLP 2,500, about 48 minutes, then Metro Line 1 | Hostal Forestal, from CLP 50,000 (USD 48) for two with a shared bathroom | Museums, the hills and a first night after the flight |\n| Santiago | Three to five | Providencia | Centropuerto bus to Pajaritos, CLP 2,500, about 16 minutes, then Metro Line 1 east across the centre, CLP 735 to 895 | ibis Santiago Providencia, about CLP 83,000 (USD 80) | Quiet evenings, larger hotels, Metro Line 1 |\n| Valparaíso | Two | Cerro Alegre and Cerro Concepción | Centropuerto bus to Pajaritos, CLP 2,500, about 16 minutes, then a FlixBus from CLP 3,999, at least 1 hour 29 minutes | Hotel Ecomusic, CLP 57,000 (USD 55) | The lifts, the promenades and the port |\n| San Pedro de Atacama | Four | Inside the village | From Calama, Transfer Pampa's shared van, CLP 17,900, about 1 hour 15 minutes | Hostal Terracota, CLP 60,000 (USD 58) | Valle de la Luna, the lagoons and El Tatio |\n| Puerto Natales | Three or four for park days by bus, or one either side of four mountain nights on the W | The town centre and the waterfront | Natales airfield 15 minutes away; from Punta Arenas airport, Bus-Sur from CLP 11,000, 3 hours 15 minutes | Yagan House, about CLP 88,000 (USD 85) | Torres del Paine days by bus, or the nights either side of a trek |\n| Punta Arenas | One, if you land after the last bus to Natales | The centre, near Avenida Colón | 20 km to the centre by bus, taxi or transfer | Hotel Los Navegantes, about CLP 96,000 (USD 93) | A late arrival before the bus north |\n| Puerto Varas | Two | The lakeside town | From El Tepual, 22 km, about 30 minutes by bus or car | Hotel Germania, about CLP 89,000 (USD 86) | Lake Llanquihue, Frutillar and the road to Chiloé |\n| Castro, Chiloé | Three | Near the Plaza de Armas or in a Gamboa palafito | Mocopulli airport 20 km away, about 30 minutes by bus, taxi or transfer | Hotel de Castro, about CLP 71,000 (USD 69) | The palafitos, the wooden churches and the penguins |\n| Hanga Roa, Rapa Nui | Four or five | A SERNATUR-registered room in town | Mataveri airport; all three picks offer a shuttle | Hotel Atavai, about CLP 79,000 (USD 76) | The moai, Rano Raraku and Orongo |",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.flixbus.cl/rutas-bus/santiago-valparaiso",
-   "evidence": "El viaje más barato Desde $3.999",
-   "note": "Only the FlixBus fare in the Valparaíso row changed; other rows as earlier verdict."
+   "source": "https://www.hostalforestal.com/habitaciones/",
+   "evidence": "Los precios son por persona.",
+   "note": "12 December 2026. Shared bathroom double from CLP 50,000 for two, no live quote. Other rows unchanged, see 5a0569be6847."
   },
   {
    "id": "where-to-stay-chile:f26a1a5f18ae",
@@ -21265,7 +21320,62 @@
    "source": "https://www.flixbus.cl/rutas-bus/santiago-valparaiso",
    "evidence": "Desde $3.999",
    "note": "FlixBus fare from CLP 4,199 (2 December reading) is CLP 3,999 on the operator's page on 5 December; updated."
+  },
+  {
+   "id": "chilean-wine-valleys:6effcf084319",
+   "slug": "chilean-wine-valleys",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Bookings are not refundable, but you can move the date free with 24 hours’ notice.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://enoturismo.conchaytoro.com/en/faq/",
+   "evidence": "you can change the date or time free of charge with at least 24 hours' notice",
+   "note": " Superseded in the 12 December 2026 targeted update, see the country log."
+  },
+  {
+   "id": "puerto-varas-and-frutillar:9d43ad6a68aa",
+   "slug": "puerto-varas-and-frutillar",
+   "path": "sections[3].paragraphs[3]",
+   "sentence": "From December to March the park opens every day from 09:00 to 18:00, last entry 17:30; from March to November from 09:00 to 17:00.",
+   "kind": "time",
+   "verdict": "fixed",
+   "source": "https://pasesparques.cl/en/parks/v-perez-rosales",
+   "evidence": "Estival diciembre a marzo lunes a domingo 09:00 a 18:00 17:30",
+   "note": " Superseded in the 12 December 2026 targeted update, see the country log."
+  },
+  {
+   "id": "san-pedro-de-atacama:831b6a2e68b6",
+   "slug": "san-pedro-de-atacama",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Children up to 7 and pregnant women are not admitted, and the visit is not recommended over the age of 70.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://eltatio.net/",
+   "evidence": "Restricciones: no permitido para embarazadas, no recomendado para mayores de 70 años.",
+   "note": " Superseded in the 12 December 2026 targeted update, see the country log."
+  },
+  {
+   "id": "where-to-stay-chile:ecd7a25f5bb1",
+   "slug": "where-to-stay-chile",
+   "path": "answer",
+   "sentence": "A budget double in Santiago starts at **CLP 50,000** a night with a shared bathroom, and the shared transfer from Calama airport to San Pedro costs **CLP 17,900** a person one way.",
+   "kind": "number",
+   "verdict": "fixed",
+   "source": "https://transferpampa.cl/",
+   "evidence": "Solo ida $17.900 p/p",
+   "note": "Forestal matrimonial shared bathroom 25,000 per person x 2 Superseded in the 12 December 2026 targeted update, see the country log."
+  },
+  {
+   "id": "where-to-stay-chile:5a0569be6847",
+   "slug": "where-to-stay-chile",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "| Base | Nights | Where to sleep | From the airport | Budget pick for two, a weeknight | Best for |\n| --- | --- | --- | --- | --- | --- |\n| Santiago | Three to five | Lastarria and Bellas Artes | Centropuerto bus to República, CLP 2,500, about 48 minutes, then Metro Line 1 | Hostal Forestal, from CLP 50,000 (USD 48) with a shared bathroom | Museums, the hills and a first night after the flight |\n| Santiago | Three to five | Providencia | Centropuerto bus to Pajaritos, CLP 2,500, about 16 minutes, then Metro Line 1 east across the centre, CLP 735 to 895 | ibis Santiago Providencia, about CLP 83,000 (USD 80) | Quiet evenings, larger hotels, Metro Line 1 |\n| Valparaíso | Two | Cerro Alegre and Cerro Concepción | Centropuerto bus to Pajaritos, CLP 2,500, about 16 minutes, then a FlixBus from CLP 3,999, at least 1 hour 29 minutes | Hotel Ecomusic, CLP 57,000 (USD 55) | The lifts, the promenades and the port |\n| San Pedro de Atacama | Four | Inside the village | From Calama, Transfer Pampa's shared van, CLP 17,900, about 1 hour 15 minutes | Hostal Terracota, CLP 60,000 (USD 58) | Valle de la Luna, the lagoons and El Tatio |\n| Puerto Natales | Three or four for park days by bus, or one either side of four mountain nights on the W | The town centre and the waterfront | Natales airfield 15 minutes away; from Punta Arenas airport, Bus-Sur from CLP 11,000, 3 hours 15 minutes | Yagan House, about CLP 88,000 (USD 85) | Torres del Paine days by bus, or the nights either side of a trek |\n| Punta Arenas | One, if you land after the last bus to Natales | The centre, near Avenida Colón | 20 km to the centre by bus, taxi or transfer | Hotel Los Navegantes, about CLP 96,000 (USD 93) | A late arrival before the bus north |\n| Puerto Varas | Two | The lakeside town | From El Tepual, 22 km, about 30 minutes by bus or car | Hotel Germania, about CLP 89,000 (USD 86) | Lake Llanquihue, Frutillar and the road to Chiloé |\n| Castro, Chiloé | Three | Near the Plaza de Armas or in a Gamboa palafito | Mocopulli airport 20 km away, about 30 minutes by bus, taxi or transfer | Hotel de Castro, about CLP 71,000 (USD 69) | The palafitos, the wooden churches and the penguins |\n| Hanga Roa, Rapa Nui | Four or five | A SERNATUR-registered room in town | Mataveri airport; all three picks offer a shuttle | Hotel Atavai, about CLP 79,000 (USD 76) | The moai, Rano Raraku and Orongo |",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.flixbus.cl/rutas-bus/santiago-valparaiso",
+   "evidence": "El viaje más barato Desde $3.999",
+   "note": "Only the FlixBus fare in the Valparaíso row changed; other rows as earlier verdict. Superseded in the 12 December 2026 targeted update, see the country log."
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-12"
 }
